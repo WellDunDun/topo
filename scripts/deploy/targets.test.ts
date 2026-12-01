@@ -27,7 +27,7 @@ describe("wrangler.jsonc as Wrangler resolves it", () => {
 	it("keeps production behind env.production", () => {
 		const config = resolve("production")
 		expect(checkDeployConfig("production", { ...config, targetEnvironment: "production" })).toEqual([])
-		expect(config.routes).toEqual([{ pattern: "smol.danielpetro.dev", custom_domain: true }])
+		expect(config.routes).toEqual([{ pattern: "fine-tune-along.danielpetro.dev", custom_domain: true }])
 		expect(config.workers_dev).toBe(false)
 	})
 })
@@ -72,7 +72,7 @@ describe("checkDeployConfig", () => {
 		const problems = checkDeployConfig("production", {
 			name: TARGETS.production.workerName,
 			targetEnvironment: "production",
-			routes: [{ pattern: "smol.danielpetro.dev" }],
+			routes: [{ pattern: "fine-tune-along.danielpetro.dev" }],
 		})
 		expect(problems).toEqual(["production requires a custom domain"])
 	})

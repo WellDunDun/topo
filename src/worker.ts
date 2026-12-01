@@ -1,10 +1,12 @@
+import type { ServerEntry } from "@tanstack/react-start/server-entry"
 import { type AssetFetcher, serveContentAsset } from "./contentAssets"
 
-type FetchHandler = (request: Request, env: unknown, ctx: unknown) => Response | Promise<Response>
-
-interface WorkerModule {
-	default?: WorkerModule
-	fetch?: FetchHandler
+declare module "@tanstack/react-router" {
+	interface Register {
+		server: {
+			requestContext: { fetchContent?: typeof globalThis.fetch }
+		}
+	}
 }
 
 function installConsoleCreateTaskShim() {
@@ -23,10 +25,10 @@ function installConsoleCreateTaskShim() {
 
 installConsoleCreateTaskShim()
 
-let serverEntryPromise: Promise<WorkerModule> | undefined
+let serverEntryPromise: Promise<ServerEntry> | undefined
 
 function getServerEntry() {
-	serverEntryPromise ??= import("@tanstack/react-start/server-entry") as Promise<WorkerModule>
+	serverEntryPromise ??= import("@tanstack/react-start/server-entry").then((entry) => entry.default)
 	return serverEntryPromise
 }
 
@@ -36,7 +38,7 @@ function getAssets(env: unknown): AssetFetcher | undefined {
 }
 
 export default {
-	async fetch(request, env, ctx) {
+	async fetch(request: Request, env: unknown) {
 		const url = new URL(request.url)
 		const assets = getAssets(env)
 		if (assets && url.pathname.startsWith("/content/")) {
@@ -44,10 +46,8 @@ export default {
 		}
 
 		const serverEntry = await getServerEntry()
-		const fetch = serverEntry.fetch ?? serverEntry.default?.fetch
-		if (!fetch) {
-			return new Response("TanStack Start server entry is missing a fetch handler", { status: 500 })
-		}
-		return fetch(request, env, ctx)
+		return serverEntry.fetch(request, {
+			context: assets ? { fetchContent: (input, init) => assets.fetch(new Request(input, init)) } : {},
+		})
 	},
-} satisfies WorkerModule
+}

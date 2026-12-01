@@ -6,7 +6,7 @@ import { SITE_ORIGIN } from "@/lib/project"
 export const Route = createFileRoute("/sitemap")({
 	server: {
 		handlers: {
-			GET: async ({ request }) => {
+			GET: async ({ request, context }) => {
 				const requestOrigin = new URL(request.url).origin
 				const siteOrigin = SITE_ORIGIN ?? requestOrigin
 				// Static pages
@@ -16,7 +16,10 @@ export const Route = createFileRoute("/sitemap")({
 				const chapterPages: Array<{ loc: string; priority: string; changefreq: string }> = []
 
 				try {
-					const manifest = await fetchCourseManifest({ origin: requestOrigin })
+					const manifest = await fetchCourseManifest({
+						origin: requestOrigin,
+						...(context.fetchContent && { fetch: context.fetchContent }),
+					})
 
 					for (const chapter of manifest.chapters) {
 						// Skip draft and coming soon chapters

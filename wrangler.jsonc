@@ -22,7 +22,7 @@
     "production": {
       "name": "fine-tune-along",
       "workers_dev": false,
-      "routes": [{ "pattern": "smol.danielpetro.dev", "custom_domain": true }]
+      "routes": [{ "pattern": "fine-tune-along.danielpetro.dev", "custom_domain": true }]
     }
   }
 }

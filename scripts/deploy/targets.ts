@@ -27,7 +27,7 @@ export const TARGETS: Record<TargetName, DeployTarget> = {
 	production: {
 		cloudflareEnv: "production",
 		workerName: PRODUCTION_WORKER,
-		routePatterns: ["smol.danielpetro.dev"],
+		routePatterns: ["fine-tune-along.danielpetro.dev"],
 	},
 }
 
