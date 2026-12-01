@@ -124,6 +124,7 @@ export function DesktopLayout({
 		contentRef,
 		sectionRefs,
 		groupHeaderRefs,
+		onCurrentWord,
 		offset,
 		stickyGroup,
 		nextGroupApproaching,
@@ -271,6 +272,7 @@ export function DesktopLayout({
 										groupBoundary={groupBoundary}
 										sectionRefs={sectionRefs}
 										groupHeaderRefs={groupHeaderRefs}
+										onCurrentWord={index === activeIndex ? onCurrentWord : undefined}
 										onPressSpace={handlePressSpace}
 										onNextSection={handleNextSection}
 										onNextChapter={handleNextChapter}
@@ -316,7 +318,7 @@ export function DesktopLayout({
 									<AuthoringBar chapter={chapter} sectionId={activeSection.id} />
 								</Suspense>
 							) : null}
-							<FooterLinks uppercase />
+							<FooterLinks />
 						</div>
 					</div>
 				)}

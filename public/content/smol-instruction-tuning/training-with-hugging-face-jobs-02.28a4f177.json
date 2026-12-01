@@ -1,0 +1,346 @@
+{
+	"id": "training-with-hugging-face-jobs-02",
+	"title": "Running SFT with Jobs: Two Approaches",
+	"text": "Then run with the Jobs CLI:",
+	"code": "# Run the UV script on Jobs\nhf jobs uv run \\\n    --flavor a10g-large \\\n    --timeout 2h \\\n    --secrets HF_TOKEN \\\n    sft_training.py",
+	"contentHash": "c4a231af9e51a851",
+	"wordTimings": [
+		{
+			"word": "Then",
+			"start": 0.275,
+			"end": 0.45
+		},
+		{
+			"word": "run",
+			"start": 0.45,
+			"end": 0.688
+		},
+		{
+			"word": "with",
+			"start": 0.688,
+			"end": 0.788
+		},
+		{
+			"word": "the",
+			"start": 0.788,
+			"end": 0.875
+		},
+		{
+			"word": "Jobs",
+			"start": 0.875,
+			"end": 1.225
+		},
+		{
+			"word": "CLI:",
+			"start": 1.225,
+			"end": 2.175
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-run-the-uv-script-on-job-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Run the UV script on Jobs",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-hf-jobs-uv-run-1": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "hf",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "jobs",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "uv",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "run",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\\",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-flavor-a10g-large-2": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--flavor",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "a10g-large",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\\",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-timeout-2h-3": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--timeout",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "2h",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\\",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-secrets-hf-token-4": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--secrets",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "HF_TOKEN",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\\",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-sft-training-py-5": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "sft_training.py",
+									"type": "default",
+									"color": "#B392F0"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-run-the-uv-script-on-job-0",
+					"auto-hf-jobs-uv-run-1",
+					"auto-flavor-a10g-large-2",
+					"auto-timeout-2h-3",
+					"auto-secrets-hf-token-4",
+					"auto-sft-training-py-5"
+				],
+				"state": {
+					"auto-run-the-uv-script-on-job-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-hf-jobs-uv-run-1": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-flavor-a10g-large-2": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-timeout-2h-3": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-secrets-hf-token-4": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-sft-training-py-5": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 6
+	},
+	"groupId": "training-with-hugging-face-jobs",
+	"groupTitle": "Training with Hugging Face Jobs",
+	"isFirstInGroup": false,
+	"audioFile": "training-with-hugging-face-jobs-02.1010998a.webm"
+}

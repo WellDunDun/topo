@@ -1,0 +1,196 @@
+{
+	"id": "practical-exercises-34",
+	"title": "Exercise 4: Production Workflow with TRL CLI (Part 3)",
+	"text": "We could then commit this file to the repository and track it with Git.",
+	"code": "# Run training with config file\ntrl sft --config sft_config.yaml",
+	"contentHash": "a02e01cbb4fc62d6",
+	"wordTimings": [
+		{
+			"word": "We",
+			"start": 0.25,
+			"end": 0.35
+		},
+		{
+			"word": "could",
+			"start": 0.35,
+			"end": 0.5
+		},
+		{
+			"word": "then",
+			"start": 0.5,
+			"end": 0.738
+		},
+		{
+			"word": "commit",
+			"start": 0.738,
+			"end": 1.075
+		},
+		{
+			"word": "this",
+			"start": 1.075,
+			"end": 1.3
+		},
+		{
+			"word": "file",
+			"start": 1.3,
+			"end": 1.625
+		},
+		{
+			"word": "to",
+			"start": 1.625,
+			"end": 1.713
+		},
+		{
+			"word": "the",
+			"start": 1.713,
+			"end": 1.8
+		},
+		{
+			"word": "repository",
+			"start": 1.8,
+			"end": 2.85
+		},
+		{
+			"word": "and",
+			"start": 2.85,
+			"end": 3.013
+		},
+		{
+			"word": "track",
+			"start": 3.013,
+			"end": 3.338
+		},
+		{
+			"word": "it",
+			"start": 3.338,
+			"end": 3.413
+		},
+		{
+			"word": "with",
+			"start": 3.413,
+			"end": 3.575
+		},
+		{
+			"word": "Git.",
+			"start": 3.575,
+			"end": 4.3
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-run-training-with-config-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Run training with config file",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-trl-sft-config-sft-confi-1": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "trl",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "sft",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--config",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "sft_config.yaml",
+									"type": "default",
+									"color": "#9ECBFF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-run-training-with-config-0",
+					"auto-trl-sft-config-sft-confi-1"
+				],
+				"state": {
+					"auto-run-training-with-config-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-trl-sft-config-sft-confi-1": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 14
+	},
+	"groupId": "practical-exercises",
+	"groupTitle": "Practical Exercises",
+	"isFirstInGroup": false,
+	"audioFile": "practical-exercises-34.f46d920b.webm"
+}

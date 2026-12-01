@@ -1,0 +1,167 @@
+{
+	"id": "smol-preference-alignment",
+	"title": "2. Preference Alignment",
+	"sections": [
+		{
+			"id": "introduction-to-preference-alignment-01",
+			"file": "introduction-to-preference-alignment-01.8c74fe63.json"
+		},
+		{
+			"id": "introduction-to-preference-alignment-02",
+			"file": "introduction-to-preference-alignment-02.a8e29494.json"
+		},
+		{
+			"id": "introduction-to-preference-alignment-03",
+			"file": "introduction-to-preference-alignment-03.dc0853ca.json"
+		},
+		{
+			"id": "direct-preference-optimization-dpo-01",
+			"file": "direct-preference-optimization-dpo-01.1971be57.json"
+		},
+		{
+			"id": "direct-preference-optimization-dpo-02",
+			"file": "direct-preference-optimization-dpo-02.0858d823.json"
+		},
+		{
+			"id": "direct-preference-optimization-dpo-03",
+			"file": "direct-preference-optimization-dpo-03.71d84794.json"
+		},
+		{
+			"id": "direct-preference-optimization-dpo-04",
+			"file": "direct-preference-optimization-dpo-04.9322c430.json"
+		},
+		{
+			"id": "direct-preference-optimization-dpo-05",
+			"file": "direct-preference-optimization-dpo-05.63c5f111.json"
+		},
+		{
+			"id": "direct-preference-optimization-dpo-06",
+			"file": "direct-preference-optimization-dpo-06.91ae13ff.json"
+		},
+		{
+			"id": "direct-preference-optimization-dpo-07",
+			"file": "direct-preference-optimization-dpo-07.f9c2068c.json"
+		},
+		{
+			"id": "direct-preference-optimization-dpo-08",
+			"file": "direct-preference-optimization-dpo-08.3841618f.json"
+		},
+		{
+			"id": "advanced-dpo-techniques-01",
+			"file": "advanced-dpo-techniques-01.d4857836.json"
+		},
+		{
+			"id": "advanced-dpo-techniques-02",
+			"file": "advanced-dpo-techniques-02.c908b2ba.json"
+		},
+		{
+			"id": "advanced-dpo-techniques-03",
+			"file": "advanced-dpo-techniques-03.e7b26225.json"
+		},
+		{
+			"id": "advanced-dpo-techniques-04",
+			"file": "advanced-dpo-techniques-04.09e2d9b8.json"
+		},
+		{
+			"id": "advanced-dpo-techniques-05",
+			"file": "advanced-dpo-techniques-05.150dbcb5.json"
+		},
+		{
+			"id": "advanced-dpo-techniques-06",
+			"file": "advanced-dpo-techniques-06.c13cfc49.json"
+		},
+		{
+			"id": "advanced-dpo-techniques-07",
+			"file": "advanced-dpo-techniques-07.1e74e08f.json"
+		},
+		{
+			"id": "advanced-dpo-techniques-08",
+			"file": "advanced-dpo-techniques-08.06a1bdcd.json"
+		},
+		{
+			"id": "advanced-dpo-techniques-09",
+			"file": "advanced-dpo-techniques-09.273cb5f2.json"
+		},
+		{
+			"id": "advanced-dpo-techniques-10",
+			"file": "advanced-dpo-techniques-10.936cf20a.json"
+		},
+		{
+			"id": "advanced-dpo-techniques-11",
+			"file": "advanced-dpo-techniques-11.1d648747.json"
+		},
+		{
+			"id": "dpo-hands-on-implementation-01",
+			"file": "dpo-hands-on-implementation-01.d7175ba3.json"
+		},
+		{
+			"id": "dpo-hands-on-implementation-02",
+			"file": "dpo-hands-on-implementation-02.f9ccf0d5.json"
+		},
+		{
+			"id": "dpo-hands-on-implementation-03",
+			"file": "dpo-hands-on-implementation-03.34996e20.json"
+		},
+		{
+			"id": "dpo-hands-on-implementation-04",
+			"file": "dpo-hands-on-implementation-04.f8bb7719.json"
+		},
+		{
+			"id": "dpo-hands-on-implementation-05",
+			"file": "dpo-hands-on-implementation-05.64eed1ca.json"
+		}
+	],
+	"groups": [
+		{
+			"id": "introduction-to-preference-alignment",
+			"title": "Introduction to Preference Alignment",
+			"sectionIds": [
+				"introduction-to-preference-alignment-01",
+				"introduction-to-preference-alignment-02",
+				"introduction-to-preference-alignment-03"
+			]
+		},
+		{
+			"id": "direct-preference-optimization-dpo",
+			"title": "Direct Preference Optimization (DPO)",
+			"sectionIds": [
+				"direct-preference-optimization-dpo-01",
+				"direct-preference-optimization-dpo-02",
+				"direct-preference-optimization-dpo-03",
+				"direct-preference-optimization-dpo-04",
+				"direct-preference-optimization-dpo-05",
+				"direct-preference-optimization-dpo-06",
+				"direct-preference-optimization-dpo-07",
+				"direct-preference-optimization-dpo-08"
+			]
+		},
+		{
+			"id": "advanced-dpo-techniques",
+			"title": "Advanced DPO Techniques",
+			"sectionIds": [
+				"advanced-dpo-techniques-01",
+				"advanced-dpo-techniques-02",
+				"advanced-dpo-techniques-03",
+				"advanced-dpo-techniques-04",
+				"advanced-dpo-techniques-05",
+				"advanced-dpo-techniques-06",
+				"advanced-dpo-techniques-07",
+				"advanced-dpo-techniques-08",
+				"advanced-dpo-techniques-09",
+				"advanced-dpo-techniques-10",
+				"advanced-dpo-techniques-11"
+			]
+		},
+		{
+			"id": "dpo-hands-on-implementation",
+			"title": "DPO Hands-on Implementation",
+			"sectionIds": [
+				"dpo-hands-on-implementation-01",
+				"dpo-hands-on-implementation-02",
+				"dpo-hands-on-implementation-03",
+				"dpo-hands-on-implementation-04",
+				"dpo-hands-on-implementation-05"
+			]
+		}
+	]
+}

@@ -1,0 +1,445 @@
+{
+	"wordTimings": [
+		{
+			"index": 0,
+			"word": "If",
+			"start": 0.25,
+			"end": 0.388
+		},
+		{
+			"index": 1,
+			"word": "we",
+			"start": 0.388,
+			"end": 0.538
+		},
+		{
+			"index": 2,
+			"word": "dive",
+			"start": 0.538,
+			"end": 0.863
+		},
+		{
+			"index": 3,
+			"word": "into",
+			"start": 0.863,
+			"end": 1.038
+		},
+		{
+			"index": 4,
+			"word": "the",
+			"start": 1.038,
+			"end": 1.188
+		},
+		{
+			"index": 5,
+			"word": "out",
+			"start": 1.188,
+			"end": 1.45
+		},
+		{
+			"index": 6,
+			"word": "put",
+			"start": 1.45,
+			"end": 1.6
+		},
+		{
+			"index": 7,
+			"word": "below,",
+			"start": 1.6,
+			"end": 2.4
+		},
+		{
+			"index": 8,
+			"word": "we",
+			"start": 2.4,
+			"end": 2.55
+		},
+		{
+			"index": 9,
+			"word": "can",
+			"start": 2.55,
+			"end": 2.738
+		},
+		{
+			"index": 10,
+			"word": "see",
+			"start": 2.738,
+			"end": 2.95
+		},
+		{
+			"index": 11,
+			"word": "that",
+			"start": 2.95,
+			"end": 3.088
+		},
+		{
+			"index": 12,
+			"word": "the",
+			"start": 3.088,
+			"end": 3.225
+		},
+		{
+			"index": 13,
+			"word": "instruct",
+			"start": 3.225,
+			"end": 3.775
+		},
+		{
+			"index": 14,
+			"word": "model's",
+			"start": 3.775,
+			"end": 4.238
+		},
+		{
+			"index": 15,
+			"word": "hybrid",
+			"start": 4.238,
+			"end": 4.725
+		},
+		{
+			"index": 16,
+			"word": "reasoning",
+			"start": 4.725,
+			"end": 5.225
+		},
+		{
+			"index": 17,
+			"word": "being",
+			"start": 5.225,
+			"end": 5.475
+		},
+		{
+			"index": 18,
+			"word": "applied",
+			"start": 5.475,
+			"end": 5.988
+		},
+		{
+			"index": 19,
+			"word": "with",
+			"start": 5.988,
+			"end": 6.113
+		},
+		{
+			"index": 20,
+			"word": "the",
+			"start": 6.113,
+			"end": 6.238
+		},
+		{
+			"index": 21,
+			"word": "/no_think",
+			"start": 6.238,
+			"end": 6.775
+		},
+		{
+			"index": 22,
+			"word": "mode.",
+			"start": 6.775,
+			"end": 7.675
+		},
+		{
+			"index": 23,
+			"word": "When",
+			"start": 7.675,
+			"end": 7.813
+		},
+		{
+			"index": 24,
+			"word": "the",
+			"start": 7.813,
+			"end": 7.9
+		},
+		{
+			"index": 25,
+			"word": "mode",
+			"start": 7.9,
+			"end": 8.213
+		},
+		{
+			"index": 26,
+			"word": "is",
+			"start": 8.213,
+			"end": 8.363
+		},
+		{
+			"index": 27,
+			"word": "activated,",
+			"start": 8.363,
+			"end": 9.325
+		},
+		{
+			"index": 28,
+			"word": "the",
+			"start": 9.325,
+			"end": 9.45
+		},
+		{
+			"index": 29,
+			"word": "model",
+			"start": 9.45,
+			"end": 9.788
+		},
+		{
+			"index": 30,
+			"word": "will",
+			"start": 9.788,
+			"end": 9.925
+		},
+		{
+			"index": 31,
+			"word": "enclose",
+			"start": 9.925,
+			"end": 10.45
+		},
+		{
+			"index": 32,
+			"word": "thinking",
+			"start": 10.45,
+			"end": 10.775
+		},
+		{
+			"index": 33,
+			"word": "process",
+			"start": 10.775,
+			"end": 11.325
+		},
+		{
+			"index": 34,
+			"word": "in",
+			"start": 11.325,
+			"end": 11.488
+		},
+		{
+			"index": 35,
+			"word": "<think>",
+			"start": 11.488,
+			"end": 11.763
+		},
+		{
+			"index": 36,
+			"word": "tags.",
+			"start": 11.763,
+			"end": 12.775
+		},
+		{
+			"index": 37,
+			"word": "It",
+			"start": 12.775,
+			"end": 12.95
+		},
+		{
+			"index": 38,
+			"word": "uses",
+			"start": 12.95,
+			"end": 13.3
+		},
+		{
+			"index": 39,
+			"word": "these",
+			"start": 13.3,
+			"end": 13.55
+		},
+		{
+			"index": 40,
+			"word": "tokens",
+			"start": 13.55,
+			"end": 14.038
+		},
+		{
+			"index": 41,
+			"word": "to",
+			"start": 14.038,
+			"end": 14.5
+		},
+		{
+			"index": 42,
+			"word": "explore",
+			"start": 15.37,
+			"end": 15.833
+		},
+		{
+			"index": 43,
+			"word": "possible",
+			"start": 15.833,
+			"end": 16.345
+		},
+		{
+			"index": 44,
+			"word": "solutions",
+			"start": 16.345,
+			"end": 17.12
+		},
+		{
+			"index": 45,
+			"word": "and",
+			"start": 17.12,
+			"end": 17.308
+		},
+		{
+			"index": 46,
+			"word": "answer",
+			"start": 17.308,
+			"end": 17.633
+		},
+		{
+			"index": 47,
+			"word": "the",
+			"start": 17.633,
+			"end": 17.72
+		},
+		{
+			"index": 48,
+			"word": "question.",
+			"start": 17.72,
+			"end": 18.883
+		},
+		{
+			"index": 49,
+			"word": "After",
+			"start": 18.883,
+			"end": 19.183
+		},
+		{
+			"index": 50,
+			"word": "the",
+			"start": 19.183,
+			"end": 19.283
+		},
+		{
+			"index": 51,
+			"word": "thinking",
+			"start": 19.283,
+			"end": 19.595
+		},
+		{
+			"index": 52,
+			"word": "process,",
+			"start": 19.595,
+			"end": 20.42
+		},
+		{
+			"index": 53,
+			"word": "the",
+			"start": 20.42,
+			"end": 20.545
+		},
+		{
+			"index": 54,
+			"word": "model",
+			"start": 20.545,
+			"end": 20.92
+		},
+		{
+			"index": 55,
+			"word": "will",
+			"start": 20.92,
+			"end": 21.095
+		},
+		{
+			"index": 56,
+			"word": "provide",
+			"start": 21.095,
+			"end": 21.533
+		},
+		{
+			"index": 57,
+			"word": "the",
+			"start": 21.533,
+			"end": 21.633
+		},
+		{
+			"index": 58,
+			"word": "final",
+			"start": 21.633,
+			"end": 22.02
+		},
+		{
+			"index": 59,
+			"word": "answer,",
+			"start": 22.02,
+			"end": 22.845
+		},
+		{
+			"index": 60,
+			"word": "which",
+			"start": 22.845,
+			"end": 23.045
+		},
+		{
+			"index": 61,
+			"word": "we",
+			"start": 23.045,
+			"end": 23.17
+		},
+		{
+			"index": 62,
+			"word": "can",
+			"start": 23.17,
+			"end": 23.32
+		},
+		{
+			"index": 63,
+			"word": "extract",
+			"start": 23.32,
+			"end": 23.908
+		},
+		{
+			"index": 64,
+			"word": "with",
+			"start": 23.908,
+			"end": 24.033
+		},
+		{
+			"index": 65,
+			"word": "the",
+			"start": 24.033,
+			"end": 24.133
+		},
+		{
+			"index": 66,
+			"word": "chat",
+			"start": 24.133,
+			"end": 24.395
+		},
+		{
+			"index": 67,
+			"word": "template,",
+			"start": 24.395,
+			"end": 25.17
+		},
+		{
+			"index": 68,
+			"word": "or",
+			"start": 25.17,
+			"end": 25.383
+		},
+		{
+			"index": 69,
+			"word": "string",
+			"start": 25.383,
+			"end": 25.77
+		},
+		{
+			"index": 70,
+			"word": "manipulation",
+			"start": 25.77,
+			"end": 26.495
+		},
+		{
+			"index": 71,
+			"word": "here.",
+			"start": 26.495,
+			"end": 27.17
+		},
+		{
+			"index": 72,
+			"word": "Output",
+			"start": 27.765,
+			"end": 28.49
+		}
+	],
+	"textHash": "dd149918e28e6fb6",
+	"wordCount": 73,
+	"source": "generated"
+}

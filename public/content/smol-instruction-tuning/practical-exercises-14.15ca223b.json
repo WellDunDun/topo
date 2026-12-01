@@ -1,0 +1,178 @@
+{
+	"id": "practical-exercises-14",
+	"title": "15 × 24 (Part 3)",
+	"text": "15 × 24 60 (15 × 4) 300 (15 × 20)",
+	"code": "\nNow, we add the two partial products:",
+	"contentHash": "ef26c454e21d08b0",
+	"wordTimings": [
+		{
+			"word": "15",
+			"start": 0.275,
+			"end": 0.65,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "×",
+			"start": 0.65,
+			"end": 1.025,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "24",
+			"start": 1.025,
+			"end": 1.85,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "60",
+			"start": 2.545,
+			"end": 2.97,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "(15",
+			"start": 2.97,
+			"end": 3.395,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "×",
+			"start": 3.395,
+			"end": 3.72,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "4)",
+			"start": 3.72,
+			"end": 4.358,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "300",
+			"start": 4.358,
+			"end": 5.083,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "(15",
+			"start": 5.083,
+			"end": 5.57,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "×",
+			"start": 5.57,
+			"end": 5.945,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "20)",
+			"start": 5.945,
+			"end": 6.795,
+			"style": {
+				"bold": true
+			}
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-line-0": {
+					"parts": {
+						"auto-line-0-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-0-empty"
+					]
+				},
+				"auto-now-we-add-the-two-parti-1": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Now, we add the two partial products:",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-line-0",
+					"auto-now-we-add-the-two-parti-1"
+				],
+				"state": {
+					"auto-line-0": {
+						"parts": {
+							"auto-line-0-empty": true
+						},
+						"entering": true
+					},
+					"auto-now-we-add-the-two-parti-1": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 11
+	},
+	"groupId": "practical-exercises",
+	"groupTitle": "Practical Exercises",
+	"isFirstInGroup": false,
+	"audioFile": "practical-exercises-14.e1b24eb9.webm"
+}

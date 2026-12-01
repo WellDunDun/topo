@@ -1,0 +1,1382 @@
+{
+	"id": "lora-and-peft-01",
+	"title": "LoRA and PEFT: Efficient Fine-Tuning",
+	"text": "LoRA and PEFT: Efficient Fine-Tuning Parameter-Efficient Fine-Tuning (PEFT) lets you adapt large models by training a small number of additional parameters while keeping the base model frozen. The most widely used PEFT method is LoRA (Low-Rank Adaptation), which injects trainable low-rank updates into linear layers. This often reduces trainable parameters by ~90% while preserving performance. When to use PEFT You have limited compute or memory budget You need to quickly adapt a base model to multiple tasks/domains You want fast iteration and small artifacts (adapter weights are usually a few MB) Understanding LoRA LoRA has become the most widely adopted PEFT method. It works by adding small rank decomposition matrices to the attention weights, typically reducing trainable parameters by about 90%. LoRA (Low-Rank Adaptation) is a parameter-efficient fine-tuning technique that freezes the pre-trained model weights and injects trainable rank decomposition matrices into the model's layers. Instead of training all model parameters during fine-tuning, LoRA decomposes the weight updates into smaller matrices through low-rank decomposition, significantly reducing the number of trainable parameters while maintaining model performance. For example, when applied to GPT-3 175B, LoRA reduced trainable parameters by 10,000x and GPU memory requirements by 3x compared to full fine-tuning. You can read more about LoRA in the LoRA paper. LoRA works by adding pairs of rank decomposition matrices to transformer layers, typically focusing on attention weights. During inference, these adapter weights can be merged with the base model, resulting in no additional latency overhead. LoRA is particularly useful for adapting large language models to specific tasks or domains while keeping resource requirements manageable.",
+	"code": "",
+	"resources": [
+		{
+			"label": "Original lesson",
+			"url": "https://github.com/huggingface/smol-course/blob/b712705327d1204353a1209e991334d441b4de7e/units/en/unit1/3a.md"
+		},
+		{
+			"label": "LoRA paper",
+			"url": "https://huggingface.co/papers/2106.09685"
+		}
+	],
+	"contentHash": "80b058e9ac0b121d",
+	"wordTimings": [
+		{
+			"word": "LoRA",
+			"start": 0.35,
+			"end": 0.725,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "and",
+			"start": 0.725,
+			"end": 0.85,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "PEFT:",
+			"start": 0.85,
+			"end": 1.875,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Efficient",
+			"start": 1.875,
+			"end": 2.25,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Fine-Tuning",
+			"start": 2.25,
+			"end": 3.125,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Parameter-Efficient",
+			"start": 3.695,
+			"end": 4.645,
+			"paragraphBreak": true
+		},
+		{
+			"word": "Fine-Tuning",
+			"start": 4.645,
+			"end": 5.557
+		},
+		{
+			"word": "(PEFT)",
+			"start": 5.557,
+			"end": 7.133
+		},
+		{
+			"word": "lets",
+			"start": 7.133,
+			"end": 7.358
+		},
+		{
+			"word": "you",
+			"start": 7.358,
+			"end": 7.47
+		},
+		{
+			"word": "adapt",
+			"start": 7.47,
+			"end": 7.87
+		},
+		{
+			"word": "large",
+			"start": 7.87,
+			"end": 8.17
+		},
+		{
+			"word": "models",
+			"start": 8.17,
+			"end": 8.645
+		},
+		{
+			"word": "by",
+			"start": 8.645,
+			"end": 8.82
+		},
+		{
+			"word": "training",
+			"start": 8.82,
+			"end": 9.183
+		},
+		{
+			"word": "a",
+			"start": 9.183,
+			"end": 9.295
+		},
+		{
+			"word": "small",
+			"start": 9.295,
+			"end": 9.695
+		},
+		{
+			"word": "number",
+			"start": 9.695,
+			"end": 9.958
+		},
+		{
+			"word": "of",
+			"start": 9.958,
+			"end": 10.045
+		},
+		{
+			"word": "additional",
+			"start": 10.045,
+			"end": 10.495
+		},
+		{
+			"word": "parameters",
+			"start": 10.495,
+			"end": 11.32
+		},
+		{
+			"word": "while",
+			"start": 11.32,
+			"end": 11.545
+		},
+		{
+			"word": "keeping",
+			"start": 11.545,
+			"end": 11.908
+		},
+		{
+			"word": "the",
+			"start": 11.908,
+			"end": 12.008
+		},
+		{
+			"word": "base",
+			"start": 12.008,
+			"end": 12.345
+		},
+		{
+			"word": "model",
+			"start": 12.345,
+			"end": 12.695
+		},
+		{
+			"word": "frozen.",
+			"start": 12.695,
+			"end": 13.783
+		},
+		{
+			"word": "The",
+			"start": 13.783,
+			"end": 13.895
+		},
+		{
+			"word": "most",
+			"start": 13.895,
+			"end": 14.195
+		},
+		{
+			"word": "widely",
+			"start": 14.195,
+			"end": 14.645
+		},
+		{
+			"word": "used",
+			"start": 14.645,
+			"end": 14.958
+		},
+		{
+			"word": "PEFT",
+			"start": 14.958,
+			"end": 15.67
+		},
+		{
+			"word": "method",
+			"start": 15.67,
+			"end": 16.17
+		},
+		{
+			"word": "is",
+			"start": 16.17,
+			"end": 16.37
+		},
+		{
+			"word": "LoRA",
+			"start": 16.37,
+			"end": 17.008
+		},
+		{
+			"word": "(Low-Rank",
+			"start": 17.008,
+			"end": 17.545
+		},
+		{
+			"word": "Adaptation),",
+			"start": 17.545,
+			"end": 18.62
+		},
+		{
+			"word": "which",
+			"start": 18.62,
+			"end": 18.82
+		},
+		{
+			"word": "injects",
+			"start": 18.82,
+			"end": 19.72
+		},
+		{
+			"word": "trainable",
+			"start": 20.315,
+			"end": 20.815
+		},
+		{
+			"word": "low-rank",
+			"start": 20.815,
+			"end": 21.44
+		},
+		{
+			"word": "updates",
+			"start": 21.44,
+			"end": 21.978
+		},
+		{
+			"word": "into",
+			"start": 21.978,
+			"end": 22.215
+		},
+		{
+			"word": "linear",
+			"start": 22.215,
+			"end": 22.615
+		},
+		{
+			"word": "layers.",
+			"start": 22.615,
+			"end": 23.678
+		},
+		{
+			"word": "This",
+			"start": 23.678,
+			"end": 23.903
+		},
+		{
+			"word": "often",
+			"start": 23.903,
+			"end": 24.29
+		},
+		{
+			"word": "reduces",
+			"start": 24.29,
+			"end": 24.877
+		},
+		{
+			"word": "trainable",
+			"start": 24.877,
+			"end": 25.34
+		},
+		{
+			"word": "parameters",
+			"start": 25.34,
+			"end": 26.153
+		},
+		{
+			"word": "by",
+			"start": 26.153,
+			"end": 26.377
+		},
+		{
+			"word": "~90%",
+			"start": 26.377,
+			"end": 27.678
+		},
+		{
+			"word": "while",
+			"start": 27.678,
+			"end": 27.89
+		},
+		{
+			"word": "preserving",
+			"start": 27.89,
+			"end": 28.415
+		},
+		{
+			"word": "performance.",
+			"start": 28.415,
+			"end": 29.44
+		},
+		{
+			"word": "When",
+			"start": 29.935,
+			"end": 30.06,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "to",
+			"start": 30.06,
+			"end": 30.16,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "use",
+			"start": 30.16,
+			"end": 30.423,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "PEFT",
+			"start": 30.423,
+			"end": 31.41,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "You",
+			"start": 32.13,
+			"end": 32.23,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "have",
+			"start": 32.23,
+			"end": 32.43
+		},
+		{
+			"word": "limited",
+			"start": 32.43,
+			"end": 32.805
+		},
+		{
+			"word": "compute",
+			"start": 32.805,
+			"end": 33.468
+		},
+		{
+			"word": "or",
+			"start": 33.468,
+			"end": 33.63
+		},
+		{
+			"word": "memory",
+			"start": 33.63,
+			"end": 34.03
+		},
+		{
+			"word": "budget",
+			"start": 34.03,
+			"end": 34.63
+		},
+		{
+			"word": "You",
+			"start": 35.225,
+			"end": 35.313,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "need",
+			"start": 35.313,
+			"end": 35.5
+		},
+		{
+			"word": "to",
+			"start": 35.5,
+			"end": 35.625
+		},
+		{
+			"word": "quickly",
+			"start": 35.625,
+			"end": 35.975
+		},
+		{
+			"word": "adapt",
+			"start": 35.975,
+			"end": 36.338
+		},
+		{
+			"word": "a",
+			"start": 36.338,
+			"end": 36.4
+		},
+		{
+			"word": "base",
+			"start": 36.4,
+			"end": 36.7
+		},
+		{
+			"word": "model",
+			"start": 36.7,
+			"end": 37.325
+		},
+		{
+			"word": "to",
+			"start": 37.325,
+			"end": 37.475
+		},
+		{
+			"word": "multiple",
+			"start": 37.475,
+			"end": 37.95
+		},
+		{
+			"word": "tasks/domains",
+			"start": 37.95,
+			"end": 39.25
+		},
+		{
+			"word": "You",
+			"start": 39.87,
+			"end": 39.97,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "want",
+			"start": 39.97,
+			"end": 40.207
+		},
+		{
+			"word": "fast",
+			"start": 40.207,
+			"end": 40.533
+		},
+		{
+			"word": "iteration",
+			"start": 40.533,
+			"end": 41.233
+		},
+		{
+			"word": "and",
+			"start": 41.233,
+			"end": 41.383
+		},
+		{
+			"word": "small",
+			"start": 41.383,
+			"end": 41.745
+		},
+		{
+			"word": "artifacts",
+			"start": 41.745,
+			"end": 42.77
+		},
+		{
+			"word": "(adapter",
+			"start": 42.77,
+			"end": 43.32
+		},
+		{
+			"word": "weights",
+			"start": 43.32,
+			"end": 43.67
+		},
+		{
+			"word": "are",
+			"start": 43.67,
+			"end": 43.783
+		},
+		{
+			"word": "usually",
+			"start": 43.783,
+			"end": 44.207
+		},
+		{
+			"word": "a",
+			"start": 44.207,
+			"end": 44.308
+		},
+		{
+			"word": "few",
+			"start": 44.308,
+			"end": 44.545
+		},
+		{
+			"word": "MB)",
+			"start": 44.545,
+			"end": 45.47
+		},
+		{
+			"word": "Understanding",
+			"start": 45.99,
+			"end": 46.64,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "LoRA",
+			"start": 46.64,
+			"end": 47.29,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "LoRA",
+			"start": 48.035,
+			"end": 48.46,
+			"paragraphBreak": true
+		},
+		{
+			"word": "has",
+			"start": 48.46,
+			"end": 48.66
+		},
+		{
+			"word": "become",
+			"start": 48.66,
+			"end": 48.998
+		},
+		{
+			"word": "the",
+			"start": 48.998,
+			"end": 49.085
+		},
+		{
+			"word": "most",
+			"start": 49.085,
+			"end": 49.485
+		},
+		{
+			"word": "widely",
+			"start": 49.485,
+			"end": 49.96
+		},
+		{
+			"word": "adopted",
+			"start": 49.96,
+			"end": 50.473
+		},
+		{
+			"word": "PEFT",
+			"start": 50.473,
+			"end": 51.21
+		},
+		{
+			"word": "method.",
+			"start": 51.21,
+			"end": 52.11
+		},
+		{
+			"word": "It",
+			"start": 52.11,
+			"end": 52.26
+		},
+		{
+			"word": "works",
+			"start": 52.26,
+			"end": 52.535
+		},
+		{
+			"word": "by",
+			"start": 52.535,
+			"end": 52.723
+		},
+		{
+			"word": "adding",
+			"start": 52.723,
+			"end": 53.098
+		},
+		{
+			"word": "small",
+			"start": 53.098,
+			"end": 53.51
+		},
+		{
+			"word": "rank",
+			"start": 53.51,
+			"end": 53.823
+		},
+		{
+			"word": "decomposition",
+			"start": 53.823,
+			"end": 54.71
+		},
+		{
+			"word": "matrices",
+			"start": 54.71,
+			"end": 55.335
+		},
+		{
+			"word": "to",
+			"start": 55.335,
+			"end": 55.423
+		},
+		{
+			"word": "the",
+			"start": 55.423,
+			"end": 55.56
+		},
+		{
+			"word": "attention",
+			"start": 55.56,
+			"end": 56.035
+		},
+		{
+			"word": "weights,",
+			"start": 56.035,
+			"end": 56.823
+		},
+		{
+			"word": "typically",
+			"start": 56.823,
+			"end": 57.235
+		},
+		{
+			"word": "reducing",
+			"start": 57.235,
+			"end": 57.823
+		},
+		{
+			"word": "trainable",
+			"start": 57.823,
+			"end": 58.31
+		},
+		{
+			"word": "parameters",
+			"start": 58.31,
+			"end": 59.173
+		},
+		{
+			"word": "by",
+			"start": 59.173,
+			"end": 59.36
+		},
+		{
+			"word": "about",
+			"start": 59.36,
+			"end": 59.698
+		},
+		{
+			"word": "90%.",
+			"start": 59.698,
+			"end": 60.96
+		},
+		{
+			"word": "LoRA",
+			"start": 61.505,
+			"end": 62.043,
+			"paragraphBreak": true
+		},
+		{
+			"word": "(Low-Rank",
+			"start": 62.043,
+			"end": 62.605
+		},
+		{
+			"word": "Adaptation)",
+			"start": 62.605,
+			"end": 63.743
+		},
+		{
+			"word": "is",
+			"start": 63.743,
+			"end": 63.868
+		},
+		{
+			"word": "a",
+			"start": 63.868,
+			"end": 63.93
+		},
+		{
+			"word": "parameter-efficient",
+			"start": 63.93,
+			"end": 64.968
+		},
+		{
+			"word": "fine-tuning",
+			"start": 64.968,
+			"end": 65.605
+		},
+		{
+			"word": "technique",
+			"start": 65.605,
+			"end": 66.43
+		},
+		{
+			"word": "that",
+			"start": 66.43,
+			"end": 66.668
+		},
+		{
+			"word": "freezes",
+			"start": 66.668,
+			"end": 67.155
+		},
+		{
+			"word": "the",
+			"start": 67.155,
+			"end": 67.268
+		},
+		{
+			"word": "pre-trained",
+			"start": 67.268,
+			"end": 67.93
+		},
+		{
+			"word": "model",
+			"start": 67.93,
+			"end": 68.28
+		},
+		{
+			"word": "weights",
+			"start": 68.28,
+			"end": 68.955
+		},
+		{
+			"word": "and",
+			"start": 68.955,
+			"end": 69.105
+		},
+		{
+			"word": "injects",
+			"start": 69.105,
+			"end": 69.618
+		},
+		{
+			"word": "trainable",
+			"start": 69.618,
+			"end": 70.13
+		},
+		{
+			"word": "rank",
+			"start": 70.13,
+			"end": 70.455
+		},
+		{
+			"word": "decomposition",
+			"start": 70.455,
+			"end": 71.33
+		},
+		{
+			"word": "matrices",
+			"start": 71.33,
+			"end": 72.03
+		},
+		{
+			"word": "into",
+			"start": 72.03,
+			"end": 72.218
+		},
+		{
+			"word": "the",
+			"start": 72.218,
+			"end": 72.305
+		},
+		{
+			"word": "model's",
+			"start": 72.305,
+			"end": 72.68
+		},
+		{
+			"word": "layers.",
+			"start": 72.68,
+			"end": 73.818
+		},
+		{
+			"word": "Instead",
+			"start": 73.818,
+			"end": 74.193
+		},
+		{
+			"word": "of",
+			"start": 74.193,
+			"end": 74.28
+		},
+		{
+			"word": "training",
+			"start": 74.28,
+			"end": 74.755
+		},
+		{
+			"word": "all",
+			"start": 74.755,
+			"end": 75.03
+		},
+		{
+			"word": "model",
+			"start": 75.03,
+			"end": 75.33
+		},
+		{
+			"word": "parameters",
+			"start": 75.33,
+			"end": 75.98
+		},
+		{
+			"word": "during",
+			"start": 75.98,
+			"end": 76.805
+		},
+		{
+			"word": "fine-tuning,",
+			"start": 77.4,
+			"end": 78.338
+		},
+		{
+			"word": "LoRA",
+			"start": 78.338,
+			"end": 78.7
+		},
+		{
+			"word": "decomposes",
+			"start": 78.7,
+			"end": 79.475
+		},
+		{
+			"word": "the",
+			"start": 79.475,
+			"end": 79.613
+		},
+		{
+			"word": "weight",
+			"start": 79.613,
+			"end": 79.925
+		},
+		{
+			"word": "updates",
+			"start": 79.925,
+			"end": 80.45
+		},
+		{
+			"word": "into",
+			"start": 80.45,
+			"end": 80.7
+		},
+		{
+			"word": "smaller",
+			"start": 80.7,
+			"end": 81.175
+		},
+		{
+			"word": "matrices",
+			"start": 81.175,
+			"end": 82.1
+		},
+		{
+			"word": "through",
+			"start": 82.1,
+			"end": 82.363
+		},
+		{
+			"word": "low-rank",
+			"start": 82.363,
+			"end": 82.925
+		},
+		{
+			"word": "decomposition,",
+			"start": 82.925,
+			"end": 84.313
+		},
+		{
+			"word": "significantly",
+			"start": 84.313,
+			"end": 85.025
+		},
+		{
+			"word": "reducing",
+			"start": 85.025,
+			"end": 85.575
+		},
+		{
+			"word": "the",
+			"start": 85.575,
+			"end": 85.675
+		},
+		{
+			"word": "number",
+			"start": 85.675,
+			"end": 85.975
+		},
+		{
+			"word": "of",
+			"start": 85.975,
+			"end": 86.113
+		},
+		{
+			"word": "trainable",
+			"start": 86.113,
+			"end": 86.6
+		},
+		{
+			"word": "parameters",
+			"start": 86.6,
+			"end": 87.538
+		},
+		{
+			"word": "while",
+			"start": 87.538,
+			"end": 87.775
+		},
+		{
+			"word": "maintaining",
+			"start": 87.775,
+			"end": 88.475
+		},
+		{
+			"word": "model",
+			"start": 88.475,
+			"end": 88.825
+		},
+		{
+			"word": "performance.",
+			"start": 88.825,
+			"end": 90.038
+		},
+		{
+			"word": "For",
+			"start": 90.038,
+			"end": 90.188
+		},
+		{
+			"word": "example,",
+			"start": 90.188,
+			"end": 91.075
+		},
+		{
+			"word": "when",
+			"start": 91.075,
+			"end": 91.225
+		},
+		{
+			"word": "applied",
+			"start": 91.225,
+			"end": 91.675
+		},
+		{
+			"word": "to",
+			"start": 91.675,
+			"end": 91.813
+		},
+		{
+			"word": "GPT-3",
+			"start": 91.813,
+			"end": 92.85
+		},
+		{
+			"word": "175B,",
+			"start": 92.85,
+			"end": 94.725
+		},
+		{
+			"word": "LoRA",
+			"start": 95.27,
+			"end": 95.645
+		},
+		{
+			"word": "reduced",
+			"start": 95.645,
+			"end": 96.158
+		},
+		{
+			"word": "trainable",
+			"start": 96.158,
+			"end": 96.645
+		},
+		{
+			"word": "parameters",
+			"start": 96.645,
+			"end": 97.37
+		},
+		{
+			"word": "by",
+			"start": 97.37,
+			"end": 97.583
+		},
+		{
+			"word": "10,000x",
+			"start": 97.583,
+			"end": 98.857
+		},
+		{
+			"word": "and",
+			"start": 98.857,
+			"end": 99.008
+		},
+		{
+			"word": "GPU",
+			"start": 99.008,
+			"end": 99.62
+		},
+		{
+			"word": "memory",
+			"start": 99.62,
+			"end": 99.995
+		},
+		{
+			"word": "requirements",
+			"start": 99.995,
+			"end": 100.97
+		},
+		{
+			"word": "by",
+			"start": 100.97,
+			"end": 101.22
+		},
+		{
+			"word": "3x",
+			"start": 101.22,
+			"end": 101.945
+		},
+		{
+			"word": "compared",
+			"start": 101.945,
+			"end": 102.345
+		},
+		{
+			"word": "to",
+			"start": 102.345,
+			"end": 102.482
+		},
+		{
+			"word": "full",
+			"start": 102.482,
+			"end": 102.758
+		},
+		{
+			"word": "fine-tuning.",
+			"start": 102.758,
+			"end": 103.982
+		},
+		{
+			"word": "You",
+			"start": 103.982,
+			"end": 104.12
+		},
+		{
+			"word": "can",
+			"start": 104.12,
+			"end": 104.295
+		},
+		{
+			"word": "read",
+			"start": 104.295,
+			"end": 104.557
+		},
+		{
+			"word": "more",
+			"start": 104.557,
+			"end": 104.783
+		},
+		{
+			"word": "about",
+			"start": 104.783,
+			"end": 105.095
+		},
+		{
+			"word": "LoRA",
+			"start": 105.095,
+			"end": 105.545
+		},
+		{
+			"word": "in",
+			"start": 105.545,
+			"end": 105.633
+		},
+		{
+			"word": "the",
+			"start": 105.633,
+			"end": 105.72
+		},
+		{
+			"word": "LoRA",
+			"start": 105.72,
+			"end": 106.095
+		},
+		{
+			"word": "paper.",
+			"start": 106.095,
+			"end": 106.945
+		},
+		{
+			"word": "LoRA",
+			"start": 107.49,
+			"end": 107.865,
+			"paragraphBreak": true
+		},
+		{
+			"word": "works",
+			"start": 107.865,
+			"end": 108.215
+		},
+		{
+			"word": "by",
+			"start": 108.215,
+			"end": 108.428
+		},
+		{
+			"word": "adding",
+			"start": 108.428,
+			"end": 108.778
+		},
+		{
+			"word": "pairs",
+			"start": 108.778,
+			"end": 109.178
+		},
+		{
+			"word": "of",
+			"start": 109.178,
+			"end": 109.303
+		},
+		{
+			"word": "rank",
+			"start": 109.303,
+			"end": 109.64
+		},
+		{
+			"word": "decomposition",
+			"start": 109.64,
+			"end": 110.465
+		},
+		{
+			"word": "matrices",
+			"start": 110.465,
+			"end": 111.103
+		},
+		{
+			"word": "to",
+			"start": 111.103,
+			"end": 111.24
+		},
+		{
+			"word": "transformer",
+			"start": 111.24,
+			"end": 111.915
+		},
+		{
+			"word": "layers,",
+			"start": 111.915,
+			"end": 112.778
+		},
+		{
+			"word": "typically",
+			"start": 112.778,
+			"end": 113.203
+		},
+		{
+			"word": "focusing",
+			"start": 113.203,
+			"end": 113.715
+		},
+		{
+			"word": "on",
+			"start": 113.715,
+			"end": 113.84
+		},
+		{
+			"word": "attention",
+			"start": 113.84,
+			"end": 114.315
+		},
+		{
+			"word": "weights.",
+			"start": 114.315,
+			"end": 115.253
+		},
+		{
+			"word": "During",
+			"start": 115.253,
+			"end": 115.59
+		},
+		{
+			"word": "inference,",
+			"start": 115.59,
+			"end": 116.365
+		},
+		{
+			"word": "these",
+			"start": 116.365,
+			"end": 116.615
+		},
+		{
+			"word": "adapter",
+			"start": 116.615,
+			"end": 117.115
+		},
+		{
+			"word": "weights",
+			"start": 117.115,
+			"end": 117.44
+		},
+		{
+			"word": "can",
+			"start": 117.44,
+			"end": 117.553
+		},
+		{
+			"word": "be",
+			"start": 117.553,
+			"end": 117.703
+		},
+		{
+			"word": "merged",
+			"start": 117.703,
+			"end": 118.14
+		},
+		{
+			"word": "with",
+			"start": 118.14,
+			"end": 118.278
+		},
+		{
+			"word": "the",
+			"start": 118.278,
+			"end": 118.365
+		},
+		{
+			"word": "base",
+			"start": 118.365,
+			"end": 118.69
+		},
+		{
+			"word": "model,",
+			"start": 118.69,
+			"end": 119.39
+		},
+		{
+			"word": "resulting",
+			"start": 119.39,
+			"end": 119.94
+		},
+		{
+			"word": "in",
+			"start": 119.94,
+			"end": 120.103
+		},
+		{
+			"word": "no",
+			"start": 120.103,
+			"end": 120.44
+		},
+		{
+			"word": "additional",
+			"start": 120.44,
+			"end": 120.915
+		},
+		{
+			"word": "latency",
+			"start": 120.915,
+			"end": 121.94
+		},
+		{
+			"word": "overhead.",
+			"start": 122.51,
+			"end": 123.61
+		},
+		{
+			"word": "LoRA",
+			"start": 123.61,
+			"end": 124.06
+		},
+		{
+			"word": "is",
+			"start": 124.06,
+			"end": 124.21
+		},
+		{
+			"word": "particularly",
+			"start": 124.21,
+			"end": 124.923
+		},
+		{
+			"word": "useful",
+			"start": 124.923,
+			"end": 125.41
+		},
+		{
+			"word": "for",
+			"start": 125.41,
+			"end": 125.535
+		},
+		{
+			"word": "adapting",
+			"start": 125.535,
+			"end": 126.048
+		},
+		{
+			"word": "large",
+			"start": 126.048,
+			"end": 126.435
+		},
+		{
+			"word": "language",
+			"start": 126.435,
+			"end": 126.81
+		},
+		{
+			"word": "models",
+			"start": 126.81,
+			"end": 127.398
+		},
+		{
+			"word": "to",
+			"start": 127.398,
+			"end": 127.535
+		},
+		{
+			"word": "specific",
+			"start": 127.535,
+			"end": 128.048
+		},
+		{
+			"word": "tasks",
+			"start": 128.048,
+			"end": 128.648
+		},
+		{
+			"word": "or",
+			"start": 128.648,
+			"end": 128.81
+		},
+		{
+			"word": "domains",
+			"start": 128.81,
+			"end": 129.723
+		},
+		{
+			"word": "while",
+			"start": 129.723,
+			"end": 129.96
+		},
+		{
+			"word": "keeping",
+			"start": 129.96,
+			"end": 130.373
+		},
+		{
+			"word": "resource",
+			"start": 130.373,
+			"end": 130.835
+		},
+		{
+			"word": "requirements",
+			"start": 130.835,
+			"end": 131.46
+		},
+		{
+			"word": "manageable.",
+			"start": 131.46,
+			"end": 132.46
+		}
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 262
+	},
+	"groupId": "lora-and-peft",
+	"groupTitle": "LoRA and PEFT",
+	"isFirstInGroup": true,
+	"audioFile": "lora-and-peft-01.cbd8cc39.webm"
+}

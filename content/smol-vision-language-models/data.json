@@ -1,0 +1,616 @@
+{
+  "id": "smol-vision-language-models",
+  "title": "3. Vision Language Models",
+  "order": 3,
+  "comingSoon": false,
+  "groups": [
+    {
+      "id": "introduction-to-vision-language-models",
+      "title": "Introduction to Vision Language Models",
+      "sections": [
+        {
+          "id": "introduction-to-vision-language-models-01",
+          "title": "Introduction to Vision Language Models",
+          "transcript": "**Introduction to Vision Language Models**\n\nVision Language Models (VLMs) can understand both images and text simultaneously, enabling tasks like image captioning, visual question answering, and multimodal reasoning. Just like LLMs, VLMs are trained to predict the next token — but with the added ability to process visual information. For example, `HuggingFaceTB/SmolVLM2-2.2B-Base` is a base VLM model, while `HuggingFaceTB/SmolVLM2-2.2B-Instruct` is instruction-tuned for chat-like interactions with users.\n\nIn this unit, we will explore how these models are built, how they work, and, most importantly, how you can use and adapt them for your own projects.\n\n**Tip**\n\nBy the end of this unit, you’ll fine-tune a VLM using the same techniques you’ve already learned in previous units (like SFT). As ever, this unit is *smol but fast*!\n\nIf you’re looking for a deeper dive into computer vision, check out The Community Computer Vision Course.\n\nAfter completing this unit (and the assignment), don’t forget to test your knowledge with the quiz!\n\n**What are Vision Language Models?**\n\nVLMs process image alongside text to enable tasks like image captioning, visual question answering, and multimodal reasoning.\n\nA typical VLM architecture consists of an image encoder to extract visual features, a projection layer to align visual and textual representations, and a language model to process or generate text. This allows the model to establish connections between visual elements and language concepts.\n\nVLMs can be used in different configurations depending on the use case. Base models handle general vision-language tasks, while chat-optimized variants support conversational interactions. Some models include additional components for grounding predictions in visual evidence or specializing in specific tasks like object detection.",
+          "resources": [
+            {
+              "label": "Original lesson",
+              "url": "https://github.com/huggingface/smol-course/blob/b712705327d1204353a1209e991334d441b4de7e/units/en/unit3/1.md"
+            },
+            {
+              "label": "HuggingFaceTB/SmolVLM2-2.2B-Base",
+              "url": "https://huggingface.co/HuggingFaceTB/SmolVLM2-2.2B-Base"
+            },
+            {
+              "label": "HuggingFaceTB/SmolVLM2-2.2B-Instruct",
+              "url": "https://huggingface.co/HuggingFaceTB/SmolVLM2-2.2B-Instruct"
+            },
+            {
+              "label": "The Community Computer Vision Course",
+              "url": "https://huggingface.co/learn/computer-vision-course"
+            },
+            {
+              "label": "quiz",
+              "url": "https://huggingface.co/spaces/smol-course/unit_4_quiz"
+            }
+          ]
+        },
+        {
+          "id": "introduction-to-vision-language-models-02",
+          "title": "Latest trends",
+          "transcript": "**Latest trends**\n\nAdding vision to language models has unlocked many exciting directions, including:\n\n- **Reasoning-focused VLMs:** solve complex problems using visual inputs.\n\n- **Specialized VLMs:** e.g. object detection, segmentation, or document understanding.\n\n- **Vision-Language-Action models:** generate end actions for robotics.\n\n- **Agentic VLMs:** enable complex workflows like chatting with documents or interacting with computer through screenshots.\n\n- **Any-to-any models:** expanding beyond vision and text to handle multiple input/output modalities (text, image, audio, video, etc.).\n\n**Adapting Vision Language Models for specific needs**\n\nFine-tuning a VLM means adapting a pre-trained model to your dataset or task. You’ve already seen strategies like supervised fine-tuning (SFT) and preference alignment in previous units, the same ideas apply here.\n\nWhile the core tools and techniques remain similar to those used for LLMs, fine-tuning VLMs brings additional challenges. A key one is **data representation**: images must be carefully prepared so the model can effectively combine visual and textual information. Another factor is **model size**. VLMs are often much larger than LLMs, making efficiency critical.\n\nTo keep training practical and cost-effective, we can rely on techniques like **quantization** and **PEFT (Parameter-Efficient Fine-Tuning)**, as we explored in Unit 1. These approaches make fine-tuning more lightweight, enabling more users to adapt and experiment with powerful VLMs.",
+          "resources": [
+            {
+              "label": "supervised fine-tuning (SFT)",
+              "url": "https://github.com/huggingface/smol-course/blob/b712705327d1204353a1209e991334d441b4de7e/units/en/unit1/1.md"
+            },
+            {
+              "label": "preference alignment",
+              "url": "https://github.com/huggingface/smol-course/blob/b712705327d1204353a1209e991334d441b4de7e/units/en/unit2/1.md"
+            },
+            {
+              "label": "Unit 1",
+              "url": "https://github.com/huggingface/smol-course/blob/b712705327d1204353a1209e991334d441b4de7e/units/en/unit1/3a.md"
+            }
+          ]
+        },
+        {
+          "id": "introduction-to-vision-language-models-03",
+          "title": "Evaluating Vision Language Models",
+          "transcript": "**Evaluating Vision Language Models**\n\nAs we saw in Unit 2, evaluation is a crucial step both during development and at production stage. For Vision Language Models (VLMs), the same principle applies: we need benchmarks to assess their capabilities and limitations during development, and real-world testing to ensure reliability and practical usefulness once deployed.\n\nSome widely used **general-purpose benchmarks** include:\n\n- **MMMU & MMMU-Pro:** large multi-discipline benchmarks requiring reasoning across domains like arts, science, and engineering.\n\n- **MMBench:** over 3,000 single-choice questions testing skills such as OCR, localization, and reasoning.\n\n- **MMT-Bench:** focuses on expert-level multimodal tasks, including recognition, localization, reasoning, and planning.\n\nThere are also **domain-specific benchmarks** designed to test specialized skills:\n\n- **MathVista:** evaluates mathematical reasoning in the context of images.\n\n- **AI2D:** focuses on diagram understanding.\n\n- **ScienceQA:** science question answering.\n\n- **OCRBench:** assesses document understanding and OCR capabilities.\n\nFinally, for a **streamlined evaluation workflow**, the **OpenVLM Leaderboard** provides a toolkit to evaluate VLMs across multiple benchmarks with a single command.",
+          "resources": [
+            {
+              "label": "Unit 2",
+              "url": "https://github.com/huggingface/smol-course/blob/b712705327d1204353a1209e991334d441b4de7e/units/en/unit2/1.md"
+            },
+            {
+              "label": "MMMU",
+              "url": "https://huggingface.co/datasets/MMMU/MMMU"
+            },
+            {
+              "label": "MMMU-Pro",
+              "url": "https://huggingface.co/datasets/MMMU/MMMU_Pro"
+            },
+            {
+              "label": "MMBench",
+              "url": "https://huggingface.co/spaces/opencompass/MMBench"
+            },
+            {
+              "label": "MMT-Bench",
+              "url": "https://huggingface.co/datasets/OpenGVLab/MMT-Bench"
+            },
+            {
+              "label": "MathVista",
+              "url": "https://huggingface.co/datasets/AI4Math/MathVista"
+            },
+            {
+              "label": "AI2D",
+              "url": "https://huggingface.co/datasets/lmms-lab/ai2d"
+            },
+            {
+              "label": "ScienceQA",
+              "url": "https://huggingface.co/datasets/derek-thomas/ScienceQA"
+            },
+            {
+              "label": "OCRBench",
+              "url": "https://huggingface.co/datasets/ling99/OCRBench_v2"
+            },
+            {
+              "label": "OpenVLM Leaderboard",
+              "url": "https://huggingface.co/spaces/opencompass/open_vlm_leaderboard"
+            }
+          ]
+        },
+        {
+          "id": "introduction-to-vision-language-models-04",
+          "title": "What You'll Build",
+          "transcript": "**What You'll Build**\n\nBy the end of this module, you will:\n\n- Learn how to use VLMs with the 🤗 transformers library\n\n- Understand chat templates and conversation formatting for VLMs\n\n- Fine-tune SmolVLM on your own dataset\n\n- Run both programmatic and CLI-based training workflows\n\nLet's dive into the fascinating world of Vision Language Models!\n\n**References**\n\n- Vision Language Models (Better, Faster, Stronger)\n\n- Fine-Tuning a Vision Language Model (Qwen2-VL-7B) with the Hugging Face Ecosystem (TRL)\n\n- Fine-tuning SmolVLM with TRL on a consumer GPU\n\n- Fine-tuning SmolVLM using direct preference optimization (DPO) with TRL on a consumer GPU\n\n- Fine tuning a VLM for Object Detection Grounding using TRL\n\n- Fine-Tuning a Vision Language Model with TRL using MPO\n\n- Post training a VLM for reasoning with GRPO using TRL\n\n- Preference Optimization for Vision Language Models with TRL\n\n- Vision Language Models Explained\n\n- SmolVLM - small yet mighty Vision Language Model\n\n- SmolVLM2-2.2B-Instruct\n\n- CLIP: Learning Transferable Visual Models from Natural Language Supervision\n\n- Align Before Fuse: Vision and Language Representation Learning with Momentum Distillation\n\n- Object Understanding with Vision Language Models Space",
+          "resources": [
+            {
+              "label": "Vision Language Models (Better, Faster, Stronger)",
+              "url": "https://huggingface.co/blog/vlms-2025"
+            },
+            {
+              "label": "Fine-Tuning a Vision Language Model (Qwen2-VL-7B) with the Hugging Face Ecosystem (TRL)",
+              "url": "https://huggingface.co/learn/cookbook/fine_tuning_vlm_trl"
+            },
+            {
+              "label": "Fine-tuning SmolVLM with TRL on a consumer GPU",
+              "url": "https://huggingface.co/learn/cookbook/fine_tuning_smol_vlm_sft_trl"
+            },
+            {
+              "label": "Fine-tuning SmolVLM using direct preference optimization (DPO) with TRL on a consumer GPU",
+              "url": "https://huggingface.co/learn/cookbook/fine_tuning_vlm_dpo_smolvlm_instruct"
+            },
+            {
+              "label": "Fine tuning a VLM for Object Detection Grounding using TRL",
+              "url": "https://huggingface.co/learn/cookbook/fine_tuning_vlm_object_detection_grounding"
+            },
+            {
+              "label": "Fine-Tuning a Vision Language Model with TRL using MPO",
+              "url": "https://huggingface.co/learn/cookbook/fine_tuning_vlm_mpo"
+            },
+            {
+              "label": "Post training a VLM for reasoning with GRPO using TRL",
+              "url": "https://huggingface.co/learn/cookbook/fine_tuning_vlm_grpo_trl"
+            },
+            {
+              "label": "Preference Optimization for Vision Language Models with TRL",
+              "url": "https://huggingface.co/blog/dpo_vlm"
+            },
+            {
+              "label": "Vision Language Models Explained",
+              "url": "https://huggingface.co/blog/vlms"
+            },
+            {
+              "label": "SmolVLM - small yet mighty Vision Language Model",
+              "url": "https://huggingface.co/blog/smolvlm"
+            },
+            {
+              "label": "SmolVLM2-2.2B-Instruct",
+              "url": "https://huggingface.co/HuggingFaceTB/SmolVLM2-2.2B-Instruct"
+            },
+            {
+              "label": "CLIP: Learning Transferable Visual Models from Natural Language Supervision",
+              "url": "https://huggingface.co/papers/2103.00020"
+            },
+            {
+              "label": "Align Before Fuse: Vision and Language Representation Learning with Momentum Distillation",
+              "url": "https://huggingface.co/papers/2107.07651"
+            },
+            {
+              "label": "Object Understanding with Vision Language Models Space",
+              "url": "https://huggingface.co/spaces/sergiopaniego/vlm_object_understanding"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "using-pretrained-vlms",
+      "title": "Using Pretrained VLMs",
+      "sections": [
+        {
+          "id": "using-pretrained-vlms-01",
+          "title": "Using Pretrained VLMs",
+          "transcript": "**Using Pretrained VLMs**\n\nVisual Language Models (VLMs) process **images and text simultaneously**, enabling advanced tasks like generating captions, answering visual questions, or reasoning across modalities. In this section, we focus on **how VLMs work and how to use them practically**.\n\n**Architecture Overview**\n\nVLMs combine image-processing and text-generation components for a unified multimodal understanding. The main elements are:\n\n- **Image/Vision Encoder**: Converts images into compact numerical representations. Examples: CLIP, SigLIP.\n\n- **Embedding Projector**: Aligns image features with text embeddings (often a small MLP or linear layer fine-tuned for the multimodal task).\n\n- **Multimodal Projector / Fusion Module**: Fuses and enhances connections between visual and textual representations. This step goes beyond alignment, enabling rich cross-modal interaction.representations.\n\n- **Text Decoder**: Generates text (or other outputs) from the fused multimodal representations.\n\nMost VLMs leverage **pretrained image encoders and text decoders**, then fine-tune on paired image-text datasets for efficient training and generalization.\n\n**Practical Usage**\n\nVLMs can be applied to tasks such as:\n\n- **Image Captioning:** generating descriptions for images\n\n- **Visual Question Answering (VQA):** answering questions about an image\n\n- **Cross-Modal Retrieval:** matching images with text and vice versa\n\n- **Creative Applications:** design, art generation, multimedia content\n\nHigh-quality paired datasets are key, and 🤗 transformers provide pretrained models and streamlined fine-tuning workflows.",
+          "resources": [
+            {
+              "label": "Original lesson",
+              "url": "https://github.com/huggingface/smol-course/blob/b712705327d1204353a1209e991334d441b4de7e/units/en/unit3/2.md"
+            },
+            {
+              "label": "VLM Architecture",
+              "url": "https://huggingface.co/datasets/smol-course/images/resolve/main/VLM_Architecture.png"
+            },
+            {
+              "label": "VLM Usage",
+              "url": "https://huggingface.co/datasets/smol-course/images/resolve/main/VLM_Usage.png"
+            }
+          ]
+        },
+        {
+          "id": "using-pretrained-vlms-02",
+          "title": "Chat Format",
+          "transcript": "**Chat Format**\n\nMany VLMs support **chat-like interactions**, with messages structured as:\n\n- **System message:** sets context: `\"You are an assistant analyzing visual data.\"`\n\n- **User queries:** combine text and images.\n\n- **Assistant responses:** generated text based on multimodal analysis.\n\nExample:",
+          "resources": [],
+          "code": "[\n  {\n    \"role\": \"system\",\n    \"content\": [{\"type\": \"text\", \"text\": \"You are a VLM specialized in charts.\"}]\n  },\n  {\n    \"role\": \"user\",\n    \"content\": [\n      {\"type\": \"image\", \"image\": \"<image_data>\"},\n      {\"type\": \"text\", \"text\": \"What is the highest value in this chart?\"}\n    ]\n  },\n  {\n    \"role\": \"assistant\",\n    \"content\": [{\"type\": \"text\", \"text\": \"42\"}]\n  }\n]",
+          "codeLanguage": "json"
+        },
+        {
+          "id": "using-pretrained-vlms-03",
+          "title": "Using a VLM via pipeline",
+          "transcript": "VLMs can also handle **multiple images or video frames** as input by passing sequences of images through the same chat template.\n\n**Using a VLM via pipeline**\n\nAs we saw in Unit 1, the easiest way to use a VLM is through the 🤗 `pipeline` abstraction:",
+          "resources": [
+            {
+              "label": "Unit 1",
+              "url": "https://github.com/huggingface/smol-course/blob/b712705327d1204353a1209e991334d441b4de7e/units/en/unit1/2.md"
+            }
+          ],
+          "code": "from transformers import pipeline\n\n# Initialize the pipeline with a VLM\npipe = pipeline(\"image-text-to-text\", \"HuggingFaceTB/SmolVLM2-2.2B-Instruct\", device_map=\"auto\")\n\n# Define your conversation with an image\nmessages = [\n     {\n         \"role\": \"user\",\n         \"content\": [\n             {\n                 \"type\": \"image\",\n                 \"image\": \"https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/bee.jpg\",\n             },\n             {\"type\": \"text\", \"text\": \"Describe this image.\"},\n         ],\n     }\n ]\n\noutputs = pipe(text=messages, max_new_tokens=60, return_full_text=False)\n\n# Generate response - pipeline handles multimodal inputs automatically\nresponse = pipe(messages, max_new_tokens=128, temperature=0.7)\n\nprint(response[0]['generated_text'][-1]['content'])  # Print the model's description",
+          "codeLanguage": "python"
+        },
+        {
+          "id": "using-pretrained-vlms-04",
+          "title": "Using a VLM via pipeline (Part 2)",
+          "transcript": "**Output**",
+          "resources": [],
+          "code": "The image depicts a close-up view of a flower garden, specifically focusing on a pink flower. The flower is the central subject of the image, and it is a prominent feature due to its vibrant color and intricate details. The flower has a circular shape, with petals that are slightly curled and have a gradient from light to dark pink. The petals are arranged symmetrically around the central pistil, which is visible in the center of the flower. The pistil is a small, yellow structure that is surrounded by a cluster of stamens, which are visible as small, yellow structures. The flower also has a small, black",
+          "codeLanguage": "text"
+        },
+        {
+          "id": "using-pretrained-vlms-05",
+          "title": "Using a VLM via Transformers (Full Control)",
+          "transcript": "**Using a VLM via Transformers (Full Control)**\n\nFor advanced use, you can access a VLM directly via 🤗 Transformers, giving you **full control over each component**. To reduce memory usage and speed up inference, we can apply **4-bit quantization** using `bitsandbytes`.\n\nUnlike standard LLM usage, VLMs require a **processor** instead of just a tokenizer. The processor handles both **text tokenization** and **image preprocessing**, streamlining the workflow for multimodal inputs.",
+          "resources": [],
+          "code": "import torch\nfrom transformers import AutoProcessor, AutoModelForImageTextToText, BitsAndBytesConfig\nfrom transformers.image_utils import load_image\n\ndevice = \"cuda\" if torch.cuda.is_available() else \"cpu\"\n\n# Quantization for efficiency\nquant_config = BitsAndBytesConfig(load_in_4bit=True)\nmodel_name = \"HuggingFaceTB/SmolVLM2-2.2B-Instruct\"\nmodel = AutoModelForImageTextToText.from_pretrained(model_name, quantization_config=quant_config).to(device)\nprocessor = AutoProcessor.from_pretrained(model_name)",
+          "codeLanguage": "python"
+        },
+        {
+          "id": "using-pretrained-vlms-06",
+          "title": "Example: Describe an Image",
+          "transcript": "**Example: Describe an Image**\n\nWe can use the **chat template** to describe images. Each image is represented as `{\"type\": \"image\"}` in the message, and the actual image data is passed to the processor via the `images` argument. The processor handles both text and visual inputs seamlessly.",
+          "resources": [],
+          "code": "# Load image\nimage_url = \"https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/bee.jpg\"\nimage = load_image(image_url)\n\n# Create input messages\nmessages = [\n    {\n        \"role\": \"user\",\n        \"content\": [\n            {\"type\": \"image\"},\n            {\"type\": \"text\", \"text\": \"Can you describe the image?\"}\n        ]\n    },\n]\n\n# Prepare inputs\nprompt = processor.apply_chat_template(messages, add_generation_prompt=True)\ninputs = processor(text=prompt, images=[image], return_tensors=\"pt\")\ninputs = inputs.to(device)\n\n# Generate outputs\ngenerated_ids = model.generate(**inputs, max_new_tokens=500)\ngenerated_texts = processor.batch_decode(\n    generated_ids,\n    skip_special_tokens=True,\n)[0]\n\n# Extract only the assistant response\nassistant_response = generated_texts.split(\"Assistant:\")[-1].strip()\n\nprint(assistant_response)",
+          "codeLanguage": "python"
+        },
+        {
+          "id": "using-pretrained-vlms-07",
+          "title": "Example: Describe an Image (Part 2)",
+          "transcript": "**Output**",
+          "resources": [],
+          "code": "The image is of a bee on a flower.",
+          "codeLanguage": "text"
+        },
+        {
+          "id": "using-pretrained-vlms-08",
+          "title": "Resources",
+          "transcript": "The processor combines the text and image inputs, so the model can generate coherent multimodal outputs.\n\n**Tip**\n\nSimilar templates can handle multiple images, OCR tasks, or even video frames, making VLMs highly versatile.\n\n**Resources**\n\n- Vision Language Models (Better, Faster, Stronger)\n\n- Vision Language Models Explained\n\n- SmolVLM - small yet mighty Vision Language Model",
+          "resources": [
+            {
+              "label": "Vision Language Models (Better, Faster, Stronger)",
+              "url": "https://huggingface.co/blog/vlms-2025"
+            },
+            {
+              "label": "Vision Language Models Explained",
+              "url": "https://huggingface.co/blog/vlms"
+            },
+            {
+              "label": "SmolVLM - small yet mighty Vision Language Model",
+              "url": "https://huggingface.co/blog/smolvlm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fine-tuning-vlms",
+      "title": "Fine-Tuning VLMs",
+      "sections": [
+        {
+          "id": "fine-tuning-vlms-01",
+          "title": "Fine-Tuning VLMs",
+          "transcript": "**Fine-Tuning VLMs**\n\nIn Unit 1, we explored supervised fine-tuning on LLMs, including efficient strategies using TRL. In this section, we adapt these techniques for **Vision Language Models (VLMs)**, focusing on efficiency and task-specific performance.\n\n**Key Efficiency Techniques**\n\nWhen fine-tuning VLMs, memory and computation can quickly become a bottleneck. Here are the main strategies:\n\n**Quantization**\n\nQuantization reduces the precision of model weights and activations, lowering memory usage and speeding up computation.\n\n- **bfloat16 / float16** halves memory requirements while maintaining accuracy.\n\n- **8-bit / 4-bit quantization** reduces memory further, with minor performance trade-offs.\n\n⚠️ Especially relevant for VLMs, where image features increase memory demands.\n\n**PEFT & LoRA**\n\nLow-Rank Adaptation (LoRA) freezes the base model weights and trains **compact rank-decomposition matrices**, drastically reducing the number of trainable parameters. When combined with **PEFT**, fine-tuning requires **millions of trainable parameters instead of billions**, making large VLMs accessible on limited hardware.\n\n**Batch Size Optimization**\n\nMemory-efficient training can be achieved with:\n\n- **Gradient accumulation**: maintain effective batch size over multiple steps.\n\n- **Gradient checkpointing**: recompute intermediate activations to save memory.\n\n- Start with a large batch, reduce if OOM errors occur, and combine with LoRA/quantization for best results.",
+          "resources": [
+            {
+              "label": "Original lesson",
+              "url": "https://github.com/huggingface/smol-course/blob/b712705327d1204353a1209e991334d441b4de7e/units/en/unit3/3.md"
+            },
+            {
+              "label": "supervised fine-tuning on LLMs",
+              "url": "https://github.com/huggingface/smol-course/blob/b712705327d1204353a1209e991334d441b4de7e/units/en/unit1/3.md"
+            },
+            {
+              "label": "efficient strategies",
+              "url": "https://github.com/huggingface/smol-course/blob/b712705327d1204353a1209e991334d441b4de7e/units/en/unit1/3a.md"
+            }
+          ]
+        },
+        {
+          "id": "fine-tuning-vlms-02",
+          "title": "Supervised Fine-Tuning (SFT)",
+          "transcript": "**Supervised Fine-Tuning (SFT)**\n\nSFT adapts a pre-trained VLM to a **specific task** using labeled datasets (image-text pairs). Examples include:\n\n- Visual question answering (VQA)\n\n- Image captioning\n\n- Chart or diagram interpretation\n\n**When to Use SFT**\n\n- Specialize a VLM in a domain where the base model struggles.\n\n- Learn domain-specific vocabulary or visual patterns.\n\n**Limitations**\n\n- Requires **high-quality, labeled datasets**.\n\n- Can be **computationally intensive**.\n\n- Risk of **overfitting** if fine-tuning is too narrow.\n\n**Usage Example**\n\nThe `SFTTrainer` supports training VLMs directly. Your dataset should include an additional `images` column containing the visual inputs. See the dataset format docs for details.",
+          "resources": [
+            {
+              "label": "SFTTrainer",
+              "url": "https://huggingface.co/docs/trl/en/sft_trainer"
+            },
+            {
+              "label": "dataset format docs",
+              "url": "https://huggingface.co/docs/trl/dataset_formats#vision-dataset"
+            }
+          ],
+          "code": "from trl import SFTTrainer\n\ntraining_args = SFTTrainer(\n   output_dir=\"./fine_tuned_model\",\n   per_device_train_batch_size=4,\n   num_train_epochs=3,\n   learning_rate=5e-5,\n   save_steps=1000,\n   bf16=True,\n   gradient_checkpointing=True,\n   gradient_accumulation_steps=16,\n   logging_steps=50\n)",
+          "codeLanguage": "python"
+        },
+        {
+          "id": "fine-tuning-vlms-03",
+          "title": "Usage Example",
+          "transcript": "⚠️ **Important:** Set `max_length=None` in the `SFTConfig`. Otherwise, truncation may remove image tokens during training.",
+          "resources": [
+            {
+              "label": "SFTConfig",
+              "url": "https://huggingface.co/docs/trl/en/sft_trainer#trl.SFTConfig"
+            }
+          ],
+          "code": "SFTConfig(max_length=None, ...)",
+          "codeLanguage": "python"
+        },
+        {
+          "id": "fine-tuning-vlms-04",
+          "title": "Practical Steps",
+          "transcript": "**Practical Steps**\n\n- **Data Preparation**\n\n- Use image-text pairs, e.g., `HuggingFaceM4/ChartQA`.\n\n- **Model Setup**\n\n- Load a pre-trained VLM such as `HuggingFaceTB/SmolVLM2-2.2B-Instruct`.\n\n- Initialize a processor to prepare text and image inputs.\n\n- **Fine-Tuning Process**\n\n- Format data into **chat-like messages** (`system`, `user`, `assistant`).\n\n- Configure optimizer, batch size, and gradient accumulation.\n\n- Apply **quantization** and **LoRA** for memory-efficient training.\n\n**Preference Optimization (DPO)**\n\n**Direct Preference Optimization (DPO)** aligns a VLM with **human preferences** instead of strict instruction following.\n\n- Useful for creative tasks, subjective judgments, or multi-choice answers.\n\n- The model learns to select the **more human-aligned response**, even if it isn’t strictly “correct.”\n\n**Limitations**\n\n- Requires **high-quality preference-labeled datasets**.\n\n- Training involves **pairwise preference sampling** and careful resource management.\n\n**Usage Example**\n\n- **Dataset**: Each example contains a prompt (image + question) and **two candidate responses**:",
+          "resources": [],
+          "code": "Question: How many families?\nRejected: The image does not provide information about families.\nChosen: The image shows a Union Organization table setup with 18,000 families.",
+          "codeLanguage": "text"
+        },
+        {
+          "id": "fine-tuning-vlms-05",
+          "title": "SFT vs DPO Comparison",
+          "transcript": "- **Model Setup**: Load the pre-trained VLM, integrate with TRL DPO, and prepare the processor.\n\n- **Training Pipeline**:\n\n- Format dataset into chat-like messages.\n\n- Apply a **preference-based loss function**.\n\n- Use gradient accumulation, checkpointing, LoRA, and quantization for efficiency.\n\n**SFT vs DPO Comparison**\n\n- Input. Labeled image-text. Image-text + preference-ranked outputs\n\n- Loss. Standard supervised. Preference-based\n\n- Goal. Task-specific adaptation. Human-aligned output\n\n- Use Case. Domain specialization. Creative, subjective, or multi-choice tasks\n\n**Practical Tips**\n\n- Start small: test with a **subset of the dataset** before full training.\n\n- Use **gradient checkpointing + LoRA + quantization** to reduce memory usage.\n\n- Monitor **checkpoint frequency** to balance storage and safety.\n\n- Validate on a small set to **avoid overfitting**.\n\n**Next Steps**\n\nAfter fine-tuning, evaluate your VLM’s performance on **multimodal tasks** using benchmarks and custom test sets, applying techniques from Unit 2.\n\n**Fine-Tuning a VLM in `hf jobs` using TRL**\n\nAs introduced in earlier units, Hugging Face Jobs make fine-tuning Vision Language Models (VLMs) straightforward. You can run **Supervised Fine-Tuning (SFT)** or **Direct Preference Optimization (DPO)** directly on the Hugging Face infrastructure with minimal setup, adjusting the training parameters we discussed previously.",
+          "resources": [
+            {
+              "label": "Unit 2",
+              "url": "https://github.com/huggingface/smol-course/blob/b712705327d1204353a1209e991334d441b4de7e/units/en/unit2/1.md"
+            },
+            {
+              "label": "earlier units",
+              "url": "https://github.com/huggingface/smol-course/blob/b712705327d1204353a1209e991334d441b4de7e/units/en/unit3/unit1/5"
+            },
+            {
+              "label": "Hugging Face Jobs",
+              "url": "https://huggingface.co/docs/huggingface_hub/guides/jobs"
+            }
+          ]
+        },
+        {
+          "id": "fine-tuning-vlms-06",
+          "title": "Quick Example",
+          "transcript": "**Quick Example**",
+          "resources": [],
+          "code": "hf jobs uv run \\\n   --flavor a100-large \\\n   --secrets HF_TOKEN \\\n   --timeout 2h \\\n   \"https://raw.githubusercontent.com/huggingface/trl/main/trl/scripts/sft.py\" \\\n   --model_name_or_path HuggingFaceTB/SmolVLM2-2.2B-Instruct \\\n   --dataset_name HuggingFaceM4/ChartQA \\\n   --report_to trackio",
+          "codeLanguage": "shellscript"
+        },
+        {
+          "id": "fine-tuning-vlms-07",
+          "title": "Resources",
+          "transcript": "- `--flavor a100-large`: GPU type for training.\n\n- `--secrets HF_TOKEN`: Your Hugging Face token.\n\nThe script handles processor setup, data formatting, and model training automatically. Once the job finishes, your fine-tuned VLM is ready to download and use in downstream tasks.\n\n**Tip**\n\nFor memory-efficient fine-tuning of large VLMs, consider combining techniques like **LoRA adapters**, **gradient accumulation**, and **quantization**. These strategies help reduce memory usage while maintaining performance.\n\n**Resources**\n\n- Fine-Tuning a Vision Language Model (Qwen2-VL-7B) with the Hugging Face Ecosystem (TRL)\n\n- Fine-tuning SmolVLM with TRL on a consumer GPU\n\n- Fine-tuning SmolVLM using direct preference optimization (DPO) with TRL on a consumer GPU\n\n- Preference Optimization for Vision Language Models with TRL",
+          "resources": [
+            {
+              "label": "Fine-Tuning a Vision Language Model (Qwen2-VL-7B) with the Hugging Face Ecosystem (TRL)",
+              "url": "https://huggingface.co/learn/cookbook/fine_tuning_vlm_trl"
+            },
+            {
+              "label": "Fine-tuning SmolVLM with TRL on a consumer GPU",
+              "url": "https://huggingface.co/learn/cookbook/fine_tuning_smol_vlm_sft_trl"
+            },
+            {
+              "label": "Fine-tuning SmolVLM using direct preference optimization (DPO) with TRL on a consumer GPU",
+              "url": "https://huggingface.co/learn/cookbook/fine_tuning_vlm_dpo_smolvlm_instruct"
+            },
+            {
+              "label": "Preference Optimization for Vision Language Models with TRL",
+              "url": "https://huggingface.co/blog/dpo_vlm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hands-on-fine-tuning-vlms",
+      "title": "Hands-On Fine-Tuning VLMs",
+      "sections": [
+        {
+          "id": "hands-on-fine-tuning-vlms-01",
+          "title": "Hands-On Exercises: Fine-Tuning SmolVLM2-2.2B-Instruct",
+          "transcript": "**Hands-On Exercises: Fine-Tuning SmolVLM2-2.2B-Instruct**\n\n- Google Colab\n\nWelcome to the practical section! Here you'll put into practice everything you've learned about vision language models (VLMs) using **HuggingFaceTB/SmolVLM2-2.2B-Instruct**. The exercises progress from foundational concepts to advanced techniques, helping you gain real-world, hands-on experience.\n\n**Learning Objectives**\n\nBy the end of these exercises, you will be able to:\n\n- **Work with VLM datasets**: Explore and prepare **HuggingFaceM4/ChartQA**.\n\n- **Optimize training**: Apply **quantization** and **PEFT** for efficient fine-tuning.\n\n- **Fine-tune models in practice**: Train **HuggingFaceTB/SmolVLM2-2.2B-Instruct** using both Python APIs and CLI tools.\n\n- **Adapt datasets for TRL**: Prepare VLM datasets to integrate seamlessly with TRL workflows.\n\n- **Move to production**: Understand how to scale and manage **production-ready fine-tuning workflows** for VLMs.\n\n**Exercise 1: Explore `SmolVLM2-2.2B-Instruct`**\n\n**Objective:** Get familiar with the `SmolVLM2-2.2B-Instruct` model and evaluate the model using a sample from the dataset.\n\n**Environment Setup**\n\n**Warning**\n\n- You need a GPU with at least 8GB VRAM for training. CPU/MPS can run formatting and dataset exploration, but training larger models will likely fail.\n\n- First run will download several GB of model weights; ensure 15GB+ free disk and a stable connection.\n\n- If you need access to private repos, authenticate with Hugging Face Hub via `login()`.\n\nFirst, install the required libraries: `transformers`, `datasets`, `trl`,`huggingface_hub`, and `trackio`. These packages provide the tools for working with the model, datasets, and Hugging Face Hub.",
+          "resources": [
+            {
+              "label": "Original lesson",
+              "url": "https://github.com/huggingface/smol-course/blob/b712705327d1204353a1209e991334d441b4de7e/units/en/unit3/4.md"
+            },
+            {
+              "label": "Google Colab",
+              "url": "https://colab.research.google.com/github/huggingface/smol-course/blob/main/notebooks/4/4.ipynb"
+            }
+          ],
+          "code": "# Install required packages (run in Colab or your environment)\npip install transformers datasets trl huggingface_hub trackio num2words==0.5.14",
+          "codeLanguage": "shellscript"
+        },
+        {
+          "id": "hands-on-fine-tuning-vlms-02",
+          "title": "Import dependencies",
+          "transcript": "**Import dependencies**\n\nNow, import the main dependencies we'll use:",
+          "resources": [],
+          "code": "# Import dependencies\n\nimport torch\nimport os\nfrom transformers import AutoProcessor, AutoModelForImageTextToText, BitsAndBytesConfig\nfrom transformers.image_utils import load_image",
+          "codeLanguage": "python"
+        },
+        {
+          "id": "hands-on-fine-tuning-vlms-03",
+          "title": "Load the model and processor",
+          "transcript": "**Load the model and processor**\n\n**1. Select the device**\n\nWe start by selecting the device where the model will run. It can be a GPU (`cuda`), Apple Silicon (`mps`), or the CPU as a fallback.",
+          "resources": [],
+          "code": "device = (\n    \"cuda\"\n    if torch.cuda.is_available()\n    else \"mps\" if torch.backends.mps.is_available() else \"cpu\"\n)",
+          "codeLanguage": "python"
+        },
+        {
+          "id": "hands-on-fine-tuning-vlms-04",
+          "title": "2. Authenticate with Hugging Face",
+          "transcript": "**2. Authenticate with Hugging Face**\n\nTo work with private models or to **push your fine-tuned model to the Hub** (as we'll do in this exercise), you need to authenticate with your Hugging Face account.\n\n**Tip**\n\nYou can create and copy your access token from the Hugging Face tokens page in your profile.",
+          "resources": [
+            {
+              "label": "Hugging Face tokens page",
+              "url": "https://huggingface.co/settings/tokens"
+            }
+          ],
+          "code": "from huggingface_hub import login\nlogin()",
+          "codeLanguage": "python"
+        },
+        {
+          "id": "hands-on-fine-tuning-vlms-05",
+          "title": "3. Load the model and processor",
+          "transcript": "**3. Load the model and processor**\n\nFinally, we load the **HuggingFaceTB/SmolVLM2-2.2B-Instruct** model. The `AutoProcessor` is also initialized here — it ensures that both text and images are preprocessed correctly before being passed to the model.",
+          "resources": [],
+          "code": "model_name = \"HuggingFaceTB/SmolVLM2-2.2B-Instruct\"\nmodel = AutoModelForImageTextToText.from_pretrained(\n    model_name,\n    dtype=torch.bfloat16,\n).to(device)\n\nprocessor = AutoProcessor.from_pretrained(model_name)",
+          "codeLanguage": "python"
+        },
+        {
+          "id": "hands-on-fine-tuning-vlms-06",
+          "title": "Explore the dataset",
+          "transcript": "**Explore the dataset**\n\nIn this step, we load a small subset of the **ChartQA** dataset — just 10% of the training and validation splits — to keep the exercises fast and manageable for learning purposes.\n\nWe then display one of the chart images using `matplotlib` to get a visual sense of the model's input. Additionally, we print the corresponding query and label so you can fully understand the dataset structure and the type of tasks the model will handle.\n\nInteractive example",
+          "resources": [
+            {
+              "label": "Interactive example",
+              "url": "https://huggingface.co/datasets/HuggingFaceM4/ChartQA/embed/viewer/default/train"
+            }
+          ],
+          "code": "from datasets import load_dataset\nimport matplotlib.pyplot as plt\n\ntrain_dataset, eval_dataset = load_dataset(\"HuggingFaceM4/ChartQA\", split=[\"train[:10%]\", \"val[:10%]\"])\nexample = train_dataset[1]\nimage = load_image(example[\"image\"])\n\nprint(example[\"query\"])\nprint(example[\"label\"][0])",
+          "codeLanguage": "python"
+        },
+        {
+          "id": "hands-on-fine-tuning-vlms-07",
+          "title": "Explore the dataset (Part 2)",
+          "transcript": "**Output**",
+          "resources": [],
+          "code": "How many values are below 40 in Unfavorable graph?\n6",
+          "codeLanguage": "text"
+        },
+        {
+          "id": "hands-on-fine-tuning-vlms-08",
+          "title": "Explore the dataset (Part 3)",
+          "transcript": "Explore the dataset.",
+          "resources": [],
+          "code": "plt.imshow(image)\nplt.axis(\"off\")\nplt.title(\"Sample Chart Image\")\nplt.show()",
+          "codeLanguage": "python"
+        },
+        {
+          "id": "hands-on-fine-tuning-vlms-09",
+          "title": "Build a chat-style prompt",
+          "transcript": "**Build a chat-style prompt**\n\nWe create a **chat message list** that includes a user query along with the image.\n\nUsing `processor.apply_chat_template`, we transform this into the exact input format the model expects.",
+          "resources": [
+            {
+              "label": "Model output",
+              "url": "https://huggingface.co/datasets/smol-course/images/resolve/main/model_output.png"
+            }
+          ],
+          "code": "# Define a chat-style prompt\nmessages = [\n    {\"role\": \"user\", \"content\": [\n        {\"type\": \"image\", \"image\": image},\n        {\"type\": \"text\", \"text\": example[\"query\"]},\n    ]}\n]\n\n# Apply the chat template\nchat_prompt = processor.apply_chat_template(\n      messages, add_generation_prompt=True\\\n)\nprint(chat_prompt)",
+          "codeLanguage": "python"
+        },
+        {
+          "id": "hands-on-fine-tuning-vlms-10",
+          "title": "Build a chat-style prompt (Part 2)",
+          "transcript": "**Output**",
+          "resources": [],
+          "code": "<|im_start|>User:<image>How many values are below 40 in Unfavorable graph?<end_of_utterance>\nAssistant:",
+          "codeLanguage": "text"
+        },
+        {
+          "id": "hands-on-fine-tuning-vlms-11",
+          "title": "Run inference",
+          "transcript": "**Run inference**\n\nWe tokenize the chat prompt and image into tensors, then generate a response with the model. Finally, we decode the output tokens back into text.",
+          "resources": [],
+          "code": "# Tokenize input\ninputs = processor(images=[image], text=chat_prompt, return_tensors=\"pt\").to(device)\n\n# Generate model output\nwith torch.no_grad():\n    output = model.generate(**inputs, max_new_tokens=20)\n\n# Trim the generated ids to remove the input ids\ntrimmed_generated_ids = [out_ids[len(in_ids) :] for in_ids, out_ids in zip(inputs.input_ids, output)]\n\n# Decode the output text\noutput_text = processor.batch_decode(\n    trimmed_generated_ids, skip_special_tokens=True, clean_up_tokenization_spaces=False\n)\nprint(output_text[0])",
+          "codeLanguage": "python"
+        },
+        {
+          "id": "hands-on-fine-tuning-vlms-12",
+          "title": "Run inference (Part 2)",
+          "transcript": "**Output**",
+          "resources": [],
+          "code": " 3.",
+          "codeLanguage": "text"
+        },
+        {
+          "id": "hands-on-fine-tuning-vlms-13",
+          "title": "Exercise 2: Fine-Tune the Model Using LoRA",
+          "transcript": "The model generates a reponse, but it's not exactly correct. It could be improved with some fine-tuning. Now that we've seen how to build prompts and generate responses with **SmolVLM2-2.2B-Instruct**, it's time to learn how to adapt and **fine-tune** the model efficiently using **LoRA (Low-Rank Adaptation)**. This approach allows training large models with fewer resources and prepares the model for specific downstream tasks.\n\n**Exercise 2: Fine-Tune the Model Using LoRA**\n\nIn this exercise, we'll apply **LoRA (Low-Rank Adaptation)** to fine-tune our Vision-Language Model efficiently.\n\nLoRA works by injecting **trainable low-rank matrices** into existing model layers, enabling **large models to be fine-tuned with significantly fewer trainable parameters**. This approach reduces memory usage and speeds up training while maintaining high performance.",
+          "resources": [],
+          "code": "system_message = \"\"\"You are a Vision Language Model specialized in interpreting visual data from chart images.\nYour task is to analyze the provided chart image and respond to queries with concise answers, usually a single word, number, or short phrase.\nThe charts include a variety of types (e.g., line charts, bar charts) and contain colors, labels, and text.\nFocus on delivering accurate, succinct answers based on the visual information. Avoid additional explanation unless absolutely necessary.\"\"\"",
+          "codeLanguage": "python"
+        },
+        {
+          "id": "hands-on-fine-tuning-vlms-14",
+          "title": "Format the Dataset",
+          "transcript": "We’ll format the dataset into a **chatbot-style structure**, where each example includes:\n\n- A **system message** defining the assistant’s role\n\n- The **chart image**\n\n- The **user query**\n\n- The **expected answer**\n\nThis is the format expected by the `SFTTrainer`, including the `images` and `messages` columns. You can learn more about preparing datasets for VLM post-training in the documentation.\n\n**Format the Dataset**\n\nThe first step is to structure the dataset for VLM training. We’ll define a **system message** that instructs the model to act as a **chart analysis expert**, providing **concise, accurate answers** about chart images.",
+          "resources": [
+            {
+              "label": "documentation",
+              "url": "https://huggingface.co/docs/trl/en/sft_trainer#training-vision-language-models"
+            }
+          ],
+          "code": "def format_data(sample):\n    return {\n        \"images\": [sample[\"image\"]],\n        \"messages\": [\n            {\n                \"role\": \"system\",\n                \"content\": [{\"type\": \"text\", \"text\": system_message}],\n            },\n            {\n                \"role\": \"user\",\n                \"content\": [\n                    {\n                        \"type\": \"image\",\n                        \"image\": sample[\"image\"],\n                    },\n                    {\n                        \"type\": \"text\",\n                        \"text\": sample[\"query\"],\n                    },\n                ],\n            },\n            {\n                \"role\": \"assistant\",\n                \"content\": [{\"type\": \"text\", \"text\": sample[\"label\"][0]}],\n            },\n        ],\n    }",
+          "codeLanguage": "python"
+        },
+        {
+          "id": "hands-on-fine-tuning-vlms-15",
+          "title": "Format the Dataset (Part 2)",
+          "transcript": "Now, let’s format the data using the chatbot structure. This will set up the interactions for the model.",
+          "resources": [],
+          "code": "train_dataset = [format_data(sample) for sample in train_dataset]\neval_dataset = [format_data(sample) for sample in eval_dataset]",
+          "codeLanguage": "python"
+        },
+        {
+          "id": "hands-on-fine-tuning-vlms-16",
+          "title": "Configure LoRA",
+          "transcript": "**Configure LoRA**\n\nHere we define a `LoraConfig`:\n\n- `r` and `lora_alpha` control the rank and scaling of the adaptation matrices.\n\n- `target_modules` specifies which parts of the model to adapt.\n\n- `task_type` is set for causal language modeling.\n\nWe then apply LoRA to the base model using `get_peft_model` and print out the trainable parameters to verify the adaptation.",
+          "resources": [],
+          "code": "from peft import LoraConfig, get_peft_model\n\n# Configure LoRA\npeft_config = LoraConfig(\n    lora_alpha=16,\n    lora_dropout=0.05,\n    r=8,\n    target_modules=[\"q_proj\", \"v_proj\"],\n    task_type=\"CAUSAL_LM\",\n)\n\n# Apply PEFT model adaptation\npeft_model = get_peft_model(model, peft_config)\n\n# Print trainable parameters\npeft_model.print_trainable_parameters()",
+          "codeLanguage": "python"
+        },
+        {
+          "id": "hands-on-fine-tuning-vlms-17",
+          "title": "Set up the Trainer",
+          "transcript": "**Set up the Trainer**\n\nWe configure the **SFTTrainer** from `trl` with `SFTConfig`:\n\n- `num_train_epochs`, `batch_size`, and `gradient_accumulation_steps` control the training loop.\n\n- `gradient_checkpointing`, and `bf16` optimize memory and speed.\n\n- `learning_rate` manages optimization.\n\n- `train_dataset` and `eval_dataset` are aligned with your dataset.\n\nThis prepares the trainer to handle fine-tuning with PEFT/LoRA.",
+          "resources": [],
+          "code": "from trl import SFTConfig, SFTTrainer\n\n# Configure training arguments using SFTConfig\ntraining_args = SFTConfig(\n    output_dir=\"smol-course-smolvlm2-2.2b-instruct-trl-sft-ChartQA\",\n    num_train_epochs=1,\n    per_device_train_batch_size=4,\n    gradient_accumulation_steps=4,\n    learning_rate=1e-4,\n    logging_steps=25,\n    save_strategy=\"steps\",\n    save_steps=25,\n    optim=\"adamw_torch_fused\",\n    bf16=True,\n    push_to_hub=True,\n    report_to=\"trackio\",\n    max_length=None,\n)\n\n# Initialize the Trainer\ntrainer = SFTTrainer(\n    model=model,\n    args=training_args,\n    train_dataset=train_dataset,\n    eval_dataset=eval_dataset,\n    peft_config=peft_config,\n)\n\n# Align the SFTTrainer params with your chosen dataset.",
+          "codeLanguage": "python"
+        },
+        {
+          "id": "hands-on-fine-tuning-vlms-18",
+          "title": "Train and Save the Model",
+          "transcript": "**Train and Save the Model**\n\nNow we run the training loop:\n\n- `trainer.train()` starts fine-tuning with LoRA.\n\n- `trainer.save_model()` stores the locally trained model.\n\nThis step ensures the model is ready for downstream tasks with minimal additional parameters.",
+          "resources": [],
+          "code": "# Train the model\ntrainer.train()\n\n# Save the model\ntrainer.save_model(training_args.output_dir)",
+          "codeLanguage": "python"
+        },
+        {
+          "id": "hands-on-fine-tuning-vlms-19",
+          "title": "Exercise 3: Production Workflow with TRL CLI",
+          "transcript": "With the foundations of Python-based fine-tuning and LoRA in place, we can now move this workflow to a **production environment** using the **TRL CLI**. This approach lets you automate fine-tuning and create reproducible pipelines without writing full Python scripts.\n\n**Exercise 3: Production Workflow with TRL CLI**\n\nIn the previous exercises, we focused on using the Python API to fine-tune **SmolVLM2-2.2B-Instruct**, exploring dataset preparation and generating chat-style prompts.\n\nIn this exercise, we’ll demonstrate how to perform fine-tuning using the **TRL CLI**, a common workflow in production environments. The CLI allows you to run experiments and manage training without writing Python scripts. If you want a refresher, we previously introduced this tool here, and the same concepts and troubleshooting tips apply.\n\nThe TRL CLI leverages the same logic and configuration options as the Python API but presents them through a simple command-line interface. This means you can define everything—from the model and dataset to training hyperparameters and output location—in a single command.\n\nThe example below shows how to fine-tune **SmolVLM2-2.2B-Instruct** on the **trl-lib/llava-instruct-mix** dataset, using LoRA for parameter-efficient fine-tuning, mixed precision for faster training, and optional push-to-Hub for sharing your model. The dataset now is different.\n\nWe are using a different dataset here because it already comes formatted in the expected VLM structure, as discussed earlier.\n\n- `--model_name_or_path` specifies the base model to fine-tune.\n\n- `--dataset_name` and `--dataset_config` define the dataset and subset.\n\n- `--output_dir` sets the local directory for saving the fine-tuned model.\n\n- `--per_device_train_batch_size` and `--gradient_accumulation_steps` control effective batch size and memory usage.\n\n- `--learning_rate`, `--num_train_epochs`, and `--max_length` define the core training hyperparameters.\n\n- `--bf16` enables mixed precision for faster and more memory-efficient training on compatible GPUs.\n\n- `--push_to_hub` and `--hub_model_id` allow automatic upload of the trained model to your Hugging Face Hub repository.\n\nUsing the TRL CLI is functionally equivalent to writing a full Python training script, but it’s faster to configure, easier to reproduce, and ideal for production pipelines or automated training workflows.",
+          "resources": [
+            {
+              "label": "here",
+              "url": "https://github.com/huggingface/smol-course/blob/b712705327d1204353a1209e991334d441b4de7e/units/en/unit1/4.md#exercise-4-production-workflow-with-trl-cli"
+            }
+          ],
+          "code": "trl sft \\\n    --model_name_or_path HuggingFaceTB/SmolVLM2-2.2B-Instruct \\\n    --dataset_name trl-lib/llava-instruct-mix \\\n    --output_dir ./smolvln-instruct-sft-cli \\\n    --per_device_train_batch_size 1 \\\n    --gradient_accumulation_steps 16 \\\n    --learning_rate 2e-4 \\\n    --num_train_epochs 3 \\\n    --max_length -1 \\\n    --logging_steps 5 \\\n    --save_steps 100 \\\n    --warmup_steps 50 \\\n    --bf16 True \\\n    --push_to_hub \\\n    --hub_model_id your-username/smolvlm2-2.2b-instruct-sft-cli",
+          "codeLanguage": "shellscript"
+        },
+        {
+          "id": "hands-on-fine-tuning-vlms-20",
+          "title": "Exercise 4: Training with Hugging Face Jobs",
+          "transcript": "**Exercise 4: Training with Hugging Face Jobs**\n\nIn Unit 1, we introduced **Hugging Face Jobs (HF Jobs)** and demonstrated how to fine-tune a model using this managed cloud service. HF Jobs provides a **fully managed infrastructure** for training models, eliminating the need to set up GPUs, manage dependencies, or configure environments locally. This is especially useful for **SFT training**, which can be both resource-intensive and time-consuming.\n\nFollowing the same approach, we can use HF Jobs to fine-tune our Vision-Language Model (VLM). If needed, refer back to Unit 1 to refresh your understanding of HF Jobs and their workflow.\n\nHere’s an example of how to launch a training job using **TRL’s maintained SFT script**:",
+          "resources": [
+            {
+              "label": "Unit 1",
+              "url": "https://github.com/huggingface/smol-course/blob/b712705327d1204353a1209e991334d441b4de7e/units/en/unit1/5.md"
+            }
+          ],
+          "code": "# Use TRL's maintained SFT script directly\nhf jobs uv run \\\n    --flavor a10g-large \\\n    --timeout 2h \\\n    --secrets HF_TOKEN \\\n    --with num2words==0.5.14 \\\n    \"https://raw.githubusercontent.com/huggingface/trl/main/trl/scripts/sft.py\" \\\n    --model_name_or_path HuggingFaceTB/SmolVLM2-2.2B-Instruct \\\n    --dataset_name trl-lib/llava-instruct-mix\\\n    --learning_rate 5e-5 \\\n    --per_device_train_batch_size 4 \\\n    --max_length -1 \\\n    --max_steps 1000 \\\n    --output_dir smolvlm2-2.2b-instruct-sft-jobs \\\n    --push_to_hub \\\n    --hub_model_id your-username/smolvlm2-2.2b-instruct-sft-jobs \\\n    --report_to trackio",
+          "codeLanguage": "shellscript"
+        },
+        {
+          "id": "hands-on-fine-tuning-vlms-21",
+          "title": "Test your knowledge",
+          "transcript": "After launching the job, HF Jobs will handle the **entire training process** in the cloud. You can monitor progress, view logs, and track metrics directly from the Hugging Face Hub.\n\nOnce the job completes:\n\n- The **fine-tuned model** will be available in the `output_dir` you specified.\n\n- If `--push_to_hub` was used, the model will also be **accessible from your Hugging Face account**, ready for inference or further fine-tuning.\n\n- You can **resume, replicate, or scale** training easily by re-running or modifying the job configuration.\n\nThis workflow removes the overhead of managing local resources, allowing you to focus on **model experimentation and evaluation**.\n\n**Test your knowledge**\n\nYou’ve completed the unit — great work! Now put your learning to the test by taking the quiz.\n\n**Resources for Further Learning**\n\nHere are some helpful resources to deepen your understanding and continue experimenting with vision language models and TRL workflows:\n\n- **TRL Documentation** – Complete reference for using TRL, including Python API and CLI.\n\n- **HuggingFaceTB/SmolVLM2-2.2B-Instruct Model Card** – Detailed information about the model architecture, training, and usage.\n\n- **HuggingFaceM4/ChartQA Dataset** – Dataset used for training and fine-tuning VLMs.\n\n- **Hugging Face Hub** – Platform to share your fine-tuned models and discover community models.\n\n- **Hugging Face Discord Community** – Join the community for discussions, support, and troubleshooting.",
+          "resources": [
+            {
+              "label": "quiz",
+              "url": "https://huggingface.co/spaces/smol-course/unit_4_quiz"
+            },
+            {
+              "label": "TRL Documentation",
+              "url": "https://huggingface.co/docs/trl/"
+            },
+            {
+              "label": "HuggingFaceTB/SmolVLM2-2.2B-Instruct Model Card",
+              "url": "https://huggingface.co/HuggingFaceTB/SmolVLM2-2.2B-Instruct"
+            },
+            {
+              "label": "HuggingFaceM4/ChartQA Dataset",
+              "url": "https://huggingface.co/datasets/HuggingFaceM4/ChartQA"
+            },
+            {
+              "label": "Hugging Face Hub",
+              "url": "https://huggingface.co/"
+            },
+            {
+              "label": "Hugging Face Discord Community",
+              "url": "https://discord.gg/huggingface"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

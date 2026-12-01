@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest"
 import { type CodeSlideshow, expandFrame, type Token } from "../../slideshow"
 import { type AnimationDef, line, slot, stack } from "../animation"
 import { compile, compileSlideshow } from "./compile"
-import { type Highlight, typescriptHighlighter } from "./highlight"
+import { codeHighlighter, type Highlight } from "./highlight"
 
 const RED = "#red"
 const WHITE = "#white"
@@ -185,7 +185,7 @@ describe("compileSlideshow: TypeScript highlighting", () => {
 				},
 			],
 		}
-		const highlight = await typescriptHighlighter()
+		const highlight = await codeHighlighter()
 		const slideshow = await compileSlideshow(def)
 		for (const frame of slideshow.frames.keys()) {
 			for (const tokens of linesOf(slideshow, frame)) {

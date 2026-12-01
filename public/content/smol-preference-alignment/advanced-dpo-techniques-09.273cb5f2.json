@@ -1,0 +1,447 @@
+{
+	"id": "advanced-dpo-techniques-09",
+	"title": "Monitor Your Training Job",
+	"text": "Monitor Your Training Job Track your DPO training progress using the HF Jobs CLI:",
+	"code": "# List all your jobs\nhf jobs ps -a\n\n# Monitor job logs in real-time\nhf jobs logs <job_id> --follow\n\n# Check job details\nhf jobs inspect <job_id>",
+	"contentHash": "6a45b06ee5f8bc84",
+	"wordTimings": [
+		{
+			"word": "Monitor",
+			"start": 0.3,
+			"end": 0.688,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Your",
+			"start": 0.688,
+			"end": 0.825,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Training",
+			"start": 0.825,
+			"end": 1.2,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Job",
+			"start": 1.2,
+			"end": 1.75,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Track",
+			"start": 2.52,
+			"end": 2.758,
+			"paragraphBreak": true
+		},
+		{
+			"word": "your",
+			"start": 2.758,
+			"end": 2.87
+		},
+		{
+			"word": "DPO",
+			"start": 2.87,
+			"end": 3.37
+		},
+		{
+			"word": "training",
+			"start": 3.37,
+			"end": 3.72
+		},
+		{
+			"word": "progress",
+			"start": 3.72,
+			"end": 4.495
+		},
+		{
+			"word": "using",
+			"start": 4.495,
+			"end": 4.808
+		},
+		{
+			"word": "the",
+			"start": 4.808,
+			"end": 4.933
+		},
+		{
+			"word": "HF",
+			"start": 4.933,
+			"end": 5.395
+		},
+		{
+			"word": "Jobs",
+			"start": 5.395,
+			"end": 5.795
+		},
+		{
+			"word": "CLI:",
+			"start": 5.795,
+			"end": 6.77
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-list-all-your-jobs-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# List all your jobs",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-hf-jobs-ps-a-1": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "hf",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "jobs",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "ps",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "-a",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-2": {
+					"parts": {
+						"auto-line-2-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-2-empty"
+					]
+				},
+				"auto-monitor-job-logs-in-real-3": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Monitor job logs in real-time",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-hf-jobs-logs-job-id-foll-4": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "hf",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "jobs",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "logs",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "<",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "job_i",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "d",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": ">",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--follow",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-5": {
+					"parts": {
+						"auto-line-5-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-5-empty"
+					]
+				},
+				"auto-check-job-details-6": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Check job details",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-hf-jobs-inspect-job-id-7": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "hf",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "jobs",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "inspect",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "<",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "job_i",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "d",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": ">",
+									"type": "default",
+									"color": "#F97583"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-list-all-your-jobs-0",
+					"auto-hf-jobs-ps-a-1",
+					"auto-line-2",
+					"auto-monitor-job-logs-in-real-3",
+					"auto-hf-jobs-logs-job-id-foll-4",
+					"auto-line-5",
+					"auto-check-job-details-6",
+					"auto-hf-jobs-inspect-job-id-7"
+				],
+				"state": {
+					"auto-list-all-your-jobs-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-hf-jobs-ps-a-1": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-2": {
+						"parts": {
+							"auto-line-2-empty": true
+						},
+						"entering": true
+					},
+					"auto-monitor-job-logs-in-real-3": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-hf-jobs-logs-job-id-foll-4": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-5": {
+						"parts": {
+							"auto-line-5-empty": true
+						},
+						"entering": true
+					},
+					"auto-check-job-details-6": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-hf-jobs-inspect-job-id-7": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 14
+	},
+	"groupId": "advanced-dpo-techniques",
+	"groupTitle": "Advanced DPO Techniques",
+	"isFirstInGroup": false,
+	"audioFile": "advanced-dpo-techniques-09.09335d31.webm"
+}

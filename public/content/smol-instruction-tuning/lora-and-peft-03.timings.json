@@ -1,0 +1,1201 @@
+{
+	"wordTimings": [
+		{
+			"index": 0,
+			"word": "Merging",
+			"start": 0.3,
+			"end": 0.675
+		},
+		{
+			"index": 1,
+			"word": "LoRA",
+			"start": 0.675,
+			"end": 1
+		},
+		{
+			"index": 2,
+			"word": "Adapters",
+			"start": 1,
+			"end": 1.825
+		},
+		{
+			"index": 3,
+			"word": "After",
+			"start": 2.445,
+			"end": 2.745
+		},
+		{
+			"index": 4,
+			"word": "training",
+			"start": 2.745,
+			"end": 3.108
+		},
+		{
+			"index": 5,
+			"word": "with",
+			"start": 3.108,
+			"end": 3.27
+		},
+		{
+			"index": 6,
+			"word": "LoRA,",
+			"start": 3.27,
+			"end": 4.07
+		},
+		{
+			"index": 7,
+			"word": "you",
+			"start": 4.07,
+			"end": 4.195
+		},
+		{
+			"index": 8,
+			"word": "might",
+			"start": 4.195,
+			"end": 4.395
+		},
+		{
+			"index": 9,
+			"word": "want",
+			"start": 4.395,
+			"end": 4.583
+		},
+		{
+			"index": 10,
+			"word": "to",
+			"start": 4.583,
+			"end": 4.67
+		},
+		{
+			"index": 11,
+			"word": "merge",
+			"start": 4.67,
+			"end": 4.995
+		},
+		{
+			"index": 12,
+			"word": "the",
+			"start": 4.995,
+			"end": 5.145
+		},
+		{
+			"index": 13,
+			"word": "adapter",
+			"start": 5.145,
+			"end": 5.645
+		},
+		{
+			"index": 14,
+			"word": "weights",
+			"start": 5.645,
+			"end": 5.945
+		},
+		{
+			"index": 15,
+			"word": "back",
+			"start": 5.945,
+			"end": 6.183
+		},
+		{
+			"index": 16,
+			"word": "into",
+			"start": 6.183,
+			"end": 6.358
+		},
+		{
+			"index": 17,
+			"word": "the",
+			"start": 6.358,
+			"end": 6.445
+		},
+		{
+			"index": 18,
+			"word": "base",
+			"start": 6.445,
+			"end": 6.77
+		},
+		{
+			"index": 19,
+			"word": "model",
+			"start": 6.77,
+			"end": 7.333
+		},
+		{
+			"index": 20,
+			"word": "for",
+			"start": 7.333,
+			"end": 7.533
+		},
+		{
+			"index": 21,
+			"word": "easier",
+			"start": 7.533,
+			"end": 7.97
+		},
+		{
+			"index": 22,
+			"word": "deployment.",
+			"start": 7.97,
+			"end": 9.145
+		},
+		{
+			"index": 23,
+			"word": "This",
+			"start": 9.145,
+			"end": 9.433
+		},
+		{
+			"index": 24,
+			"word": "creates",
+			"start": 9.433,
+			"end": 9.82
+		},
+		{
+			"index": 25,
+			"word": "a",
+			"start": 9.82,
+			"end": 9.945
+		},
+		{
+			"index": 26,
+			"word": "single",
+			"start": 9.945,
+			"end": 10.345
+		},
+		{
+			"index": 27,
+			"word": "model",
+			"start": 10.345,
+			"end": 10.745
+		},
+		{
+			"index": 28,
+			"word": "with",
+			"start": 10.745,
+			"end": 10.883
+		},
+		{
+			"index": 29,
+			"word": "the",
+			"start": 10.883,
+			"end": 10.97
+		},
+		{
+			"index": 30,
+			"word": "combined",
+			"start": 10.97,
+			"end": 11.52
+		},
+		{
+			"index": 31,
+			"word": "weights,",
+			"start": 11.52,
+			"end": 12.283
+		},
+		{
+			"index": 32,
+			"word": "eliminating",
+			"start": 12.283,
+			"end": 12.895
+		},
+		{
+			"index": 33,
+			"word": "the",
+			"start": 12.895,
+			"end": 12.995
+		},
+		{
+			"index": 34,
+			"word": "need",
+			"start": 12.995,
+			"end": 13.27
+		},
+		{
+			"index": 35,
+			"word": "to",
+			"start": 13.27,
+			"end": 13.395
+		},
+		{
+			"index": 36,
+			"word": "load",
+			"start": 13.395,
+			"end": 13.67
+		},
+		{
+			"index": 37,
+			"word": "adapters",
+			"start": 13.67,
+			"end": 14.333
+		},
+		{
+			"index": 38,
+			"word": "separately",
+			"start": 14.333,
+			"end": 14.87
+		},
+		{
+			"index": 39,
+			"word": "during",
+			"start": 14.87,
+			"end": 15.145
+		},
+		{
+			"index": 40,
+			"word": "inference.",
+			"start": 15.145,
+			"end": 16.045
+		},
+		{
+			"index": 41,
+			"word": "The",
+			"start": 16.515,
+			"end": 16.59
+		},
+		{
+			"index": 42,
+			"word": "merging",
+			"start": 16.59,
+			"end": 16.94
+		},
+		{
+			"index": 43,
+			"word": "process",
+			"start": 16.94,
+			"end": 17.49
+		},
+		{
+			"index": 44,
+			"word": "requires",
+			"start": 17.49,
+			"end": 18.04
+		},
+		{
+			"index": 45,
+			"word": "attention",
+			"start": 18.04,
+			"end": 18.59
+		},
+		{
+			"index": 46,
+			"word": "to",
+			"start": 18.59,
+			"end": 18.728
+		},
+		{
+			"index": 47,
+			"word": "memory",
+			"start": 18.728,
+			"end": 19.178
+		},
+		{
+			"index": 48,
+			"word": "management",
+			"start": 19.178,
+			"end": 19.853
+		},
+		{
+			"index": 49,
+			"word": "and",
+			"start": 19.853,
+			"end": 19.99
+		},
+		{
+			"index": 50,
+			"word": "precision.",
+			"start": 19.99,
+			"end": 21.078
+		},
+		{
+			"index": 51,
+			"word": "Since",
+			"start": 21.078,
+			"end": 21.29
+		},
+		{
+			"index": 52,
+			"word": "you'll",
+			"start": 21.29,
+			"end": 21.415
+		},
+		{
+			"index": 53,
+			"word": "need",
+			"start": 21.415,
+			"end": 21.615
+		},
+		{
+			"index": 54,
+			"word": "to",
+			"start": 21.615,
+			"end": 21.74
+		},
+		{
+			"index": 55,
+			"word": "load",
+			"start": 21.74,
+			"end": 22.015
+		},
+		{
+			"index": 56,
+			"word": "both",
+			"start": 22.015,
+			"end": 22.29
+		},
+		{
+			"index": 57,
+			"word": "the",
+			"start": 22.29,
+			"end": 22.39
+		},
+		{
+			"index": 58,
+			"word": "base",
+			"start": 22.39,
+			"end": 22.715
+		},
+		{
+			"index": 59,
+			"word": "model",
+			"start": 22.715,
+			"end": 23.315
+		},
+		{
+			"index": 60,
+			"word": "and",
+			"start": 23.315,
+			"end": 23.49
+		},
+		{
+			"index": 61,
+			"word": "adapter",
+			"start": 23.49,
+			"end": 23.99
+		},
+		{
+			"index": 62,
+			"word": "weights",
+			"start": 23.99,
+			"end": 24.328
+		},
+		{
+			"index": 63,
+			"word": "simultaneously,",
+			"start": 24.328,
+			"end": 25.703
+		},
+		{
+			"index": 64,
+			"word": "ensure",
+			"start": 25.703,
+			"end": 26.165
+		},
+		{
+			"index": 65,
+			"word": "sufficient",
+			"start": 26.165,
+			"end": 26.778
+		},
+		{
+			"index": 66,
+			"word": "GPU/CPU",
+			"start": 26.778,
+			"end": 27.915
+		},
+		{
+			"index": 67,
+			"word": "memory",
+			"start": 27.915,
+			"end": 28.403
+		},
+		{
+			"index": 68,
+			"word": "is",
+			"start": 28.403,
+			"end": 28.54
+		},
+		{
+			"index": 69,
+			"word": "available.",
+			"start": 28.54,
+			"end": 29.715
+		},
+		{
+			"index": 70,
+			"word": "Using",
+			"start": 29.715,
+			"end": 30.14
+		},
+		{
+			"index": 71,
+			"word": "device_map=\"auto\"",
+			"start": 30.14,
+			"end": 32.215
+		},
+		{
+			"index": 72,
+			"word": "in",
+			"start": 32.215,
+			"end": 32.84
+		},
+		{
+			"index": 73,
+			"word": "transformers",
+			"start": 33.46,
+			"end": 34.185
+		},
+		{
+			"index": 74,
+			"word": "will",
+			"start": 34.185,
+			"end": 34.335
+		},
+		{
+			"index": 75,
+			"word": "help",
+			"start": 34.335,
+			"end": 34.598
+		},
+		{
+			"index": 76,
+			"word": "with",
+			"start": 34.598,
+			"end": 34.773
+		},
+		{
+			"index": 77,
+			"word": "automatic",
+			"start": 34.773,
+			"end": 35.41
+		},
+		{
+			"index": 78,
+			"word": "memory",
+			"start": 35.41,
+			"end": 35.785
+		},
+		{
+			"index": 79,
+			"word": "management.",
+			"start": 35.785,
+			"end": 36.898
+		},
+		{
+			"index": 80,
+			"word": "Maintain",
+			"start": 36.898,
+			"end": 37.46
+		},
+		{
+			"index": 81,
+			"word": "consistent",
+			"start": 37.46,
+			"end": 38.01
+		},
+		{
+			"index": 82,
+			"word": "precision",
+			"start": 38.01,
+			"end": 38.798
+		},
+		{
+			"index": 83,
+			"word": "(e.g.,",
+			"start": 38.798,
+			"end": 39.673
+		},
+		{
+			"index": 84,
+			"word": "float16)",
+			"start": 39.673,
+			"end": 40.898
+		},
+		{
+			"index": 85,
+			"word": "throughout",
+			"start": 40.898,
+			"end": 41.223
+		},
+		{
+			"index": 86,
+			"word": "the",
+			"start": 41.223,
+			"end": 41.31
+		},
+		{
+			"index": 87,
+			"word": "process,",
+			"start": 41.31,
+			"end": 42.273
+		},
+		{
+			"index": 88,
+			"word": "matching",
+			"start": 42.273,
+			"end": 42.673
+		},
+		{
+			"index": 89,
+			"word": "the",
+			"start": 42.673,
+			"end": 42.76
+		},
+		{
+			"index": 90,
+			"word": "precision",
+			"start": 42.76,
+			"end": 43.285
+		},
+		{
+			"index": 91,
+			"word": "used",
+			"start": 43.285,
+			"end": 43.585
+		},
+		{
+			"index": 92,
+			"word": "during",
+			"start": 43.585,
+			"end": 43.873
+		},
+		{
+			"index": 93,
+			"word": "training",
+			"start": 43.873,
+			"end": 44.41
+		},
+		{
+			"index": 94,
+			"word": "and",
+			"start": 44.41,
+			"end": 44.548
+		},
+		{
+			"index": 95,
+			"word": "saving",
+			"start": 44.548,
+			"end": 44.898
+		},
+		{
+			"index": 96,
+			"word": "the",
+			"start": 44.898,
+			"end": 44.985
+		},
+		{
+			"index": 97,
+			"word": "merged",
+			"start": 44.985,
+			"end": 45.335
+		},
+		{
+			"index": 98,
+			"word": "model",
+			"start": 45.335,
+			"end": 45.685
+		},
+		{
+			"index": 99,
+			"word": "in",
+			"start": 45.685,
+			"end": 45.773
+		},
+		{
+			"index": 100,
+			"word": "the",
+			"start": 45.773,
+			"end": 45.873
+		},
+		{
+			"index": 101,
+			"word": "same",
+			"start": 45.873,
+			"end": 46.223
+		},
+		{
+			"index": 102,
+			"word": "format",
+			"start": 46.223,
+			"end": 46.685
+		},
+		{
+			"index": 103,
+			"word": "for",
+			"start": 46.685,
+			"end": 46.81
+		},
+		{
+			"index": 104,
+			"word": "deployment.",
+			"start": 46.81,
+			"end": 47.923
+		},
+		{
+			"index": 105,
+			"word": "Before",
+			"start": 47.923,
+			"end": 48.835
+		},
+		{
+			"index": 106,
+			"word": "deploying,",
+			"start": 49.48,
+			"end": 50.343
+		},
+		{
+			"index": 107,
+			"word": "always",
+			"start": 50.343,
+			"end": 50.755
+		},
+		{
+			"index": 108,
+			"word": "validate",
+			"start": 50.755,
+			"end": 51.243
+		},
+		{
+			"index": 109,
+			"word": "the",
+			"start": 51.243,
+			"end": 51.33
+		},
+		{
+			"index": 110,
+			"word": "merged",
+			"start": 51.33,
+			"end": 51.73
+		},
+		{
+			"index": 111,
+			"word": "model",
+			"start": 51.73,
+			"end": 52.43
+		},
+		{
+			"index": 112,
+			"word": "by",
+			"start": 52.43,
+			"end": 52.63
+		},
+		{
+			"index": 113,
+			"word": "comparing",
+			"start": 52.63,
+			"end": 53.143
+		},
+		{
+			"index": 114,
+			"word": "its",
+			"start": 53.143,
+			"end": 53.317
+		},
+		{
+			"index": 115,
+			"word": "outputs",
+			"start": 53.317,
+			"end": 53.905
+		},
+		{
+			"index": 116,
+			"word": "and",
+			"start": 53.905,
+			"end": 54.03
+		},
+		{
+			"index": 117,
+			"word": "performance",
+			"start": 54.03,
+			"end": 54.58
+		},
+		{
+			"index": 118,
+			"word": "metrics",
+			"start": 54.58,
+			"end": 55.18
+		},
+		{
+			"index": 119,
+			"word": "with",
+			"start": 55.18,
+			"end": 55.317
+		},
+		{
+			"index": 120,
+			"word": "the",
+			"start": 55.317,
+			"end": 55.43
+		},
+		{
+			"index": 121,
+			"word": "adapter-based",
+			"start": 55.43,
+			"end": 56.18
+		},
+		{
+			"index": 122,
+			"word": "version.",
+			"start": 56.18,
+			"end": 57.055
+		},
+		{
+			"index": 123,
+			"word": "Adapters",
+			"start": 57.55,
+			"end": 58.1
+		},
+		{
+			"index": 124,
+			"word": "are",
+			"start": 58.1,
+			"end": 58.262
+		},
+		{
+			"index": 125,
+			"word": "also",
+			"start": 58.262,
+			"end": 58.625
+		},
+		{
+			"index": 126,
+			"word": "be",
+			"start": 58.625,
+			"end": 58.775
+		},
+		{
+			"index": 127,
+			"word": "convenient",
+			"start": 58.775,
+			"end": 59.45
+		},
+		{
+			"index": 128,
+			"word": "for",
+			"start": 59.45,
+			"end": 59.613
+		},
+		{
+			"index": 129,
+			"word": "switching",
+			"start": 59.613,
+			"end": 60.075
+		},
+		{
+			"index": 130,
+			"word": "between",
+			"start": 60.075,
+			"end": 60.4
+		},
+		{
+			"index": 131,
+			"word": "different",
+			"start": 60.4,
+			"end": 60.713
+		},
+		{
+			"index": 132,
+			"word": "tasks",
+			"start": 60.713,
+			"end": 61.338
+		},
+		{
+			"index": 133,
+			"word": "or",
+			"start": 61.338,
+			"end": 61.475
+		},
+		{
+			"index": 134,
+			"word": "domains.",
+			"start": 61.475,
+			"end": 62.588
+		},
+		{
+			"index": 135,
+			"word": "You",
+			"start": 62.588,
+			"end": 62.725
+		},
+		{
+			"index": 136,
+			"word": "can",
+			"start": 62.725,
+			"end": 62.875
+		},
+		{
+			"index": 137,
+			"word": "load",
+			"start": 62.875,
+			"end": 63.088
+		},
+		{
+			"index": 138,
+			"word": "the",
+			"start": 63.088,
+			"end": 63.175
+		},
+		{
+			"index": 139,
+			"word": "base",
+			"start": 63.175,
+			"end": 63.5
+		},
+		{
+			"index": 140,
+			"word": "model",
+			"start": 63.5,
+			"end": 64.063
+		},
+		{
+			"index": 141,
+			"word": "and",
+			"start": 64.063,
+			"end": 64.188
+		},
+		{
+			"index": 142,
+			"word": "adapter",
+			"start": 64.188,
+			"end": 64.675
+		},
+		{
+			"index": 143,
+			"word": "weights",
+			"start": 64.675,
+			"end": 65.05
+		},
+		{
+			"index": 144,
+			"word": "separately.",
+			"start": 65.05,
+			"end": 66.188
+		},
+		{
+			"index": 145,
+			"word": "This",
+			"start": 66.188,
+			"end": 66.4
+		},
+		{
+			"index": 146,
+			"word": "allows",
+			"start": 66.4,
+			"end": 66.875
+		},
+		{
+			"index": 147,
+			"word": "for",
+			"start": 66.875,
+			"end": 67.038
+		},
+		{
+			"index": 148,
+			"word": "quick",
+			"start": 67.038,
+			"end": 67.325
+		},
+		{
+			"index": 149,
+			"word": "switching",
+			"start": 67.325,
+			"end": 67.75
+		},
+		{
+			"index": 150,
+			"word": "between",
+			"start": 67.75,
+			"end": 68.1
+		},
+		{
+			"index": 151,
+			"word": "different",
+			"start": 68.1,
+			"end": 68.413
+		},
+		{
+			"index": 152,
+			"word": "task-specific",
+			"start": 68.413,
+			"end": 69.25
+		},
+		{
+			"index": 153,
+			"word": "weights.",
+			"start": 69.25,
+			"end": 70.025
+		},
+		{
+			"index": 154,
+			"word": "Tip",
+			"start": 70.62,
+			"end": 71.07
+		},
+		{
+			"index": 155,
+			"word": "When",
+			"start": 71.79,
+			"end": 71.94
+		},
+		{
+			"index": 156,
+			"word": "implementing",
+			"start": 71.94,
+			"end": 72.528
+		},
+		{
+			"index": 157,
+			"word": "PEFT",
+			"start": 72.528,
+			"end": 73.215
+		},
+		{
+			"index": 158,
+			"word": "methods,",
+			"start": 73.215,
+			"end": 74.028
+		},
+		{
+			"index": 159,
+			"word": "start",
+			"start": 74.028,
+			"end": 74.328
+		},
+		{
+			"index": 160,
+			"word": "with",
+			"start": 74.328,
+			"end": 74.503
+		},
+		{
+			"index": 161,
+			"word": "small",
+			"start": 74.503,
+			"end": 74.89
+		},
+		{
+			"index": 162,
+			"word": "rank",
+			"start": 74.89,
+			"end": 75.115
+		},
+		{
+			"index": 163,
+			"word": "values",
+			"start": 75.115,
+			"end": 75.878
+		},
+		{
+			"index": 164,
+			"word": "(4-8)",
+			"start": 75.878,
+			"end": 77.015
+		},
+		{
+			"index": 165,
+			"word": "for",
+			"start": 77.015,
+			"end": 77.178
+		},
+		{
+			"index": 166,
+			"word": "LoRA",
+			"start": 77.178,
+			"end": 77.703
+		},
+		{
+			"index": 167,
+			"word": "and",
+			"start": 77.703,
+			"end": 77.84
+		},
+		{
+			"index": 168,
+			"word": "monitor",
+			"start": 77.84,
+			"end": 78.24
+		},
+		{
+			"index": 169,
+			"word": "training",
+			"start": 78.24,
+			"end": 78.615
+		},
+		{
+			"index": 170,
+			"word": "loss.",
+			"start": 78.615,
+			"end": 79.59
+		},
+		{
+			"index": 171,
+			"word": "Use",
+			"start": 79.59,
+			"end": 79.89
+		},
+		{
+			"index": 172,
+			"word": "validation",
+			"start": 79.89,
+			"end": 80.54
+		},
+		{
+			"index": 173,
+			"word": "sets",
+			"start": 80.54,
+			"end": 80.84
+		},
+		{
+			"index": 174,
+			"word": "to",
+			"start": 80.84,
+			"end": 80.94
+		},
+		{
+			"index": 175,
+			"word": "prevent",
+			"start": 80.94,
+			"end": 81.365
+		},
+		{
+			"index": 176,
+			"word": "overfitting",
+			"start": 81.365,
+			"end": 82.103
+		},
+		{
+			"index": 177,
+			"word": "and",
+			"start": 82.103,
+			"end": 82.24
+		},
+		{
+			"index": 178,
+			"word": "compare",
+			"start": 82.24,
+			"end": 82.64
+		},
+		{
+			"index": 179,
+			"word": "results",
+			"start": 82.64,
+			"end": 83.165
+		},
+		{
+			"index": 180,
+			"word": "with",
+			"start": 83.165,
+			"end": 83.365
+		},
+		{
+			"index": 181,
+			"word": "full",
+			"start": 83.365,
+			"end": 83.678
+		},
+		{
+			"index": 182,
+			"word": "fine-tuning",
+			"start": 83.678,
+			"end": 84.34
+		},
+		{
+			"index": 183,
+			"word": "baselines",
+			"start": 84.34,
+			"end": 84.928
+		},
+		{
+			"index": 184,
+			"word": "when",
+			"start": 84.928,
+			"end": 85.065
+		},
+		{
+			"index": 185,
+			"word": "possible.",
+			"start": 85.065,
+			"end": 86.153
+		},
+		{
+			"index": 186,
+			"word": "The",
+			"start": 86.153,
+			"end": 86.315
+		},
+		{
+			"index": 187,
+			"word": "effectiveness",
+			"start": 86.315,
+			"end": 87.078
+		},
+		{
+			"index": 188,
+			"word": "of",
+			"start": 87.078,
+			"end": 87.64
+		},
+		{
+			"index": 189,
+			"word": "different",
+			"start": 88.26,
+			"end": 88.523
+		},
+		{
+			"index": 190,
+			"word": "methods",
+			"start": 88.523,
+			"end": 88.935
+		},
+		{
+			"index": 191,
+			"word": "can",
+			"start": 88.935,
+			"end": 89.11
+		},
+		{
+			"index": 192,
+			"word": "vary",
+			"start": 89.11,
+			"end": 89.385
+		},
+		{
+			"index": 193,
+			"word": "by",
+			"start": 89.385,
+			"end": 89.573
+		},
+		{
+			"index": 194,
+			"word": "task,",
+			"start": 89.573,
+			"end": 90.36
+		},
+		{
+			"index": 195,
+			"word": "so",
+			"start": 90.36,
+			"end": 90.535
+		},
+		{
+			"index": 196,
+			"word": "experimentation",
+			"start": 90.535,
+			"end": 91.51
+		},
+		{
+			"index": 197,
+			"word": "is",
+			"start": 91.51,
+			"end": 91.673
+		},
+		{
+			"index": 198,
+			"word": "key.",
+			"start": 91.673,
+			"end": 92.385
+		}
+	],
+	"textHash": "fb576ad382465c49",
+	"wordCount": 199,
+	"source": "generated"
+}

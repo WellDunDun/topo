@@ -1,12 +1,14 @@
 import { createFileRoute } from "@tanstack/react-router"
 import { fetchCourseManifest } from "@/lib/content/delivery"
-
-const BASE_URL = "https://www.effect.institute"
+import { isSmolChapter } from "@/lib/content/manifest"
+import { SITE_ORIGIN } from "@/lib/project"
 
 export const Route = createFileRoute("/sitemap")({
 	server: {
 		handlers: {
 			GET: async ({ request }) => {
+				const requestOrigin = new URL(request.url).origin
+				const siteOrigin = SITE_ORIGIN ?? requestOrigin
 				// Static pages
 				const staticPages = [{ loc: "/", priority: "1.0", changefreq: "weekly" }]
 
@@ -14,11 +16,11 @@ export const Route = createFileRoute("/sitemap")({
 				const chapterPages: Array<{ loc: string; priority: string; changefreq: string }> = []
 
 				try {
-					const manifest = await fetchCourseManifest({ origin: new URL(request.url).origin })
+					const manifest = await fetchCourseManifest({ origin: requestOrigin })
 
 					for (const chapter of manifest.chapters) {
 						// Skip draft and coming soon chapters
-						if (chapter.draft || chapter.comingSoon) continue
+						if (!isSmolChapter(chapter.id) || chapter.draft || chapter.comingSoon) continue
 
 						chapterPages.push({
 							loc: `/chapters/${chapter.id}`,
@@ -38,7 +40,7 @@ export const Route = createFileRoute("/sitemap")({
 ${allPages
 	.map(
 		(page) => `  <url>
-    <loc>${BASE_URL}${page.loc}</loc>
+    <loc>${siteOrigin}${page.loc}</loc>
     <lastmod>${lastmod}</lastmod>
     <changefreq>${page.changefreq}</changefreq>
     <priority>${page.priority}</priority>

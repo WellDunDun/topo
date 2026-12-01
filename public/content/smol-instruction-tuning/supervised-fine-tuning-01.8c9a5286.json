@@ -1,0 +1,1282 @@
+{
+	"id": "supervised-fine-tuning-01",
+	"title": "Supervised Fine-Tuning with SmolLM3",
+	"text": "Supervised Fine-Tuning with SmolLM3 Supervised Fine-Tuning (SFT) is the cornerstone of instruction tuning - it's how we transform a base language model into an instruction-following assistant. In this section, you'll learn to fine-tune SmolLM3 using real-world datasets and production-ready tools. What is Supervised Fine-Tuning? SFT is the process of continuing to train a pre-trained model on task-specific datasets with labeled examples. Think of it as specialized education: Pre-training teaches the model general language understanding (like learning to read). Supervised fine-tuning teaches specific skills and behaviors (like learning to do a specific task). The key insight behind SFT is that we're not teaching the model new knowledge from scratch. Instead, we're reshaping how existing knowledge is applied. The pre-trained model already understands language, grammar, and has absorbed vast amounts of factual information. SFT focuses this general capability toward specific application patterns, response styles, and task-specific requirements. This approach is effective because it leverages the rich representations learned during pre-training while requiring significantly less computational resources than training from scratch. The model learns to recognize instruction patterns, maintain conversation context, follow safety guidelines, and generate responses in desired formats. Tip Before starting SFT, consider whether using an existing instruction-tuned model with well-crafted prompts would suffice for your use case. SFT involves significant computational resources and engineering effort, so it should only be pursued when prompting existing models proves insufficient. Learn more about this decision process in the Hugging Face LLM Course.",
+	"code": "",
+	"resources": [
+		{
+			"label": "Original lesson",
+			"url": "https://github.com/huggingface/smol-course/blob/b712705327d1204353a1209e991334d441b4de7e/units/en/unit1/3.md"
+		},
+		{
+			"label": "Hugging Face LLM Course",
+			"url": "https://huggingface.co/learn/llm-course/en/chapter11/3"
+		}
+	],
+	"contentHash": "87c95523802258fd",
+	"wordTimings": [
+		{
+			"word": "Supervised",
+			"start": 0.3,
+			"end": 0.875,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Fine-Tuning",
+			"start": 0.875,
+			"end": 1.463,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "with",
+			"start": 1.463,
+			"end": 1.625,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "SmolLM3",
+			"start": 1.625,
+			"end": 2.975,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Supervised",
+			"start": 3.645,
+			"end": 4.32,
+			"paragraphBreak": true
+		},
+		{
+			"word": "Fine-Tuning",
+			"start": 4.32,
+			"end": 5.158
+		},
+		{
+			"word": "(SFT)",
+			"start": 5.158,
+			"end": 6.183
+		},
+		{
+			"word": "is",
+			"start": 6.183,
+			"end": 6.333
+		},
+		{
+			"word": "the",
+			"start": 6.333,
+			"end": 6.42
+		},
+		{
+			"word": "cornerstone",
+			"start": 6.42,
+			"end": 7.12
+		},
+		{
+			"word": "of",
+			"start": 7.12,
+			"end": 7.208
+		},
+		{
+			"word": "instruction",
+			"start": 7.208,
+			"end": 7.82
+		},
+		{
+			"word": "tuning",
+			"start": 7.82,
+			"end": 8.645,
+			"suffix": ""
+		},
+		{
+			"word": "-",
+			"start": 8.645,
+			"end": 8.72
+		},
+		{
+			"word": "it's",
+			"start": 8.72,
+			"end": 8.87
+		},
+		{
+			"word": "how",
+			"start": 8.87,
+			"end": 9.045
+		},
+		{
+			"word": "we",
+			"start": 9.045,
+			"end": 9.17
+		},
+		{
+			"word": "transform",
+			"start": 9.17,
+			"end": 9.745
+		},
+		{
+			"word": "a",
+			"start": 9.745,
+			"end": 9.858
+		},
+		{
+			"word": "base",
+			"start": 9.858,
+			"end": 10.195
+		},
+		{
+			"word": "language",
+			"start": 10.195,
+			"end": 10.57
+		},
+		{
+			"word": "model",
+			"start": 10.57,
+			"end": 11.07
+		},
+		{
+			"word": "into",
+			"start": 11.07,
+			"end": 11.345
+		},
+		{
+			"word": "an",
+			"start": 11.345,
+			"end": 11.445
+		},
+		{
+			"word": "instruction-following",
+			"start": 11.445,
+			"end": 12.52
+		},
+		{
+			"word": "assistant.",
+			"start": 12.52,
+			"end": 13.733
+		},
+		{
+			"word": "In",
+			"start": 13.733,
+			"end": 13.87
+		},
+		{
+			"word": "this",
+			"start": 13.87,
+			"end": 14.045
+		},
+		{
+			"word": "section,",
+			"start": 14.045,
+			"end": 14.895
+		},
+		{
+			"word": "you'll",
+			"start": 14.895,
+			"end": 15.095
+		},
+		{
+			"word": "learn",
+			"start": 15.095,
+			"end": 15.37
+		},
+		{
+			"word": "to",
+			"start": 15.37,
+			"end": 15.52
+		},
+		{
+			"word": "fine-tune",
+			"start": 15.52,
+			"end": 16.157
+		},
+		{
+			"word": "SmolLM3",
+			"start": 16.157,
+			"end": 17.633,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "using",
+			"start": 17.633,
+			"end": 18.033
+		},
+		{
+			"word": "real-world",
+			"start": 18.033,
+			"end": 18.62
+		},
+		{
+			"word": "datasets",
+			"start": 18.62,
+			"end": 19.27
+		},
+		{
+			"word": "and",
+			"start": 19.27,
+			"end": 19.82
+		},
+		{
+			"word": "production-ready",
+			"start": 20.415,
+			"end": 21.103
+		},
+		{
+			"word": "tools.",
+			"start": 21.103,
+			"end": 21.99
+		},
+		{
+			"word": "What",
+			"start": 22.485,
+			"end": 22.598,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "is",
+			"start": 22.598,
+			"end": 22.71,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Supervised",
+			"start": 22.71,
+			"end": 23.235,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Fine-Tuning?",
+			"start": 23.235,
+			"end": 24.285,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "SFT",
+			"start": 24.78,
+			"end": 25.568,
+			"paragraphBreak": true
+		},
+		{
+			"word": "is",
+			"start": 25.568,
+			"end": 25.717
+		},
+		{
+			"word": "the",
+			"start": 25.717,
+			"end": 25.805
+		},
+		{
+			"word": "process",
+			"start": 25.805,
+			"end": 26.305
+		},
+		{
+			"word": "of",
+			"start": 26.305,
+			"end": 26.43
+		},
+		{
+			"word": "continuing",
+			"start": 26.43,
+			"end": 27.13
+		},
+		{
+			"word": "to",
+			"start": 27.13,
+			"end": 27.255
+		},
+		{
+			"word": "train",
+			"start": 27.255,
+			"end": 27.53
+		},
+		{
+			"word": "a",
+			"start": 27.53,
+			"end": 27.643
+		},
+		{
+			"word": "pre-trained",
+			"start": 27.643,
+			"end": 28.305
+		},
+		{
+			"word": "model",
+			"start": 28.305,
+			"end": 28.73
+		},
+		{
+			"word": "on",
+			"start": 28.73,
+			"end": 28.943
+		},
+		{
+			"word": "task-specific",
+			"start": 28.943,
+			"end": 29.83
+		},
+		{
+			"word": "datasets",
+			"start": 29.83,
+			"end": 30.643
+		},
+		{
+			"word": "with",
+			"start": 30.643,
+			"end": 30.868
+		},
+		{
+			"word": "labeled",
+			"start": 30.868,
+			"end": 31.305
+		},
+		{
+			"word": "examples.",
+			"start": 31.305,
+			"end": 32.58
+		},
+		{
+			"word": "Think",
+			"start": 32.58,
+			"end": 32.793
+		},
+		{
+			"word": "of",
+			"start": 32.793,
+			"end": 32.905
+		},
+		{
+			"word": "it",
+			"start": 32.905,
+			"end": 33.293
+		},
+		{
+			"word": "as",
+			"start": 33.293,
+			"end": 33.493
+		},
+		{
+			"word": "specialized",
+			"start": 33.493,
+			"end": 34.205
+		},
+		{
+			"word": "education:",
+			"start": 34.205,
+			"end": 35.33
+		},
+		{
+			"word": "Pre-training",
+			"start": 35.8,
+			"end": 36.463,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "teaches",
+			"start": 36.463,
+			"end": 36.95
+		},
+		{
+			"word": "the",
+			"start": 36.95,
+			"end": 37.088
+		},
+		{
+			"word": "model",
+			"start": 37.088,
+			"end": 37.488
+		},
+		{
+			"word": "general",
+			"start": 37.488,
+			"end": 37.925
+		},
+		{
+			"word": "language",
+			"start": 37.925,
+			"end": 38.375
+		},
+		{
+			"word": "understanding",
+			"start": 38.375,
+			"end": 39.438
+		},
+		{
+			"word": "(like",
+			"start": 39.438,
+			"end": 39.725
+		},
+		{
+			"word": "learning",
+			"start": 39.725,
+			"end": 40.1
+		},
+		{
+			"word": "to",
+			"start": 40.1,
+			"end": 40.225
+		},
+		{
+			"word": "read).",
+			"start": 40.225,
+			"end": 41.05
+		},
+		{
+			"word": "Supervised",
+			"start": 41.57,
+			"end": 42.258,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "fine-tuning",
+			"start": 42.258,
+			"end": 42.983
+		},
+		{
+			"word": "teaches",
+			"start": 42.983,
+			"end": 43.37
+		},
+		{
+			"word": "specific",
+			"start": 43.37,
+			"end": 43.87
+		},
+		{
+			"word": "skills",
+			"start": 43.87,
+			"end": 44.295
+		},
+		{
+			"word": "and",
+			"start": 44.295,
+			"end": 44.408
+		},
+		{
+			"word": "behaviors",
+			"start": 44.408,
+			"end": 45.408
+		},
+		{
+			"word": "(like",
+			"start": 45.408,
+			"end": 45.695
+		},
+		{
+			"word": "learning",
+			"start": 45.695,
+			"end": 46.095
+		},
+		{
+			"word": "to",
+			"start": 46.095,
+			"end": 46.195
+		},
+		{
+			"word": "do",
+			"start": 46.195,
+			"end": 46.37
+		},
+		{
+			"word": "a",
+			"start": 46.37,
+			"end": 46.445
+		},
+		{
+			"word": "specific",
+			"start": 46.445,
+			"end": 46.945
+		},
+		{
+			"word": "task).",
+			"start": 46.945,
+			"end": 47.845
+		},
+		{
+			"word": "The",
+			"start": 48.315,
+			"end": 48.427,
+			"paragraphBreak": true
+		},
+		{
+			"word": "key",
+			"start": 48.427,
+			"end": 48.69
+		},
+		{
+			"word": "insight",
+			"start": 48.69,
+			"end": 49.115
+		},
+		{
+			"word": "behind",
+			"start": 49.115,
+			"end": 49.515
+		},
+		{
+			"word": "SFT",
+			"start": 49.515,
+			"end": 50.34
+		},
+		{
+			"word": "is",
+			"start": 50.34,
+			"end": 50.49
+		},
+		{
+			"word": "that",
+			"start": 50.49,
+			"end": 50.628
+		},
+		{
+			"word": "we're",
+			"start": 50.628,
+			"end": 50.74
+		},
+		{
+			"word": "not",
+			"start": 50.74,
+			"end": 50.965
+		},
+		{
+			"word": "teaching",
+			"start": 50.965,
+			"end": 51.328
+		},
+		{
+			"word": "the",
+			"start": 51.328,
+			"end": 51.415
+		},
+		{
+			"word": "model",
+			"start": 51.415,
+			"end": 51.765
+		},
+		{
+			"word": "new",
+			"start": 51.765,
+			"end": 51.94
+		},
+		{
+			"word": "knowledge",
+			"start": 51.94,
+			"end": 52.365
+		},
+		{
+			"word": "from",
+			"start": 52.365,
+			"end": 52.565
+		},
+		{
+			"word": "scratch.",
+			"start": 52.565,
+			"end": 53.552
+		},
+		{
+			"word": "Instead,",
+			"start": 53.552,
+			"end": 54.465
+		},
+		{
+			"word": "we're",
+			"start": 54.465,
+			"end": 54.64
+		},
+		{
+			"word": "reshaping",
+			"start": 54.64,
+			"end": 55.265,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "how",
+			"start": 55.265,
+			"end": 55.44,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "existing",
+			"start": 55.44,
+			"end": 56.015,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "knowledge",
+			"start": 56.015,
+			"end": 56.44,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "is",
+			"start": 56.44,
+			"end": 56.565,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "applied.",
+			"start": 56.565,
+			"end": 57.64,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "The",
+			"start": 57.64,
+			"end": 57.74
+		},
+		{
+			"word": "pre-trained",
+			"start": 57.74,
+			"end": 58.265
+		},
+		{
+			"word": "model",
+			"start": 58.265,
+			"end": 58.652
+		},
+		{
+			"word": "already",
+			"start": 58.652,
+			"end": 59.04
+		},
+		{
+			"word": "understands",
+			"start": 59.04,
+			"end": 59.703
+		},
+		{
+			"word": "language,",
+			"start": 59.703,
+			"end": 60.503
+		},
+		{
+			"word": "grammar,",
+			"start": 60.503,
+			"end": 61.265
+		},
+		{
+			"word": "and",
+			"start": 61.265,
+			"end": 61.39
+		},
+		{
+			"word": "has",
+			"start": 61.39,
+			"end": 61.665
+		},
+		{
+			"word": "absorbed",
+			"start": 61.665,
+			"end": 62.203
+		},
+		{
+			"word": "vast",
+			"start": 62.203,
+			"end": 62.94
+		},
+		{
+			"word": "amounts",
+			"start": 63.585,
+			"end": 64.01
+		},
+		{
+			"word": "of",
+			"start": 64.01,
+			"end": 64.135
+		},
+		{
+			"word": "factual",
+			"start": 64.135,
+			"end": 64.573
+		},
+		{
+			"word": "information.",
+			"start": 64.573,
+			"end": 65.848
+		},
+		{
+			"word": "SFT",
+			"start": 65.848,
+			"end": 66.523
+		},
+		{
+			"word": "focuses",
+			"start": 66.523,
+			"end": 67.035
+		},
+		{
+			"word": "this",
+			"start": 67.035,
+			"end": 67.248
+		},
+		{
+			"word": "general",
+			"start": 67.248,
+			"end": 67.635
+		},
+		{
+			"word": "capability",
+			"start": 67.635,
+			"end": 68.41
+		},
+		{
+			"word": "toward",
+			"start": 68.41,
+			"end": 68.76
+		},
+		{
+			"word": "specific",
+			"start": 68.76,
+			"end": 69.31
+		},
+		{
+			"word": "application",
+			"start": 69.31,
+			"end": 69.935
+		},
+		{
+			"word": "patterns,",
+			"start": 69.935,
+			"end": 70.76
+		},
+		{
+			"word": "response",
+			"start": 70.76,
+			"end": 71.26
+		},
+		{
+			"word": "styles,",
+			"start": 71.26,
+			"end": 72.06
+		},
+		{
+			"word": "and",
+			"start": 72.06,
+			"end": 72.198
+		},
+		{
+			"word": "task-specific",
+			"start": 72.198,
+			"end": 73.048
+		},
+		{
+			"word": "requirements.",
+			"start": 73.048,
+			"end": 74.11
+		},
+		{
+			"word": "This",
+			"start": 74.605,
+			"end": 74.805,
+			"paragraphBreak": true
+		},
+		{
+			"word": "approach",
+			"start": 74.805,
+			"end": 75.268
+		},
+		{
+			"word": "is",
+			"start": 75.268,
+			"end": 75.405
+		},
+		{
+			"word": "effective",
+			"start": 75.405,
+			"end": 76.305
+		},
+		{
+			"word": "because",
+			"start": 76.305,
+			"end": 76.63
+		},
+		{
+			"word": "it",
+			"start": 76.63,
+			"end": 76.768
+		},
+		{
+			"word": "leverages",
+			"start": 76.768,
+			"end": 77.33
+		},
+		{
+			"word": "the",
+			"start": 77.33,
+			"end": 77.48
+		},
+		{
+			"word": "rich",
+			"start": 77.48,
+			"end": 77.78
+		},
+		{
+			"word": "representations",
+			"start": 77.78,
+			"end": 78.768
+		},
+		{
+			"word": "learned",
+			"start": 78.768,
+			"end": 79.155
+		},
+		{
+			"word": "during",
+			"start": 79.155,
+			"end": 79.455
+		},
+		{
+			"word": "pre-training",
+			"start": 79.455,
+			"end": 80.468
+		},
+		{
+			"word": "while",
+			"start": 80.468,
+			"end": 80.68
+		},
+		{
+			"word": "requiring",
+			"start": 80.68,
+			"end": 81.367
+		},
+		{
+			"word": "significantly",
+			"start": 81.367,
+			"end": 82.117
+		},
+		{
+			"word": "less",
+			"start": 82.117,
+			"end": 82.355
+		},
+		{
+			"word": "computational",
+			"start": 82.355,
+			"end": 83.105
+		},
+		{
+			"word": "resources",
+			"start": 83.105,
+			"end": 84.043
+		},
+		{
+			"word": "than",
+			"start": 84.043,
+			"end": 84.23
+		},
+		{
+			"word": "training",
+			"start": 84.23,
+			"end": 84.705
+		},
+		{
+			"word": "from",
+			"start": 84.705,
+			"end": 84.905
+		},
+		{
+			"word": "scratch.",
+			"start": 84.905,
+			"end": 86.043
+		},
+		{
+			"word": "The",
+			"start": 86.043,
+			"end": 86.18
+		},
+		{
+			"word": "model",
+			"start": 86.18,
+			"end": 86.555
+		},
+		{
+			"word": "learns",
+			"start": 86.555,
+			"end": 86.955
+		},
+		{
+			"word": "to",
+			"start": 86.955,
+			"end": 87.08
+		},
+		{
+			"word": "recognize",
+			"start": 87.08,
+			"end": 87.705
+		},
+		{
+			"word": "instruction",
+			"start": 87.705,
+			"end": 88.28
+		},
+		{
+			"word": "patterns,",
+			"start": 88.28,
+			"end": 89.23
+		},
+		{
+			"word": "maintain",
+			"start": 89.75,
+			"end": 90.3
+		},
+		{
+			"word": "conversation",
+			"start": 90.3,
+			"end": 91
+		},
+		{
+			"word": "context,",
+			"start": 91,
+			"end": 92.013
+		},
+		{
+			"word": "follow",
+			"start": 92.013,
+			"end": 92.413
+		},
+		{
+			"word": "safety",
+			"start": 92.413,
+			"end": 92.8
+		},
+		{
+			"word": "guidelines,",
+			"start": 92.8,
+			"end": 93.8
+		},
+		{
+			"word": "and",
+			"start": 93.8,
+			"end": 93.938
+		},
+		{
+			"word": "generate",
+			"start": 93.938,
+			"end": 94.388
+		},
+		{
+			"word": "responses",
+			"start": 94.388,
+			"end": 95.05
+		},
+		{
+			"word": "in",
+			"start": 95.05,
+			"end": 95.175
+		},
+		{
+			"word": "desired",
+			"start": 95.175,
+			"end": 95.7
+		},
+		{
+			"word": "formats.",
+			"start": 95.7,
+			"end": 96.625
+		},
+		{
+			"word": "Tip",
+			"start": 97.22,
+			"end": 97.67,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "Before",
+			"start": 98.39,
+			"end": 98.74,
+			"paragraphBreak": true
+		},
+		{
+			"word": "starting",
+			"start": 98.74,
+			"end": 99.178
+		},
+		{
+			"word": "SFT,",
+			"start": 99.178,
+			"end": 100.24
+		},
+		{
+			"word": "consider",
+			"start": 100.24,
+			"end": 100.74
+		},
+		{
+			"word": "whether",
+			"start": 100.74,
+			"end": 101.078
+		},
+		{
+			"word": "using",
+			"start": 101.078,
+			"end": 101.465
+		},
+		{
+			"word": "an",
+			"start": 101.465,
+			"end": 101.565
+		},
+		{
+			"word": "existing",
+			"start": 101.565,
+			"end": 102.14
+		},
+		{
+			"word": "instruction-tuned",
+			"start": 102.14,
+			"end": 102.99
+		},
+		{
+			"word": "model",
+			"start": 102.99,
+			"end": 103.503
+		},
+		{
+			"word": "with",
+			"start": 103.503,
+			"end": 103.728
+		},
+		{
+			"word": "well-crafted",
+			"start": 103.728,
+			"end": 104.44
+		},
+		{
+			"word": "prompts",
+			"start": 104.44,
+			"end": 105.078
+		},
+		{
+			"word": "would",
+			"start": 105.078,
+			"end": 105.29
+		},
+		{
+			"word": "suffice",
+			"start": 105.29,
+			"end": 105.79
+		},
+		{
+			"word": "for",
+			"start": 105.79,
+			"end": 105.915
+		},
+		{
+			"word": "your",
+			"start": 105.915,
+			"end": 106.04
+		},
+		{
+			"word": "use",
+			"start": 106.04,
+			"end": 106.265
+		},
+		{
+			"word": "case.",
+			"start": 106.265,
+			"end": 107.303
+		},
+		{
+			"word": "SFT",
+			"start": 107.303,
+			"end": 108.028
+		},
+		{
+			"word": "involves",
+			"start": 108.028,
+			"end": 108.503
+		},
+		{
+			"word": "significant",
+			"start": 108.503,
+			"end": 109.14
+		},
+		{
+			"word": "computational",
+			"start": 109.14,
+			"end": 109.915
+		},
+		{
+			"word": "resources",
+			"start": 109.915,
+			"end": 110.815
+		},
+		{
+			"word": "and",
+			"start": 110.815,
+			"end": 111.015
+		},
+		{
+			"word": "engineering",
+			"start": 111.015,
+			"end": 111.64
+		},
+		{
+			"word": "effort,",
+			"start": 111.64,
+			"end": 112.403
+		},
+		{
+			"word": "so",
+			"start": 112.403,
+			"end": 112.553
+		},
+		{
+			"word": "it",
+			"start": 112.553,
+			"end": 112.64
+		},
+		{
+			"word": "should",
+			"start": 112.64,
+			"end": 112.828
+		},
+		{
+			"word": "only",
+			"start": 112.828,
+			"end": 113.165
+		},
+		{
+			"word": "be",
+			"start": 113.165,
+			"end": 113.315
+		},
+		{
+			"word": "pursued",
+			"start": 113.315,
+			"end": 114.215
+		},
+		{
+			"word": "when",
+			"start": 114.835,
+			"end": 114.985
+		},
+		{
+			"word": "prompting",
+			"start": 114.985,
+			"end": 115.46
+		},
+		{
+			"word": "existing",
+			"start": 115.46,
+			"end": 115.935
+		},
+		{
+			"word": "models",
+			"start": 115.935,
+			"end": 116.423
+		},
+		{
+			"word": "proves",
+			"start": 116.423,
+			"end": 116.885
+		},
+		{
+			"word": "insufficient.",
+			"start": 116.885,
+			"end": 118.16
+		},
+		{
+			"word": "Learn",
+			"start": 118.16,
+			"end": 118.46
+		},
+		{
+			"word": "more",
+			"start": 118.46,
+			"end": 118.685
+		},
+		{
+			"word": "about",
+			"start": 118.685,
+			"end": 118.96
+		},
+		{
+			"word": "this",
+			"start": 118.96,
+			"end": 119.16
+		},
+		{
+			"word": "decision",
+			"start": 119.16,
+			"end": 119.585
+		},
+		{
+			"word": "process",
+			"start": 119.585,
+			"end": 120.322
+		},
+		{
+			"word": "in",
+			"start": 120.322,
+			"end": 120.423
+		},
+		{
+			"word": "the",
+			"start": 120.423,
+			"end": 120.523
+		},
+		{
+			"word": "Hugging",
+			"start": 120.523,
+			"end": 120.898
+		},
+		{
+			"word": "Face",
+			"start": 120.898,
+			"end": 121.372
+		},
+		{
+			"word": "LLM",
+			"start": 121.372,
+			"end": 121.885
+		},
+		{
+			"word": "Course.",
+			"start": 121.885,
+			"end": 122.71
+		}
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 239
+	},
+	"groupId": "supervised-fine-tuning",
+	"groupTitle": "Supervised Fine-Tuning",
+	"isFirstInGroup": true,
+	"audioFile": "supervised-fine-tuning-01.763f48e6.webm"
+}

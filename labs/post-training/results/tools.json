@@ -1,0 +1,137 @@
+{
+  "track": "tools",
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "seed": 42,
+  "steps": 56,
+  "backend": "mps",
+  "python": "3.12.11",
+  "seconds": 23.1,
+  "trainingLoss": 0.03208476582741631,
+  "predictions": [
+    {
+      "id": "tool-01",
+      "expected": {
+        "tool": "lookup_order",
+        "arguments": {
+          "order_id": "O-2301"
+        }
+      },
+      "baseline": "lookup_order O-2301",
+      "tuned": "{\"tool\": \"needs_review\", \"arguments\": {}}"
+    },
+    {
+      "id": "tool-02",
+      "expected": {
+        "tool": "refund_status",
+        "arguments": {
+          "refund_id": "R-7240"
+        }
+      },
+      "baseline": "lookup_order R-7240 needs_review()",
+      "tuned": "{\"tool\": \"refund_status\", \"arguments\": {\"refund_id\": \"R-7240\"}}"
+    },
+    {
+      "id": "tool-03",
+      "expected": {
+        "tool": "needs_review",
+        "arguments": {}
+      },
+      "baseline": "```json\n{\n  \"tool\": \"lookup_order\",\n  \"arguments\": {\n    \"order_id\": null\n  }\n}\n```",
+      "tuned": "{\"tool\": \"needs_review\", \"arguments\": {}}"
+    },
+    {
+      "id": "tool-04",
+      "expected": {
+        "tool": "lookup_order",
+        "arguments": {
+          "order_id": "O-2302"
+        }
+      },
+      "baseline": "lookup_order O-2302",
+      "tuned": "{\"tool\": \"needs_review\", \"arguments\": {}}"
+    },
+    {
+      "id": "tool-05",
+      "expected": {
+        "tool": "refund_status",
+        "arguments": {
+          "refund_id": "R-7241"
+        }
+      },
+      "baseline": "```json\n{\n  \"tool\": \"refund_status\",\n  \"arguments\": {\n    \"refund_id\": \"R-7241\"\n  }\n}\n```",
+      "tuned": "{\"tool\": \"refund_status\", \"arguments\": {\"refund_id\": \"R-7241\"}}"
+    },
+    {
+      "id": "tool-06",
+      "expected": {
+        "tool": "needs_review",
+        "arguments": {}
+      },
+      "baseline": "```json\n{\n  \"tool\": \"refund_status\",\n  \"arguments\": {\n    \"refund_id\": \"R-2303\"\n  }\n}\n```",
+      "tuned": "{\"tool\": \"needs_review\", \"arguments\": {}}"
+    },
+    {
+      "id": "tool-07",
+      "expected": {
+        "tool": "lookup_order",
+        "arguments": {
+          "order_id": "O-2303"
+        }
+      },
+      "baseline": "```json\n{\n  \"tool\": \"lookup_order\",\n  \"arguments\": {\n    \"order_id\": \"O-2303\"\n  }\n}\n```",
+      "tuned": "{\"tool\": \"needs_review\", \"arguments\": {}}"
+    },
+    {
+      "id": "tool-08",
+      "expected": {
+        "tool": "refund_status",
+        "arguments": {
+          "refund_id": "R-7242"
+        }
+      },
+      "baseline": "```json\n{\n  \"tool\": \"refund_status\",\n  \"arguments\": {\n    \"refund_id\": \"R-7242\"\n  }\n}\n```",
+      "tuned": "{\"tool\": \"refund_status\", \"arguments\": {\"refund_id\": \"R-7242\"}}"
+    },
+    {
+      "id": "tool-09",
+      "expected": {
+        "tool": "needs_review",
+        "arguments": {}
+      },
+      "baseline": "```json\n{\n  \"tool\": \"lookup_order\",\n  \"arguments\": {\n    \"order_id\": \"O-2301\"\n  }\n}\n```",
+      "tuned": "{\"tool\": \"needs_review\", \"arguments\": {}}"
+    },
+    {
+      "id": "tool-10",
+      "expected": {
+        "tool": "lookup_order",
+        "arguments": {
+          "order_id": "O-2304"
+        }
+      },
+      "baseline": "```json\n{\n  \"tool\": \"lookup_order\",\n  \"arguments\": {\n    \"order_id\": \"O-2304\"\n  }\n}\n```",
+      "tuned": "{\"tool\": \"lookup_order\", \"arguments\": {\"order_id\": \"O-2304\"}}"
+    },
+    {
+      "id": "tool-11",
+      "expected": {
+        "tool": "refund_status",
+        "arguments": {
+          "refund_id": "R-7243"
+        }
+      },
+      "baseline": "```json\n{\n  \"tool\": \"refund_status\",\n  \"arguments\": {\n    \"refund_id\": \"R-7243\"\n  }\n}\n```",
+      "tuned": "{\"tool\": \"refund_status\", \"arguments\": {\"refund_id\": \"R-7243\"}}"
+    },
+    {
+      "id": "tool-12",
+      "expected": {
+        "tool": "needs_review",
+        "arguments": {}
+      },
+      "baseline": "```json\n{\n  \"tool\": \"lookup_order\",\n  \"arguments\": {\n    \"order_id\": \"O-2304\"\n  }\n}\n```",
+      "tuned": "{\"tool\": \"needs_review\", \"arguments\": {}}"
+    }
+  ]
+}

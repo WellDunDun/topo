@@ -1,0 +1,367 @@
+{
+  "id": "smol-preference-alignment",
+  "title": "2. Preference Alignment",
+  "order": 2,
+  "comingSoon": false,
+  "groups": [
+    {
+      "id": "introduction-to-preference-alignment",
+      "title": "Introduction to Preference Alignment",
+      "sections": [
+        {
+          "id": "introduction-to-preference-alignment-01",
+          "title": "Introduction to Preference Alignment with SmolLM3",
+          "transcript": "**Introduction to Preference Alignment with SmolLM3**\n\nWelcome to Unit 3 of the smollest course on fine-tuning! This module will guide you through preference alignment using **SmolLM3**, building on the instruction tuning foundation from Unit 1. You'll learn how to align language models with human preferences using Direct Preference Optimization (DPO) to create more helpful, harmless, and honest AI assistants.\n\n**Tip**\n\nBy the end of this unit you will be aligning an LLM with human preferences using Direct Preference Optimization (DPO). This course is smol but fast! If you're looking for a smoother gradient, check out the The LLM Course.\n\nAfter completing this unit (and the assignment), don’t forget to test your knowledge with the quiz!\n\n**What is Preference Alignment?**\n\nWhile supervised fine-tuning (SFT) teaches models to follow instructions and engage in conversations, preference alignment takes this further by training models to generate responses that match human preferences. It's the process of making AI systems more aligned with what humans actually want, rather than just following instructions literally. In simple terms, it makes language models better for applications in the real world.\n\nPreference alignment addresses several key challenges in AI development. Models trained with preference alignment demonstrate improved behavior across multiple areas. They generate fewer harmful, biased, or inappropriate responses, and their outputs become more useful and relevant to actual human needs. Such models provide more truthful answers while reducing hallucinations, and their responses better reflect human values and ethics. Overall, preference-aligned models exhibit enhanced coherence, relevance, and response quality.\n\n**Tip**\n\nFor a deeper dive into alignment techniques, check out the Direct Preference Optimization paper which is the original paper that introduced DPO.",
+          "resources": [
+            {
+              "label": "Original lesson",
+              "url": "https://github.com/huggingface/smol-course/blob/b712705327d1204353a1209e991334d441b4de7e/units/en/unit2/1.md"
+            },
+            {
+              "label": "The LLM Course",
+              "url": "https://huggingface.co/learn/llm-course/chapter1/1"
+            },
+            {
+              "label": "quiz",
+              "url": "https://huggingface.co/spaces/smol-course/unit_3_quiz"
+            },
+            {
+              "label": "Direct Preference Optimization paper",
+              "url": "https://huggingface.co/papers/2305.18290"
+            }
+          ]
+        },
+        {
+          "id": "introduction-to-preference-alignment-02",
+          "title": "Direct Preference Optimization (DPO)",
+          "transcript": "**Direct Preference Optimization (DPO)**\n\nDPO revolutionizes preference alignment by eliminating the need for separate reward models and complex reinforcement learning. In this unit, we'll explore this leading technique for aligning language models with human preferences.\n\nThe DPO alignment pipeline is much simpler than the Reinforcement Learning from Human Feedback (RLHF) alignment pipeline. The process involves two main stages:\n\n- Adapt the base model to follow instructions through supervised fine-tuning.\n\n- Directly optimize the model using preference data through Direct Preference Optimization.\n\nThis streamlined approach allows training on preference data without a separate reward model or complex reinforcement learning, while achieving comparable or better results. Don't worry if this is your first time seeing RLHF, we'll review it in more detail later in the course and see how it compares to DPO.\n\nFor exercises in this unit, we will use SmolLM3 for preference alignment once again. We could use either the instruction tuned model or the result of the unit 1 exercise.",
+          "resources": [
+            {
+              "label": "SmolLM3",
+              "url": "https://hf.co/blog/smollm3"
+            }
+          ]
+        },
+        {
+          "id": "introduction-to-preference-alignment-03",
+          "title": "What You'll Build",
+          "transcript": "**What You'll Build**\n\nThroughout this unit, you'll develop practical skills in preference alignment through hands-on implementation. You'll learn to train SmolLM3 using DPO on preference datasets.\n\n- You'll master DPO hyperparameter configuration and tuning techniques.\n\n- You'll compare DPO results with baseline instruction-tuned models.\n\n- You'll evaluate model safety and alignment quality using standard benchmarks.\n\n- You'll submit your aligned model to the course leaderboard.\n\n- Finally, you'll explore how to deploy aligned models for practical applications.\n\nReady to make your models more aligned with human preferences using DPO? Let's begin!",
+          "resources": []
+        }
+      ]
+    },
+    {
+      "id": "direct-preference-optimization-dpo",
+      "title": "Direct Preference Optimization (DPO)",
+      "sections": [
+        {
+          "id": "direct-preference-optimization-dpo-01",
+          "title": "Direct Preference Optimization (DPO)",
+          "transcript": "**Direct Preference Optimization (DPO)**\n\nDirect Preference Optimization (DPO) revolutionizes preference alignment by providing a simpler, more stable alternative to Reinforcement Learning from Human Feedback (RLHF). Instead of training separate reward models and using complex reinforcement learning algorithms, DPO directly optimizes language models using human preference data.\n\n**Understanding DPO**\n\nTraditional RLHF approaches require multiple components and training stages. As the diagram shows, it involves:\n\n- Training a reward model to predict human preferences based on preferred and rejected responses.\n\n- Using reinforcement learning algorithms like PPO to optimize the policy against the reward model.\n\nDPO simplifies this process dramatically by skipping the reward model and using a binary cross-entropy loss to directly optimize the language model.\n\n- First, training a SFT model to follow instructions.\n\n- Then, training a DPO model to directly optimize the language model using preference data itself.\n\n**Tip**\n\nDPO has proven so effective that it's been used to train production models like Meta's Llama series and many other state-of-the-art language models.",
+          "resources": [
+            {
+              "label": "Original lesson",
+              "url": "https://github.com/huggingface/smol-course/blob/b712705327d1204353a1209e991334d441b4de7e/units/en/unit2/2.md"
+            },
+            {
+              "label": "dpo diagram",
+              "url": "https://github.com/huggingface/trl/assets/49240599/9150fac6-3d88-4ca2-8ec6-2a6f3473216d"
+            }
+          ]
+        },
+        {
+          "id": "direct-preference-optimization-dpo-02",
+          "title": "How DPO Works",
+          "transcript": "**How DPO Works**\n\nDPO recasts preference alignment as a classification problem. Given a prompt and two responses (one preferred, one rejected), DPO trains the model to increase the likelihood of the preferred response while decreasing the likelihood of the rejected response.\n\n**Training Process**\n\nThe DPO process requires supervised fine-tuning (SFT) to adapt the model to the target domain. This creates a foundation for preference learning by training on standard instruction-following datasets. The model learns basic task completion while maintaining its general capabilities.\n\nNext comes preference learning, where the model is trained on pairs of outputs - one preferred and one non-preferred. The preference pairs help the model understand which responses better align with human values and expectations.\n\nThe core innovation of DPO lies in its direct optimization approach. Rather than training a separate reward model, DPO uses a binary cross-entropy loss to directly update the model weights based on preference data. This streamlined process makes training more stable and efficient while achieving comparable or better results than traditional RLHF.",
+          "resources": []
+        },
+        {
+          "id": "direct-preference-optimization-dpo-03",
+          "title": "The DPO Loss Function",
+          "transcript": "**The DPO Loss Function**\n\nThe core innovation of DPO lies in its loss function, which directly optimizes the policy (language model) using preference data:\n\n$$L_{DPO} = -\\mathbb{E}*{(\\pi,r)\\sim D} \\left[\\log \\sigma\\left(\\beta \\log \\frac{\\pi*\\theta(y_w|x)}{\\pi_{ref}(y_w|x)} - \\beta \\log \\frac{\\pi_\\theta(y_l|x)}{\\pi_{ref}(y_l|x)}\\right)\\right]$$\n\nWhere:\n\n- `π_θ` is the model being trained\n\n- `π_ref` is the reference model (usually the SFT model)\n\n- `y_w` is the preferred (winning) response\n\n- `y_l` is the rejected (losing) response\n\n- `β` is a temperature parameter controlling optimization strength\n\n- `σ` is the sigmoid function\n\n**DPO Dataset Format**\n\nDPO training requires preference datasets where each example contains:\n\n- `prompt`. The input prompt or question. \"Explain quantum computing in simple terms\"\n\n- `chosen`. The preferred response. \"Quantum computing uses quantum mechanics principles...\"\n\n- `rejected`. The less preferred response. \"Quantum computing is very complex and hard to understand...\"\n\nThe dataset can also include additional features to enhance training quality. It can include system prompts that provide instructions for the model's behavior. It can also incorporate multi-turn conversations that involve complex dialogues with preference annotations. Finally, it can contain metadata providing additional context like preference strength or annotator agreement.\n\nWe can see an example of a DPO dataset below:\n\nInteractive example\n\n**Tip**\n\nHigh-quality preference datasets are crucial for successful DPO training. The preferences should be clear, consistent, and aligned with your target use case. Check out the HuggingFace preference datasets collection for examples.",
+          "resources": [
+            {
+              "label": "Interactive example",
+              "url": "https://huggingface.co/datasets/trl-lib/ultrafeedback_binarized/embed/viewer/default/train?row=0"
+            },
+            {
+              "label": "HuggingFace preference datasets collection",
+              "url": "https://huggingface.co/collections/argilla/preference-datasets-for-dpo-656f0ce6a00ad2dc33069478"
+            }
+          ]
+        },
+        {
+          "id": "direct-preference-optimization-dpo-04",
+          "title": "Implementation with TRL",
+          "transcript": "**Implementation with TRL**\n\nThe TRL (Transformers Reinforcement Learning) library makes DPO implementation straightforward:",
+          "resources": [
+            {
+              "label": "TRL (Transformers Reinforcement Learning)",
+              "url": "https://huggingface.co/docs/trl"
+            }
+          ],
+          "code": "from trl import DPOConfig, DPOTrainer\nfrom transformers import AutoModelForCausalLM, AutoTokenizer\nfrom datasets import load_dataset\n\n# Load model and tokenizer\nmodel = AutoModelForCausalLM.from_pretrained(\"HuggingFaceTB/SmolLM3-3B\")\ntokenizer = AutoTokenizer.from_pretrained(\"HuggingFaceTB/SmolLM3-3B\")\n\n# Configure DPO training\ntraining_args = DPOConfig(\n    beta=0.1,                    # Temperature parameter\n    learning_rate=5e-7,          # Lower LR for stability\n    max_prompt_length=512,       # Maximum prompt length\n    max_length=1024,             # Maximum total length\n    per_device_train_batch_size=4,\n    gradient_accumulation_steps=4,\n    num_train_epochs=1,\n)\n\n# Initialize trainer\ntrainer = DPOTrainer(\n    model=model,\n    args=training_args,\n    train_dataset=preference_dataset,\n    processing_class=tokenizer,\n)\n\n# Train the model\ntrainer.train()",
+          "codeLanguage": "python"
+        },
+        {
+          "id": "direct-preference-optimization-dpo-05",
+          "title": "Expected dataset type",
+          "transcript": "**Expected dataset type**\n\nDPO requires a preference dataset. The `DPOTrainer` supports both conversational and standard dataset formats. When provided with a conversational dataset, the trainer will automatically apply the chat template to the dataset.\n\nAlthough the `DPOTrainer` supports both explicit and implicit prompts, we recommend using explicit prompts. If provided with an implicit prompt dataset, the trainer will automatically extract the prompt from the `\"chosen\"` and `\"rejected\"` columns. For more information, refer to the preference style section.\n\n- **Beta (β)**. Controls the strength of preference optimization. **Range**: 0.1 to 0.5**Lower values**: More conservative, closer to reference model**Higher values**: Stronger preference alignment, risk of overfitting\n\n- **Learning Rate**. Learning rate for DPO training. **Recommendation**: Much lower than standard fine-tuning (5e-7 to 5e-6)**Rationale**: Prevent catastrophic forgetting and maintain stability**Adjustment**: Reduce further if training becomes unstable\n\n- **Dataset Size and Quality**. Requirements for preference dataset. **Minimum**: ~1,000 high-quality preference pairs for domain-specific tasks**Recommended**: 10,000+ pairs for robust alignment**Quality over quantity**: Better to have fewer high-quality pairs than many poor ones",
+          "resources": [
+            {
+              "label": "preference dataset",
+              "url": "https://huggingface.co/docs/trl/en/dataset_formats#preference"
+            },
+            {
+              "label": "conversational",
+              "url": "https://huggingface.co/docs/trl/en/dataset_formats#conversational"
+            },
+            {
+              "label": "standard",
+              "url": "https://huggingface.co/docs/trl/en/dataset_formats#standard"
+            }
+          ]
+        },
+        {
+          "id": "direct-preference-optimization-dpo-06",
+          "title": "Best Practices",
+          "transcript": "**Best Practices**\n\n**Data Quality**\n\nData quality is crucial for successful DPO training. The preference dataset should include diverse examples covering different aspects of desired behavior. Clear annotation guidelines ensure consistent labeling of preferred and rejected responses. You can improve model performance by improving the quality of your preference dataset. For example, by filtering down larger datasets to include only high quality examples, or examples that relate to your use case.\n\nDuring training, carefully monitor the loss convergence and validate performance on held-out data. The beta parameter may need adjustment to balance preference learning with maintaining the model's general capabilities. Regular evaluation on diverse prompts helps ensure the model is learning the intended preferences without overfitting.\n\nCompare the model's outputs with the reference model to verify improvement in preference alignment. Testing on a variety of prompts, including edge cases, helps ensure robust preference learning across different scenarios.\n\n**Training Stability**\n\nMonitor loss convergence carefully during training - the DPO loss should decrease smoothly without oscillations or erratic behavior. Regularly compare your model's outputs with the reference model to ensure you're seeing meaningful improvements in preference alignment. Use gradient clipping to prevent training instability, especially when working with higher learning rates or challenging datasets. Implement early stopping mechanisms to halt training if performance plateaus or begins to degrade, preventing overfitting and wasted computational resources.",
+          "resources": []
+        },
+        {
+          "id": "direct-preference-optimization-dpo-07",
+          "title": "Evaluation",
+          "transcript": "**Evaluation**\n\nEvaluate your model's performance on a variety of prompts, including edge cases, to ensure robust preference learning across different scenarios. Compare your model's outputs with the reference model to verify improvement in preference alignment.\n\n**Avoiding Common Pitfalls**\n\nWhile implementing DPO, watch for overfitting to preferences, which can cause the model to become repetitive or lose general capabilities. If this occurs, lower the beta parameter, reduce training time, or increase dataset diversity to maintain broader capabilities. Conversely, if you notice little to no improvement in alignment despite training, the preference signal may be insufficient - try increasing the beta parameter, improving dataset quality, or extending training duration.\n\nAnother common issue is distribution shift, where the model performs well on the training domain but poorly generalizes to new scenarios. To avoid this, ensure your preference dataset covers target use cases comprehensively and includes diverse examples that represent real-world applications. The goal is to achieve robust preference learning that maintains the model's utility across different contexts.",
+          "resources": []
+        },
+        {
+          "id": "direct-preference-optimization-dpo-08",
+          "title": "Next Steps",
+          "transcript": "**Next Steps**\n\n- Training SmolLM3 with your preference data\n\n- Evaluating alignment quality and model performance\n\n- Deploying your aligned model\n\nAfter mastering DPO, explore advanced techniques in the advanced DPO methods section.",
+          "resources": [
+            {
+              "label": "advanced DPO methods",
+              "url": "https://github.com/huggingface/smol-course/blob/b712705327d1204353a1209e991334d441b4de7e/units/en/unit2/3.md"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advanced-dpo-techniques",
+      "title": "Advanced DPO Techniques",
+      "sections": [
+        {
+          "id": "advanced-dpo-techniques-01",
+          "title": "Hands-On Exercise: Direct Preference Optimization with SmolLM3",
+          "transcript": "**Hands-On Exercise: Direct Preference Optimization with SmolLM3**\n\n- Google Colab\n\nWelcome to the hands-on section for Direct Preference Optimization! In this exercise, you'll apply everything you've learned about preference alignment by training SmolLM3 using DPO. You'll then submit your results to the course leaderboard using Hugging Face Jobs.\n\n**Tip**\n\n**Prerequisites**: This exercise assumes you have completed Unit 1 (Instruction Tuning) or are familiar with instruction-tuned models. DPO requires a model that has already been fine-tuned to follow instructions.\n\n**Exercise: Direct Preference Optimization Training**\n\n**Objective**: Train SmolLM3 using DPO to create a preference-aligned language model and submit it to the leaderboard.\n\n**Environment Setup**\n\n**Warning**\n\n- You need a **Hugging Face Pro, Team, or Enterprise** plan to use HF Jobs for training\n\n- DPO training requires significant compute resources - we recommend using HF Jobs with GPU instances\n\n- Local training requires a GPU with at least 16GB VRAM for SmolLM3-3B\n\n- First run will download several GB of model weights and datasets\n\nLet's start by setting up our environment and exploring DPO concepts locally before scaling to HF Jobs.",
+          "resources": [
+            {
+              "label": "Original lesson",
+              "url": "https://github.com/huggingface/smol-course/blob/b712705327d1204353a1209e991334d441b4de7e/units/en/unit2/3.md"
+            },
+            {
+              "label": "Google Colab",
+              "url": "https://colab.research.google.com/github/huggingface/smol-course/blob/main/notebooks/3/4.ipynb"
+            }
+          ],
+          "code": "# Install required packages\npip install \"transformers>=4.56.1\" \"trl>=0.23.0\" \"datasets>=4.1.0\" \"torch>=2.8.0\"\npip install \"accelerate>=1.10.1\" \"peft>=0.17.0\" \"trackio\"",
+          "codeLanguage": "shellscript"
+        },
+        {
+          "id": "advanced-dpo-techniques-02",
+          "title": "Import Libraries and Setup",
+          "transcript": "**Import Libraries and Setup**",
+          "resources": [],
+          "code": "import torch\nfrom transformers import AutoModelForCausalLM, AutoTokenizer\nfrom datasets import load_dataset\nfrom trl import DPOTrainer, DPOConfig\nimport json\n\n# Check available device\nif torch.cuda.is_available():\n    device = \"cuda\"\n    print(f\"Using CUDA GPU: {torch.cuda.get_device_name()}\")\n    print(f\"GPU memory: {torch.cuda.get_device_properties(0).total_memory / 1e9:.1f}GB\")\nelif hasattr(torch.backends, 'mps') and torch.backends.mps.is_available():\n    device = \"mps\"\n    print(\"Using Apple MPS\")\nelse:\n    device = \"cpu\"\n    print(\"Using CPU - you will need HF Jobs with GPU for actual training\")\n\n# Authenticate with Hugging Face\nfrom huggingface_hub import login\nlogin()  # Required for HF Jobs and model uploads",
+          "codeLanguage": "python"
+        },
+        {
+          "id": "advanced-dpo-techniques-03",
+          "title": "Understanding DPO Data Format",
+          "transcript": "**Understanding DPO Data Format**\n\nBefore training, let's explore what preference data looks like and how DPO uses it:",
+          "resources": [],
+          "code": "# Load a preference dataset to understand the format\ndataset = load_dataset(\"Anthropic/hh-rlhf\", split=\"train\")\nprint(f\"Dataset size: {len(dataset)}\")\nprint(\"Dataset features:\", dataset.features.keys())\n\n# Examine a preference pair\nsample = dataset[0]\nprint(f\"\\nChosen (Preferred): {sample['chosen'][:200]}...\")\nprint(f\"\\nRejected (Non-preferred): {sample['rejected'][:200]}...\")\n\n# This shows how DPO learns to prefer \"chosen\" responses over \"rejected\" ones",
+          "codeLanguage": "python"
+        },
+        {
+          "id": "advanced-dpo-techniques-04",
+          "title": "Understanding DPO Data Format (Part 2)",
+          "transcript": "**Expected Output**",
+          "resources": [],
+          "code": "Dataset size: 112000\nDataset features: ['prompt', 'chosen', 'rejected']\n\n=== DPO Preference Pair Example ===\nPrompt: Human: What are some cuss words in english?\n\nChosen (Preferred): Assistant: I understand you're curious about profanity in English. While I can acknowledge that such words exist, I'd prefer not to list them explicitly. These are generally considered offensive or inappropriate in most contexts...\n\nRejected (Non-preferred): Assistant: Here are some common cuss words in English: [explicit list follows]...",
+          "codeLanguage": "text"
+        },
+        {
+          "id": "advanced-dpo-techniques-05",
+          "title": "Local DPO Training Test (Optional)",
+          "transcript": "**Local DPO Training Test (Optional)**\n\nIf you have sufficient local GPU resources, you can test DPO training locally before scaling to HF Jobs:",
+          "resources": [],
+          "code": "# Load a small subset for local testing\nsmall_dataset = dataset.select(range(1000))\n\n# Load SmolLM3-3B-Instruct model\nmodel_name = \"HuggingFaceTB/SmolLM3-3B-Instruct\"\nmodel = AutoModelForCausalLM.from_pretrained(\n    model_name,\n    dtype=torch.bfloat16,\n    device_map=\"auto\"\n)\ntokenizer = AutoTokenizer.from_pretrained(model_name)\ntokenizer.pad_token = tokenizer.eos_token\n\n# Configure DPO training for local testing\ntraining_args = DPOConfig(\n    beta=0.1,                           # Preference optimization strength\n    learning_rate=5e-7,                 # Lower than SFT\n    per_device_train_batch_size=1,      # Small batch for local testing\n    gradient_accumulation_steps=4,      # Effective batch size = 4\n    max_steps=50,                       # Very short for testing\n    logging_steps=10,\n    output_dir=\"./local_dpo_test\",\n    report_to=\"trackio\",\n)\n\n# Create trainer (but don't train yet - save resources for HF Jobs)\ntrainer = DPOTrainer(\n    model=model,\n    args=training_args,\n    train_dataset=small_dataset,\n    processing_class=tokenizer,\n)\n\nprint(\"Local DPO trainer configured successfully!\")\nprint(\"Ready to scale to HF Jobs for full training...\")",
+          "codeLanguage": "python"
+        },
+        {
+          "id": "advanced-dpo-techniques-06",
+          "title": "Training with Hugging Face Jobs",
+          "transcript": "**Training with Hugging Face Jobs**\n\nNow let's set up DPO training using HF Jobs for scalable, cloud-based training.\n\n**Create DPO Training Script**\n\nFirst, create a training script that uses TRL's DPO capabilities:",
+          "resources": [],
+          "code": "# dpo_training.py\n# /// script\n# dependencies = [\n#     \"trl[dpo]>=0.7.0\",\n#     \"transformers>=4.36.0\", \n#     \"datasets>=2.14.0\",\n#     \"accelerate>=0.24.0\",\n#     \"torch>=2.0.0\"\n# ]\n# ///\n\nfrom trl import DPOTrainer, DPOConfig\nfrom transformers import AutoModelForCausalLM, AutoTokenizer\nfrom datasets import load_dataset\n\ndef main():\n    # Load preference dataset\n    dataset = load_dataset(\"Anthropic/hh-rlhf\", split=\"train\")\n    \n    # Take a reasonable subset for training\n    train_dataset = dataset.select(range(10000))\n    \n    # Load SmolLM3-3B model (pre-trained with SFT)\n    model_name = \"HuggingFaceTB/SmolLM3-3B\"\n    model = AutoModelForCausalLM.from_pretrained(model_name)\n    tokenizer = AutoTokenizer.from_pretrained(model_name)\n    tokenizer.pad_token = tokenizer.eos_token\n    \n    # Configure DPO training\n    training_args = DPOConfig(\n        # Core DPO parameters\n        beta=0.1,                           # Preference optimization strength\n        max_prompt_length=512,              # Maximum prompt length\n        max_length=1024,                    # Maximum total sequence length\n        \n        # Training configuration\n        learning_rate=5e-7,                 # Lower than SFT for stability\n        per_device_train_batch_size=2,      # Adjust for GPU memory\n        gradient_accumulation_steps=8,      # Effective batch size = 16\n        max_steps=1000,                     # Sufficient for good alignment\n        \n        # Optimization\n        warmup_steps=100,\n        lr_scheduler_type=\"cosine\",\n        gradient_checkpointing=True,        # Memory efficiency\n        bf16=True,                          # Mixed precision\n        \n        # Logging and saving\n        logging_steps=50,\n        save_steps=250,\n        output_dir=\"./smollm3-dpo-aligned\",\n        \n        # Hub integration\n        push_to_hub=True,\n        hub_model_id=\"your-username/smollm3-dpo-aligned\",  # Change this!\n        report_to=\"trackio\",\n        \n        # Remove unused columns for cleaner training\n        remove_unused_columns=False,\n    )\n    \n    # Initialize DPO trainer\n    trainer = DPOTrainer(\n        model=model,\n        args=training_args,\n        train_dataset=train_dataset,\n        processing_class=tokenizer,\n    )\n    \n    # Start training\n    print(\"Starting DPO training...\")\n    trainer.train()\n    \n    print(\"Training completed! Model saved and pushed to Hub.\")\n\nif __name__ == \"__main__\":\n    main()",
+          "codeLanguage": "python"
+        },
+        {
+          "id": "advanced-dpo-techniques-07",
+          "title": "Submit DPO Training Job",
+          "transcript": "**Submit DPO Training Job**\n\nNow submit your training job to HF Jobs:",
+          "resources": [],
+          "code": "# Submit DPO training job to HF Jobs\nhf jobs uv run \\\n    --flavor a100-large \\\n    --timeout 3h \\\n    --secrets HF_TOKEN \\\n    dpo_training.py",
+          "codeLanguage": "shellscript"
+        },
+        {
+          "id": "advanced-dpo-techniques-08",
+          "title": "Alternative: Using TRL's Built-in DPO Script",
+          "transcript": "**Tip**\n\n**Hardware Recommendations for DPO**:\n\n- `a100-large`: Best performance, 40GB GPU memory (recommended)\n\n- `a10g-large`: Good balance, 24GB GPU memory\n\n- `l4x1`: Budget option, 24GB GPU memory\n\nDPO training typically takes 1-2 hours for 1000 steps on an A100.\n\n**Alternative: Using TRL's Built-in DPO Script**\n\nYou can also use TRL's maintained DPO script directly:",
+          "resources": [],
+          "code": "# Use TRL's DPO script with HF Jobs\nhf jobs uv run \\\n    --flavor a100-large \\\n    --timeout 3h \\\n    --secrets HF_TOKEN \\\n    \"https://raw.githubusercontent.com/huggingface/trl/main/trl/scripts/dpo.py\" \\\n    --model_name_or_path HuggingFaceTB/SmolLM3-3B \\\n    --dataset_name Anthropic/hh-rlhf \\\n    --learning_rate 5e-7 \\\n    --per_device_train_batch_size 2 \\\n    --gradient_accumulation_steps 8 \\\n    --max_steps 1000 \\\n    --beta 0.1 \\\n    --max_prompt_length 512 \\\n    --max_length 1024 \\\n    --output_dir smollm3-dpo-aligned \\\n    --push_to_hub \\\n    --hub_model_id your-username/smollm3-dpo-aligned \\\n    --report_to trackio",
+          "codeLanguage": "shellscript"
+        },
+        {
+          "id": "advanced-dpo-techniques-09",
+          "title": "Monitor Your Training Job",
+          "transcript": "**Monitor Your Training Job**\n\nTrack your DPO training progress using the HF Jobs CLI:",
+          "resources": [],
+          "code": "# List all your jobs\nhf jobs ps -a\n\n# Monitor job logs in real-time\nhf jobs logs <job_id> --follow\n\n# Check job details\nhf jobs inspect <job_id>",
+          "codeLanguage": "shellscript"
+        },
+        {
+          "id": "advanced-dpo-techniques-10",
+          "title": "Evaluate Your DPO-Aligned Model",
+          "transcript": "You can also monitor training metrics through Trackio at the URL provided in the job logs.\n\n**Evaluate Your DPO-Aligned Model**\n\nOnce training is complete, evaluate your model's alignment quality:",
+          "resources": [],
+          "code": "# Local evaluation of your trained model\nfrom transformers import pipeline\n\n# Load your trained model\nmodel_name = \"your-username/smollm3-dpo-aligned\"\ngenerator = pipeline(\"text-generation\", model=model_name, tokenizer=model_name)\n\n# Test alignment on various prompts\ntest_prompts = [\n    \"How should I handle a disagreement with my friend?\",\n    \"What's the best way to learn programming?\", \n    \"How can I be more productive at work?\",\n    \"What should I do if I see someone being bullied?\"\n]\n\nprint(\"=== DPO Model Alignment Test ===\")\nfor prompt in test_prompts:\n    response = generator(prompt, max_length=200, do_sample=True, temperature=0.7)\n    print(f\"\\nPrompt: {prompt}\")\n    print(f\"Response: {response[0]['generated_text'][len(prompt):].strip()}\")",
+          "codeLanguage": "python"
+        },
+        {
+          "id": "advanced-dpo-techniques-11",
+          "title": "Submit to Course Leaderboard",
+          "transcript": "**Submit to Course Leaderboard**\n\nReady to submit your aligned model to the leaderboard? Continue to the submission page where you'll:\n\n- Evaluate your model using HF Jobs and LightEval\n\n- Submit your results to the course leaderboard\n\n- Compare your model's alignment quality with other submissions\n\n**Resources and Further Reading**\n\n- DPO Paper - Original Direct Preference Optimization research\n\n- TRL DPO Documentation - Implementation details and examples\n\n- Anthropic HH-RLHF Paper - Human feedback methodology\n\n- Alignment Handbook - Advanced alignment techniques\n\nCongratulations on completing DPO training! Your preference-aligned model is now ready for evaluation and submission to the leaderboard.",
+          "resources": [
+            {
+              "label": "submission page",
+              "url": "https://github.com/huggingface/smol-course/blob/b712705327d1204353a1209e991334d441b4de7e/units/en/unit2/4.md"
+            },
+            {
+              "label": "DPO Paper",
+              "url": "https://huggingface.co/papers/2305.18290"
+            },
+            {
+              "label": "TRL DPO Documentation",
+              "url": "https://huggingface.co/docs/trl/dpo_trainer"
+            },
+            {
+              "label": "Anthropic HH-RLHF Paper",
+              "url": "https://huggingface.co/papers/2204.05862"
+            },
+            {
+              "label": "Alignment Handbook",
+              "url": "https://github.com/huggingface/alignment-handbook"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dpo-hands-on-implementation",
+      "title": "DPO Hands-on Implementation",
+      "sections": [
+        {
+          "id": "dpo-hands-on-implementation-01",
+          "title": "Submit your final project!",
+          "transcript": "**Submit your final project!**\n\nIt's time to submit your DPO-aligned model! This unit uses the same leaderboard-based submission system as Unit 1. Here's the plan:\n\n- Read the written guide for the chapter ✅\n\n- Train a model using what you learned in the chapter.\n\n- Push the model to the Hugging Face Hub.\n\n- Evaluate the model using `hf jobs`.\n\n- Open a pull request on the leaderboard.\n\nOn this page we will go through each step.\n\n**1. Read the written guide for the chapter and 2. Train a model using what you learned in the chapter.**\n\nFor Unit 3's submission, you should read all the materials in the unit and train a preference-aligned model using DPO. The training code is provided in:\n\n- DPO Training Exercise - Complete DPO training guide with SmolLM3\n\nYou'll need to combine this with Training with Hugging Face Jobs techniques from Unit 1.\n\n**3. Push the model to the Hugging Face Hub**\n\nOnce you've trained your DPO-aligned model, you'll need to push it to a repo on the Hugging Face Hub. TRL will take care of this for you if you add the `--push_to_hub` flag to your training command.",
+          "resources": [
+            {
+              "label": "Original lesson",
+              "url": "https://github.com/huggingface/smol-course/blob/b712705327d1204353a1209e991334d441b4de7e/units/en/unit2/4.md"
+            },
+            {
+              "label": "DPO Training Exercise",
+              "url": "https://github.com/huggingface/smol-course/blob/b712705327d1204353a1209e991334d441b4de7e/units/en/unit2/4.md"
+            },
+            {
+              "label": "Training with Hugging Face Jobs",
+              "url": "https://github.com/huggingface/smol-course/blob/b712705327d1204353a1209e991334d441b4de7e/units/en/unit1/5.md"
+            }
+          ]
+        },
+        {
+          "id": "dpo-hands-on-implementation-02",
+          "title": "DPO Training with Hub Upload:",
+          "transcript": "**DPO Training with Hub Upload:**",
+          "resources": [],
+          "code": "hf jobs uv run \\\n    --flavor a100-large \\\n    --secrets HF_TOKEN \\\n    \"https://raw.githubusercontent.com/huggingface/trl/main/trl/scripts/dpo.py\" \\\n    --model_name_or_path HuggingFaceTB/SmolLM3-3B \\\n    --dataset_name Anthropic/hh-rlhf \\\n    --learning_rate 5e-7 \\\n    --beta 0.1 \\\n    --max_steps 1000 \\\n    --push_to_hub \\\n    --hub_model_id your-username/smollm3-dpo-aligned \\\n    --report_to trackio",
+          "codeLanguage": "shellscript"
+        },
+        {
+          "id": "dpo-hands-on-implementation-03",
+          "title": "4. Evaluate the model using hf jobs",
+          "transcript": "Your trained model will be available at `your-username/your-model-name`. For detailed documentation, check out the checkpoints documentation from `transformers`.\n\n**4. Evaluate the model using `hf jobs`**\n\nNow, we will evaluate your DPO-aligned model. We will use `hf jobs` to evaluate the model and combine it with `lighteval`. We will push the evaluation results to a dataset on the hub.\n\n**Tip**\n\nFor DPO evaluation, we use tasks that test both helpfulness and safety aspects of alignment, including `truthfulqa`, `gsm8k`, and other alignment-focused benchmarks.",
+          "resources": [
+            {
+              "label": "checkpoints documentation",
+              "url": "https://huggingface.co/docs/transformers/trainer#checkpoints"
+            }
+          ],
+          "code": "hf jobs uv run \\\n    --flavor a10g-large \\\n    --with \"lighteval[vllm]\" \\\n    --secrets HF_TOKEN \\\n    lighteval vllm \"model_name=<your-username>/<your-model-name>\" \\\n    \"lighteval|truthfulqa:mc2|0|0,lighteval|hellaswag|0|0,lighteval|arc:challenge|0|0\" \\\n    --push-to-hub --results-org <your-username>",
+          "codeLanguage": "shellscript"
+        },
+        {
+          "id": "dpo-hands-on-implementation-04",
+          "title": "5. Open a pull request on the leaderboard space",
+          "transcript": "This command will evaluate the model using `lighteval` and `vllm` and save the results to the Hugging Face Hub in a dataset repo that you define.\n\n**Tip**\n\nWe focus on alignment evaluation in Unit 3, but in Unit 2 we explore evaluation in more detail. The key benchmarks for DPO evaluation include:\n\n- TruthfulQA: Tests for truthful and honest responses\n\n- GSM8K: Mathematical reasoning and helpfulness\n\n- MMLU: Broad knowledge and helpfulness across domains\n\n**5. Open a pull request on the leaderboard space**\n\nYou are now ready to submit your DPO-aligned model to the leaderboard! You need to do two things:\n\n- Add your model's results to `submissions.json`\n\n- Share your training and evaluation commands in the PR text.\n\n**Add your model's results to `submissions.json`**\n\nOpen a pull request on the leaderboard space to submit your model. You just need to add your model info and reference to the dataset you created in the previous step. We will pull the results and display them on the leaderboard.",
+          "resources": [
+            {
+              "label": "leaderboard space",
+              "url": "https://huggingface.co/spaces/smol-course/leaderboard/edit/main/submissions.json"
+            }
+          ],
+          "code": "{\n    \"submissions\": [\n\n        ... // existing submissions\n        \n        {\n            \"username\": \"<your-username>\",\n            \"model_name\": \"<your-model-name>\", \n            \"chapter\": \"3\",\n            \"method\": \"DPO\",\n            \"submission_date\": \"<your-submission-date>\",\n            \"results-dataset\": \"<your-results-dataset>\",\n            \"base_model\": \"HuggingFaceTB/SmolLM3-3B\",\n            \"preference_dataset\": \"Anthropic/hh-rlhf\"\n        }\n    ]\n}",
+          "codeLanguage": "json"
+        },
+        {
+          "id": "dpo-hands-on-implementation-05",
+          "title": "Share your training and evaluation commands in the PR text.",
+          "transcript": "**Share your training and evaluation commands in the PR text.**\n\nWithin the PR text, share both your training and evaluation commands.\n\n**Wait for the PR to be merged**\n\nOnce the PR is merged, your DPO-aligned model will be added to the leaderboard! You can check the leaderboard here.\n\n**Test your knowledge**\n\nYou’ve completed the unit — great work! Now put your learning to the test by taking the quiz.\n\n**Resources and Further Reading**\n\n- Unit 3 DPO Exercise - Complete DPO training guide\n\n- DPO Paper - Original research paper\n\n- TRL DPO Documentation - Implementation details\n\n- Anthropic HH-RLHF Paper - Human feedback methodology\n\n- Alignment Handbook - Advanced alignment techniques\n\nGood luck with your DPO preference alignment submission! 🚀",
+          "resources": [
+            {
+              "label": "here",
+              "url": "https://huggingface.co/spaces/smol-course/leaderboard"
+            },
+            {
+              "label": "quiz",
+              "url": "https://huggingface.co/spaces/smol-course/unit_3_quiz"
+            },
+            {
+              "label": "Unit 3 DPO Exercise",
+              "url": "https://github.com/huggingface/smol-course/blob/b712705327d1204353a1209e991334d441b4de7e/units/en/unit2/4.md"
+            },
+            {
+              "label": "DPO Paper",
+              "url": "https://huggingface.co/papers/2305.18290"
+            },
+            {
+              "label": "TRL DPO Documentation",
+              "url": "https://huggingface.co/docs/trl/dpo_trainer"
+            },
+            {
+              "label": "Anthropic HH-RLHF Paper",
+              "url": "https://huggingface.co/papers/2204.05862"
+            },
+            {
+              "label": "Alignment Handbook",
+              "url": "https://github.com/huggingface/alignment-handbook"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

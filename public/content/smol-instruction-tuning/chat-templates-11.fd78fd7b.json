@@ -1,0 +1,923 @@
+{
+	"id": "chat-templates-11",
+	"title": "Multi-Turn Conversations",
+	"text": "Tip System messages have a significant impact on the model's behavior. They are the first message in the conversation and they set the tone for the entire conversation. They should be specific, set boundaries, provide context, and use examples. Multi-Turn Conversations SmolLM3 can maintain context across multiple conversation turns. Each message builds upon the previous context. For example, the following code creates a conversation with a helpful programming tutor:",
+	"code": "conversation = [\n    {\"role\": \"system\", \"content\": \"You are a helpful programming tutor.\"},\n    {\"role\": \"user\", \"content\": \"I'm learning Python. Can you explain functions?\"},\n    {\"role\": \"assistant\", \"content\": \"Functions in Python are reusable blocks of code that perform specific tasks. They're defined using the 'def' keyword.\"},\n    {\"role\": \"user\", \"content\": \"Can you show me an example?\"},\n    {\"role\": \"assistant\", \"content\": \"Sure! Here's a simple function:\\n\\n```python\\ndef greet(name):\\n    return f'Hello, {name}!'\\n\\nresult = greet('Alice')\\nprint(result)  # Output: Hello, Alice!\\n```\"},\n    {\"role\": \"user\", \"content\": \"How do I make it return multiple values?\"},\n]",
+	"contentHash": "60885d0c13aa9fd2",
+	"wordTimings": [
+		{
+			"word": "Tip",
+			"start": 0.375,
+			"end": 0.825,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "System",
+			"start": 1.595,
+			"end": 1.97,
+			"paragraphBreak": true
+		},
+		{
+			"word": "messages",
+			"start": 1.97,
+			"end": 2.545
+		},
+		{
+			"word": "have",
+			"start": 2.545,
+			"end": 2.708
+		},
+		{
+			"word": "a",
+			"start": 2.708,
+			"end": 2.808
+		},
+		{
+			"word": "significant",
+			"start": 2.808,
+			"end": 3.445
+		},
+		{
+			"word": "impact",
+			"start": 3.445,
+			"end": 3.958
+		},
+		{
+			"word": "on",
+			"start": 3.958,
+			"end": 4.058
+		},
+		{
+			"word": "the",
+			"start": 4.058,
+			"end": 4.145
+		},
+		{
+			"word": "model's",
+			"start": 4.145,
+			"end": 4.545
+		},
+		{
+			"word": "behavior.",
+			"start": 4.545,
+			"end": 5.708
+		},
+		{
+			"word": "They",
+			"start": 5.708,
+			"end": 5.895
+		},
+		{
+			"word": "are",
+			"start": 5.895,
+			"end": 5.983
+		},
+		{
+			"word": "the",
+			"start": 5.983,
+			"end": 6.12
+		},
+		{
+			"word": "first",
+			"start": 6.12,
+			"end": 6.495
+		},
+		{
+			"word": "message",
+			"start": 6.495,
+			"end": 6.908
+		},
+		{
+			"word": "in",
+			"start": 6.908,
+			"end": 6.983
+		},
+		{
+			"word": "the",
+			"start": 6.983,
+			"end": 7.07
+		},
+		{
+			"word": "conversation",
+			"start": 7.07,
+			"end": 8.17
+		},
+		{
+			"word": "and",
+			"start": 8.17,
+			"end": 8.308
+		},
+		{
+			"word": "they",
+			"start": 8.308,
+			"end": 8.458
+		},
+		{
+			"word": "set",
+			"start": 8.458,
+			"end": 8.683
+		},
+		{
+			"word": "the",
+			"start": 8.683,
+			"end": 8.782
+		},
+		{
+			"word": "tone",
+			"start": 8.782,
+			"end": 9.17
+		},
+		{
+			"word": "for",
+			"start": 9.17,
+			"end": 9.282
+		},
+		{
+			"word": "the",
+			"start": 9.282,
+			"end": 9.42
+		},
+		{
+			"word": "entire",
+			"start": 9.42,
+			"end": 9.97
+		},
+		{
+			"word": "conversation.",
+			"start": 9.97,
+			"end": 11.333
+		},
+		{
+			"word": "They",
+			"start": 11.333,
+			"end": 11.52
+		},
+		{
+			"word": "should",
+			"start": 11.52,
+			"end": 11.658
+		},
+		{
+			"word": "be",
+			"start": 11.658,
+			"end": 11.795
+		},
+		{
+			"word": "specific,",
+			"start": 11.795,
+			"end": 12.783
+		},
+		{
+			"word": "set",
+			"start": 12.783,
+			"end": 13.02
+		},
+		{
+			"word": "boundaries,",
+			"start": 13.02,
+			"end": 13.895
+		},
+		{
+			"word": "provide",
+			"start": 13.895,
+			"end": 14.32
+		},
+		{
+			"word": "context,",
+			"start": 14.32,
+			"end": 15.145
+		},
+		{
+			"word": "and",
+			"start": 15.145,
+			"end": 15.27
+		},
+		{
+			"word": "use",
+			"start": 15.27,
+			"end": 15.52
+		},
+		{
+			"word": "examples.",
+			"start": 15.52,
+			"end": 16.62
+		},
+		{
+			"word": "Multi-Turn",
+			"start": 17.165,
+			"end": 17.765,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "Conversations",
+			"start": 17.765,
+			"end": 18.865,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "SmolLM3",
+			"start": 19.51,
+			"end": 21.01,
+			"paragraphBreak": true
+		},
+		{
+			"word": "can",
+			"start": 21.01,
+			"end": 21.185
+		},
+		{
+			"word": "maintain",
+			"start": 21.185,
+			"end": 21.71
+		},
+		{
+			"word": "context",
+			"start": 21.71,
+			"end": 22.385
+		},
+		{
+			"word": "across",
+			"start": 22.385,
+			"end": 22.81
+		},
+		{
+			"word": "multiple",
+			"start": 22.81,
+			"end": 23.31
+		},
+		{
+			"word": "conversation",
+			"start": 23.31,
+			"end": 24.01
+		},
+		{
+			"word": "turns.",
+			"start": 24.01,
+			"end": 25.048
+		},
+		{
+			"word": "Each",
+			"start": 25.048,
+			"end": 25.373
+		},
+		{
+			"word": "message",
+			"start": 25.373,
+			"end": 25.873
+		},
+		{
+			"word": "builds",
+			"start": 25.873,
+			"end": 26.26
+		},
+		{
+			"word": "upon",
+			"start": 26.26,
+			"end": 26.573
+		},
+		{
+			"word": "the",
+			"start": 26.573,
+			"end": 26.66
+		},
+		{
+			"word": "previous",
+			"start": 26.66,
+			"end": 27.085
+		},
+		{
+			"word": "context.",
+			"start": 27.085,
+			"end": 28.235
+		},
+		{
+			"word": "For",
+			"start": 28.235,
+			"end": 28.373
+		},
+		{
+			"word": "example,",
+			"start": 28.373,
+			"end": 29.235
+		},
+		{
+			"word": "the",
+			"start": 29.235,
+			"end": 29.373
+		},
+		{
+			"word": "following",
+			"start": 29.373,
+			"end": 29.873
+		},
+		{
+			"word": "code",
+			"start": 29.873,
+			"end": 30.298
+		},
+		{
+			"word": "creates",
+			"start": 30.298,
+			"end": 30.673
+		},
+		{
+			"word": "a",
+			"start": 30.673,
+			"end": 30.735
+		},
+		{
+			"word": "conversation",
+			"start": 30.735,
+			"end": 31.585
+		},
+		{
+			"word": "with",
+			"start": 31.585,
+			"end": 31.723
+		},
+		{
+			"word": "a",
+			"start": 31.723,
+			"end": 31.823
+		},
+		{
+			"word": "helpful",
+			"start": 31.823,
+			"end": 32.285
+		},
+		{
+			"word": "programming",
+			"start": 32.285,
+			"end": 32.835
+		},
+		{
+			"word": "tutor:",
+			"start": 32.835,
+			"end": 33.635
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-conversation-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "conversation ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " [",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-role-system-content-you--1": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    {",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"role\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"system\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ", ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"content\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"You are a helpful programming tutor.\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "},",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-role-user-content-i-m-le-2": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    {",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"role\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"user\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ", ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"content\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"I'm learning Python. Can you explain functions?\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "},",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-role-assistant-content-f-3": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    {",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"role\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"assistant\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ", ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"content\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"Functions in Python are reusable blocks of code that perform specific tasks. They're defined using the 'def' keyword.\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "},",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-role-user-content-can-yo-4": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    {",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"role\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"user\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ", ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"content\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"Can you show me an example?\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "},",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-role-assistant-content-s-5": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    {",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"role\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"assistant\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ", ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"content\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"Sure! Here's a simple function:",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "\\n\\n",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "```python",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "\\n",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "def greet(name):",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "\\n",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "    return f'Hello, ",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "{name}",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "!'",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "\\n\\n",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "result = greet('Alice')",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "\\n",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "print(result)  # Output: Hello, Alice!",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "\\n",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "```\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "},",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-role-user-content-how-do-6": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    {",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"role\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"user\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ", ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"content\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"How do I make it return multiple values?\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "},",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-7": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "]",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-conversation-0",
+					"auto-role-system-content-you--1",
+					"auto-role-user-content-i-m-le-2",
+					"auto-role-assistant-content-f-3",
+					"auto-role-user-content-can-yo-4",
+					"auto-role-assistant-content-s-5",
+					"auto-role-user-content-how-do-6",
+					"auto-line-7"
+				],
+				"state": {
+					"auto-conversation-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-role-system-content-you--1": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-role-user-content-i-m-le-2": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-role-assistant-content-f-3": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-role-user-content-can-yo-4": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-role-assistant-content-s-5": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-role-user-content-how-do-6": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-7": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 69
+	},
+	"groupId": "chat-templates",
+	"groupTitle": "Chat Templates",
+	"isFirstInGroup": false,
+	"audioFile": "chat-templates-11.4f01be4b.webm"
+}

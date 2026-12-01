@@ -1,0 +1,895 @@
+{
+	"id": "reproduce-the-run",
+	"text": "Reproduce the run The scorecard uses real outputs from a small open weight Qwen model. We used one hundred twenty-eight training examples and an eight example development split. Only the assistant reply contributed to the supervised training loss. Both passes used greedy decoding with the same checkpoint revision, prompt, and token limit. You can run the scorer with the saved outputs using Bun. To reproduce training, use the locked Python script. It saves the adapter and the raw predictions. Then point the same scorer at your new results. The published run used Apple Metal on a Mac. The Python script also has a CUDA option. Treat the twenty-four tickets as a teaching sample. Review mistakes by category and collect fresh examples before drawing conclusions about real support traffic.",
+	"code": "bun labs/evaluation/check.ts\n\nuv run --locked --script labs/evaluation/train.py --output /tmp/ticket-routing-run\nbun labs/evaluation/check.ts /tmp/ticket-routing-run/results.json",
+	"resources": [
+		{
+			"label": "Lab source and training instructions",
+			"url": "https://github.com/WellDunDun/fine-tune-along/tree/main/labs/evaluation"
+		},
+		{
+			"label": "Qwen model card",
+			"url": "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct"
+		},
+		{
+			"label": "Hugging Face evaluation lesson",
+			"url": "https://huggingface.co/learn/llm-course/en/chapter11/5"
+		}
+	],
+	"contentHash": "d79d93f0fde78a38",
+	"wordTimings": [
+		{
+			"word": "Reproduce",
+			"start": 0.35,
+			"end": 0.875,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "the",
+			"start": 0.875,
+			"end": 0.975,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "run",
+			"start": 0.975,
+			"end": 1.25,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "The",
+			"start": 1.82,
+			"end": 1.895,
+			"paragraphBreak": true
+		},
+		{
+			"word": "scorecard",
+			"start": 1.895,
+			"end": 2.445
+		},
+		{
+			"word": "uses",
+			"start": 2.445,
+			"end": 2.845
+		},
+		{
+			"word": "real",
+			"start": 2.845,
+			"end": 3.145
+		},
+		{
+			"word": "outputs",
+			"start": 3.145,
+			"end": 3.67
+		},
+		{
+			"word": "from",
+			"start": 3.67,
+			"end": 3.808
+		},
+		{
+			"word": "a",
+			"start": 3.808,
+			"end": 3.92
+		},
+		{
+			"word": "small",
+			"start": 3.92,
+			"end": 4.408
+		},
+		{
+			"word": "open",
+			"start": 4.408,
+			"end": 4.808
+		},
+		{
+			"word": "weight",
+			"start": 4.808,
+			"end": 5.133
+		},
+		{
+			"word": "Qwen",
+			"start": 5.133,
+			"end": 5.545
+		},
+		{
+			"word": "model.",
+			"start": 5.545,
+			"end": 6.395
+		},
+		{
+			"word": "We",
+			"start": 6.395,
+			"end": 6.52
+		},
+		{
+			"word": "used",
+			"start": 6.52,
+			"end": 6.82
+		},
+		{
+			"word": "one",
+			"start": 6.82,
+			"end": 6.995
+		},
+		{
+			"word": "hundred",
+			"start": 6.995,
+			"end": 7.32
+		},
+		{
+			"word": "twenty-eight",
+			"start": 7.32,
+			"end": 7.845
+		},
+		{
+			"word": "training",
+			"start": 7.845,
+			"end": 8.22
+		},
+		{
+			"word": "examples",
+			"start": 8.22,
+			"end": 9.145
+		},
+		{
+			"word": "and",
+			"start": 9.145,
+			"end": 9.283
+		},
+		{
+			"word": "an",
+			"start": 9.283,
+			"end": 9.42
+		},
+		{
+			"word": "eight",
+			"start": 9.42,
+			"end": 9.67
+		},
+		{
+			"word": "example",
+			"start": 9.67,
+			"end": 10.145
+		},
+		{
+			"word": "development",
+			"start": 10.145,
+			"end": 10.67
+		},
+		{
+			"word": "split.",
+			"start": 10.67,
+			"end": 11.558
+		},
+		{
+			"word": "Only",
+			"start": 11.558,
+			"end": 11.945
+		},
+		{
+			"word": "the",
+			"start": 11.945,
+			"end": 12.095
+		},
+		{
+			"word": "assistant",
+			"start": 12.095,
+			"end": 12.57
+		},
+		{
+			"word": "reply",
+			"start": 12.57,
+			"end": 13.083
+		},
+		{
+			"word": "contributed",
+			"start": 13.083,
+			"end": 13.72
+		},
+		{
+			"word": "to",
+			"start": 13.72,
+			"end": 13.808
+		},
+		{
+			"word": "the",
+			"start": 13.808,
+			"end": 13.933
+		},
+		{
+			"word": "supervised",
+			"start": 13.933,
+			"end": 14.57
+		},
+		{
+			"word": "training",
+			"start": 14.57,
+			"end": 14.945
+		},
+		{
+			"word": "loss.",
+			"start": 14.945,
+			"end": 15.895
+		},
+		{
+			"word": "Both",
+			"start": 15.895,
+			"end": 16.595
+		},
+		{
+			"word": "passes",
+			"start": 17.24,
+			"end": 17.715
+		},
+		{
+			"word": "used",
+			"start": 17.715,
+			"end": 18.028
+		},
+		{
+			"word": "greedy",
+			"start": 18.028,
+			"end": 18.365
+		},
+		{
+			"word": "decoding",
+			"start": 18.365,
+			"end": 18.915
+		},
+		{
+			"word": "with",
+			"start": 18.915,
+			"end": 19.053
+		},
+		{
+			"word": "the",
+			"start": 19.053,
+			"end": 19.178
+		},
+		{
+			"word": "same",
+			"start": 19.178,
+			"end": 19.528
+		},
+		{
+			"word": "checkpoint",
+			"start": 19.528,
+			"end": 19.965
+		},
+		{
+			"word": "revision,",
+			"start": 19.965,
+			"end": 20.703
+		},
+		{
+			"word": "prompt,",
+			"start": 20.703,
+			"end": 21.34
+		},
+		{
+			"word": "and",
+			"start": 21.34,
+			"end": 21.465
+		},
+		{
+			"word": "token",
+			"start": 21.465,
+			"end": 21.84
+		},
+		{
+			"word": "limit.",
+			"start": 21.84,
+			"end": 22.615
+		},
+		{
+			"word": "You",
+			"start": 23.11,
+			"end": 23.21,
+			"paragraphBreak": true
+		},
+		{
+			"word": "can",
+			"start": 23.21,
+			"end": 23.36
+		},
+		{
+			"word": "run",
+			"start": 23.36,
+			"end": 23.548
+		},
+		{
+			"word": "the",
+			"start": 23.548,
+			"end": 23.635
+		},
+		{
+			"word": "scorer",
+			"start": 23.635,
+			"end": 24.06
+		},
+		{
+			"word": "with",
+			"start": 24.06,
+			"end": 24.173
+		},
+		{
+			"word": "the",
+			"start": 24.173,
+			"end": 24.298
+		},
+		{
+			"word": "saved",
+			"start": 24.298,
+			"end": 24.685
+		},
+		{
+			"word": "outputs",
+			"start": 24.685,
+			"end": 25.21
+		},
+		{
+			"word": "using",
+			"start": 25.21,
+			"end": 25.56
+		},
+		{
+			"word": "Bun.",
+			"start": 25.56,
+			"end": 26.373
+		},
+		{
+			"word": "To",
+			"start": 26.373,
+			"end": 26.51
+		},
+		{
+			"word": "reproduce",
+			"start": 26.51,
+			"end": 27.06
+		},
+		{
+			"word": "training,",
+			"start": 27.06,
+			"end": 27.773
+		},
+		{
+			"word": "use",
+			"start": 27.773,
+			"end": 28.035
+		},
+		{
+			"word": "the",
+			"start": 28.035,
+			"end": 28.173
+		},
+		{
+			"word": "locked",
+			"start": 28.173,
+			"end": 28.598
+		},
+		{
+			"word": "Python",
+			"start": 28.598,
+			"end": 29.123
+		},
+		{
+			"word": "script.",
+			"start": 29.123,
+			"end": 30.01
+		},
+		{
+			"word": "It",
+			"start": 30.01,
+			"end": 30.223
+		},
+		{
+			"word": "saves",
+			"start": 30.223,
+			"end": 30.573
+		},
+		{
+			"word": "the",
+			"start": 30.573,
+			"end": 30.685
+		},
+		{
+			"word": "adapter",
+			"start": 30.685,
+			"end": 31.348
+		},
+		{
+			"word": "and",
+			"start": 31.348,
+			"end": 31.473
+		},
+		{
+			"word": "the",
+			"start": 31.473,
+			"end": 31.56
+		},
+		{
+			"word": "raw",
+			"start": 31.56,
+			"end": 31.785
+		},
+		{
+			"word": "predictions.",
+			"start": 31.785,
+			"end": 32.985
+		},
+		{
+			"word": "Then",
+			"start": 32.985,
+			"end": 33.348
+		},
+		{
+			"word": "point",
+			"start": 33.348,
+			"end": 33.623
+		},
+		{
+			"word": "the",
+			"start": 33.623,
+			"end": 33.723
+		},
+		{
+			"word": "same",
+			"start": 33.723,
+			"end": 34.073
+		},
+		{
+			"word": "scorer",
+			"start": 34.073,
+			"end": 34.535
+		},
+		{
+			"word": "at",
+			"start": 34.535,
+			"end": 34.635
+		},
+		{
+			"word": "your",
+			"start": 34.635,
+			"end": 34.76
+		},
+		{
+			"word": "new",
+			"start": 34.76,
+			"end": 34.935
+		},
+		{
+			"word": "results.",
+			"start": 34.935,
+			"end": 35.96
+		},
+		{
+			"word": "The",
+			"start": 35.96,
+			"end": 36.06
+		},
+		{
+			"word": "published",
+			"start": 36.06,
+			"end": 36.523
+		},
+		{
+			"word": "run",
+			"start": 36.523,
+			"end": 36.973
+		},
+		{
+			"word": "used",
+			"start": 36.973,
+			"end": 37.335
+		},
+		{
+			"word": "Apple",
+			"start": 37.335,
+			"end": 37.685
+		},
+		{
+			"word": "Metal",
+			"start": 37.685,
+			"end": 38.335
+		},
+		{
+			"word": "on",
+			"start": 38.93,
+			"end": 39.068
+		},
+		{
+			"word": "a",
+			"start": 39.068,
+			"end": 39.13
+		},
+		{
+			"word": "Mac.",
+			"start": 39.13,
+			"end": 39.855
+		},
+		{
+			"word": "The",
+			"start": 39.855,
+			"end": 39.955
+		},
+		{
+			"word": "Python",
+			"start": 39.955,
+			"end": 40.43
+		},
+		{
+			"word": "script",
+			"start": 40.43,
+			"end": 40.818
+		},
+		{
+			"word": "also",
+			"start": 40.818,
+			"end": 41.18
+		},
+		{
+			"word": "has",
+			"start": 41.18,
+			"end": 41.343
+		},
+		{
+			"word": "a",
+			"start": 41.343,
+			"end": 41.418
+		},
+		{
+			"word": "CUDA",
+			"start": 41.418,
+			"end": 42.03
+		},
+		{
+			"word": "option.",
+			"start": 42.03,
+			"end": 42.88
+		},
+		{
+			"word": "Treat",
+			"start": 43.375,
+			"end": 43.625,
+			"paragraphBreak": true
+		},
+		{
+			"word": "the",
+			"start": 43.625,
+			"end": 43.725
+		},
+		{
+			"word": "twenty-four",
+			"start": 43.725,
+			"end": 44.263
+		},
+		{
+			"word": "tickets",
+			"start": 44.263,
+			"end": 44.838
+		},
+		{
+			"word": "as",
+			"start": 44.838,
+			"end": 44.963
+		},
+		{
+			"word": "a",
+			"start": 44.963,
+			"end": 45.038
+		},
+		{
+			"word": "teaching",
+			"start": 45.038,
+			"end": 45.45
+		},
+		{
+			"word": "sample.",
+			"start": 45.45,
+			"end": 46.438
+		},
+		{
+			"word": "Review",
+			"start": 46.438,
+			"end": 46.8
+		},
+		{
+			"word": "mistakes",
+			"start": 46.8,
+			"end": 47.325
+		},
+		{
+			"word": "by",
+			"start": 47.325,
+			"end": 47.513
+		},
+		{
+			"word": "category",
+			"start": 47.513,
+			"end": 48.4
+		},
+		{
+			"word": "and",
+			"start": 48.4,
+			"end": 48.55
+		},
+		{
+			"word": "collect",
+			"start": 48.55,
+			"end": 48.963
+		},
+		{
+			"word": "fresh",
+			"start": 48.963,
+			"end": 49.238
+		},
+		{
+			"word": "examples",
+			"start": 49.238,
+			"end": 49.85
+		},
+		{
+			"word": "before",
+			"start": 49.85,
+			"end": 50.213
+		},
+		{
+			"word": "drawing",
+			"start": 50.213,
+			"end": 50.6
+		},
+		{
+			"word": "conclusions",
+			"start": 50.6,
+			"end": 51.488
+		},
+		{
+			"word": "about",
+			"start": 51.488,
+			"end": 51.838
+		},
+		{
+			"word": "real",
+			"start": 51.838,
+			"end": 52.125
+		},
+		{
+			"word": "support",
+			"start": 52.125,
+			"end": 52.45
+		},
+		{
+			"word": "traffic.",
+			"start": 52.45,
+			"end": 53.375
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-bun-labs-evaluation-chec-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "bun",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "labs/evaluation/check.ts",
+									"type": "default",
+									"color": "#9ECBFF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-1": {
+					"parts": {
+						"auto-line-1-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-1-empty"
+					]
+				},
+				"auto-uv-run-locked-script-lab-2": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "uv",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "run",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--locked",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--script",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "labs/evaluation/train.py",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--output",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "/tmp/ticket-routing-run",
+									"type": "default",
+									"color": "#9ECBFF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-bun-labs-evaluation-chec-3": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "bun",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "labs/evaluation/check.ts",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "/tmp/ticket-routing-run/results.json",
+									"type": "default",
+									"color": "#9ECBFF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-bun-labs-evaluation-chec-0",
+					"auto-line-1",
+					"auto-uv-run-locked-script-lab-2",
+					"auto-bun-labs-evaluation-chec-3"
+				],
+				"state": {
+					"auto-bun-labs-evaluation-chec-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-1": {
+						"parts": {
+							"auto-line-1-empty": true
+						},
+						"entering": true
+					},
+					"auto-uv-run-locked-script-lab-2": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-bun-labs-evaluation-chec-3": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 128
+	},
+	"groupId": "run-reproduction",
+	"groupTitle": "Reproduce the run",
+	"isFirstInGroup": true,
+	"audioFile": "reproduce-the-run.ccede605.webm"
+}

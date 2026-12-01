@@ -1,0 +1,1105 @@
+{
+	"id": "training-with-hugging-face-jobs-07",
+	"title": "Monitoring with Trackio",
+	"text": "Notes: Confirm flag names in the TRL SFT script before running: https://github.com/huggingface/trl/blob/main/trl/scripts/sft.py. LoRA trains small adapters, which you can keep separate or merge later for deployment. Monitoring with Trackio You can monitor your training job with Trackio. Cost Estimation Approximate costs for SmolLM3-3B SFT training (1000 steps): l4x1: ~$3-4 per hour (24GB GPU memory) a10g-large: ~$4-6 per hour (24GB GPU memory) a100-large: ~$8-12 per hour (40GB GPU memory) Training typically takes 30-90 minutes for 1000 steps depending on hardware and configuration, making Jobs cost-effective compared to local GPU rental or cloud instances. Cost-Saving Tips: Use smaller batch sizes with gradient accumulation to fit on cheaper GPUs Start with shorter training runs (500 steps) to validate your setup Use l4x1 for initial experiments, then scale to faster GPUs for production Set appropriate timeouts to avoid unexpected charges Troubleshooting Common Issues Out of Memory Errors: Reduce per_device_train_batch_size Enable gradient checkpointing Use smaller max_length Timeout Issues: Increase timeout parameter Reduce training steps or use more powerful hardware Optimize data loading and preprocessing Authentication Errors: Ensure HF_TOKEN is correctly set as a secret Verify your Hugging Face account has the required plan Check token permissions for model uploads",
+	"code": "",
+	"resources": [
+		{
+			"label": "Trackio Monitoring",
+			"url": "https://github.com/user-attachments/assets/f3eac49e-d8ee-4fc0-b1ca-aedfc6d6fae1"
+		}
+	],
+	"contentHash": "6e2087a019fbb337",
+	"wordTimings": [
+		{
+			"word": "Notes:",
+			"start": 0.4,
+			"end": 1.275
+		},
+		{
+			"word": "Confirm",
+			"start": 1.745,
+			"end": 2.233,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "flag",
+			"start": 2.233,
+			"end": 2.645
+		},
+		{
+			"word": "names",
+			"start": 2.645,
+			"end": 2.933
+		},
+		{
+			"word": "in",
+			"start": 2.933,
+			"end": 3.008
+		},
+		{
+			"word": "the",
+			"start": 3.008,
+			"end": 3.108
+		},
+		{
+			"word": "TRL",
+			"start": 3.108,
+			"end": 3.758
+		},
+		{
+			"word": "SFT",
+			"start": 3.758,
+			"end": 4.32
+		},
+		{
+			"word": "script",
+			"start": 4.32,
+			"end": 4.695
+		},
+		{
+			"word": "before",
+			"start": 4.695,
+			"end": 5.045
+		},
+		{
+			"word": "running:",
+			"start": 5.045,
+			"end": 5.908
+		},
+		{
+			"word": "https://github.com/huggingface/trl/blob/main/trl/scripts/sft.py.",
+			"start": 5.908,
+			"end": 16.32,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "LoRA",
+			"start": 16.865,
+			"end": 17.265,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "trains",
+			"start": 17.265,
+			"end": 17.665
+		},
+		{
+			"word": "small",
+			"start": 17.665,
+			"end": 18.04
+		},
+		{
+			"word": "adapters,",
+			"start": 18.04,
+			"end": 18.99
+		},
+		{
+			"word": "which",
+			"start": 18.99,
+			"end": 19.19
+		},
+		{
+			"word": "you",
+			"start": 19.19,
+			"end": 19.29
+		},
+		{
+			"word": "can",
+			"start": 19.29,
+			"end": 19.44
+		},
+		{
+			"word": "keep",
+			"start": 19.44,
+			"end": 19.678
+		},
+		{
+			"word": "separate",
+			"start": 19.678,
+			"end": 20.178
+		},
+		{
+			"word": "or",
+			"start": 20.178,
+			"end": 20.34
+		},
+		{
+			"word": "merge",
+			"start": 20.34,
+			"end": 20.64
+		},
+		{
+			"word": "later",
+			"start": 20.64,
+			"end": 20.99
+		},
+		{
+			"word": "for",
+			"start": 20.99,
+			"end": 21.103
+		},
+		{
+			"word": "deployment.",
+			"start": 21.103,
+			"end": 22.04
+		},
+		{
+			"word": "Monitoring",
+			"start": 22.56,
+			"end": 23.073,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "with",
+			"start": 23.073,
+			"end": 23.235,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Trackio",
+			"start": 23.235,
+			"end": 24.01,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "You",
+			"start": 24.73,
+			"end": 24.83,
+			"paragraphBreak": true
+		},
+		{
+			"word": "can",
+			"start": 24.83,
+			"end": 25.03
+		},
+		{
+			"word": "monitor",
+			"start": 25.03,
+			"end": 25.467
+		},
+		{
+			"word": "your",
+			"start": 25.467,
+			"end": 25.58
+		},
+		{
+			"word": "training",
+			"start": 25.58,
+			"end": 25.955
+		},
+		{
+			"word": "job",
+			"start": 25.955,
+			"end": 26.243
+		},
+		{
+			"word": "with",
+			"start": 26.243,
+			"end": 26.38
+		},
+		{
+			"word": "Trackio.",
+			"start": 26.38,
+			"end": 27.38
+		},
+		{
+			"word": "Cost",
+			"start": 27.925,
+			"end": 28.2,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "Estimation",
+			"start": 28.2,
+			"end": 29.15,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Approximate",
+			"start": 29.77,
+			"end": 30.27,
+			"paragraphBreak": true
+		},
+		{
+			"word": "costs",
+			"start": 30.27,
+			"end": 30.67
+		},
+		{
+			"word": "for",
+			"start": 30.67,
+			"end": 30.795
+		},
+		{
+			"word": "SmolLM3-3B",
+			"start": 30.795,
+			"end": 32.695
+		},
+		{
+			"word": "SFT",
+			"start": 32.695,
+			"end": 33.22
+		},
+		{
+			"word": "training",
+			"start": 33.22,
+			"end": 33.908
+		},
+		{
+			"word": "(1000",
+			"start": 33.908,
+			"end": 34.62
+		},
+		{
+			"word": "steps):",
+			"start": 34.62,
+			"end": 35.445
+		},
+		{
+			"word": "l4x1:",
+			"start": 35.965,
+			"end": 36.59,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "~$3-4",
+			"start": 36.59,
+			"end": 38.04
+		},
+		{
+			"word": "per",
+			"start": 38.04,
+			"end": 38.215
+		},
+		{
+			"word": "hour",
+			"start": 38.215,
+			"end": 38.828
+		},
+		{
+			"word": "(24GB",
+			"start": 38.828,
+			"end": 39.828
+		},
+		{
+			"word": "GPU",
+			"start": 39.828,
+			"end": 40.39
+		},
+		{
+			"word": "memory)",
+			"start": 40.39,
+			"end": 41.265
+		},
+		{
+			"word": "a10g-large:",
+			"start": 41.785,
+			"end": 42.76,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "~$4-6",
+			"start": 42.76,
+			"end": 44.335
+		},
+		{
+			"word": "per",
+			"start": 44.335,
+			"end": 44.535
+		},
+		{
+			"word": "hour",
+			"start": 44.535,
+			"end": 45.098
+		},
+		{
+			"word": "(24GB",
+			"start": 45.098,
+			"end": 46.073
+		},
+		{
+			"word": "GPU",
+			"start": 46.073,
+			"end": 46.635
+		},
+		{
+			"word": "memory)",
+			"start": 46.635,
+			"end": 47.51
+		},
+		{
+			"word": "a100-large:",
+			"start": 48.03,
+			"end": 49.518,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "~$8-12",
+			"start": 49.518,
+			"end": 51.13
+		},
+		{
+			"word": "per",
+			"start": 51.13,
+			"end": 51.33
+		},
+		{
+			"word": "hour",
+			"start": 51.33,
+			"end": 51.817
+		},
+		{
+			"word": "(40GB",
+			"start": 51.817,
+			"end": 52.655
+		},
+		{
+			"word": "GPU",
+			"start": 52.655,
+			"end": 53.18
+		},
+		{
+			"word": "memory)",
+			"start": 53.18,
+			"end": 54.08
+		},
+		{
+			"word": "Training",
+			"start": 54.55,
+			"end": 54.988,
+			"paragraphBreak": true
+		},
+		{
+			"word": "typically",
+			"start": 54.988,
+			"end": 55.463
+		},
+		{
+			"word": "takes",
+			"start": 55.463,
+			"end": 55.813
+		},
+		{
+			"word": "30-90",
+			"start": 55.813,
+			"end": 56.5
+		},
+		{
+			"word": "minutes",
+			"start": 56.5,
+			"end": 56.85
+		},
+		{
+			"word": "for",
+			"start": 56.85,
+			"end": 57.037
+		},
+		{
+			"word": "1000",
+			"start": 57.037,
+			"end": 57.775
+		},
+		{
+			"word": "steps",
+			"start": 57.775,
+			"end": 58.512
+		},
+		{
+			"word": "depending",
+			"start": 58.512,
+			"end": 58.988
+		},
+		{
+			"word": "on",
+			"start": 58.988,
+			"end": 59.162
+		},
+		{
+			"word": "hardware",
+			"start": 59.162,
+			"end": 59.762
+		},
+		{
+			"word": "and",
+			"start": 59.762,
+			"end": 59.9
+		},
+		{
+			"word": "configuration,",
+			"start": 59.9,
+			"end": 61.3
+		},
+		{
+			"word": "making",
+			"start": 61.3,
+			"end": 61.662
+		},
+		{
+			"word": "Jobs",
+			"start": 61.662,
+			"end": 62.113
+		},
+		{
+			"word": "cost-effective",
+			"start": 62.113,
+			"end": 63.137
+		},
+		{
+			"word": "compared",
+			"start": 63.137,
+			"end": 63.55
+		},
+		{
+			"word": "to",
+			"start": 63.55,
+			"end": 63.675
+		},
+		{
+			"word": "local",
+			"start": 63.675,
+			"end": 64.037
+		},
+		{
+			"word": "GPU",
+			"start": 64.037,
+			"end": 64.625
+		},
+		{
+			"word": "rental",
+			"start": 64.625,
+			"end": 65.25
+		},
+		{
+			"word": "or",
+			"start": 65.25,
+			"end": 65.462
+		},
+		{
+			"word": "cloud",
+			"start": 65.462,
+			"end": 65.763
+		},
+		{
+			"word": "instances.",
+			"start": 65.763,
+			"end": 66.875
+		},
+		{
+			"word": "Cost-Saving",
+			"start": 67.42,
+			"end": 68.02,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "Tips:",
+			"start": 68.02,
+			"end": 68.845,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Use",
+			"start": 69.365,
+			"end": 69.578,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "smaller",
+			"start": 69.578,
+			"end": 69.99
+		},
+		{
+			"word": "batch",
+			"start": 69.99,
+			"end": 70.315
+		},
+		{
+			"word": "sizes",
+			"start": 70.315,
+			"end": 71.028
+		},
+		{
+			"word": "with",
+			"start": 71.028,
+			"end": 71.227
+		},
+		{
+			"word": "gradient",
+			"start": 71.227,
+			"end": 71.653
+		},
+		{
+			"word": "accumulation",
+			"start": 71.653,
+			"end": 72.602
+		},
+		{
+			"word": "to",
+			"start": 72.602,
+			"end": 72.753
+		},
+		{
+			"word": "fit",
+			"start": 72.753,
+			"end": 72.928
+		},
+		{
+			"word": "on",
+			"start": 72.928,
+			"end": 73.128
+		},
+		{
+			"word": "cheaper",
+			"start": 73.128,
+			"end": 73.528
+		},
+		{
+			"word": "GPUs",
+			"start": 73.528,
+			"end": 74.59
+		},
+		{
+			"word": "Start",
+			"start": 75.185,
+			"end": 75.447,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "with",
+			"start": 75.447,
+			"end": 75.623
+		},
+		{
+			"word": "shorter",
+			"start": 75.623,
+			"end": 75.96
+		},
+		{
+			"word": "training",
+			"start": 75.96,
+			"end": 76.31
+		},
+		{
+			"word": "runs",
+			"start": 76.31,
+			"end": 76.822
+		},
+		{
+			"word": "(500",
+			"start": 76.822,
+			"end": 77.485
+		},
+		{
+			"word": "steps)",
+			"start": 77.485,
+			"end": 78.21
+		},
+		{
+			"word": "to",
+			"start": 78.21,
+			"end": 78.335
+		},
+		{
+			"word": "validate",
+			"start": 78.335,
+			"end": 78.822
+		},
+		{
+			"word": "your",
+			"start": 78.822,
+			"end": 78.947
+		},
+		{
+			"word": "setup",
+			"start": 78.947,
+			"end": 79.56
+		},
+		{
+			"word": "Use",
+			"start": 80.23,
+			"end": 80.493,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "l4x1",
+			"start": 80.493,
+			"end": 81.793,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "for",
+			"start": 81.793,
+			"end": 81.93
+		},
+		{
+			"word": "initial",
+			"start": 81.93,
+			"end": 82.268
+		},
+		{
+			"word": "experiments,",
+			"start": 82.268,
+			"end": 83.355
+		},
+		{
+			"word": "then",
+			"start": 83.355,
+			"end": 83.593
+		},
+		{
+			"word": "scale",
+			"start": 83.593,
+			"end": 84.03
+		},
+		{
+			"word": "to",
+			"start": 84.03,
+			"end": 84.155
+		},
+		{
+			"word": "faster",
+			"start": 84.155,
+			"end": 84.58
+		},
+		{
+			"word": "GPUs",
+			"start": 84.58,
+			"end": 85.205
+		},
+		{
+			"word": "for",
+			"start": 85.205,
+			"end": 85.33
+		},
+		{
+			"word": "production",
+			"start": 85.33,
+			"end": 86.205
+		},
+		{
+			"word": "Set",
+			"start": 86.85,
+			"end": 87.013,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "appropriate",
+			"start": 87.013,
+			"end": 87.5
+		},
+		{
+			"word": "timeouts",
+			"start": 87.5,
+			"end": 88.188
+		},
+		{
+			"word": "to",
+			"start": 88.188,
+			"end": 88.35
+		},
+		{
+			"word": "avoid",
+			"start": 88.35,
+			"end": 88.7
+		},
+		{
+			"word": "unexpected",
+			"start": 88.7,
+			"end": 89.35
+		},
+		{
+			"word": "charges",
+			"start": 89.35,
+			"end": 90.15
+		},
+		{
+			"word": "Troubleshooting",
+			"start": 90.77,
+			"end": 91.383,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "Common",
+			"start": 91.383,
+			"end": 91.745,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Issues",
+			"start": 91.745,
+			"end": 92.47,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Out",
+			"start": 93.115,
+			"end": 93.278,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "of",
+			"start": 93.278,
+			"end": 93.39,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Memory",
+			"start": 93.39,
+			"end": 93.79,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Errors:",
+			"start": 93.79,
+			"end": 94.69,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Reduce",
+			"start": 95.185,
+			"end": 95.535,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "per_device_train_batch_size",
+			"start": 95.535,
+			"end": 97.085,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "Enable",
+			"start": 97.73,
+			"end": 98.105,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "gradient",
+			"start": 98.105,
+			"end": 98.53
+		},
+		{
+			"word": "checkpointing",
+			"start": 98.53,
+			"end": 99.455
+		},
+		{
+			"word": "Use",
+			"start": 100.075,
+			"end": 100.288,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "smaller",
+			"start": 100.288,
+			"end": 100.663
+		},
+		{
+			"word": "max_length",
+			"start": 100.663,
+			"end": 101.425,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "Timeout",
+			"start": 102.17,
+			"end": 102.52,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "Issues:",
+			"start": 102.52,
+			"end": 103.495,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Increase",
+			"start": 104.015,
+			"end": 104.44,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "timeout",
+			"start": 104.44,
+			"end": 104.84
+		},
+		{
+			"word": "parameter",
+			"start": 104.84,
+			"end": 105.615
+		},
+		{
+			"word": "Reduce",
+			"start": 106.285,
+			"end": 106.635,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "training",
+			"start": 106.635,
+			"end": 107.01
+		},
+		{
+			"word": "steps",
+			"start": 107.01,
+			"end": 107.598
+		},
+		{
+			"word": "or",
+			"start": 107.598,
+			"end": 107.735
+		},
+		{
+			"word": "use",
+			"start": 107.735,
+			"end": 107.96
+		},
+		{
+			"word": "more",
+			"start": 107.96,
+			"end": 108.198
+		},
+		{
+			"word": "powerful",
+			"start": 108.198,
+			"end": 108.71
+		},
+		{
+			"word": "hardware",
+			"start": 108.71,
+			"end": 109.435
+		},
+		{
+			"word": "Optimize",
+			"start": 110.105,
+			"end": 110.655,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "data",
+			"start": 110.655,
+			"end": 110.98
+		},
+		{
+			"word": "loading",
+			"start": 110.98,
+			"end": 111.38
+		},
+		{
+			"word": "and",
+			"start": 111.38,
+			"end": 111.492
+		},
+		{
+			"word": "preprocessing",
+			"start": 111.492,
+			"end": 112.505
+		},
+		{
+			"word": "Authentication",
+			"start": 113.125,
+			"end": 113.95,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "Errors:",
+			"start": 113.95,
+			"end": 114.85,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Ensure",
+			"start": 115.37,
+			"end": 115.745,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "HF_TOKEN",
+			"start": 115.745,
+			"end": 116.583
+		},
+		{
+			"word": "is",
+			"start": 116.583,
+			"end": 116.745
+		},
+		{
+			"word": "correctly",
+			"start": 116.745,
+			"end": 117.232
+		},
+		{
+			"word": "set",
+			"start": 117.232,
+			"end": 117.52
+		},
+		{
+			"word": "as",
+			"start": 117.52,
+			"end": 117.633
+		},
+		{
+			"word": "a",
+			"start": 117.633,
+			"end": 117.708
+		},
+		{
+			"word": "secret",
+			"start": 117.708,
+			"end": 118.47
+		},
+		{
+			"word": "Verify",
+			"start": 119.115,
+			"end": 119.59,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "your",
+			"start": 119.59,
+			"end": 119.715
+		},
+		{
+			"word": "Hugging",
+			"start": 119.715,
+			"end": 120.04
+		},
+		{
+			"word": "Face",
+			"start": 120.04,
+			"end": 120.34
+		},
+		{
+			"word": "account",
+			"start": 120.34,
+			"end": 120.99
+		},
+		{
+			"word": "has",
+			"start": 120.99,
+			"end": 121.203
+		},
+		{
+			"word": "the",
+			"start": 121.203,
+			"end": 121.29
+		},
+		{
+			"word": "required",
+			"start": 121.29,
+			"end": 121.84
+		},
+		{
+			"word": "plan",
+			"start": 121.84,
+			"end": 122.515
+		},
+		{
+			"word": "Check",
+			"start": 123.185,
+			"end": 123.41,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "token",
+			"start": 123.41,
+			"end": 123.71
+		},
+		{
+			"word": "permissions",
+			"start": 123.71,
+			"end": 124.31
+		},
+		{
+			"word": "for",
+			"start": 124.31,
+			"end": 124.435
+		},
+		{
+			"word": "model",
+			"start": 124.435,
+			"end": 124.785
+		},
+		{
+			"word": "uploads",
+			"start": 124.785,
+			"end": 125.585
+		}
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 194
+	},
+	"groupId": "training-with-hugging-face-jobs",
+	"groupTitle": "Training with Hugging Face Jobs",
+	"isFirstInGroup": false,
+	"audioFile": "training-with-hugging-face-jobs-07.1f056886.webm"
+}

@@ -1,0 +1,157 @@
+{
+  "track": "sft",
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "seed": 42,
+  "steps": 48,
+  "backend": "mps",
+  "python": "3.12.11",
+  "seconds": 237.3,
+  "trainingLoss": 0.10378818524380524,
+  "predictions": [
+    {
+      "id": "ticket-01",
+      "expected": "billing",
+      "baseline": "```json\n{\n  \"route\": \"billing\"\n}\n```",
+      "tuned": "{\"route\": \"billing\"}"
+    },
+    {
+      "id": "ticket-02",
+      "expected": "access",
+      "baseline": "```json\n{\n  \"route\": \"needs_review\"\n}\n```",
+      "tuned": "{\"route\": \"access\"}"
+    },
+    {
+      "id": "ticket-03",
+      "expected": "delivery",
+      "baseline": "```json\n{\n  \"route\": \"delivery\"\n}\n```",
+      "tuned": "{\"route\": \"delivery\"}"
+    },
+    {
+      "id": "ticket-04",
+      "expected": "needs_review",
+      "baseline": "```json\n{\n  \"route\": \"access\"\n}\n```",
+      "tuned": "{\"route\": \"delivery\"}"
+    },
+    {
+      "id": "ticket-05",
+      "expected": "billing",
+      "baseline": "```json\n{\n  \"route\": \"billing\"\n}\n```",
+      "tuned": "{\"route\": \"billing\"}"
+    },
+    {
+      "id": "ticket-06",
+      "expected": "access",
+      "baseline": "```json\n{\n  \"route\": \"access\"\n}\n```",
+      "tuned": "{\"route\": \"access\"}"
+    },
+    {
+      "id": "ticket-07",
+      "expected": "delivery",
+      "baseline": "```json\n{\n  \"route\": \"pickup_code\"\n}\n```",
+      "tuned": "{\"route\": \"delivery\"}"
+    },
+    {
+      "id": "ticket-08",
+      "expected": "needs_review",
+      "baseline": "```json\n{\n  \"route\": \"access\"\n}\n```",
+      "tuned": "{\"route\": \"access\"}"
+    },
+    {
+      "id": "ticket-09",
+      "expected": "billing",
+      "baseline": "```json\n{\n  \"route\": \"needs_review\"\n}\n```",
+      "tuned": "{\"route\": \"needs_review\"}"
+    },
+    {
+      "id": "ticket-10",
+      "expected": "access",
+      "baseline": "```json\n{\n  \"route\": \"access\"\n}\n```",
+      "tuned": "{\"route\": \"access\"}"
+    },
+    {
+      "id": "ticket-11",
+      "expected": "delivery",
+      "baseline": "```json\n{\n  \"route\": \"delivery\"\n}\n```",
+      "tuned": "{\"route\": \"delivery\"}"
+    },
+    {
+      "id": "ticket-12",
+      "expected": "needs_review",
+      "baseline": "```json\n{\n  \"route\": \"delivery\"\n}\n```",
+      "tuned": "{\"route\": \"delivery\"}"
+    },
+    {
+      "id": "ticket-13",
+      "expected": "needs_review",
+      "baseline": "```json\n{\n  \"route\": \"needs_review\"\n}\n```",
+      "tuned": "{\"route\": \"needs_review\"}"
+    },
+    {
+      "id": "ticket-14",
+      "expected": "billing",
+      "baseline": "```json\n{\n  \"route\": \"delivery\"\n}\n```",
+      "tuned": "{\"route\": \"delivery\"}"
+    },
+    {
+      "id": "ticket-15",
+      "expected": "needs_review",
+      "baseline": "```json\n{\n  \"route\": \"needs_review\"\n}\n```",
+      "tuned": "{\"route\": \"needs_review\"}"
+    },
+    {
+      "id": "ticket-16",
+      "expected": "access",
+      "baseline": "```json\n{\n  \"route\": \"access\"\n}\n```",
+      "tuned": "{\"route\": \"access\"}"
+    },
+    {
+      "id": "ticket-17",
+      "expected": "delivery",
+      "baseline": "```json\n{\n  \"route\": \"delivery\"\n}\n```",
+      "tuned": "{\"route\": \"delivery\"}"
+    },
+    {
+      "id": "ticket-18",
+      "expected": "needs_review",
+      "baseline": "```json\n{\n  \"route\": \"needs_review\"\n}\n```",
+      "tuned": "{\"route\": \"delivery\"}"
+    },
+    {
+      "id": "ticket-19",
+      "expected": "needs_review",
+      "baseline": "```json\n{\n  \"route\": \"access\"\n}\n```",
+      "tuned": "{\"route\": \"access\"}"
+    },
+    {
+      "id": "ticket-20",
+      "expected": "needs_review",
+      "baseline": "```json\n{\n  \"route\": \"needs_review\"\n}\n```",
+      "tuned": "{\"route\": \"needs_review\"}"
+    },
+    {
+      "id": "ticket-21",
+      "expected": "needs_review",
+      "baseline": "```json\n{\n  \"route\": \"billing\"\n}\n```",
+      "tuned": "{\"route\": \"delivery\"}"
+    },
+    {
+      "id": "ticket-22",
+      "expected": "needs_review",
+      "baseline": "```json\n{\n  \"route\": \"billing\"\n}\n```",
+      "tuned": "{\"route\": \"needs_review\"}"
+    },
+    {
+      "id": "ticket-23",
+      "expected": "needs_review",
+      "baseline": "```json\n{\n  \"route\": \"delivery\"\n}\n```",
+      "tuned": "{\"route\": \"delivery\"}"
+    },
+    {
+      "id": "ticket-24",
+      "expected": "needs_review",
+      "baseline": "```json\n{\n  \"route\": \"billing\"\n}\n```",
+      "tuned": "{\"route\": \"needs_review\"}"
+    }
+  ]
+}

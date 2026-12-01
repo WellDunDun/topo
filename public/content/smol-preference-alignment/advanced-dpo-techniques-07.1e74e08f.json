@@ -1,0 +1,280 @@
+{
+	"id": "advanced-dpo-techniques-07",
+	"title": "Submit DPO Training Job",
+	"text": "Submit DPO Training Job Now submit your training job to HF Jobs:",
+	"code": "uv run --locked --script labs/post-training/run.py dpo \\\n  --sft-adapter .authoring/recipe-sft/adapter --output .authoring/recipe-dpo",
+	"resources": [
+		{
+			"label": "Run the pinned DPO recipe",
+			"url": "https://github.com/WellDunDun/fine-tune-along/tree/main/labs/post-training#2-preference-tuning"
+		}
+	],
+	"note": {
+		"title": "Updated preference-tuning exercise",
+		"body": "The pinned recipe uses TRL 1.19 and starts from the adapter you saved in the text SFT exercise. It compares outputs on the same held-out tickets after DPO. The original lesson records the course-era cloud setup.",
+		"links": [
+			{
+				"label": "TRL 1.19 DPO configuration",
+				"url": "https://huggingface.co/docs/trl/v1.19.0/dpo_trainer#trl.DPOConfig"
+			}
+		]
+	},
+	"contentHash": "722abad0f24165f4",
+	"wordTimings": [
+		{
+			"word": "Submit",
+			"start": 0.3,
+			"end": 0.65,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "DPO",
+			"start": 0.65,
+			"end": 1.125,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Training",
+			"start": 1.125,
+			"end": 1.513,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Job",
+			"start": 1.513,
+			"end": 2.05,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Now",
+			"start": 2.795,
+			"end": 2.995,
+			"paragraphBreak": true
+		},
+		{
+			"word": "submit",
+			"start": 2.995,
+			"end": 3.283
+		},
+		{
+			"word": "your",
+			"start": 3.283,
+			"end": 3.395
+		},
+		{
+			"word": "training",
+			"start": 3.395,
+			"end": 3.745
+		},
+		{
+			"word": "job",
+			"start": 3.745,
+			"end": 4.133
+		},
+		{
+			"word": "to",
+			"start": 4.133,
+			"end": 4.308
+		},
+		{
+			"word": "HF",
+			"start": 4.308,
+			"end": 4.77
+		},
+		{
+			"word": "Jobs:",
+			"start": 4.77,
+			"end": 5.595
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-uv-run-locked-script-lab-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "uv",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "run",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--locked",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--script",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "labs/post-training/run.py",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "dpo",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\\",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-sft-adapter-authoring-re-1": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "  ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--sft-adapter",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": ".authoring/recipe-sft/adapter",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--output",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": ".authoring/recipe-dpo",
+									"type": "default",
+									"color": "#9ECBFF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-uv-run-locked-script-lab-0",
+					"auto-sft-adapter-authoring-re-1"
+				],
+				"state": {
+					"auto-uv-run-locked-script-lab-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-sft-adapter-authoring-re-1": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 12
+	},
+	"groupId": "advanced-dpo-techniques",
+	"groupTitle": "Advanced DPO Techniques",
+	"isFirstInGroup": false,
+	"audioFile": "advanced-dpo-techniques-07.cfbf1e61.webm"
+}

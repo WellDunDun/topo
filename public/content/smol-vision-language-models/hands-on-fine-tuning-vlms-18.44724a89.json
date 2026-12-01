@@ -1,0 +1,372 @@
+{
+	"id": "hands-on-fine-tuning-vlms-18",
+	"title": "Train and Save the Model",
+	"text": "Train and Save the Model Now we run the training loop: trainer.train() starts fine-tuning with LoRA. trainer.save_model() stores the locally trained model. This step ensures the model is ready for downstream tasks with minimal additional parameters.",
+	"code": "# Train the model\ntrainer.train()\n\n# Save the model\ntrainer.save_model(training_args.output_dir)",
+	"contentHash": "a4ac8edd27ef7f33",
+	"wordTimings": [
+		{
+			"word": "Train",
+			"start": 0.275,
+			"end": 0.625,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "and",
+			"start": 0.625,
+			"end": 0.75,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Save",
+			"start": 0.75,
+			"end": 0.988,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "the",
+			"start": 0.988,
+			"end": 1.075,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Model",
+			"start": 1.075,
+			"end": 1.7,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Now",
+			"start": 2.37,
+			"end": 2.62,
+			"paragraphBreak": true
+		},
+		{
+			"word": "we",
+			"start": 2.62,
+			"end": 2.77
+		},
+		{
+			"word": "run",
+			"start": 2.77,
+			"end": 2.933
+		},
+		{
+			"word": "the",
+			"start": 2.933,
+			"end": 3.02
+		},
+		{
+			"word": "training",
+			"start": 3.02,
+			"end": 3.37
+		},
+		{
+			"word": "loop:",
+			"start": 3.37,
+			"end": 4.02
+		},
+		{
+			"word": "trainer.train()",
+			"start": 4.515,
+			"end": 5.39,
+			"style": {
+				"code": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "starts",
+			"start": 5.39,
+			"end": 5.74
+		},
+		{
+			"word": "fine-tuning",
+			"start": 5.74,
+			"end": 6.303
+		},
+		{
+			"word": "with",
+			"start": 6.303,
+			"end": 6.465
+		},
+		{
+			"word": "LoRA.",
+			"start": 6.465,
+			"end": 7.315
+		},
+		{
+			"word": "trainer.save_model()",
+			"start": 7.81,
+			"end": 9.098,
+			"style": {
+				"code": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "stores",
+			"start": 9.098,
+			"end": 9.51
+		},
+		{
+			"word": "the",
+			"start": 9.51,
+			"end": 9.635
+		},
+		{
+			"word": "locally",
+			"start": 9.635,
+			"end": 10.01
+		},
+		{
+			"word": "trained",
+			"start": 10.01,
+			"end": 10.31
+		},
+		{
+			"word": "model.",
+			"start": 10.31,
+			"end": 11.11
+		},
+		{
+			"word": "This",
+			"start": 11.605,
+			"end": 11.78,
+			"paragraphBreak": true
+		},
+		{
+			"word": "step",
+			"start": 11.78,
+			"end": 12.105
+		},
+		{
+			"word": "ensures",
+			"start": 12.105,
+			"end": 12.63
+		},
+		{
+			"word": "the",
+			"start": 12.63,
+			"end": 12.73
+		},
+		{
+			"word": "model",
+			"start": 12.73,
+			"end": 13.105
+		},
+		{
+			"word": "is",
+			"start": 13.105,
+			"end": 13.255
+		},
+		{
+			"word": "ready",
+			"start": 13.255,
+			"end": 13.555
+		},
+		{
+			"word": "for",
+			"start": 13.555,
+			"end": 13.718
+		},
+		{
+			"word": "downstream",
+			"start": 13.718,
+			"end": 14.43
+		},
+		{
+			"word": "tasks",
+			"start": 14.43,
+			"end": 15.268
+		},
+		{
+			"word": "with",
+			"start": 15.268,
+			"end": 15.505
+		},
+		{
+			"word": "minimal",
+			"start": 15.505,
+			"end": 15.905
+		},
+		{
+			"word": "additional",
+			"start": 15.905,
+			"end": 16.355
+		},
+		{
+			"word": "parameters.",
+			"start": 16.355,
+			"end": 17.455
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-train-the-model-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Train the model",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-trainer-train-1": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "trainer.train()",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-2": {
+					"parts": {
+						"auto-line-2-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-2-empty"
+					]
+				},
+				"auto-save-the-model-3": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Save the model",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-trainer-save-model-train-4": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "trainer.save_model(training_args.output_dir)",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-train-the-model-0",
+					"auto-trainer-train-1",
+					"auto-line-2",
+					"auto-save-the-model-3",
+					"auto-trainer-save-model-train-4"
+				],
+				"state": {
+					"auto-train-the-model-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-trainer-train-1": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-2": {
+						"parts": {
+							"auto-line-2-empty": true
+						},
+						"entering": true
+					},
+					"auto-save-the-model-3": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-trainer-save-model-train-4": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 36
+	},
+	"groupId": "hands-on-fine-tuning-vlms",
+	"groupTitle": "Hands-On Fine-Tuning VLMs",
+	"isFirstInGroup": false,
+	"audioFile": "hands-on-fine-tuning-vlms-18.fe2db8ca.webm"
+}

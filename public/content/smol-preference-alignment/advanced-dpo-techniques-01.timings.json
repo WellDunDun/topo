@@ -1,0 +1,1045 @@
+{
+	"wordTimings": [
+		{
+			"index": 0,
+			"word": "Hands-On",
+			"start": 0.275,
+			"end": 0.8
+		},
+		{
+			"index": 1,
+			"word": "Exercise:",
+			"start": 0.8,
+			"end": 1.875
+		},
+		{
+			"index": 2,
+			"word": "Direct",
+			"start": 1.875,
+			"end": 2.25
+		},
+		{
+			"index": 3,
+			"word": "Preference",
+			"start": 2.25,
+			"end": 2.65
+		},
+		{
+			"index": 4,
+			"word": "Optimization",
+			"start": 2.65,
+			"end": 3.4
+		},
+		{
+			"index": 5,
+			"word": "with",
+			"start": 3.4,
+			"end": 3.588
+		},
+		{
+			"index": 6,
+			"word": "SmolLM3",
+			"start": 3.588,
+			"end": 5.025
+		},
+		{
+			"index": 7,
+			"word": "Google",
+			"start": 5.77,
+			"end": 6.095
+		},
+		{
+			"index": 8,
+			"word": "Colab",
+			"start": 6.095,
+			"end": 6.695
+		},
+		{
+			"index": 9,
+			"word": "Welcome",
+			"start": 7.515,
+			"end": 7.965
+		},
+		{
+			"index": 10,
+			"word": "to",
+			"start": 7.965,
+			"end": 8.053
+		},
+		{
+			"index": 11,
+			"word": "the",
+			"start": 8.053,
+			"end": 8.14
+		},
+		{
+			"index": 12,
+			"word": "hands-on",
+			"start": 8.14,
+			"end": 8.665
+		},
+		{
+			"index": 13,
+			"word": "section",
+			"start": 8.665,
+			"end": 9.14
+		},
+		{
+			"index": 14,
+			"word": "for",
+			"start": 9.14,
+			"end": 9.265
+		},
+		{
+			"index": 15,
+			"word": "Direct",
+			"start": 9.265,
+			"end": 9.69
+		},
+		{
+			"index": 16,
+			"word": "Preference",
+			"start": 9.69,
+			"end": 10.115
+		},
+		{
+			"index": 17,
+			"word": "Optimization!",
+			"start": 10.115,
+			"end": 11.503
+		},
+		{
+			"index": 18,
+			"word": "In",
+			"start": 11.503,
+			"end": 11.64
+		},
+		{
+			"index": 19,
+			"word": "this",
+			"start": 11.64,
+			"end": 11.84
+		},
+		{
+			"index": 20,
+			"word": "exercise,",
+			"start": 11.84,
+			"end": 12.94
+		},
+		{
+			"index": 21,
+			"word": "you'll",
+			"start": 12.94,
+			"end": 13.115
+		},
+		{
+			"index": 22,
+			"word": "apply",
+			"start": 13.115,
+			"end": 13.478
+		},
+		{
+			"index": 23,
+			"word": "everything",
+			"start": 13.478,
+			"end": 13.965
+		},
+		{
+			"index": 24,
+			"word": "you've",
+			"start": 13.965,
+			"end": 14.165
+		},
+		{
+			"index": 25,
+			"word": "learned",
+			"start": 14.165,
+			"end": 14.453
+		},
+		{
+			"index": 26,
+			"word": "about",
+			"start": 14.453,
+			"end": 14.715
+		},
+		{
+			"index": 27,
+			"word": "preference",
+			"start": 14.715,
+			"end": 15.165
+		},
+		{
+			"index": 28,
+			"word": "alignment",
+			"start": 15.165,
+			"end": 15.853
+		},
+		{
+			"index": 29,
+			"word": "by",
+			"start": 15.853,
+			"end": 16.04
+		},
+		{
+			"index": 30,
+			"word": "training",
+			"start": 16.04,
+			"end": 16.465
+		},
+		{
+			"index": 31,
+			"word": "SmolLM3",
+			"start": 16.465,
+			"end": 18.103
+		},
+		{
+			"index": 32,
+			"word": "using",
+			"start": 18.103,
+			"end": 18.502
+		},
+		{
+			"index": 33,
+			"word": "DPO.",
+			"start": 18.502,
+			"end": 19.828
+		},
+		{
+			"index": 34,
+			"word": "You'll",
+			"start": 19.828,
+			"end": 20.015
+		},
+		{
+			"index": 35,
+			"word": "then",
+			"start": 20.015,
+			"end": 20.252
+		},
+		{
+			"index": 36,
+			"word": "submit",
+			"start": 20.252,
+			"end": 20.603
+		},
+		{
+			"index": 37,
+			"word": "your",
+			"start": 20.603,
+			"end": 20.715
+		},
+		{
+			"index": 38,
+			"word": "results",
+			"start": 20.715,
+			"end": 21.19
+		},
+		{
+			"index": 39,
+			"word": "to",
+			"start": 21.19,
+			"end": 21.278
+		},
+		{
+			"index": 40,
+			"word": "the",
+			"start": 21.278,
+			"end": 21.365
+		},
+		{
+			"index": 41,
+			"word": "course",
+			"start": 21.365,
+			"end": 21.752
+		},
+		{
+			"index": 42,
+			"word": "leaderboard",
+			"start": 21.752,
+			"end": 22.765
+		},
+		{
+			"index": 43,
+			"word": "using",
+			"start": 23.46,
+			"end": 23.81
+		},
+		{
+			"index": 44,
+			"word": "Hugging",
+			"start": 23.81,
+			"end": 24.135
+		},
+		{
+			"index": 45,
+			"word": "Face",
+			"start": 24.135,
+			"end": 24.435
+		},
+		{
+			"index": 46,
+			"word": "Jobs.",
+			"start": 24.435,
+			"end": 25.235
+		},
+		{
+			"index": 47,
+			"word": "Tip",
+			"start": 25.83,
+			"end": 26.28
+		},
+		{
+			"index": 48,
+			"word": "Prerequisites:",
+			"start": 27,
+			"end": 28.175
+		},
+		{
+			"index": 49,
+			"word": "This",
+			"start": 28.175,
+			"end": 28.388
+		},
+		{
+			"index": 50,
+			"word": "exercise",
+			"start": 28.388,
+			"end": 29.1
+		},
+		{
+			"index": 51,
+			"word": "assumes",
+			"start": 29.1,
+			"end": 29.7
+		},
+		{
+			"index": 52,
+			"word": "you",
+			"start": 29.7,
+			"end": 29.788
+		},
+		{
+			"index": 53,
+			"word": "have",
+			"start": 29.788,
+			"end": 29.925
+		},
+		{
+			"index": 54,
+			"word": "completed",
+			"start": 29.925,
+			"end": 30.463
+		},
+		{
+			"index": 55,
+			"word": "Unit",
+			"start": 30.463,
+			"end": 30.813
+		},
+		{
+			"index": 56,
+			"word": "1",
+			"start": 30.813,
+			"end": 31.15
+		},
+		{
+			"index": 57,
+			"word": "(Instruction",
+			"start": 31.15,
+			"end": 31.775
+		},
+		{
+			"index": 58,
+			"word": "Tuning)",
+			"start": 31.775,
+			"end": 32.612
+		},
+		{
+			"index": 59,
+			"word": "or",
+			"start": 32.612,
+			"end": 32.913
+		},
+		{
+			"index": 60,
+			"word": "are",
+			"start": 32.913,
+			"end": 33.075
+		},
+		{
+			"index": 61,
+			"word": "familiar",
+			"start": 33.075,
+			"end": 33.625
+		},
+		{
+			"index": 62,
+			"word": "with",
+			"start": 33.625,
+			"end": 33.8
+		},
+		{
+			"index": 63,
+			"word": "instruction-tuned",
+			"start": 33.8,
+			"end": 34.65
+		},
+		{
+			"index": 64,
+			"word": "models.",
+			"start": 34.65,
+			"end": 35.775
+		},
+		{
+			"index": 65,
+			"word": "DPO",
+			"start": 35.775,
+			"end": 36.55
+		},
+		{
+			"index": 66,
+			"word": "requires",
+			"start": 36.55,
+			"end": 37.038
+		},
+		{
+			"index": 67,
+			"word": "a",
+			"start": 37.038,
+			"end": 37.1
+		},
+		{
+			"index": 68,
+			"word": "model",
+			"start": 37.1,
+			"end": 37.525
+		},
+		{
+			"index": 69,
+			"word": "that",
+			"start": 37.525,
+			"end": 37.663
+		},
+		{
+			"index": 70,
+			"word": "has",
+			"start": 37.663,
+			"end": 37.838
+		},
+		{
+			"index": 71,
+			"word": "already",
+			"start": 37.838,
+			"end": 38.225
+		},
+		{
+			"index": 72,
+			"word": "been",
+			"start": 38.225,
+			"end": 38.413
+		},
+		{
+			"index": 73,
+			"word": "fine-tuned",
+			"start": 38.413,
+			"end": 39.15
+		},
+		{
+			"index": 74,
+			"word": "to",
+			"start": 39.15,
+			"end": 39.275
+		},
+		{
+			"index": 75,
+			"word": "follow",
+			"start": 39.275,
+			"end": 39.588
+		},
+		{
+			"index": 76,
+			"word": "instructions.",
+			"start": 39.588,
+			"end": 40.775
+		},
+		{
+			"index": 77,
+			"word": "Exercise:",
+			"start": 41.27,
+			"end": 42.195
+		},
+		{
+			"index": 78,
+			"word": "Direct",
+			"start": 42.195,
+			"end": 42.595
+		},
+		{
+			"index": 79,
+			"word": "Preference",
+			"start": 42.595,
+			"end": 42.995
+		},
+		{
+			"index": 80,
+			"word": "Optimization",
+			"start": 42.995,
+			"end": 43.77
+		},
+		{
+			"index": 81,
+			"word": "Training",
+			"start": 43.77,
+			"end": 44.47
+		},
+		{
+			"index": 82,
+			"word": "Objective:",
+			"start": 45.065,
+			"end": 46.053
+		},
+		{
+			"index": 83,
+			"word": "Train",
+			"start": 46.053,
+			"end": 46.402
+		},
+		{
+			"index": 84,
+			"word": "SmolLM3",
+			"start": 46.402,
+			"end": 47.953
+		},
+		{
+			"index": 85,
+			"word": "using",
+			"start": 47.953,
+			"end": 48.378
+		},
+		{
+			"index": 86,
+			"word": "DPO",
+			"start": 48.378,
+			"end": 49.09
+		},
+		{
+			"index": 87,
+			"word": "to",
+			"start": 49.09,
+			"end": 49.215
+		},
+		{
+			"index": 88,
+			"word": "create",
+			"start": 49.215,
+			"end": 49.527
+		},
+		{
+			"index": 89,
+			"word": "a",
+			"start": 49.527,
+			"end": 49.59
+		},
+		{
+			"index": 90,
+			"word": "preference-aligned",
+			"start": 49.59,
+			"end": 50.34
+		},
+		{
+			"index": 91,
+			"word": "language",
+			"start": 50.34,
+			"end": 50.715
+		},
+		{
+			"index": 92,
+			"word": "model",
+			"start": 50.715,
+			"end": 51.415
+		},
+		{
+			"index": 93,
+			"word": "and",
+			"start": 51.415,
+			"end": 51.578
+		},
+		{
+			"index": 94,
+			"word": "submit",
+			"start": 51.578,
+			"end": 51.94
+		},
+		{
+			"index": 95,
+			"word": "it",
+			"start": 51.94,
+			"end": 52.065
+		},
+		{
+			"index": 96,
+			"word": "to",
+			"start": 52.065,
+			"end": 52.152
+		},
+		{
+			"index": 97,
+			"word": "the",
+			"start": 52.152,
+			"end": 52.24
+		},
+		{
+			"index": 98,
+			"word": "leaderboard.",
+			"start": 52.24,
+			"end": 53.24
+		},
+		{
+			"index": 99,
+			"word": "Environment",
+			"start": 53.785,
+			"end": 54.423
+		},
+		{
+			"index": 100,
+			"word": "Setup",
+			"start": 54.423,
+			"end": 55.035
+		},
+		{
+			"index": 101,
+			"word": "Warning",
+			"start": 55.805,
+			"end": 56.48
+		},
+		{
+			"index": 102,
+			"word": "You",
+			"start": 57.2,
+			"end": 57.287
+		},
+		{
+			"index": 103,
+			"word": "need",
+			"start": 57.287,
+			"end": 57.463
+		},
+		{
+			"index": 104,
+			"word": "a",
+			"start": 57.463,
+			"end": 57.525
+		},
+		{
+			"index": 105,
+			"word": "Hugging",
+			"start": 57.525,
+			"end": 57.85
+		},
+		{
+			"index": 106,
+			"word": "Face",
+			"start": 57.85,
+			"end": 58.188
+		},
+		{
+			"index": 107,
+			"word": "Pro,",
+			"start": 58.188,
+			"end": 58.863
+		},
+		{
+			"index": 108,
+			"word": "Team,",
+			"start": 58.863,
+			"end": 59.55
+		},
+		{
+			"index": 109,
+			"word": "or",
+			"start": 59.55,
+			"end": 59.7
+		},
+		{
+			"index": 110,
+			"word": "Enterprise",
+			"start": 59.7,
+			"end": 60.2
+		},
+		{
+			"index": 111,
+			"word": "plan",
+			"start": 60.2,
+			"end": 60.6
+		},
+		{
+			"index": 112,
+			"word": "to",
+			"start": 60.6,
+			"end": 60.7
+		},
+		{
+			"index": 113,
+			"word": "use",
+			"start": 60.7,
+			"end": 60.938
+		},
+		{
+			"index": 114,
+			"word": "HF",
+			"start": 60.938,
+			"end": 61.4
+		},
+		{
+			"index": 115,
+			"word": "Jobs",
+			"start": 61.4,
+			"end": 61.775
+		},
+		{
+			"index": 116,
+			"word": "for",
+			"start": 61.775,
+			"end": 61.9
+		},
+		{
+			"index": 117,
+			"word": "training",
+			"start": 61.9,
+			"end": 62.625
+		},
+		{
+			"index": 118,
+			"word": "DPO",
+			"start": 63.245,
+			"end": 63.82
+		},
+		{
+			"index": 119,
+			"word": "training",
+			"start": 63.82,
+			"end": 64.37
+		},
+		{
+			"index": 120,
+			"word": "requires",
+			"start": 64.37,
+			"end": 64.87
+		},
+		{
+			"index": 121,
+			"word": "significant",
+			"start": 64.87,
+			"end": 65.42
+		},
+		{
+			"index": 122,
+			"word": "compute",
+			"start": 65.42,
+			"end": 65.795
+		},
+		{
+			"index": 123,
+			"word": "resources",
+			"start": 65.795,
+			"end": 66.883
+		},
+		{
+			"index": 124,
+			"word": "-",
+			"start": 66.883,
+			"end": 66.97
+		},
+		{
+			"index": 125,
+			"word": "we",
+			"start": 66.97,
+			"end": 67.12
+		},
+		{
+			"index": 126,
+			"word": "recommend",
+			"start": 67.12,
+			"end": 67.683
+		},
+		{
+			"index": 127,
+			"word": "using",
+			"start": 67.683,
+			"end": 68.033
+		},
+		{
+			"index": 128,
+			"word": "HF",
+			"start": 68.033,
+			"end": 68.52
+		},
+		{
+			"index": 129,
+			"word": "Jobs",
+			"start": 68.52,
+			"end": 69.183
+		},
+		{
+			"index": 130,
+			"word": "with",
+			"start": 69.183,
+			"end": 69.408
+		},
+		{
+			"index": 131,
+			"word": "GPU",
+			"start": 69.408,
+			"end": 69.995
+		},
+		{
+			"index": 132,
+			"word": "instances",
+			"start": 69.995,
+			"end": 71.02
+		},
+		{
+			"index": 133,
+			"word": "Local",
+			"start": 71.615,
+			"end": 71.89
+		},
+		{
+			"index": 134,
+			"word": "training",
+			"start": 71.89,
+			"end": 72.415
+		},
+		{
+			"index": 135,
+			"word": "requires",
+			"start": 72.415,
+			"end": 72.878
+		},
+		{
+			"index": 136,
+			"word": "a",
+			"start": 72.878,
+			"end": 72.953
+		},
+		{
+			"index": 137,
+			"word": "GPU",
+			"start": 72.953,
+			"end": 73.715
+		},
+		{
+			"index": 138,
+			"word": "with",
+			"start": 73.715,
+			"end": 73.865
+		},
+		{
+			"index": 139,
+			"word": "at",
+			"start": 73.865,
+			"end": 73.965
+		},
+		{
+			"index": 140,
+			"word": "least",
+			"start": 73.965,
+			"end": 74.253
+		},
+		{
+			"index": 141,
+			"word": "16GB",
+			"start": 74.253,
+			"end": 75.14
+		},
+		{
+			"index": 142,
+			"word": "VRAM",
+			"start": 75.14,
+			"end": 75.94
+		},
+		{
+			"index": 143,
+			"word": "for",
+			"start": 75.94,
+			"end": 76.128
+		},
+		{
+			"index": 144,
+			"word": "SmolLM3-3B",
+			"start": 76.128,
+			"end": 78.465
+		},
+		{
+			"index": 145,
+			"word": "First",
+			"start": 79.11,
+			"end": 79.41
+		},
+		{
+			"index": 146,
+			"word": "run",
+			"start": 79.41,
+			"end": 79.648
+		},
+		{
+			"index": 147,
+			"word": "will",
+			"start": 79.648,
+			"end": 79.76
+		},
+		{
+			"index": 148,
+			"word": "download",
+			"start": 79.76,
+			"end": 80.298
+		},
+		{
+			"index": 149,
+			"word": "several",
+			"start": 80.298,
+			"end": 80.723
+		},
+		{
+			"index": 150,
+			"word": "GB",
+			"start": 80.723,
+			"end": 81.135
+		},
+		{
+			"index": 151,
+			"word": "of",
+			"start": 81.135,
+			"end": 81.26
+		},
+		{
+			"index": 152,
+			"word": "model",
+			"start": 81.26,
+			"end": 81.635
+		},
+		{
+			"index": 153,
+			"word": "weights",
+			"start": 81.635,
+			"end": 82.285
+		},
+		{
+			"index": 154,
+			"word": "and",
+			"start": 82.285,
+			"end": 82.435
+		},
+		{
+			"index": 155,
+			"word": "datasets",
+			"start": 82.435,
+			"end": 83.335
+		},
+		{
+			"index": 156,
+			"word": "Let's",
+			"start": 83.93,
+			"end": 84.155
+		},
+		{
+			"index": 157,
+			"word": "start",
+			"start": 84.155,
+			"end": 84.48
+		},
+		{
+			"index": 158,
+			"word": "by",
+			"start": 84.48,
+			"end": 84.668
+		},
+		{
+			"index": 159,
+			"word": "setting",
+			"start": 84.668,
+			"end": 84.993
+		},
+		{
+			"index": 160,
+			"word": "up",
+			"start": 84.993,
+			"end": 85.143
+		},
+		{
+			"index": 161,
+			"word": "our",
+			"start": 85.143,
+			"end": 85.268
+		},
+		{
+			"index": 162,
+			"word": "environment",
+			"start": 85.268,
+			"end": 86.18
+		},
+		{
+			"index": 163,
+			"word": "and",
+			"start": 86.18,
+			"end": 86.318
+		},
+		{
+			"index": 164,
+			"word": "exploring",
+			"start": 86.318,
+			"end": 86.918
+		},
+		{
+			"index": 165,
+			"word": "DPO",
+			"start": 86.918,
+			"end": 87.455
+		},
+		{
+			"index": 166,
+			"word": "concepts",
+			"start": 87.455,
+			"end": 88.343
+		},
+		{
+			"index": 167,
+			"word": "locally",
+			"start": 88.343,
+			"end": 88.93
+		},
+		{
+			"index": 168,
+			"word": "before",
+			"start": 88.93,
+			"end": 89.293
+		},
+		{
+			"index": 169,
+			"word": "scaling",
+			"start": 89.293,
+			"end": 89.78
+		},
+		{
+			"index": 170,
+			"word": "to",
+			"start": 89.78,
+			"end": 89.918
+		},
+		{
+			"index": 171,
+			"word": "HF",
+			"start": 89.918,
+			"end": 90.418
+		},
+		{
+			"index": 172,
+			"word": "Jobs.",
+			"start": 90.418,
+			"end": 91.305
+		}
+	],
+	"textHash": "1d338b923033dd59",
+	"wordCount": 173,
+	"source": "generated"
+}

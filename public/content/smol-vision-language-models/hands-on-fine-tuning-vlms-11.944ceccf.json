@@ -1,0 +1,750 @@
+{
+	"id": "hands-on-fine-tuning-vlms-11",
+	"title": "Run inference",
+	"text": "Run inference We tokenize the chat prompt and image into tensors, then generate a response with the model. Finally, we decode the output tokens back into text.",
+	"code": "# Tokenize input\ninputs = processor(images=[image], text=chat_prompt, return_tensors=\"pt\").to(device)\n\n# Generate model output\nwith torch.no_grad():\n    output = model.generate(**inputs, max_new_tokens=20)\n\n# Trim the generated ids to remove the input ids\ntrimmed_generated_ids = [out_ids[len(in_ids) :] for in_ids, out_ids in zip(inputs.input_ids, output)]\n\n# Decode the output text\noutput_text = processor.batch_decode(\n    trimmed_generated_ids, skip_special_tokens=True, clean_up_tokenization_spaces=False\n)\nprint(output_text[0])",
+	"contentHash": "cb1b7fdf702e24a3",
+	"wordTimings": [
+		{
+			"word": "Run",
+			"start": 0.375,
+			"end": 0.6,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "inference",
+			"start": 0.6,
+			"end": 1.375,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "We",
+			"start": 2.02,
+			"end": 2.145,
+			"paragraphBreak": true
+		},
+		{
+			"word": "tokenize",
+			"start": 2.145,
+			"end": 2.745
+		},
+		{
+			"word": "the",
+			"start": 2.745,
+			"end": 2.858
+		},
+		{
+			"word": "chat",
+			"start": 2.858,
+			"end": 3.183
+		},
+		{
+			"word": "prompt",
+			"start": 3.183,
+			"end": 3.608
+		},
+		{
+			"word": "and",
+			"start": 3.608,
+			"end": 3.783
+		},
+		{
+			"word": "image",
+			"start": 3.783,
+			"end": 4.158
+		},
+		{
+			"word": "into",
+			"start": 4.158,
+			"end": 4.37
+		},
+		{
+			"word": "tensors,",
+			"start": 4.37,
+			"end": 5.32
+		},
+		{
+			"word": "then",
+			"start": 5.32,
+			"end": 5.558
+		},
+		{
+			"word": "generate",
+			"start": 5.558,
+			"end": 6.02
+		},
+		{
+			"word": "a",
+			"start": 6.02,
+			"end": 6.095
+		},
+		{
+			"word": "response",
+			"start": 6.095,
+			"end": 6.682
+		},
+		{
+			"word": "with",
+			"start": 6.682,
+			"end": 6.807
+		},
+		{
+			"word": "the",
+			"start": 6.807,
+			"end": 6.895
+		},
+		{
+			"word": "model.",
+			"start": 6.895,
+			"end": 7.895
+		},
+		{
+			"word": "Finally,",
+			"start": 7.895,
+			"end": 8.695
+		},
+		{
+			"word": "we",
+			"start": 8.695,
+			"end": 8.845
+		},
+		{
+			"word": "decode",
+			"start": 8.845,
+			"end": 9.258
+		},
+		{
+			"word": "the",
+			"start": 9.258,
+			"end": 9.383
+		},
+		{
+			"word": "output",
+			"start": 9.383,
+			"end": 9.845
+		},
+		{
+			"word": "tokens",
+			"start": 9.845,
+			"end": 10.27
+		},
+		{
+			"word": "back",
+			"start": 10.27,
+			"end": 10.508
+		},
+		{
+			"word": "into",
+			"start": 10.508,
+			"end": 10.72
+		},
+		{
+			"word": "text.",
+			"start": 10.72,
+			"end": 11.57
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-tokenize-input-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Tokenize input",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-inputs-processor-images--1": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "inputs ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " processor(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "images",
+									"type": "default",
+									"color": "#FFAB70"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "[image], ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "text",
+									"type": "default",
+									"color": "#FFAB70"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "chat_prompt, ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "return_tensors",
+									"type": "default",
+									"color": "#FFAB70"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "\"pt\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ").to(device)",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-2": {
+					"parts": {
+						"auto-line-2-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-2-empty"
+					]
+				},
+				"auto-generate-model-output-3": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Generate model output",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-with-torch-no-grad-4": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "with",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " torch.no_grad():",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-output-model-generate-in-5": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    output ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " model.generate(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "**",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "inputs, ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "max_new_tokens",
+									"type": "default",
+									"color": "#FFAB70"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "20",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-6": {
+					"parts": {
+						"auto-line-6-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-6-empty"
+					]
+				},
+				"auto-trim-the-generated-ids-t-7": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Trim the generated ids to remove the input ids",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-trimmed-generated-ids-ou-8": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "trimmed_generated_ids ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " [out_ids[",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "len",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "(in_ids) :] ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "for",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " in_ids, out_ids ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "in",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "zip",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "(inputs.input_ids, output)]",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-9": {
+					"parts": {
+						"auto-line-9-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-9-empty"
+					]
+				},
+				"auto-decode-the-output-text-10": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Decode the output text",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-output-text-processor-ba-11": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "output_text ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " processor.batch_decode(",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-trimmed-generated-ids-sk-12": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    trimmed_generated_ids, skip_special_tokens",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "True",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ", clean_up_tokenization_spaces",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "False",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-13": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-print-output-text-0-14": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "print",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "(output_text[",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "0",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "])",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-tokenize-input-0",
+					"auto-inputs-processor-images--1",
+					"auto-line-2",
+					"auto-generate-model-output-3",
+					"auto-with-torch-no-grad-4",
+					"auto-output-model-generate-in-5",
+					"auto-line-6",
+					"auto-trim-the-generated-ids-t-7",
+					"auto-trimmed-generated-ids-ou-8",
+					"auto-line-9",
+					"auto-decode-the-output-text-10",
+					"auto-output-text-processor-ba-11",
+					"auto-trimmed-generated-ids-sk-12",
+					"auto-line-13",
+					"auto-print-output-text-0-14"
+				],
+				"state": {
+					"auto-tokenize-input-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-inputs-processor-images--1": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-2": {
+						"parts": {
+							"auto-line-2-empty": true
+						},
+						"entering": true
+					},
+					"auto-generate-model-output-3": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-with-torch-no-grad-4": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-output-model-generate-in-5": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-6": {
+						"parts": {
+							"auto-line-6-empty": true
+						},
+						"entering": true
+					},
+					"auto-trim-the-generated-ids-t-7": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-trimmed-generated-ids-ou-8": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-9": {
+						"parts": {
+							"auto-line-9-empty": true
+						},
+						"entering": true
+					},
+					"auto-decode-the-output-text-10": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-output-text-processor-ba-11": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-trimmed-generated-ids-sk-12": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-13": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-print-output-text-0-14": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 27
+	},
+	"groupId": "hands-on-fine-tuning-vlms",
+	"groupTitle": "Hands-On Fine-Tuning VLMs",
+	"isFirstInGroup": false,
+	"audioFile": "hands-on-fine-tuning-vlms-11.2e75013a.webm"
+}

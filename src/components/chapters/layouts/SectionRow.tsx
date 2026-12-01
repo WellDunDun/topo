@@ -20,6 +20,7 @@ interface SectionRowProps {
 	groupBoundary: { firstIndex: number; lastIndex: number } | null
 	sectionRefs: MutableRefObject<(HTMLDivElement | null)[]>
 	groupHeaderRefs: MutableRefObject<(HTMLDivElement | null)[]>
+	onCurrentWord?: ((word: HTMLSpanElement | null) => void) | undefined
 	onPressSpace: () => void
 	onNextSection: () => void
 	onNextChapter: () => void
@@ -38,6 +39,7 @@ export const SectionRow = memo(function SectionRow({
 	groupBoundary,
 	sectionRefs,
 	groupHeaderRefs,
+	onCurrentWord,
 	onPressSpace,
 	onNextSection,
 	onNextChapter,
@@ -80,6 +82,7 @@ export const SectionRow = memo(function SectionRow({
 
 	const handleClick = useCallback(
 		(event: MouseEvent<HTMLDivElement>) => {
+			if (event.target instanceof Element && event.target.closest("a")) return
 			event.stopPropagation()
 
 			// Prevent double-firing within 100ms
@@ -155,7 +158,40 @@ export const SectionRow = memo(function SectionRow({
 				)}
 
 				<div className="p-8 max-w-[72ch] mx-auto relative">
-					<NarratedSection section={section} isActive={isActive} />
+					{section.note && (
+						<aside
+							aria-label={section.note.title}
+							className="mb-5 border-l-2 border-white/25 bg-white/5 px-4 py-3 text-sm text-white/75"
+						>
+							<h3 className="mb-1 font-semibold text-white">{section.note.title}</h3>
+							<p>{section.note.body}</p>
+							<div className="mt-2 flex flex-wrap gap-x-4 gap-y-1">
+								{section.note.links.map(({ label, url }) => (
+									<a
+										key={url}
+										href={url}
+										target="_blank"
+										rel="noreferrer"
+										className="underline underline-offset-2 hover:text-white"
+									>
+										{label}
+									</a>
+								))}
+							</div>
+						</aside>
+					)}
+					<NarratedSection section={section} isActive={isActive} onCurrentWord={onCurrentWord} />
+					{section.resources?.length ? (
+						<ul className="mt-4 flex flex-wrap gap-x-4 gap-y-2 text-xs">
+							{section.resources.map(({ label, url }) => (
+								<li key={url}>
+									<a href={url} target="_blank" rel="noreferrer" className="text-white/65 underline hover:text-white">
+										{label}
+									</a>
+								</li>
+							))}
+						</ul>
+					) : null}
 				</div>
 			</div>
 

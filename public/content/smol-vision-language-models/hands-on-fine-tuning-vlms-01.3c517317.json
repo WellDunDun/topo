@@ -1,0 +1,1406 @@
+{
+	"id": "hands-on-fine-tuning-vlms-01",
+	"title": "Hands-On Exercises: Fine-Tuning SmolVLM2-2.2B-Instruct",
+	"text": "Hands-On Exercises: Fine-Tuning SmolVLM2-2.2B-Instruct Google Colab Welcome to the practical section! Here you'll put into practice everything you've learned about vision language models (VLMs) using HuggingFaceTB/SmolVLM2-2.2B-Instruct. The exercises progress from foundational concepts to advanced techniques, helping you gain real-world, hands-on experience. Learning Objectives By the end of these exercises, you will be able to: Work with VLM datasets: Explore and prepare HuggingFaceM4/ChartQA. Optimize training: Apply quantization and PEFT for efficient fine-tuning. Fine-tune models in practice: Train HuggingFaceTB/SmolVLM2-2.2B-Instruct using both Python APIs and CLI tools. Adapt datasets for TRL: Prepare VLM datasets to integrate seamlessly with TRL workflows. Move to production: Understand how to scale and manage production-ready fine-tuning workflows for VLMs. **Exercise 1: Explore SmolVLM2-2.2B-Instruct ** Objective: Get familiar with the SmolVLM2-2.2B-Instruct model and evaluate the model using a sample from the dataset. Environment Setup Warning You need a GPU with at least 8GB VRAM for training. CPU/MPS can run formatting and dataset exploration, but training larger models will likely fail. First run will download several GB of model weights; ensure 15GB+ free disk and a stable connection. If you need access to private repos, authenticate with Hugging Face Hub via login(). First, install the required libraries: transformers, datasets, trl, huggingface_hub, and trackio. These packages provide the tools for working with the model, datasets, and Hugging Face Hub.",
+	"code": "uv run --locked --script labs/post-training/run.py vision --output .authoring/recipe-vision",
+	"resources": [
+		{
+			"label": "Run the pinned vision recipe",
+			"url": "https://github.com/WellDunDun/fine-tune-along/tree/main/labs/post-training#3-vision-fine-tuning"
+		},
+		{
+			"label": "Original lesson",
+			"url": "https://github.com/huggingface/smol-course/blob/b712705327d1204353a1209e991334d441b4de7e/units/en/unit3/4.md"
+		}
+	],
+	"note": {
+		"title": "Updated vision exercise",
+		"body": "The pinned recipe uses the 256 million parameter SmolVLM2 and synthetic bar charts. Its SFT configuration keeps max_length set to None so the processor can keep the image tokens. It saves each held-out chart and paired outputs from the original model and the reloaded adapter.",
+		"links": [
+			{
+				"label": "Current vision trainer",
+				"url": "https://huggingface.co/docs/trl/v1.19.0/sft_trainer#training-vision-language-models"
+			}
+		]
+	},
+	"contentHash": "6e3c326a3228089b",
+	"wordTimings": [
+		{
+			"word": "Hands-On",
+			"start": 0.275,
+			"end": 0.8,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Exercises:",
+			"start": 0.8,
+			"end": 2.038,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Fine-Tuning",
+			"start": 2.038,
+			"end": 2.65,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "SmolVLM2-2.2B-Instruct",
+			"start": 2.65,
+			"end": 5.775,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Google",
+			"start": 6.495,
+			"end": 6.82,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Colab",
+			"start": 6.82,
+			"end": 7.42
+		},
+		{
+			"word": "Welcome",
+			"start": 8.24,
+			"end": 8.64,
+			"paragraphBreak": true
+		},
+		{
+			"word": "to",
+			"start": 8.64,
+			"end": 8.728
+		},
+		{
+			"word": "the",
+			"start": 8.728,
+			"end": 8.815
+		},
+		{
+			"word": "practical",
+			"start": 8.815,
+			"end": 9.365
+		},
+		{
+			"word": "section!",
+			"start": 9.365,
+			"end": 10.303
+		},
+		{
+			"word": "Here",
+			"start": 10.303,
+			"end": 10.453
+		},
+		{
+			"word": "you'll",
+			"start": 10.453,
+			"end": 10.565
+		},
+		{
+			"word": "put",
+			"start": 10.565,
+			"end": 10.703
+		},
+		{
+			"word": "into",
+			"start": 10.703,
+			"end": 10.915
+		},
+		{
+			"word": "practice",
+			"start": 10.915,
+			"end": 11.403
+		},
+		{
+			"word": "everything",
+			"start": 11.403,
+			"end": 11.915
+		},
+		{
+			"word": "you've",
+			"start": 11.915,
+			"end": 12.115
+		},
+		{
+			"word": "learned",
+			"start": 12.115,
+			"end": 12.403
+		},
+		{
+			"word": "about",
+			"start": 12.403,
+			"end": 12.69
+		},
+		{
+			"word": "vision",
+			"start": 12.69,
+			"end": 13.015
+		},
+		{
+			"word": "language",
+			"start": 13.015,
+			"end": 13.39
+		},
+		{
+			"word": "models",
+			"start": 13.39,
+			"end": 14.153
+		},
+		{
+			"word": "(VLMs)",
+			"start": 14.153,
+			"end": 15.303
+		},
+		{
+			"word": "using",
+			"start": 15.303,
+			"end": 15.653
+		},
+		{
+			"word": "HuggingFaceTB/SmolVLM2-2.2B-Instruct.",
+			"start": 15.653,
+			"end": 21.478,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "The",
+			"start": 21.478,
+			"end": 21.64
+		},
+		{
+			"word": "exercises",
+			"start": 21.64,
+			"end": 22.415
+		},
+		{
+			"word": "progress",
+			"start": 22.415,
+			"end": 22.89
+		},
+		{
+			"word": "from",
+			"start": 22.89,
+			"end": 23.09
+		},
+		{
+			"word": "foundational",
+			"start": 23.09,
+			"end": 23.79
+		},
+		{
+			"word": "concepts",
+			"start": 23.79,
+			"end": 24.553
+		},
+		{
+			"word": "to",
+			"start": 24.553,
+			"end": 24.715
+		},
+		{
+			"word": "advanced",
+			"start": 24.715,
+			"end": 25.59
+		},
+		{
+			"word": "techniques,",
+			"start": 26.26,
+			"end": 26.96
+		},
+		{
+			"word": "helping",
+			"start": 26.96,
+			"end": 27.26
+		},
+		{
+			"word": "you",
+			"start": 27.26,
+			"end": 27.36
+		},
+		{
+			"word": "gain",
+			"start": 27.36,
+			"end": 27.635
+		},
+		{
+			"word": "real-world,",
+			"start": 27.635,
+			"end": 28.548
+		},
+		{
+			"word": "hands-on",
+			"start": 28.548,
+			"end": 29.085
+		},
+		{
+			"word": "experience.",
+			"start": 29.085,
+			"end": 30.185
+		},
+		{
+			"word": "Learning",
+			"start": 30.78,
+			"end": 31.13,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "Objectives",
+			"start": 31.13,
+			"end": 32.055,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "By",
+			"start": 32.675,
+			"end": 32.838,
+			"paragraphBreak": true
+		},
+		{
+			"word": "the",
+			"start": 32.838,
+			"end": 32.988
+		},
+		{
+			"word": "end",
+			"start": 32.988,
+			"end": 33.188
+		},
+		{
+			"word": "of",
+			"start": 33.188,
+			"end": 33.262
+		},
+		{
+			"word": "these",
+			"start": 33.262,
+			"end": 33.475
+		},
+		{
+			"word": "exercises,",
+			"start": 33.475,
+			"end": 34.55
+		},
+		{
+			"word": "you",
+			"start": 34.55,
+			"end": 34.662
+		},
+		{
+			"word": "will",
+			"start": 34.662,
+			"end": 34.762
+		},
+		{
+			"word": "be",
+			"start": 34.762,
+			"end": 34.9
+		},
+		{
+			"word": "able",
+			"start": 34.9,
+			"end": 35.213
+		},
+		{
+			"word": "to:",
+			"start": 35.213,
+			"end": 35.925
+		},
+		{
+			"word": "Work",
+			"start": 36.42,
+			"end": 36.658,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "with",
+			"start": 36.658,
+			"end": 36.833,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "VLM",
+			"start": 36.833,
+			"end": 37.395,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "datasets:",
+			"start": 37.395,
+			"end": 38.458,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Explore",
+			"start": 38.458,
+			"end": 39.02
+		},
+		{
+			"word": "and",
+			"start": 39.02,
+			"end": 39.133
+		},
+		{
+			"word": "prepare",
+			"start": 39.133,
+			"end": 39.47
+		},
+		{
+			"word": "HuggingFaceM4/ChartQA.",
+			"start": 39.47,
+			"end": 41.795,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Optimize",
+			"start": 42.29,
+			"end": 42.84,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "training:",
+			"start": 42.84,
+			"end": 43.703,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Apply",
+			"start": 43.703,
+			"end": 44.04
+		},
+		{
+			"word": "quantization",
+			"start": 44.04,
+			"end": 44.815,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "and",
+			"start": 44.815,
+			"end": 44.953
+		},
+		{
+			"word": "PEFT",
+			"start": 44.953,
+			"end": 45.853,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "for",
+			"start": 45.853,
+			"end": 45.99
+		},
+		{
+			"word": "efficient",
+			"start": 45.99,
+			"end": 46.365
+		},
+		{
+			"word": "fine-tuning.",
+			"start": 46.365,
+			"end": 47.415
+		},
+		{
+			"word": "Fine-tune",
+			"start": 47.91,
+			"end": 48.435,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "models",
+			"start": 48.435,
+			"end": 48.835,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "in",
+			"start": 48.835,
+			"end": 48.935,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "practice:",
+			"start": 48.935,
+			"end": 49.973,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Train",
+			"start": 49.973,
+			"end": 50.285
+		},
+		{
+			"word": "HuggingFaceTB/SmolVLM2-2.2B-Instruct",
+			"start": 50.285,
+			"end": 55.073,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "using",
+			"start": 55.073,
+			"end": 55.385
+		},
+		{
+			"word": "both",
+			"start": 55.385,
+			"end": 55.647
+		},
+		{
+			"word": "Python",
+			"start": 55.647,
+			"end": 56.135
+		},
+		{
+			"word": "APIs",
+			"start": 56.135,
+			"end": 57.123
+		},
+		{
+			"word": "and",
+			"start": 57.123,
+			"end": 57.36
+		},
+		{
+			"word": "CLI",
+			"start": 57.36,
+			"end": 57.885
+		},
+		{
+			"word": "tools.",
+			"start": 57.885,
+			"end": 58.76
+		},
+		{
+			"word": "Adapt",
+			"start": 59.255,
+			"end": 59.605,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "datasets",
+			"start": 59.605,
+			"end": 60.155,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "for",
+			"start": 60.155,
+			"end": 60.317,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "TRL:",
+			"start": 60.317,
+			"end": 61.38,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Prepare",
+			"start": 61.38,
+			"end": 61.793
+		},
+		{
+			"word": "VLM",
+			"start": 61.793,
+			"end": 62.305
+		},
+		{
+			"word": "datasets",
+			"start": 62.305,
+			"end": 62.905
+		},
+		{
+			"word": "to",
+			"start": 62.905,
+			"end": 63.03
+		},
+		{
+			"word": "integrate",
+			"start": 63.03,
+			"end": 63.493
+		},
+		{
+			"word": "seamlessly",
+			"start": 63.493,
+			"end": 64.205
+		},
+		{
+			"word": "with",
+			"start": 64.205,
+			"end": 64.393
+		},
+		{
+			"word": "TRL",
+			"start": 64.393,
+			"end": 64.98
+		},
+		{
+			"word": "workflows.",
+			"start": 64.98,
+			"end": 66.005
+		},
+		{
+			"word": "Move",
+			"start": 66.525,
+			"end": 66.8,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "to",
+			"start": 66.8,
+			"end": 66.9,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "production:",
+			"start": 66.9,
+			"end": 67.95,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Understand",
+			"start": 67.95,
+			"end": 68.55
+		},
+		{
+			"word": "how",
+			"start": 68.55,
+			"end": 68.712
+		},
+		{
+			"word": "to",
+			"start": 68.712,
+			"end": 68.837
+		},
+		{
+			"word": "scale",
+			"start": 68.837,
+			"end": 69.488
+		},
+		{
+			"word": "and",
+			"start": 69.488,
+			"end": 69.625
+		},
+		{
+			"word": "manage",
+			"start": 69.625,
+			"end": 70.025
+		},
+		{
+			"word": "production-ready",
+			"start": 70.025,
+			"end": 70.738,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "fine-tuning",
+			"start": 70.738,
+			"end": 71.35,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "workflows",
+			"start": 71.35,
+			"end": 72,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "for",
+			"start": 72,
+			"end": 72.15
+		},
+		{
+			"word": "VLMs.",
+			"start": 72.15,
+			"end": 73.325
+		},
+		{
+			"word": "**Exercise",
+			"start": 73.82,
+			"end": 74.42,
+			"paragraphBreak": true
+		},
+		{
+			"word": "1:",
+			"start": 74.42,
+			"end": 75.095
+		},
+		{
+			"word": "Explore",
+			"start": 75.095,
+			"end": 75.545
+		},
+		{
+			"word": "SmolVLM2-2.2B-Instruct",
+			"start": 75.545,
+			"end": 78.67,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "**",
+			"start": 78.82,
+			"end": 78.82
+		},
+		{
+			"word": "Objective:",
+			"start": 79.215,
+			"end": 80.14,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "Get",
+			"start": 80.14,
+			"end": 80.315
+		},
+		{
+			"word": "familiar",
+			"start": 80.315,
+			"end": 80.852
+		},
+		{
+			"word": "with",
+			"start": 80.852,
+			"end": 80.977
+		},
+		{
+			"word": "the",
+			"start": 80.977,
+			"end": 81.102
+		},
+		{
+			"word": "SmolVLM2-2.2B-Instruct",
+			"start": 81.102,
+			"end": 84.69,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "model",
+			"start": 84.69,
+			"end": 85.253
+		},
+		{
+			"word": "and",
+			"start": 85.253,
+			"end": 85.378
+		},
+		{
+			"word": "evaluate",
+			"start": 85.378,
+			"end": 85.878
+		},
+		{
+			"word": "the",
+			"start": 85.878,
+			"end": 85.965
+		},
+		{
+			"word": "model",
+			"start": 85.965,
+			"end": 86.352
+		},
+		{
+			"word": "using",
+			"start": 86.352,
+			"end": 86.653
+		},
+		{
+			"word": "a",
+			"start": 86.653,
+			"end": 86.753
+		},
+		{
+			"word": "sample",
+			"start": 86.753,
+			"end": 87.19
+		},
+		{
+			"word": "from",
+			"start": 87.19,
+			"end": 87.328
+		},
+		{
+			"word": "the",
+			"start": 87.328,
+			"end": 87.415
+		},
+		{
+			"word": "dataset.",
+			"start": 87.415,
+			"end": 88.39
+		},
+		{
+			"word": "Environment",
+			"start": 88.935,
+			"end": 89.573,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "Setup",
+			"start": 89.573,
+			"end": 90.185,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Warning",
+			"start": 90.955,
+			"end": 91.63,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "You",
+			"start": 92.35,
+			"end": 92.45,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "need",
+			"start": 92.45,
+			"end": 92.638
+		},
+		{
+			"word": "a",
+			"start": 92.638,
+			"end": 92.738
+		},
+		{
+			"word": "GPU",
+			"start": 92.738,
+			"end": 93.525
+		},
+		{
+			"word": "with",
+			"start": 93.525,
+			"end": 93.675
+		},
+		{
+			"word": "at",
+			"start": 93.675,
+			"end": 93.775
+		},
+		{
+			"word": "least",
+			"start": 93.775,
+			"end": 94.063
+		},
+		{
+			"word": "8GB",
+			"start": 94.063,
+			"end": 94.8
+		},
+		{
+			"word": "VRAM",
+			"start": 94.8,
+			"end": 95.225
+		},
+		{
+			"word": "for",
+			"start": 95.225,
+			"end": 95.35
+		},
+		{
+			"word": "training.",
+			"start": 95.35,
+			"end": 96.413
+		},
+		{
+			"word": "CPU/MPS",
+			"start": 96.413,
+			"end": 97.775
+		},
+		{
+			"word": "can",
+			"start": 97.775,
+			"end": 97.95
+		},
+		{
+			"word": "run",
+			"start": 97.95,
+			"end": 98.2
+		},
+		{
+			"word": "formatting",
+			"start": 98.2,
+			"end": 98.813
+		},
+		{
+			"word": "and",
+			"start": 98.813,
+			"end": 98.95
+		},
+		{
+			"word": "dataset",
+			"start": 98.95,
+			"end": 99.413
+		},
+		{
+			"word": "exploration,",
+			"start": 99.413,
+			"end": 100.55
+		},
+		{
+			"word": "but",
+			"start": 100.55,
+			"end": 100.713
+		},
+		{
+			"word": "training",
+			"start": 100.713,
+			"end": 101.15
+		},
+		{
+			"word": "larger",
+			"start": 101.15,
+			"end": 101.475
+		},
+		{
+			"word": "models",
+			"start": 101.475,
+			"end": 101.925
+		},
+		{
+			"word": "will",
+			"start": 101.925,
+			"end": 102.1
+		},
+		{
+			"word": "likely",
+			"start": 102.1,
+			"end": 102.463
+		},
+		{
+			"word": "fail.",
+			"start": 102.463,
+			"end": 103.25
+		},
+		{
+			"word": "First",
+			"start": 103.745,
+			"end": 104.07,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "run",
+			"start": 104.07,
+			"end": 104.345
+		},
+		{
+			"word": "will",
+			"start": 104.345,
+			"end": 104.52
+		},
+		{
+			"word": "download",
+			"start": 104.52,
+			"end": 105.058
+		},
+		{
+			"word": "several",
+			"start": 105.058,
+			"end": 105.483
+		},
+		{
+			"word": "GB",
+			"start": 105.483,
+			"end": 105.895
+		},
+		{
+			"word": "of",
+			"start": 105.895,
+			"end": 106.02
+		},
+		{
+			"word": "model",
+			"start": 106.02,
+			"end": 106.345
+		},
+		{
+			"word": "weights;",
+			"start": 106.345,
+			"end": 107.183
+		},
+		{
+			"word": "ensure",
+			"start": 107.183,
+			"end": 107.608
+		},
+		{
+			"word": "15GB+",
+			"start": 107.608,
+			"end": 108.833
+		},
+		{
+			"word": "free",
+			"start": 108.833,
+			"end": 109.07
+		},
+		{
+			"word": "disk",
+			"start": 109.07,
+			"end": 109.67
+		},
+		{
+			"word": "and",
+			"start": 109.67,
+			"end": 109.808
+		},
+		{
+			"word": "a",
+			"start": 109.808,
+			"end": 109.87
+		},
+		{
+			"word": "stable",
+			"start": 109.87,
+			"end": 110.27
+		},
+		{
+			"word": "connection.",
+			"start": 110.27,
+			"end": 111.27
+		},
+		{
+			"word": "If",
+			"start": 111.74,
+			"end": 111.89,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "you",
+			"start": 111.89,
+			"end": 111.99
+		},
+		{
+			"word": "need",
+			"start": 111.99,
+			"end": 112.227
+		},
+		{
+			"word": "access",
+			"start": 112.227,
+			"end": 112.69
+		},
+		{
+			"word": "to",
+			"start": 112.69,
+			"end": 112.79
+		},
+		{
+			"word": "private",
+			"start": 112.79,
+			"end": 113.165
+		},
+		{
+			"word": "repos,",
+			"start": 113.165,
+			"end": 114.128
+		},
+		{
+			"word": "authenticate",
+			"start": 114.128,
+			"end": 114.777
+		},
+		{
+			"word": "with",
+			"start": 114.777,
+			"end": 114.953
+		},
+		{
+			"word": "Hugging",
+			"start": 114.953,
+			"end": 115.328
+		},
+		{
+			"word": "Face",
+			"start": 115.328,
+			"end": 115.665
+		},
+		{
+			"word": "Hub",
+			"start": 115.665,
+			"end": 115.902
+		},
+		{
+			"word": "via",
+			"start": 115.902,
+			"end": 116.19
+		},
+		{
+			"word": "login().",
+			"start": 116.19,
+			"end": 117.115,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "First,",
+			"start": 117.635,
+			"end": 118.085,
+			"paragraphBreak": true
+		},
+		{
+			"word": "install",
+			"start": 118.085,
+			"end": 118.585
+		},
+		{
+			"word": "the",
+			"start": 118.585,
+			"end": 118.685
+		},
+		{
+			"word": "required",
+			"start": 118.685,
+			"end": 119.235
+		},
+		{
+			"word": "libraries:",
+			"start": 119.235,
+			"end": 120.247
+		},
+		{
+			"word": "transformers,",
+			"start": 120.247,
+			"end": 121.185,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "datasets,",
+			"start": 121.185,
+			"end": 122.072,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "trl,",
+			"start": 122.072,
+			"end": 122.91,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "huggingface_hub,",
+			"start": 122.91,
+			"end": 123.835,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "and",
+			"start": 123.835,
+			"end": 123.96
+		},
+		{
+			"word": "trackio.",
+			"start": 123.96,
+			"end": 125.122,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "These",
+			"start": 125.122,
+			"end": 125.385
+		},
+		{
+			"word": "packages",
+			"start": 125.385,
+			"end": 125.96
+		},
+		{
+			"word": "provide",
+			"start": 125.96,
+			"end": 126.322
+		},
+		{
+			"word": "the",
+			"start": 126.322,
+			"end": 126.423
+		},
+		{
+			"word": "tools",
+			"start": 126.423,
+			"end": 126.86
+		},
+		{
+			"word": "for",
+			"start": 126.86,
+			"end": 126.985
+		},
+		{
+			"word": "working",
+			"start": 126.985,
+			"end": 127.298
+		},
+		{
+			"word": "with",
+			"start": 127.298,
+			"end": 127.398
+		},
+		{
+			"word": "the",
+			"start": 127.398,
+			"end": 127.485
+		},
+		{
+			"word": "model,",
+			"start": 127.485,
+			"end": 128.01
+		},
+		{
+			"word": "datasets,",
+			"start": 128.01,
+			"end": 128.76
+		},
+		{
+			"word": "and",
+			"start": 128.76,
+			"end": 128.897
+		},
+		{
+			"word": "Hugging",
+			"start": 128.897,
+			"end": 129.26
+		},
+		{
+			"word": "Face",
+			"start": 129.26,
+			"end": 129.56
+		},
+		{
+			"word": "Hub.",
+			"start": 129.56,
+			"end": 130.235
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-uv-run-locked-script-lab-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "uv",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "run",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--locked",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--script",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "labs/post-training/run.py",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "vision",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--output",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": ".authoring/recipe-vision",
+									"type": "default",
+									"color": "#9ECBFF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-uv-run-locked-script-lab-0"
+				],
+				"state": {
+					"auto-uv-run-locked-script-lab-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 218
+	},
+	"groupId": "hands-on-fine-tuning-vlms",
+	"groupTitle": "Hands-On Fine-Tuning VLMs",
+	"isFirstInGroup": true,
+	"audioFile": "hands-on-fine-tuning-vlms-01.47b5fecf.webm"
+}

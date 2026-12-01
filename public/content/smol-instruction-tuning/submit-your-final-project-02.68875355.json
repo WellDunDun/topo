@@ -1,0 +1,428 @@
+{
+	"id": "submit-your-final-project-02",
+	"title": "4. Evaluate the model using hf jobs",
+	"text": "Your trained model will be available at your-username/your-model-name. For detailed documentation, check out the checkpoints documentation from transformers. **4. Evaluate the model using hf jobs ** Now, we will need to evaluate the model. We will use hf jobs to evaluate the model as well and combine it with openbench. We will push the evaluation results to a dataset on the hub.",
+	"code": "bun labs/evaluation/check.ts .authoring/recipe-sft/results.json",
+	"resources": [
+		{
+			"label": "Run the pinned SFT recipe",
+			"url": "https://github.com/WellDunDun/fine-tune-along/tree/main/labs/post-training#1-supervised-fine-tuning"
+		},
+		{
+			"label": "checkpoints documentation",
+			"url": "https://huggingface.co/docs/transformers/trainer#checkpoints"
+		}
+	],
+	"note": {
+		"title": "Score your saved model outputs",
+		"body": "The command scores the saved outputs on the Evaluation Lab’s held-out tickets. The recorded lesson describes the original cohort benchmark and leaderboard.",
+		"links": [
+			{
+				"label": "Open the Evaluation Lab",
+				"url": "/chapters/smol-evaluation-lab"
+			}
+		]
+	},
+	"contentHash": "9680a387ed759e0e",
+	"wordTimings": [
+		{
+			"word": "Your",
+			"start": 0.275,
+			"end": 0.425
+		},
+		{
+			"word": "trained",
+			"start": 0.425,
+			"end": 0.725
+		},
+		{
+			"word": "model",
+			"start": 0.725,
+			"end": 1.1
+		},
+		{
+			"word": "will",
+			"start": 1.1,
+			"end": 1.213
+		},
+		{
+			"word": "be",
+			"start": 1.213,
+			"end": 1.35
+		},
+		{
+			"word": "available",
+			"start": 1.35,
+			"end": 1.963
+		},
+		{
+			"word": "at",
+			"start": 1.963,
+			"end": 2.1
+		},
+		{
+			"word": "your-username/your-model-name.",
+			"start": 2.1,
+			"end": 4.35,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "For",
+			"start": 4.35,
+			"end": 4.5
+		},
+		{
+			"word": "detailed",
+			"start": 4.5,
+			"end": 5
+		},
+		{
+			"word": "documentation,",
+			"start": 5,
+			"end": 6.263
+		},
+		{
+			"word": "check",
+			"start": 6.263,
+			"end": 6.525
+		},
+		{
+			"word": "out",
+			"start": 6.525,
+			"end": 6.725
+		},
+		{
+			"word": "the",
+			"start": 6.725,
+			"end": 6.838
+		},
+		{
+			"word": "checkpoints",
+			"start": 6.838,
+			"end": 7.375
+		},
+		{
+			"word": "documentation",
+			"start": 7.375,
+			"end": 8.3
+		},
+		{
+			"word": "from",
+			"start": 8.3,
+			"end": 8.475
+		},
+		{
+			"word": "transformers.",
+			"start": 8.475,
+			"end": 9.725,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "**4.",
+			"start": 10.245,
+			"end": 11.358,
+			"paragraphBreak": true
+		},
+		{
+			"word": "Evaluate",
+			"start": 11.358,
+			"end": 11.808
+		},
+		{
+			"word": "the",
+			"start": 11.808,
+			"end": 11.895
+		},
+		{
+			"word": "model",
+			"start": 11.895,
+			"end": 12.27
+		},
+		{
+			"word": "using",
+			"start": 12.27,
+			"end": 12.583
+		},
+		{
+			"word": "hf jobs",
+			"start": 12.583,
+			"end": 13.808,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "**",
+			"start": 13.93,
+			"end": 13.97
+		},
+		{
+			"word": "Now,",
+			"start": 14.39,
+			"end": 14.84,
+			"paragraphBreak": true
+		},
+		{
+			"word": "we",
+			"start": 14.84,
+			"end": 14.99
+		},
+		{
+			"word": "will",
+			"start": 14.99,
+			"end": 15.14
+		},
+		{
+			"word": "need",
+			"start": 15.14,
+			"end": 15.365
+		},
+		{
+			"word": "to",
+			"start": 15.365,
+			"end": 15.49
+		},
+		{
+			"word": "evaluate",
+			"start": 15.49,
+			"end": 16.052
+		},
+		{
+			"word": "the",
+			"start": 16.052,
+			"end": 16.14
+		},
+		{
+			"word": "model.",
+			"start": 16.14,
+			"end": 16.965
+		},
+		{
+			"word": "We",
+			"start": 16.965,
+			"end": 17.078
+		},
+		{
+			"word": "will",
+			"start": 17.078,
+			"end": 17.19
+		},
+		{
+			"word": "use",
+			"start": 17.19,
+			"end": 17.49
+		},
+		{
+			"word": "hf jobs",
+			"start": 17.49,
+			"end": 18.49,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "to",
+			"start": 18.49,
+			"end": 18.64
+		},
+		{
+			"word": "evaluate",
+			"start": 18.64,
+			"end": 19.203
+		},
+		{
+			"word": "the",
+			"start": 19.203,
+			"end": 19.29
+		},
+		{
+			"word": "model",
+			"start": 19.29,
+			"end": 19.678
+		},
+		{
+			"word": "as",
+			"start": 19.678,
+			"end": 19.853
+		},
+		{
+			"word": "well",
+			"start": 19.853,
+			"end": 20.465
+		},
+		{
+			"word": "and",
+			"start": 20.465,
+			"end": 20.615
+		},
+		{
+			"word": "combine",
+			"start": 20.615,
+			"end": 21.065
+		},
+		{
+			"word": "it",
+			"start": 21.065,
+			"end": 21.215
+		},
+		{
+			"word": "with",
+			"start": 21.215,
+			"end": 21.403
+		},
+		{
+			"word": "openbench.",
+			"start": 21.403,
+			"end": 22.69,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "We",
+			"start": 22.69,
+			"end": 22.803
+		},
+		{
+			"word": "will",
+			"start": 22.803,
+			"end": 22.915
+		},
+		{
+			"word": "push",
+			"start": 22.915,
+			"end": 23.19
+		},
+		{
+			"word": "the",
+			"start": 23.19,
+			"end": 23.315
+		},
+		{
+			"word": "evaluation",
+			"start": 23.315,
+			"end": 24.04
+		},
+		{
+			"word": "results",
+			"start": 24.04,
+			"end": 24.515
+		},
+		{
+			"word": "to",
+			"start": 24.515,
+			"end": 24.64
+		},
+		{
+			"word": "a",
+			"start": 24.64,
+			"end": 24.74
+		},
+		{
+			"word": "dataset",
+			"start": 24.74,
+			"end": 25.252
+		},
+		{
+			"word": "on",
+			"start": 25.252,
+			"end": 25.353
+		},
+		{
+			"word": "the",
+			"start": 25.353,
+			"end": 25.44
+		},
+		{
+			"word": "hub.",
+			"start": 25.44,
+			"end": 26.165
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-bun-labs-evaluation-chec-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "bun",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "labs/evaluation/check.ts",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": ".authoring/recipe-sft/results.json",
+									"type": "default",
+									"color": "#9ECBFF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-bun-labs-evaluation-chec-0"
+				],
+				"state": {
+					"auto-bun-labs-evaluation-chec-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 60
+	},
+	"groupId": "submit-your-final-project",
+	"groupTitle": "Submit your final project!",
+	"isFirstInGroup": false,
+	"audioFile": "submit-your-final-project-02.a195d5e0.webm"
+}

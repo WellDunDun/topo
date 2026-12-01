@@ -1,0 +1,79 @@
+{
+	"wordTimings": [
+		{
+			"index": 0,
+			"word": "Submit",
+			"start": 0.3,
+			"end": 0.65
+		},
+		{
+			"index": 1,
+			"word": "DPO",
+			"start": 0.65,
+			"end": 1.125
+		},
+		{
+			"index": 2,
+			"word": "Training",
+			"start": 1.125,
+			"end": 1.513
+		},
+		{
+			"index": 3,
+			"word": "Job",
+			"start": 1.513,
+			"end": 2.05
+		},
+		{
+			"index": 4,
+			"word": "Now",
+			"start": 2.795,
+			"end": 2.995
+		},
+		{
+			"index": 5,
+			"word": "submit",
+			"start": 2.995,
+			"end": 3.283
+		},
+		{
+			"index": 6,
+			"word": "your",
+			"start": 3.283,
+			"end": 3.395
+		},
+		{
+			"index": 7,
+			"word": "training",
+			"start": 3.395,
+			"end": 3.745
+		},
+		{
+			"index": 8,
+			"word": "job",
+			"start": 3.745,
+			"end": 4.133
+		},
+		{
+			"index": 9,
+			"word": "to",
+			"start": 4.133,
+			"end": 4.308
+		},
+		{
+			"index": 10,
+			"word": "HF",
+			"start": 4.308,
+			"end": 4.77
+		},
+		{
+			"index": 11,
+			"word": "Jobs:",
+			"start": 4.77,
+			"end": 5.595
+		}
+	],
+	"textHash": "4eb48b9908805466",
+	"wordCount": 12,
+	"source": "generated"
+}

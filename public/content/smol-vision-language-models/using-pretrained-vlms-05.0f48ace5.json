@@ -1,0 +1,876 @@
+{
+	"id": "using-pretrained-vlms-05",
+	"title": "Using a VLM via Transformers (Full Control)",
+	"text": "Using a VLM via Transformers (Full Control) For advanced use, you can access a VLM directly via 🤗 Transformers, giving you full control over each component. To reduce memory usage and speed up inference, we can apply 4-bit quantization using bitsandbytes. Unlike standard LLM usage, VLMs require a processor instead of just a tokenizer. The processor handles both text tokenization and image preprocessing, streamlining the workflow for multimodal inputs.",
+	"code": "import torch\nfrom transformers import AutoProcessor, AutoModelForImageTextToText, BitsAndBytesConfig\nfrom transformers.image_utils import load_image\n\ndevice = \"cuda\" if torch.cuda.is_available() else \"cpu\"\n\n# Quantization for efficiency\nquant_config = BitsAndBytesConfig(load_in_4bit=True)\nmodel_name = \"HuggingFaceTB/SmolVLM2-2.2B-Instruct\"\nmodel = AutoModelForImageTextToText.from_pretrained(model_name, quantization_config=quant_config).to(device)\nprocessor = AutoProcessor.from_pretrained(model_name)",
+	"contentHash": "8747b7acc467ecb9",
+	"wordTimings": [
+		{
+			"word": "Using",
+			"start": 0.3,
+			"end": 0.65,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "a",
+			"start": 0.65,
+			"end": 0.763,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "VLM",
+			"start": 0.763,
+			"end": 1.325,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "via",
+			"start": 1.325,
+			"end": 1.55,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Transformers",
+			"start": 1.55,
+			"end": 2.488,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "(Full",
+			"start": 2.488,
+			"end": 2.775,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Control)",
+			"start": 2.775,
+			"end": 3.725,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "For",
+			"start": 4.22,
+			"end": 4.345,
+			"paragraphBreak": true
+		},
+		{
+			"word": "advanced",
+			"start": 4.345,
+			"end": 4.845
+		},
+		{
+			"word": "use,",
+			"start": 4.845,
+			"end": 5.495
+		},
+		{
+			"word": "you",
+			"start": 5.495,
+			"end": 5.595
+		},
+		{
+			"word": "can",
+			"start": 5.595,
+			"end": 5.758
+		},
+		{
+			"word": "access",
+			"start": 5.758,
+			"end": 6.307
+		},
+		{
+			"word": "a",
+			"start": 6.307,
+			"end": 6.432
+		},
+		{
+			"word": "VLM",
+			"start": 6.432,
+			"end": 7.17
+		},
+		{
+			"word": "directly",
+			"start": 7.17,
+			"end": 7.758
+		},
+		{
+			"word": "via",
+			"start": 7.758,
+			"end": 8.07
+		},
+		{
+			"word": "🤗",
+			"start": 8.07,
+			"end": 8.07
+		},
+		{
+			"word": "Transformers,",
+			"start": 8.07,
+			"end": 9.22
+		},
+		{
+			"word": "giving",
+			"start": 9.22,
+			"end": 9.495
+		},
+		{
+			"word": "you",
+			"start": 9.495,
+			"end": 9.67
+		},
+		{
+			"word": "full",
+			"start": 9.67,
+			"end": 9.92,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "control",
+			"start": 9.92,
+			"end": 10.52,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "over",
+			"start": 10.52,
+			"end": 10.833,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "each",
+			"start": 10.833,
+			"end": 11.07,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "component.",
+			"start": 11.07,
+			"end": 12.208,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "To",
+			"start": 12.208,
+			"end": 12.345
+		},
+		{
+			"word": "reduce",
+			"start": 12.345,
+			"end": 12.833
+		},
+		{
+			"word": "memory",
+			"start": 12.833,
+			"end": 13.22
+		},
+		{
+			"word": "usage",
+			"start": 13.22,
+			"end": 13.733
+		},
+		{
+			"word": "and",
+			"start": 13.733,
+			"end": 13.908
+		},
+		{
+			"word": "speed",
+			"start": 13.908,
+			"end": 14.208
+		},
+		{
+			"word": "up",
+			"start": 14.208,
+			"end": 14.333
+		},
+		{
+			"word": "inference,",
+			"start": 14.333,
+			"end": 15.145
+		},
+		{
+			"word": "we",
+			"start": 15.145,
+			"end": 15.295
+		},
+		{
+			"word": "can",
+			"start": 15.295,
+			"end": 15.42
+		},
+		{
+			"word": "apply",
+			"start": 15.42,
+			"end": 15.808
+		},
+		{
+			"word": "4-bit",
+			"start": 15.808,
+			"end": 16.27,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "quantization",
+			"start": 16.27,
+			"end": 17.083,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "using",
+			"start": 17.083,
+			"end": 17.445
+		},
+		{
+			"word": "bitsandbytes.",
+			"start": 17.445,
+			"end": 18.645,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "Unlike",
+			"start": 19.14,
+			"end": 19.577,
+			"paragraphBreak": true
+		},
+		{
+			"word": "standard",
+			"start": 19.577,
+			"end": 20.127
+		},
+		{
+			"word": "LLM",
+			"start": 20.127,
+			"end": 20.665
+		},
+		{
+			"word": "usage,",
+			"start": 20.665,
+			"end": 21.553
+		},
+		{
+			"word": "VLMs",
+			"start": 21.553,
+			"end": 22.29
+		},
+		{
+			"word": "require",
+			"start": 22.29,
+			"end": 22.752
+		},
+		{
+			"word": "a",
+			"start": 22.752,
+			"end": 22.815
+		},
+		{
+			"word": "processor",
+			"start": 22.815,
+			"end": 23.627,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "instead",
+			"start": 23.627,
+			"end": 23.978
+		},
+		{
+			"word": "of",
+			"start": 23.978,
+			"end": 24.065
+		},
+		{
+			"word": "just",
+			"start": 24.065,
+			"end": 24.277
+		},
+		{
+			"word": "a",
+			"start": 24.277,
+			"end": 24.34
+		},
+		{
+			"word": "tokenizer.",
+			"start": 24.34,
+			"end": 25.728
+		},
+		{
+			"word": "The",
+			"start": 25.728,
+			"end": 25.84
+		},
+		{
+			"word": "processor",
+			"start": 25.84,
+			"end": 26.44
+		},
+		{
+			"word": "handles",
+			"start": 26.44,
+			"end": 26.89
+		},
+		{
+			"word": "both",
+			"start": 26.89,
+			"end": 27.178
+		},
+		{
+			"word": "text",
+			"start": 27.178,
+			"end": 27.54,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "tokenization",
+			"start": 27.54,
+			"end": 28.728,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "and",
+			"start": 28.728,
+			"end": 28.978
+		},
+		{
+			"word": "image",
+			"start": 28.978,
+			"end": 29.365,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "preprocessing,",
+			"start": 29.365,
+			"end": 30.515,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "streamlining",
+			"start": 30.515,
+			"end": 31.178
+		},
+		{
+			"word": "the",
+			"start": 31.178,
+			"end": 31.265
+		},
+		{
+			"word": "workflow",
+			"start": 31.265,
+			"end": 31.815
+		},
+		{
+			"word": "for",
+			"start": 31.815,
+			"end": 31.978
+		},
+		{
+			"word": "multimodal",
+			"start": 31.978,
+			"end": 32.69
+		},
+		{
+			"word": "inputs.",
+			"start": 32.69,
+			"end": 33.615
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-import-torch-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "import",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " torch",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-from-transformers-import-1": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "from",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " transformers ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "import",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " AutoProcessor, AutoModelForImageTextToText, BitsAndBytesConfig",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-from-transformers-image--2": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "from",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " transformers.image_utils ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "import",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " load_image",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-3": {
+					"parts": {
+						"auto-line-3-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-3-empty"
+					]
+				},
+				"auto-device-cuda-if-torch-cud-4": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "device ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"cuda\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "if",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " torch.cuda.is_available() ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "else",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"cpu\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-5": {
+					"parts": {
+						"auto-line-5-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-5-empty"
+					]
+				},
+				"auto-quantization-for-efficie-6": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Quantization for efficiency",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-quant-config-bitsandbyte-7": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "quant_config ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " BitsAndBytesConfig(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "load_in_4bit",
+									"type": "default",
+									"color": "#FFAB70"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "True",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-model-name-huggingfacetb-8": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "model_name ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"HuggingFaceTB/SmolVLM2-2.2B-Instruct\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-model-automodelforimaget-9": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "model ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " AutoModelForImageTextToText.from_pretrained(model_name, ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "quantization_config",
+									"type": "default",
+									"color": "#FFAB70"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "quant_config).to(device)",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-processor-autoprocessor--10": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "processor ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " AutoProcessor.from_pretrained(model_name)",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-import-torch-0",
+					"auto-from-transformers-import-1",
+					"auto-from-transformers-image--2",
+					"auto-line-3",
+					"auto-device-cuda-if-torch-cud-4",
+					"auto-line-5",
+					"auto-quantization-for-efficie-6",
+					"auto-quant-config-bitsandbyte-7",
+					"auto-model-name-huggingfacetb-8",
+					"auto-model-automodelforimaget-9",
+					"auto-processor-autoprocessor--10"
+				],
+				"state": {
+					"auto-import-torch-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-from-transformers-import-1": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-from-transformers-image--2": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-3": {
+						"parts": {
+							"auto-line-3-empty": true
+						},
+						"entering": true
+					},
+					"auto-device-cuda-if-torch-cud-4": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-5": {
+						"parts": {
+							"auto-line-5-empty": true
+						},
+						"entering": true
+					},
+					"auto-quantization-for-efficie-6": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-quant-config-bitsandbyte-7": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-model-name-huggingfacetb-8": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-model-automodelforimaget-9": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-processor-autoprocessor--10": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 69
+	},
+	"groupId": "using-pretrained-vlms",
+	"groupTitle": "Using Pretrained VLMs",
+	"isFirstInGroup": false,
+	"audioFile": "using-pretrained-vlms-05.ef79d2eb.webm"
+}

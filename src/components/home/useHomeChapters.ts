@@ -3,6 +3,7 @@ import { useEffect, useState } from "react"
 import { lastChapterAtom } from "@/atoms/narration"
 import { loadAllProgress } from "@/atoms/progress"
 import { fetchChapterManifestMap, fetchCourseManifest } from "@/lib/content/delivery"
+import { isSmolChapter } from "@/lib/content/manifest"
 import type { ChapterMetadata } from "@/lib/tooling/types"
 import { type ChapterProgress, type ContinueTarget, computeChapterProgress } from "./ChapterList"
 
@@ -20,7 +21,7 @@ export function useHomeChapters(onRestoreSelection: (index: number) => void) {
 		async function loadChapters() {
 			try {
 				const manifest = await fetchCourseManifest()
-				const sorted = [...manifest.chapters].sort((a, b) => a.order - b.order)
+				const sorted = manifest.chapters.filter(({ id }) => isSmolChapter(id)).sort((a, b) => a.order - b.order)
 				const filtered = import.meta.env.DEV ? sorted : sorted.filter((c) => !c.draft)
 				if (cancelled) return
 				setChapters(filtered)

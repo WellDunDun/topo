@@ -1,0 +1,181 @@
+{
+	"id": "hands-on-fine-tuning-vlms-08",
+	"title": "Explore the dataset (Part 3)",
+	"text": "Explore the dataset.",
+	"code": "plt.imshow(image)\nplt.axis(\"off\")\nplt.title(\"Sample Chart Image\")\nplt.show()",
+	"contentHash": "6d9e8ca788102840",
+	"wordTimings": [
+		{
+			"word": "Explore",
+			"start": 0.3,
+			"end": 0.738
+		},
+		{
+			"word": "the",
+			"start": 0.738,
+			"end": 0.825
+		},
+		{
+			"word": "dataset.",
+			"start": 0.825,
+			"end": 1.8
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-plt-imshow-image-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "plt.imshow(image)",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-plt-axis-off-1": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "plt.axis(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"off\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-plt-title-sample-chart-i-2": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "plt.title(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"Sample Chart Image\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-plt-show-3": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "plt.show()",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-plt-imshow-image-0",
+					"auto-plt-axis-off-1",
+					"auto-plt-title-sample-chart-i-2",
+					"auto-plt-show-3"
+				],
+				"state": {
+					"auto-plt-imshow-image-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-plt-axis-off-1": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-plt-title-sample-chart-i-2": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-plt-show-3": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 3
+	},
+	"groupId": "hands-on-fine-tuning-vlms",
+	"groupTitle": "Hands-On Fine-Tuning VLMs",
+	"isFirstInGroup": false,
+	"audioFile": "hands-on-fine-tuning-vlms-08.c0c3e955.webm"
+}

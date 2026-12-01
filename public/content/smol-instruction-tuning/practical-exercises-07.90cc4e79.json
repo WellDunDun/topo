@@ -1,0 +1,3758 @@
+{
+	"id": "practical-exercises-07",
+	"title": "Explore Chat Template Formatting (Part 2)",
+	"text": "Output",
+	"code": "--- SIMPLE_QA ---\nComplete conversation format:\n<|im_start|>system\n## Metadata\n\nKnowledge Cutoff Date: June 2025\nToday Date: 03 September 2025\nReasoning Mode: /no_think\n\n## Custom Instructions\n\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face.\n\n<|im_start|>user\nWhat is machine learning?<|im_end|>\n\n\nWith generation prompt:\n<|im_start|>system\n## Metadata\n\nKnowledge Cutoff Date: June 2025\nToday Date: 03 September 2025\nReasoning Mode: /no_think\n\n## Custom Instructions\n\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face.\n\n<|im_start|>user\nWhat is machine learning?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n\n==================================================\n\n--- WITH_SYSTEM ---\nComplete conversation format:\n<|im_start|>system\n## Metadata\n\nKnowledge Cutoff Date: June 2025\nToday Date: 03 September 2025\nReasoning Mode: /no_think\n\n## Custom Instructions\n\nYou are a helpful AI assistant specialized in explaining technical concepts clearly.\n\n<|im_start|>user\nWhat is machine learning?<|im_end|>\n\n\nWith generation prompt:\n<|im_start|>system\n## Metadata\n\nKnowledge Cutoff Date: June 2025\nToday Date: 03 September 2025\nReasoning Mode: /no_think\n\n## Custom Instructions\n\nYou are a helpful AI assistant specialized in explaining technical concepts clearly.\n\n<|im_start|>user\nWhat is machine learning?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n\n==================================================\n\n--- MULTI_TURN ---\nComplete conversation format:\n<|im_start|>system\n## Metadata\n\nKnowledge Cutoff Date: June 2025\nToday Date: 03 September 2025\nReasoning Mode: /no_think\n\n## Custom Instructions\n\nYou are a math tutor.\n\n<|im_start|>user\nWhat is calculus?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\nCalculus is a branch of mathematics that deals with rates of change and accumulation of quantities.<|im_end|>\n<|im_start|>user\nCan you give me a simple example?<|im_end|>\n\n\nWith generation prompt:\n<|im_start|>system\n## Metadata\n\nKnowledge Cutoff Date: June 2025\nToday Date: 03 September 2025\nReasoning Mode: /no_think\n\n## Custom Instructions\n\nYou are a math tutor.\n\n<|im_start|>user\nWhat is calculus?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\nCalculus is a branch of mathematics that deals with rates of change and accumulation of quantities.<|im_end|>\n<|im_start|>user\nCan you give me a simple example?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n\n==================================================\n\n--- REASONING_TASK ---\nComplete conversation format:\n<|im_start|>system\n## Metadata\n\nKnowledge Cutoff Date: June 2025\nToday Date: 03 September 2025\nReasoning Mode: /think\n\n## Custom Instructions\n\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face. Your role as an assistant involves thoroughly exploring questions through a systematic thinking process before providing the final precise and accurate solutions. This requires engaging in a comprehensive cycle of analysis, summarizing, exploration, reassessment, reflection, backtracking, and iteration to develop well-considered thinking process. Please structure your response into two main sections: Thought and Solution using the specified format: <think> Thought section </think> Solution section. In the Thought section, detail your reasoning process in steps. Each step should include detailed considerations such as analysing questions, summarizing relevant findings, brainstorming new ideas, verifying the accuracy of the current steps, refining any errors, and revisiting previous steps. In the Solution section, based on various attempts, explorations, and reflections from the Thought section, systematically present the final solution that you deem correct. The Solution section should be logical, accurate, and concise and detail necessary steps needed to reach the conclusion.\n\n<|im_start|>user\nSolve step by step: If a train travels 120 miles in 2 hours, what is its average speed?<|im_end|>\n\n\nWith generation prompt:\n<|im_start|>system\n## Metadata\n\nKnowledge Cutoff Date: June 2025\nToday Date: 03 September 2025\nReasoning Mode: /think\n\n## Custom Instructions\n\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face. Your role as an assistant involves thoroughly exploring questions through a systematic thinking process before providing the final precise and accurate solutions. This requires engaging in a comprehensive cycle of analysis, summarizing, exploration, reassessment, reflection, backtracking, and iteration to develop well-considered thinking process. Please structure your response into two main sections: Thought and Solution using the specified format: <think> Thought section </think> Solution section. In the Thought section, detail your reasoning process in steps. Each step should include detailed considerations such as analysing questions, summarizing relevant findings, brainstorming new ideas, verifying the accuracy of the current steps, refining any errors, and revisiting previous steps. In the Solution section, based on various attempts, explorations, and reflections from the Thought section, systematically present the final solution that you deem correct. The Solution section should be logical, accurate, and concise and detail necessary steps needed to reach the conclusion.\n\n<|im_start|>user\nSolve step by step: If a train travels 120 miles in 2 hours, what is its average speed?<|im_end|>\n<|im_start|>assistant\n\n\n==================================================",
+	"contentHash": "0ac4580148a9fe1c",
+	"wordTimings": [
+		{
+			"word": "Output",
+			"start": 0.375,
+			"end": 1.1,
+			"style": {
+				"bold": true
+			}
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-simple-qa-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "--- SIMPLE_QA ---",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-complete-conversation-fo-1": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Complete conversation format:",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-im-start-system-2": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "<|im_start|>system",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-metadata-3": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "## Metadata",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-4": {
+					"parts": {
+						"auto-line-4-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-4-empty"
+					]
+				},
+				"auto-knowledge-cutoff-date-ju-5": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Knowledge Cutoff Date: June 2025",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-today-date-03-september--6": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Today Date: 03 September 2025",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-reasoning-mode-no-think-7": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Reasoning Mode: /no_think",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-8": {
+					"parts": {
+						"auto-line-8-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-8-empty"
+					]
+				},
+				"auto-custom-instructions-9": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "## Custom Instructions",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-10": {
+					"parts": {
+						"auto-line-10-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-10-empty"
+					]
+				},
+				"auto-you-are-a-helpful-ai-ass-11": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "You are a helpful AI assistant named SmolLM, trained by Hugging Face.",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-12": {
+					"parts": {
+						"auto-line-12-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-12-empty"
+					]
+				},
+				"auto-im-start-user-13": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "<|im_start|>user",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-what-is-machine-learning-14": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "What is machine learning?<|im_end|>",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-15": {
+					"parts": {
+						"auto-line-15-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-15-empty"
+					]
+				},
+				"auto-line-16": {
+					"parts": {
+						"auto-line-16-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-16-empty"
+					]
+				},
+				"auto-with-generation-prompt-17": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "With generation prompt:",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-im-start-system-18": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "<|im_start|>system",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-metadata-19": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "## Metadata",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-20": {
+					"parts": {
+						"auto-line-20-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-20-empty"
+					]
+				},
+				"auto-knowledge-cutoff-date-ju-21": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Knowledge Cutoff Date: June 2025",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-today-date-03-september--22": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Today Date: 03 September 2025",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-reasoning-mode-no-think-23": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Reasoning Mode: /no_think",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-24": {
+					"parts": {
+						"auto-line-24-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-24-empty"
+					]
+				},
+				"auto-custom-instructions-25": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "## Custom Instructions",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-26": {
+					"parts": {
+						"auto-line-26-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-26-empty"
+					]
+				},
+				"auto-you-are-a-helpful-ai-ass-27": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "You are a helpful AI assistant named SmolLM, trained by Hugging Face.",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-28": {
+					"parts": {
+						"auto-line-28-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-28-empty"
+					]
+				},
+				"auto-im-start-user-29": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "<|im_start|>user",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-what-is-machine-learning-30": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "What is machine learning?<|im_end|>",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-im-start-assistant-31": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "<|im_start|>assistant",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-think-32": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "<think>",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-33": {
+					"parts": {
+						"auto-line-33-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-33-empty"
+					]
+				},
+				"auto-think-34": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "</think>",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-35": {
+					"parts": {
+						"auto-line-35-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-35-empty"
+					]
+				},
+				"auto-line-36": {
+					"parts": {
+						"auto-line-36-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-36-empty"
+					]
+				},
+				"auto-line-37": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "==================================================",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-38": {
+					"parts": {
+						"auto-line-38-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-38-empty"
+					]
+				},
+				"auto-with-system-39": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "--- WITH_SYSTEM ---",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-complete-conversation-fo-40": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Complete conversation format:",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-im-start-system-41": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "<|im_start|>system",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-metadata-42": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "## Metadata",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-43": {
+					"parts": {
+						"auto-line-43-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-43-empty"
+					]
+				},
+				"auto-knowledge-cutoff-date-ju-44": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Knowledge Cutoff Date: June 2025",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-today-date-03-september--45": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Today Date: 03 September 2025",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-reasoning-mode-no-think-46": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Reasoning Mode: /no_think",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-47": {
+					"parts": {
+						"auto-line-47-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-47-empty"
+					]
+				},
+				"auto-custom-instructions-48": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "## Custom Instructions",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-49": {
+					"parts": {
+						"auto-line-49-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-49-empty"
+					]
+				},
+				"auto-you-are-a-helpful-ai-ass-50": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "You are a helpful AI assistant specialized in explaining technical concepts clearly.",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-51": {
+					"parts": {
+						"auto-line-51-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-51-empty"
+					]
+				},
+				"auto-im-start-user-52": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "<|im_start|>user",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-what-is-machine-learning-53": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "What is machine learning?<|im_end|>",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-54": {
+					"parts": {
+						"auto-line-54-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-54-empty"
+					]
+				},
+				"auto-line-55": {
+					"parts": {
+						"auto-line-55-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-55-empty"
+					]
+				},
+				"auto-with-generation-prompt-56": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "With generation prompt:",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-im-start-system-57": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "<|im_start|>system",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-metadata-58": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "## Metadata",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-59": {
+					"parts": {
+						"auto-line-59-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-59-empty"
+					]
+				},
+				"auto-knowledge-cutoff-date-ju-60": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Knowledge Cutoff Date: June 2025",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-today-date-03-september--61": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Today Date: 03 September 2025",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-reasoning-mode-no-think-62": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Reasoning Mode: /no_think",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-63": {
+					"parts": {
+						"auto-line-63-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-63-empty"
+					]
+				},
+				"auto-custom-instructions-64": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "## Custom Instructions",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-65": {
+					"parts": {
+						"auto-line-65-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-65-empty"
+					]
+				},
+				"auto-you-are-a-helpful-ai-ass-66": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "You are a helpful AI assistant specialized in explaining technical concepts clearly.",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-67": {
+					"parts": {
+						"auto-line-67-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-67-empty"
+					]
+				},
+				"auto-im-start-user-68": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "<|im_start|>user",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-what-is-machine-learning-69": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "What is machine learning?<|im_end|>",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-im-start-assistant-70": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "<|im_start|>assistant",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-think-71": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "<think>",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-72": {
+					"parts": {
+						"auto-line-72-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-72-empty"
+					]
+				},
+				"auto-think-73": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "</think>",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-74": {
+					"parts": {
+						"auto-line-74-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-74-empty"
+					]
+				},
+				"auto-line-75": {
+					"parts": {
+						"auto-line-75-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-75-empty"
+					]
+				},
+				"auto-line-76": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "==================================================",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-77": {
+					"parts": {
+						"auto-line-77-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-77-empty"
+					]
+				},
+				"auto-multi-turn-78": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "--- MULTI_TURN ---",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-complete-conversation-fo-79": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Complete conversation format:",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-im-start-system-80": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "<|im_start|>system",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-metadata-81": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "## Metadata",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-82": {
+					"parts": {
+						"auto-line-82-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-82-empty"
+					]
+				},
+				"auto-knowledge-cutoff-date-ju-83": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Knowledge Cutoff Date: June 2025",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-today-date-03-september--84": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Today Date: 03 September 2025",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-reasoning-mode-no-think-85": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Reasoning Mode: /no_think",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-86": {
+					"parts": {
+						"auto-line-86-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-86-empty"
+					]
+				},
+				"auto-custom-instructions-87": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "## Custom Instructions",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-88": {
+					"parts": {
+						"auto-line-88-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-88-empty"
+					]
+				},
+				"auto-you-are-a-math-tutor-89": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "You are a math tutor.",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-90": {
+					"parts": {
+						"auto-line-90-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-90-empty"
+					]
+				},
+				"auto-im-start-user-91": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "<|im_start|>user",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-what-is-calculus-im-end-92": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "What is calculus?<|im_end|>",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-im-start-assistant-93": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "<|im_start|>assistant",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-think-94": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "<think>",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-95": {
+					"parts": {
+						"auto-line-95-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-95-empty"
+					]
+				},
+				"auto-think-96": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "</think>",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-calculus-is-a-branch-of--97": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Calculus is a branch of mathematics that deals with rates of change and accumulation of quantities.<|im_end|>",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-im-start-user-98": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "<|im_start|>user",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-can-you-give-me-a-simple-99": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Can you give me a simple example?<|im_end|>",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-100": {
+					"parts": {
+						"auto-line-100-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-100-empty"
+					]
+				},
+				"auto-line-101": {
+					"parts": {
+						"auto-line-101-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-101-empty"
+					]
+				},
+				"auto-with-generation-prompt-102": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "With generation prompt:",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-im-start-system-103": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "<|im_start|>system",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-metadata-104": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "## Metadata",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-105": {
+					"parts": {
+						"auto-line-105-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-105-empty"
+					]
+				},
+				"auto-knowledge-cutoff-date-ju-106": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Knowledge Cutoff Date: June 2025",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-today-date-03-september--107": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Today Date: 03 September 2025",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-reasoning-mode-no-think-108": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Reasoning Mode: /no_think",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-109": {
+					"parts": {
+						"auto-line-109-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-109-empty"
+					]
+				},
+				"auto-custom-instructions-110": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "## Custom Instructions",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-111": {
+					"parts": {
+						"auto-line-111-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-111-empty"
+					]
+				},
+				"auto-you-are-a-math-tutor-112": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "You are a math tutor.",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-113": {
+					"parts": {
+						"auto-line-113-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-113-empty"
+					]
+				},
+				"auto-im-start-user-114": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "<|im_start|>user",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-what-is-calculus-im-end-115": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "What is calculus?<|im_end|>",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-im-start-assistant-116": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "<|im_start|>assistant",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-think-117": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "<think>",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-118": {
+					"parts": {
+						"auto-line-118-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-118-empty"
+					]
+				},
+				"auto-think-119": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "</think>",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-calculus-is-a-branch-of--120": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Calculus is a branch of mathematics that deals with rates of change and accumulation of quantities.<|im_end|>",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-im-start-user-121": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "<|im_start|>user",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-can-you-give-me-a-simple-122": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Can you give me a simple example?<|im_end|>",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-im-start-assistant-123": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "<|im_start|>assistant",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-think-124": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "<think>",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-125": {
+					"parts": {
+						"auto-line-125-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-125-empty"
+					]
+				},
+				"auto-think-126": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "</think>",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-127": {
+					"parts": {
+						"auto-line-127-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-127-empty"
+					]
+				},
+				"auto-line-128": {
+					"parts": {
+						"auto-line-128-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-128-empty"
+					]
+				},
+				"auto-line-129": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "==================================================",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-130": {
+					"parts": {
+						"auto-line-130-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-130-empty"
+					]
+				},
+				"auto-reasoning-task-131": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "--- REASONING_TASK ---",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-complete-conversation-fo-132": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Complete conversation format:",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-im-start-system-133": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "<|im_start|>system",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-metadata-134": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "## Metadata",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-135": {
+					"parts": {
+						"auto-line-135-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-135-empty"
+					]
+				},
+				"auto-knowledge-cutoff-date-ju-136": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Knowledge Cutoff Date: June 2025",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-today-date-03-september--137": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Today Date: 03 September 2025",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-reasoning-mode-think-138": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Reasoning Mode: /think",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-139": {
+					"parts": {
+						"auto-line-139-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-139-empty"
+					]
+				},
+				"auto-custom-instructions-140": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "## Custom Instructions",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-141": {
+					"parts": {
+						"auto-line-141-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-141-empty"
+					]
+				},
+				"auto-you-are-a-helpful-ai-ass-142": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "You are a helpful AI assistant named SmolLM, trained by Hugging Face. Your role as an assistant involves thoroughly exploring questions through a systematic thinking process before providing the final precise and accurate solutions. This requires engaging in a comprehensive cycle of analysis, summarizing, exploration, reassessment, reflection, backtracking, and iteration to develop well-considered thinking process. Please structure your response into two main sections: Thought and Solution using the specified format: <think> Thought section </think> Solution section. In the Thought section, detail your reasoning process in steps. Each step should include detailed considerations such as analysing questions, summarizing relevant findings, brainstorming new ideas, verifying the accuracy of the current steps, refining any errors, and revisiting previous steps. In the Solution section, based on various attempts, explorations, and reflections from the Thought section, systematically present the final solution that you deem correct. The Solution section should be logical, accurate, and concise and detail necessary steps needed to reach the conclusion.",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-143": {
+					"parts": {
+						"auto-line-143-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-143-empty"
+					]
+				},
+				"auto-im-start-user-144": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "<|im_start|>user",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-solve-step-by-step-if-a--145": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Solve step by step: If a train travels 120 miles in 2 hours, what is its average speed?<|im_end|>",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-146": {
+					"parts": {
+						"auto-line-146-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-146-empty"
+					]
+				},
+				"auto-line-147": {
+					"parts": {
+						"auto-line-147-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-147-empty"
+					]
+				},
+				"auto-with-generation-prompt-148": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "With generation prompt:",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-im-start-system-149": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "<|im_start|>system",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-metadata-150": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "## Metadata",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-151": {
+					"parts": {
+						"auto-line-151-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-151-empty"
+					]
+				},
+				"auto-knowledge-cutoff-date-ju-152": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Knowledge Cutoff Date: June 2025",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-today-date-03-september--153": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Today Date: 03 September 2025",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-reasoning-mode-think-154": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Reasoning Mode: /think",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-155": {
+					"parts": {
+						"auto-line-155-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-155-empty"
+					]
+				},
+				"auto-custom-instructions-156": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "## Custom Instructions",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-157": {
+					"parts": {
+						"auto-line-157-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-157-empty"
+					]
+				},
+				"auto-you-are-a-helpful-ai-ass-158": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "You are a helpful AI assistant named SmolLM, trained by Hugging Face. Your role as an assistant involves thoroughly exploring questions through a systematic thinking process before providing the final precise and accurate solutions. This requires engaging in a comprehensive cycle of analysis, summarizing, exploration, reassessment, reflection, backtracking, and iteration to develop well-considered thinking process. Please structure your response into two main sections: Thought and Solution using the specified format: <think> Thought section </think> Solution section. In the Thought section, detail your reasoning process in steps. Each step should include detailed considerations such as analysing questions, summarizing relevant findings, brainstorming new ideas, verifying the accuracy of the current steps, refining any errors, and revisiting previous steps. In the Solution section, based on various attempts, explorations, and reflections from the Thought section, systematically present the final solution that you deem correct. The Solution section should be logical, accurate, and concise and detail necessary steps needed to reach the conclusion.",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-159": {
+					"parts": {
+						"auto-line-159-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-159-empty"
+					]
+				},
+				"auto-im-start-user-160": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "<|im_start|>user",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-solve-step-by-step-if-a--161": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Solve step by step: If a train travels 120 miles in 2 hours, what is its average speed?<|im_end|>",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-im-start-assistant-162": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "<|im_start|>assistant",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-163": {
+					"parts": {
+						"auto-line-163-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-163-empty"
+					]
+				},
+				"auto-line-164": {
+					"parts": {
+						"auto-line-164-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-164-empty"
+					]
+				},
+				"auto-line-165": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "==================================================",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-simple-qa-0",
+					"auto-complete-conversation-fo-1",
+					"auto-im-start-system-2",
+					"auto-metadata-3",
+					"auto-line-4",
+					"auto-knowledge-cutoff-date-ju-5",
+					"auto-today-date-03-september--6",
+					"auto-reasoning-mode-no-think-7",
+					"auto-line-8",
+					"auto-custom-instructions-9",
+					"auto-line-10",
+					"auto-you-are-a-helpful-ai-ass-11",
+					"auto-line-12",
+					"auto-im-start-user-13",
+					"auto-what-is-machine-learning-14",
+					"auto-line-15",
+					"auto-line-16",
+					"auto-with-generation-prompt-17",
+					"auto-im-start-system-18",
+					"auto-metadata-19",
+					"auto-line-20",
+					"auto-knowledge-cutoff-date-ju-21",
+					"auto-today-date-03-september--22",
+					"auto-reasoning-mode-no-think-23",
+					"auto-line-24",
+					"auto-custom-instructions-25",
+					"auto-line-26",
+					"auto-you-are-a-helpful-ai-ass-27",
+					"auto-line-28",
+					"auto-im-start-user-29",
+					"auto-what-is-machine-learning-30",
+					"auto-im-start-assistant-31",
+					"auto-think-32",
+					"auto-line-33",
+					"auto-think-34",
+					"auto-line-35",
+					"auto-line-36",
+					"auto-line-37",
+					"auto-line-38",
+					"auto-with-system-39",
+					"auto-complete-conversation-fo-40",
+					"auto-im-start-system-41",
+					"auto-metadata-42",
+					"auto-line-43",
+					"auto-knowledge-cutoff-date-ju-44",
+					"auto-today-date-03-september--45",
+					"auto-reasoning-mode-no-think-46",
+					"auto-line-47",
+					"auto-custom-instructions-48",
+					"auto-line-49",
+					"auto-you-are-a-helpful-ai-ass-50",
+					"auto-line-51",
+					"auto-im-start-user-52",
+					"auto-what-is-machine-learning-53",
+					"auto-line-54",
+					"auto-line-55",
+					"auto-with-generation-prompt-56",
+					"auto-im-start-system-57",
+					"auto-metadata-58",
+					"auto-line-59",
+					"auto-knowledge-cutoff-date-ju-60",
+					"auto-today-date-03-september--61",
+					"auto-reasoning-mode-no-think-62",
+					"auto-line-63",
+					"auto-custom-instructions-64",
+					"auto-line-65",
+					"auto-you-are-a-helpful-ai-ass-66",
+					"auto-line-67",
+					"auto-im-start-user-68",
+					"auto-what-is-machine-learning-69",
+					"auto-im-start-assistant-70",
+					"auto-think-71",
+					"auto-line-72",
+					"auto-think-73",
+					"auto-line-74",
+					"auto-line-75",
+					"auto-line-76",
+					"auto-line-77",
+					"auto-multi-turn-78",
+					"auto-complete-conversation-fo-79",
+					"auto-im-start-system-80",
+					"auto-metadata-81",
+					"auto-line-82",
+					"auto-knowledge-cutoff-date-ju-83",
+					"auto-today-date-03-september--84",
+					"auto-reasoning-mode-no-think-85",
+					"auto-line-86",
+					"auto-custom-instructions-87",
+					"auto-line-88",
+					"auto-you-are-a-math-tutor-89",
+					"auto-line-90",
+					"auto-im-start-user-91",
+					"auto-what-is-calculus-im-end-92",
+					"auto-im-start-assistant-93",
+					"auto-think-94",
+					"auto-line-95",
+					"auto-think-96",
+					"auto-calculus-is-a-branch-of--97",
+					"auto-im-start-user-98",
+					"auto-can-you-give-me-a-simple-99",
+					"auto-line-100",
+					"auto-line-101",
+					"auto-with-generation-prompt-102",
+					"auto-im-start-system-103",
+					"auto-metadata-104",
+					"auto-line-105",
+					"auto-knowledge-cutoff-date-ju-106",
+					"auto-today-date-03-september--107",
+					"auto-reasoning-mode-no-think-108",
+					"auto-line-109",
+					"auto-custom-instructions-110",
+					"auto-line-111",
+					"auto-you-are-a-math-tutor-112",
+					"auto-line-113",
+					"auto-im-start-user-114",
+					"auto-what-is-calculus-im-end-115",
+					"auto-im-start-assistant-116",
+					"auto-think-117",
+					"auto-line-118",
+					"auto-think-119",
+					"auto-calculus-is-a-branch-of--120",
+					"auto-im-start-user-121",
+					"auto-can-you-give-me-a-simple-122",
+					"auto-im-start-assistant-123",
+					"auto-think-124",
+					"auto-line-125",
+					"auto-think-126",
+					"auto-line-127",
+					"auto-line-128",
+					"auto-line-129",
+					"auto-line-130",
+					"auto-reasoning-task-131",
+					"auto-complete-conversation-fo-132",
+					"auto-im-start-system-133",
+					"auto-metadata-134",
+					"auto-line-135",
+					"auto-knowledge-cutoff-date-ju-136",
+					"auto-today-date-03-september--137",
+					"auto-reasoning-mode-think-138",
+					"auto-line-139",
+					"auto-custom-instructions-140",
+					"auto-line-141",
+					"auto-you-are-a-helpful-ai-ass-142",
+					"auto-line-143",
+					"auto-im-start-user-144",
+					"auto-solve-step-by-step-if-a--145",
+					"auto-line-146",
+					"auto-line-147",
+					"auto-with-generation-prompt-148",
+					"auto-im-start-system-149",
+					"auto-metadata-150",
+					"auto-line-151",
+					"auto-knowledge-cutoff-date-ju-152",
+					"auto-today-date-03-september--153",
+					"auto-reasoning-mode-think-154",
+					"auto-line-155",
+					"auto-custom-instructions-156",
+					"auto-line-157",
+					"auto-you-are-a-helpful-ai-ass-158",
+					"auto-line-159",
+					"auto-im-start-user-160",
+					"auto-solve-step-by-step-if-a--161",
+					"auto-im-start-assistant-162",
+					"auto-line-163",
+					"auto-line-164",
+					"auto-line-165"
+				],
+				"state": {
+					"auto-simple-qa-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-complete-conversation-fo-1": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-im-start-system-2": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-metadata-3": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-4": {
+						"parts": {
+							"auto-line-4-empty": true
+						},
+						"entering": true
+					},
+					"auto-knowledge-cutoff-date-ju-5": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-today-date-03-september--6": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-reasoning-mode-no-think-7": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-8": {
+						"parts": {
+							"auto-line-8-empty": true
+						},
+						"entering": true
+					},
+					"auto-custom-instructions-9": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-10": {
+						"parts": {
+							"auto-line-10-empty": true
+						},
+						"entering": true
+					},
+					"auto-you-are-a-helpful-ai-ass-11": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-12": {
+						"parts": {
+							"auto-line-12-empty": true
+						},
+						"entering": true
+					},
+					"auto-im-start-user-13": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-what-is-machine-learning-14": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-15": {
+						"parts": {
+							"auto-line-15-empty": true
+						},
+						"entering": true
+					},
+					"auto-line-16": {
+						"parts": {
+							"auto-line-16-empty": true
+						},
+						"entering": true
+					},
+					"auto-with-generation-prompt-17": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-im-start-system-18": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-metadata-19": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-20": {
+						"parts": {
+							"auto-line-20-empty": true
+						},
+						"entering": true
+					},
+					"auto-knowledge-cutoff-date-ju-21": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-today-date-03-september--22": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-reasoning-mode-no-think-23": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-24": {
+						"parts": {
+							"auto-line-24-empty": true
+						},
+						"entering": true
+					},
+					"auto-custom-instructions-25": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-26": {
+						"parts": {
+							"auto-line-26-empty": true
+						},
+						"entering": true
+					},
+					"auto-you-are-a-helpful-ai-ass-27": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-28": {
+						"parts": {
+							"auto-line-28-empty": true
+						},
+						"entering": true
+					},
+					"auto-im-start-user-29": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-what-is-machine-learning-30": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-im-start-assistant-31": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-think-32": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-33": {
+						"parts": {
+							"auto-line-33-empty": true
+						},
+						"entering": true
+					},
+					"auto-think-34": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-35": {
+						"parts": {
+							"auto-line-35-empty": true
+						},
+						"entering": true
+					},
+					"auto-line-36": {
+						"parts": {
+							"auto-line-36-empty": true
+						},
+						"entering": true
+					},
+					"auto-line-37": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-38": {
+						"parts": {
+							"auto-line-38-empty": true
+						},
+						"entering": true
+					},
+					"auto-with-system-39": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-complete-conversation-fo-40": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-im-start-system-41": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-metadata-42": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-43": {
+						"parts": {
+							"auto-line-43-empty": true
+						},
+						"entering": true
+					},
+					"auto-knowledge-cutoff-date-ju-44": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-today-date-03-september--45": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-reasoning-mode-no-think-46": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-47": {
+						"parts": {
+							"auto-line-47-empty": true
+						},
+						"entering": true
+					},
+					"auto-custom-instructions-48": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-49": {
+						"parts": {
+							"auto-line-49-empty": true
+						},
+						"entering": true
+					},
+					"auto-you-are-a-helpful-ai-ass-50": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-51": {
+						"parts": {
+							"auto-line-51-empty": true
+						},
+						"entering": true
+					},
+					"auto-im-start-user-52": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-what-is-machine-learning-53": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-54": {
+						"parts": {
+							"auto-line-54-empty": true
+						},
+						"entering": true
+					},
+					"auto-line-55": {
+						"parts": {
+							"auto-line-55-empty": true
+						},
+						"entering": true
+					},
+					"auto-with-generation-prompt-56": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-im-start-system-57": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-metadata-58": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-59": {
+						"parts": {
+							"auto-line-59-empty": true
+						},
+						"entering": true
+					},
+					"auto-knowledge-cutoff-date-ju-60": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-today-date-03-september--61": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-reasoning-mode-no-think-62": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-63": {
+						"parts": {
+							"auto-line-63-empty": true
+						},
+						"entering": true
+					},
+					"auto-custom-instructions-64": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-65": {
+						"parts": {
+							"auto-line-65-empty": true
+						},
+						"entering": true
+					},
+					"auto-you-are-a-helpful-ai-ass-66": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-67": {
+						"parts": {
+							"auto-line-67-empty": true
+						},
+						"entering": true
+					},
+					"auto-im-start-user-68": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-what-is-machine-learning-69": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-im-start-assistant-70": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-think-71": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-72": {
+						"parts": {
+							"auto-line-72-empty": true
+						},
+						"entering": true
+					},
+					"auto-think-73": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-74": {
+						"parts": {
+							"auto-line-74-empty": true
+						},
+						"entering": true
+					},
+					"auto-line-75": {
+						"parts": {
+							"auto-line-75-empty": true
+						},
+						"entering": true
+					},
+					"auto-line-76": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-77": {
+						"parts": {
+							"auto-line-77-empty": true
+						},
+						"entering": true
+					},
+					"auto-multi-turn-78": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-complete-conversation-fo-79": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-im-start-system-80": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-metadata-81": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-82": {
+						"parts": {
+							"auto-line-82-empty": true
+						},
+						"entering": true
+					},
+					"auto-knowledge-cutoff-date-ju-83": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-today-date-03-september--84": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-reasoning-mode-no-think-85": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-86": {
+						"parts": {
+							"auto-line-86-empty": true
+						},
+						"entering": true
+					},
+					"auto-custom-instructions-87": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-88": {
+						"parts": {
+							"auto-line-88-empty": true
+						},
+						"entering": true
+					},
+					"auto-you-are-a-math-tutor-89": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-90": {
+						"parts": {
+							"auto-line-90-empty": true
+						},
+						"entering": true
+					},
+					"auto-im-start-user-91": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-what-is-calculus-im-end-92": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-im-start-assistant-93": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-think-94": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-95": {
+						"parts": {
+							"auto-line-95-empty": true
+						},
+						"entering": true
+					},
+					"auto-think-96": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-calculus-is-a-branch-of--97": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-im-start-user-98": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-can-you-give-me-a-simple-99": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-100": {
+						"parts": {
+							"auto-line-100-empty": true
+						},
+						"entering": true
+					},
+					"auto-line-101": {
+						"parts": {
+							"auto-line-101-empty": true
+						},
+						"entering": true
+					},
+					"auto-with-generation-prompt-102": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-im-start-system-103": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-metadata-104": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-105": {
+						"parts": {
+							"auto-line-105-empty": true
+						},
+						"entering": true
+					},
+					"auto-knowledge-cutoff-date-ju-106": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-today-date-03-september--107": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-reasoning-mode-no-think-108": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-109": {
+						"parts": {
+							"auto-line-109-empty": true
+						},
+						"entering": true
+					},
+					"auto-custom-instructions-110": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-111": {
+						"parts": {
+							"auto-line-111-empty": true
+						},
+						"entering": true
+					},
+					"auto-you-are-a-math-tutor-112": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-113": {
+						"parts": {
+							"auto-line-113-empty": true
+						},
+						"entering": true
+					},
+					"auto-im-start-user-114": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-what-is-calculus-im-end-115": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-im-start-assistant-116": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-think-117": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-118": {
+						"parts": {
+							"auto-line-118-empty": true
+						},
+						"entering": true
+					},
+					"auto-think-119": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-calculus-is-a-branch-of--120": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-im-start-user-121": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-can-you-give-me-a-simple-122": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-im-start-assistant-123": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-think-124": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-125": {
+						"parts": {
+							"auto-line-125-empty": true
+						},
+						"entering": true
+					},
+					"auto-think-126": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-127": {
+						"parts": {
+							"auto-line-127-empty": true
+						},
+						"entering": true
+					},
+					"auto-line-128": {
+						"parts": {
+							"auto-line-128-empty": true
+						},
+						"entering": true
+					},
+					"auto-line-129": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-130": {
+						"parts": {
+							"auto-line-130-empty": true
+						},
+						"entering": true
+					},
+					"auto-reasoning-task-131": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-complete-conversation-fo-132": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-im-start-system-133": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-metadata-134": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-135": {
+						"parts": {
+							"auto-line-135-empty": true
+						},
+						"entering": true
+					},
+					"auto-knowledge-cutoff-date-ju-136": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-today-date-03-september--137": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-reasoning-mode-think-138": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-139": {
+						"parts": {
+							"auto-line-139-empty": true
+						},
+						"entering": true
+					},
+					"auto-custom-instructions-140": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-141": {
+						"parts": {
+							"auto-line-141-empty": true
+						},
+						"entering": true
+					},
+					"auto-you-are-a-helpful-ai-ass-142": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-143": {
+						"parts": {
+							"auto-line-143-empty": true
+						},
+						"entering": true
+					},
+					"auto-im-start-user-144": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-solve-step-by-step-if-a--145": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-146": {
+						"parts": {
+							"auto-line-146-empty": true
+						},
+						"entering": true
+					},
+					"auto-line-147": {
+						"parts": {
+							"auto-line-147-empty": true
+						},
+						"entering": true
+					},
+					"auto-with-generation-prompt-148": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-im-start-system-149": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-metadata-150": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-151": {
+						"parts": {
+							"auto-line-151-empty": true
+						},
+						"entering": true
+					},
+					"auto-knowledge-cutoff-date-ju-152": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-today-date-03-september--153": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-reasoning-mode-think-154": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-155": {
+						"parts": {
+							"auto-line-155-empty": true
+						},
+						"entering": true
+					},
+					"auto-custom-instructions-156": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-157": {
+						"parts": {
+							"auto-line-157-empty": true
+						},
+						"entering": true
+					},
+					"auto-you-are-a-helpful-ai-ass-158": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-159": {
+						"parts": {
+							"auto-line-159-empty": true
+						},
+						"entering": true
+					},
+					"auto-im-start-user-160": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-solve-step-by-step-if-a--161": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-im-start-assistant-162": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-163": {
+						"parts": {
+							"auto-line-163-empty": true
+						},
+						"entering": true
+					},
+					"auto-line-164": {
+						"parts": {
+							"auto-line-164-empty": true
+						},
+						"entering": true
+					},
+					"auto-line-165": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 1
+	},
+	"groupId": "practical-exercises",
+	"groupTitle": "Practical Exercises",
+	"isFirstInGroup": false,
+	"audioFile": "practical-exercises-07.3a89f32f.webm"
+}

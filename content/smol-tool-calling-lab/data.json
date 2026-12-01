@@ -1,0 +1,43 @@
+{
+	"id": "smol-tool-calling-lab",
+	"title": "5. Tool Calling Lab",
+	"description": "Train a small assistant and check whether its tool calls complete the task.",
+	"order": 5,
+	"comingSoon": false,
+	"groups": [
+		{
+			"id": "tool-contract",
+			"title": "Define the tool contract",
+			"sections": [{
+				"id": "define-the-tool-contract",
+				"transcript": "**Define the tool contract**\n\nIn this lab, a small model reads a support request and proposes a tool call. It can look up an order, check a refund, or send the request for manual review. The first two actions query fictional records. Requests to change anything, or requests with missing information, go to review.\n\nA proposal includes a tool name and arguments. The model has to choose the right tool and copy the correct record identifier. An application can validate both before deciding whether to run a tool.\n\nWe fine-tuned the model on separate examples. The twelve requests in the exercise use identifiers absent from training. We kept the prompts and the scoring rules fixed while comparing both versions.",
+				"code": "{\n  \"tool\": \"lookup_order\",\n  \"arguments\": { \"order_id\": \"O-2301\" }\n}",
+				"codeLanguage": "json"
+			}]
+		},
+		{
+			"id": "dispatch-and-score",
+			"title": "Run and score the calls",
+			"sections": [{
+				"id": "run-the-proposals",
+				"transcript": "**Run and score the calls**\n\nChoose any held-out request. Read the raw proposals from the prompted model and the fine-tuned model. Then run both in the simulator to see which record each returns. The simulator only reads local fixture records.\n\nStart with a prompt that mentions two identifiers. A model can name the right tool and still read the wrong record. Next try a request that should go to review. A lookup can return a real row and still fail the task if the customer asked for an action outside the tool contract.\n\nThe scorecard checks the choice of tool, the arguments, and the result across all twelve requests. Pick a failure and turn it into a training example using a different request. Keep the original failed case out of training.",
+				"component": { "name": "ToolCallingLab", "flow": [] }
+			}]
+		},
+		{
+			"id": "tool-tuning",
+			"title": "Train a tool-calling adapter",
+			"sections": [{
+				"id": "train-the-tool-caller",
+				"transcript": "**Train a tool-calling adapter**\n\nThe locked exercise trains a LoRA adapter on examples of the right call. The script saves the adapter, loads it again, and runs the same held-out requests. Read the raw outputs and evaluate whether mistakes are in tool choice, argument extraction, or knowing when to abstain.\n\nIf you change the examples after seeing these results, set aside new requests for your final check. Include both easy cases and the kinds of ambiguity you expect to see in practice.\n\nSupervised tuning needs example calls. Preference tuning needs a preferred and rejected answer for the same request. A stronger model can provide targets for distillation. A reliable reward or task verifier can support reinforcement learning. The linked lessons walk through those next steps.",
+				"code": "uv run --locked --script labs/post-training/run.py tools \\\n  --output .authoring/recipe-tools\n\nbun labs/post-training/check.ts .authoring/recipe-tools/results.json",
+				"codeLanguage": "shellscript",
+				"resources": [
+					{ "label": "Tool training recipe", "url": "https://github.com/WellDunDun/fine-tune-along/tree/main/labs/post-training#4-tool-calling" },
+					{ "label": "Curate a training dataset", "url": "https://huggingface.co/learn/llm-course/en/chapter10/1" },
+					{ "label": "Hugging Face post-training electives", "url": "https://huggingface.co/blog/huggingface/train-agents" }
+				]
+			}]
+		}
+	]
+}

@@ -1,0 +1,751 @@
+{
+	"wordTimings": [
+		{
+			"index": 0,
+			"word": "Practical",
+			"start": 0.3,
+			"end": 0.825
+		},
+		{
+			"index": 1,
+			"word": "Steps",
+			"start": 0.825,
+			"end": 1.475
+		},
+		{
+			"index": 2,
+			"word": "Data",
+			"start": 2.195,
+			"end": 2.495
+		},
+		{
+			"index": 3,
+			"word": "Preparation",
+			"start": 2.495,
+			"end": 3.47
+		},
+		{
+			"index": 4,
+			"word": "Use",
+			"start": 4.165,
+			"end": 4.39
+		},
+		{
+			"index": 5,
+			"word": "image-text",
+			"start": 4.39,
+			"end": 4.94
+		},
+		{
+			"index": 6,
+			"word": "pairs,",
+			"start": 4.94,
+			"end": 5.615
+		},
+		{
+			"index": 7,
+			"word": "e.g.,",
+			"start": 5.615,
+			"end": 6.24
+		},
+		{
+			"index": 8,
+			"word": "HuggingFaceM4/ChartQA.",
+			"start": 6.24,
+			"end": 8.44
+		},
+		{
+			"index": 9,
+			"word": "Model",
+			"start": 9.06,
+			"end": 9.398
+		},
+		{
+			"index": 10,
+			"word": "Setup",
+			"start": 9.398,
+			"end": 9.985
+		},
+		{
+			"index": 11,
+			"word": "Load",
+			"start": 10.68,
+			"end": 10.893
+		},
+		{
+			"index": 12,
+			"word": "a",
+			"start": 10.893,
+			"end": 10.955
+		},
+		{
+			"index": 13,
+			"word": "pre-trained",
+			"start": 10.955,
+			"end": 11.568
+		},
+		{
+			"index": 14,
+			"word": "VLM",
+			"start": 11.568,
+			"end": 12.293
+		},
+		{
+			"index": 15,
+			"word": "such",
+			"start": 12.293,
+			"end": 12.505
+		},
+		{
+			"index": 16,
+			"word": "as",
+			"start": 12.505,
+			"end": 12.63
+		},
+		{
+			"index": 17,
+			"word": "HuggingFaceTB/SmolVLM2-2.2B-Instruct.",
+			"start": 12.63,
+			"end": 17.73
+		},
+		{
+			"index": 18,
+			"word": "Initialize",
+			"start": 18.25,
+			"end": 18.787
+		},
+		{
+			"index": 19,
+			"word": "a",
+			"start": 18.787,
+			"end": 18.85
+		},
+		{
+			"index": 20,
+			"word": "processor",
+			"start": 18.85,
+			"end": 19.713
+		},
+		{
+			"index": 21,
+			"word": "to",
+			"start": 19.713,
+			"end": 19.825
+		},
+		{
+			"index": 22,
+			"word": "prepare",
+			"start": 19.825,
+			"end": 20.188
+		},
+		{
+			"index": 23,
+			"word": "text",
+			"start": 20.188,
+			"end": 20.662
+		},
+		{
+			"index": 24,
+			"word": "and",
+			"start": 20.662,
+			"end": 20.8
+		},
+		{
+			"index": 25,
+			"word": "image",
+			"start": 20.8,
+			"end": 21.1
+		},
+		{
+			"index": 26,
+			"word": "inputs.",
+			"start": 21.1,
+			"end": 22
+		},
+		{
+			"index": 27,
+			"word": "Fine-Tuning",
+			"start": 22.545,
+			"end": 23.095
+		},
+		{
+			"index": 28,
+			"word": "Process",
+			"start": 23.095,
+			"end": 23.895
+		},
+		{
+			"index": 29,
+			"word": "Format",
+			"start": 24.59,
+			"end": 24.99
+		},
+		{
+			"index": 30,
+			"word": "data",
+			"start": 24.99,
+			"end": 25.303
+		},
+		{
+			"index": 31,
+			"word": "into",
+			"start": 25.303,
+			"end": 25.54
+		},
+		{
+			"index": 32,
+			"word": "chat-like",
+			"start": 25.54,
+			"end": 25.99
+		},
+		{
+			"index": 33,
+			"word": "messages",
+			"start": 25.99,
+			"end": 26.903
+		},
+		{
+			"index": 34,
+			"word": "(",
+			"start": 26.903,
+			"end": 27.002
+		},
+		{
+			"index": 35,
+			"word": "system,",
+			"start": 27.002,
+			"end": 27.703
+		},
+		{
+			"index": 36,
+			"word": "user,",
+			"start": 27.703,
+			"end": 28.215
+		},
+		{
+			"index": 37,
+			"word": "assistant",
+			"start": 28.215,
+			"end": 29.053
+		},
+		{
+			"index": 38,
+			"word": ").",
+			"start": 29.053,
+			"end": 29.14
+		},
+		{
+			"index": 39,
+			"word": "Configure",
+			"start": 29.635,
+			"end": 30.135
+		},
+		{
+			"index": 40,
+			"word": "optimizer,",
+			"start": 30.135,
+			"end": 31.085
+		},
+		{
+			"index": 41,
+			"word": "batch",
+			"start": 31.085,
+			"end": 31.41
+		},
+		{
+			"index": 42,
+			"word": "size,",
+			"start": 31.41,
+			"end": 31.96
+		},
+		{
+			"index": 43,
+			"word": "and",
+			"start": 31.96,
+			"end": 32.085
+		},
+		{
+			"index": 44,
+			"word": "gradient",
+			"start": 32.085,
+			"end": 32.498
+		},
+		{
+			"index": 45,
+			"word": "accumulation.",
+			"start": 32.498,
+			"end": 33.71
+		},
+		{
+			"index": 46,
+			"word": "Apply",
+			"start": 34.205,
+			"end": 34.505
+		},
+		{
+			"index": 47,
+			"word": "quantization",
+			"start": 34.505,
+			"end": 35.443
+		},
+		{
+			"index": 48,
+			"word": "and",
+			"start": 35.443,
+			"end": 35.58
+		},
+		{
+			"index": 49,
+			"word": "LoRA",
+			"start": 35.58,
+			"end": 36.193
+		},
+		{
+			"index": 50,
+			"word": "for",
+			"start": 36.193,
+			"end": 36.355
+		},
+		{
+			"index": 51,
+			"word": "memory-efficient",
+			"start": 36.355,
+			"end": 37.055
+		},
+		{
+			"index": 52,
+			"word": "training.",
+			"start": 37.055,
+			"end": 37.905
+		},
+		{
+			"index": 53,
+			"word": "Preference",
+			"start": 38.375,
+			"end": 38.825
+		},
+		{
+			"index": 54,
+			"word": "Optimization",
+			"start": 38.825,
+			"end": 39.763
+		},
+		{
+			"index": 55,
+			"word": "(DPO)",
+			"start": 39.763,
+			"end": 40.85
+		},
+		{
+			"index": 56,
+			"word": "Direct",
+			"start": 41.345,
+			"end": 41.745
+		},
+		{
+			"index": 57,
+			"word": "Preference",
+			"start": 41.745,
+			"end": 42.17
+		},
+		{
+			"index": 58,
+			"word": "Optimization",
+			"start": 42.17,
+			"end": 43.295
+		},
+		{
+			"index": 59,
+			"word": "(DPO)",
+			"start": 43.295,
+			"end": 44.508
+		},
+		{
+			"index": 60,
+			"word": "aligns",
+			"start": 44.508,
+			"end": 44.945
+		},
+		{
+			"index": 61,
+			"word": "a",
+			"start": 44.945,
+			"end": 45.058
+		},
+		{
+			"index": 62,
+			"word": "VLM",
+			"start": 45.058,
+			"end": 45.745
+		},
+		{
+			"index": 63,
+			"word": "with",
+			"start": 45.745,
+			"end": 45.895
+		},
+		{
+			"index": 64,
+			"word": "human",
+			"start": 45.895,
+			"end": 46.22
+		},
+		{
+			"index": 65,
+			"word": "preferences",
+			"start": 46.22,
+			"end": 47.058
+		},
+		{
+			"index": 66,
+			"word": "instead",
+			"start": 47.058,
+			"end": 47.408
+		},
+		{
+			"index": 67,
+			"word": "of",
+			"start": 47.408,
+			"end": 47.533
+		},
+		{
+			"index": 68,
+			"word": "strict",
+			"start": 47.533,
+			"end": 47.92
+		},
+		{
+			"index": 69,
+			"word": "instruction",
+			"start": 47.92,
+			"end": 48.545
+		},
+		{
+			"index": 70,
+			"word": "following.",
+			"start": 48.545,
+			"end": 49.495
+		},
+		{
+			"index": 71,
+			"word": "Useful",
+			"start": 50.04,
+			"end": 50.465
+		},
+		{
+			"index": 72,
+			"word": "for",
+			"start": 50.465,
+			"end": 50.59
+		},
+		{
+			"index": 73,
+			"word": "creative",
+			"start": 50.59,
+			"end": 51.04
+		},
+		{
+			"index": 74,
+			"word": "tasks,",
+			"start": 51.04,
+			"end": 51.89
+		},
+		{
+			"index": 75,
+			"word": "subjective",
+			"start": 51.89,
+			"end": 52.465
+		},
+		{
+			"index": 76,
+			"word": "judgments,",
+			"start": 52.465,
+			"end": 53.115
+		},
+		{
+			"index": 77,
+			"word": "or",
+			"start": 53.115,
+			"end": 53.265
+		},
+		{
+			"index": 78,
+			"word": "multi-choice",
+			"start": 53.265,
+			"end": 53.915
+		},
+		{
+			"index": 79,
+			"word": "answers.",
+			"start": 53.915,
+			"end": 54.865
+		},
+		{
+			"index": 80,
+			"word": "The",
+			"start": 55.36,
+			"end": 55.46
+		},
+		{
+			"index": 81,
+			"word": "model",
+			"start": 55.46,
+			"end": 55.848
+		},
+		{
+			"index": 82,
+			"word": "learns",
+			"start": 55.848,
+			"end": 56.235
+		},
+		{
+			"index": 83,
+			"word": "to",
+			"start": 56.235,
+			"end": 56.36
+		},
+		{
+			"index": 84,
+			"word": "select",
+			"start": 56.36,
+			"end": 56.748
+		},
+		{
+			"index": 85,
+			"word": "the",
+			"start": 56.748,
+			"end": 56.835
+		},
+		{
+			"index": 86,
+			"word": "more",
+			"start": 56.835,
+			"end": 57.073
+		},
+		{
+			"index": 87,
+			"word": "human-aligned",
+			"start": 57.073,
+			"end": 57.723
+		},
+		{
+			"index": 88,
+			"word": "response,",
+			"start": 57.723,
+			"end": 58.698
+		},
+		{
+			"index": 89,
+			"word": "even",
+			"start": 58.698,
+			"end": 59.01
+		},
+		{
+			"index": 90,
+			"word": "if",
+			"start": 59.01,
+			"end": 59.123
+		},
+		{
+			"index": 91,
+			"word": "it",
+			"start": 59.123,
+			"end": 59.198
+		},
+		{
+			"index": 92,
+			"word": "isn’t",
+			"start": 59.198,
+			"end": 59.435
+		},
+		{
+			"index": 93,
+			"word": "strictly",
+			"start": 59.435,
+			"end": 60.073
+		},
+		{
+			"index": 94,
+			"word": "“correct.”",
+			"start": 60.073,
+			"end": 61.035
+		},
+		{
+			"index": 95,
+			"word": "Limitations",
+			"start": 61.655,
+			"end": 62.755
+		},
+		{
+			"index": 96,
+			"word": "Requires",
+			"start": 63.425,
+			"end": 63.963
+		},
+		{
+			"index": 97,
+			"word": "high-quality",
+			"start": 63.963,
+			"end": 64.725
+		},
+		{
+			"index": 98,
+			"word": "preference-labeled",
+			"start": 64.725,
+			"end": 65.5
+		},
+		{
+			"index": 99,
+			"word": "datasets.",
+			"start": 65.5,
+			"end": 66.525
+		},
+		{
+			"index": 100,
+			"word": "Training",
+			"start": 67.02,
+			"end": 67.445
+		},
+		{
+			"index": 101,
+			"word": "involves",
+			"start": 67.445,
+			"end": 67.933
+		},
+		{
+			"index": 102,
+			"word": "pairwise",
+			"start": 67.933,
+			"end": 68.47
+		},
+		{
+			"index": 103,
+			"word": "preference",
+			"start": 68.47,
+			"end": 68.895
+		},
+		{
+			"index": 104,
+			"word": "sampling",
+			"start": 68.895,
+			"end": 69.72
+		},
+		{
+			"index": 105,
+			"word": "and",
+			"start": 69.72,
+			"end": 69.883
+		},
+		{
+			"index": 106,
+			"word": "careful",
+			"start": 69.883,
+			"end": 70.32
+		},
+		{
+			"index": 107,
+			"word": "resource",
+			"start": 70.32,
+			"end": 70.77
+		},
+		{
+			"index": 108,
+			"word": "management.",
+			"start": 70.77,
+			"end": 71.72
+		},
+		{
+			"index": 109,
+			"word": "Usage",
+			"start": 72.315,
+			"end": 72.715
+		},
+		{
+			"index": 110,
+			"word": "Example",
+			"start": 72.715,
+			"end": 73.49
+		},
+		{
+			"index": 111,
+			"word": "Dataset:",
+			"start": 74.185,
+			"end": 75.06
+		},
+		{
+			"index": 112,
+			"word": "Each",
+			"start": 75.06,
+			"end": 75.273
+		},
+		{
+			"index": 113,
+			"word": "example",
+			"start": 75.273,
+			"end": 75.76
+		},
+		{
+			"index": 114,
+			"word": "contains",
+			"start": 75.76,
+			"end": 76.198
+		},
+		{
+			"index": 115,
+			"word": "a",
+			"start": 76.198,
+			"end": 76.298
+		},
+		{
+			"index": 116,
+			"word": "prompt",
+			"start": 76.298,
+			"end": 76.71
+		},
+		{
+			"index": 117,
+			"word": "(image",
+			"start": 76.71,
+			"end": 77.085
+		},
+		{
+			"index": 118,
+			"word": "+",
+			"start": 77.085,
+			"end": 77.36
+		},
+		{
+			"index": 119,
+			"word": "question)",
+			"start": 77.36,
+			"end": 78.223
+		},
+		{
+			"index": 120,
+			"word": "and",
+			"start": 78.223,
+			"end": 78.373
+		},
+		{
+			"index": 121,
+			"word": "two",
+			"start": 78.373,
+			"end": 78.585
+		},
+		{
+			"index": 122,
+			"word": "candidate",
+			"start": 78.585,
+			"end": 79.048
+		},
+		{
+			"index": 123,
+			"word": "responses:",
+			"start": 79.048,
+			"end": 80.135
+		}
+	],
+	"textHash": "0df937de0b5d6840",
+	"wordCount": 124,
+	"source": "generated"
+}

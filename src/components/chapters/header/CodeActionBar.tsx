@@ -1,9 +1,8 @@
 import { GithubLogoIcon } from "@phosphor-icons/react"
 import { useClickSound } from "@/hooks/useClickSound"
+import { PROJECT_NAME, PROJECT_REPO_URL } from "@/lib/project"
 import { NAV_BAR_HEIGHT } from "../constants"
 import { RollingNotification } from "./RollingNotification"
-
-const REPO_URL = "https://github.com/kitlangton/effect-institute"
 
 export function CodeActionBar() {
 	const playClick = useClickSound()
@@ -16,11 +15,11 @@ export function CodeActionBar() {
 			<RollingNotification height={NAV_BAR_HEIGHT} />
 			<div className="flex-1" />
 			<a
-				href={REPO_URL}
+				href={PROJECT_REPO_URL}
 				target="_blank"
 				rel="noopener noreferrer"
 				onClick={playClick}
-				aria-label="GitHub repository"
+				aria-label={`${PROJECT_NAME} on GitHub`}
 				className="flex items-center gap-1.5 px-3 h-full text-xs text-white/50 hover:text-white hover:bg-white/6 uppercase tracking-wide"
 			>
 				<GithubLogoIcon size={14} weight="fill" />

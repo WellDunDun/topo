@@ -1,0 +1,78 @@
+{
+	"id": "using-pretrained-vlms-07",
+	"title": "Example: Describe an Image (Part 2)",
+	"text": "Output",
+	"code": "The image is of a bee on a flower.",
+	"contentHash": "422c38fed9271e46",
+	"wordTimings": [
+		{
+			"word": "Output",
+			"start": 0.375,
+			"end": 1.1,
+			"style": {
+				"bold": true
+			}
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-the-image-is-of-a-bee-on-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "The image is of a bee on a flower.",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-the-image-is-of-a-bee-on-0"
+				],
+				"state": {
+					"auto-the-image-is-of-a-bee-on-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 1
+	},
+	"groupId": "using-pretrained-vlms",
+	"groupTitle": "Using Pretrained VLMs",
+	"isFirstInGroup": false,
+	"audioFile": "using-pretrained-vlms-07.70a37bf1.webm"
+}

@@ -1,0 +1,1521 @@
+{
+	"id": "supervised-fine-tuning-03",
+	"title": "When to Use Supervised Fine-Tuning",
+	"text": "When to Use Supervised Fine-Tuning The key question is: \"Does my use case require behavior that differs significantly from general-purpose conversation?\" If yes, SFT is likely beneficial. Decision framework: Use this checklist to determine if SFT is appropriate for your project: Have you tried prompt engineering with existing instruction-tuned models? Do you need consistent output formats that prompting cannot achieve? Is your domain specialized enough that general models struggle? Do you have high-quality training data (at least 1,000 examples)? Do you have the computational resources for training and evaluation? If you answered \"yes\" to most of these, SFT is likely worth pursuing. The SFT Process Now let's move on to the process of SFT itself. The SFT process follows a systematic approach that ensures high-quality results: 1. Dataset Preparation and Selection The quality of your training data is the most critical factor for successful SFT. Unlike pre-training where quantity often matters most, SFT prioritizes quality and relevance. Your dataset should contain input-output pairs that demonstrate exactly the behavior you want your model to learn. Choose the Right Dataset: SmolTalk2: The dataset used to train SmolLM3, containing high-quality instruction-response pairs. Domain-specific datasets: For specialized applications (medical, legal, technical). Custom datasets: Your own curated examples for specific use cases. Each training example should consist of: Input prompt: The user's instruction or question Expected response: The ideal assistant response Context (optional): Any additional information needed Tip Dataset size guidelines: Minimum: 1,000 high-quality examples for basic fine-tuning. Recommended: 10,000+ examples for robust performance. Quality over quantity: 1,000 well-curated examples often outperform 10,000 mediocre ones. Remember: Your model will learn to mimic the patterns in your training data, so invest time in data curation.",
+	"code": "",
+	"contentHash": "40a5a0d49ae5872b",
+	"wordTimings": [
+		{
+			"word": "When",
+			"start": 0.275,
+			"end": 0.4,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "to",
+			"start": 0.4,
+			"end": 0.5,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Use",
+			"start": 0.5,
+			"end": 0.738,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Supervised",
+			"start": 0.738,
+			"end": 1.3,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Fine-Tuning",
+			"start": 1.3,
+			"end": 2.2,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "The",
+			"start": 2.77,
+			"end": 2.87,
+			"paragraphBreak": true
+		},
+		{
+			"word": "key",
+			"start": 2.87,
+			"end": 3.07
+		},
+		{
+			"word": "question",
+			"start": 3.07,
+			"end": 3.558
+		},
+		{
+			"word": "is:",
+			"start": 3.558,
+			"end": 4.183
+		},
+		{
+			"word": "\"Does",
+			"start": 4.183,
+			"end": 4.37
+		},
+		{
+			"word": "my",
+			"start": 4.37,
+			"end": 4.545
+		},
+		{
+			"word": "use",
+			"start": 4.545,
+			"end": 4.795
+		},
+		{
+			"word": "case",
+			"start": 4.795,
+			"end": 5.145
+		},
+		{
+			"word": "require",
+			"start": 5.145,
+			"end": 5.645
+		},
+		{
+			"word": "behavior",
+			"start": 5.645,
+			"end": 6.27
+		},
+		{
+			"word": "that",
+			"start": 6.27,
+			"end": 6.445
+		},
+		{
+			"word": "differs",
+			"start": 6.445,
+			"end": 6.77
+		},
+		{
+			"word": "significantly",
+			"start": 6.77,
+			"end": 7.545
+		},
+		{
+			"word": "from",
+			"start": 7.545,
+			"end": 7.758
+		},
+		{
+			"word": "general-purpose",
+			"start": 7.758,
+			"end": 8.57
+		},
+		{
+			"word": "conversation?\"",
+			"start": 8.57,
+			"end": 9.92
+		},
+		{
+			"word": "If",
+			"start": 9.92,
+			"end": 10.12
+		},
+		{
+			"word": "yes,",
+			"start": 10.12,
+			"end": 10.72
+		},
+		{
+			"word": "SFT",
+			"start": 10.72,
+			"end": 11.407
+		},
+		{
+			"word": "is",
+			"start": 11.407,
+			"end": 11.57
+		},
+		{
+			"word": "likely",
+			"start": 11.57,
+			"end": 11.92
+		},
+		{
+			"word": "beneficial.",
+			"start": 11.92,
+			"end": 12.97
+		},
+		{
+			"word": "Decision",
+			"start": 13.465,
+			"end": 14.028,
+			"paragraphBreak": true
+		},
+		{
+			"word": "framework:",
+			"start": 14.028,
+			"end": 14.99
+		},
+		{
+			"word": "Use",
+			"start": 14.99,
+			"end": 15.29
+		},
+		{
+			"word": "this",
+			"start": 15.29,
+			"end": 15.503
+		},
+		{
+			"word": "checklist",
+			"start": 15.503,
+			"end": 16.015
+		},
+		{
+			"word": "to",
+			"start": 16.015,
+			"end": 16.115
+		},
+		{
+			"word": "determine",
+			"start": 16.115,
+			"end": 16.752
+		},
+		{
+			"word": "if",
+			"start": 16.752,
+			"end": 16.915
+		},
+		{
+			"word": "SFT",
+			"start": 16.915,
+			"end": 17.515
+		},
+		{
+			"word": "is",
+			"start": 17.515,
+			"end": 17.64
+		},
+		{
+			"word": "appropriate",
+			"start": 17.64,
+			"end": 18.165
+		},
+		{
+			"word": "for",
+			"start": 18.165,
+			"end": 18.278
+		},
+		{
+			"word": "your",
+			"start": 18.278,
+			"end": 18.39
+		},
+		{
+			"word": "project:",
+			"start": 18.39,
+			"end": 19.365
+		},
+		{
+			"word": "Have",
+			"start": 19.86,
+			"end": 20.035,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "you",
+			"start": 20.035,
+			"end": 20.173
+		},
+		{
+			"word": "tried",
+			"start": 20.173,
+			"end": 20.61
+		},
+		{
+			"word": "prompt",
+			"start": 20.61,
+			"end": 20.96
+		},
+		{
+			"word": "engineering",
+			"start": 20.96,
+			"end": 21.848
+		},
+		{
+			"word": "with",
+			"start": 21.848,
+			"end": 21.998
+		},
+		{
+			"word": "existing",
+			"start": 21.998,
+			"end": 22.56
+		},
+		{
+			"word": "instruction-tuned",
+			"start": 22.56,
+			"end": 23.385
+		},
+		{
+			"word": "models?",
+			"start": 23.385,
+			"end": 24.285
+		},
+		{
+			"word": "Do",
+			"start": 24.78,
+			"end": 24.88,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "you",
+			"start": 24.88,
+			"end": 24.98
+		},
+		{
+			"word": "need",
+			"start": 24.98,
+			"end": 25.205
+		},
+		{
+			"word": "consistent",
+			"start": 25.205,
+			"end": 25.842
+		},
+		{
+			"word": "output",
+			"start": 25.842,
+			"end": 26.33
+		},
+		{
+			"word": "formats",
+			"start": 26.33,
+			"end": 26.98
+		},
+		{
+			"word": "that",
+			"start": 26.98,
+			"end": 27.13
+		},
+		{
+			"word": "prompting",
+			"start": 27.13,
+			"end": 27.555
+		},
+		{
+			"word": "cannot",
+			"start": 27.555,
+			"end": 27.868
+		},
+		{
+			"word": "achieve?",
+			"start": 27.868,
+			"end": 28.73
+		},
+		{
+			"word": "Is",
+			"start": 29.225,
+			"end": 29.363,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "your",
+			"start": 29.363,
+			"end": 29.475
+		},
+		{
+			"word": "domain",
+			"start": 29.475,
+			"end": 30.063
+		},
+		{
+			"word": "specialized",
+			"start": 30.063,
+			"end": 30.662
+		},
+		{
+			"word": "enough",
+			"start": 30.662,
+			"end": 30.95
+		},
+		{
+			"word": "that",
+			"start": 30.95,
+			"end": 31.188
+		},
+		{
+			"word": "general",
+			"start": 31.188,
+			"end": 31.55
+		},
+		{
+			"word": "models",
+			"start": 31.55,
+			"end": 31.925
+		},
+		{
+			"word": "struggle?",
+			"start": 31.925,
+			"end": 32.775
+		},
+		{
+			"word": "Do",
+			"start": 33.27,
+			"end": 33.357,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "you",
+			"start": 33.357,
+			"end": 33.445
+		},
+		{
+			"word": "have",
+			"start": 33.445,
+			"end": 33.645
+		},
+		{
+			"word": "high-quality",
+			"start": 33.645,
+			"end": 34.295
+		},
+		{
+			"word": "training",
+			"start": 34.295,
+			"end": 34.645
+		},
+		{
+			"word": "data",
+			"start": 34.645,
+			"end": 35.195
+		},
+		{
+			"word": "(at",
+			"start": 35.195,
+			"end": 35.383
+		},
+		{
+			"word": "least",
+			"start": 35.383,
+			"end": 35.633
+		},
+		{
+			"word": "1,000",
+			"start": 35.633,
+			"end": 36.283
+		},
+		{
+			"word": "examples)?",
+			"start": 36.283,
+			"end": 37.37
+		},
+		{
+			"word": "Do",
+			"start": 37.865,
+			"end": 37.965,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "you",
+			"start": 37.965,
+			"end": 38.115
+		},
+		{
+			"word": "have",
+			"start": 38.115,
+			"end": 38.328
+		},
+		{
+			"word": "the",
+			"start": 38.328,
+			"end": 38.415
+		},
+		{
+			"word": "computational",
+			"start": 38.415,
+			"end": 39.24
+		},
+		{
+			"word": "resources",
+			"start": 39.24,
+			"end": 40.065
+		},
+		{
+			"word": "for",
+			"start": 40.065,
+			"end": 40.19
+		},
+		{
+			"word": "training",
+			"start": 40.19,
+			"end": 40.753
+		},
+		{
+			"word": "and",
+			"start": 40.753,
+			"end": 40.878
+		},
+		{
+			"word": "evaluation?",
+			"start": 40.878,
+			"end": 42.04
+		},
+		{
+			"word": "If",
+			"start": 42.51,
+			"end": 42.648,
+			"paragraphBreak": true
+		},
+		{
+			"word": "you",
+			"start": 42.648,
+			"end": 42.76
+		},
+		{
+			"word": "answered",
+			"start": 42.76,
+			"end": 43.298
+		},
+		{
+			"word": "\"yes\"",
+			"start": 43.298,
+			"end": 43.86
+		},
+		{
+			"word": "to",
+			"start": 43.86,
+			"end": 43.948
+		},
+		{
+			"word": "most",
+			"start": 43.948,
+			"end": 44.173
+		},
+		{
+			"word": "of",
+			"start": 44.173,
+			"end": 44.247
+		},
+		{
+			"word": "these,",
+			"start": 44.247,
+			"end": 44.71
+		},
+		{
+			"word": "SFT",
+			"start": 44.71,
+			"end": 45.31
+		},
+		{
+			"word": "is",
+			"start": 45.31,
+			"end": 45.46
+		},
+		{
+			"word": "likely",
+			"start": 45.46,
+			"end": 45.785
+		},
+		{
+			"word": "worth",
+			"start": 45.785,
+			"end": 46.035
+		},
+		{
+			"word": "pursuing.",
+			"start": 46.035,
+			"end": 46.985
+		},
+		{
+			"word": "The",
+			"start": 47.48,
+			"end": 47.605,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "SFT",
+			"start": 47.605,
+			"end": 48.13,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Process",
+			"start": 48.13,
+			"end": 48.955,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Now",
+			"start": 49.675,
+			"end": 49.938,
+			"paragraphBreak": true
+		},
+		{
+			"word": "let's",
+			"start": 49.938,
+			"end": 50.225
+		},
+		{
+			"word": "move",
+			"start": 50.225,
+			"end": 50.438
+		},
+		{
+			"word": "on",
+			"start": 50.438,
+			"end": 50.625
+		},
+		{
+			"word": "to",
+			"start": 50.625,
+			"end": 50.713
+		},
+		{
+			"word": "the",
+			"start": 50.713,
+			"end": 50.8
+		},
+		{
+			"word": "process",
+			"start": 50.8,
+			"end": 51.3
+		},
+		{
+			"word": "of",
+			"start": 51.3,
+			"end": 51.425
+		},
+		{
+			"word": "SFT",
+			"start": 51.425,
+			"end": 51.975
+		},
+		{
+			"word": "itself.",
+			"start": 51.975,
+			"end": 53.05
+		},
+		{
+			"word": "The",
+			"start": 53.05,
+			"end": 53.213
+		},
+		{
+			"word": "SFT",
+			"start": 53.213,
+			"end": 53.775
+		},
+		{
+			"word": "process",
+			"start": 53.775,
+			"end": 54.55
+		},
+		{
+			"word": "follows",
+			"start": 54.55,
+			"end": 54.925
+		},
+		{
+			"word": "a",
+			"start": 54.925,
+			"end": 55.05
+		},
+		{
+			"word": "systematic",
+			"start": 55.05,
+			"end": 55.7
+		},
+		{
+			"word": "approach",
+			"start": 55.7,
+			"end": 56.425
+		},
+		{
+			"word": "that",
+			"start": 56.425,
+			"end": 56.6
+		},
+		{
+			"word": "ensures",
+			"start": 56.6,
+			"end": 57.113
+		},
+		{
+			"word": "high-quality",
+			"start": 57.113,
+			"end": 57.8
+		},
+		{
+			"word": "results:",
+			"start": 57.8,
+			"end": 58.775
+		},
+		{
+			"word": "1.",
+			"start": 59.295,
+			"end": 59.808,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "Dataset",
+			"start": 59.808,
+			"end": 60.258,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Preparation",
+			"start": 60.258,
+			"end": 60.895,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "and",
+			"start": 60.895,
+			"end": 61.02,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Selection",
+			"start": 61.02,
+			"end": 61.845,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "The",
+			"start": 62.44,
+			"end": 62.515,
+			"paragraphBreak": true
+		},
+		{
+			"word": "quality",
+			"start": 62.515,
+			"end": 62.953
+		},
+		{
+			"word": "of",
+			"start": 62.953,
+			"end": 63.027
+		},
+		{
+			"word": "your",
+			"start": 63.027,
+			"end": 63.14
+		},
+		{
+			"word": "training",
+			"start": 63.14,
+			"end": 63.515
+		},
+		{
+			"word": "data",
+			"start": 63.515,
+			"end": 64.028
+		},
+		{
+			"word": "is",
+			"start": 64.028,
+			"end": 64.177
+		},
+		{
+			"word": "the",
+			"start": 64.177,
+			"end": 64.265
+		},
+		{
+			"word": "most",
+			"start": 64.265,
+			"end": 64.552
+		},
+		{
+			"word": "critical",
+			"start": 64.552,
+			"end": 64.99
+		},
+		{
+			"word": "factor",
+			"start": 64.99,
+			"end": 65.602
+		},
+		{
+			"word": "for",
+			"start": 65.602,
+			"end": 65.765
+		},
+		{
+			"word": "successful",
+			"start": 65.765,
+			"end": 66.428
+		},
+		{
+			"word": "SFT.",
+			"start": 66.428,
+			"end": 67.653
+		},
+		{
+			"word": "Unlike",
+			"start": 67.653,
+			"end": 68.102
+		},
+		{
+			"word": "pre-training",
+			"start": 68.102,
+			"end": 68.778
+		},
+		{
+			"word": "where",
+			"start": 68.778,
+			"end": 68.94
+		},
+		{
+			"word": "quantity",
+			"start": 68.94,
+			"end": 69.453
+		},
+		{
+			"word": "often",
+			"start": 69.453,
+			"end": 69.84
+		},
+		{
+			"word": "matters",
+			"start": 69.84,
+			"end": 70.24
+		},
+		{
+			"word": "most,",
+			"start": 70.24,
+			"end": 71.015
+		},
+		{
+			"word": "SFT",
+			"start": 71.015,
+			"end": 71.678
+		},
+		{
+			"word": "prioritizes",
+			"start": 71.678,
+			"end": 72.553
+		},
+		{
+			"word": "quality",
+			"start": 72.553,
+			"end": 73.102
+		},
+		{
+			"word": "and",
+			"start": 73.102,
+			"end": 73.24
+		},
+		{
+			"word": "relevance.",
+			"start": 73.24,
+			"end": 74.352
+		},
+		{
+			"word": "Your",
+			"start": 74.352,
+			"end": 74.515
+		},
+		{
+			"word": "dataset",
+			"start": 74.515,
+			"end": 75.04
+		},
+		{
+			"word": "should",
+			"start": 75.04,
+			"end": 75.19
+		},
+		{
+			"word": "contain",
+			"start": 75.19,
+			"end": 75.703
+		},
+		{
+			"word": "input-output",
+			"start": 75.703,
+			"end": 76.465
+		},
+		{
+			"word": "pairs",
+			"start": 76.465,
+			"end": 76.965
+		},
+		{
+			"word": "that",
+			"start": 76.965,
+			"end": 77.115
+		},
+		{
+			"word": "demonstrate",
+			"start": 77.115,
+			"end": 78.14
+		},
+		{
+			"word": "exactly",
+			"start": 78.76,
+			"end": 79.41
+		},
+		{
+			"word": "the",
+			"start": 79.41,
+			"end": 79.51
+		},
+		{
+			"word": "behavior",
+			"start": 79.51,
+			"end": 80.11
+		},
+		{
+			"word": "you",
+			"start": 80.11,
+			"end": 80.26
+		},
+		{
+			"word": "want",
+			"start": 80.26,
+			"end": 80.448
+		},
+		{
+			"word": "your",
+			"start": 80.448,
+			"end": 80.56
+		},
+		{
+			"word": "model",
+			"start": 80.56,
+			"end": 80.935
+		},
+		{
+			"word": "to",
+			"start": 80.935,
+			"end": 81.06
+		},
+		{
+			"word": "learn.",
+			"start": 81.06,
+			"end": 81.785
+		},
+		{
+			"word": "Choose",
+			"start": 82.305,
+			"end": 82.593,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "the",
+			"start": 82.593,
+			"end": 82.68,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Right",
+			"start": 82.68,
+			"end": 82.93,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Dataset:",
+			"start": 82.93,
+			"end": 83.855,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "SmolTalk2:",
+			"start": 84.375,
+			"end": 85.75,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "The",
+			"start": 85.75,
+			"end": 85.85
+		},
+		{
+			"word": "dataset",
+			"start": 85.85,
+			"end": 86.375
+		},
+		{
+			"word": "used",
+			"start": 86.375,
+			"end": 86.563
+		},
+		{
+			"word": "to",
+			"start": 86.563,
+			"end": 86.65
+		},
+		{
+			"word": "train",
+			"start": 86.65,
+			"end": 86.988
+		},
+		{
+			"word": "SmolLM3,",
+			"start": 86.988,
+			"end": 88.6
+		},
+		{
+			"word": "containing",
+			"start": 88.6,
+			"end": 89.15
+		},
+		{
+			"word": "high-quality",
+			"start": 89.15,
+			"end": 89.825
+		},
+		{
+			"word": "instruction-response",
+			"start": 89.825,
+			"end": 90.8
+		},
+		{
+			"word": "pairs.",
+			"start": 90.8,
+			"end": 91.65
+		},
+		{
+			"word": "Domain-specific",
+			"start": 92.145,
+			"end": 92.995,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "datasets:",
+			"start": 92.995,
+			"end": 93.97
+		},
+		{
+			"word": "For",
+			"start": 93.97,
+			"end": 94.12
+		},
+		{
+			"word": "specialized",
+			"start": 94.12,
+			"end": 94.745
+		},
+		{
+			"word": "applications",
+			"start": 94.745,
+			"end": 95.808
+		},
+		{
+			"word": "(medical,",
+			"start": 95.808,
+			"end": 96.458
+		},
+		{
+			"word": "legal,",
+			"start": 96.458,
+			"end": 96.92
+		},
+		{
+			"word": "technical).",
+			"start": 96.92,
+			"end": 97.92
+		},
+		{
+			"word": "Custom",
+			"start": 98.415,
+			"end": 98.815,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "datasets:",
+			"start": 98.815,
+			"end": 99.815
+		},
+		{
+			"word": "Your",
+			"start": 99.815,
+			"end": 100.003
+		},
+		{
+			"word": "own",
+			"start": 100.003,
+			"end": 100.29
+		},
+		{
+			"word": "curated",
+			"start": 100.29,
+			"end": 100.728
+		},
+		{
+			"word": "examples",
+			"start": 100.728,
+			"end": 101.315
+		},
+		{
+			"word": "for",
+			"start": 101.315,
+			"end": 101.44
+		},
+		{
+			"word": "specific",
+			"start": 101.44,
+			"end": 101.94
+		},
+		{
+			"word": "use",
+			"start": 101.94,
+			"end": 102.165
+		},
+		{
+			"word": "cases.",
+			"start": 102.165,
+			"end": 103.115
+		},
+		{
+			"word": "Each",
+			"start": 103.61,
+			"end": 103.81,
+			"paragraphBreak": true
+		},
+		{
+			"word": "training",
+			"start": 103.81,
+			"end": 104.148
+		},
+		{
+			"word": "example",
+			"start": 104.148,
+			"end": 104.635
+		},
+		{
+			"word": "should",
+			"start": 104.635,
+			"end": 104.785
+		},
+		{
+			"word": "consist",
+			"start": 104.785,
+			"end": 105.298
+		},
+		{
+			"word": "of:",
+			"start": 105.298,
+			"end": 105.86
+		},
+		{
+			"word": "Input",
+			"start": 106.38,
+			"end": 106.755,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "prompt:",
+			"start": 106.755,
+			"end": 107.405,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "The",
+			"start": 107.405,
+			"end": 107.505
+		},
+		{
+			"word": "user's",
+			"start": 107.505,
+			"end": 107.905
+		},
+		{
+			"word": "instruction",
+			"start": 107.905,
+			"end": 108.555
+		},
+		{
+			"word": "or",
+			"start": 108.555,
+			"end": 108.68
+		},
+		{
+			"word": "question",
+			"start": 108.68,
+			"end": 109.43
+		},
+		{
+			"word": "Expected",
+			"start": 110.05,
+			"end": 110.538,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "response:",
+			"start": 110.538,
+			"end": 111.375,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "The",
+			"start": 111.375,
+			"end": 111.538
+		},
+		{
+			"word": "ideal",
+			"start": 111.538,
+			"end": 111.95
+		},
+		{
+			"word": "assistant",
+			"start": 111.95,
+			"end": 112.413
+		},
+		{
+			"word": "response",
+			"start": 112.413,
+			"end": 113.225
+		},
+		{
+			"word": "Context",
+			"start": 113.845,
+			"end": 114.545,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "(optional):",
+			"start": 114.545,
+			"end": 115.42
+		},
+		{
+			"word": "Any",
+			"start": 115.42,
+			"end": 115.67
+		},
+		{
+			"word": "additional",
+			"start": 115.67,
+			"end": 116.083
+		},
+		{
+			"word": "information",
+			"start": 116.083,
+			"end": 116.645
+		},
+		{
+			"word": "needed",
+			"start": 116.645,
+			"end": 117.22
+		},
+		{
+			"word": "Tip",
+			"start": 117.965,
+			"end": 118.415,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "Dataset",
+			"start": 119.185,
+			"end": 119.61,
+			"paragraphBreak": true
+		},
+		{
+			"word": "size",
+			"start": 119.61,
+			"end": 119.91
+		},
+		{
+			"word": "guidelines:",
+			"start": 119.91,
+			"end": 120.91
+		},
+		{
+			"word": "Minimum:",
+			"start": 121.43,
+			"end": 122.193,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "1,000",
+			"start": 122.193,
+			"end": 122.905
+		},
+		{
+			"word": "high-quality",
+			"start": 122.905,
+			"end": 123.555
+		},
+		{
+			"word": "examples",
+			"start": 123.555,
+			"end": 124.155
+		},
+		{
+			"word": "for",
+			"start": 124.155,
+			"end": 124.28
+		},
+		{
+			"word": "basic",
+			"start": 124.28,
+			"end": 124.705
+		},
+		{
+			"word": "fine-tuning.",
+			"start": 124.705,
+			"end": 125.755
+		},
+		{
+			"word": "Recommended:",
+			"start": 126.25,
+			"end": 127.188,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "10,000+",
+			"start": 127.188,
+			"end": 128.225
+		},
+		{
+			"word": "examples",
+			"start": 128.225,
+			"end": 128.825
+		},
+		{
+			"word": "for",
+			"start": 128.825,
+			"end": 128.95
+		},
+		{
+			"word": "robust",
+			"start": 128.95,
+			"end": 129.4
+		},
+		{
+			"word": "performance.",
+			"start": 129.4,
+			"end": 130.4
+		},
+		{
+			"word": "Quality",
+			"start": 130.87,
+			"end": 131.295,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "over",
+			"start": 131.295,
+			"end": 131.52
+		},
+		{
+			"word": "quantity:",
+			"start": 131.52,
+			"end": 132.57
+		},
+		{
+			"word": "1,000",
+			"start": 132.57,
+			"end": 133.42
+		},
+		{
+			"word": "well-curated",
+			"start": 133.42,
+			"end": 134.083
+		},
+		{
+			"word": "examples",
+			"start": 134.083,
+			"end": 134.87
+		},
+		{
+			"word": "often",
+			"start": 134.87,
+			"end": 135.27
+		},
+		{
+			"word": "outperform",
+			"start": 135.27,
+			"end": 135.895
+		},
+		{
+			"word": "10,000",
+			"start": 135.895,
+			"end": 136.683
+		},
+		{
+			"word": "mediocre",
+			"start": 136.683,
+			"end": 137.195
+		},
+		{
+			"word": "ones.",
+			"start": 137.195,
+			"end": 137.995
+		},
+		{
+			"word": "Remember:",
+			"start": 138.49,
+			"end": 139.29,
+			"paragraphBreak": true
+		},
+		{
+			"word": "Your",
+			"start": 139.29,
+			"end": 139.465
+		},
+		{
+			"word": "model",
+			"start": 139.465,
+			"end": 139.815
+		},
+		{
+			"word": "will",
+			"start": 139.815,
+			"end": 139.99
+		},
+		{
+			"word": "learn",
+			"start": 139.99,
+			"end": 140.265
+		},
+		{
+			"word": "to",
+			"start": 140.265,
+			"end": 140.39
+		},
+		{
+			"word": "mimic",
+			"start": 140.39,
+			"end": 140.653
+		},
+		{
+			"word": "the",
+			"start": 140.653,
+			"end": 140.74
+		},
+		{
+			"word": "patterns",
+			"start": 140.74,
+			"end": 141.203
+		},
+		{
+			"word": "in",
+			"start": 141.203,
+			"end": 141.278
+		},
+		{
+			"word": "your",
+			"start": 141.278,
+			"end": 141.39
+		},
+		{
+			"word": "training",
+			"start": 141.39,
+			"end": 141.765
+		},
+		{
+			"word": "data,",
+			"start": 141.765,
+			"end": 142.478
+		},
+		{
+			"word": "so",
+			"start": 142.478,
+			"end": 142.778
+		},
+		{
+			"word": "invest",
+			"start": 142.778,
+			"end": 143.328
+		},
+		{
+			"word": "time",
+			"start": 143.328,
+			"end": 143.715
+		},
+		{
+			"word": "in",
+			"start": 143.715,
+			"end": 143.865
+		},
+		{
+			"word": "data",
+			"start": 143.865,
+			"end": 144.165
+		},
+		{
+			"word": "curation.",
+			"start": 144.165,
+			"end": 145.215
+		}
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 279
+	},
+	"groupId": "supervised-fine-tuning",
+	"groupTitle": "Supervised Fine-Tuning",
+	"isFirstInGroup": false,
+	"audioFile": "supervised-fine-tuning-03.66599ed1.webm"
+}

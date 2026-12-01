@@ -1,0 +1,517 @@
+{
+	"wordTimings": [
+		{
+			"index": 0,
+			"word": "Validation",
+			"start": 0.375,
+			"end": 1.375
+		},
+		{
+			"index": 1,
+			"word": "Run",
+			"start": 2.12,
+			"end": 2.308
+		},
+		{
+			"index": 2,
+			"word": "the",
+			"start": 2.308,
+			"end": 2.395
+		},
+		{
+			"index": 3,
+			"word": "code",
+			"start": 2.395,
+			"end": 2.745
+		},
+		{
+			"index": 4,
+			"word": "above",
+			"start": 2.745,
+			"end": 3.032
+		},
+		{
+			"index": 5,
+			"word": "and",
+			"start": 3.032,
+			"end": 3.145
+		},
+		{
+			"index": 6,
+			"word": "verify",
+			"start": 3.145,
+			"end": 3.67
+		},
+		{
+			"index": 7,
+			"word": "that",
+			"start": 3.67,
+			"end": 3.795
+		},
+		{
+			"index": 8,
+			"word": "you",
+			"start": 3.795,
+			"end": 3.895
+		},
+		{
+			"index": 9,
+			"word": "can",
+			"start": 3.895,
+			"end": 4.108
+		},
+		{
+			"index": 10,
+			"word": "see:",
+			"start": 4.108,
+			"end": 4.795
+		},
+		{
+			"index": 11,
+			"word": "Different",
+			"start": 5.29,
+			"end": 5.565
+		},
+		{
+			"index": 12,
+			"word": "chat",
+			"start": 5.565,
+			"end": 5.84
+		},
+		{
+			"index": 13,
+			"word": "template",
+			"start": 5.84,
+			"end": 6.215
+		},
+		{
+			"index": 14,
+			"word": "formats",
+			"start": 6.215,
+			"end": 6.903
+		},
+		{
+			"index": 15,
+			"word": "for",
+			"start": 6.903,
+			"end": 7.078
+		},
+		{
+			"index": 16,
+			"word": "various",
+			"start": 7.078,
+			"end": 7.54
+		},
+		{
+			"index": 17,
+			"word": "conversation",
+			"start": 7.54,
+			"end": 8.24
+		},
+		{
+			"index": 18,
+			"word": "types",
+			"start": 8.24,
+			"end": 8.89
+		},
+		{
+			"index": 19,
+			"word": "Clear",
+			"start": 9.485,
+			"end": 9.76
+		},
+		{
+			"index": 20,
+			"word": "differences",
+			"start": 9.76,
+			"end": 10.31
+		},
+		{
+			"index": 21,
+			"word": "between",
+			"start": 10.31,
+			"end": 10.66
+		},
+		{
+			"index": 22,
+			"word": "base",
+			"start": 10.66,
+			"end": 10.96
+		},
+		{
+			"index": 23,
+			"word": "model",
+			"start": 10.96,
+			"end": 11.635
+		},
+		{
+			"index": 24,
+			"word": "and",
+			"start": 11.635,
+			"end": 11.773
+		},
+		{
+			"index": 25,
+			"word": "instruct",
+			"start": 11.773,
+			"end": 12.31
+		},
+		{
+			"index": 26,
+			"word": "model",
+			"start": 12.31,
+			"end": 12.598
+		},
+		{
+			"index": 27,
+			"word": "responses",
+			"start": 12.598,
+			"end": 13.61
+		},
+		{
+			"index": 28,
+			"word": "SmolLM3's",
+			"start": 14.23,
+			"end": 15.493
+		},
+		{
+			"index": 29,
+			"word": "reasoning",
+			"start": 15.493,
+			"end": 15.93
+		},
+		{
+			"index": 30,
+			"word": "capabilities",
+			"start": 15.93,
+			"end": 16.655
+		},
+		{
+			"index": 31,
+			"word": "in",
+			"start": 16.655,
+			"end": 16.793
+		},
+		{
+			"index": 32,
+			"word": "action",
+			"start": 16.793,
+			"end": 17.505
+		},
+		{
+			"index": 33,
+			"word": "Exercise",
+			"start": 18.1,
+			"end": 18.738
+		},
+		{
+			"index": 34,
+			"word": "2:",
+			"start": 18.738,
+			"end": 19.313
+		},
+		{
+			"index": 35,
+			"word": "Dataset",
+			"start": 19.313,
+			"end": 19.8
+		},
+		{
+			"index": 36,
+			"word": "Processing",
+			"start": 19.8,
+			"end": 20.4
+		},
+		{
+			"index": 37,
+			"word": "for",
+			"start": 20.4,
+			"end": 20.55
+		},
+		{
+			"index": 38,
+			"word": "SFT",
+			"start": 20.55,
+			"end": 21.475
+		},
+		{
+			"index": 39,
+			"word": "Objective:",
+			"start": 22.095,
+			"end": 23.108
+		},
+		{
+			"index": 40,
+			"word": "Learn",
+			"start": 23.108,
+			"end": 23.395
+		},
+		{
+			"index": 41,
+			"word": "to",
+			"start": 23.395,
+			"end": 23.495
+		},
+		{
+			"index": 42,
+			"word": "process",
+			"start": 23.495,
+			"end": 24.045
+		},
+		{
+			"index": 43,
+			"word": "and",
+			"start": 24.045,
+			"end": 24.158
+		},
+		{
+			"index": 44,
+			"word": "prepare",
+			"start": 24.158,
+			"end": 24.52
+		},
+		{
+			"index": 45,
+			"word": "datasets",
+			"start": 24.52,
+			"end": 25.07
+		},
+		{
+			"index": 46,
+			"word": "for",
+			"start": 25.07,
+			"end": 25.245
+		},
+		{
+			"index": 47,
+			"word": "supervised",
+			"start": 25.245,
+			"end": 25.92
+		},
+		{
+			"index": 48,
+			"word": "fine-tuning",
+			"start": 25.92,
+			"end": 26.833
+		},
+		{
+			"index": 49,
+			"word": "using",
+			"start": 26.833,
+			"end": 27.183
+		},
+		{
+			"index": 50,
+			"word": "SmolTalk2",
+			"start": 27.183,
+			"end": 28.37
+		},
+		{
+			"index": 51,
+			"word": "and",
+			"start": 28.37,
+			"end": 28.52
+		},
+		{
+			"index": 52,
+			"word": "other",
+			"start": 28.52,
+			"end": 28.77
+		},
+		{
+			"index": 53,
+			"word": "datasets.",
+			"start": 28.77,
+			"end": 29.82
+		},
+		{
+			"index": 54,
+			"word": "Explore",
+			"start": 30.315,
+			"end": 30.703
+		},
+		{
+			"index": 55,
+			"word": "the",
+			"start": 30.703,
+			"end": 30.79
+		},
+		{
+			"index": 56,
+			"word": "SmolTalk2",
+			"start": 30.79,
+			"end": 31.59
+		},
+		{
+			"index": 57,
+			"word": "Dataset",
+			"start": 31.59,
+			"end": 32.415
+		},
+		{
+			"index": 58,
+			"word": "We",
+			"start": 33.035,
+			"end": 33.16
+		},
+		{
+			"index": 59,
+			"word": "load",
+			"start": 33.16,
+			"end": 33.398
+		},
+		{
+			"index": 60,
+			"word": "the",
+			"start": 33.398,
+			"end": 33.497
+		},
+		{
+			"index": 61,
+			"word": "SmolTalk2",
+			"start": 33.497,
+			"end": 34.523
+		},
+		{
+			"index": 62,
+			"word": "SFT",
+			"start": 34.523,
+			"end": 35.085
+		},
+		{
+			"index": 63,
+			"word": "split,",
+			"start": 35.085,
+			"end": 35.81
+		},
+		{
+			"index": 64,
+			"word": "inspect",
+			"start": 35.81,
+			"end": 36.298
+		},
+		{
+			"index": 65,
+			"word": "its",
+			"start": 36.298,
+			"end": 36.435
+		},
+		{
+			"index": 66,
+			"word": "structure",
+			"start": 36.435,
+			"end": 37.285
+		},
+		{
+			"index": 67,
+			"word": "and",
+			"start": 37.285,
+			"end": 37.423
+		},
+		{
+			"index": 68,
+			"word": "a",
+			"start": 37.423,
+			"end": 37.497
+		},
+		{
+			"index": 69,
+			"word": "few",
+			"start": 37.497,
+			"end": 37.747
+		},
+		{
+			"index": 70,
+			"word": "samples",
+			"start": 37.747,
+			"end": 38.26
+		},
+		{
+			"index": 71,
+			"word": "to",
+			"start": 38.26,
+			"end": 38.385
+		},
+		{
+			"index": 72,
+			"word": "understand",
+			"start": 38.385,
+			"end": 38.997
+		},
+		{
+			"index": 73,
+			"word": "fields",
+			"start": 38.997,
+			"end": 39.76
+		},
+		{
+			"index": 74,
+			"word": "(e.g.,",
+			"start": 39.76,
+			"end": 40.548
+		},
+		{
+			"index": 75,
+			"word": "messages",
+			"start": 40.548,
+			"end": 41.435
+		},
+		{
+			"index": 76,
+			"word": ")",
+			"start": 41.435,
+			"end": 41.51
+		},
+		{
+			"index": 77,
+			"word": "and",
+			"start": 41.51,
+			"end": 41.623
+		},
+		{
+			"index": 78,
+			"word": "available",
+			"start": 41.623,
+			"end": 42.173
+		},
+		{
+			"index": 79,
+			"word": "subsets",
+			"start": 42.173,
+			"end": 42.735
+		},
+		{
+			"index": 80,
+			"word": "before",
+			"start": 42.735,
+			"end": 43.11
+		},
+		{
+			"index": 81,
+			"word": "preparing",
+			"start": 43.11,
+			"end": 43.61
+		},
+		{
+			"index": 82,
+			"word": "data",
+			"start": 43.61,
+			"end": 43.91
+		},
+		{
+			"index": 83,
+			"word": "for",
+			"start": 43.91,
+			"end": 44.035
+		},
+		{
+			"index": 84,
+			"word": "training.",
+			"start": 44.035,
+			"end": 44.91
+		}
+	],
+	"textHash": "85c192783be8f46d",
+	"wordCount": 85,
+	"source": "generated"
+}

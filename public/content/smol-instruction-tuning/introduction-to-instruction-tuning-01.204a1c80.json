@@ -1,0 +1,1082 @@
+{
+	"id": "introduction-to-instruction-tuning-01",
+	"title": "Introduction to Instruction Tuning with SmolLM3",
+	"text": "Introduction to Instruction Tuning with SmolLM3 Welcome to the smollest course of fine-tuning! This module will guide you through instruction tuning using SmolLM3, Hugging Face's latest 3B parameter model that achieves state-of-the-art performance for its size, while remaining accessible for learning and experimentation. Tip By the end of this course you will be fine tuning an LLM with SFT. This course is smol but fast! If you're like for a smoother gradient, check out the The LLM Course. After completing this unit (and the assignment), don’t forget to test your knowledge with the quiz! What is Instruction Tuning? Instruction tuning is the process of adapting pre-trained language models to follow human instructions and engage in conversations. While base models like SmolLM3-3B-Base are trained to predict the next token, instruction-tuned models like SmolLM3-3B are specifically trained to: Follow user instructions accurately Engage in natural conversations Provide helpful, harmless, and honest responses Maintain context across multi-turn interactions Use tools or MCP servers to perform tasks This transformation from a text completion model to an instruction-following assistant is achieved through supervised fine-tuning on carefully curated datasets. Tip We dive into the instruction tuning here in the LLM Course.",
+	"code": "",
+	"resources": [
+		{
+			"label": "Original lesson",
+			"url": "https://github.com/huggingface/smol-course/blob/b712705327d1204353a1209e991334d441b4de7e/units/en/unit1/1.md"
+		},
+		{
+			"label": "The LLM Course",
+			"url": "https://huggingface.co/learn/llm-course/chapter1/1"
+		},
+		{
+			"label": "quiz",
+			"url": "https://huggingface.co/spaces/smol-course/unit_1_quiz"
+		},
+		{
+			"label": "SmolLM3-3B-Base",
+			"url": "https://huggingface.co/HuggingFaceTB/SmolLM3-3B-Base"
+		},
+		{
+			"label": "SmolLM3-3B",
+			"url": "https://huggingface.co/HuggingFaceTB/SmolLM3-3B"
+		},
+		{
+			"label": "here",
+			"url": "https://huggingface.co/learn/llm-course/en/chapter11/2"
+		}
+	],
+	"contentHash": "3665aaa98269df32",
+	"wordTimings": [
+		{
+			"word": "Introduction",
+			"start": 0.275,
+			"end": 1.138,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "to",
+			"start": 1.138,
+			"end": 1.3,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Instruction",
+			"start": 1.3,
+			"end": 1.875,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Tuning",
+			"start": 1.875,
+			"end": 2.238,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "with",
+			"start": 2.238,
+			"end": 2.413,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "SmolLM3",
+			"start": 2.413,
+			"end": 3.775,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Welcome",
+			"start": 4.495,
+			"end": 4.92,
+			"paragraphBreak": true
+		},
+		{
+			"word": "to",
+			"start": 4.92,
+			"end": 5.007
+		},
+		{
+			"word": "the",
+			"start": 5.007,
+			"end": 5.132
+		},
+		{
+			"word": "smollest",
+			"start": 5.132,
+			"end": 5.645
+		},
+		{
+			"word": "course",
+			"start": 5.645,
+			"end": 5.958
+		},
+		{
+			"word": "of",
+			"start": 5.958,
+			"end": 6.045
+		},
+		{
+			"word": "fine-tuning!",
+			"start": 6.045,
+			"end": 7.258
+		},
+		{
+			"word": "This",
+			"start": 7.258,
+			"end": 7.47
+		},
+		{
+			"word": "module",
+			"start": 7.47,
+			"end": 7.845
+		},
+		{
+			"word": "will",
+			"start": 7.845,
+			"end": 8.032
+		},
+		{
+			"word": "guide",
+			"start": 8.032,
+			"end": 8.345
+		},
+		{
+			"word": "you",
+			"start": 8.345,
+			"end": 8.508
+		},
+		{
+			"word": "through",
+			"start": 8.508,
+			"end": 8.72
+		},
+		{
+			"word": "instruction",
+			"start": 8.72,
+			"end": 9.345
+		},
+		{
+			"word": "tuning",
+			"start": 9.345,
+			"end": 9.858
+		},
+		{
+			"word": "using",
+			"start": 9.858,
+			"end": 10.22
+		},
+		{
+			"word": "SmolLM3,",
+			"start": 10.22,
+			"end": 11.983,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Hugging",
+			"start": 11.983,
+			"end": 12.345
+		},
+		{
+			"word": "Face's",
+			"start": 12.345,
+			"end": 12.833
+		},
+		{
+			"word": "latest",
+			"start": 12.833,
+			"end": 13.245
+		},
+		{
+			"word": "3B",
+			"start": 13.245,
+			"end": 13.77
+		},
+		{
+			"word": "parameter",
+			"start": 13.77,
+			"end": 14.37
+		},
+		{
+			"word": "model",
+			"start": 14.37,
+			"end": 14.883
+		},
+		{
+			"word": "that",
+			"start": 14.883,
+			"end": 15.032
+		},
+		{
+			"word": "achieves",
+			"start": 15.032,
+			"end": 15.57
+		},
+		{
+			"word": "state-of-the-art",
+			"start": 15.57,
+			"end": 16.37
+		},
+		{
+			"word": "performance",
+			"start": 16.37,
+			"end": 16.92
+		},
+		{
+			"word": "for",
+			"start": 16.92,
+			"end": 17.045
+		},
+		{
+			"word": "its",
+			"start": 17.045,
+			"end": 17.22
+		},
+		{
+			"word": "size,",
+			"start": 17.22,
+			"end": 18.02
+		},
+		{
+			"word": "while",
+			"start": 18.02,
+			"end": 18.22
+		},
+		{
+			"word": "remaining",
+			"start": 18.22,
+			"end": 18.72
+		},
+		{
+			"word": "accessible",
+			"start": 18.72,
+			"end": 19.67
+		},
+		{
+			"word": "for",
+			"start": 20.29,
+			"end": 20.415
+		},
+		{
+			"word": "learning",
+			"start": 20.415,
+			"end": 20.978
+		},
+		{
+			"word": "and",
+			"start": 20.978,
+			"end": 21.103
+		},
+		{
+			"word": "experimentation.",
+			"start": 21.103,
+			"end": 22.49
+		},
+		{
+			"word": "Tip",
+			"start": 23.085,
+			"end": 23.535,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "By",
+			"start": 24.255,
+			"end": 24.393,
+			"paragraphBreak": true
+		},
+		{
+			"word": "the",
+			"start": 24.393,
+			"end": 24.53
+		},
+		{
+			"word": "end",
+			"start": 24.53,
+			"end": 24.717
+		},
+		{
+			"word": "of",
+			"start": 24.717,
+			"end": 24.793
+		},
+		{
+			"word": "this",
+			"start": 24.793,
+			"end": 24.955
+		},
+		{
+			"word": "course",
+			"start": 24.955,
+			"end": 25.393
+		},
+		{
+			"word": "you",
+			"start": 25.393,
+			"end": 25.493
+		},
+		{
+			"word": "will",
+			"start": 25.493,
+			"end": 25.592
+		},
+		{
+			"word": "be",
+			"start": 25.592,
+			"end": 25.743
+		},
+		{
+			"word": "fine",
+			"start": 25.743,
+			"end": 26.092
+		},
+		{
+			"word": "tuning",
+			"start": 26.092,
+			"end": 26.443
+		},
+		{
+			"word": "an",
+			"start": 26.443,
+			"end": 26.568
+		},
+		{
+			"word": "LLM",
+			"start": 26.568,
+			"end": 27.255
+		},
+		{
+			"word": "with",
+			"start": 27.255,
+			"end": 27.443
+		},
+		{
+			"word": "SFT.",
+			"start": 27.443,
+			"end": 28.593
+		},
+		{
+			"word": "This",
+			"start": 28.593,
+			"end": 28.805
+		},
+		{
+			"word": "course",
+			"start": 28.805,
+			"end": 29.13
+		},
+		{
+			"word": "is",
+			"start": 29.13,
+			"end": 29.28
+		},
+		{
+			"word": "smol",
+			"start": 29.28,
+			"end": 29.73
+		},
+		{
+			"word": "but",
+			"start": 29.73,
+			"end": 29.917
+		},
+		{
+			"word": "fast!",
+			"start": 29.917,
+			"end": 30.83
+		},
+		{
+			"word": "If",
+			"start": 30.83,
+			"end": 30.993
+		},
+		{
+			"word": "you're",
+			"start": 30.993,
+			"end": 31.105
+		},
+		{
+			"word": "like",
+			"start": 31.105,
+			"end": 31.33
+		},
+		{
+			"word": "for",
+			"start": 31.33,
+			"end": 31.443
+		},
+		{
+			"word": "a",
+			"start": 31.443,
+			"end": 31.542
+		},
+		{
+			"word": "smoother",
+			"start": 31.542,
+			"end": 31.93
+		},
+		{
+			"word": "gradient,",
+			"start": 31.93,
+			"end": 32.692
+		},
+		{
+			"word": "check",
+			"start": 32.692,
+			"end": 32.918
+		},
+		{
+			"word": "out",
+			"start": 32.918,
+			"end": 33.093
+		},
+		{
+			"word": "the",
+			"start": 33.093,
+			"end": 33.168
+		},
+		{
+			"word": "The",
+			"start": 33.168,
+			"end": 33.317
+		},
+		{
+			"word": "LLM",
+			"start": 33.317,
+			"end": 33.83
+		},
+		{
+			"word": "Course.",
+			"start": 33.83,
+			"end": 34.68
+		},
+		{
+			"word": "After",
+			"start": 35.175,
+			"end": 35.45,
+			"paragraphBreak": true
+		},
+		{
+			"word": "completing",
+			"start": 35.45,
+			"end": 35.95
+		},
+		{
+			"word": "this",
+			"start": 35.95,
+			"end": 36.125
+		},
+		{
+			"word": "unit",
+			"start": 36.125,
+			"end": 36.663
+		},
+		{
+			"word": "(and",
+			"start": 36.663,
+			"end": 36.838
+		},
+		{
+			"word": "the",
+			"start": 36.838,
+			"end": 36.925
+		},
+		{
+			"word": "assignment),",
+			"start": 36.925,
+			"end": 37.95
+		},
+		{
+			"word": "don’t",
+			"start": 37.95,
+			"end": 38.225
+		},
+		{
+			"word": "forget",
+			"start": 38.225,
+			"end": 38.525
+		},
+		{
+			"word": "to",
+			"start": 38.525,
+			"end": 38.65
+		},
+		{
+			"word": "test",
+			"start": 38.65,
+			"end": 38.913
+		},
+		{
+			"word": "your",
+			"start": 38.913,
+			"end": 39.025
+		},
+		{
+			"word": "knowledge",
+			"start": 39.025,
+			"end": 39.438
+		},
+		{
+			"word": "with",
+			"start": 39.438,
+			"end": 39.563
+		},
+		{
+			"word": "the",
+			"start": 39.563,
+			"end": 39.65
+		},
+		{
+			"word": "quiz!",
+			"start": 39.65,
+			"end": 40.5
+		},
+		{
+			"word": "What",
+			"start": 40.995,
+			"end": 41.108,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "is",
+			"start": 41.108,
+			"end": 41.207,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Instruction",
+			"start": 41.207,
+			"end": 41.783,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Tuning?",
+			"start": 41.783,
+			"end": 42.595,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Instruction",
+			"start": 43.09,
+			"end": 43.69,
+			"paragraphBreak": true
+		},
+		{
+			"word": "tuning",
+			"start": 43.69,
+			"end": 44.228
+		},
+		{
+			"word": "is",
+			"start": 44.228,
+			"end": 44.378
+		},
+		{
+			"word": "the",
+			"start": 44.378,
+			"end": 44.465
+		},
+		{
+			"word": "process",
+			"start": 44.465,
+			"end": 44.94
+		},
+		{
+			"word": "of",
+			"start": 44.94,
+			"end": 45.04
+		},
+		{
+			"word": "adapting",
+			"start": 45.04,
+			"end": 45.552
+		},
+		{
+			"word": "pre-trained",
+			"start": 45.552,
+			"end": 46.19
+		},
+		{
+			"word": "language",
+			"start": 46.19,
+			"end": 46.565
+		},
+		{
+			"word": "models",
+			"start": 46.565,
+			"end": 47.315
+		},
+		{
+			"word": "to",
+			"start": 47.315,
+			"end": 47.465
+		},
+		{
+			"word": "follow",
+			"start": 47.465,
+			"end": 47.777
+		},
+		{
+			"word": "human",
+			"start": 47.777,
+			"end": 48.078
+		},
+		{
+			"word": "instructions",
+			"start": 48.078,
+			"end": 49.115
+		},
+		{
+			"word": "and",
+			"start": 49.115,
+			"end": 49.265
+		},
+		{
+			"word": "engage",
+			"start": 49.265,
+			"end": 49.79
+		},
+		{
+			"word": "in",
+			"start": 49.79,
+			"end": 49.915
+		},
+		{
+			"word": "conversations.",
+			"start": 49.915,
+			"end": 51.34
+		},
+		{
+			"word": "While",
+			"start": 51.34,
+			"end": 51.565
+		},
+		{
+			"word": "base",
+			"start": 51.565,
+			"end": 51.89
+		},
+		{
+			"word": "models",
+			"start": 51.89,
+			"end": 52.34
+		},
+		{
+			"word": "like",
+			"start": 52.34,
+			"end": 52.59
+		},
+		{
+			"word": "SmolLM3-3B-Base",
+			"start": 52.59,
+			"end": 55.365,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "are",
+			"start": 55.365,
+			"end": 55.552
+		},
+		{
+			"word": "trained",
+			"start": 55.552,
+			"end": 55.965
+		},
+		{
+			"word": "to",
+			"start": 55.965,
+			"end": 56.065
+		},
+		{
+			"word": "predict",
+			"start": 56.065,
+			"end": 56.453
+		},
+		{
+			"word": "the",
+			"start": 56.453,
+			"end": 56.54
+		},
+		{
+			"word": "next",
+			"start": 56.54,
+			"end": 56.815
+		},
+		{
+			"word": "token,",
+			"start": 56.815,
+			"end": 57.703
+		},
+		{
+			"word": "instruction-tuned",
+			"start": 57.703,
+			"end": 58.64
+		},
+		{
+			"word": "models",
+			"start": 58.64,
+			"end": 59.04
+		},
+		{
+			"word": "like",
+			"start": 59.04,
+			"end": 59.59
+		},
+		{
+			"word": "SmolLM3-3B",
+			"start": 60.26,
+			"end": 62.185,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "are",
+			"start": 62.185,
+			"end": 62.335
+		},
+		{
+			"word": "specifically",
+			"start": 62.335,
+			"end": 62.935
+		},
+		{
+			"word": "trained",
+			"start": 62.935,
+			"end": 63.248
+		},
+		{
+			"word": "to:",
+			"start": 63.248,
+			"end": 63.935
+		},
+		{
+			"word": "Follow",
+			"start": 64.455,
+			"end": 64.755,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "user",
+			"start": 64.755,
+			"end": 65.067
+		},
+		{
+			"word": "instructions",
+			"start": 65.067,
+			"end": 65.743
+		},
+		{
+			"word": "accurately",
+			"start": 65.743,
+			"end": 66.605
+		},
+		{
+			"word": "Engage",
+			"start": 67.25,
+			"end": 67.775,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "in",
+			"start": 67.775,
+			"end": 67.925
+		},
+		{
+			"word": "natural",
+			"start": 67.925,
+			"end": 68.325
+		},
+		{
+			"word": "conversations",
+			"start": 68.325,
+			"end": 69.425
+		},
+		{
+			"word": "Provide",
+			"start": 70.02,
+			"end": 70.37,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "helpful,",
+			"start": 70.37,
+			"end": 71.07
+		},
+		{
+			"word": "harmless,",
+			"start": 71.07,
+			"end": 71.645
+		},
+		{
+			"word": "and",
+			"start": 71.645,
+			"end": 71.783
+		},
+		{
+			"word": "honest",
+			"start": 71.783,
+			"end": 72.133
+		},
+		{
+			"word": "responses",
+			"start": 72.133,
+			"end": 73.12
+		},
+		{
+			"word": "Maintain",
+			"start": 73.715,
+			"end": 74.19,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "context",
+			"start": 74.19,
+			"end": 74.928
+		},
+		{
+			"word": "across",
+			"start": 74.928,
+			"end": 75.29
+		},
+		{
+			"word": "multi-turn",
+			"start": 75.29,
+			"end": 75.803
+		},
+		{
+			"word": "interactions",
+			"start": 75.803,
+			"end": 76.79
+		},
+		{
+			"word": "Use",
+			"start": 77.435,
+			"end": 77.66,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "tools",
+			"start": 77.66,
+			"end": 78.085
+		},
+		{
+			"word": "or",
+			"start": 78.085,
+			"end": 78.248
+		},
+		{
+			"word": "MCP",
+			"start": 78.248,
+			"end": 78.835
+		},
+		{
+			"word": "servers",
+			"start": 78.835,
+			"end": 79.26
+		},
+		{
+			"word": "to",
+			"start": 79.26,
+			"end": 79.348
+		},
+		{
+			"word": "perform",
+			"start": 79.348,
+			"end": 79.76
+		},
+		{
+			"word": "tasks",
+			"start": 79.76,
+			"end": 80.535
+		},
+		{
+			"word": "This",
+			"start": 81.155,
+			"end": 81.355,
+			"paragraphBreak": true
+		},
+		{
+			"word": "transformation",
+			"start": 81.355,
+			"end": 82.155
+		},
+		{
+			"word": "from",
+			"start": 82.155,
+			"end": 82.292
+		},
+		{
+			"word": "a",
+			"start": 82.292,
+			"end": 82.355
+		},
+		{
+			"word": "text",
+			"start": 82.355,
+			"end": 82.68
+		},
+		{
+			"word": "completion",
+			"start": 82.68,
+			"end": 83.18
+		},
+		{
+			"word": "model",
+			"start": 83.18,
+			"end": 83.855
+		},
+		{
+			"word": "to",
+			"start": 83.855,
+			"end": 84.03
+		},
+		{
+			"word": "an",
+			"start": 84.03,
+			"end": 84.13
+		},
+		{
+			"word": "instruction-following",
+			"start": 84.13,
+			"end": 85.205
+		},
+		{
+			"word": "assistant",
+			"start": 85.205,
+			"end": 86.13
+		},
+		{
+			"word": "is",
+			"start": 86.13,
+			"end": 86.28
+		},
+		{
+			"word": "achieved",
+			"start": 86.28,
+			"end": 86.843
+		},
+		{
+			"word": "through",
+			"start": 86.843,
+			"end": 87.093
+		},
+		{
+			"word": "supervised",
+			"start": 87.093,
+			"end": 87.83
+		},
+		{
+			"word": "fine-tuning",
+			"start": 87.83,
+			"end": 88.617
+		},
+		{
+			"word": "on",
+			"start": 88.617,
+			"end": 88.855
+		},
+		{
+			"word": "carefully",
+			"start": 88.855,
+			"end": 89.393
+		},
+		{
+			"word": "curated",
+			"start": 89.393,
+			"end": 89.88
+		},
+		{
+			"word": "datasets.",
+			"start": 89.88,
+			"end": 90.93
+		},
+		{
+			"word": "Tip",
+			"start": 91.525,
+			"end": 91.975,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "We",
+			"start": 92.695,
+			"end": 92.833,
+			"paragraphBreak": true
+		},
+		{
+			"word": "dive",
+			"start": 92.833,
+			"end": 93.158
+		},
+		{
+			"word": "into",
+			"start": 93.158,
+			"end": 93.333
+		},
+		{
+			"word": "the",
+			"start": 93.333,
+			"end": 93.432
+		},
+		{
+			"word": "instruction",
+			"start": 93.432,
+			"end": 94.083
+		},
+		{
+			"word": "tuning",
+			"start": 94.083,
+			"end": 94.47
+		},
+		{
+			"word": "here",
+			"start": 94.47,
+			"end": 94.77
+		},
+		{
+			"word": "in",
+			"start": 94.77,
+			"end": 94.857
+		},
+		{
+			"word": "the",
+			"start": 94.857,
+			"end": 94.982
+		},
+		{
+			"word": "LLM",
+			"start": 94.982,
+			"end": 95.495
+		},
+		{
+			"word": "Course.",
+			"start": 95.495,
+			"end": 96.32
+		}
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 195
+	},
+	"groupId": "introduction-to-instruction-tuning",
+	"groupTitle": "Introduction to Instruction Tuning",
+	"isFirstInGroup": true,
+	"audioFile": "introduction-to-instruction-tuning-01.745dafc0.webm"
+}

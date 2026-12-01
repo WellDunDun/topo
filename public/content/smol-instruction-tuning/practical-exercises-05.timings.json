@@ -1,0 +1,295 @@
+{
+	"wordTimings": [
+		{
+			"index": 0,
+			"word": "This",
+			"start": 0.275,
+			"end": 0.5
+		},
+		{
+			"index": 1,
+			"word": "will",
+			"start": 0.5,
+			"end": 0.688
+		},
+		{
+			"index": 2,
+			"word": "download",
+			"start": 0.688,
+			"end": 1.213
+		},
+		{
+			"index": 3,
+			"word": "the",
+			"start": 1.213,
+			"end": 1.313
+		},
+		{
+			"index": 4,
+			"word": "models",
+			"start": 1.313,
+			"end": 1.8
+		},
+		{
+			"index": 5,
+			"word": "and",
+			"start": 1.8,
+			"end": 1.925
+		},
+		{
+			"index": 6,
+			"word": "tokenizers",
+			"start": 1.925,
+			"end": 2.913
+		},
+		{
+			"index": 7,
+			"word": "to",
+			"start": 2.913,
+			"end": 3.025
+		},
+		{
+			"index": 8,
+			"word": "your",
+			"start": 3.025,
+			"end": 3.2
+		},
+		{
+			"index": 9,
+			"word": "local",
+			"start": 3.2,
+			"end": 3.513
+		},
+		{
+			"index": 10,
+			"word": "machine",
+			"start": 3.513,
+			"end": 4.238
+		},
+		{
+			"index": 11,
+			"word": "from",
+			"start": 4.238,
+			"end": 4.388
+		},
+		{
+			"index": 12,
+			"word": "the",
+			"start": 4.388,
+			"end": 4.488
+		},
+		{
+			"index": 13,
+			"word": "Hugging",
+			"start": 4.488,
+			"end": 4.863
+		},
+		{
+			"index": 14,
+			"word": "Face",
+			"start": 4.863,
+			"end": 5.175
+		},
+		{
+			"index": 15,
+			"word": "Hub.",
+			"start": 5.175,
+			"end": 6.15
+		},
+		{
+			"index": 16,
+			"word": "This",
+			"start": 6.15,
+			"end": 6.4
+		},
+		{
+			"index": 17,
+			"word": "includes",
+			"start": 6.4,
+			"end": 6.9
+		},
+		{
+			"index": 18,
+			"word": "the",
+			"start": 6.9,
+			"end": 7
+		},
+		{
+			"index": 19,
+			"word": "model's",
+			"start": 7,
+			"end": 7.438
+		},
+		{
+			"index": 20,
+			"word": "parameter",
+			"start": 7.438,
+			"end": 8.05
+		},
+		{
+			"index": 21,
+			"word": "weights,",
+			"start": 8.05,
+			"end": 8.788
+		},
+		{
+			"index": 22,
+			"word": "tokenizer,",
+			"start": 8.788,
+			"end": 9.9
+		},
+		{
+			"index": 23,
+			"word": "and",
+			"start": 9.9,
+			"end": 10.025
+		},
+		{
+			"index": 24,
+			"word": "other",
+			"start": 10.025,
+			"end": 10.325
+		},
+		{
+			"index": 25,
+			"word": "model",
+			"start": 10.325,
+			"end": 10.675
+		},
+		{
+			"index": 26,
+			"word": "configuration",
+			"start": 10.675,
+			"end": 11.6
+		},
+		{
+			"index": 27,
+			"word": "defined",
+			"start": 11.6,
+			"end": 12.15
+		},
+		{
+			"index": 28,
+			"word": "by",
+			"start": 12.15,
+			"end": 12.325
+		},
+		{
+			"index": 29,
+			"word": "the",
+			"start": 12.325,
+			"end": 12.425
+		},
+		{
+			"index": 30,
+			"word": "model",
+			"start": 12.425,
+			"end": 12.775
+		},
+		{
+			"index": 31,
+			"word": "authors.",
+			"start": 12.775,
+			"end": 13.7
+		},
+		{
+			"index": 32,
+			"word": "Output",
+			"start": 14.295,
+			"end": 15.02
+		},
+		{
+			"index": 33,
+			"word": "You",
+			"start": 15.69,
+			"end": 15.79
+		},
+		{
+			"index": 34,
+			"word": "should",
+			"start": 15.79,
+			"end": 15.99
+		},
+		{
+			"index": 35,
+			"word": "see",
+			"start": 15.99,
+			"end": 16.19
+		},
+		{
+			"index": 36,
+			"word": "green",
+			"start": 16.19,
+			"end": 16.565
+		},
+		{
+			"index": 37,
+			"word": "bars",
+			"start": 16.565,
+			"end": 16.99
+		},
+		{
+			"index": 38,
+			"word": "loading",
+			"start": 16.99,
+			"end": 17.278
+		},
+		{
+			"index": 39,
+			"word": "the",
+			"start": 17.278,
+			"end": 17.365
+		},
+		{
+			"index": 40,
+			"word": "model",
+			"start": 17.365,
+			"end": 17.69
+		},
+		{
+			"index": 41,
+			"word": "weights.",
+			"start": 17.69,
+			"end": 18.478
+		},
+		{
+			"index": 42,
+			"word": "This",
+			"start": 18.478,
+			"end": 18.715
+		},
+		{
+			"index": 43,
+			"word": "may",
+			"start": 18.715,
+			"end": 18.89
+		},
+		{
+			"index": 44,
+			"word": "take",
+			"start": 18.89,
+			"end": 19.103
+		},
+		{
+			"index": 45,
+			"word": "a",
+			"start": 19.103,
+			"end": 19.165
+		},
+		{
+			"index": 46,
+			"word": "few",
+			"start": 19.165,
+			"end": 19.34
+		},
+		{
+			"index": 47,
+			"word": "minutes.",
+			"start": 19.34,
+			"end": 20.14
+		}
+	],
+	"textHash": "95d1213760272e93",
+	"wordCount": 48,
+	"source": "generated"
+}

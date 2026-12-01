@@ -1,0 +1,845 @@
+{
+	"id": "chat-templates-25",
+	"title": "Advanced Template Customization",
+	"text": "Advanced Template Customization For advanced use cases, you might need to customize or understand chat templates more deeply: Inspecting a Model's Chat Template",
+	"code": "# View the actual template\nprint(\"SmolLM3 Chat Template:\")\nprint(tokenizer.chat_template)\n\n# See what special tokens are used\nprint(\"\\nSpecial tokens:\")\nprint(f\"BOS: {tokenizer.bos_token}\")\nprint(f\"EOS: {tokenizer.eos_token}\")\nprint(f\"UNK: {tokenizer.unk_token}\")\nprint(f\"PAD: {tokenizer.pad_token}\")\n\n# Check for custom tokens\nspecial_tokens = tokenizer.special_tokens_map\nfor name, token in special_tokens.items():\n    print(f\"{name}: {token}\")",
+	"contentHash": "18a712b551b4f0d7",
+	"wordTimings": [
+		{
+			"word": "Advanced",
+			"start": 0.275,
+			"end": 0.75,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Template",
+			"start": 0.75,
+			"end": 1.125,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Customization",
+			"start": 1.125,
+			"end": 2.25,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "For",
+			"start": 2.845,
+			"end": 2.97,
+			"paragraphBreak": true
+		},
+		{
+			"word": "advanced",
+			"start": 2.97,
+			"end": 3.445
+		},
+		{
+			"word": "use",
+			"start": 3.445,
+			"end": 3.645
+		},
+		{
+			"word": "cases,",
+			"start": 3.645,
+			"end": 4.495
+		},
+		{
+			"word": "you",
+			"start": 4.495,
+			"end": 4.62
+		},
+		{
+			"word": "might",
+			"start": 4.62,
+			"end": 4.807
+		},
+		{
+			"word": "need",
+			"start": 4.807,
+			"end": 4.995
+		},
+		{
+			"word": "to",
+			"start": 4.995,
+			"end": 5.095
+		},
+		{
+			"word": "customize",
+			"start": 5.095,
+			"end": 5.958
+		},
+		{
+			"word": "or",
+			"start": 5.958,
+			"end": 6.12
+		},
+		{
+			"word": "understand",
+			"start": 6.12,
+			"end": 6.733
+		},
+		{
+			"word": "chat",
+			"start": 6.733,
+			"end": 6.995
+		},
+		{
+			"word": "templates",
+			"start": 6.995,
+			"end": 7.445
+		},
+		{
+			"word": "more",
+			"start": 7.445,
+			"end": 7.645
+		},
+		{
+			"word": "deeply:",
+			"start": 7.645,
+			"end": 8.495
+		},
+		{
+			"word": "Inspecting",
+			"start": 8.99,
+			"end": 9.615,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "a",
+			"start": 9.615,
+			"end": 9.715,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Model's",
+			"start": 9.715,
+			"end": 10.153,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Chat",
+			"start": 10.153,
+			"end": 10.415,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Template",
+			"start": 10.415,
+			"end": 11.115,
+			"style": {
+				"bold": true
+			}
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-view-the-actual-template-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# View the actual template",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-print-smollm3-chat-templ-1": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "print",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"SmolLM3 Chat Template:\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-print-tokenizer-chat-tem-2": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "print",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "(tokenizer.chat_template)",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-3": {
+					"parts": {
+						"auto-line-3-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-3-empty"
+					]
+				},
+				"auto-see-what-special-tokens--4": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# See what special tokens are used",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-print-nspecial-tokens-5": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "print",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "\\n",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "Special tokens:\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-print-f-bos-tokenizer-bo-6": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "print",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "f",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "\"BOS: ",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "{",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "tokenizer.bos_token",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "}",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-print-f-eos-tokenizer-eo-7": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "print",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "f",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "\"EOS: ",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "{",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "tokenizer.eos_token",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "}",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-print-f-unk-tokenizer-un-8": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "print",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "f",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "\"UNK: ",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "{",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "tokenizer.unk_token",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "}",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-print-f-pad-tokenizer-pa-9": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "print",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "f",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "\"PAD: ",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "{",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "tokenizer.pad_token",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "}",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-10": {
+					"parts": {
+						"auto-line-10-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-10-empty"
+					]
+				},
+				"auto-check-for-custom-tokens-11": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Check for custom tokens",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-special-tokens-tokenizer-12": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "special_tokens ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " tokenizer.special_tokens_map",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-for-name-token-in-specia-13": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "for",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " name, token ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "in",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " special_tokens.items():",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-print-f-name-token-14": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "print",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "f",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "{",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "name",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "}",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "{",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "token",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "}",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-view-the-actual-template-0",
+					"auto-print-smollm3-chat-templ-1",
+					"auto-print-tokenizer-chat-tem-2",
+					"auto-line-3",
+					"auto-see-what-special-tokens--4",
+					"auto-print-nspecial-tokens-5",
+					"auto-print-f-bos-tokenizer-bo-6",
+					"auto-print-f-eos-tokenizer-eo-7",
+					"auto-print-f-unk-tokenizer-un-8",
+					"auto-print-f-pad-tokenizer-pa-9",
+					"auto-line-10",
+					"auto-check-for-custom-tokens-11",
+					"auto-special-tokens-tokenizer-12",
+					"auto-for-name-token-in-specia-13",
+					"auto-print-f-name-token-14"
+				],
+				"state": {
+					"auto-view-the-actual-template-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-print-smollm3-chat-templ-1": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-print-tokenizer-chat-tem-2": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-3": {
+						"parts": {
+							"auto-line-3-empty": true
+						},
+						"entering": true
+					},
+					"auto-see-what-special-tokens--4": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-print-nspecial-tokens-5": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-print-f-bos-tokenizer-bo-6": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-print-f-eos-tokenizer-eo-7": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-print-f-unk-tokenizer-un-8": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-print-f-pad-tokenizer-pa-9": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-10": {
+						"parts": {
+							"auto-line-10-empty": true
+						},
+						"entering": true
+					},
+					"auto-check-for-custom-tokens-11": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-special-tokens-tokenizer-12": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-for-name-token-in-specia-13": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-print-f-name-token-14": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 23
+	},
+	"groupId": "chat-templates",
+	"groupTitle": "Chat Templates",
+	"isFirstInGroup": false,
+	"audioFile": "chat-templates-25.56d7fa75.webm"
+}

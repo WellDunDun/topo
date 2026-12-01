@@ -1,0 +1,229 @@
+{
+	"id": "chat-templates-09",
+	"title": "Working with SmolLM3 Chat Templates in Code (Part 2)",
+	"text": "Output:",
+	"code": "<|im_start|>system\nYou are a helpful assistant focused on technical topics.<|im_end|>\n<|im_start|>user\nCan you explain what a chat template is?<|im_end|>\n<|im_start|>assistant\nA chat template structures conversations between users and AI models by providing a consistent format that helps the model understand different roles and maintain context.<|im_end|>\n<|im_start|>assistant",
+	"contentHash": "e0d01bb2755de812",
+	"wordTimings": [
+		{
+			"word": "Output:",
+			"start": 0.375,
+			"end": 1.35,
+			"style": {
+				"bold": true
+			}
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-im-start-system-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "<|im_start|>system",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-you-are-a-helpful-assist-1": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "You are a helpful assistant focused on technical topics.<|im_end|>",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-im-start-user-2": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "<|im_start|>user",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-can-you-explain-what-a-c-3": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Can you explain what a chat template is?<|im_end|>",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-im-start-assistant-4": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "<|im_start|>assistant",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-a-chat-template-structur-5": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "A chat template structures conversations between users and AI models by providing a consistent format that helps the model understand different roles and maintain context.<|im_end|>",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-im-start-assistant-6": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "<|im_start|>assistant",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-im-start-system-0",
+					"auto-you-are-a-helpful-assist-1",
+					"auto-im-start-user-2",
+					"auto-can-you-explain-what-a-c-3",
+					"auto-im-start-assistant-4",
+					"auto-a-chat-template-structur-5",
+					"auto-im-start-assistant-6"
+				],
+				"state": {
+					"auto-im-start-system-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-you-are-a-helpful-assist-1": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-im-start-user-2": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-can-you-explain-what-a-c-3": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-im-start-assistant-4": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-a-chat-template-structur-5": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-im-start-assistant-6": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 1
+	},
+	"groupId": "chat-templates",
+	"groupTitle": "Chat Templates",
+	"isFirstInGroup": false,
+	"audioFile": "chat-templates-09.6f3de221.webm"
+}

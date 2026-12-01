@@ -1,0 +1,1252 @@
+{
+	"id": "supervised-fine-tuning-18",
+	"title": "Hands-On: Your First SmolLM3 Fine-Tune",
+	"text": "Hands-On: Your First SmolLM3 Fine-Tune Ready to put theory into practice? Here's a preview of what you'll build in the exercises. You can use either Python or CLI approach:",
+	"code": "from transformers import AutoModelForCausalLM, AutoTokenizer\nfrom trl import SFTTrainer, SFTConfig\nfrom datasets import load_dataset\nimport trackio as wandb\n\n# Initialize experiment tracking\nwandb.init(project=\"smollm3-sft\", name=\"my-first-sft-run\")\n\n# Load SmolLM3 base model\nmodel = AutoModelForCausalLM.from_pretrained(\"HuggingFaceTB/SmolLM3-3B-Base\")\ntokenizer = AutoTokenizer.from_pretrained(\"HuggingFaceTB/SmolLM3-3B-Base\")\n\n# Load SmolTalk2 dataset\ndataset = load_dataset(\"HuggingFaceTB/smoltalk2_everyday_convs_think\")\n\n# Configure training with Trackio integration\nconfig = SFTConfig(\n    output_dir=\"./smollm3-finetuned\",\n    per_device_train_batch_size=4,\n    learning_rate=5e-5,\n    max_steps=1000,\n    report_to=\"trackio\",  # Enable Trackio logging\n)\n\n# Train!\ntrainer = SFTTrainer(\n    model=model,\n    train_dataset=dataset[\"train\"],\n    args=config,\n)\ntrainer.train()",
+	"contentHash": "6f4260eb8320b819",
+	"wordTimings": [
+		{
+			"word": "Hands-On:",
+			"start": 0.275,
+			"end": 1.025,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Your",
+			"start": 1.025,
+			"end": 1.175,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "First",
+			"start": 1.175,
+			"end": 1.413,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "SmolLM3",
+			"start": 1.413,
+			"end": 2.325,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Fine-Tune",
+			"start": 2.325,
+			"end": 3.1,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Ready",
+			"start": 3.72,
+			"end": 3.957,
+			"paragraphBreak": true
+		},
+		{
+			"word": "to",
+			"start": 3.957,
+			"end": 4.045
+		},
+		{
+			"word": "put",
+			"start": 4.045,
+			"end": 4.245
+		},
+		{
+			"word": "theory",
+			"start": 4.245,
+			"end": 4.533
+		},
+		{
+			"word": "into",
+			"start": 4.533,
+			"end": 4.745
+		},
+		{
+			"word": "practice?",
+			"start": 4.745,
+			"end": 5.783
+		},
+		{
+			"word": "Here's",
+			"start": 5.783,
+			"end": 6.083
+		},
+		{
+			"word": "a",
+			"start": 6.083,
+			"end": 6.145
+		},
+		{
+			"word": "preview",
+			"start": 6.145,
+			"end": 6.595
+		},
+		{
+			"word": "of",
+			"start": 6.595,
+			"end": 6.682
+		},
+		{
+			"word": "what",
+			"start": 6.682,
+			"end": 6.82
+		},
+		{
+			"word": "you'll",
+			"start": 6.82,
+			"end": 6.97
+		},
+		{
+			"word": "build",
+			"start": 6.97,
+			"end": 7.233
+		},
+		{
+			"word": "in",
+			"start": 7.233,
+			"end": 7.307
+		},
+		{
+			"word": "the",
+			"start": 7.307,
+			"end": 7.42
+		},
+		{
+			"word": "exercises.",
+			"start": 7.42,
+			"end": 8.67
+		},
+		{
+			"word": "You",
+			"start": 8.67,
+			"end": 8.795
+		},
+		{
+			"word": "can",
+			"start": 8.795,
+			"end": 8.92
+		},
+		{
+			"word": "use",
+			"start": 8.92,
+			"end": 9.17
+		},
+		{
+			"word": "either",
+			"start": 9.17,
+			"end": 9.483
+		},
+		{
+			"word": "Python",
+			"start": 9.483,
+			"end": 10.158
+		},
+		{
+			"word": "or",
+			"start": 10.158,
+			"end": 10.345
+		},
+		{
+			"word": "CLI",
+			"start": 10.345,
+			"end": 10.92
+		},
+		{
+			"word": "approach:",
+			"start": 10.92,
+			"end": 11.795
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-from-transformers-import-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "from",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " transformers ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "import",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " AutoModelForCausalLM, AutoTokenizer",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-from-trl-import-sfttrain-1": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "from",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " trl ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "import",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " SFTTrainer, SFTConfig",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-from-datasets-import-loa-2": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "from",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " datasets ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "import",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " load_dataset",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-import-trackio-as-wandb-3": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "import",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " trackio ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "as",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " wandb",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-4": {
+					"parts": {
+						"auto-line-4-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-4-empty"
+					]
+				},
+				"auto-initialize-experiment-tr-5": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Initialize experiment tracking",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-wandb-init-project-smoll-6": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "wandb.init(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "project",
+									"type": "default",
+									"color": "#FFAB70"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "\"smollm3-sft\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ", ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "name",
+									"type": "default",
+									"color": "#FFAB70"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "\"my-first-sft-run\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-7": {
+					"parts": {
+						"auto-line-7-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-7-empty"
+					]
+				},
+				"auto-load-smollm3-base-model-8": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Load SmolLM3 base model",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-model-automodelforcausal-9": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "model ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " AutoModelForCausalLM.from_pretrained(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"HuggingFaceTB/SmolLM3-3B-Base\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-tokenizer-autotokenizer--10": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "tokenizer ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " AutoTokenizer.from_pretrained(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"HuggingFaceTB/SmolLM3-3B-Base\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-11": {
+					"parts": {
+						"auto-line-11-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-11-empty"
+					]
+				},
+				"auto-load-smoltalk2-dataset-12": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Load SmolTalk2 dataset",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-dataset-load-dataset-hug-13": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "dataset ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " load_dataset(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"HuggingFaceTB/smoltalk2_everyday_convs_think\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-14": {
+					"parts": {
+						"auto-line-14-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-14-empty"
+					]
+				},
+				"auto-configure-training-with--15": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Configure training with Trackio integration",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-config-sftconfig-16": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "config ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " SFTConfig(",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-output-dir-smollm3-finet-17": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    output_dir",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "\"./smollm3-finetuned\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-per-device-train-batch-s-18": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    per_device_train_batch_size",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "4",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-learning-rate-5e-5-19": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    learning_rate",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "5e-5",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-max-steps-1000-20": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    max_steps",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "1000",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-report-to-trackio-enable-21": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    report_to",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "\"trackio\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ",  ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "# Enable Trackio logging",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-22": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-23": {
+					"parts": {
+						"auto-line-23-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-23-empty"
+					]
+				},
+				"auto-train-24": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Train!",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-trainer-sfttrainer-25": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "trainer ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " SFTTrainer(",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-model-model-26": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    model",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "model,",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-train-dataset-dataset-tr-27": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    train_dataset",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "dataset[",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"train\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "],",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-args-config-28": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    args",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "config,",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-29": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-trainer-train-30": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "trainer.train()",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-from-transformers-import-0",
+					"auto-from-trl-import-sfttrain-1",
+					"auto-from-datasets-import-loa-2",
+					"auto-import-trackio-as-wandb-3",
+					"auto-line-4",
+					"auto-initialize-experiment-tr-5",
+					"auto-wandb-init-project-smoll-6",
+					"auto-line-7",
+					"auto-load-smollm3-base-model-8",
+					"auto-model-automodelforcausal-9",
+					"auto-tokenizer-autotokenizer--10",
+					"auto-line-11",
+					"auto-load-smoltalk2-dataset-12",
+					"auto-dataset-load-dataset-hug-13",
+					"auto-line-14",
+					"auto-configure-training-with--15",
+					"auto-config-sftconfig-16",
+					"auto-output-dir-smollm3-finet-17",
+					"auto-per-device-train-batch-s-18",
+					"auto-learning-rate-5e-5-19",
+					"auto-max-steps-1000-20",
+					"auto-report-to-trackio-enable-21",
+					"auto-line-22",
+					"auto-line-23",
+					"auto-train-24",
+					"auto-trainer-sfttrainer-25",
+					"auto-model-model-26",
+					"auto-train-dataset-dataset-tr-27",
+					"auto-args-config-28",
+					"auto-line-29",
+					"auto-trainer-train-30"
+				],
+				"state": {
+					"auto-from-transformers-import-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-from-trl-import-sfttrain-1": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-from-datasets-import-loa-2": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-import-trackio-as-wandb-3": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-4": {
+						"parts": {
+							"auto-line-4-empty": true
+						},
+						"entering": true
+					},
+					"auto-initialize-experiment-tr-5": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-wandb-init-project-smoll-6": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-7": {
+						"parts": {
+							"auto-line-7-empty": true
+						},
+						"entering": true
+					},
+					"auto-load-smollm3-base-model-8": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-model-automodelforcausal-9": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-tokenizer-autotokenizer--10": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-11": {
+						"parts": {
+							"auto-line-11-empty": true
+						},
+						"entering": true
+					},
+					"auto-load-smoltalk2-dataset-12": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-dataset-load-dataset-hug-13": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-14": {
+						"parts": {
+							"auto-line-14-empty": true
+						},
+						"entering": true
+					},
+					"auto-configure-training-with--15": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-config-sftconfig-16": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-output-dir-smollm3-finet-17": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-per-device-train-batch-s-18": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-learning-rate-5e-5-19": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-max-steps-1000-20": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-report-to-trackio-enable-21": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-22": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-23": {
+						"parts": {
+							"auto-line-23-empty": true
+						},
+						"entering": true
+					},
+					"auto-train-24": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-trainer-sfttrainer-25": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-model-model-26": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-train-dataset-dataset-tr-27": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-args-config-28": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-29": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-trainer-train-30": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 29
+	},
+	"groupId": "supervised-fine-tuning",
+	"groupTitle": "Supervised Fine-Tuning",
+	"isFirstInGroup": false,
+	"audioFile": "supervised-fine-tuning-18.b7753e67.webm"
+}

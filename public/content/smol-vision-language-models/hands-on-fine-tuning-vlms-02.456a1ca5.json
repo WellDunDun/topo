@@ -1,0 +1,282 @@
+{
+	"id": "hands-on-fine-tuning-vlms-02",
+	"title": "Import dependencies",
+	"text": "Import dependencies Now, import the main dependencies we'll use:",
+	"code": "# Import dependencies\n\nimport torch\nimport os\nfrom transformers import AutoProcessor, AutoModelForImageTextToText, BitsAndBytesConfig\nfrom transformers.image_utils import load_image",
+	"contentHash": "a41b182ad8cad613",
+	"wordTimings": [
+		{
+			"word": "Import",
+			"start": 0.3,
+			"end": 0.725,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "dependencies",
+			"start": 0.725,
+			"end": 1.775,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Now,",
+			"start": 2.42,
+			"end": 2.895,
+			"paragraphBreak": true
+		},
+		{
+			"word": "import",
+			"start": 2.895,
+			"end": 3.283
+		},
+		{
+			"word": "the",
+			"start": 3.283,
+			"end": 3.37
+		},
+		{
+			"word": "main",
+			"start": 3.37,
+			"end": 3.608
+		},
+		{
+			"word": "dependencies",
+			"start": 3.608,
+			"end": 4.27
+		},
+		{
+			"word": "we'll",
+			"start": 4.27,
+			"end": 4.42
+		},
+		{
+			"word": "use:",
+			"start": 4.42,
+			"end": 5.145
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-import-dependencies-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Import dependencies",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-1": {
+					"parts": {
+						"auto-line-1-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-1-empty"
+					]
+				},
+				"auto-import-torch-2": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "import",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " torch",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-import-os-3": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "import",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " os",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-from-transformers-import-4": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "from",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " transformers ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "import",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " AutoProcessor, AutoModelForImageTextToText, BitsAndBytesConfig",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-from-transformers-image--5": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "from",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " transformers.image_utils ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "import",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " load_image",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-import-dependencies-0",
+					"auto-line-1",
+					"auto-import-torch-2",
+					"auto-import-os-3",
+					"auto-from-transformers-import-4",
+					"auto-from-transformers-image--5"
+				],
+				"state": {
+					"auto-import-dependencies-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-1": {
+						"parts": {
+							"auto-line-1-empty": true
+						},
+						"entering": true
+					},
+					"auto-import-torch-2": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-import-os-3": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-from-transformers-import-4": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-from-transformers-image--5": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 9
+	},
+	"groupId": "hands-on-fine-tuning-vlms",
+	"groupTitle": "Hands-On Fine-Tuning VLMs",
+	"isFirstInGroup": false,
+	"audioFile": "hands-on-fine-tuning-vlms-02.310c127c.webm"
+}

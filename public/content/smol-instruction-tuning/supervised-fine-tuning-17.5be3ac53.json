@@ -1,0 +1,1407 @@
+{
+	"id": "supervised-fine-tuning-17",
+	"title": "Supervised Fine-Tuning with TRL (Transformer Reinforcement Learning)",
+	"text": "where \\( y_t \\) is the target token at timestep \\( t \\), and the model is trained to predict the next token given the previous ones. In practice, padding tokens are masked out during loss computation. Supervised Fine-Tuning with TRL (Transformer Reinforcement Learning) TRL is the go-to toolkit for training language models, built specifically for instruction tuning and alignment. It's what we'll use throughout this course. Why TRL? Production ready: Used by major organizations and research labs. Comprehensive: Supports SFT, DPO, ORPO, PPO, and more advanced techniques. Efficient: Optimized for memory usage and training speed. Flexible: Works with any Hugging Face model. CLI support: Command-line tools for scalable training workflows. Key Components SFTTrainer: The core class for supervised fine-tuning SFTConfig: Configuration management for training parameters CLI Tools: Command-line interface for production workflows Integration: Seamless integration with Hugging Face Hub, Trackio, Weights & Biases, and more TRL's Architecture TRL is built on top of the Hugging Face ecosystem: Transformers: Model loading and inference. Datasets: Data processing and management. Accelerate: Distributed training and optimization. PEFT: Parameter-efficient fine-tuning (LoRA, QLoRA). This integrated approach means you get all the benefits of the Hugging Face ecosystem while using state-of-the-art training techniques. Tip TRL versus other training libraries: TRL: Specialized for LLM training, built for instruction tuning. Transformers Trainer: General purpose, suitable for basic fine-tuning. DeepSpeed: Focuses on large-scale distributed training. Accelerate: Provides low-level distributed training primitives. TRL provides the best balance of ease-of-use and advanced features for SFT. For more details on training approaches, see the Hugging Face LLM Course.",
+	"code": "",
+	"resources": [
+		{
+			"label": "Hugging Face LLM Course",
+			"url": "https://huggingface.co/learn/llm-course/en/chapter11/3"
+		}
+	],
+	"contentHash": "6bb6ca2db6ec9702",
+	"wordTimings": [
+		{
+			"word": "where",
+			"start": 0.25,
+			"end": 0.4
+		},
+		{
+			"word": "\\(",
+			"start": 0.4,
+			"end": 1.363
+		},
+		{
+			"word": "y_t",
+			"start": 1.363,
+			"end": 1.75
+		},
+		{
+			"word": "\\)",
+			"start": 1.75,
+			"end": 2.65
+		},
+		{
+			"word": "is",
+			"start": 2.65,
+			"end": 2.788
+		},
+		{
+			"word": "the",
+			"start": 2.788,
+			"end": 2.875
+		},
+		{
+			"word": "target",
+			"start": 2.875,
+			"end": 3.3
+		},
+		{
+			"word": "token",
+			"start": 3.3,
+			"end": 3.7
+		},
+		{
+			"word": "at",
+			"start": 3.7,
+			"end": 3.838
+		},
+		{
+			"word": "timestep",
+			"start": 3.838,
+			"end": 4.375
+		},
+		{
+			"word": "\\(",
+			"start": 4.375,
+			"end": 5.413
+		},
+		{
+			"word": "t",
+			"start": 5.413,
+			"end": 5.625
+		},
+		{
+			"word": "\\),",
+			"start": 5.625,
+			"end": 6.725
+		},
+		{
+			"word": "and",
+			"start": 6.725,
+			"end": 6.838
+		},
+		{
+			"word": "the",
+			"start": 6.838,
+			"end": 6.925
+		},
+		{
+			"word": "model",
+			"start": 6.925,
+			"end": 7.3
+		},
+		{
+			"word": "is",
+			"start": 7.3,
+			"end": 7.463
+		},
+		{
+			"word": "trained",
+			"start": 7.463,
+			"end": 7.813
+		},
+		{
+			"word": "to",
+			"start": 7.813,
+			"end": 7.9
+		},
+		{
+			"word": "predict",
+			"start": 7.9,
+			"end": 8.288
+		},
+		{
+			"word": "the",
+			"start": 8.288,
+			"end": 8.375
+		},
+		{
+			"word": "next",
+			"start": 8.375,
+			"end": 8.65
+		},
+		{
+			"word": "token",
+			"start": 8.65,
+			"end": 9.075
+		},
+		{
+			"word": "given",
+			"start": 9.075,
+			"end": 9.338
+		},
+		{
+			"word": "the",
+			"start": 9.338,
+			"end": 9.425
+		},
+		{
+			"word": "previous",
+			"start": 9.425,
+			"end": 9.875
+		},
+		{
+			"word": "ones.",
+			"start": 9.875,
+			"end": 10.888
+		},
+		{
+			"word": "In",
+			"start": 10.888,
+			"end": 11.05
+		},
+		{
+			"word": "practice,",
+			"start": 11.05,
+			"end": 11.938
+		},
+		{
+			"word": "padding",
+			"start": 11.938,
+			"end": 12.325
+		},
+		{
+			"word": "tokens",
+			"start": 12.325,
+			"end": 12.85
+		},
+		{
+			"word": "are",
+			"start": 12.85,
+			"end": 13.013
+		},
+		{
+			"word": "masked",
+			"start": 13.013,
+			"end": 13.425
+		},
+		{
+			"word": "out",
+			"start": 13.425,
+			"end": 13.675
+		},
+		{
+			"word": "during",
+			"start": 13.675,
+			"end": 13.95
+		},
+		{
+			"word": "loss",
+			"start": 13.95,
+			"end": 14.275
+		},
+		{
+			"word": "computation.",
+			"start": 14.275,
+			"end": 15.475
+		},
+		{
+			"word": "Supervised",
+			"start": 16.02,
+			"end": 16.645,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "Fine-Tuning",
+			"start": 16.645,
+			"end": 17.27,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "with",
+			"start": 17.27,
+			"end": 17.458,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "TRL",
+			"start": 17.458,
+			"end": 18.358,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "(Transformer",
+			"start": 18.358,
+			"end": 19.045,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Reinforcement",
+			"start": 19.045,
+			"end": 19.745,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Learning)",
+			"start": 19.745,
+			"end": 20.595,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "TRL",
+			"start": 21.09,
+			"end": 21.828,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "is",
+			"start": 21.828,
+			"end": 21.99
+		},
+		{
+			"word": "the",
+			"start": 21.99,
+			"end": 22.103
+		},
+		{
+			"word": "go-to",
+			"start": 22.103,
+			"end": 22.54
+		},
+		{
+			"word": "toolkit",
+			"start": 22.54,
+			"end": 23.015
+		},
+		{
+			"word": "for",
+			"start": 23.015,
+			"end": 23.153
+		},
+		{
+			"word": "training",
+			"start": 23.153,
+			"end": 23.59
+		},
+		{
+			"word": "language",
+			"start": 23.59,
+			"end": 23.965
+		},
+		{
+			"word": "models,",
+			"start": 23.965,
+			"end": 24.79
+		},
+		{
+			"word": "built",
+			"start": 24.79,
+			"end": 25.065
+		},
+		{
+			"word": "specifically",
+			"start": 25.065,
+			"end": 25.74
+		},
+		{
+			"word": "for",
+			"start": 25.74,
+			"end": 25.865
+		},
+		{
+			"word": "instruction",
+			"start": 25.865,
+			"end": 26.49
+		},
+		{
+			"word": "tuning",
+			"start": 26.49,
+			"end": 27.065
+		},
+		{
+			"word": "and",
+			"start": 27.065,
+			"end": 27.215
+		},
+		{
+			"word": "alignment.",
+			"start": 27.215,
+			"end": 28.24
+		},
+		{
+			"word": "It's",
+			"start": 28.24,
+			"end": 28.403
+		},
+		{
+			"word": "what",
+			"start": 28.403,
+			"end": 28.528
+		},
+		{
+			"word": "we'll",
+			"start": 28.528,
+			"end": 28.678
+		},
+		{
+			"word": "use",
+			"start": 28.678,
+			"end": 29.04
+		},
+		{
+			"word": "throughout",
+			"start": 29.04,
+			"end": 29.39
+		},
+		{
+			"word": "this",
+			"start": 29.39,
+			"end": 29.565
+		},
+		{
+			"word": "course.",
+			"start": 29.565,
+			"end": 30.365
+		},
+		{
+			"word": "Why",
+			"start": 30.935,
+			"end": 31.11,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "TRL?",
+			"start": 31.11,
+			"end": 32.11,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Production",
+			"start": 32.58,
+			"end": 33.13,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "ready:",
+			"start": 33.13,
+			"end": 33.88
+		},
+		{
+			"word": "Used",
+			"start": 33.88,
+			"end": 34.28
+		},
+		{
+			"word": "by",
+			"start": 34.28,
+			"end": 34.468
+		},
+		{
+			"word": "major",
+			"start": 34.468,
+			"end": 34.855
+		},
+		{
+			"word": "organizations",
+			"start": 34.855,
+			"end": 35.743
+		},
+		{
+			"word": "and",
+			"start": 35.743,
+			"end": 35.88
+		},
+		{
+			"word": "research",
+			"start": 35.88,
+			"end": 36.28
+		},
+		{
+			"word": "labs.",
+			"start": 36.28,
+			"end": 37.105
+		},
+		{
+			"word": "Comprehensive:",
+			"start": 37.575,
+			"end": 38.738,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Supports",
+			"start": 38.738,
+			"end": 39.2
+		},
+		{
+			"word": "SFT,",
+			"start": 39.2,
+			"end": 39.95
+		},
+		{
+			"word": "DPO,",
+			"start": 39.95,
+			"end": 40.625
+		},
+		{
+			"word": "ORPO,",
+			"start": 40.625,
+			"end": 41.475
+		},
+		{
+			"word": "PPO,",
+			"start": 41.475,
+			"end": 42.175
+		},
+		{
+			"word": "and",
+			"start": 42.175,
+			"end": 42.3
+		},
+		{
+			"word": "more",
+			"start": 42.3,
+			"end": 42.488
+		},
+		{
+			"word": "advanced",
+			"start": 42.488,
+			"end": 42.925
+		},
+		{
+			"word": "techniques.",
+			"start": 42.925,
+			"end": 43.9
+		},
+		{
+			"word": "Efficient:",
+			"start": 44.395,
+			"end": 45.183,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Optimized",
+			"start": 45.183,
+			"end": 45.795
+		},
+		{
+			"word": "for",
+			"start": 45.795,
+			"end": 45.92
+		},
+		{
+			"word": "memory",
+			"start": 45.92,
+			"end": 46.295
+		},
+		{
+			"word": "usage",
+			"start": 46.295,
+			"end": 46.72
+		},
+		{
+			"word": "and",
+			"start": 46.72,
+			"end": 46.845
+		},
+		{
+			"word": "training",
+			"start": 46.845,
+			"end": 47.22
+		},
+		{
+			"word": "speed.",
+			"start": 47.22,
+			"end": 47.995
+		},
+		{
+			"word": "Flexible:",
+			"start": 48.515,
+			"end": 49.228,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Works",
+			"start": 49.228,
+			"end": 49.553
+		},
+		{
+			"word": "with",
+			"start": 49.553,
+			"end": 49.69
+		},
+		{
+			"word": "any",
+			"start": 49.69,
+			"end": 49.915
+		},
+		{
+			"word": "Hugging",
+			"start": 49.915,
+			"end": 50.265
+		},
+		{
+			"word": "Face",
+			"start": 50.265,
+			"end": 50.565
+		},
+		{
+			"word": "model.",
+			"start": 50.565,
+			"end": 51.365
+		},
+		{
+			"word": "CLI",
+			"start": 51.91,
+			"end": 52.36,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "support:",
+			"start": 52.36,
+			"end": 53.173
+		},
+		{
+			"word": "Command-line",
+			"start": 53.173,
+			"end": 53.785
+		},
+		{
+			"word": "tools",
+			"start": 53.785,
+			"end": 54.21
+		},
+		{
+			"word": "for",
+			"start": 54.21,
+			"end": 54.335
+		},
+		{
+			"word": "scalable",
+			"start": 54.335,
+			"end": 54.835
+		},
+		{
+			"word": "training",
+			"start": 54.835,
+			"end": 55.185
+		},
+		{
+			"word": "workflows.",
+			"start": 55.185,
+			"end": 56.185
+		},
+		{
+			"word": "Key",
+			"start": 56.73,
+			"end": 56.905,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "Components",
+			"start": 56.905,
+			"end": 57.78,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "SFTTrainer:",
+			"start": 58.45,
+			"end": 59.675,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "The",
+			"start": 59.675,
+			"end": 59.775
+		},
+		{
+			"word": "core",
+			"start": 59.775,
+			"end": 60.025
+		},
+		{
+			"word": "class",
+			"start": 60.025,
+			"end": 60.35
+		},
+		{
+			"word": "for",
+			"start": 60.35,
+			"end": 60.512
+		},
+		{
+			"word": "supervised",
+			"start": 60.512,
+			"end": 61.175
+		},
+		{
+			"word": "fine-tuning",
+			"start": 61.175,
+			"end": 62.125
+		},
+		{
+			"word": "SFTConfig:",
+			"start": 62.72,
+			"end": 64.095,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Configuration",
+			"start": 64.095,
+			"end": 64.845
+		},
+		{
+			"word": "management",
+			"start": 64.845,
+			"end": 65.42
+		},
+		{
+			"word": "for",
+			"start": 65.42,
+			"end": 65.545
+		},
+		{
+			"word": "training",
+			"start": 65.545,
+			"end": 65.92
+		},
+		{
+			"word": "parameters",
+			"start": 65.92,
+			"end": 66.845
+		},
+		{
+			"word": "CLI",
+			"start": 67.515,
+			"end": 67.977,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Tools:",
+			"start": 67.977,
+			"end": 68.803,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Command-line",
+			"start": 68.803,
+			"end": 69.415
+		},
+		{
+			"word": "interface",
+			"start": 69.415,
+			"end": 69.94
+		},
+		{
+			"word": "for",
+			"start": 69.94,
+			"end": 70.065
+		},
+		{
+			"word": "production",
+			"start": 70.065,
+			"end": 70.565
+		},
+		{
+			"word": "workflows",
+			"start": 70.565,
+			"end": 71.44
+		},
+		{
+			"word": "Integration:",
+			"start": 72.085,
+			"end": 73.185,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Seamless",
+			"start": 73.185,
+			"end": 73.598
+		},
+		{
+			"word": "integration",
+			"start": 73.598,
+			"end": 74.148
+		},
+		{
+			"word": "with",
+			"start": 74.148,
+			"end": 74.285
+		},
+		{
+			"word": "Hugging",
+			"start": 74.285,
+			"end": 74.61
+		},
+		{
+			"word": "Face",
+			"start": 74.61,
+			"end": 74.91
+		},
+		{
+			"word": "Hub,",
+			"start": 74.91,
+			"end": 75.385
+		},
+		{
+			"word": "Trackio,",
+			"start": 75.385,
+			"end": 76.085
+		},
+		{
+			"word": "Weights",
+			"start": 76.085,
+			"end": 76.423
+		},
+		{
+			"word": "&",
+			"start": 76.423,
+			"end": 76.535
+		},
+		{
+			"word": "Biases,",
+			"start": 76.535,
+			"end": 77.16
+		},
+		{
+			"word": "and",
+			"start": 77.16,
+			"end": 77.285
+		},
+		{
+			"word": "more",
+			"start": 77.285,
+			"end": 77.735
+		},
+		{
+			"word": "TRL's",
+			"start": 78.53,
+			"end": 79.055,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "Architecture",
+			"start": 79.055,
+			"end": 79.98,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "TRL",
+			"start": 80.625,
+			"end": 81.25,
+			"paragraphBreak": true
+		},
+		{
+			"word": "is",
+			"start": 81.25,
+			"end": 81.4
+		},
+		{
+			"word": "built",
+			"start": 81.4,
+			"end": 81.637
+		},
+		{
+			"word": "on",
+			"start": 81.637,
+			"end": 81.775
+		},
+		{
+			"word": "top",
+			"start": 81.775,
+			"end": 82.125
+		},
+		{
+			"word": "of",
+			"start": 82.125,
+			"end": 82.212
+		},
+		{
+			"word": "the",
+			"start": 82.212,
+			"end": 82.3
+		},
+		{
+			"word": "Hugging",
+			"start": 82.3,
+			"end": 82.663
+		},
+		{
+			"word": "Face",
+			"start": 82.663,
+			"end": 83
+		},
+		{
+			"word": "ecosystem:",
+			"start": 83,
+			"end": 84.125
+		},
+		{
+			"word": "Transformers:",
+			"start": 84.595,
+			"end": 85.633,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Model",
+			"start": 85.633,
+			"end": 85.995
+		},
+		{
+			"word": "loading",
+			"start": 85.995,
+			"end": 86.395
+		},
+		{
+			"word": "and",
+			"start": 86.395,
+			"end": 86.52
+		},
+		{
+			"word": "inference.",
+			"start": 86.52,
+			"end": 87.395
+		},
+		{
+			"word": "Datasets:",
+			"start": 87.915,
+			"end": 88.74,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Data",
+			"start": 88.74,
+			"end": 89.04
+		},
+		{
+			"word": "processing",
+			"start": 89.04,
+			"end": 89.665
+		},
+		{
+			"word": "and",
+			"start": 89.665,
+			"end": 89.79
+		},
+		{
+			"word": "management.",
+			"start": 89.79,
+			"end": 90.815
+		},
+		{
+			"word": "Accelerate:",
+			"start": 91.31,
+			"end": 92.185,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Distributed",
+			"start": 92.185,
+			"end": 92.76
+		},
+		{
+			"word": "training",
+			"start": 92.76,
+			"end": 93.235
+		},
+		{
+			"word": "and",
+			"start": 93.235,
+			"end": 93.36
+		},
+		{
+			"word": "optimization.",
+			"start": 93.36,
+			"end": 94.635
+		},
+		{
+			"word": "PEFT:",
+			"start": 95.13,
+			"end": 96.155,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Parameter-efficient",
+			"start": 96.155,
+			"end": 96.88
+		},
+		{
+			"word": "fine-tuning",
+			"start": 96.88,
+			"end": 97.668
+		},
+		{
+			"word": "(LoRA,",
+			"start": 97.668,
+			"end": 98.205
+		},
+		{
+			"word": "QLoRA).",
+			"start": 98.205,
+			"end": 99.23
+		},
+		{
+			"word": "This",
+			"start": 99.725,
+			"end": 99.963,
+			"paragraphBreak": true
+		},
+		{
+			"word": "integrated",
+			"start": 99.963,
+			"end": 100.513
+		},
+		{
+			"word": "approach",
+			"start": 100.513,
+			"end": 101.288
+		},
+		{
+			"word": "means",
+			"start": 101.288,
+			"end": 101.625
+		},
+		{
+			"word": "you",
+			"start": 101.625,
+			"end": 101.75
+		},
+		{
+			"word": "get",
+			"start": 101.75,
+			"end": 101.963
+		},
+		{
+			"word": "all",
+			"start": 101.963,
+			"end": 102.213
+		},
+		{
+			"word": "the",
+			"start": 102.213,
+			"end": 102.3
+		},
+		{
+			"word": "benefits",
+			"start": 102.3,
+			"end": 102.85
+		},
+		{
+			"word": "of",
+			"start": 102.85,
+			"end": 102.938
+		},
+		{
+			"word": "the",
+			"start": 102.938,
+			"end": 103.038
+		},
+		{
+			"word": "Hugging",
+			"start": 103.038,
+			"end": 103.413
+		},
+		{
+			"word": "Face",
+			"start": 103.413,
+			"end": 103.75
+		},
+		{
+			"word": "ecosystem",
+			"start": 103.75,
+			"end": 104.85
+		},
+		{
+			"word": "while",
+			"start": 104.85,
+			"end": 105.1
+		},
+		{
+			"word": "using",
+			"start": 105.1,
+			"end": 105.463
+		},
+		{
+			"word": "state-of-the-art",
+			"start": 105.463,
+			"end": 106.225
+		},
+		{
+			"word": "training",
+			"start": 106.225,
+			"end": 106.575
+		},
+		{
+			"word": "techniques.",
+			"start": 106.575,
+			"end": 107.575
+		},
+		{
+			"word": "Tip",
+			"start": 108.17,
+			"end": 108.62,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "TRL",
+			"start": 109.365,
+			"end": 109.89,
+			"paragraphBreak": true
+		},
+		{
+			"word": "versus",
+			"start": 109.89,
+			"end": 110.428
+		},
+		{
+			"word": "other",
+			"start": 110.428,
+			"end": 110.665
+		},
+		{
+			"word": "training",
+			"start": 110.665,
+			"end": 111.015
+		},
+		{
+			"word": "libraries:",
+			"start": 111.015,
+			"end": 111.99
+		},
+		{
+			"word": "TRL:",
+			"start": 112.485,
+			"end": 113.473,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Specialized",
+			"start": 113.473,
+			"end": 114.085
+		},
+		{
+			"word": "for",
+			"start": 114.085,
+			"end": 114.247
+		},
+		{
+			"word": "LLM",
+			"start": 114.247,
+			"end": 114.76
+		},
+		{
+			"word": "training,",
+			"start": 114.76,
+			"end": 115.435
+		},
+		{
+			"word": "built",
+			"start": 115.435,
+			"end": 115.71
+		},
+		{
+			"word": "for",
+			"start": 115.71,
+			"end": 115.822
+		},
+		{
+			"word": "instruction",
+			"start": 115.822,
+			"end": 116.435
+		},
+		{
+			"word": "tuning.",
+			"start": 116.435,
+			"end": 117.26
+		},
+		{
+			"word": "Transformers",
+			"start": 117.73,
+			"end": 118.43,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Trainer:",
+			"start": 118.43,
+			"end": 119.193
+		},
+		{
+			"word": "General",
+			"start": 119.193,
+			"end": 119.58
+		},
+		{
+			"word": "purpose,",
+			"start": 119.58,
+			"end": 120.268
+		},
+		{
+			"word": "suitable",
+			"start": 120.268,
+			"end": 120.73
+		},
+		{
+			"word": "for",
+			"start": 120.73,
+			"end": 120.855
+		},
+		{
+			"word": "basic",
+			"start": 120.855,
+			"end": 121.28
+		},
+		{
+			"word": "fine-tuning.",
+			"start": 121.28,
+			"end": 122.33
+		},
+		{
+			"word": "DeepSpeed:",
+			"start": 122.85,
+			"end": 123.837,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Focuses",
+			"start": 123.837,
+			"end": 124.4
+		},
+		{
+			"word": "on",
+			"start": 124.4,
+			"end": 124.575
+		},
+		{
+			"word": "large-scale",
+			"start": 124.575,
+			"end": 125.225
+		},
+		{
+			"word": "distributed",
+			"start": 125.225,
+			"end": 125.8
+		},
+		{
+			"word": "training.",
+			"start": 125.8,
+			"end": 126.65
+		},
+		{
+			"word": "Accelerate:",
+			"start": 127.145,
+			"end": 128.02,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Provides",
+			"start": 128.02,
+			"end": 128.533
+		},
+		{
+			"word": "low-level",
+			"start": 128.533,
+			"end": 129.095
+		},
+		{
+			"word": "distributed",
+			"start": 129.095,
+			"end": 129.695
+		},
+		{
+			"word": "training",
+			"start": 129.695,
+			"end": 130.045
+		},
+		{
+			"word": "primitives.",
+			"start": 130.045,
+			"end": 131.02
+		},
+		{
+			"word": "TRL",
+			"start": 131.515,
+			"end": 132.115,
+			"paragraphBreak": true
+		},
+		{
+			"word": "provides",
+			"start": 132.115,
+			"end": 132.615
+		},
+		{
+			"word": "the",
+			"start": 132.615,
+			"end": 132.728
+		},
+		{
+			"word": "best",
+			"start": 132.728,
+			"end": 133.09
+		},
+		{
+			"word": "balance",
+			"start": 133.09,
+			"end": 133.503
+		},
+		{
+			"word": "of",
+			"start": 133.503,
+			"end": 133.628
+		},
+		{
+			"word": "ease-of-use",
+			"start": 133.628,
+			"end": 134.428
+		},
+		{
+			"word": "and",
+			"start": 134.428,
+			"end": 134.553
+		},
+		{
+			"word": "advanced",
+			"start": 134.553,
+			"end": 135.04
+		},
+		{
+			"word": "features",
+			"start": 135.04,
+			"end": 135.515
+		},
+		{
+			"word": "for",
+			"start": 135.515,
+			"end": 135.665
+		},
+		{
+			"word": "SFT.",
+			"start": 135.665,
+			"end": 136.903
+		},
+		{
+			"word": "For",
+			"start": 136.903,
+			"end": 137.065
+		},
+		{
+			"word": "more",
+			"start": 137.065,
+			"end": 137.29
+		},
+		{
+			"word": "details",
+			"start": 137.29,
+			"end": 137.753
+		},
+		{
+			"word": "on",
+			"start": 137.753,
+			"end": 137.89
+		},
+		{
+			"word": "training",
+			"start": 137.89,
+			"end": 138.24
+		},
+		{
+			"word": "approaches,",
+			"start": 138.24,
+			"end": 139.203
+		},
+		{
+			"word": "see",
+			"start": 139.203,
+			"end": 139.415
+		},
+		{
+			"word": "the",
+			"start": 139.415,
+			"end": 139.515
+		},
+		{
+			"word": "Hugging",
+			"start": 139.515,
+			"end": 139.878
+		},
+		{
+			"word": "Face",
+			"start": 139.878,
+			"end": 140.365
+		},
+		{
+			"word": "LLM",
+			"start": 140.365,
+			"end": 140.89
+		},
+		{
+			"word": "Course.",
+			"start": 140.89,
+			"end": 141.74
+		}
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 256
+	},
+	"groupId": "supervised-fine-tuning",
+	"groupTitle": "Supervised Fine-Tuning",
+	"isFirstInGroup": false,
+	"audioFile": "supervised-fine-tuning-17.c997be03.webm"
+}

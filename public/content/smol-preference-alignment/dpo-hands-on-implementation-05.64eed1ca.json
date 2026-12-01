@@ -1,0 +1,722 @@
+{
+	"id": "dpo-hands-on-implementation-05",
+	"title": "Share your training and evaluation commands in the PR text.",
+	"text": "Share your training and evaluation commands in the PR text. Within the PR text, share both your training and evaluation commands. Wait for the PR to be merged Once the PR is merged, your DPO-aligned model will be added to the leaderboard! You can check the leaderboard here. Test your knowledge You’ve completed the unit — great work! Now put your learning to the test by taking the quiz. Resources and Further Reading Unit 3 DPO Exercise - Complete DPO training guide DPO Paper - Original research paper TRL DPO Documentation - Implementation details Anthropic HH-RLHF Paper - Human feedback methodology Alignment Handbook - Advanced alignment techniques Good luck with your DPO preference alignment submission! 🚀",
+	"code": "",
+	"resources": [
+		{
+			"label": "here",
+			"url": "https://huggingface.co/spaces/smol-course/leaderboard"
+		},
+		{
+			"label": "quiz",
+			"url": "https://huggingface.co/spaces/smol-course/unit_3_quiz"
+		},
+		{
+			"label": "Unit 3 DPO Exercise",
+			"url": "https://github.com/huggingface/smol-course/blob/b712705327d1204353a1209e991334d441b4de7e/units/en/unit2/4.md"
+		},
+		{
+			"label": "DPO Paper",
+			"url": "https://huggingface.co/papers/2305.18290"
+		},
+		{
+			"label": "TRL DPO Documentation",
+			"url": "https://huggingface.co/docs/trl/dpo_trainer"
+		},
+		{
+			"label": "Anthropic HH-RLHF Paper",
+			"url": "https://huggingface.co/papers/2204.05862"
+		},
+		{
+			"label": "Alignment Handbook",
+			"url": "https://github.com/huggingface/alignment-handbook"
+		}
+	],
+	"contentHash": "e3e2f03bf3aae96c",
+	"wordTimings": [
+		{
+			"word": "Share",
+			"start": 0.3,
+			"end": 0.525,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "your",
+			"start": 0.525,
+			"end": 0.675,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "training",
+			"start": 0.675,
+			"end": 1.125,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "and",
+			"start": 1.125,
+			"end": 1.238,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "evaluation",
+			"start": 1.238,
+			"end": 2.138,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "commands",
+			"start": 2.138,
+			"end": 2.65,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "in",
+			"start": 2.65,
+			"end": 2.738,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "the",
+			"start": 2.738,
+			"end": 2.825,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "PR",
+			"start": 2.825,
+			"end": 3.175,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "text.",
+			"start": 3.175,
+			"end": 4,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Within",
+			"start": 4.495,
+			"end": 4.757,
+			"paragraphBreak": true
+		},
+		{
+			"word": "the",
+			"start": 4.757,
+			"end": 4.845
+		},
+		{
+			"word": "PR",
+			"start": 4.845,
+			"end": 5.22
+		},
+		{
+			"word": "text,",
+			"start": 5.22,
+			"end": 6.008
+		},
+		{
+			"word": "share",
+			"start": 6.008,
+			"end": 6.27
+		},
+		{
+			"word": "both",
+			"start": 6.27,
+			"end": 6.508
+		},
+		{
+			"word": "your",
+			"start": 6.508,
+			"end": 6.633
+		},
+		{
+			"word": "training",
+			"start": 6.633,
+			"end": 7.233
+		},
+		{
+			"word": "and",
+			"start": 7.233,
+			"end": 7.358
+		},
+		{
+			"word": "evaluation",
+			"start": 7.358,
+			"end": 7.995
+		},
+		{
+			"word": "commands.",
+			"start": 7.995,
+			"end": 8.945
+		},
+		{
+			"word": "Wait",
+			"start": 9.44,
+			"end": 9.64,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "for",
+			"start": 9.64,
+			"end": 9.753,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "the",
+			"start": 9.753,
+			"end": 9.84,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "PR",
+			"start": 9.84,
+			"end": 10.215,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "to",
+			"start": 10.215,
+			"end": 10.302,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "be",
+			"start": 10.302,
+			"end": 10.44,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "merged",
+			"start": 10.44,
+			"end": 11.04,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Once",
+			"start": 11.685,
+			"end": 11.96,
+			"paragraphBreak": true
+		},
+		{
+			"word": "the",
+			"start": 11.96,
+			"end": 12.06
+		},
+		{
+			"word": "PR",
+			"start": 12.06,
+			"end": 12.46
+		},
+		{
+			"word": "is",
+			"start": 12.46,
+			"end": 12.61
+		},
+		{
+			"word": "merged,",
+			"start": 12.61,
+			"end": 13.31
+		},
+		{
+			"word": "your",
+			"start": 13.31,
+			"end": 13.498
+		},
+		{
+			"word": "DPO-aligned",
+			"start": 13.498,
+			"end": 14.31
+		},
+		{
+			"word": "model",
+			"start": 14.31,
+			"end": 14.66
+		},
+		{
+			"word": "will",
+			"start": 14.66,
+			"end": 14.773
+		},
+		{
+			"word": "be",
+			"start": 14.773,
+			"end": 14.96
+		},
+		{
+			"word": "added",
+			"start": 14.96,
+			"end": 15.285
+		},
+		{
+			"word": "to",
+			"start": 15.285,
+			"end": 15.373
+		},
+		{
+			"word": "the",
+			"start": 15.373,
+			"end": 15.46
+		},
+		{
+			"word": "leaderboard!",
+			"start": 15.46,
+			"end": 16.523
+		},
+		{
+			"word": "You",
+			"start": 16.523,
+			"end": 16.66
+		},
+		{
+			"word": "can",
+			"start": 16.66,
+			"end": 16.848
+		},
+		{
+			"word": "check",
+			"start": 16.848,
+			"end": 17.11
+		},
+		{
+			"word": "the",
+			"start": 17.11,
+			"end": 17.21
+		},
+		{
+			"word": "leaderboard",
+			"start": 17.21,
+			"end": 17.735
+		},
+		{
+			"word": "here.",
+			"start": 17.735,
+			"end": 18.385
+		},
+		{
+			"word": "Test",
+			"start": 18.93,
+			"end": 19.168,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "your",
+			"start": 19.168,
+			"end": 19.28,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "knowledge",
+			"start": 19.28,
+			"end": 20.13,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "You’ve",
+			"start": 20.625,
+			"end": 20.8,
+			"paragraphBreak": true
+		},
+		{
+			"word": "completed",
+			"start": 20.8,
+			"end": 21.288
+		},
+		{
+			"word": "the",
+			"start": 21.288,
+			"end": 21.388
+		},
+		{
+			"word": "unit",
+			"start": 21.388,
+			"end": 21.825,
+			"suffix": ""
+		},
+		{
+			"word": "—",
+			"start": 21.825,
+			"end": 21.9
+		},
+		{
+			"word": "great",
+			"start": 21.9,
+			"end": 22.175
+		},
+		{
+			"word": "work!",
+			"start": 22.175,
+			"end": 22.938
+		},
+		{
+			"word": "Now",
+			"start": 22.938,
+			"end": 23.175
+		},
+		{
+			"word": "put",
+			"start": 23.175,
+			"end": 23.313
+		},
+		{
+			"word": "your",
+			"start": 23.313,
+			"end": 23.425
+		},
+		{
+			"word": "learning",
+			"start": 23.425,
+			"end": 23.775
+		},
+		{
+			"word": "to",
+			"start": 23.775,
+			"end": 23.863
+		},
+		{
+			"word": "the",
+			"start": 23.863,
+			"end": 23.95
+		},
+		{
+			"word": "test",
+			"start": 23.95,
+			"end": 24.375
+		},
+		{
+			"word": "by",
+			"start": 24.375,
+			"end": 24.55
+		},
+		{
+			"word": "taking",
+			"start": 24.55,
+			"end": 24.913
+		},
+		{
+			"word": "the",
+			"start": 24.913,
+			"end": 25
+		},
+		{
+			"word": "quiz.",
+			"start": 25,
+			"end": 25.85
+		},
+		{
+			"word": "Resources",
+			"start": 26.37,
+			"end": 27.095,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "and",
+			"start": 27.095,
+			"end": 27.22,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Further",
+			"start": 27.22,
+			"end": 27.495,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Reading",
+			"start": 27.495,
+			"end": 28.145,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Unit",
+			"start": 28.79,
+			"end": 29.077,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "3",
+			"start": 29.077,
+			"end": 29.315
+		},
+		{
+			"word": "DPO",
+			"start": 29.315,
+			"end": 29.79
+		},
+		{
+			"word": "Exercise",
+			"start": 29.79,
+			"end": 30.702,
+			"suffix": ""
+		},
+		{
+			"word": "-",
+			"start": 30.715,
+			"end": 30.74
+		},
+		{
+			"word": "Complete",
+			"start": 30.752,
+			"end": 31.153
+		},
+		{
+			"word": "DPO",
+			"start": 31.153,
+			"end": 31.69
+		},
+		{
+			"word": "training",
+			"start": 31.69,
+			"end": 32.04
+		},
+		{
+			"word": "guide",
+			"start": 32.075,
+			"end": 32.425
+		},
+		{
+			"word": "DPO",
+			"start": 33.285,
+			"end": 33.81,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Paper",
+			"start": 33.81,
+			"end": 34.398,
+			"suffix": ""
+		},
+		{
+			"word": "-",
+			"start": 34.416,
+			"end": 34.454
+		},
+		{
+			"word": "Original",
+			"start": 34.473,
+			"end": 34.898
+		},
+		{
+			"word": "research",
+			"start": 34.898,
+			"end": 35.31
+		},
+		{
+			"word": "paper",
+			"start": 35.351,
+			"end": 35.764
+		},
+		{
+			"word": "TRL",
+			"start": 36.58,
+			"end": 37.155,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "DPO",
+			"start": 37.155,
+			"end": 37.655
+		},
+		{
+			"word": "Documentation",
+			"start": 37.655,
+			"end": 38.68,
+			"suffix": ""
+		},
+		{
+			"word": "-",
+			"start": 38.696,
+			"end": 38.727
+		},
+		{
+			"word": "Implementation",
+			"start": 38.743,
+			"end": 39.555
+		},
+		{
+			"word": "details",
+			"start": 39.636,
+			"end": 40.449
+		},
+		{
+			"word": "Anthropic",
+			"start": 41.1,
+			"end": 41.713,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "HH-RLHF",
+			"start": 41.713,
+			"end": 42.675
+		},
+		{
+			"word": "Paper",
+			"start": 42.675,
+			"end": 43.313,
+			"suffix": ""
+		},
+		{
+			"word": "-",
+			"start": 43.328,
+			"end": 43.359
+		},
+		{
+			"word": "Human",
+			"start": 43.375,
+			"end": 43.738
+		},
+		{
+			"word": "feedback",
+			"start": 43.738,
+			"end": 44.213
+		},
+		{
+			"word": "methodology",
+			"start": 44.26,
+			"end": 44.735
+		},
+		{
+			"word": "Alignment",
+			"start": 45.92,
+			"end": 46.345,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Handbook",
+			"start": 46.345,
+			"end": 46.982,
+			"suffix": ""
+		},
+		{
+			"word": "-",
+			"start": 46.998,
+			"end": 47.029
+		},
+		{
+			"word": "Advanced",
+			"start": 47.045,
+			"end": 47.52
+		},
+		{
+			"word": "alignment",
+			"start": 47.52,
+			"end": 47.957
+		},
+		{
+			"word": "techniques",
+			"start": 48.001,
+			"end": 48.439
+		},
+		{
+			"word": "Good",
+			"start": 49.365,
+			"end": 49.59,
+			"paragraphBreak": true
+		},
+		{
+			"word": "luck",
+			"start": 49.59,
+			"end": 49.94
+		},
+		{
+			"word": "with",
+			"start": 49.94,
+			"end": 50.078
+		},
+		{
+			"word": "your",
+			"start": 50.078,
+			"end": 50.228
+		},
+		{
+			"word": "DPO",
+			"start": 50.228,
+			"end": 50.84
+		},
+		{
+			"word": "preference",
+			"start": 50.84,
+			"end": 51.29
+		},
+		{
+			"word": "alignment",
+			"start": 51.29,
+			"end": 51.765
+		},
+		{
+			"word": "submission!",
+			"start": 51.765,
+			"end": 52.715
+		},
+		{
+			"word": "🚀",
+			"start": 52.815,
+			"end": 52.815
+		}
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 116
+	},
+	"groupId": "dpo-hands-on-implementation",
+	"groupTitle": "DPO Hands-on Implementation",
+	"isFirstInGroup": false,
+	"audioFile": "dpo-hands-on-implementation-05.cffcdb9c.webm"
+}

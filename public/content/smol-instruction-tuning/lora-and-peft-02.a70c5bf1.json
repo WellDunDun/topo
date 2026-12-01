@@ -1,0 +1,575 @@
+{
+	"id": "lora-and-peft-02",
+	"title": "Loading LoRA Adapters",
+	"text": "Loading LoRA Adapters Adapters can be loaded onto a pretrained model with load_adapter(), which is useful for trying out different adapters whose weights aren’t merged. Set the active adapter weights with the set_adapter() function. To return the base model, you could use unload() to unload all of the LoRA modules. This makes it easy to switch between different task-specific weights.",
+	"code": "from transformers import AutoModelForCausalLM\nfrom peft import PeftModel\n\nbase_model = AutoModelForCausalLM.from_pretrained(\"<base_model_name>\")\npeft_model_id = \"<peft_adapter_id>\"\nmodel = PeftModel.from_pretrained(base_model, peft_model_id)",
+	"contentHash": "3a4c5d5bffa9e556",
+	"wordTimings": [
+		{
+			"word": "Loading",
+			"start": 0.3,
+			"end": 0.625,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "LoRA",
+			"start": 0.625,
+			"end": 0.925,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Adapters",
+			"start": 0.925,
+			"end": 1.75,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Adapters",
+			"start": 2.395,
+			"end": 2.945,
+			"paragraphBreak": true
+		},
+		{
+			"word": "can",
+			"start": 2.945,
+			"end": 3.058
+		},
+		{
+			"word": "be",
+			"start": 3.058,
+			"end": 3.208
+		},
+		{
+			"word": "loaded",
+			"start": 3.208,
+			"end": 3.595
+		},
+		{
+			"word": "onto",
+			"start": 3.595,
+			"end": 3.92
+		},
+		{
+			"word": "a",
+			"start": 3.92,
+			"end": 3.995
+		},
+		{
+			"word": "pretrained",
+			"start": 3.995,
+			"end": 4.645
+		},
+		{
+			"word": "model",
+			"start": 4.645,
+			"end": 4.995
+		},
+		{
+			"word": "with",
+			"start": 4.995,
+			"end": 5.17
+		},
+		{
+			"word": "load_adapter(),",
+			"start": 5.17,
+			"end": 6.37
+		},
+		{
+			"word": "which",
+			"start": 6.37,
+			"end": 6.57
+		},
+		{
+			"word": "is",
+			"start": 6.57,
+			"end": 6.72
+		},
+		{
+			"word": "useful",
+			"start": 6.72,
+			"end": 7.12
+		},
+		{
+			"word": "for",
+			"start": 7.12,
+			"end": 7.245
+		},
+		{
+			"word": "trying",
+			"start": 7.245,
+			"end": 7.658
+		},
+		{
+			"word": "out",
+			"start": 7.658,
+			"end": 7.895
+		},
+		{
+			"word": "different",
+			"start": 7.895,
+			"end": 8.195
+		},
+		{
+			"word": "adapters",
+			"start": 8.195,
+			"end": 8.82
+		},
+		{
+			"word": "whose",
+			"start": 8.82,
+			"end": 9.032
+		},
+		{
+			"word": "weights",
+			"start": 9.032,
+			"end": 9.395
+		},
+		{
+			"word": "aren’t",
+			"start": 9.395,
+			"end": 9.645
+		},
+		{
+			"word": "merged.",
+			"start": 9.645,
+			"end": 10.645
+		},
+		{
+			"word": "Set",
+			"start": 10.645,
+			"end": 10.883
+		},
+		{
+			"word": "the",
+			"start": 10.883,
+			"end": 11.032
+		},
+		{
+			"word": "active",
+			"start": 11.032,
+			"end": 11.395
+		},
+		{
+			"word": "adapter",
+			"start": 11.395,
+			"end": 11.933
+		},
+		{
+			"word": "weights",
+			"start": 11.933,
+			"end": 12.282
+		},
+		{
+			"word": "with",
+			"start": 12.282,
+			"end": 12.407
+		},
+		{
+			"word": "the",
+			"start": 12.407,
+			"end": 12.495
+		},
+		{
+			"word": "set_adapter()",
+			"start": 12.495,
+			"end": 13.47
+		},
+		{
+			"word": "function.",
+			"start": 13.47,
+			"end": 14.508
+		},
+		{
+			"word": "To",
+			"start": 14.508,
+			"end": 14.645
+		},
+		{
+			"word": "return",
+			"start": 14.645,
+			"end": 15.032
+		},
+		{
+			"word": "the",
+			"start": 15.032,
+			"end": 15.12
+		},
+		{
+			"word": "base",
+			"start": 15.12,
+			"end": 15.445
+		},
+		{
+			"word": "model,",
+			"start": 15.445,
+			"end": 15.933
+		},
+		{
+			"word": "you",
+			"start": 15.933,
+			"end": 16.495
+		},
+		{
+			"word": "could",
+			"start": 17.24,
+			"end": 17.39
+		},
+		{
+			"word": "use",
+			"start": 17.39,
+			"end": 17.64
+		},
+		{
+			"word": "unload()",
+			"start": 17.64,
+			"end": 18.54
+		},
+		{
+			"word": "to",
+			"start": 18.54,
+			"end": 18.665
+		},
+		{
+			"word": "unload",
+			"start": 18.665,
+			"end": 19.127
+		},
+		{
+			"word": "all",
+			"start": 19.127,
+			"end": 19.377
+		},
+		{
+			"word": "of",
+			"start": 19.377,
+			"end": 19.452
+		},
+		{
+			"word": "the",
+			"start": 19.452,
+			"end": 19.54
+		},
+		{
+			"word": "LoRA",
+			"start": 19.54,
+			"end": 19.915
+		},
+		{
+			"word": "modules.",
+			"start": 19.915,
+			"end": 20.952
+		},
+		{
+			"word": "This",
+			"start": 20.952,
+			"end": 21.19
+		},
+		{
+			"word": "makes",
+			"start": 21.19,
+			"end": 21.44
+		},
+		{
+			"word": "it",
+			"start": 21.44,
+			"end": 21.603
+		},
+		{
+			"word": "easy",
+			"start": 21.603,
+			"end": 21.94
+		},
+		{
+			"word": "to",
+			"start": 21.94,
+			"end": 22.078
+		},
+		{
+			"word": "switch",
+			"start": 22.078,
+			"end": 22.44
+		},
+		{
+			"word": "between",
+			"start": 22.44,
+			"end": 22.79
+		},
+		{
+			"word": "different",
+			"start": 22.79,
+			"end": 23.09
+		},
+		{
+			"word": "task-specific",
+			"start": 23.09,
+			"end": 23.89
+		},
+		{
+			"word": "weights.",
+			"start": 23.89,
+			"end": 24.64
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-from-transformers-import-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "from",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " transformers ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "import",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " AutoModelForCausalLM",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-from-peft-import-peftmod-1": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "from",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " peft ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "import",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " PeftModel",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-2": {
+					"parts": {
+						"auto-line-2-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-2-empty"
+					]
+				},
+				"auto-base-model-automodelforc-3": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "base_model ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " AutoModelForCausalLM.from_pretrained(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"<base_model_name>\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-peft-model-id-peft-adapt-4": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "peft_model_id ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"<peft_adapter_id>\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-model-peftmodel-from-pre-5": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "model ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " PeftModel.from_pretrained(base_model, peft_model_id)",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-from-transformers-import-0",
+					"auto-from-peft-import-peftmod-1",
+					"auto-line-2",
+					"auto-base-model-automodelforc-3",
+					"auto-peft-model-id-peft-adapt-4",
+					"auto-model-peftmodel-from-pre-5"
+				],
+				"state": {
+					"auto-from-transformers-import-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-from-peft-import-peftmod-1": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-2": {
+						"parts": {
+							"auto-line-2-empty": true
+						},
+						"entering": true
+					},
+					"auto-base-model-automodelforc-3": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-peft-model-id-peft-adapt-4": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-model-peftmodel-from-pre-5": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 60
+	},
+	"groupId": "lora-and-peft",
+	"groupTitle": "LoRA and PEFT",
+	"isFirstInGroup": false,
+	"audioFile": "lora-and-peft-02.378176a6.webm"
+}

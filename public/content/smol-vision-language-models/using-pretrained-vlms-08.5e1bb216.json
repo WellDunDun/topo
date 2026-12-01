@@ -1,0 +1,307 @@
+{
+	"id": "using-pretrained-vlms-08",
+	"title": "Resources",
+	"text": "The processor combines the text and image inputs, so the model can generate coherent multimodal outputs. Tip Similar templates can handle multiple images, OCR tasks, or even video frames, making VLMs highly versatile. Resources Vision Language Models (Better, Faster, Stronger) Vision Language Models Explained SmolVLM - small yet mighty Vision Language Model",
+	"code": "",
+	"resources": [
+		{
+			"label": "Vision Language Models (Better, Faster, Stronger)",
+			"url": "https://huggingface.co/blog/vlms-2025"
+		},
+		{
+			"label": "Vision Language Models Explained",
+			"url": "https://huggingface.co/blog/vlms"
+		},
+		{
+			"label": "SmolVLM - small yet mighty Vision Language Model",
+			"url": "https://huggingface.co/blog/smolvlm"
+		}
+	],
+	"contentHash": "741203855adeeea1",
+	"wordTimings": [
+		{
+			"word": "The",
+			"start": 0.25,
+			"end": 0.325
+		},
+		{
+			"word": "processor",
+			"start": 0.325,
+			"end": 0.925
+		},
+		{
+			"word": "combines",
+			"start": 0.925,
+			"end": 1.413
+		},
+		{
+			"word": "the",
+			"start": 1.413,
+			"end": 1.513
+		},
+		{
+			"word": "text",
+			"start": 1.513,
+			"end": 2.038
+		},
+		{
+			"word": "and",
+			"start": 2.038,
+			"end": 2.175
+		},
+		{
+			"word": "image",
+			"start": 2.175,
+			"end": 2.5
+		},
+		{
+			"word": "inputs,",
+			"start": 2.5,
+			"end": 3.425
+		},
+		{
+			"word": "so",
+			"start": 3.425,
+			"end": 3.563
+		},
+		{
+			"word": "the",
+			"start": 3.563,
+			"end": 3.65
+		},
+		{
+			"word": "model",
+			"start": 3.65,
+			"end": 4.025
+		},
+		{
+			"word": "can",
+			"start": 4.025,
+			"end": 4.213
+		},
+		{
+			"word": "generate",
+			"start": 4.213,
+			"end": 4.713
+		},
+		{
+			"word": "coherent",
+			"start": 4.713,
+			"end": 5.325
+		},
+		{
+			"word": "multimodal",
+			"start": 5.325,
+			"end": 6.05
+		},
+		{
+			"word": "outputs.",
+			"start": 6.05,
+			"end": 7.05
+		},
+		{
+			"word": "Tip",
+			"start": 7.645,
+			"end": 8.095,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "Similar",
+			"start": 8.865,
+			"end": 9.215,
+			"paragraphBreak": true
+		},
+		{
+			"word": "templates",
+			"start": 9.215,
+			"end": 9.69
+		},
+		{
+			"word": "can",
+			"start": 9.69,
+			"end": 9.815
+		},
+		{
+			"word": "handle",
+			"start": 9.815,
+			"end": 10.202
+		},
+		{
+			"word": "multiple",
+			"start": 10.202,
+			"end": 10.69
+		},
+		{
+			"word": "images,",
+			"start": 10.69,
+			"end": 11.49
+		},
+		{
+			"word": "OCR",
+			"start": 11.49,
+			"end": 12.015
+		},
+		{
+			"word": "tasks,",
+			"start": 12.015,
+			"end": 12.79
+		},
+		{
+			"word": "or",
+			"start": 12.79,
+			"end": 12.953
+		},
+		{
+			"word": "even",
+			"start": 12.953,
+			"end": 13.265
+		},
+		{
+			"word": "video",
+			"start": 13.265,
+			"end": 13.64
+		},
+		{
+			"word": "frames,",
+			"start": 13.64,
+			"end": 14.515
+		},
+		{
+			"word": "making",
+			"start": 14.515,
+			"end": 14.853
+		},
+		{
+			"word": "VLMs",
+			"start": 14.853,
+			"end": 15.603
+		},
+		{
+			"word": "highly",
+			"start": 15.603,
+			"end": 15.99
+		},
+		{
+			"word": "versatile.",
+			"start": 15.99,
+			"end": 16.94
+		},
+		{
+			"word": "Resources",
+			"start": 17.56,
+			"end": 18.585,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "Vision",
+			"start": 19.28,
+			"end": 19.555,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Language",
+			"start": 19.555,
+			"end": 19.955
+		},
+		{
+			"word": "Models",
+			"start": 19.955,
+			"end": 20.505
+		},
+		{
+			"word": "(Better,",
+			"start": 20.505,
+			"end": 21.055
+		},
+		{
+			"word": "Faster,",
+			"start": 21.055,
+			"end": 21.605
+		},
+		{
+			"word": "Stronger)",
+			"start": 21.605,
+			"end": 22.555
+		},
+		{
+			"word": "Vision",
+			"start": 23.075,
+			"end": 23.375,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Language",
+			"start": 23.375,
+			"end": 23.775
+		},
+		{
+			"word": "Models",
+			"start": 23.775,
+			"end": 24.175
+		},
+		{
+			"word": "Explained",
+			"start": 24.175,
+			"end": 25
+		},
+		{
+			"word": "SmolVLM",
+			"start": 25.67,
+			"end": 26.77,
+			"paragraphBreak": true,
+			"listItem": true,
+			"suffix": ""
+		},
+		{
+			"word": "-",
+			"start": 26.789,
+			"end": 26.826
+		},
+		{
+			"word": "small",
+			"start": 26.845,
+			"end": 27.158
+		},
+		{
+			"word": "yet",
+			"start": 27.158,
+			"end": 27.408
+		},
+		{
+			"word": "mighty",
+			"start": 27.408,
+			"end": 27.683
+		},
+		{
+			"word": "Vision",
+			"start": 27.683,
+			"end": 28.008
+		},
+		{
+			"word": "Language",
+			"start": 28.008,
+			"end": 28.42
+		},
+		{
+			"word": "Model",
+			"start": 28.461,
+			"end": 28.874
+		}
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 52
+	},
+	"groupId": "using-pretrained-vlms",
+	"groupTitle": "Using Pretrained VLMs",
+	"isFirstInGroup": false,
+	"audioFile": "using-pretrained-vlms-08.4d9a4cf5.webm"
+}

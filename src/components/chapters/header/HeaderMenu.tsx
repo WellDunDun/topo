@@ -24,10 +24,9 @@ import { Slider } from "@/components/ui/slider"
 import { useClickSound } from "@/hooks/useClickSound"
 import { usePlaybackRateControls } from "@/hooks/usePlaybackRateControls"
 import { useVolumeControls } from "@/hooks/useVolumeControls"
+import { COURSE_DISCORD_URL } from "@/lib/project"
 import { NavIconButton } from "../NavIconButton"
 import { NavDropdownContent, NavDropdownItem } from "./NavDropdown"
-
-const DISCORD_URL = "https://discord.com/channels/795981131316985866/1449050466464956416"
 
 interface HeaderMenuProps {
 	openFeedback: () => void
@@ -115,9 +114,9 @@ export function HeaderMenu({ openFeedback }: HeaderMenuProps) {
 					<span>Feedback</span>
 				</NavDropdownItem>
 				<NavDropdownItem asChild className="text-white/80 hover:text-white">
-					<a href={DISCORD_URL} target="_blank" rel="noopener noreferrer" onClick={playClick}>
+					<a href={COURSE_DISCORD_URL} target="_blank" rel="noopener noreferrer" onClick={playClick}>
 						<DiscordLogoIcon size={16} weight="fill" />
-						<span>Discord</span>
+						<span>Course Discord</span>
 					</a>
 				</NavDropdownItem>
 				<DropdownMenuSeparator className="bg-[var(--border-subtle)]" />

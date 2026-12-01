@@ -1,0 +1,421 @@
+{
+	"wordTimings": [
+		{
+			"index": 0,
+			"word": "Tip",
+			"start": 0.375,
+			"end": 0.825
+		},
+		{
+			"index": 1,
+			"word": "System",
+			"start": 1.595,
+			"end": 1.97
+		},
+		{
+			"index": 2,
+			"word": "messages",
+			"start": 1.97,
+			"end": 2.545
+		},
+		{
+			"index": 3,
+			"word": "have",
+			"start": 2.545,
+			"end": 2.708
+		},
+		{
+			"index": 4,
+			"word": "a",
+			"start": 2.708,
+			"end": 2.808
+		},
+		{
+			"index": 5,
+			"word": "significant",
+			"start": 2.808,
+			"end": 3.445
+		},
+		{
+			"index": 6,
+			"word": "impact",
+			"start": 3.445,
+			"end": 3.958
+		},
+		{
+			"index": 7,
+			"word": "on",
+			"start": 3.958,
+			"end": 4.058
+		},
+		{
+			"index": 8,
+			"word": "the",
+			"start": 4.058,
+			"end": 4.145
+		},
+		{
+			"index": 9,
+			"word": "model's",
+			"start": 4.145,
+			"end": 4.545
+		},
+		{
+			"index": 10,
+			"word": "behavior.",
+			"start": 4.545,
+			"end": 5.708
+		},
+		{
+			"index": 11,
+			"word": "They",
+			"start": 5.708,
+			"end": 5.895
+		},
+		{
+			"index": 12,
+			"word": "are",
+			"start": 5.895,
+			"end": 5.983
+		},
+		{
+			"index": 13,
+			"word": "the",
+			"start": 5.983,
+			"end": 6.12
+		},
+		{
+			"index": 14,
+			"word": "first",
+			"start": 6.12,
+			"end": 6.495
+		},
+		{
+			"index": 15,
+			"word": "message",
+			"start": 6.495,
+			"end": 6.908
+		},
+		{
+			"index": 16,
+			"word": "in",
+			"start": 6.908,
+			"end": 6.983
+		},
+		{
+			"index": 17,
+			"word": "the",
+			"start": 6.983,
+			"end": 7.07
+		},
+		{
+			"index": 18,
+			"word": "conversation",
+			"start": 7.07,
+			"end": 8.17
+		},
+		{
+			"index": 19,
+			"word": "and",
+			"start": 8.17,
+			"end": 8.308
+		},
+		{
+			"index": 20,
+			"word": "they",
+			"start": 8.308,
+			"end": 8.458
+		},
+		{
+			"index": 21,
+			"word": "set",
+			"start": 8.458,
+			"end": 8.683
+		},
+		{
+			"index": 22,
+			"word": "the",
+			"start": 8.683,
+			"end": 8.782
+		},
+		{
+			"index": 23,
+			"word": "tone",
+			"start": 8.782,
+			"end": 9.17
+		},
+		{
+			"index": 24,
+			"word": "for",
+			"start": 9.17,
+			"end": 9.282
+		},
+		{
+			"index": 25,
+			"word": "the",
+			"start": 9.282,
+			"end": 9.42
+		},
+		{
+			"index": 26,
+			"word": "entire",
+			"start": 9.42,
+			"end": 9.97
+		},
+		{
+			"index": 27,
+			"word": "conversation.",
+			"start": 9.97,
+			"end": 11.333
+		},
+		{
+			"index": 28,
+			"word": "They",
+			"start": 11.333,
+			"end": 11.52
+		},
+		{
+			"index": 29,
+			"word": "should",
+			"start": 11.52,
+			"end": 11.658
+		},
+		{
+			"index": 30,
+			"word": "be",
+			"start": 11.658,
+			"end": 11.795
+		},
+		{
+			"index": 31,
+			"word": "specific,",
+			"start": 11.795,
+			"end": 12.783
+		},
+		{
+			"index": 32,
+			"word": "set",
+			"start": 12.783,
+			"end": 13.02
+		},
+		{
+			"index": 33,
+			"word": "boundaries,",
+			"start": 13.02,
+			"end": 13.895
+		},
+		{
+			"index": 34,
+			"word": "provide",
+			"start": 13.895,
+			"end": 14.32
+		},
+		{
+			"index": 35,
+			"word": "context,",
+			"start": 14.32,
+			"end": 15.145
+		},
+		{
+			"index": 36,
+			"word": "and",
+			"start": 15.145,
+			"end": 15.27
+		},
+		{
+			"index": 37,
+			"word": "use",
+			"start": 15.27,
+			"end": 15.52
+		},
+		{
+			"index": 38,
+			"word": "examples.",
+			"start": 15.52,
+			"end": 16.62
+		},
+		{
+			"index": 39,
+			"word": "Multi-Turn",
+			"start": 17.165,
+			"end": 17.765
+		},
+		{
+			"index": 40,
+			"word": "Conversations",
+			"start": 17.765,
+			"end": 18.865
+		},
+		{
+			"index": 41,
+			"word": "SmolLM3",
+			"start": 19.51,
+			"end": 21.01
+		},
+		{
+			"index": 42,
+			"word": "can",
+			"start": 21.01,
+			"end": 21.185
+		},
+		{
+			"index": 43,
+			"word": "maintain",
+			"start": 21.185,
+			"end": 21.71
+		},
+		{
+			"index": 44,
+			"word": "context",
+			"start": 21.71,
+			"end": 22.385
+		},
+		{
+			"index": 45,
+			"word": "across",
+			"start": 22.385,
+			"end": 22.81
+		},
+		{
+			"index": 46,
+			"word": "multiple",
+			"start": 22.81,
+			"end": 23.31
+		},
+		{
+			"index": 47,
+			"word": "conversation",
+			"start": 23.31,
+			"end": 24.01
+		},
+		{
+			"index": 48,
+			"word": "turns.",
+			"start": 24.01,
+			"end": 25.048
+		},
+		{
+			"index": 49,
+			"word": "Each",
+			"start": 25.048,
+			"end": 25.373
+		},
+		{
+			"index": 50,
+			"word": "message",
+			"start": 25.373,
+			"end": 25.873
+		},
+		{
+			"index": 51,
+			"word": "builds",
+			"start": 25.873,
+			"end": 26.26
+		},
+		{
+			"index": 52,
+			"word": "upon",
+			"start": 26.26,
+			"end": 26.573
+		},
+		{
+			"index": 53,
+			"word": "the",
+			"start": 26.573,
+			"end": 26.66
+		},
+		{
+			"index": 54,
+			"word": "previous",
+			"start": 26.66,
+			"end": 27.085
+		},
+		{
+			"index": 55,
+			"word": "context.",
+			"start": 27.085,
+			"end": 28.235
+		},
+		{
+			"index": 56,
+			"word": "For",
+			"start": 28.235,
+			"end": 28.373
+		},
+		{
+			"index": 57,
+			"word": "example,",
+			"start": 28.373,
+			"end": 29.235
+		},
+		{
+			"index": 58,
+			"word": "the",
+			"start": 29.235,
+			"end": 29.373
+		},
+		{
+			"index": 59,
+			"word": "following",
+			"start": 29.373,
+			"end": 29.873
+		},
+		{
+			"index": 60,
+			"word": "code",
+			"start": 29.873,
+			"end": 30.298
+		},
+		{
+			"index": 61,
+			"word": "creates",
+			"start": 30.298,
+			"end": 30.673
+		},
+		{
+			"index": 62,
+			"word": "a",
+			"start": 30.673,
+			"end": 30.735
+		},
+		{
+			"index": 63,
+			"word": "conversation",
+			"start": 30.735,
+			"end": 31.585
+		},
+		{
+			"index": 64,
+			"word": "with",
+			"start": 31.585,
+			"end": 31.723
+		},
+		{
+			"index": 65,
+			"word": "a",
+			"start": 31.723,
+			"end": 31.823
+		},
+		{
+			"index": 66,
+			"word": "helpful",
+			"start": 31.823,
+			"end": 32.285
+		},
+		{
+			"index": 67,
+			"word": "programming",
+			"start": 32.285,
+			"end": 32.835
+		},
+		{
+			"index": 68,
+			"word": "tutor:",
+			"start": 32.835,
+			"end": 33.635
+		}
+	],
+	"textHash": "b3886caab5eec4c9",
+	"wordCount": 69,
+	"source": "generated"
+}

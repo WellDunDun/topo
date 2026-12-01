@@ -1,0 +1,369 @@
+{
+	"id": "chat-templates-17",
+	"title": "Practical Applications (Part 2)",
+	"text": "2. Code Completion:",
+	"code": "# Guide the model to complete code\nmessages = [\n    {\"role\": \"user\", \"content\": \"Write a Python function to calculate factorial\"},\n    {\"role\": \"assistant\", \"content\": \"def factorial(n):\\n    if n == 0:\\n        return 1\\n    else:\\n        return n * \"}\n]\n\n# Model will complete the recursive call",
+	"contentHash": "0ffe8a38f74c39c3",
+	"wordTimings": [
+		{
+			"word": "2.",
+			"start": 0.3,
+			"end": 0.475,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Code",
+			"start": 0.475,
+			"end": 0.725,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Completion:",
+			"start": 0.725,
+			"end": 1.75,
+			"style": {
+				"bold": true
+			}
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-guide-the-model-to-compl-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Guide the model to complete code",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-messages-1": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "messages ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " [",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-role-user-content-write--2": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    {",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"role\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"user\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ", ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"content\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"Write a Python function to calculate factorial\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "},",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-role-assistant-content-d-3": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    {",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"role\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"assistant\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ", ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"content\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"def factorial(n):",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "\\n",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "    if n == 0:",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "\\n",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "        return 1",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "\\n",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "    else:",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "\\n",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "        return n * \"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "}",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-4": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "]",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-5": {
+					"parts": {
+						"auto-line-5-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-5-empty"
+					]
+				},
+				"auto-model-will-complete-the--6": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Model will complete the recursive call",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-guide-the-model-to-compl-0",
+					"auto-messages-1",
+					"auto-role-user-content-write--2",
+					"auto-role-assistant-content-d-3",
+					"auto-line-4",
+					"auto-line-5",
+					"auto-model-will-complete-the--6"
+				],
+				"state": {
+					"auto-guide-the-model-to-compl-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-messages-1": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-role-user-content-write--2": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-role-assistant-content-d-3": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-4": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-5": {
+						"parts": {
+							"auto-line-5-empty": true
+						},
+						"entering": true
+					},
+					"auto-model-will-complete-the--6": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 3
+	},
+	"groupId": "chat-templates",
+	"groupTitle": "Chat Templates",
+	"isFirstInGroup": false,
+	"audioFile": "chat-templates-17.f59b957d.webm"
+}

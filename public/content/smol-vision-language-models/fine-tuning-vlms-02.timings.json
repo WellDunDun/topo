@@ -1,0 +1,571 @@
+{
+	"wordTimings": [
+		{
+			"index": 0,
+			"word": "Supervised",
+			"start": 0.3,
+			"end": 0.85
+		},
+		{
+			"index": 1,
+			"word": "Fine-Tuning",
+			"start": 0.85,
+			"end": 1.588
+		},
+		{
+			"index": 2,
+			"word": "(SFT)",
+			"start": 1.588,
+			"end": 2.7
+		},
+		{
+			"index": 3,
+			"word": "SFT",
+			"start": 3.195,
+			"end": 3.933
+		},
+		{
+			"index": 4,
+			"word": "adapts",
+			"start": 3.933,
+			"end": 4.333
+		},
+		{
+			"index": 5,
+			"word": "a",
+			"start": 4.333,
+			"end": 4.395
+		},
+		{
+			"index": 6,
+			"word": "pre-trained",
+			"start": 4.395,
+			"end": 5.008
+		},
+		{
+			"index": 7,
+			"word": "VLM",
+			"start": 5.008,
+			"end": 5.733
+		},
+		{
+			"index": 8,
+			"word": "to",
+			"start": 5.733,
+			"end": 5.833
+		},
+		{
+			"index": 9,
+			"word": "a",
+			"start": 5.833,
+			"end": 5.895
+		},
+		{
+			"index": 10,
+			"word": "specific",
+			"start": 5.895,
+			"end": 6.395
+		},
+		{
+			"index": 11,
+			"word": "task",
+			"start": 6.395,
+			"end": 7.045
+		},
+		{
+			"index": 12,
+			"word": "using",
+			"start": 7.045,
+			"end": 7.408
+		},
+		{
+			"index": 13,
+			"word": "labeled",
+			"start": 7.408,
+			"end": 7.845
+		},
+		{
+			"index": 14,
+			"word": "datasets",
+			"start": 7.845,
+			"end": 8.42
+		},
+		{
+			"index": 15,
+			"word": "(image-text",
+			"start": 8.42,
+			"end": 9.045
+		},
+		{
+			"index": 16,
+			"word": "pairs).",
+			"start": 9.045,
+			"end": 10.108
+		},
+		{
+			"index": 17,
+			"word": "Examples",
+			"start": 10.108,
+			"end": 10.72
+		},
+		{
+			"index": 18,
+			"word": "include:",
+			"start": 10.72,
+			"end": 11.62
+		},
+		{
+			"index": 19,
+			"word": "Visual",
+			"start": 12.14,
+			"end": 12.465
+		},
+		{
+			"index": 20,
+			"word": "question",
+			"start": 12.465,
+			"end": 12.89
+		},
+		{
+			"index": 21,
+			"word": "answering",
+			"start": 12.89,
+			"end": 13.553
+		},
+		{
+			"index": 22,
+			"word": "(VQA)",
+			"start": 13.553,
+			"end": 14.665
+		},
+		{
+			"index": 23,
+			"word": "Image",
+			"start": 15.235,
+			"end": 15.535
+		},
+		{
+			"index": 24,
+			"word": "captioning",
+			"start": 15.535,
+			"end": 16.385
+		},
+		{
+			"index": 25,
+			"word": "Chart",
+			"start": 17.055,
+			"end": 17.405
+		},
+		{
+			"index": 26,
+			"word": "or",
+			"start": 17.405,
+			"end": 17.53
+		},
+		{
+			"index": 27,
+			"word": "diagram",
+			"start": 17.53,
+			"end": 18.018
+		},
+		{
+			"index": 28,
+			"word": "interpretation",
+			"start": 18.018,
+			"end": 19.08
+		},
+		{
+			"index": 29,
+			"word": "When",
+			"start": 19.7,
+			"end": 19.825
+		},
+		{
+			"index": 30,
+			"word": "to",
+			"start": 19.825,
+			"end": 19.925
+		},
+		{
+			"index": 31,
+			"word": "Use",
+			"start": 19.925,
+			"end": 20.213
+		},
+		{
+			"index": 32,
+			"word": "SFT",
+			"start": 20.213,
+			"end": 21.1
+		},
+		{
+			"index": 33,
+			"word": "Specialize",
+			"start": 21.745,
+			"end": 22.32
+		},
+		{
+			"index": 34,
+			"word": "a",
+			"start": 22.32,
+			"end": 22.432
+		},
+		{
+			"index": 35,
+			"word": "VLM",
+			"start": 22.432,
+			"end": 23.395
+		},
+		{
+			"index": 36,
+			"word": "in",
+			"start": 23.395,
+			"end": 23.508
+		},
+		{
+			"index": 37,
+			"word": "a",
+			"start": 23.508,
+			"end": 23.57
+		},
+		{
+			"index": 38,
+			"word": "domain",
+			"start": 23.57,
+			"end": 24.033
+		},
+		{
+			"index": 39,
+			"word": "where",
+			"start": 24.033,
+			"end": 24.158
+		},
+		{
+			"index": 40,
+			"word": "the",
+			"start": 24.158,
+			"end": 24.245
+		},
+		{
+			"index": 41,
+			"word": "base",
+			"start": 24.245,
+			"end": 24.57
+		},
+		{
+			"index": 42,
+			"word": "model",
+			"start": 24.57,
+			"end": 24.945
+		},
+		{
+			"index": 43,
+			"word": "struggles.",
+			"start": 24.945,
+			"end": 25.895
+		},
+		{
+			"index": 44,
+			"word": "Learn",
+			"start": 26.415,
+			"end": 26.69
+		},
+		{
+			"index": 45,
+			"word": "domain-specific",
+			"start": 26.69,
+			"end": 27.565
+		},
+		{
+			"index": 46,
+			"word": "vocabulary",
+			"start": 27.565,
+			"end": 28.54
+		},
+		{
+			"index": 47,
+			"word": "or",
+			"start": 28.54,
+			"end": 28.715
+		},
+		{
+			"index": 48,
+			"word": "visual",
+			"start": 28.715,
+			"end": 29.04
+		},
+		{
+			"index": 49,
+			"word": "patterns.",
+			"start": 29.04,
+			"end": 29.965
+		},
+		{
+			"index": 50,
+			"word": "Limitations",
+			"start": 30.585,
+			"end": 31.685
+		},
+		{
+			"index": 51,
+			"word": "Requires",
+			"start": 32.355,
+			"end": 32.83
+		},
+		{
+			"index": 52,
+			"word": "high-quality,",
+			"start": 32.83,
+			"end": 33.743
+		},
+		{
+			"index": 53,
+			"word": "labeled",
+			"start": 33.743,
+			"end": 34.13
+		},
+		{
+			"index": 54,
+			"word": "datasets.",
+			"start": 34.13,
+			"end": 35.155
+		},
+		{
+			"index": 55,
+			"word": "Can",
+			"start": 35.65,
+			"end": 35.788
+		},
+		{
+			"index": 56,
+			"word": "be",
+			"start": 35.788,
+			"end": 35.938
+		},
+		{
+			"index": 57,
+			"word": "computationally",
+			"start": 35.938,
+			"end": 36.8
+		},
+		{
+			"index": 58,
+			"word": "intensive.",
+			"start": 36.8,
+			"end": 37.875
+		},
+		{
+			"index": 59,
+			"word": "Risk",
+			"start": 38.395,
+			"end": 38.633
+		},
+		{
+			"index": 60,
+			"word": "of",
+			"start": 38.633,
+			"end": 38.72
+		},
+		{
+			"index": 61,
+			"word": "overfitting",
+			"start": 38.72,
+			"end": 39.457
+		},
+		{
+			"index": 62,
+			"word": "if",
+			"start": 39.457,
+			"end": 39.62
+		},
+		{
+			"index": 63,
+			"word": "fine-tuning",
+			"start": 39.62,
+			"end": 40.245
+		},
+		{
+			"index": 64,
+			"word": "is",
+			"start": 40.245,
+			"end": 40.408
+		},
+		{
+			"index": 65,
+			"word": "too",
+			"start": 40.408,
+			"end": 40.62
+		},
+		{
+			"index": 66,
+			"word": "narrow.",
+			"start": 40.62,
+			"end": 41.42
+		},
+		{
+			"index": 67,
+			"word": "Usage",
+			"start": 42.015,
+			"end": 42.415
+		},
+		{
+			"index": 68,
+			"word": "Example",
+			"start": 42.415,
+			"end": 43.19
+		},
+		{
+			"index": 69,
+			"word": "The",
+			"start": 43.835,
+			"end": 43.973
+		},
+		{
+			"index": 70,
+			"word": "SFTTrainer",
+			"start": 43.973,
+			"end": 45.048
+		},
+		{
+			"index": 71,
+			"word": "supports",
+			"start": 45.048,
+			"end": 45.548
+		},
+		{
+			"index": 72,
+			"word": "training",
+			"start": 45.548,
+			"end": 46.023
+		},
+		{
+			"index": 73,
+			"word": "VLMs",
+			"start": 46.023,
+			"end": 46.735
+		},
+		{
+			"index": 74,
+			"word": "directly.",
+			"start": 46.735,
+			"end": 47.823
+		},
+		{
+			"index": 75,
+			"word": "Your",
+			"start": 47.823,
+			"end": 48.035
+		},
+		{
+			"index": 76,
+			"word": "dataset",
+			"start": 48.035,
+			"end": 48.535
+		},
+		{
+			"index": 77,
+			"word": "should",
+			"start": 48.535,
+			"end": 48.673
+		},
+		{
+			"index": 78,
+			"word": "include",
+			"start": 48.673,
+			"end": 49.16
+		},
+		{
+			"index": 79,
+			"word": "an",
+			"start": 49.16,
+			"end": 49.26
+		},
+		{
+			"index": 80,
+			"word": "additional",
+			"start": 49.26,
+			"end": 49.835
+		},
+		{
+			"index": 81,
+			"word": "images",
+			"start": 49.835,
+			"end": 50.285
+		},
+		{
+			"index": 82,
+			"word": "column",
+			"start": 50.285,
+			"end": 50.935
+		},
+		{
+			"index": 83,
+			"word": "containing",
+			"start": 50.935,
+			"end": 51.473
+		},
+		{
+			"index": 84,
+			"word": "the",
+			"start": 51.473,
+			"end": 51.56
+		},
+		{
+			"index": 85,
+			"word": "visual",
+			"start": 51.56,
+			"end": 51.96
+		},
+		{
+			"index": 86,
+			"word": "inputs.",
+			"start": 51.96,
+			"end": 53.048
+		},
+		{
+			"index": 87,
+			"word": "See",
+			"start": 53.048,
+			"end": 53.335
+		},
+		{
+			"index": 88,
+			"word": "the",
+			"start": 53.335,
+			"end": 53.435
+		},
+		{
+			"index": 89,
+			"word": "dataset",
+			"start": 53.435,
+			"end": 53.973
+		},
+		{
+			"index": 90,
+			"word": "format",
+			"start": 53.973,
+			"end": 54.41
+		},
+		{
+			"index": 91,
+			"word": "docs",
+			"start": 54.41,
+			"end": 54.785
+		},
+		{
+			"index": 92,
+			"word": "for",
+			"start": 54.785,
+			"end": 54.91
+		},
+		{
+			"index": 93,
+			"word": "details.",
+			"start": 54.91,
+			"end": 55.885
+		}
+	],
+	"textHash": "75ff04e4a0288ab1",
+	"wordCount": 94,
+	"source": "generated"
+}

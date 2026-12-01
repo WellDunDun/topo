@@ -1,0 +1,754 @@
+{
+	"id": "welcome-to-the-fine-tuning-course-05",
+	"title": "I found a bug, or I want to improve the course",
+	"text": "I found a bug, or I want to improve the course Contributions are welcome 🤗 If you found a bug 🐛 in a notebook, please open an issue and describe the problem. If you want to improve the course, you can open a Pull Request. If you want to add a full section or a new unit, the best is to open an issue and describe what content you want to add before starting to write it so that we can guide you. I still have questions Please ask your question in our discord server #fine-tuning-course-questions. Now that you have all the information, let's get on board ⛵",
+	"code": "",
+	"resources": [
+		{
+			"label": "open an issue",
+			"url": "https://github.com/huggingface/smol-course/issues/new"
+		},
+		{
+			"label": "open a Pull Request",
+			"url": "https://github.com/huggingface/smol-course/pulls"
+		}
+	],
+	"contentHash": "599e73bd3c228246",
+	"wordTimings": [
+		{
+			"word": "I",
+			"start": 0.25,
+			"end": 0.375,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "found",
+			"start": 0.375,
+			"end": 0.638,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "a",
+			"start": 0.638,
+			"end": 0.7,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "bug,",
+			"start": 0.7,
+			"end": 1.3,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "or",
+			"start": 1.3,
+			"end": 1.413,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "I",
+			"start": 1.413,
+			"end": 1.513,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "want",
+			"start": 1.513,
+			"end": 1.663,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "to",
+			"start": 1.663,
+			"end": 1.738,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "improve",
+			"start": 1.738,
+			"end": 2.063,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "the",
+			"start": 2.063,
+			"end": 2.15,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "course",
+			"start": 2.15,
+			"end": 2.525,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Contributions",
+			"start": 3.195,
+			"end": 4.02,
+			"paragraphBreak": true
+		},
+		{
+			"word": "are",
+			"start": 4.02,
+			"end": 4.17
+		},
+		{
+			"word": "welcome",
+			"start": 4.17,
+			"end": 4.895,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "🤗",
+			"start": 5.12,
+			"end": 5.12
+		},
+		{
+			"word": "If",
+			"start": 5.49,
+			"end": 5.64,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "you",
+			"start": 5.64,
+			"end": 5.765
+		},
+		{
+			"word": "found",
+			"start": 5.765,
+			"end": 6.028,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "a",
+			"start": 6.028,
+			"end": 6.09,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "bug",
+			"start": 6.09,
+			"end": 6.353,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "🐛",
+			"start": 6.353,
+			"end": 6.353,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "in",
+			"start": 6.353,
+			"end": 6.428,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "a",
+			"start": 6.428,
+			"end": 6.49,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "notebook,",
+			"start": 6.49,
+			"end": 7.303,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "please",
+			"start": 7.303,
+			"end": 7.64
+		},
+		{
+			"word": "open",
+			"start": 7.64,
+			"end": 7.928
+		},
+		{
+			"word": "an",
+			"start": 7.928,
+			"end": 8.015
+		},
+		{
+			"word": "issue",
+			"start": 8.015,
+			"end": 8.503
+		},
+		{
+			"word": "and",
+			"start": 8.503,
+			"end": 8.628
+		},
+		{
+			"word": "describe",
+			"start": 8.628,
+			"end": 9.028,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "the",
+			"start": 9.028,
+			"end": 9.115,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "problem.",
+			"start": 9.115,
+			"end": 10.015,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "If",
+			"start": 10.485,
+			"end": 10.66,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "you",
+			"start": 10.66,
+			"end": 10.785
+		},
+		{
+			"word": "want",
+			"start": 10.785,
+			"end": 10.985,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "to",
+			"start": 10.985,
+			"end": 11.073,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "improve",
+			"start": 11.073,
+			"end": 11.473,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "the",
+			"start": 11.473,
+			"end": 11.56,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "course,",
+			"start": 11.56,
+			"end": 12.26,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "you",
+			"start": 12.26,
+			"end": 12.385
+		},
+		{
+			"word": "can",
+			"start": 12.385,
+			"end": 12.51
+		},
+		{
+			"word": "open",
+			"start": 12.51,
+			"end": 12.798
+		},
+		{
+			"word": "a",
+			"start": 12.798,
+			"end": 12.86
+		},
+		{
+			"word": "Pull",
+			"start": 12.86,
+			"end": 13.11
+		},
+		{
+			"word": "Request.",
+			"start": 13.11,
+			"end": 14.06
+		},
+		{
+			"word": "If",
+			"start": 14.53,
+			"end": 14.68,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "you",
+			"start": 14.68,
+			"end": 14.78
+		},
+		{
+			"word": "want",
+			"start": 14.78,
+			"end": 14.968,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "to",
+			"start": 14.968,
+			"end": 15.093,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "add",
+			"start": 15.093,
+			"end": 15.317,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "a",
+			"start": 15.317,
+			"end": 15.393,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "full",
+			"start": 15.393,
+			"end": 15.643,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "section",
+			"start": 15.643,
+			"end": 16.33,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "or",
+			"start": 16.33,
+			"end": 16.505,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "a",
+			"start": 16.505,
+			"end": 16.605,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "new",
+			"start": 16.605,
+			"end": 16.78,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "unit,",
+			"start": 16.78,
+			"end": 17.58,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "the",
+			"start": 17.58,
+			"end": 17.718
+		},
+		{
+			"word": "best",
+			"start": 17.718,
+			"end": 18.105
+		},
+		{
+			"word": "is",
+			"start": 18.105,
+			"end": 18.255
+		},
+		{
+			"word": "to",
+			"start": 18.255,
+			"end": 18.393
+		},
+		{
+			"word": "open",
+			"start": 18.393,
+			"end": 18.693
+		},
+		{
+			"word": "an",
+			"start": 18.693,
+			"end": 18.818
+		},
+		{
+			"word": "issue",
+			"start": 18.818,
+			"end": 19.455
+		},
+		{
+			"word": "and",
+			"start": 19.455,
+			"end": 19.593
+		},
+		{
+			"word": "describe",
+			"start": 19.593,
+			"end": 20.155,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "what",
+			"start": 20.155,
+			"end": 20.355,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "content",
+			"start": 20.355,
+			"end": 20.83,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "you",
+			"start": 20.83,
+			"end": 20.93,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "want",
+			"start": 20.93,
+			"end": 21.118,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "to",
+			"start": 21.118,
+			"end": 21.243,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "add",
+			"start": 21.243,
+			"end": 21.555,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "before",
+			"start": 21.555,
+			"end": 21.88,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "starting",
+			"start": 21.88,
+			"end": 22.255,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "to",
+			"start": 22.255,
+			"end": 22.38,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "write",
+			"start": 22.38,
+			"end": 22.63,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "it",
+			"start": 22.63,
+			"end": 23.005,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "so",
+			"start": 23.005,
+			"end": 23.167,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "that",
+			"start": 23.167,
+			"end": 23.305,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "we",
+			"start": 23.305,
+			"end": 23.455,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "can",
+			"start": 23.455,
+			"end": 23.63,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "guide",
+			"start": 23.63,
+			"end": 23.93,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "you.",
+			"start": 23.93,
+			"end": 24.555,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "I",
+			"start": 25.05,
+			"end": 25.175,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "still",
+			"start": 25.175,
+			"end": 25.375,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "have",
+			"start": 25.375,
+			"end": 25.575,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "questions",
+			"start": 25.575,
+			"end": 26.4,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Please",
+			"start": 27.02,
+			"end": 27.357,
+			"paragraphBreak": true
+		},
+		{
+			"word": "ask",
+			"start": 27.357,
+			"end": 27.607
+		},
+		{
+			"word": "your",
+			"start": 27.607,
+			"end": 27.72
+		},
+		{
+			"word": "question",
+			"start": 27.72,
+			"end": 28.482
+		},
+		{
+			"word": "in",
+			"start": 28.482,
+			"end": 28.583
+		},
+		{
+			"word": "our",
+			"start": 28.583,
+			"end": 28.72
+		},
+		{
+			"word": "discord",
+			"start": 28.72,
+			"end": 29.195
+		},
+		{
+			"word": "server",
+			"start": 29.195,
+			"end": 29.558
+		},
+		{
+			"word": "#fine-tuning-course-questions.",
+			"start": 29.558,
+			"end": 31.345
+		},
+		{
+			"word": "Now",
+			"start": 31.865,
+			"end": 32.053,
+			"paragraphBreak": true
+		},
+		{
+			"word": "that",
+			"start": 32.053,
+			"end": 32.165
+		},
+		{
+			"word": "you",
+			"start": 32.165,
+			"end": 32.265
+		},
+		{
+			"word": "have",
+			"start": 32.265,
+			"end": 32.465
+		},
+		{
+			"word": "all",
+			"start": 32.465,
+			"end": 32.627
+		},
+		{
+			"word": "the",
+			"start": 32.627,
+			"end": 32.703
+		},
+		{
+			"word": "information,",
+			"start": 32.703,
+			"end": 33.59
+		},
+		{
+			"word": "let's",
+			"start": 33.59,
+			"end": 33.865
+		},
+		{
+			"word": "get",
+			"start": 33.865,
+			"end": 34.003
+		},
+		{
+			"word": "on",
+			"start": 34.003,
+			"end": 34.19
+		},
+		{
+			"word": "board",
+			"start": 34.19,
+			"end": 34.815
+		},
+		{
+			"word": "⛵",
+			"start": 35.09,
+			"end": 35.09
+		}
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 108
+	},
+	"groupId": "welcome-to-the-fine-tuning-course",
+	"groupTitle": "Welcome to the Fine-Tuning Course",
+	"isFirstInGroup": false,
+	"audioFile": "welcome-to-the-fine-tuning-course-05.ea896856.webm"
+}

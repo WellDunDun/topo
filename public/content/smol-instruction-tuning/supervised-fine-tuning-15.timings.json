@@ -1,0 +1,37 @@
+{
+	"wordTimings": [
+		{
+			"index": 0,
+			"word": "Expected",
+			"start": 0.275,
+			"end": 0.825
+		},
+		{
+			"index": 1,
+			"word": "dataset",
+			"start": 0.825,
+			"end": 1.25
+		},
+		{
+			"index": 2,
+			"word": "type",
+			"start": 1.25,
+			"end": 1.55
+		},
+		{
+			"index": 3,
+			"word": "and",
+			"start": 1.55,
+			"end": 1.675
+		},
+		{
+			"index": 4,
+			"word": "format.",
+			"start": 1.675,
+			"end": 2.5
+		}
+	],
+	"textHash": "e394d3a25d73b516",
+	"wordCount": 5,
+	"source": "generated"
+}

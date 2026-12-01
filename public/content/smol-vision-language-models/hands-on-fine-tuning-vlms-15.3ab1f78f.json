@@ -1,0 +1,246 @@
+{
+	"id": "hands-on-fine-tuning-vlms-15",
+	"title": "Format the Dataset (Part 2)",
+	"text": "Now, let’s format the data using the chatbot structure. This will set up the interactions for the model.",
+	"code": "train_dataset = [format_data(sample) for sample in train_dataset]\neval_dataset = [format_data(sample) for sample in eval_dataset]",
+	"contentHash": "b7c72aa2b6385bce",
+	"wordTimings": [
+		{
+			"word": "Now,",
+			"start": 0.3,
+			"end": 0.788
+		},
+		{
+			"word": "let’s",
+			"start": 0.788,
+			"end": 1.075
+		},
+		{
+			"word": "format",
+			"start": 1.075,
+			"end": 1.463
+		},
+		{
+			"word": "the",
+			"start": 1.463,
+			"end": 1.55
+		},
+		{
+			"word": "data",
+			"start": 1.55,
+			"end": 1.988
+		},
+		{
+			"word": "using",
+			"start": 1.988,
+			"end": 2.288
+		},
+		{
+			"word": "the",
+			"start": 2.288,
+			"end": 2.388
+		},
+		{
+			"word": "chatbot",
+			"start": 2.388,
+			"end": 2.85
+		},
+		{
+			"word": "structure.",
+			"start": 2.85,
+			"end": 3.863
+		},
+		{
+			"word": "This",
+			"start": 3.863,
+			"end": 4.1
+		},
+		{
+			"word": "will",
+			"start": 4.1,
+			"end": 4.288
+		},
+		{
+			"word": "set",
+			"start": 4.288,
+			"end": 4.488
+		},
+		{
+			"word": "up",
+			"start": 4.488,
+			"end": 4.613
+		},
+		{
+			"word": "the",
+			"start": 4.613,
+			"end": 4.688
+		},
+		{
+			"word": "interactions",
+			"start": 4.688,
+			"end": 5.35
+		},
+		{
+			"word": "for",
+			"start": 5.35,
+			"end": 5.463
+		},
+		{
+			"word": "the",
+			"start": 5.463,
+			"end": 5.55
+		},
+		{
+			"word": "model.",
+			"start": 5.55,
+			"end": 6.35
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-train-dataset-format-dat-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "train_dataset ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " [format_data(sample) ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "for",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " sample ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "in",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " train_dataset]",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-eval-dataset-format-data-1": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "eval_dataset ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " [format_data(sample) ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "for",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " sample ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "in",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " eval_dataset]",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-train-dataset-format-dat-0",
+					"auto-eval-dataset-format-data-1"
+				],
+				"state": {
+					"auto-train-dataset-format-dat-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-eval-dataset-format-data-1": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 18
+	},
+	"groupId": "hands-on-fine-tuning-vlms",
+	"groupTitle": "Hands-On Fine-Tuning VLMs",
+	"isFirstInGroup": false,
+	"audioFile": "hands-on-fine-tuning-vlms-15.90b65dc7.webm"
+}

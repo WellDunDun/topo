@@ -1,0 +1,1054 @@
+{
+	"id": "introduction-to-instruction-tuning-02",
+	"title": "Why SmolLM3 for Learning?",
+	"text": "Why SmolLM3 for Learning? SmolLM3 is perfect for learning instruction tuning because it: Fits in a single GPU at a reasonable cost Achieves competitive performance Supports multilingual conversations Supports extended context length up to 8k tokens (with some variants supporting longer contexts up to 128k tokens) Features dual-mode reasoning with explicit thinking capabilities Comes with complete training recipes so you understand exactly how it was built Module Overview In this comprehensive module, we will explore four key areas: Chat Templates Chat templates are the foundation of instruction tuning - they structure interactions between users and AI models, ensuring consistent and contextually appropriate responses. You'll learn: How SmolLM3's chat template works Converting conversations to the proper format Working with system prompts and multi-turn conversations Using the Transformers library's built-in template support For detailed information, see Chat Templates. Supervised Fine-Tuning (SFT) Supervised Fine-Tuning is the core technique for adapting pre-trained models to follow instructions. You'll master: The theory behind SFT and when to use it Working with the SmolTalk2 dataset Using TRL's SFTTrainer for efficient training Best practices for data preparation and training configuration For a comprehensive guide, see Supervised Fine-Tuning.",
+	"code": "",
+	"resources": [
+		{
+			"label": "SmolLM3",
+			"url": "https://hf.co/blog/smollm3"
+		},
+		{
+			"label": "Chat Templates",
+			"url": "https://github.com/huggingface/smol-course/blob/b712705327d1204353a1209e991334d441b4de7e/units/en/unit1/2.md"
+		},
+		{
+			"label": "SFTTrainer",
+			"url": "https://huggingface.co/docs/trl/en/sft_trainer"
+		},
+		{
+			"label": "Supervised Fine-Tuning",
+			"url": "https://github.com/huggingface/smol-course/blob/b712705327d1204353a1209e991334d441b4de7e/units/en/unit1/3.md"
+		}
+	],
+	"contentHash": "a41b335ae9ddb887",
+	"wordTimings": [
+		{
+			"word": "Why",
+			"start": 0.275,
+			"end": 0.475,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "SmolLM3",
+			"start": 0.475,
+			"end": 1.425,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "for",
+			"start": 1.425,
+			"end": 1.55,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Learning?",
+			"start": 1.55,
+			"end": 2.375,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "SmolLM3",
+			"start": 2.895,
+			"end": 4.27,
+			"paragraphBreak": true
+		},
+		{
+			"word": "is",
+			"start": 4.27,
+			"end": 4.445
+		},
+		{
+			"word": "perfect",
+			"start": 4.445,
+			"end": 4.895
+		},
+		{
+			"word": "for",
+			"start": 4.895,
+			"end": 5.045
+		},
+		{
+			"word": "learning",
+			"start": 5.045,
+			"end": 5.395
+		},
+		{
+			"word": "instruction",
+			"start": 5.395,
+			"end": 5.97
+		},
+		{
+			"word": "tuning",
+			"start": 5.97,
+			"end": 6.408
+		},
+		{
+			"word": "because",
+			"start": 6.408,
+			"end": 6.808
+		},
+		{
+			"word": "it:",
+			"start": 6.808,
+			"end": 7.395
+		},
+		{
+			"word": "Fits",
+			"start": 7.89,
+			"end": 8.14,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "in",
+			"start": 8.14,
+			"end": 8.228
+		},
+		{
+			"word": "a",
+			"start": 8.228,
+			"end": 8.328
+		},
+		{
+			"word": "single",
+			"start": 8.328,
+			"end": 8.703
+		},
+		{
+			"word": "GPU",
+			"start": 8.703,
+			"end": 9.49
+		},
+		{
+			"word": "at",
+			"start": 9.49,
+			"end": 9.603
+		},
+		{
+			"word": "a",
+			"start": 9.603,
+			"end": 9.703
+		},
+		{
+			"word": "reasonable",
+			"start": 9.703,
+			"end": 10.265
+		},
+		{
+			"word": "cost",
+			"start": 10.265,
+			"end": 10.915
+		},
+		{
+			"word": "Achieves",
+			"start": 11.56,
+			"end": 12.01,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "competitive",
+			"start": 12.01,
+			"end": 12.585
+		},
+		{
+			"word": "performance",
+			"start": 12.585,
+			"end": 13.435
+		},
+		{
+			"word": "Supports",
+			"start": 14.105,
+			"end": 14.605,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "multilingual",
+			"start": 14.605,
+			"end": 15.305
+		},
+		{
+			"word": "conversations",
+			"start": 15.305,
+			"end": 16.43
+		},
+		{
+			"word": "Supports",
+			"start": 17.05,
+			"end": 17.5,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "extended",
+			"start": 17.5,
+			"end": 18.05
+		},
+		{
+			"word": "context",
+			"start": 18.05,
+			"end": 18.625
+		},
+		{
+			"word": "length",
+			"start": 18.625,
+			"end": 19.063
+		},
+		{
+			"word": "up",
+			"start": 19.063,
+			"end": 19.275
+		},
+		{
+			"word": "to",
+			"start": 19.275,
+			"end": 19.438
+		},
+		{
+			"word": "8k",
+			"start": 19.438,
+			"end": 19.95
+		},
+		{
+			"word": "tokens",
+			"start": 19.95,
+			"end": 20.963
+		},
+		{
+			"word": "(with",
+			"start": 20.963,
+			"end": 21.2
+		},
+		{
+			"word": "some",
+			"start": 21.2,
+			"end": 21.425
+		},
+		{
+			"word": "variants",
+			"start": 21.425,
+			"end": 21.875
+		},
+		{
+			"word": "supporting",
+			"start": 21.875,
+			"end": 22.412
+		},
+		{
+			"word": "longer",
+			"start": 22.412,
+			"end": 22.825
+		},
+		{
+			"word": "contexts",
+			"start": 22.825,
+			"end": 23.688
+		},
+		{
+			"word": "up",
+			"start": 23.688,
+			"end": 23.9
+		},
+		{
+			"word": "to",
+			"start": 23.9,
+			"end": 24.025
+		},
+		{
+			"word": "128k",
+			"start": 24.025,
+			"end": 25.2
+		},
+		{
+			"word": "tokens)",
+			"start": 25.2,
+			"end": 26.175
+		},
+		{
+			"word": "Features",
+			"start": 26.67,
+			"end": 27.107,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "dual-mode",
+			"start": 27.107,
+			"end": 27.645
+		},
+		{
+			"word": "reasoning",
+			"start": 27.645,
+			"end": 28.408
+		},
+		{
+			"word": "with",
+			"start": 28.408,
+			"end": 28.595
+		},
+		{
+			"word": "explicit",
+			"start": 28.595,
+			"end": 29.17
+		},
+		{
+			"word": "thinking",
+			"start": 29.17,
+			"end": 29.52
+		},
+		{
+			"word": "capabilities",
+			"start": 29.52,
+			"end": 30.57
+		},
+		{
+			"word": "Comes",
+			"start": 31.165,
+			"end": 31.503,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "with",
+			"start": 31.503,
+			"end": 31.665
+		},
+		{
+			"word": "complete",
+			"start": 31.665,
+			"end": 32.115
+		},
+		{
+			"word": "training",
+			"start": 32.115,
+			"end": 32.465
+		},
+		{
+			"word": "recipes",
+			"start": 32.465,
+			"end": 33.365
+		},
+		{
+			"word": "so",
+			"start": 33.365,
+			"end": 33.515
+		},
+		{
+			"word": "you",
+			"start": 33.515,
+			"end": 33.64
+		},
+		{
+			"word": "understand",
+			"start": 33.64,
+			"end": 34.215
+		},
+		{
+			"word": "exactly",
+			"start": 34.215,
+			"end": 34.815
+		},
+		{
+			"word": "how",
+			"start": 34.815,
+			"end": 34.978
+		},
+		{
+			"word": "it",
+			"start": 34.978,
+			"end": 35.053
+		},
+		{
+			"word": "was",
+			"start": 35.053,
+			"end": 35.215
+		},
+		{
+			"word": "built",
+			"start": 35.215,
+			"end": 35.815
+		},
+		{
+			"word": "Module",
+			"start": 36.535,
+			"end": 36.885,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "Overview",
+			"start": 36.885,
+			"end": 37.61,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "In",
+			"start": 38.38,
+			"end": 38.468,
+			"paragraphBreak": true
+		},
+		{
+			"word": "this",
+			"start": 38.468,
+			"end": 38.655
+		},
+		{
+			"word": "comprehensive",
+			"start": 38.655,
+			"end": 39.28
+		},
+		{
+			"word": "module,",
+			"start": 39.28,
+			"end": 40.005
+		},
+		{
+			"word": "we",
+			"start": 40.005,
+			"end": 40.143
+		},
+		{
+			"word": "will",
+			"start": 40.143,
+			"end": 40.243
+		},
+		{
+			"word": "explore",
+			"start": 40.243,
+			"end": 40.705
+		},
+		{
+			"word": "four",
+			"start": 40.705,
+			"end": 41.018
+		},
+		{
+			"word": "key",
+			"start": 41.018,
+			"end": 41.23
+		},
+		{
+			"word": "areas:",
+			"start": 41.23,
+			"end": 42.105
+		},
+		{
+			"word": "Chat",
+			"start": 42.7,
+			"end": 42.925,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "Templates",
+			"start": 42.925,
+			"end": 43.7,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Chat",
+			"start": 44.345,
+			"end": 44.57,
+			"paragraphBreak": true
+		},
+		{
+			"word": "templates",
+			"start": 44.57,
+			"end": 45.095
+		},
+		{
+			"word": "are",
+			"start": 45.095,
+			"end": 45.183
+		},
+		{
+			"word": "the",
+			"start": 45.183,
+			"end": 45.283
+		},
+		{
+			"word": "foundation",
+			"start": 45.283,
+			"end": 45.995
+		},
+		{
+			"word": "of",
+			"start": 45.995,
+			"end": 46.095
+		},
+		{
+			"word": "instruction",
+			"start": 46.095,
+			"end": 46.72
+		},
+		{
+			"word": "tuning",
+			"start": 46.72,
+			"end": 47.52,
+			"suffix": ""
+		},
+		{
+			"word": "-",
+			"start": 47.52,
+			"end": 47.595
+		},
+		{
+			"word": "they",
+			"start": 47.595,
+			"end": 47.745
+		},
+		{
+			"word": "structure",
+			"start": 47.745,
+			"end": 48.183
+		},
+		{
+			"word": "interactions",
+			"start": 48.183,
+			"end": 48.895
+		},
+		{
+			"word": "between",
+			"start": 48.895,
+			"end": 49.258
+		},
+		{
+			"word": "users",
+			"start": 49.258,
+			"end": 49.783
+		},
+		{
+			"word": "and",
+			"start": 49.783,
+			"end": 49.958
+		},
+		{
+			"word": "AI",
+			"start": 49.958,
+			"end": 50.345
+		},
+		{
+			"word": "models,",
+			"start": 50.345,
+			"end": 51.158
+		},
+		{
+			"word": "ensuring",
+			"start": 51.158,
+			"end": 51.72
+		},
+		{
+			"word": "consistent",
+			"start": 51.72,
+			"end": 52.533
+		},
+		{
+			"word": "and",
+			"start": 52.533,
+			"end": 52.67
+		},
+		{
+			"word": "contextually",
+			"start": 52.67,
+			"end": 53.42
+		},
+		{
+			"word": "appropriate",
+			"start": 53.42,
+			"end": 53.957
+		},
+		{
+			"word": "responses.",
+			"start": 53.957,
+			"end": 55.245
+		},
+		{
+			"word": "You'll",
+			"start": 55.245,
+			"end": 55.47
+		},
+		{
+			"word": "learn:",
+			"start": 55.47,
+			"end": 56.245
+		},
+		{
+			"word": "How",
+			"start": 56.74,
+			"end": 56.915,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "SmolLM3's",
+			"start": 56.915,
+			"end": 58.04
+		},
+		{
+			"word": "chat",
+			"start": 58.04,
+			"end": 58.315
+		},
+		{
+			"word": "template",
+			"start": 58.315,
+			"end": 58.678
+		},
+		{
+			"word": "works",
+			"start": 58.678,
+			"end": 59.29
+		},
+		{
+			"word": "Converting",
+			"start": 59.885,
+			"end": 60.41,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "conversations",
+			"start": 60.41,
+			"end": 61.423
+		},
+		{
+			"word": "to",
+			"start": 61.423,
+			"end": 61.523
+		},
+		{
+			"word": "the",
+			"start": 61.523,
+			"end": 61.61
+		},
+		{
+			"word": "proper",
+			"start": 61.61,
+			"end": 62.01
+		},
+		{
+			"word": "format",
+			"start": 62.01,
+			"end": 62.685
+		},
+		{
+			"word": "Working",
+			"start": 63.305,
+			"end": 63.668,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "with",
+			"start": 63.668,
+			"end": 63.83
+		},
+		{
+			"word": "system",
+			"start": 63.83,
+			"end": 64.18
+		},
+		{
+			"word": "prompts",
+			"start": 64.18,
+			"end": 64.855
+		},
+		{
+			"word": "and",
+			"start": 64.855,
+			"end": 65.005
+		},
+		{
+			"word": "multi-turn",
+			"start": 65.005,
+			"end": 65.58
+		},
+		{
+			"word": "conversations",
+			"start": 65.58,
+			"end": 66.73
+		},
+		{
+			"word": "Using",
+			"start": 67.375,
+			"end": 67.663,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "the",
+			"start": 67.663,
+			"end": 67.75
+		},
+		{
+			"word": "Transformers",
+			"start": 67.75,
+			"end": 68.425
+		},
+		{
+			"word": "library's",
+			"start": 68.425,
+			"end": 69.238
+		},
+		{
+			"word": "built-in",
+			"start": 69.238,
+			"end": 69.763
+		},
+		{
+			"word": "template",
+			"start": 69.763,
+			"end": 70.175
+		},
+		{
+			"word": "support",
+			"start": 70.175,
+			"end": 70.9
+		},
+		{
+			"word": "For",
+			"start": 71.52,
+			"end": 71.645,
+			"paragraphBreak": true
+		},
+		{
+			"word": "detailed",
+			"start": 71.645,
+			"end": 72.083
+		},
+		{
+			"word": "information,",
+			"start": 72.083,
+			"end": 72.945
+		},
+		{
+			"word": "see",
+			"start": 72.945,
+			"end": 73.133
+		},
+		{
+			"word": "Chat",
+			"start": 73.133,
+			"end": 73.395
+		},
+		{
+			"word": "Templates.",
+			"start": 73.395,
+			"end": 74.32
+		},
+		{
+			"word": "Supervised",
+			"start": 74.84,
+			"end": 75.39,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "Fine-Tuning",
+			"start": 75.39,
+			"end": 76.128,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "(SFT)",
+			"start": 76.128,
+			"end": 77.24,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Supervised",
+			"start": 77.76,
+			"end": 78.41,
+			"paragraphBreak": true
+		},
+		{
+			"word": "Fine-Tuning",
+			"start": 78.41,
+			"end": 79.235
+		},
+		{
+			"word": "is",
+			"start": 79.235,
+			"end": 79.398
+		},
+		{
+			"word": "the",
+			"start": 79.398,
+			"end": 79.485
+		},
+		{
+			"word": "core",
+			"start": 79.485,
+			"end": 79.735
+		},
+		{
+			"word": "technique",
+			"start": 79.735,
+			"end": 80.235
+		},
+		{
+			"word": "for",
+			"start": 80.235,
+			"end": 80.36
+		},
+		{
+			"word": "adapting",
+			"start": 80.36,
+			"end": 80.86
+		},
+		{
+			"word": "pre-trained",
+			"start": 80.86,
+			"end": 81.41
+		},
+		{
+			"word": "models",
+			"start": 81.41,
+			"end": 81.898
+		},
+		{
+			"word": "to",
+			"start": 81.898,
+			"end": 82.035
+		},
+		{
+			"word": "follow",
+			"start": 82.035,
+			"end": 82.348
+		},
+		{
+			"word": "instructions.",
+			"start": 82.348,
+			"end": 83.622
+		},
+		{
+			"word": "You'll",
+			"start": 83.622,
+			"end": 83.81
+		},
+		{
+			"word": "master:",
+			"start": 83.81,
+			"end": 84.735
+		},
+		{
+			"word": "The",
+			"start": 85.205,
+			"end": 85.318,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "theory",
+			"start": 85.318,
+			"end": 85.655
+		},
+		{
+			"word": "behind",
+			"start": 85.655,
+			"end": 86.08
+		},
+		{
+			"word": "SFT",
+			"start": 86.08,
+			"end": 86.98
+		},
+		{
+			"word": "and",
+			"start": 86.98,
+			"end": 87.13
+		},
+		{
+			"word": "when",
+			"start": 87.13,
+			"end": 87.28
+		},
+		{
+			"word": "to",
+			"start": 87.28,
+			"end": 87.405
+		},
+		{
+			"word": "use",
+			"start": 87.405,
+			"end": 87.668
+		},
+		{
+			"word": "it",
+			"start": 87.668,
+			"end": 88.105
+		},
+		{
+			"word": "Working",
+			"start": 88.7,
+			"end": 88.988,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "with",
+			"start": 88.988,
+			"end": 89.087
+		},
+		{
+			"word": "the",
+			"start": 89.087,
+			"end": 89.175
+		},
+		{
+			"word": "SmolTalk2",
+			"start": 89.175,
+			"end": 90.05
+		},
+		{
+			"word": "dataset",
+			"start": 90.05,
+			"end": 90.875
+		},
+		{
+			"word": "Using",
+			"start": 91.495,
+			"end": 91.833,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "TRL's",
+			"start": 91.833,
+			"end": 92.633
+		},
+		{
+			"word": "SFTTrainer",
+			"start": 92.633,
+			"end": 93.545,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "for",
+			"start": 93.545,
+			"end": 93.67
+		},
+		{
+			"word": "efficient",
+			"start": 93.67,
+			"end": 94.045
+		},
+		{
+			"word": "training",
+			"start": 94.045,
+			"end": 94.745
+		},
+		{
+			"word": "Best",
+			"start": 95.34,
+			"end": 95.615,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "practices",
+			"start": 95.615,
+			"end": 96.29
+		},
+		{
+			"word": "for",
+			"start": 96.29,
+			"end": 96.44
+		},
+		{
+			"word": "data",
+			"start": 96.44,
+			"end": 96.765
+		},
+		{
+			"word": "preparation",
+			"start": 96.765,
+			"end": 97.74
+		},
+		{
+			"word": "and",
+			"start": 97.74,
+			"end": 97.89
+		},
+		{
+			"word": "training",
+			"start": 97.89,
+			"end": 98.29
+		},
+		{
+			"word": "configuration",
+			"start": 98.29,
+			"end": 99.39
+		},
+		{
+			"word": "For",
+			"start": 99.985,
+			"end": 100.098,
+			"paragraphBreak": true
+		},
+		{
+			"word": "a",
+			"start": 100.098,
+			"end": 100.16
+		},
+		{
+			"word": "comprehensive",
+			"start": 100.16,
+			"end": 100.86
+		},
+		{
+			"word": "guide,",
+			"start": 100.86,
+			"end": 101.497
+		},
+		{
+			"word": "see",
+			"start": 101.497,
+			"end": 101.723
+		},
+		{
+			"word": "Supervised",
+			"start": 101.723,
+			"end": 102.385
+		},
+		{
+			"word": "Fine-Tuning.",
+			"start": 102.385,
+			"end": 103.435
+		}
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 189
+	},
+	"groupId": "introduction-to-instruction-tuning",
+	"groupTitle": "Introduction to Instruction Tuning",
+	"isFirstInGroup": false,
+	"audioFile": "introduction-to-instruction-tuning-02.befb5f87.webm"
+}

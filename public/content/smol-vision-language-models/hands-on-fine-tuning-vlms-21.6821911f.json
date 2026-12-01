@@ -1,0 +1,1228 @@
+{
+	"id": "hands-on-fine-tuning-vlms-21",
+	"title": "Test your knowledge",
+	"text": "After launching the job, HF Jobs will handle the entire training process in the cloud. You can monitor progress, view logs, and track metrics directly from the Hugging Face Hub. Once the job completes: The fine-tuned model will be available in the output_dir you specified. If --push_to_hub was used, the model will also be accessible from your Hugging Face account, ready for inference or further fine-tuning. You can resume, replicate, or scale training easily by re-running or modifying the job configuration. This workflow removes the overhead of managing local resources, allowing you to focus on model experimentation and evaluation. Test your knowledge You’ve completed the unit — great work! Now put your learning to the test by taking the quiz. Resources for Further Learning Here are some helpful resources to deepen your understanding and continue experimenting with vision language models and TRL workflows: TRL Documentation – Complete reference for using TRL, including Python API and CLI. HuggingFaceTB/SmolVLM2-2.2B-Instruct Model Card – Detailed information about the model architecture, training, and usage. HuggingFaceM4/ChartQA Dataset – Dataset used for training and fine-tuning VLMs. Hugging Face Hub – Platform to share your fine-tuned models and discover community models. Hugging Face Discord Community – Join the community for discussions, support, and troubleshooting.",
+	"code": "",
+	"resources": [
+		{
+			"label": "quiz",
+			"url": "https://huggingface.co/spaces/smol-course/unit_4_quiz"
+		},
+		{
+			"label": "TRL Documentation",
+			"url": "https://huggingface.co/docs/trl/"
+		},
+		{
+			"label": "HuggingFaceTB/SmolVLM2-2.2B-Instruct Model Card",
+			"url": "https://huggingface.co/HuggingFaceTB/SmolVLM2-2.2B-Instruct"
+		},
+		{
+			"label": "HuggingFaceM4/ChartQA Dataset",
+			"url": "https://huggingface.co/datasets/HuggingFaceM4/ChartQA"
+		},
+		{
+			"label": "Hugging Face Hub",
+			"url": "https://huggingface.co/"
+		},
+		{
+			"label": "Hugging Face Discord Community",
+			"url": "https://discord.gg/huggingface"
+		}
+	],
+	"contentHash": "7b7ee7e78087410b",
+	"wordTimings": [
+		{
+			"word": "After",
+			"start": 0.275,
+			"end": 0.575
+		},
+		{
+			"word": "launching",
+			"start": 0.575,
+			"end": 0.963
+		},
+		{
+			"word": "the",
+			"start": 0.963,
+			"end": 1.063
+		},
+		{
+			"word": "job,",
+			"start": 1.063,
+			"end": 1.838
+		},
+		{
+			"word": "HF",
+			"start": 1.838,
+			"end": 2.363
+		},
+		{
+			"word": "Jobs",
+			"start": 2.363,
+			"end": 2.75
+		},
+		{
+			"word": "will",
+			"start": 2.75,
+			"end": 2.9
+		},
+		{
+			"word": "handle",
+			"start": 2.9,
+			"end": 3.3
+		},
+		{
+			"word": "the",
+			"start": 3.3,
+			"end": 3.45
+		},
+		{
+			"word": "entire",
+			"start": 3.45,
+			"end": 4,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "training",
+			"start": 4,
+			"end": 4.375,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "process",
+			"start": 4.375,
+			"end": 4.925,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "in",
+			"start": 4.925,
+			"end": 5.013
+		},
+		{
+			"word": "the",
+			"start": 5.013,
+			"end": 5.1
+		},
+		{
+			"word": "cloud.",
+			"start": 5.1,
+			"end": 6.088
+		},
+		{
+			"word": "You",
+			"start": 6.088,
+			"end": 6.225
+		},
+		{
+			"word": "can",
+			"start": 6.225,
+			"end": 6.425
+		},
+		{
+			"word": "monitor",
+			"start": 6.425,
+			"end": 6.888
+		},
+		{
+			"word": "progress,",
+			"start": 6.888,
+			"end": 7.713
+		},
+		{
+			"word": "view",
+			"start": 7.713,
+			"end": 7.95
+		},
+		{
+			"word": "logs,",
+			"start": 7.95,
+			"end": 8.7
+		},
+		{
+			"word": "and",
+			"start": 8.7,
+			"end": 8.838
+		},
+		{
+			"word": "track",
+			"start": 8.838,
+			"end": 9.15
+		},
+		{
+			"word": "metrics",
+			"start": 9.15,
+			"end": 9.625
+		},
+		{
+			"word": "directly",
+			"start": 9.625,
+			"end": 10.15
+		},
+		{
+			"word": "from",
+			"start": 10.15,
+			"end": 10.288
+		},
+		{
+			"word": "the",
+			"start": 10.288,
+			"end": 10.375
+		},
+		{
+			"word": "Hugging",
+			"start": 10.375,
+			"end": 10.725
+		},
+		{
+			"word": "Face",
+			"start": 10.725,
+			"end": 11.025
+		},
+		{
+			"word": "Hub.",
+			"start": 11.025,
+			"end": 11.7
+		},
+		{
+			"word": "Once",
+			"start": 12.22,
+			"end": 12.495,
+			"paragraphBreak": true
+		},
+		{
+			"word": "the",
+			"start": 12.495,
+			"end": 12.595
+		},
+		{
+			"word": "job",
+			"start": 12.595,
+			"end": 12.895
+		},
+		{
+			"word": "completes:",
+			"start": 12.895,
+			"end": 13.82
+		},
+		{
+			"word": "The",
+			"start": 14.29,
+			"end": 14.403,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "fine-tuned",
+			"start": 14.403,
+			"end": 15.015,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "model",
+			"start": 15.015,
+			"end": 15.677,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "will",
+			"start": 15.677,
+			"end": 15.802
+		},
+		{
+			"word": "be",
+			"start": 15.802,
+			"end": 15.94
+		},
+		{
+			"word": "available",
+			"start": 15.94,
+			"end": 16.49
+		},
+		{
+			"word": "in",
+			"start": 16.49,
+			"end": 16.578
+		},
+		{
+			"word": "the",
+			"start": 16.578,
+			"end": 16.703
+		},
+		{
+			"word": "output_dir",
+			"start": 16.703,
+			"end": 17.49,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "you",
+			"start": 17.49,
+			"end": 17.64
+		},
+		{
+			"word": "specified.",
+			"start": 17.64,
+			"end": 18.74
+		},
+		{
+			"word": "If",
+			"start": 19.21,
+			"end": 19.398,
+			"paragraphBreak": true,
+			"listItem": true,
+			"suffix": ""
+		},
+		{
+			"word": "--push_to_hub",
+			"start": 19.398,
+			"end": 20.01,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "was",
+			"start": 20.01,
+			"end": 20.185
+		},
+		{
+			"word": "used,",
+			"start": 20.185,
+			"end": 20.885
+		},
+		{
+			"word": "the",
+			"start": 20.885,
+			"end": 21.01
+		},
+		{
+			"word": "model",
+			"start": 21.01,
+			"end": 21.373
+		},
+		{
+			"word": "will",
+			"start": 21.373,
+			"end": 21.535
+		},
+		{
+			"word": "also",
+			"start": 21.535,
+			"end": 21.885
+		},
+		{
+			"word": "be",
+			"start": 21.885,
+			"end": 22.035
+		},
+		{
+			"word": "accessible",
+			"start": 22.035,
+			"end": 22.635,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "from",
+			"start": 22.635,
+			"end": 22.773,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "your",
+			"start": 22.773,
+			"end": 22.91,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Hugging",
+			"start": 22.91,
+			"end": 23.273,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Face",
+			"start": 23.273,
+			"end": 23.585,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "account,",
+			"start": 23.585,
+			"end": 24.46,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "ready",
+			"start": 24.46,
+			"end": 24.71
+		},
+		{
+			"word": "for",
+			"start": 24.71,
+			"end": 24.86
+		},
+		{
+			"word": "inference",
+			"start": 24.86,
+			"end": 25.51
+		},
+		{
+			"word": "or",
+			"start": 25.51,
+			"end": 25.698
+		},
+		{
+			"word": "further",
+			"start": 25.698,
+			"end": 26.035
+		},
+		{
+			"word": "fine-tuning.",
+			"start": 26.035,
+			"end": 27.11
+		},
+		{
+			"word": "You",
+			"start": 27.605,
+			"end": 27.705,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "can",
+			"start": 27.705,
+			"end": 27.905
+		},
+		{
+			"word": "resume,",
+			"start": 27.905,
+			"end": 28.743,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "replicate,",
+			"start": 28.743,
+			"end": 29.53,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "or",
+			"start": 29.53,
+			"end": 29.68,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "scale",
+			"start": 29.68,
+			"end": 30.03,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "training",
+			"start": 30.03,
+			"end": 30.493
+		},
+		{
+			"word": "easily",
+			"start": 30.493,
+			"end": 31.005
+		},
+		{
+			"word": "by",
+			"start": 31.005,
+			"end": 31.217
+		},
+		{
+			"word": "re-running",
+			"start": 31.217,
+			"end": 31.818
+		},
+		{
+			"word": "or",
+			"start": 31.818,
+			"end": 31.955
+		},
+		{
+			"word": "modifying",
+			"start": 31.955,
+			"end": 32.542
+		},
+		{
+			"word": "the",
+			"start": 32.542,
+			"end": 32.643
+		},
+		{
+			"word": "job",
+			"start": 32.643,
+			"end": 32.955
+		},
+		{
+			"word": "configuration.",
+			"start": 32.955,
+			"end": 34.205
+		},
+		{
+			"word": "This",
+			"start": 34.7,
+			"end": 34.938,
+			"paragraphBreak": true
+		},
+		{
+			"word": "workflow",
+			"start": 34.938,
+			"end": 35.637
+		},
+		{
+			"word": "removes",
+			"start": 35.637,
+			"end": 36.113
+		},
+		{
+			"word": "the",
+			"start": 36.113,
+			"end": 36.262
+		},
+		{
+			"word": "overhead",
+			"start": 36.262,
+			"end": 36.85
+		},
+		{
+			"word": "of",
+			"start": 36.85,
+			"end": 36.988
+		},
+		{
+			"word": "managing",
+			"start": 36.988,
+			"end": 37.525
+		},
+		{
+			"word": "local",
+			"start": 37.525,
+			"end": 37.85
+		},
+		{
+			"word": "resources,",
+			"start": 37.85,
+			"end": 39.012
+		},
+		{
+			"word": "allowing",
+			"start": 39.012,
+			"end": 39.45
+		},
+		{
+			"word": "you",
+			"start": 39.45,
+			"end": 39.6
+		},
+		{
+			"word": "to",
+			"start": 39.6,
+			"end": 39.738
+		},
+		{
+			"word": "focus",
+			"start": 39.738,
+			"end": 40.275
+		},
+		{
+			"word": "on",
+			"start": 40.275,
+			"end": 40.488
+		},
+		{
+			"word": "model",
+			"start": 40.488,
+			"end": 40.875,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "experimentation",
+			"start": 40.875,
+			"end": 42.15,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "and",
+			"start": 42.15,
+			"end": 42.3,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "evaluation.",
+			"start": 42.3,
+			"end": 43.6,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Test",
+			"start": 44.145,
+			"end": 44.383,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "your",
+			"start": 44.383,
+			"end": 44.495,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "knowledge",
+			"start": 44.495,
+			"end": 45.345,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "You’ve",
+			"start": 45.84,
+			"end": 46.015,
+			"paragraphBreak": true
+		},
+		{
+			"word": "completed",
+			"start": 46.015,
+			"end": 46.503
+		},
+		{
+			"word": "the",
+			"start": 46.503,
+			"end": 46.603
+		},
+		{
+			"word": "unit",
+			"start": 46.603,
+			"end": 47.04,
+			"suffix": ""
+		},
+		{
+			"word": "—",
+			"start": 47.04,
+			"end": 47.115
+		},
+		{
+			"word": "great",
+			"start": 47.115,
+			"end": 47.39
+		},
+		{
+			"word": "work!",
+			"start": 47.39,
+			"end": 48.152
+		},
+		{
+			"word": "Now",
+			"start": 48.152,
+			"end": 48.39
+		},
+		{
+			"word": "put",
+			"start": 48.39,
+			"end": 48.527
+		},
+		{
+			"word": "your",
+			"start": 48.527,
+			"end": 48.64
+		},
+		{
+			"word": "learning",
+			"start": 48.64,
+			"end": 48.99
+		},
+		{
+			"word": "to",
+			"start": 48.99,
+			"end": 49.078
+		},
+		{
+			"word": "the",
+			"start": 49.078,
+			"end": 49.165
+		},
+		{
+			"word": "test",
+			"start": 49.165,
+			"end": 49.59
+		},
+		{
+			"word": "by",
+			"start": 49.59,
+			"end": 49.765
+		},
+		{
+			"word": "taking",
+			"start": 49.765,
+			"end": 50.128
+		},
+		{
+			"word": "the",
+			"start": 50.128,
+			"end": 50.215
+		},
+		{
+			"word": "quiz.",
+			"start": 50.215,
+			"end": 51.065
+		},
+		{
+			"word": "Resources",
+			"start": 51.585,
+			"end": 52.26,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "for",
+			"start": 52.26,
+			"end": 52.423,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Further",
+			"start": 52.423,
+			"end": 52.71,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Learning",
+			"start": 52.71,
+			"end": 53.36,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Here",
+			"start": 53.98,
+			"end": 54.18,
+			"paragraphBreak": true
+		},
+		{
+			"word": "are",
+			"start": 54.18,
+			"end": 54.28
+		},
+		{
+			"word": "some",
+			"start": 54.28,
+			"end": 54.468
+		},
+		{
+			"word": "helpful",
+			"start": 54.468,
+			"end": 54.93
+		},
+		{
+			"word": "resources",
+			"start": 54.93,
+			"end": 55.643
+		},
+		{
+			"word": "to",
+			"start": 55.643,
+			"end": 55.793
+		},
+		{
+			"word": "deepen",
+			"start": 55.793,
+			"end": 56.118
+		},
+		{
+			"word": "your",
+			"start": 56.118,
+			"end": 56.218
+		},
+		{
+			"word": "understanding",
+			"start": 56.218,
+			"end": 57.33
+		},
+		{
+			"word": "and",
+			"start": 57.33,
+			"end": 57.48
+		},
+		{
+			"word": "continue",
+			"start": 57.48,
+			"end": 58.005
+		},
+		{
+			"word": "experimenting",
+			"start": 58.005,
+			"end": 58.805
+		},
+		{
+			"word": "with",
+			"start": 58.805,
+			"end": 58.993
+		},
+		{
+			"word": "vision",
+			"start": 58.993,
+			"end": 59.355
+		},
+		{
+			"word": "language",
+			"start": 59.355,
+			"end": 59.73
+		},
+		{
+			"word": "models",
+			"start": 59.73,
+			"end": 60.493
+		},
+		{
+			"word": "and",
+			"start": 60.493,
+			"end": 60.705
+		},
+		{
+			"word": "TRL",
+			"start": 60.705,
+			"end": 61.305
+		},
+		{
+			"word": "workflows:",
+			"start": 61.305,
+			"end": 62.355
+		},
+		{
+			"word": "TRL",
+			"start": 62.85,
+			"end": 63.4,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Documentation",
+			"start": 63.4,
+			"end": 64.475,
+			"style": {
+				"bold": true
+			},
+			"suffix": ""
+		},
+		{
+			"word": "–",
+			"start": 64.475,
+			"end": 64.55
+		},
+		{
+			"word": "Complete",
+			"start": 64.55,
+			"end": 64.925
+		},
+		{
+			"word": "reference",
+			"start": 64.925,
+			"end": 65.375
+		},
+		{
+			"word": "for",
+			"start": 65.375,
+			"end": 65.5
+		},
+		{
+			"word": "using",
+			"start": 65.5,
+			"end": 65.838
+		},
+		{
+			"word": "TRL,",
+			"start": 65.838,
+			"end": 66.825
+		},
+		{
+			"word": "including",
+			"start": 66.825,
+			"end": 67.3
+		},
+		{
+			"word": "Python",
+			"start": 67.3,
+			"end": 67.788
+		},
+		{
+			"word": "API",
+			"start": 67.788,
+			"end": 68.563
+		},
+		{
+			"word": "and",
+			"start": 68.563,
+			"end": 68.713
+		},
+		{
+			"word": "CLI.",
+			"start": 68.713,
+			"end": 69.725
+		},
+		{
+			"word": "HuggingFaceTB/SmolVLM2-2.2B-Instruct",
+			"start": 70.22,
+			"end": 75.22,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Model",
+			"start": 75.22,
+			"end": 75.57,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Card",
+			"start": 75.57,
+			"end": 76.208,
+			"style": {
+				"bold": true
+			},
+			"suffix": ""
+		},
+		{
+			"word": "–",
+			"start": 76.208,
+			"end": 76.295
+		},
+		{
+			"word": "Detailed",
+			"start": 76.295,
+			"end": 76.783
+		},
+		{
+			"word": "information",
+			"start": 76.783,
+			"end": 77.42
+		},
+		{
+			"word": "about",
+			"start": 77.42,
+			"end": 77.658
+		},
+		{
+			"word": "the",
+			"start": 77.658,
+			"end": 77.745
+		},
+		{
+			"word": "model",
+			"start": 77.745,
+			"end": 78.12
+		},
+		{
+			"word": "architecture,",
+			"start": 78.12,
+			"end": 79.083
+		},
+		{
+			"word": "training,",
+			"start": 79.083,
+			"end": 79.595
+		},
+		{
+			"word": "and",
+			"start": 79.595,
+			"end": 79.72
+		},
+		{
+			"word": "usage.",
+			"start": 79.72,
+			"end": 80.595
+		},
+		{
+			"word": "HuggingFaceM4/ChartQA",
+			"start": 81.09,
+			"end": 82.94,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Dataset",
+			"start": 82.94,
+			"end": 83.828,
+			"style": {
+				"bold": true
+			},
+			"suffix": ""
+		},
+		{
+			"word": "–",
+			"start": 83.828,
+			"end": 83.915
+		},
+		{
+			"word": "Dataset",
+			"start": 83.915,
+			"end": 84.403
+		},
+		{
+			"word": "used",
+			"start": 84.403,
+			"end": 84.69
+		},
+		{
+			"word": "for",
+			"start": 84.69,
+			"end": 84.815
+		},
+		{
+			"word": "training",
+			"start": 84.815,
+			"end": 85.29
+		},
+		{
+			"word": "and",
+			"start": 85.29,
+			"end": 85.428
+		},
+		{
+			"word": "fine-tuning",
+			"start": 85.428,
+			"end": 86.115
+		},
+		{
+			"word": "VLMs.",
+			"start": 86.115,
+			"end": 87.165
+		},
+		{
+			"word": "Hugging",
+			"start": 87.66,
+			"end": 87.998,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Face",
+			"start": 87.998,
+			"end": 88.31,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Hub",
+			"start": 88.31,
+			"end": 88.885,
+			"style": {
+				"bold": true
+			},
+			"suffix": ""
+		},
+		{
+			"word": "–",
+			"start": 88.885,
+			"end": 88.985
+		},
+		{
+			"word": "Platform",
+			"start": 88.985,
+			"end": 89.56
+		},
+		{
+			"word": "to",
+			"start": 89.56,
+			"end": 89.698
+		},
+		{
+			"word": "share",
+			"start": 89.698,
+			"end": 89.96
+		},
+		{
+			"word": "your",
+			"start": 89.96,
+			"end": 90.123
+		},
+		{
+			"word": "fine-tuned",
+			"start": 90.123,
+			"end": 90.71
+		},
+		{
+			"word": "models",
+			"start": 90.71,
+			"end": 91.41
+		},
+		{
+			"word": "and",
+			"start": 91.41,
+			"end": 91.548
+		},
+		{
+			"word": "discover",
+			"start": 91.548,
+			"end": 92.035
+		},
+		{
+			"word": "community",
+			"start": 92.035,
+			"end": 92.51
+		},
+		{
+			"word": "models.",
+			"start": 92.51,
+			"end": 93.385
+		},
+		{
+			"word": "Hugging",
+			"start": 93.88,
+			"end": 94.218,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Face",
+			"start": 94.218,
+			"end": 94.53,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Discord",
+			"start": 94.53,
+			"end": 94.98,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Community",
+			"start": 94.98,
+			"end": 95.855,
+			"style": {
+				"bold": true
+			},
+			"suffix": ""
+		},
+		{
+			"word": "–",
+			"start": 95.855,
+			"end": 95.968
+		},
+		{
+			"word": "Join",
+			"start": 95.968,
+			"end": 96.218
+		},
+		{
+			"word": "the",
+			"start": 96.218,
+			"end": 96.305
+		},
+		{
+			"word": "community",
+			"start": 96.305,
+			"end": 96.805
+		},
+		{
+			"word": "for",
+			"start": 96.805,
+			"end": 96.93
+		},
+		{
+			"word": "discussions,",
+			"start": 96.93,
+			"end": 97.855
+		},
+		{
+			"word": "support,",
+			"start": 97.855,
+			"end": 98.405
+		},
+		{
+			"word": "and",
+			"start": 98.405,
+			"end": 98.53
+		},
+		{
+			"word": "troubleshooting.",
+			"start": 98.53,
+			"end": 99.655
+		}
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 206
+	},
+	"groupId": "hands-on-fine-tuning-vlms",
+	"groupTitle": "Hands-On Fine-Tuning VLMs",
+	"isFirstInGroup": false,
+	"audioFile": "hands-on-fine-tuning-vlms-21.a60a6e9e.webm"
+}

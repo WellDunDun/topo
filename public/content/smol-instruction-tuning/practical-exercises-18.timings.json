@@ -1,0 +1,619 @@
+{
+	"wordTimings": [
+		{
+			"index": 0,
+			"word": "Process",
+			"start": 0.25,
+			"end": 0.8
+		},
+		{
+			"index": 1,
+			"word": "Different",
+			"start": 0.8,
+			"end": 1.1
+		},
+		{
+			"index": 2,
+			"word": "Dataset",
+			"start": 1.1,
+			"end": 1.525
+		},
+		{
+			"index": 3,
+			"word": "Types",
+			"start": 1.525,
+			"end": 2.175
+		},
+		{
+			"index": 4,
+			"word": "The",
+			"start": 2.795,
+			"end": 2.908
+		},
+		{
+			"index": 5,
+			"word": "SmolTalk2",
+			"start": 2.908,
+			"end": 3.82
+		},
+		{
+			"index": 6,
+			"word": "dataset",
+			"start": 3.82,
+			"end": 4.37
+		},
+		{
+			"index": 7,
+			"word": "is",
+			"start": 4.37,
+			"end": 4.483
+		},
+		{
+			"index": 8,
+			"word": "a",
+			"start": 4.483,
+			"end": 4.545
+		},
+		{
+			"index": 9,
+			"word": "collection",
+			"start": 4.545,
+			"end": 5.045
+		},
+		{
+			"index": 10,
+			"word": "of",
+			"start": 5.045,
+			"end": 5.183
+		},
+		{
+			"index": 11,
+			"word": "open",
+			"start": 5.183,
+			"end": 5.583
+		},
+		{
+			"index": 12,
+			"word": "source",
+			"start": 5.583,
+			"end": 5.895
+		},
+		{
+			"index": 13,
+			"word": "datasets",
+			"start": 5.895,
+			"end": 6.445
+		},
+		{
+			"index": 14,
+			"word": "compiled",
+			"start": 6.445,
+			"end": 6.895
+		},
+		{
+			"index": 15,
+			"word": "together",
+			"start": 6.895,
+			"end": 7.32
+		},
+		{
+			"index": 16,
+			"word": "for",
+			"start": 7.32,
+			"end": 7.445
+		},
+		{
+			"index": 17,
+			"word": "convenience.",
+			"start": 7.445,
+			"end": 8.62
+		},
+		{
+			"index": 18,
+			"word": "It",
+			"start": 8.62,
+			"end": 8.77
+		},
+		{
+			"index": 19,
+			"word": "contains",
+			"start": 8.77,
+			"end": 9.233
+		},
+		{
+			"index": 20,
+			"word": "a",
+			"start": 9.233,
+			"end": 9.32
+		},
+		{
+			"index": 21,
+			"word": "mixture",
+			"start": 9.32,
+			"end": 9.72
+		},
+		{
+			"index": 22,
+			"word": "of",
+			"start": 9.72,
+			"end": 9.858
+		},
+		{
+			"index": 23,
+			"word": "useful",
+			"start": 9.858,
+			"end": 10.295
+		},
+		{
+			"index": 24,
+			"word": "post",
+			"start": 10.295,
+			"end": 10.62
+		},
+		{
+			"index": 25,
+			"word": "training",
+			"start": 10.62,
+			"end": 10.97
+		},
+		{
+			"index": 26,
+			"word": "use",
+			"start": 10.97,
+			"end": 11.17
+		},
+		{
+			"index": 27,
+			"word": "cases,",
+			"start": 11.17,
+			"end": 11.92
+		},
+		{
+			"index": 28,
+			"word": "like",
+			"start": 11.92,
+			"end": 12.157
+		},
+		{
+			"index": 29,
+			"word": "tool",
+			"start": 12.157,
+			"end": 12.445
+		},
+		{
+			"index": 30,
+			"word": "use,",
+			"start": 12.445,
+			"end": 13.058
+		},
+		{
+			"index": 31,
+			"word": "long",
+			"start": 13.058,
+			"end": 13.395
+		},
+		{
+			"index": 32,
+			"word": "context,",
+			"start": 13.395,
+			"end": 14.17
+		},
+		{
+			"index": 33,
+			"word": "and",
+			"start": 14.17,
+			"end": 14.32
+		},
+		{
+			"index": 34,
+			"word": "more.",
+			"start": 14.32,
+			"end": 15.258
+		},
+		{
+			"index": 35,
+			"word": "They",
+			"start": 15.258,
+			"end": 15.445
+		},
+		{
+			"index": 36,
+			"word": "are",
+			"start": 15.445,
+			"end": 15.57
+		},
+		{
+			"index": 37,
+			"word": "all",
+			"start": 15.57,
+			"end": 15.82
+		},
+		{
+			"index": 38,
+			"word": "in",
+			"start": 15.82,
+			"end": 15.983
+		},
+		{
+			"index": 39,
+			"word": "chat",
+			"start": 15.983,
+			"end": 16.27
+		},
+		{
+			"index": 40,
+			"word": "format,",
+			"start": 16.27,
+			"end": 16.945
+		},
+		{
+			"index": 41,
+			"word": "which",
+			"start": 16.945,
+			"end": 17.145
+		},
+		{
+			"index": 42,
+			"word": "is",
+			"start": 17.145,
+			"end": 17.308
+		},
+		{
+			"index": 43,
+			"word": "easy",
+			"start": 17.308,
+			"end": 17.695
+		},
+		{
+			"index": 44,
+			"word": "to",
+			"start": 17.695,
+			"end": 18.22
+		},
+		{
+			"index": 45,
+			"word": "use",
+			"start": 19.19,
+			"end": 19.44
+		},
+		{
+			"index": 46,
+			"word": "for",
+			"start": 19.44,
+			"end": 19.565
+		},
+		{
+			"index": 47,
+			"word": "training.",
+			"start": 19.565,
+			"end": 20.528
+		},
+		{
+			"index": 48,
+			"word": "However,",
+			"start": 20.528,
+			"end": 21.253
+		},
+		{
+			"index": 49,
+			"word": "not",
+			"start": 21.253,
+			"end": 21.515
+		},
+		{
+			"index": 50,
+			"word": "all",
+			"start": 21.515,
+			"end": 21.74
+		},
+		{
+			"index": 51,
+			"word": "datasets",
+			"start": 21.74,
+			"end": 22.303
+		},
+		{
+			"index": 52,
+			"word": "are",
+			"start": 22.303,
+			"end": 22.428
+		},
+		{
+			"index": 53,
+			"word": "shared",
+			"start": 22.428,
+			"end": 22.79
+		},
+		{
+			"index": 54,
+			"word": "in",
+			"start": 22.79,
+			"end": 22.94
+		},
+		{
+			"index": 55,
+			"word": "consistent",
+			"start": 22.94,
+			"end": 23.515
+		},
+		{
+			"index": 56,
+			"word": "format",
+			"start": 23.515,
+			"end": 24.303
+		},
+		{
+			"index": 57,
+			"word": "so",
+			"start": 24.303,
+			"end": 24.528
+		},
+		{
+			"index": 58,
+			"word": "often",
+			"start": 24.528,
+			"end": 24.915
+		},
+		{
+			"index": 59,
+			"word": "we",
+			"start": 24.915,
+			"end": 25.04
+		},
+		{
+			"index": 60,
+			"word": "need",
+			"start": 25.04,
+			"end": 25.24
+		},
+		{
+			"index": 61,
+			"word": "to",
+			"start": 25.24,
+			"end": 25.365
+		},
+		{
+			"index": 62,
+			"word": "process",
+			"start": 25.365,
+			"end": 25.84
+		},
+		{
+			"index": 63,
+			"word": "them",
+			"start": 25.84,
+			"end": 26.24
+		},
+		{
+			"index": 64,
+			"word": "into",
+			"start": 26.24,
+			"end": 26.49
+		},
+		{
+			"index": 65,
+			"word": "a",
+			"start": 26.49,
+			"end": 26.603
+		},
+		{
+			"index": 66,
+			"word": "unified",
+			"start": 26.603,
+			"end": 27.228
+		},
+		{
+			"index": 67,
+			"word": "chat",
+			"start": 27.228,
+			"end": 27.515
+		},
+		{
+			"index": 68,
+			"word": "messages",
+			"start": 27.515,
+			"end": 28.04
+		},
+		{
+			"index": 69,
+			"word": "layout.",
+			"start": 28.04,
+			"end": 28.915
+		},
+		{
+			"index": 70,
+			"word": "For",
+			"start": 29.385,
+			"end": 29.51
+		},
+		{
+			"index": 71,
+			"word": "this",
+			"start": 29.51,
+			"end": 29.71
+		},
+		{
+			"index": 72,
+			"word": "exercise,",
+			"start": 29.71,
+			"end": 30.785
+		},
+		{
+			"index": 73,
+			"word": "we",
+			"start": 30.785,
+			"end": 30.935
+		},
+		{
+			"index": 74,
+			"word": "will",
+			"start": 30.935,
+			"end": 31.085
+		},
+		{
+			"index": 75,
+			"word": "standardize",
+			"start": 31.085,
+			"end": 31.76
+		},
+		{
+			"index": 76,
+			"word": "multiple",
+			"start": 31.76,
+			"end": 32.26
+		},
+		{
+			"index": 77,
+			"word": "dataset",
+			"start": 32.26,
+			"end": 32.735
+		},
+		{
+			"index": 78,
+			"word": "formats",
+			"start": 32.735,
+			"end": 33.46
+		},
+		{
+			"index": 79,
+			"word": "into",
+			"start": 33.46,
+			"end": 33.71
+		},
+		{
+			"index": 80,
+			"word": "a",
+			"start": 33.71,
+			"end": 33.823
+		},
+		{
+			"index": 81,
+			"word": "unified",
+			"start": 33.823,
+			"end": 34.423
+		},
+		{
+			"index": 82,
+			"word": "chat",
+			"start": 34.423,
+			"end": 34.71
+		},
+		{
+			"index": 83,
+			"word": "messages",
+			"start": 34.71,
+			"end": 35.21
+		},
+		{
+			"index": 84,
+			"word": "layout.",
+			"start": 35.21,
+			"end": 36.235
+		},
+		{
+			"index": 85,
+			"word": "We",
+			"start": 36.235,
+			"end": 36.36
+		},
+		{
+			"index": 86,
+			"word": "define",
+			"start": 36.36,
+			"end": 36.823
+		},
+		{
+			"index": 87,
+			"word": "lightweight",
+			"start": 36.823,
+			"end": 37.21
+		},
+		{
+			"index": 88,
+			"word": "processors",
+			"start": 37.21,
+			"end": 37.91
+		},
+		{
+			"index": 89,
+			"word": "for",
+			"start": 37.91,
+			"end": 38.073
+		},
+		{
+			"index": 90,
+			"word": "QA",
+			"start": 38.073,
+			"end": 38.61
+		},
+		{
+			"index": 91,
+			"word": "and",
+			"start": 38.61,
+			"end": 38.723
+		},
+		{
+			"index": 92,
+			"word": "instruction",
+			"start": 38.723,
+			"end": 39.26
+		},
+		{
+			"index": 93,
+			"word": "datasets",
+			"start": 39.26,
+			"end": 40.21
+		},
+		{
+			"index": 94,
+			"word": "and",
+			"start": 40.21,
+			"end": 40.373
+		},
+		{
+			"index": 95,
+			"word": "walk",
+			"start": 40.373,
+			"end": 40.685
+		},
+		{
+			"index": 96,
+			"word": "through",
+			"start": 40.685,
+			"end": 40.885
+		},
+		{
+			"index": 97,
+			"word": "a",
+			"start": 40.885,
+			"end": 40.985
+		},
+		{
+			"index": 98,
+			"word": "concrete",
+			"start": 40.985,
+			"end": 41.423
+		},
+		{
+			"index": 99,
+			"word": "example",
+			"start": 41.423,
+			"end": 42.235
+		},
+		{
+			"index": 100,
+			"word": "using",
+			"start": 42.235,
+			"end": 42.635
+		},
+		{
+			"index": 101,
+			"word": "GSM8K.",
+			"start": 42.635,
+			"end": 44.635
+		}
+	],
+	"textHash": "c0c9db3abc9cc174",
+	"wordCount": 102,
+	"source": "generated"
+}

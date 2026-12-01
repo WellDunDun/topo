@@ -1,0 +1,2950 @@
+{
+	"id": "practical-exercises-17",
+	"title": "Explore the SmolTalk2 Dataset",
+	"text": "If we dive into the out put below, we can see the structure of the dataset. It has 25 splits, and the total number of rows is 3,383,242. Output",
+	"code": "=== EXPLORING SMOLTALK2 DATASET ===\n\nResolving data files: 100%\n 124/124 [00:00<00:00, 9963.48it/s]\nResolving data files: 100%\n 113/113 [00:00<00:00, 57.54it/s]\nResolving data files: 100%\n 113/113 [00:00<00:00, 114.07it/s]\nLoading dataset shards: 100%\n 105/105 [00:00<00:00, 2570.62it/s]\nTotal splits: 25\nAvailable splits: ['LongAlign_64k_Qwen3_32B_yarn_131k_think', 'OpenThoughts3_1.2M_think', 'aya_dataset_Qwen3_32B_think', 'multi_turn_reasoning_if_think', 's1k_1.1_think', 'smolagents_toolcalling_traces_think', 'smoltalk_everyday_convs_reasoning_Qwen3_32B_think', 'smoltalk_multilingual8_Qwen3_32B_think', 'smoltalk_systemchats_Qwen3_32B_think', 'table_gpt_Qwen3_32B_think', 'LongAlign_64k_context_lang_annotated_lang_6_no_think', 'Mixture_of_Thoughts_science_no_think', 'OpenHermes_2.5_no_think', 'OpenThoughts3_1.2M_no_think_no_think', 'hermes_function_calling_v1_no_think', 'smoltalk_multilingual_8languages_lang_5_no_think', 'smoltalk_smollm3_everyday_conversations_no_think', 'smoltalk_smollm3_explore_instruct_rewriting_no_think', 'smoltalk_smollm3_smol_magpie_ultra_no_think', 'smoltalk_smollm3_smol_rewrite_no_think', 'smoltalk_smollm3_smol_summarize_no_think', 'smoltalk_smollm3_systemchats_30k_no_think', 'table_gpt_no_think', 'tulu_3_sft_personas_instruction_following_no_think', 'xlam_traces_no_think']\nNumber of total rows: 3383242\nDataset structure: DatasetDict({\n    LongAlign_64k_Qwen3_32B_yarn_131k_think: Dataset({\n        features: ['messages', 'chat_template_kwargs', 'source'],\n        num_rows: 7526\n    })\n    OpenThoughts3_1.2M_think: Dataset({\n        features: ['messages', 'chat_template_kwargs', 'source'],\n        num_rows: 1133524\n    })\n    aya_dataset_Qwen3_32B_think: Dataset({\n        features: ['messages', 'chat_template_kwargs', 'source'],\n        num_rows: 15222\n    })\n    multi_turn_reasoning_if_think: Dataset({\n        features: ['messages', 'chat_template_kwargs', 'source'],\n        num_rows: 28217\n    })\n    s1k_1.1_think: Dataset({\n        features: ['messages', 'chat_template_kwargs', 'source'],\n        num_rows: 835\n    })\n    smolagents_toolcalling_traces_think: Dataset({\n        features: ['messages', 'chat_template_kwargs', 'source'],\n        num_rows: 9079\n    })\n    smoltalk_everyday_convs_reasoning_Qwen3_32B_think: Dataset({\n        features: ['messages', 'chat_template_kwargs', 'source'],\n        num_rows: 2057\n    })\n    smoltalk_multilingual8_Qwen3_32B_think: Dataset({\n        features: ['messages', 'chat_template_kwargs', 'source'],\n        num_rows: 244736\n    })\n    smoltalk_systemchats_Qwen3_32B_think: Dataset({\n        features: ['messages', 'chat_template_kwargs', 'source'],\n        num_rows: 27436\n    })\n    table_gpt_Qwen3_32B_think: Dataset({\n        features: ['messages', 'chat_template_kwargs', 'source'],\n        num_rows: 13201\n    })\n    LongAlign_64k_context_lang_annotated_lang_6_no_think: Dataset({\n        features: ['messages', 'chat_template_kwargs', 'source'],\n        num_rows: 6249\n    })\n    Mixture_of_Thoughts_science_no_think: Dataset({\n        features: ['messages', 'chat_template_kwargs', 'source'],\n        num_rows: 86110\n    })\n    OpenHermes_2.5_no_think: Dataset({\n        features: ['messages', 'chat_template_kwargs', 'source'],\n        num_rows: 384900\n    })\n    OpenThoughts3_1.2M_no_think_no_think: Dataset({\n        features: ['messages', 'chat_template_kwargs', 'source'],\n        num_rows: 435193\n    })\n    hermes_function_calling_v1_no_think: Dataset({\n        features: ['messages', 'chat_template_kwargs', 'source'],\n        num_rows: 8961\n    })\n    smoltalk_multilingual_8languages_lang_5_no_think: Dataset({\n        features: ['messages', 'chat_template_kwargs', 'source'],\n        num_rows: 254047\n    })\n    smoltalk_smollm3_everyday_conversations_no_think: Dataset({\n        features: ['messages', 'chat_template_kwargs', 'source'],\n        num_rows: 2260\n    })\n    smoltalk_smollm3_explore_instruct_rewriting_no_think: Dataset({\n        features: ['messages', 'chat_template_kwargs', 'source'],\n        num_rows: 30391\n    })\n    smoltalk_smollm3_smol_magpie_ultra_no_think: Dataset({\n        features: ['messages', 'chat_template_kwargs', 'source'],\n        num_rows: 406843\n    })\n    smoltalk_smollm3_smol_rewrite_no_think: Dataset({\n        features: ['messages', 'chat_template_kwargs', 'source'],\n        num_rows: 53262\n    })\n    smoltalk_smollm3_smol_summarize_no_think: Dataset({\n        features: ['messages', 'chat_template_kwargs', 'source'],\n        num_rows: 96061\n    })\n    smoltalk_smollm3_systemchats_30k_no_think: Dataset({\n        features: ['messages', 'chat_template_kwargs', 'source'],\n        num_rows: 33997\n    })\n    table_gpt_no_think: Dataset({\n        features: ['messages', 'chat_template_kwargs', 'source'],\n        num_rows: 13203\n    })\n    tulu_3_sft_personas_instruction_following_no_think: Dataset({\n        features: ['messages', 'chat_template_kwargs', 'source'],\n        num_rows: 29970\n    })\n    xlam_traces_no_think: Dataset({\n        features: ['messages', 'chat_template_kwargs', 'source'],\n        num_rows: 59962\n    })\n})",
+	"contentHash": "7adeb001768fee78",
+	"wordTimings": [
+		{
+			"word": "If",
+			"start": 0.25,
+			"end": 0.4
+		},
+		{
+			"word": "we",
+			"start": 0.4,
+			"end": 0.563
+		},
+		{
+			"word": "dive",
+			"start": 0.563,
+			"end": 0.888
+		},
+		{
+			"word": "into",
+			"start": 0.888,
+			"end": 1.063
+		},
+		{
+			"word": "the",
+			"start": 1.063,
+			"end": 1.213
+		},
+		{
+			"word": "out",
+			"start": 1.213,
+			"end": 1.475
+		},
+		{
+			"word": "put",
+			"start": 1.475,
+			"end": 1.625
+		},
+		{
+			"word": "below,",
+			"start": 1.625,
+			"end": 2.425
+		},
+		{
+			"word": "we",
+			"start": 2.425,
+			"end": 2.575
+		},
+		{
+			"word": "can",
+			"start": 2.575,
+			"end": 2.763
+		},
+		{
+			"word": "see",
+			"start": 2.763,
+			"end": 2.975
+		},
+		{
+			"word": "the",
+			"start": 2.975,
+			"end": 3.075
+		},
+		{
+			"word": "structure",
+			"start": 3.075,
+			"end": 3.575
+		},
+		{
+			"word": "of",
+			"start": 3.575,
+			"end": 3.663
+		},
+		{
+			"word": "the",
+			"start": 3.663,
+			"end": 3.75
+		},
+		{
+			"word": "dataset.",
+			"start": 3.75,
+			"end": 4.85
+		},
+		{
+			"word": "It",
+			"start": 4.85,
+			"end": 5
+		},
+		{
+			"word": "has",
+			"start": 5,
+			"end": 5.25
+		},
+		{
+			"word": "25",
+			"start": 5.25,
+			"end": 5.875
+		},
+		{
+			"word": "splits,",
+			"start": 5.875,
+			"end": 6.7
+		},
+		{
+			"word": "and",
+			"start": 6.7,
+			"end": 6.813
+		},
+		{
+			"word": "the",
+			"start": 6.813,
+			"end": 6.913
+		},
+		{
+			"word": "total",
+			"start": 6.913,
+			"end": 7.3
+		},
+		{
+			"word": "number",
+			"start": 7.3,
+			"end": 7.538
+		},
+		{
+			"word": "of",
+			"start": 7.538,
+			"end": 7.65
+		},
+		{
+			"word": "rows",
+			"start": 7.65,
+			"end": 8.163
+		},
+		{
+			"word": "is",
+			"start": 8.163,
+			"end": 8.375
+		},
+		{
+			"word": "3,383,242.",
+			"start": 8.375,
+			"end": 12.45
+		},
+		{
+			"word": "Output",
+			"start": 13.045,
+			"end": 13.77,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-exploring-smoltalk2-data-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "=== EXPLORING SMOLTALK2 DATASET ===",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-1": {
+					"parts": {
+						"auto-line-1-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-1-empty"
+					]
+				},
+				"auto-resolving-data-files-100-2": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Resolving data files: 100%",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-124-124-00-00-00-00-9963-3": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": " 124/124 [00:00<00:00, 9963.48it/s]",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-resolving-data-files-100-4": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Resolving data files: 100%",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-113-113-00-00-00-00-57-5-5": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": " 113/113 [00:00<00:00, 57.54it/s]",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-resolving-data-files-100-6": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Resolving data files: 100%",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-113-113-00-00-00-00-114--7": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": " 113/113 [00:00<00:00, 114.07it/s]",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-loading-dataset-shards-1-8": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Loading dataset shards: 100%",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-105-105-00-00-00-00-2570-9": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": " 105/105 [00:00<00:00, 2570.62it/s]",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-total-splits-25-10": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Total splits: 25",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-available-splits-longali-11": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Available splits: ['LongAlign_64k_Qwen3_32B_yarn_131k_think', 'OpenThoughts3_1.2M_think', 'aya_dataset_Qwen3_32B_think', 'multi_turn_reasoning_if_think', 's1k_1.1_think', 'smolagents_toolcalling_traces_think', 'smoltalk_everyday_convs_reasoning_Qwen3_32B_think', 'smoltalk_multilingual8_Qwen3_32B_think', 'smoltalk_systemchats_Qwen3_32B_think', 'table_gpt_Qwen3_32B_think', 'LongAlign_64k_context_lang_annotated_lang_6_no_think', 'Mixture_of_Thoughts_science_no_think', 'OpenHermes_2.5_no_think', 'OpenThoughts3_1.2M_no_think_no_think', 'hermes_function_calling_v1_no_think', 'smoltalk_multilingual_8languages_lang_5_no_think', 'smoltalk_smollm3_everyday_conversations_no_think', 'smoltalk_smollm3_explore_instruct_rewriting_no_think', 'smoltalk_smollm3_smol_magpie_ultra_no_think', 'smoltalk_smollm3_smol_rewrite_no_think', 'smoltalk_smollm3_smol_summarize_no_think', 'smoltalk_smollm3_systemchats_30k_no_think', 'table_gpt_no_think', 'tulu_3_sft_personas_instruction_following_no_think', 'xlam_traces_no_think']",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-number-of-total-rows-338-12": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Number of total rows: 3383242",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-dataset-structure-datase-13": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Dataset structure: DatasetDict({",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-longalign-64k-qwen3-32b--14": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    LongAlign_64k_Qwen3_32B_yarn_131k_think: Dataset({",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-features-messages-chat-t-15": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        features: ['messages', 'chat_template_kwargs', 'source'],",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-num-rows-7526-16": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        num_rows: 7526",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-17": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    })",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-openthoughts3-1-2m-think-18": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    OpenThoughts3_1.2M_think: Dataset({",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-features-messages-chat-t-19": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        features: ['messages', 'chat_template_kwargs', 'source'],",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-num-rows-1133524-20": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        num_rows: 1133524",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-21": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    })",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-aya-dataset-qwen3-32b-th-22": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    aya_dataset_Qwen3_32B_think: Dataset({",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-features-messages-chat-t-23": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        features: ['messages', 'chat_template_kwargs', 'source'],",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-num-rows-15222-24": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        num_rows: 15222",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-25": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    })",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-multi-turn-reasoning-if--26": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    multi_turn_reasoning_if_think: Dataset({",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-features-messages-chat-t-27": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        features: ['messages', 'chat_template_kwargs', 'source'],",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-num-rows-28217-28": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        num_rows: 28217",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-29": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    })",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-s1k-1-1-think-dataset-30": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    s1k_1.1_think: Dataset({",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-features-messages-chat-t-31": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        features: ['messages', 'chat_template_kwargs', 'source'],",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-num-rows-835-32": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        num_rows: 835",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-33": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    })",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-smolagents-toolcalling-t-34": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    smolagents_toolcalling_traces_think: Dataset({",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-features-messages-chat-t-35": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        features: ['messages', 'chat_template_kwargs', 'source'],",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-num-rows-9079-36": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        num_rows: 9079",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-37": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    })",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-smoltalk-everyday-convs--38": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    smoltalk_everyday_convs_reasoning_Qwen3_32B_think: Dataset({",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-features-messages-chat-t-39": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        features: ['messages', 'chat_template_kwargs', 'source'],",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-num-rows-2057-40": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        num_rows: 2057",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-41": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    })",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-smoltalk-multilingual8-q-42": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    smoltalk_multilingual8_Qwen3_32B_think: Dataset({",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-features-messages-chat-t-43": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        features: ['messages', 'chat_template_kwargs', 'source'],",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-num-rows-244736-44": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        num_rows: 244736",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-45": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    })",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-smoltalk-systemchats-qwe-46": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    smoltalk_systemchats_Qwen3_32B_think: Dataset({",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-features-messages-chat-t-47": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        features: ['messages', 'chat_template_kwargs', 'source'],",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-num-rows-27436-48": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        num_rows: 27436",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-49": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    })",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-table-gpt-qwen3-32b-thin-50": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    table_gpt_Qwen3_32B_think: Dataset({",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-features-messages-chat-t-51": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        features: ['messages', 'chat_template_kwargs', 'source'],",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-num-rows-13201-52": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        num_rows: 13201",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-53": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    })",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-longalign-64k-context-la-54": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    LongAlign_64k_context_lang_annotated_lang_6_no_think: Dataset({",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-features-messages-chat-t-55": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        features: ['messages', 'chat_template_kwargs', 'source'],",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-num-rows-6249-56": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        num_rows: 6249",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-57": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    })",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-mixture-of-thoughts-scie-58": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    Mixture_of_Thoughts_science_no_think: Dataset({",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-features-messages-chat-t-59": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        features: ['messages', 'chat_template_kwargs', 'source'],",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-num-rows-86110-60": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        num_rows: 86110",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-61": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    })",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-openhermes-2-5-no-think--62": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    OpenHermes_2.5_no_think: Dataset({",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-features-messages-chat-t-63": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        features: ['messages', 'chat_template_kwargs', 'source'],",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-num-rows-384900-64": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        num_rows: 384900",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-65": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    })",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-openthoughts3-1-2m-no-th-66": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    OpenThoughts3_1.2M_no_think_no_think: Dataset({",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-features-messages-chat-t-67": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        features: ['messages', 'chat_template_kwargs', 'source'],",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-num-rows-435193-68": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        num_rows: 435193",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-69": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    })",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-hermes-function-calling--70": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    hermes_function_calling_v1_no_think: Dataset({",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-features-messages-chat-t-71": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        features: ['messages', 'chat_template_kwargs', 'source'],",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-num-rows-8961-72": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        num_rows: 8961",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-73": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    })",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-smoltalk-multilingual-8l-74": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    smoltalk_multilingual_8languages_lang_5_no_think: Dataset({",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-features-messages-chat-t-75": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        features: ['messages', 'chat_template_kwargs', 'source'],",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-num-rows-254047-76": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        num_rows: 254047",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-77": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    })",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-smoltalk-smollm3-everyda-78": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    smoltalk_smollm3_everyday_conversations_no_think: Dataset({",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-features-messages-chat-t-79": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        features: ['messages', 'chat_template_kwargs', 'source'],",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-num-rows-2260-80": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        num_rows: 2260",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-81": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    })",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-smoltalk-smollm3-explore-82": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    smoltalk_smollm3_explore_instruct_rewriting_no_think: Dataset({",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-features-messages-chat-t-83": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        features: ['messages', 'chat_template_kwargs', 'source'],",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-num-rows-30391-84": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        num_rows: 30391",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-85": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    })",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-smoltalk-smollm3-smol-ma-86": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    smoltalk_smollm3_smol_magpie_ultra_no_think: Dataset({",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-features-messages-chat-t-87": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        features: ['messages', 'chat_template_kwargs', 'source'],",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-num-rows-406843-88": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        num_rows: 406843",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-89": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    })",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-smoltalk-smollm3-smol-re-90": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    smoltalk_smollm3_smol_rewrite_no_think: Dataset({",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-features-messages-chat-t-91": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        features: ['messages', 'chat_template_kwargs', 'source'],",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-num-rows-53262-92": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        num_rows: 53262",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-93": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    })",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-smoltalk-smollm3-smol-su-94": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    smoltalk_smollm3_smol_summarize_no_think: Dataset({",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-features-messages-chat-t-95": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        features: ['messages', 'chat_template_kwargs', 'source'],",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-num-rows-96061-96": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        num_rows: 96061",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-97": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    })",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-smoltalk-smollm3-systemc-98": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    smoltalk_smollm3_systemchats_30k_no_think: Dataset({",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-features-messages-chat-t-99": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        features: ['messages', 'chat_template_kwargs', 'source'],",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-num-rows-33997-100": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        num_rows: 33997",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-101": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    })",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-table-gpt-no-think-datas-102": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    table_gpt_no_think: Dataset({",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-features-messages-chat-t-103": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        features: ['messages', 'chat_template_kwargs', 'source'],",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-num-rows-13203-104": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        num_rows: 13203",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-105": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    })",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-tulu-3-sft-personas-inst-106": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    tulu_3_sft_personas_instruction_following_no_think: Dataset({",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-features-messages-chat-t-107": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        features: ['messages', 'chat_template_kwargs', 'source'],",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-num-rows-29970-108": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        num_rows: 29970",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-109": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    })",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-xlam-traces-no-think-dat-110": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    xlam_traces_no_think: Dataset({",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-features-messages-chat-t-111": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        features: ['messages', 'chat_template_kwargs', 'source'],",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-num-rows-59962-112": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        num_rows: 59962",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-113": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    })",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-114": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "})",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-exploring-smoltalk2-data-0",
+					"auto-line-1",
+					"auto-resolving-data-files-100-2",
+					"auto-124-124-00-00-00-00-9963-3",
+					"auto-resolving-data-files-100-4",
+					"auto-113-113-00-00-00-00-57-5-5",
+					"auto-resolving-data-files-100-6",
+					"auto-113-113-00-00-00-00-114--7",
+					"auto-loading-dataset-shards-1-8",
+					"auto-105-105-00-00-00-00-2570-9",
+					"auto-total-splits-25-10",
+					"auto-available-splits-longali-11",
+					"auto-number-of-total-rows-338-12",
+					"auto-dataset-structure-datase-13",
+					"auto-longalign-64k-qwen3-32b--14",
+					"auto-features-messages-chat-t-15",
+					"auto-num-rows-7526-16",
+					"auto-line-17",
+					"auto-openthoughts3-1-2m-think-18",
+					"auto-features-messages-chat-t-19",
+					"auto-num-rows-1133524-20",
+					"auto-line-21",
+					"auto-aya-dataset-qwen3-32b-th-22",
+					"auto-features-messages-chat-t-23",
+					"auto-num-rows-15222-24",
+					"auto-line-25",
+					"auto-multi-turn-reasoning-if--26",
+					"auto-features-messages-chat-t-27",
+					"auto-num-rows-28217-28",
+					"auto-line-29",
+					"auto-s1k-1-1-think-dataset-30",
+					"auto-features-messages-chat-t-31",
+					"auto-num-rows-835-32",
+					"auto-line-33",
+					"auto-smolagents-toolcalling-t-34",
+					"auto-features-messages-chat-t-35",
+					"auto-num-rows-9079-36",
+					"auto-line-37",
+					"auto-smoltalk-everyday-convs--38",
+					"auto-features-messages-chat-t-39",
+					"auto-num-rows-2057-40",
+					"auto-line-41",
+					"auto-smoltalk-multilingual8-q-42",
+					"auto-features-messages-chat-t-43",
+					"auto-num-rows-244736-44",
+					"auto-line-45",
+					"auto-smoltalk-systemchats-qwe-46",
+					"auto-features-messages-chat-t-47",
+					"auto-num-rows-27436-48",
+					"auto-line-49",
+					"auto-table-gpt-qwen3-32b-thin-50",
+					"auto-features-messages-chat-t-51",
+					"auto-num-rows-13201-52",
+					"auto-line-53",
+					"auto-longalign-64k-context-la-54",
+					"auto-features-messages-chat-t-55",
+					"auto-num-rows-6249-56",
+					"auto-line-57",
+					"auto-mixture-of-thoughts-scie-58",
+					"auto-features-messages-chat-t-59",
+					"auto-num-rows-86110-60",
+					"auto-line-61",
+					"auto-openhermes-2-5-no-think--62",
+					"auto-features-messages-chat-t-63",
+					"auto-num-rows-384900-64",
+					"auto-line-65",
+					"auto-openthoughts3-1-2m-no-th-66",
+					"auto-features-messages-chat-t-67",
+					"auto-num-rows-435193-68",
+					"auto-line-69",
+					"auto-hermes-function-calling--70",
+					"auto-features-messages-chat-t-71",
+					"auto-num-rows-8961-72",
+					"auto-line-73",
+					"auto-smoltalk-multilingual-8l-74",
+					"auto-features-messages-chat-t-75",
+					"auto-num-rows-254047-76",
+					"auto-line-77",
+					"auto-smoltalk-smollm3-everyda-78",
+					"auto-features-messages-chat-t-79",
+					"auto-num-rows-2260-80",
+					"auto-line-81",
+					"auto-smoltalk-smollm3-explore-82",
+					"auto-features-messages-chat-t-83",
+					"auto-num-rows-30391-84",
+					"auto-line-85",
+					"auto-smoltalk-smollm3-smol-ma-86",
+					"auto-features-messages-chat-t-87",
+					"auto-num-rows-406843-88",
+					"auto-line-89",
+					"auto-smoltalk-smollm3-smol-re-90",
+					"auto-features-messages-chat-t-91",
+					"auto-num-rows-53262-92",
+					"auto-line-93",
+					"auto-smoltalk-smollm3-smol-su-94",
+					"auto-features-messages-chat-t-95",
+					"auto-num-rows-96061-96",
+					"auto-line-97",
+					"auto-smoltalk-smollm3-systemc-98",
+					"auto-features-messages-chat-t-99",
+					"auto-num-rows-33997-100",
+					"auto-line-101",
+					"auto-table-gpt-no-think-datas-102",
+					"auto-features-messages-chat-t-103",
+					"auto-num-rows-13203-104",
+					"auto-line-105",
+					"auto-tulu-3-sft-personas-inst-106",
+					"auto-features-messages-chat-t-107",
+					"auto-num-rows-29970-108",
+					"auto-line-109",
+					"auto-xlam-traces-no-think-dat-110",
+					"auto-features-messages-chat-t-111",
+					"auto-num-rows-59962-112",
+					"auto-line-113",
+					"auto-line-114"
+				],
+				"state": {
+					"auto-exploring-smoltalk2-data-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-1": {
+						"parts": {
+							"auto-line-1-empty": true
+						},
+						"entering": true
+					},
+					"auto-resolving-data-files-100-2": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-124-124-00-00-00-00-9963-3": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-resolving-data-files-100-4": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-113-113-00-00-00-00-57-5-5": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-resolving-data-files-100-6": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-113-113-00-00-00-00-114--7": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-loading-dataset-shards-1-8": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-105-105-00-00-00-00-2570-9": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-total-splits-25-10": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-available-splits-longali-11": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-number-of-total-rows-338-12": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-dataset-structure-datase-13": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-longalign-64k-qwen3-32b--14": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-features-messages-chat-t-15": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-num-rows-7526-16": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-17": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-openthoughts3-1-2m-think-18": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-features-messages-chat-t-19": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-num-rows-1133524-20": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-21": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-aya-dataset-qwen3-32b-th-22": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-features-messages-chat-t-23": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-num-rows-15222-24": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-25": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-multi-turn-reasoning-if--26": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-features-messages-chat-t-27": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-num-rows-28217-28": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-29": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-s1k-1-1-think-dataset-30": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-features-messages-chat-t-31": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-num-rows-835-32": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-33": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-smolagents-toolcalling-t-34": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-features-messages-chat-t-35": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-num-rows-9079-36": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-37": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-smoltalk-everyday-convs--38": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-features-messages-chat-t-39": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-num-rows-2057-40": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-41": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-smoltalk-multilingual8-q-42": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-features-messages-chat-t-43": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-num-rows-244736-44": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-45": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-smoltalk-systemchats-qwe-46": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-features-messages-chat-t-47": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-num-rows-27436-48": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-49": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-table-gpt-qwen3-32b-thin-50": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-features-messages-chat-t-51": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-num-rows-13201-52": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-53": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-longalign-64k-context-la-54": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-features-messages-chat-t-55": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-num-rows-6249-56": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-57": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-mixture-of-thoughts-scie-58": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-features-messages-chat-t-59": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-num-rows-86110-60": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-61": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-openhermes-2-5-no-think--62": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-features-messages-chat-t-63": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-num-rows-384900-64": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-65": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-openthoughts3-1-2m-no-th-66": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-features-messages-chat-t-67": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-num-rows-435193-68": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-69": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-hermes-function-calling--70": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-features-messages-chat-t-71": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-num-rows-8961-72": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-73": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-smoltalk-multilingual-8l-74": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-features-messages-chat-t-75": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-num-rows-254047-76": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-77": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-smoltalk-smollm3-everyda-78": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-features-messages-chat-t-79": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-num-rows-2260-80": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-81": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-smoltalk-smollm3-explore-82": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-features-messages-chat-t-83": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-num-rows-30391-84": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-85": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-smoltalk-smollm3-smol-ma-86": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-features-messages-chat-t-87": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-num-rows-406843-88": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-89": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-smoltalk-smollm3-smol-re-90": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-features-messages-chat-t-91": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-num-rows-53262-92": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-93": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-smoltalk-smollm3-smol-su-94": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-features-messages-chat-t-95": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-num-rows-96061-96": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-97": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-smoltalk-smollm3-systemc-98": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-features-messages-chat-t-99": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-num-rows-33997-100": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-101": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-table-gpt-no-think-datas-102": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-features-messages-chat-t-103": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-num-rows-13203-104": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-105": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-tulu-3-sft-personas-inst-106": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-features-messages-chat-t-107": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-num-rows-29970-108": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-109": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-xlam-traces-no-think-dat-110": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-features-messages-chat-t-111": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-num-rows-59962-112": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-113": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-114": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 29
+	},
+	"groupId": "practical-exercises",
+	"groupTitle": "Practical Exercises",
+	"isFirstInGroup": false,
+	"audioFile": "practical-exercises-17.a8eef857.webm"
+}

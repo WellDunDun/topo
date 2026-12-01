@@ -1,0 +1,1380 @@
+{
+	"id": "training-with-hugging-face-jobs-03",
+	"title": "Hardware Selection for SFT",
+	"text": "Hardware Selection for SFT Choose the right hardware flavor based on your model size and training requirements: For SmolLM3-3B (Recommended): a10g-large: 24GB GPU memory, cost-effective for most SFT tasks a100-large: 40GB GPU memory, fastest training with larger batch sizes l4x1: 24GB GPU memory, multi-GPU setup for distributed training For Larger Models (7B+): a100-large: Required for 7B+ models l4x4: Multi-GPU setup for distributed training Budget Options: t4-small: 16GB GPU memory, slower but economical for experimentation l4x1: 24GB GPU memory, good balance of cost and performance Tip For a detailed comparison of the different hardware flavors, you can check out the Pricing Page page. Advanced Jobs Configuration",
+	"code": "# Use TRL's maintained SFT script directly\nhf jobs uv run \\\n    --flavor a10g-large \\\n    --timeout 2h \\\n    --secrets HF_TOKEN \\\n    \"https://raw.githubusercontent.com/huggingface/trl/main/trl/scripts/sft.py\" \\\n    --model_name_or_path HuggingFaceTB/SmolLM3-3B-Base \\\n    --dataset_name HuggingFaceTB/smoltalk2_everyday_convs_think \\\n    --learning_rate 5e-5 \\\n    --per_device_train_batch_size 4 \\\n    --max_steps 1000 \\\n    --output_dir smollm3-sft-jobs \\\n    --push_to_hub \\\n    --hub_model_id your-username/smollm3-sft \\\n    --report_to trackio",
+	"resources": [
+		{
+			"label": "Pricing Page",
+			"url": "https://huggingface.co/pricing"
+		}
+	],
+	"contentHash": "dea6298355d49568",
+	"wordTimings": [
+		{
+			"word": "Hardware",
+			"start": 0.275,
+			"end": 0.675,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Selection",
+			"start": 0.675,
+			"end": 1.25,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "for",
+			"start": 1.25,
+			"end": 1.375,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "SFT",
+			"start": 1.375,
+			"end": 2.25,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Choose",
+			"start": 2.87,
+			"end": 3.195,
+			"paragraphBreak": true
+		},
+		{
+			"word": "the",
+			"start": 3.195,
+			"end": 3.332
+		},
+		{
+			"word": "right",
+			"start": 3.332,
+			"end": 3.657
+		},
+		{
+			"word": "hardware",
+			"start": 3.657,
+			"end": 4.12
+		},
+		{
+			"word": "flavor",
+			"start": 4.12,
+			"end": 4.858
+		},
+		{
+			"word": "based",
+			"start": 4.858,
+			"end": 5.182
+		},
+		{
+			"word": "on",
+			"start": 5.182,
+			"end": 5.283
+		},
+		{
+			"word": "your",
+			"start": 5.283,
+			"end": 5.395
+		},
+		{
+			"word": "model",
+			"start": 5.395,
+			"end": 5.783
+		},
+		{
+			"word": "size",
+			"start": 5.783,
+			"end": 6.22
+		},
+		{
+			"word": "and",
+			"start": 6.22,
+			"end": 6.345
+		},
+		{
+			"word": "training",
+			"start": 6.345,
+			"end": 6.708
+		},
+		{
+			"word": "requirements:",
+			"start": 6.708,
+			"end": 7.77
+		},
+		{
+			"word": "For",
+			"start": 8.265,
+			"end": 8.39,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "SmolLM3-3B",
+			"start": 8.39,
+			"end": 10.315,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "(Recommended):",
+			"start": 10.315,
+			"end": 11.39,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "a10g-large:",
+			"start": 11.91,
+			"end": 12.885,
+			"style": {
+				"code": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "24GB",
+			"start": 12.885,
+			"end": 13.823
+		},
+		{
+			"word": "GPU",
+			"start": 13.823,
+			"end": 14.36
+		},
+		{
+			"word": "memory,",
+			"start": 14.36,
+			"end": 15.085
+		},
+		{
+			"word": "cost-effective",
+			"start": 15.085,
+			"end": 15.885
+		},
+		{
+			"word": "for",
+			"start": 15.885,
+			"end": 16.01
+		},
+		{
+			"word": "most",
+			"start": 16.01,
+			"end": 16.298
+		},
+		{
+			"word": "SFT",
+			"start": 16.298,
+			"end": 16.86
+		},
+		{
+			"word": "tasks",
+			"start": 16.86,
+			"end": 17.635
+		},
+		{
+			"word": "a100-large:",
+			"start": 18.28,
+			"end": 19.78,
+			"style": {
+				"code": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "40GB",
+			"start": 19.78,
+			"end": 20.543
+		},
+		{
+			"word": "GPU",
+			"start": 20.543,
+			"end": 21.105
+		},
+		{
+			"word": "memory,",
+			"start": 21.105,
+			"end": 21.818
+		},
+		{
+			"word": "fastest",
+			"start": 21.818,
+			"end": 22.28
+		},
+		{
+			"word": "training",
+			"start": 22.28,
+			"end": 22.668
+		},
+		{
+			"word": "with",
+			"start": 22.668,
+			"end": 22.83
+		},
+		{
+			"word": "larger",
+			"start": 22.83,
+			"end": 23.155
+		},
+		{
+			"word": "batch",
+			"start": 23.155,
+			"end": 23.455
+		},
+		{
+			"word": "sizes",
+			"start": 23.455,
+			"end": 24.305
+		},
+		{
+			"word": "l4x1:",
+			"start": 24.925,
+			"end": 26.438,
+			"style": {
+				"code": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "24GB",
+			"start": 26.438,
+			"end": 27.413
+		},
+		{
+			"word": "GPU",
+			"start": 27.413,
+			"end": 28
+		},
+		{
+			"word": "memory,",
+			"start": 28,
+			"end": 28.763
+		},
+		{
+			"word": "multi-GPU",
+			"start": 28.763,
+			"end": 29.688
+		},
+		{
+			"word": "setup",
+			"start": 29.688,
+			"end": 30.1
+		},
+		{
+			"word": "for",
+			"start": 30.1,
+			"end": 30.225
+		},
+		{
+			"word": "distributed",
+			"start": 30.225,
+			"end": 30.8
+		},
+		{
+			"word": "training",
+			"start": 30.8,
+			"end": 31.525
+		},
+		{
+			"word": "For",
+			"start": 32.12,
+			"end": 32.245,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "Larger",
+			"start": 32.245,
+			"end": 32.57,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Models",
+			"start": 32.57,
+			"end": 33.158,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "(7B+):",
+			"start": 33.158,
+			"end": 34.495,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "a100-large:",
+			"start": 35.015,
+			"end": 36.44,
+			"style": {
+				"code": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Required",
+			"start": 36.44,
+			"end": 36.965
+		},
+		{
+			"word": "for",
+			"start": 36.965,
+			"end": 37.14
+		},
+		{
+			"word": "7B+",
+			"start": 37.14,
+			"end": 37.965
+		},
+		{
+			"word": "models",
+			"start": 37.965,
+			"end": 38.69
+		},
+		{
+			"word": "l4x4:",
+			"start": 39.31,
+			"end": 40.622,
+			"style": {
+				"code": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Multi-GPU",
+			"start": 40.622,
+			"end": 41.448
+		},
+		{
+			"word": "setup",
+			"start": 41.448,
+			"end": 41.86
+		},
+		{
+			"word": "for",
+			"start": 41.86,
+			"end": 41.973
+		},
+		{
+			"word": "distributed",
+			"start": 41.973,
+			"end": 42.535
+		},
+		{
+			"word": "training",
+			"start": 42.535,
+			"end": 43.235
+		},
+		{
+			"word": "Budget",
+			"start": 43.905,
+			"end": 44.155,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "Options:",
+			"start": 44.155,
+			"end": 45.155,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "t4-small:",
+			"start": 45.65,
+			"end": 46.963,
+			"style": {
+				"code": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "16GB",
+			"start": 46.963,
+			"end": 47.888
+		},
+		{
+			"word": "GPU",
+			"start": 47.888,
+			"end": 48.45
+		},
+		{
+			"word": "memory,",
+			"start": 48.45,
+			"end": 49.2
+		},
+		{
+			"word": "slower",
+			"start": 49.2,
+			"end": 49.625
+		},
+		{
+			"word": "but",
+			"start": 49.625,
+			"end": 49.775
+		},
+		{
+			"word": "economical",
+			"start": 49.775,
+			"end": 50.475
+		},
+		{
+			"word": "for",
+			"start": 50.475,
+			"end": 50.6
+		},
+		{
+			"word": "experimentation",
+			"start": 50.6,
+			"end": 51.925
+		},
+		{
+			"word": "l4x1:",
+			"start": 52.545,
+			"end": 53.945,
+			"style": {
+				"code": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "24GB",
+			"start": 53.945,
+			"end": 54.883
+		},
+		{
+			"word": "GPU",
+			"start": 54.883,
+			"end": 55.445
+		},
+		{
+			"word": "memory,",
+			"start": 55.445,
+			"end": 56.195
+		},
+		{
+			"word": "good",
+			"start": 56.195,
+			"end": 56.42
+		},
+		{
+			"word": "balance",
+			"start": 56.42,
+			"end": 56.832
+		},
+		{
+			"word": "of",
+			"start": 56.832,
+			"end": 56.957
+		},
+		{
+			"word": "cost",
+			"start": 56.957,
+			"end": 57.42
+		},
+		{
+			"word": "and",
+			"start": 57.42,
+			"end": 57.545
+		},
+		{
+			"word": "performance",
+			"start": 57.545,
+			"end": 58.42
+		},
+		{
+			"word": "Tip",
+			"start": 59.165,
+			"end": 59.615,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "For",
+			"start": 60.36,
+			"end": 60.473,
+			"paragraphBreak": true
+		},
+		{
+			"word": "a",
+			"start": 60.473,
+			"end": 60.535
+		},
+		{
+			"word": "detailed",
+			"start": 60.535,
+			"end": 61.06
+		},
+		{
+			"word": "comparison",
+			"start": 61.06,
+			"end": 61.735
+		},
+		{
+			"word": "of",
+			"start": 61.735,
+			"end": 61.823
+		},
+		{
+			"word": "the",
+			"start": 61.823,
+			"end": 61.91
+		},
+		{
+			"word": "different",
+			"start": 61.91,
+			"end": 62.21
+		},
+		{
+			"word": "hardware",
+			"start": 62.21,
+			"end": 62.66
+		},
+		{
+			"word": "flavors,",
+			"start": 62.66,
+			"end": 63.585
+		},
+		{
+			"word": "you",
+			"start": 63.585,
+			"end": 63.735
+		},
+		{
+			"word": "can",
+			"start": 63.735,
+			"end": 63.923
+		},
+		{
+			"word": "check",
+			"start": 63.923,
+			"end": 64.173
+		},
+		{
+			"word": "out",
+			"start": 64.173,
+			"end": 64.323
+		},
+		{
+			"word": "the",
+			"start": 64.323,
+			"end": 64.41
+		},
+		{
+			"word": "Pricing",
+			"start": 64.41,
+			"end": 64.86
+		},
+		{
+			"word": "Page",
+			"start": 64.86,
+			"end": 65.185
+		},
+		{
+			"word": "page.",
+			"start": 65.185,
+			"end": 66.01
+		},
+		{
+			"word": "Advanced",
+			"start": 66.505,
+			"end": 66.993,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "Jobs",
+			"start": 66.993,
+			"end": 67.33,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Configuration",
+			"start": 67.33,
+			"end": 68.38,
+			"style": {
+				"bold": true
+			}
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-use-trl-s-maintained-sft-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Use TRL's maintained SFT script directly",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-hf-jobs-uv-run-1": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "hf",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "jobs",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "uv",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "run",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\\",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-flavor-a10g-large-2": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--flavor",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "a10g-large",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\\",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-timeout-2h-3": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--timeout",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "2h",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\\",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-secrets-hf-token-4": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--secrets",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "HF_TOKEN",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\\",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-https-raw-githubusercont-5": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"https://raw.githubusercontent.com/huggingface/trl/main/trl/scripts/sft.py\"",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\\",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-model-name-or-path-huggi-6": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--model_name_or_path",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "HuggingFaceTB/SmolLM3-3B-Base",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\\",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-dataset-name-huggingface-7": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--dataset_name",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "HuggingFaceTB/smoltalk2_everyday_convs_think",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\\",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-learning-rate-5e-5-8": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--learning_rate",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "5e-5",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\\",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-per-device-train-batch-s-9": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--per_device_train_batch_size",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "4",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\\",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-max-steps-1000-10": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--max_steps",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "1000",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\\",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-output-dir-smollm3-sft-j-11": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--output_dir",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "smollm3-sft-jobs",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\\",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-push-to-hub-12": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--push_to_hub",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\\",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-hub-model-id-your-userna-13": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--hub_model_id",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "your-username/smollm3-sft",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\\",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-report-to-trackio-14": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--report_to",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "trackio",
+									"type": "default",
+									"color": "#9ECBFF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-use-trl-s-maintained-sft-0",
+					"auto-hf-jobs-uv-run-1",
+					"auto-flavor-a10g-large-2",
+					"auto-timeout-2h-3",
+					"auto-secrets-hf-token-4",
+					"auto-https-raw-githubusercont-5",
+					"auto-model-name-or-path-huggi-6",
+					"auto-dataset-name-huggingface-7",
+					"auto-learning-rate-5e-5-8",
+					"auto-per-device-train-batch-s-9",
+					"auto-max-steps-1000-10",
+					"auto-output-dir-smollm3-sft-j-11",
+					"auto-push-to-hub-12",
+					"auto-hub-model-id-your-userna-13",
+					"auto-report-to-trackio-14"
+				],
+				"state": {
+					"auto-use-trl-s-maintained-sft-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-hf-jobs-uv-run-1": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-flavor-a10g-large-2": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-timeout-2h-3": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-secrets-hf-token-4": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-https-raw-githubusercont-5": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-model-name-or-path-huggi-6": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-dataset-name-huggingface-7": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-learning-rate-5e-5-8": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-per-device-train-batch-s-9": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-max-steps-1000-10": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-output-dir-smollm3-sft-j-11": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-push-to-hub-12": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-hub-model-id-your-userna-13": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-report-to-trackio-14": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 105
+	},
+	"groupId": "training-with-hugging-face-jobs",
+	"groupTitle": "Training with Hugging Face Jobs",
+	"isFirstInGroup": false,
+	"audioFile": "training-with-hugging-face-jobs-03.0d853afd.webm"
+}

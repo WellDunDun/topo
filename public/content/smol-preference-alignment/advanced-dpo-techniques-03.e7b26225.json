@@ -1,0 +1,667 @@
+{
+	"id": "advanced-dpo-techniques-03",
+	"title": "Understanding DPO Data Format",
+	"text": "Understanding DPO Data Format Before training, let's explore what preference data looks like and how DPO uses it:",
+	"code": "# Load a preference dataset to understand the format\ndataset = load_dataset(\"Anthropic/hh-rlhf\", split=\"train\")\nprint(f\"Dataset size: {len(dataset)}\")\nprint(\"Dataset features:\", dataset.features.keys())\n\n# Examine a preference pair\nsample = dataset[0]\nprint(f\"\\nChosen (Preferred): {sample['chosen'][:200]}...\")\nprint(f\"\\nRejected (Non-preferred): {sample['rejected'][:200]}...\")\n\n# This shows how DPO learns to prefer \"chosen\" responses over \"rejected\" ones",
+	"contentHash": "e423260cac47bcf6",
+	"wordTimings": [
+		{
+			"word": "Understanding",
+			"start": 0.275,
+			"end": 0.938,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "DPO",
+			"start": 0.938,
+			"end": 1.5,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Data",
+			"start": 1.5,
+			"end": 1.775,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Format",
+			"start": 1.775,
+			"end": 2.425,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Before",
+			"start": 3.045,
+			"end": 3.395,
+			"paragraphBreak": true
+		},
+		{
+			"word": "training,",
+			"start": 3.395,
+			"end": 4.17
+		},
+		{
+			"word": "let's",
+			"start": 4.17,
+			"end": 4.358
+		},
+		{
+			"word": "explore",
+			"start": 4.358,
+			"end": 4.795
+		},
+		{
+			"word": "what",
+			"start": 4.795,
+			"end": 4.945
+		},
+		{
+			"word": "preference",
+			"start": 4.945,
+			"end": 5.42
+		},
+		{
+			"word": "data",
+			"start": 5.42,
+			"end": 5.72
+		},
+		{
+			"word": "looks",
+			"start": 5.72,
+			"end": 5.97
+		},
+		{
+			"word": "like",
+			"start": 5.97,
+			"end": 6.52
+		},
+		{
+			"word": "and",
+			"start": 6.52,
+			"end": 6.67
+		},
+		{
+			"word": "how",
+			"start": 6.67,
+			"end": 6.858
+		},
+		{
+			"word": "DPO",
+			"start": 6.858,
+			"end": 7.395
+		},
+		{
+			"word": "uses",
+			"start": 7.395,
+			"end": 7.758
+		},
+		{
+			"word": "it:",
+			"start": 7.758,
+			"end": 8.345
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-load-a-preference-datase-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Load a preference dataset to understand the format",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-dataset-load-dataset-ant-1": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "dataset ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " load_dataset(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"Anthropic/hh-rlhf\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ", ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "split",
+									"type": "default",
+									"color": "#FFAB70"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "\"train\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-print-f-dataset-size-len-2": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "print",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "f",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "\"Dataset size: ",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "{len",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "(dataset)",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "}",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-print-dataset-features-d-3": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "print",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"Dataset features:\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ", dataset.features.keys())",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-4": {
+					"parts": {
+						"auto-line-4-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-4-empty"
+					]
+				},
+				"auto-examine-a-preference-pai-5": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Examine a preference pair",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-sample-dataset-0-6": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "sample ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " dataset[",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "0",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "]",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-print-f-nchosen-preferre-7": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "print",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "f",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "\\n",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "Chosen (Preferred): ",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "{",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "sample[",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "'chosen'",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "][:",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "200",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "]",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "}",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "...\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-print-f-nrejected-non-pr-8": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "print",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "f",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "\\n",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "Rejected (Non-preferred): ",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "{",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "sample[",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "'rejected'",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "][:",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "200",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "]",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "}",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "...\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-9": {
+					"parts": {
+						"auto-line-9-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-9-empty"
+					]
+				},
+				"auto-this-shows-how-dpo-learn-10": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# This shows how DPO learns to prefer \"chosen\" responses over \"rejected\" ones",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-load-a-preference-datase-0",
+					"auto-dataset-load-dataset-ant-1",
+					"auto-print-f-dataset-size-len-2",
+					"auto-print-dataset-features-d-3",
+					"auto-line-4",
+					"auto-examine-a-preference-pai-5",
+					"auto-sample-dataset-0-6",
+					"auto-print-f-nchosen-preferre-7",
+					"auto-print-f-nrejected-non-pr-8",
+					"auto-line-9",
+					"auto-this-shows-how-dpo-learn-10"
+				],
+				"state": {
+					"auto-load-a-preference-datase-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-dataset-load-dataset-ant-1": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-print-f-dataset-size-len-2": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-print-dataset-features-d-3": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-4": {
+						"parts": {
+							"auto-line-4-empty": true
+						},
+						"entering": true
+					},
+					"auto-examine-a-preference-pai-5": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-sample-dataset-0-6": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-print-f-nchosen-preferre-7": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-print-f-nrejected-non-pr-8": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-9": {
+						"parts": {
+							"auto-line-9-empty": true
+						},
+						"entering": true
+					},
+					"auto-this-shows-how-dpo-learn-10": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 18
+	},
+	"groupId": "advanced-dpo-techniques",
+	"groupTitle": "Advanced DPO Techniques",
+	"isFirstInGroup": false,
+	"audioFile": "advanced-dpo-techniques-03.dea92bd2.webm"
+}

@@ -1,0 +1,409 @@
+{
+	"wordTimings": [
+		{
+			"index": 0,
+			"word": "This",
+			"start": 0.275,
+			"end": 0.513
+		},
+		{
+			"index": 1,
+			"word": "dual-mode",
+			"start": 0.513,
+			"end": 1.05
+		},
+		{
+			"index": 2,
+			"word": "capability",
+			"start": 1.05,
+			"end": 1.875
+		},
+		{
+			"index": 3,
+			"word": "allows",
+			"start": 1.875,
+			"end": 2.325
+		},
+		{
+			"index": 4,
+			"word": "SmolLM3",
+			"start": 2.325,
+			"end": 4
+		},
+		{
+			"index": 5,
+			"word": "to",
+			"start": 4,
+			"end": 4.163
+		},
+		{
+			"index": 6,
+			"word": "show",
+			"start": 4.163,
+			"end": 4.4
+		},
+		{
+			"index": 7,
+			"word": "its",
+			"start": 4.4,
+			"end": 4.613
+		},
+		{
+			"index": 8,
+			"word": "reasoning",
+			"start": 4.613,
+			"end": 5.075
+		},
+		{
+			"index": 9,
+			"word": "process",
+			"start": 5.075,
+			"end": 5.575
+		},
+		{
+			"index": 10,
+			"word": "when",
+			"start": 5.575,
+			"end": 5.725
+		},
+		{
+			"index": 11,
+			"word": "needed,",
+			"start": 5.725,
+			"end": 6.525
+		},
+		{
+			"index": 12,
+			"word": "making",
+			"start": 6.525,
+			"end": 6.825
+		},
+		{
+			"index": 13,
+			"word": "it",
+			"start": 6.825,
+			"end": 6.925
+		},
+		{
+			"index": 14,
+			"word": "perfect",
+			"start": 6.925,
+			"end": 7.425
+		},
+		{
+			"index": 15,
+			"word": "for",
+			"start": 7.425,
+			"end": 7.55
+		},
+		{
+			"index": 16,
+			"word": "combining",
+			"start": 7.55,
+			"end": 8.063
+		},
+		{
+			"index": 17,
+			"word": "complex",
+			"start": 8.063,
+			"end": 8.713
+		},
+		{
+			"index": 18,
+			"word": "and",
+			"start": 8.713,
+			"end": 8.888
+		},
+		{
+			"index": 19,
+			"word": "simple",
+			"start": 8.888,
+			"end": 9.225
+		},
+		{
+			"index": 20,
+			"word": "tasks.",
+			"start": 9.225,
+			"end": 10.175
+		},
+		{
+			"index": 21,
+			"word": "Working",
+			"start": 10.67,
+			"end": 10.958
+		},
+		{
+			"index": 22,
+			"word": "with",
+			"start": 10.958,
+			"end": 11.12
+		},
+		{
+			"index": 23,
+			"word": "SmolLM3",
+			"start": 11.12,
+			"end": 12.22
+		},
+		{
+			"index": 24,
+			"word": "Chat",
+			"start": 12.22,
+			"end": 12.495
+		},
+		{
+			"index": 25,
+			"word": "Templates",
+			"start": 12.495,
+			"end": 12.945
+		},
+		{
+			"index": 26,
+			"word": "in",
+			"start": 12.945,
+			"end": 13.095
+		},
+		{
+			"index": 27,
+			"word": "Code",
+			"start": 13.095,
+			"end": 13.77
+		},
+		{
+			"index": 28,
+			"word": "The",
+			"start": 14.39,
+			"end": 14.465
+		},
+		{
+			"index": 29,
+			"word": "transformers",
+			"start": 14.465,
+			"end": 15.19
+		},
+		{
+			"index": 30,
+			"word": "library",
+			"start": 15.19,
+			"end": 15.79
+		},
+		{
+			"index": 31,
+			"word": "automatically",
+			"start": 15.79,
+			"end": 16.628
+		},
+		{
+			"index": 32,
+			"word": "handles",
+			"start": 16.628,
+			"end": 17.103
+		},
+		{
+			"index": 33,
+			"word": "chat",
+			"start": 17.103,
+			"end": 17.403
+		},
+		{
+			"index": 34,
+			"word": "template",
+			"start": 17.403,
+			"end": 17.853
+		},
+		{
+			"index": 35,
+			"word": "formatting",
+			"start": 17.853,
+			"end": 18.415
+		},
+		{
+			"index": 36,
+			"word": "through",
+			"start": 18.415,
+			"end": 18.603
+		},
+		{
+			"index": 37,
+			"word": "the",
+			"start": 18.603,
+			"end": 18.69
+		},
+		{
+			"index": 38,
+			"word": "tokenizer.",
+			"start": 18.69,
+			"end": 20.04
+		},
+		{
+			"index": 39,
+			"word": "This",
+			"start": 20.04,
+			"end": 20.29
+		},
+		{
+			"index": 40,
+			"word": "means",
+			"start": 20.29,
+			"end": 20.665
+		},
+		{
+			"index": 41,
+			"word": "you",
+			"start": 20.665,
+			"end": 20.828
+		},
+		{
+			"index": 42,
+			"word": "only",
+			"start": 20.828,
+			"end": 21.14
+		},
+		{
+			"index": 43,
+			"word": "need",
+			"start": 21.14,
+			"end": 21.34
+		},
+		{
+			"index": 44,
+			"word": "to",
+			"start": 21.34,
+			"end": 21.465
+		},
+		{
+			"index": 45,
+			"word": "structure",
+			"start": 21.465,
+			"end": 21.915
+		},
+		{
+			"index": 46,
+			"word": "your",
+			"start": 21.915,
+			"end": 22.04
+		},
+		{
+			"index": 47,
+			"word": "messages",
+			"start": 22.04,
+			"end": 22.565
+		},
+		{
+			"index": 48,
+			"word": "correctly,",
+			"start": 22.565,
+			"end": 23.49
+		},
+		{
+			"index": 49,
+			"word": "and",
+			"start": 23.49,
+			"end": 23.603
+		},
+		{
+			"index": 50,
+			"word": "the",
+			"start": 23.603,
+			"end": 23.69
+		},
+		{
+			"index": 51,
+			"word": "library",
+			"start": 23.69,
+			"end": 24.203
+		},
+		{
+			"index": 52,
+			"word": "takes",
+			"start": 24.203,
+			"end": 24.528
+		},
+		{
+			"index": 53,
+			"word": "care",
+			"start": 24.528,
+			"end": 24.865
+		},
+		{
+			"index": 54,
+			"word": "of",
+			"start": 24.865,
+			"end": 24.953
+		},
+		{
+			"index": 55,
+			"word": "the",
+			"start": 24.953,
+			"end": 25.078
+		},
+		{
+			"index": 56,
+			"word": "special",
+			"start": 25.078,
+			"end": 25.54
+		},
+		{
+			"index": 57,
+			"word": "token",
+			"start": 25.54,
+			"end": 25.94
+		},
+		{
+			"index": 58,
+			"word": "formatting.",
+			"start": 25.94,
+			"end": 27.003
+		},
+		{
+			"index": 59,
+			"word": "Here's",
+			"start": 27.003,
+			"end": 27.315
+		},
+		{
+			"index": 60,
+			"word": "how",
+			"start": 27.315,
+			"end": 27.465
+		},
+		{
+			"index": 61,
+			"word": "to",
+			"start": 27.465,
+			"end": 27.59
+		},
+		{
+			"index": 62,
+			"word": "work",
+			"start": 27.59,
+			"end": 28.19
+		},
+		{
+			"index": 63,
+			"word": "with",
+			"start": 28.81,
+			"end": 28.96
+		},
+		{
+			"index": 64,
+			"word": "SmolLM3's",
+			"start": 28.96,
+			"end": 29.897
+		},
+		{
+			"index": 65,
+			"word": "chat",
+			"start": 29.897,
+			"end": 30.16
+		},
+		{
+			"index": 66,
+			"word": "template:",
+			"start": 30.16,
+			"end": 31.035
+		}
+	],
+	"textHash": "0dd06d4496e4d716",
+	"wordCount": 67,
+	"source": "generated"
+}

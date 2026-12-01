@@ -1,0 +1,985 @@
+{
+	"wordTimings": [
+		{
+			"index": 0,
+			"word": "This",
+			"start": 0.275,
+			"end": 0.475
+		},
+		{
+			"index": 1,
+			"word": "command",
+			"start": 0.475,
+			"end": 0.975
+		},
+		{
+			"index": 2,
+			"word": "will",
+			"start": 0.975,
+			"end": 1.125
+		},
+		{
+			"index": 3,
+			"word": "evaluate",
+			"start": 1.125,
+			"end": 1.688
+		},
+		{
+			"index": 4,
+			"word": "the",
+			"start": 1.688,
+			"end": 1.775
+		},
+		{
+			"index": 5,
+			"word": "model",
+			"start": 1.775,
+			"end": 2.338
+		},
+		{
+			"index": 6,
+			"word": "using",
+			"start": 2.338,
+			"end": 2.713
+		},
+		{
+			"index": 7,
+			"word": "lighteval",
+			"start": 2.713,
+			"end": 3.475
+		},
+		{
+			"index": 8,
+			"word": "and",
+			"start": 3.475,
+			"end": 3.65
+		},
+		{
+			"index": 9,
+			"word": "vllm",
+			"start": 3.65,
+			"end": 4.8
+		},
+		{
+			"index": 10,
+			"word": "and",
+			"start": 4.8,
+			"end": 4.963
+		},
+		{
+			"index": 11,
+			"word": "save",
+			"start": 4.963,
+			"end": 5.263
+		},
+		{
+			"index": 12,
+			"word": "the",
+			"start": 5.263,
+			"end": 5.35
+		},
+		{
+			"index": 13,
+			"word": "results",
+			"start": 5.35,
+			"end": 5.825
+		},
+		{
+			"index": 14,
+			"word": "to",
+			"start": 5.825,
+			"end": 5.913
+		},
+		{
+			"index": 15,
+			"word": "the",
+			"start": 5.913,
+			"end": 6.013
+		},
+		{
+			"index": 16,
+			"word": "Hugging",
+			"start": 6.013,
+			"end": 6.388
+		},
+		{
+			"index": 17,
+			"word": "Face",
+			"start": 6.388,
+			"end": 6.7
+		},
+		{
+			"index": 18,
+			"word": "Hub",
+			"start": 6.7,
+			"end": 7.2
+		},
+		{
+			"index": 19,
+			"word": "in",
+			"start": 7.2,
+			"end": 7.313
+		},
+		{
+			"index": 20,
+			"word": "a",
+			"start": 7.313,
+			"end": 7.4
+		},
+		{
+			"index": 21,
+			"word": "dataset",
+			"start": 7.4,
+			"end": 7.925
+		},
+		{
+			"index": 22,
+			"word": "repo",
+			"start": 7.925,
+			"end": 8.375
+		},
+		{
+			"index": 23,
+			"word": "that",
+			"start": 8.375,
+			"end": 8.525
+		},
+		{
+			"index": 24,
+			"word": "you",
+			"start": 8.525,
+			"end": 8.65
+		},
+		{
+			"index": 25,
+			"word": "define.",
+			"start": 8.65,
+			"end": 9.575
+		},
+		{
+			"index": 26,
+			"word": "Tip",
+			"start": 10.17,
+			"end": 10.62
+		},
+		{
+			"index": 27,
+			"word": "We",
+			"start": 11.34,
+			"end": 11.478
+		},
+		{
+			"index": 28,
+			"word": "focus",
+			"start": 11.478,
+			"end": 11.915
+		},
+		{
+			"index": 29,
+			"word": "on",
+			"start": 11.915,
+			"end": 12.065
+		},
+		{
+			"index": 30,
+			"word": "alignment",
+			"start": 12.065,
+			"end": 12.54
+		},
+		{
+			"index": 31,
+			"word": "evaluation",
+			"start": 12.54,
+			"end": 13.265
+		},
+		{
+			"index": 32,
+			"word": "in",
+			"start": 13.265,
+			"end": 13.39
+		},
+		{
+			"index": 33,
+			"word": "Unit",
+			"start": 13.39,
+			"end": 13.678
+		},
+		{
+			"index": 34,
+			"word": "3,",
+			"start": 13.678,
+			"end": 14.39
+		},
+		{
+			"index": 35,
+			"word": "but",
+			"start": 14.39,
+			"end": 14.54
+		},
+		{
+			"index": 36,
+			"word": "in",
+			"start": 14.54,
+			"end": 14.665
+		},
+		{
+			"index": 37,
+			"word": "Unit",
+			"start": 14.665,
+			"end": 14.953
+		},
+		{
+			"index": 38,
+			"word": "2",
+			"start": 14.953,
+			"end": 15.515
+		},
+		{
+			"index": 39,
+			"word": "we",
+			"start": 15.515,
+			"end": 15.69
+		},
+		{
+			"index": 40,
+			"word": "explore",
+			"start": 15.69,
+			"end": 16.165
+		},
+		{
+			"index": 41,
+			"word": "evaluation",
+			"start": 16.165,
+			"end": 16.915
+		},
+		{
+			"index": 42,
+			"word": "in",
+			"start": 16.915,
+			"end": 17.04
+		},
+		{
+			"index": 43,
+			"word": "more",
+			"start": 17.04,
+			"end": 17.265
+		},
+		{
+			"index": 44,
+			"word": "detail.",
+			"start": 17.265,
+			"end": 18.428
+		},
+		{
+			"index": 45,
+			"word": "The",
+			"start": 18.428,
+			"end": 18.578
+		},
+		{
+			"index": 46,
+			"word": "key",
+			"start": 18.578,
+			"end": 18.79
+		},
+		{
+			"index": 47,
+			"word": "benchmarks",
+			"start": 18.79,
+			"end": 19.39
+		},
+		{
+			"index": 48,
+			"word": "for",
+			"start": 19.39,
+			"end": 19.553
+		},
+		{
+			"index": 49,
+			"word": "DPO",
+			"start": 19.553,
+			"end": 20.265
+		},
+		{
+			"index": 50,
+			"word": "evaluation",
+			"start": 20.265,
+			"end": 20.99
+		},
+		{
+			"index": 51,
+			"word": "include:",
+			"start": 20.99,
+			"end": 21.865
+		},
+		{
+			"index": 52,
+			"word": "TruthfulQA:",
+			"start": 22.36,
+			"end": 23.41
+		},
+		{
+			"index": 53,
+			"word": "Tests",
+			"start": 23.41,
+			"end": 23.76
+		},
+		{
+			"index": 54,
+			"word": "for",
+			"start": 23.76,
+			"end": 23.885
+		},
+		{
+			"index": 55,
+			"word": "truthful",
+			"start": 23.885,
+			"end": 24.335
+		},
+		{
+			"index": 56,
+			"word": "and",
+			"start": 24.335,
+			"end": 24.473
+		},
+		{
+			"index": 57,
+			"word": "honest",
+			"start": 24.473,
+			"end": 24.873
+		},
+		{
+			"index": 58,
+			"word": "responses",
+			"start": 24.873,
+			"end": 25.86
+		},
+		{
+			"index": 59,
+			"word": "GSM8K:",
+			"start": 26.505,
+			"end": 27.967
+		},
+		{
+			"index": 60,
+			"word": "Mathematical",
+			"start": 27.967,
+			"end": 28.78
+		},
+		{
+			"index": 61,
+			"word": "reasoning",
+			"start": 28.78,
+			"end": 29.33
+		},
+		{
+			"index": 62,
+			"word": "and",
+			"start": 29.33,
+			"end": 29.455
+		},
+		{
+			"index": 63,
+			"word": "helpfulness",
+			"start": 29.455,
+			"end": 30.38
+		},
+		{
+			"index": 64,
+			"word": "MMLU:",
+			"start": 31,
+			"end": 31.938
+		},
+		{
+			"index": 65,
+			"word": "Broad",
+			"start": 31.938,
+			"end": 32.25
+		},
+		{
+			"index": 66,
+			"word": "knowledge",
+			"start": 32.25,
+			"end": 32.65
+		},
+		{
+			"index": 67,
+			"word": "and",
+			"start": 32.65,
+			"end": 32.775
+		},
+		{
+			"index": 68,
+			"word": "helpfulness",
+			"start": 32.775,
+			"end": 33.35
+		},
+		{
+			"index": 69,
+			"word": "across",
+			"start": 33.35,
+			"end": 33.725
+		},
+		{
+			"index": 70,
+			"word": "domains",
+			"start": 33.725,
+			"end": 34.55
+		},
+		{
+			"index": 71,
+			"word": "5.",
+			"start": 35.195,
+			"end": 35.72
+		},
+		{
+			"index": 72,
+			"word": "Open",
+			"start": 35.72,
+			"end": 35.983
+		},
+		{
+			"index": 73,
+			"word": "a",
+			"start": 35.983,
+			"end": 36.045
+		},
+		{
+			"index": 74,
+			"word": "pull",
+			"start": 36.045,
+			"end": 36.283
+		},
+		{
+			"index": 75,
+			"word": "request",
+			"start": 36.283,
+			"end": 36.683
+		},
+		{
+			"index": 76,
+			"word": "on",
+			"start": 36.683,
+			"end": 36.783
+		},
+		{
+			"index": 77,
+			"word": "the",
+			"start": 36.783,
+			"end": 36.87
+		},
+		{
+			"index": 78,
+			"word": "leaderboard",
+			"start": 36.87,
+			"end": 37.42
+		},
+		{
+			"index": 79,
+			"word": "space",
+			"start": 37.42,
+			"end": 38.07
+		},
+		{
+			"index": 80,
+			"word": "You",
+			"start": 38.715,
+			"end": 38.84
+		},
+		{
+			"index": 81,
+			"word": "are",
+			"start": 38.84,
+			"end": 38.94
+		},
+		{
+			"index": 82,
+			"word": "now",
+			"start": 38.94,
+			"end": 39.165
+		},
+		{
+			"index": 83,
+			"word": "ready",
+			"start": 39.165,
+			"end": 39.415
+		},
+		{
+			"index": 84,
+			"word": "to",
+			"start": 39.415,
+			"end": 39.54
+		},
+		{
+			"index": 85,
+			"word": "submit",
+			"start": 39.54,
+			"end": 39.94
+		},
+		{
+			"index": 86,
+			"word": "your",
+			"start": 39.94,
+			"end": 40.09
+		},
+		{
+			"index": 87,
+			"word": "DPO-aligned",
+			"start": 40.09,
+			"end": 40.865
+		},
+		{
+			"index": 88,
+			"word": "model",
+			"start": 40.865,
+			"end": 41.24
+		},
+		{
+			"index": 89,
+			"word": "to",
+			"start": 41.24,
+			"end": 41.328
+		},
+		{
+			"index": 90,
+			"word": "the",
+			"start": 41.328,
+			"end": 41.415
+		},
+		{
+			"index": 91,
+			"word": "leaderboard!",
+			"start": 41.415,
+			"end": 42.515
+		},
+		{
+			"index": 92,
+			"word": "You",
+			"start": 42.515,
+			"end": 42.628
+		},
+		{
+			"index": 93,
+			"word": "need",
+			"start": 42.628,
+			"end": 42.815
+		},
+		{
+			"index": 94,
+			"word": "to",
+			"start": 42.815,
+			"end": 42.915
+		},
+		{
+			"index": 95,
+			"word": "do",
+			"start": 42.915,
+			"end": 43.103
+		},
+		{
+			"index": 96,
+			"word": "two",
+			"start": 43.103,
+			"end": 43.315
+		},
+		{
+			"index": 97,
+			"word": "things:",
+			"start": 43.315,
+			"end": 44.14
+		},
+		{
+			"index": 98,
+			"word": "Add",
+			"start": 44.66,
+			"end": 44.823
+		},
+		{
+			"index": 99,
+			"word": "your",
+			"start": 44.823,
+			"end": 44.935
+		},
+		{
+			"index": 100,
+			"word": "model's",
+			"start": 44.935,
+			"end": 45.36
+		},
+		{
+			"index": 101,
+			"word": "results",
+			"start": 45.36,
+			"end": 45.81
+		},
+		{
+			"index": 102,
+			"word": "to",
+			"start": 45.81,
+			"end": 45.935
+		},
+		{
+			"index": 103,
+			"word": "submissions.json",
+			"start": 45.935,
+			"end": 47.71
+		},
+		{
+			"index": 104,
+			"word": "Share",
+			"start": 48.38,
+			"end": 48.605
+		},
+		{
+			"index": 105,
+			"word": "your",
+			"start": 48.605,
+			"end": 48.755
+		},
+		{
+			"index": 106,
+			"word": "training",
+			"start": 48.755,
+			"end": 49.205
+		},
+		{
+			"index": 107,
+			"word": "and",
+			"start": 49.205,
+			"end": 49.317
+		},
+		{
+			"index": 108,
+			"word": "evaluation",
+			"start": 49.317,
+			"end": 50.218
+		},
+		{
+			"index": 109,
+			"word": "commands",
+			"start": 50.218,
+			"end": 50.73
+		},
+		{
+			"index": 110,
+			"word": "in",
+			"start": 50.73,
+			"end": 50.817
+		},
+		{
+			"index": 111,
+			"word": "the",
+			"start": 50.817,
+			"end": 50.905
+		},
+		{
+			"index": 112,
+			"word": "PR",
+			"start": 50.905,
+			"end": 51.255
+		},
+		{
+			"index": 113,
+			"word": "text.",
+			"start": 51.255,
+			"end": 52.08
+		},
+		{
+			"index": 114,
+			"word": "**Add",
+			"start": 52.6,
+			"end": 52.762
+		},
+		{
+			"index": 115,
+			"word": "your",
+			"start": 52.762,
+			"end": 52.875
+		},
+		{
+			"index": 116,
+			"word": "model's",
+			"start": 52.875,
+			"end": 53.3
+		},
+		{
+			"index": 117,
+			"word": "results",
+			"start": 53.3,
+			"end": 53.75
+		},
+		{
+			"index": 118,
+			"word": "to",
+			"start": 53.75,
+			"end": 53.875
+		},
+		{
+			"index": 119,
+			"word": "submissions.json",
+			"start": 53.875,
+			"end": 55.738
+		},
+		{
+			"index": 120,
+			"word": "**",
+			"start": 55.9,
+			"end": 55.9
+		},
+		{
+			"index": 121,
+			"word": "Open",
+			"start": 56.295,
+			"end": 56.645
+		},
+		{
+			"index": 122,
+			"word": "a",
+			"start": 56.645,
+			"end": 56.758
+		},
+		{
+			"index": 123,
+			"word": "pull",
+			"start": 56.758,
+			"end": 57.045
+		},
+		{
+			"index": 124,
+			"word": "request",
+			"start": 57.045,
+			"end": 57.62
+		},
+		{
+			"index": 125,
+			"word": "on",
+			"start": 57.62,
+			"end": 57.733
+		},
+		{
+			"index": 126,
+			"word": "the",
+			"start": 57.733,
+			"end": 57.82
+		},
+		{
+			"index": 127,
+			"word": "leaderboard",
+			"start": 57.82,
+			"end": 58.37
+		},
+		{
+			"index": 128,
+			"word": "space",
+			"start": 58.37,
+			"end": 58.883
+		},
+		{
+			"index": 129,
+			"word": "to",
+			"start": 58.883,
+			"end": 59.02
+		},
+		{
+			"index": 130,
+			"word": "submit",
+			"start": 59.02,
+			"end": 59.395
+		},
+		{
+			"index": 131,
+			"word": "your",
+			"start": 59.395,
+			"end": 59.52
+		},
+		{
+			"index": 132,
+			"word": "model.",
+			"start": 59.52,
+			"end": 60.408
+		},
+		{
+			"index": 133,
+			"word": "You",
+			"start": 60.408,
+			"end": 60.545
+		},
+		{
+			"index": 134,
+			"word": "just",
+			"start": 60.545,
+			"end": 60.77
+		},
+		{
+			"index": 135,
+			"word": "need",
+			"start": 60.77,
+			"end": 60.97
+		},
+		{
+			"index": 136,
+			"word": "to",
+			"start": 60.97,
+			"end": 61.108
+		},
+		{
+			"index": 137,
+			"word": "add",
+			"start": 61.108,
+			"end": 61.333
+		},
+		{
+			"index": 138,
+			"word": "your",
+			"start": 61.333,
+			"end": 61.445
+		},
+		{
+			"index": 139,
+			"word": "model",
+			"start": 61.445,
+			"end": 61.808
+		},
+		{
+			"index": 140,
+			"word": "info",
+			"start": 61.808,
+			"end": 62.445
+		},
+		{
+			"index": 141,
+			"word": "and",
+			"start": 62.445,
+			"end": 62.595
+		},
+		{
+			"index": 142,
+			"word": "reference",
+			"start": 62.595,
+			"end": 63.095
+		},
+		{
+			"index": 143,
+			"word": "to",
+			"start": 63.095,
+			"end": 63.183
+		},
+		{
+			"index": 144,
+			"word": "the",
+			"start": 63.183,
+			"end": 63.283
+		},
+		{
+			"index": 145,
+			"word": "dataset",
+			"start": 63.283,
+			"end": 63.87
+		},
+		{
+			"index": 146,
+			"word": "you",
+			"start": 63.87,
+			"end": 64.033
+		},
+		{
+			"index": 147,
+			"word": "created",
+			"start": 64.033,
+			"end": 64.658
+		},
+		{
+			"index": 148,
+			"word": "in",
+			"start": 64.658,
+			"end": 64.783
+		},
+		{
+			"index": 149,
+			"word": "the",
+			"start": 64.783,
+			"end": 64.87
+		},
+		{
+			"index": 150,
+			"word": "previous",
+			"start": 64.87,
+			"end": 65.32
+		},
+		{
+			"index": 151,
+			"word": "step.",
+			"start": 65.32,
+			"end": 66.22
+		},
+		{
+			"index": 152,
+			"word": "We",
+			"start": 66.22,
+			"end": 66.333
+		},
+		{
+			"index": 153,
+			"word": "will",
+			"start": 66.333,
+			"end": 66.47
+		},
+		{
+			"index": 154,
+			"word": "pull",
+			"start": 66.47,
+			"end": 66.708
+		},
+		{
+			"index": 155,
+			"word": "the",
+			"start": 66.708,
+			"end": 66.795
+		},
+		{
+			"index": 156,
+			"word": "results",
+			"start": 66.795,
+			"end": 67.433
+		},
+		{
+			"index": 157,
+			"word": "and",
+			"start": 67.433,
+			"end": 67.558
+		},
+		{
+			"index": 158,
+			"word": "display",
+			"start": 67.558,
+			"end": 67.97
+		},
+		{
+			"index": 159,
+			"word": "them",
+			"start": 67.97,
+			"end": 68.195
+		},
+		{
+			"index": 160,
+			"word": "on",
+			"start": 68.195,
+			"end": 68.308
+		},
+		{
+			"index": 161,
+			"word": "the",
+			"start": 68.308,
+			"end": 68.395
+		},
+		{
+			"index": 162,
+			"word": "leaderboard.",
+			"start": 68.395,
+			"end": 69.445
+		}
+	],
+	"textHash": "ff727e8f6786fdd6",
+	"wordCount": 163,
+	"source": "generated"
+}

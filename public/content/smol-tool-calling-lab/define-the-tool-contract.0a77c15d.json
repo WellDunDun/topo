@@ -1,0 +1,805 @@
+{
+	"id": "define-the-tool-contract",
+	"text": "Define the tool contract In this lab, a small model reads a support request and proposes a tool call. It can look up an order, check a refund, or send the request for manual review. The first two actions query fictional records. Requests to change anything, or requests with missing information, go to review. A proposal includes a tool name and arguments. The model has to choose the right tool and copy the correct record identifier. An application can validate both before deciding whether to run a tool. We fine-tuned the model on separate examples. The twelve requests in the exercise use identifiers absent from training. We kept the prompts and the scoring rules fixed while comparing both versions.",
+	"code": "{\n  \"tool\": \"lookup_order\",\n  \"arguments\": { \"order_id\": \"O-2301\" }\n}",
+	"contentHash": "ce1f540d7781c211",
+	"wordTimings": [
+		{
+			"word": "Define",
+			"start": 0.275,
+			"end": 0.663,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "the",
+			"start": 0.663,
+			"end": 0.75,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "tool",
+			"start": 0.75,
+			"end": 1.025,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "contract",
+			"start": 1.025,
+			"end": 1.85,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "In",
+			"start": 2.545,
+			"end": 2.645,
+			"paragraphBreak": true
+		},
+		{
+			"word": "this",
+			"start": 2.645,
+			"end": 2.845
+		},
+		{
+			"word": "lab,",
+			"start": 2.845,
+			"end": 3.295
+		},
+		{
+			"word": "a",
+			"start": 3.295,
+			"end": 3.42
+		},
+		{
+			"word": "small",
+			"start": 3.42,
+			"end": 3.82
+		},
+		{
+			"word": "model",
+			"start": 3.82,
+			"end": 4.17
+		},
+		{
+			"word": "reads",
+			"start": 4.17,
+			"end": 4.408
+		},
+		{
+			"word": "a",
+			"start": 4.408,
+			"end": 4.47
+		},
+		{
+			"word": "support",
+			"start": 4.47,
+			"end": 4.858
+		},
+		{
+			"word": "request",
+			"start": 4.858,
+			"end": 5.458
+		},
+		{
+			"word": "and",
+			"start": 5.458,
+			"end": 5.595
+		},
+		{
+			"word": "proposes",
+			"start": 5.595,
+			"end": 6.22
+		},
+		{
+			"word": "a",
+			"start": 6.22,
+			"end": 6.333
+		},
+		{
+			"word": "tool",
+			"start": 6.333,
+			"end": 6.62
+		},
+		{
+			"word": "call.",
+			"start": 6.62,
+			"end": 7.445
+		},
+		{
+			"word": "It",
+			"start": 7.445,
+			"end": 7.595
+		},
+		{
+			"word": "can",
+			"start": 7.595,
+			"end": 7.72
+		},
+		{
+			"word": "look",
+			"start": 7.72,
+			"end": 7.883
+		},
+		{
+			"word": "up",
+			"start": 7.883,
+			"end": 8.008
+		},
+		{
+			"word": "an",
+			"start": 8.008,
+			"end": 8.12
+		},
+		{
+			"word": "order,",
+			"start": 8.12,
+			"end": 8.733
+		},
+		{
+			"word": "check",
+			"start": 8.733,
+			"end": 8.958
+		},
+		{
+			"word": "a",
+			"start": 8.958,
+			"end": 9.02
+		},
+		{
+			"word": "refund,",
+			"start": 9.02,
+			"end": 9.795
+		},
+		{
+			"word": "or",
+			"start": 9.795,
+			"end": 9.958
+		},
+		{
+			"word": "send",
+			"start": 9.958,
+			"end": 10.183
+		},
+		{
+			"word": "the",
+			"start": 10.183,
+			"end": 10.27
+		},
+		{
+			"word": "request",
+			"start": 10.27,
+			"end": 10.82
+		},
+		{
+			"word": "for",
+			"start": 10.82,
+			"end": 10.97
+		},
+		{
+			"word": "manual",
+			"start": 10.97,
+			"end": 11.395
+		},
+		{
+			"word": "review.",
+			"start": 11.395,
+			"end": 12.408
+		},
+		{
+			"word": "The",
+			"start": 12.408,
+			"end": 12.558
+		},
+		{
+			"word": "first",
+			"start": 12.558,
+			"end": 12.845
+		},
+		{
+			"word": "two",
+			"start": 12.845,
+			"end": 13.033
+		},
+		{
+			"word": "actions",
+			"start": 13.033,
+			"end": 13.62
+		},
+		{
+			"word": "query",
+			"start": 13.62,
+			"end": 14.083
+		},
+		{
+			"word": "fictional",
+			"start": 14.083,
+			"end": 14.495
+		},
+		{
+			"word": "records.",
+			"start": 14.495,
+			"end": 15.358
+		},
+		{
+			"word": "Requests",
+			"start": 15.358,
+			"end": 15.845
+		},
+		{
+			"word": "to",
+			"start": 15.845,
+			"end": 15.983
+		},
+		{
+			"word": "change",
+			"start": 15.983,
+			"end": 16.345
+		},
+		{
+			"word": "anything,",
+			"start": 16.345,
+			"end": 17.12
+		},
+		{
+			"word": "or",
+			"start": 17.12,
+			"end": 17.77
+		},
+		{
+			"word": "requests",
+			"start": 18.34,
+			"end": 18.828
+		},
+		{
+			"word": "with",
+			"start": 18.828,
+			"end": 18.99
+		},
+		{
+			"word": "missing",
+			"start": 18.99,
+			"end": 19.278
+		},
+		{
+			"word": "information,",
+			"start": 19.278,
+			"end": 20.165
+		},
+		{
+			"word": "go",
+			"start": 20.165,
+			"end": 20.34
+		},
+		{
+			"word": "to",
+			"start": 20.34,
+			"end": 20.44
+		},
+		{
+			"word": "review.",
+			"start": 20.44,
+			"end": 21.29
+		},
+		{
+			"word": "A",
+			"start": 21.76,
+			"end": 21.835,
+			"paragraphBreak": true
+		},
+		{
+			"word": "proposal",
+			"start": 21.835,
+			"end": 22.46
+		},
+		{
+			"word": "includes",
+			"start": 22.46,
+			"end": 22.91
+		},
+		{
+			"word": "a",
+			"start": 22.91,
+			"end": 23.035
+		},
+		{
+			"word": "tool",
+			"start": 23.035,
+			"end": 23.435
+		},
+		{
+			"word": "name",
+			"start": 23.435,
+			"end": 23.835
+		},
+		{
+			"word": "and",
+			"start": 23.835,
+			"end": 23.96
+		},
+		{
+			"word": "arguments.",
+			"start": 23.96,
+			"end": 25.098
+		},
+		{
+			"word": "The",
+			"start": 25.098,
+			"end": 25.21
+		},
+		{
+			"word": "model",
+			"start": 25.21,
+			"end": 25.585
+		},
+		{
+			"word": "has",
+			"start": 25.585,
+			"end": 25.835
+		},
+		{
+			"word": "to",
+			"start": 25.835,
+			"end": 25.985
+		},
+		{
+			"word": "choose",
+			"start": 25.985,
+			"end": 26.335
+		},
+		{
+			"word": "the",
+			"start": 26.335,
+			"end": 26.46
+		},
+		{
+			"word": "right",
+			"start": 26.46,
+			"end": 26.773
+		},
+		{
+			"word": "tool",
+			"start": 26.773,
+			"end": 27.435
+		},
+		{
+			"word": "and",
+			"start": 27.435,
+			"end": 27.585
+		},
+		{
+			"word": "copy",
+			"start": 27.585,
+			"end": 27.91
+		},
+		{
+			"word": "the",
+			"start": 27.91,
+			"end": 28.01
+		},
+		{
+			"word": "correct",
+			"start": 28.01,
+			"end": 28.548
+		},
+		{
+			"word": "record",
+			"start": 28.548,
+			"end": 28.948
+		},
+		{
+			"word": "identifier.",
+			"start": 28.948,
+			"end": 30.298
+		},
+		{
+			"word": "An",
+			"start": 30.298,
+			"end": 30.435
+		},
+		{
+			"word": "application",
+			"start": 30.435,
+			"end": 31.235
+		},
+		{
+			"word": "can",
+			"start": 31.235,
+			"end": 31.435
+		},
+		{
+			"word": "validate",
+			"start": 31.435,
+			"end": 31.96
+		},
+		{
+			"word": "both",
+			"start": 31.96,
+			"end": 32.335
+		},
+		{
+			"word": "before",
+			"start": 32.335,
+			"end": 32.71
+		},
+		{
+			"word": "deciding",
+			"start": 32.71,
+			"end": 33.21
+		},
+		{
+			"word": "whether",
+			"start": 33.21,
+			"end": 33.535
+		},
+		{
+			"word": "to",
+			"start": 33.535,
+			"end": 33.66
+		},
+		{
+			"word": "run",
+			"start": 33.66,
+			"end": 33.873
+		},
+		{
+			"word": "a",
+			"start": 33.873,
+			"end": 33.973
+		},
+		{
+			"word": "tool.",
+			"start": 33.973,
+			"end": 34.76
+		},
+		{
+			"word": "We",
+			"start": 35.23,
+			"end": 35.368,
+			"paragraphBreak": true
+		},
+		{
+			"word": "fine-tuned",
+			"start": 35.368,
+			"end": 36.018
+		},
+		{
+			"word": "the",
+			"start": 36.018,
+			"end": 36.105
+		},
+		{
+			"word": "model",
+			"start": 36.105,
+			"end": 36.555
+		},
+		{
+			"word": "on",
+			"start": 36.555,
+			"end": 36.78
+		},
+		{
+			"word": "separate",
+			"start": 36.78,
+			"end": 37.155
+		},
+		{
+			"word": "examples.",
+			"start": 37.155,
+			"end": 38.368
+		},
+		{
+			"word": "The",
+			"start": 38.368,
+			"end": 38.493
+		},
+		{
+			"word": "twelve",
+			"start": 38.493,
+			"end": 38.855
+		},
+		{
+			"word": "requests",
+			"start": 38.855,
+			"end": 39.342
+		},
+		{
+			"word": "in",
+			"start": 39.342,
+			"end": 39.418
+		},
+		{
+			"word": "the",
+			"start": 39.418,
+			"end": 39.53
+		},
+		{
+			"word": "exercise",
+			"start": 39.53,
+			"end": 40.53
+		},
+		{
+			"word": "use",
+			"start": 40.53,
+			"end": 40.805
+		},
+		{
+			"word": "identifiers",
+			"start": 40.805,
+			"end": 41.68
+		},
+		{
+			"word": "absent",
+			"start": 41.68,
+			"end": 42.13
+		},
+		{
+			"word": "from",
+			"start": 42.13,
+			"end": 42.305
+		},
+		{
+			"word": "training.",
+			"start": 42.305,
+			"end": 43.305
+		},
+		{
+			"word": "We",
+			"start": 43.305,
+			"end": 43.43
+		},
+		{
+			"word": "kept",
+			"start": 43.43,
+			"end": 43.692
+		},
+		{
+			"word": "the",
+			"start": 43.692,
+			"end": 43.78
+		},
+		{
+			"word": "prompts",
+			"start": 43.78,
+			"end": 44.418
+		},
+		{
+			"word": "and",
+			"start": 44.418,
+			"end": 44.543
+		},
+		{
+			"word": "the",
+			"start": 44.543,
+			"end": 44.643
+		},
+		{
+			"word": "scoring",
+			"start": 44.643,
+			"end": 45.105
+		},
+		{
+			"word": "rules",
+			"start": 45.105,
+			"end": 45.492
+		},
+		{
+			"word": "fixed",
+			"start": 45.492,
+			"end": 45.905
+		},
+		{
+			"word": "while",
+			"start": 45.905,
+			"end": 46.105
+		},
+		{
+			"word": "comparing",
+			"start": 46.105,
+			"end": 46.63
+		},
+		{
+			"word": "both",
+			"start": 46.63,
+			"end": 46.88
+		},
+		{
+			"word": "versions.",
+			"start": 46.88,
+			"end": 47.88
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-line-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "{",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-tool-lookup-order-1": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "  ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"tool\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"lookup_order\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-arguments-order-id-o-230-2": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "  ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"arguments\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": { ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"order_id\"",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"O-2301\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " }",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-3": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "}",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-line-0",
+					"auto-tool-lookup-order-1",
+					"auto-arguments-order-id-o-230-2",
+					"auto-line-3"
+				],
+				"state": {
+					"auto-line-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-tool-lookup-order-1": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-arguments-order-id-o-230-2": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-3": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 119
+	},
+	"groupId": "tool-contract",
+	"groupTitle": "Define the tool contract",
+	"isFirstInGroup": true,
+	"audioFile": "define-the-tool-contract.531ea1c5.webm"
+}

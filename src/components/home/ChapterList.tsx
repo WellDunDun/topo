@@ -103,7 +103,7 @@ export function ChapterList({
 				className="px-5 border-t border-[var(--border-subtle)] flex items-center justify-between"
 				style={{ height: NAV_BAR_HEIGHT }}
 			>
-				<h1 className="text-xs uppercase tracking-[0.3em] text-white/40">Chapters</h1>
+				<h2 className="text-xs uppercase tracking-[0.3em] text-white/40">Chapters</h2>
 				{!isLoading && !progressLoading && (
 					<button
 						type="button"

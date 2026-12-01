@@ -1,0 +1,151 @@
+{
+	"wordTimings": [
+		{
+			"index": 0,
+			"word": "Basic",
+			"start": 0.275,
+			"end": 0.675
+		},
+		{
+			"index": 1,
+			"word": "Merging",
+			"start": 0.675,
+			"end": 1.013
+		},
+		{
+			"index": 2,
+			"word": "Implementation",
+			"start": 1.013,
+			"end": 2.05
+		},
+		{
+			"index": 3,
+			"word": "After",
+			"start": 2.645,
+			"end": 2.92
+		},
+		{
+			"index": 4,
+			"word": "training",
+			"start": 2.92,
+			"end": 3.295
+		},
+		{
+			"index": 5,
+			"word": "a",
+			"start": 3.295,
+			"end": 3.395
+		},
+		{
+			"index": 6,
+			"word": "LoRA",
+			"start": 3.395,
+			"end": 3.795
+		},
+		{
+			"index": 7,
+			"word": "adapter,",
+			"start": 3.795,
+			"end": 4.545
+		},
+		{
+			"index": 8,
+			"word": "you",
+			"start": 4.545,
+			"end": 4.695
+		},
+		{
+			"index": 9,
+			"word": "can",
+			"start": 4.695,
+			"end": 4.895
+		},
+		{
+			"index": 10,
+			"word": "merge",
+			"start": 4.895,
+			"end": 5.183
+		},
+		{
+			"index": 11,
+			"word": "the",
+			"start": 5.183,
+			"end": 5.32
+		},
+		{
+			"index": 12,
+			"word": "adapter",
+			"start": 5.32,
+			"end": 5.82
+		},
+		{
+			"index": 13,
+			"word": "weights",
+			"start": 5.82,
+			"end": 6.12
+		},
+		{
+			"index": 14,
+			"word": "back",
+			"start": 6.12,
+			"end": 6.358
+		},
+		{
+			"index": 15,
+			"word": "into",
+			"start": 6.358,
+			"end": 6.533
+		},
+		{
+			"index": 16,
+			"word": "the",
+			"start": 6.533,
+			"end": 6.62
+		},
+		{
+			"index": 17,
+			"word": "base",
+			"start": 6.62,
+			"end": 6.92
+		},
+		{
+			"index": 18,
+			"word": "model.",
+			"start": 6.92,
+			"end": 7.783
+		},
+		{
+			"index": 19,
+			"word": "Here's",
+			"start": 7.783,
+			"end": 8.095
+		},
+		{
+			"index": 20,
+			"word": "how",
+			"start": 8.095,
+			"end": 8.233
+		},
+		{
+			"index": 21,
+			"word": "to",
+			"start": 8.233,
+			"end": 8.32
+		},
+		{
+			"index": 22,
+			"word": "do",
+			"start": 8.32,
+			"end": 8.508
+		},
+		{
+			"index": 23,
+			"word": "it:",
+			"start": 8.508,
+			"end": 9.095
+		}
+	],
+	"textHash": "ae24ce77a2343716",
+	"wordCount": 24,
+	"source": "generated"
+}

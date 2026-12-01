@@ -1,0 +1,605 @@
+{
+	"id": "smol-instruction-tuning",
+	"title": "1. Instruction Tuning",
+	"sections": [
+		{
+			"id": "introduction-to-instruction-tuning-01",
+			"file": "introduction-to-instruction-tuning-01.204a1c80.json"
+		},
+		{
+			"id": "introduction-to-instruction-tuning-02",
+			"file": "introduction-to-instruction-tuning-02.26434272.json"
+		},
+		{
+			"id": "introduction-to-instruction-tuning-03",
+			"file": "introduction-to-instruction-tuning-03.80dfe76a.json"
+		},
+		{
+			"id": "introduction-to-instruction-tuning-04",
+			"file": "introduction-to-instruction-tuning-04.97d0d9b6.json"
+		},
+		{
+			"id": "chat-templates-01",
+			"file": "chat-templates-01.739c6a8f.json"
+		},
+		{
+			"id": "chat-templates-02",
+			"file": "chat-templates-02.4484b351.json"
+		},
+		{
+			"id": "chat-templates-03",
+			"file": "chat-templates-03.00f68183.json"
+		},
+		{
+			"id": "chat-templates-04",
+			"file": "chat-templates-04.6bb474ab.json"
+		},
+		{
+			"id": "chat-templates-05",
+			"file": "chat-templates-05.8d75f63c.json"
+		},
+		{
+			"id": "chat-templates-06",
+			"file": "chat-templates-06.af30d264.json"
+		},
+		{
+			"id": "chat-templates-07",
+			"file": "chat-templates-07.f8ab532c.json"
+		},
+		{
+			"id": "chat-templates-08",
+			"file": "chat-templates-08.f45c9834.json"
+		},
+		{
+			"id": "chat-templates-09",
+			"file": "chat-templates-09.ebb77933.json"
+		},
+		{
+			"id": "chat-templates-10",
+			"file": "chat-templates-10.e38100d2.json"
+		},
+		{
+			"id": "chat-templates-11",
+			"file": "chat-templates-11.fd78fd7b.json"
+		},
+		{
+			"id": "chat-templates-12",
+			"file": "chat-templates-12.75b4e617.json"
+		},
+		{
+			"id": "chat-templates-13",
+			"file": "chat-templates-13.68726724.json"
+		},
+		{
+			"id": "chat-templates-14",
+			"file": "chat-templates-14.c1ef1ce2.json"
+		},
+		{
+			"id": "chat-templates-15",
+			"file": "chat-templates-15.8ae5deb0.json"
+		},
+		{
+			"id": "chat-templates-16",
+			"file": "chat-templates-16.b7090264.json"
+		},
+		{
+			"id": "chat-templates-17",
+			"file": "chat-templates-17.617104f2.json"
+		},
+		{
+			"id": "chat-templates-18",
+			"file": "chat-templates-18.36df26d9.json"
+		},
+		{
+			"id": "chat-templates-19",
+			"file": "chat-templates-19.c06c0d8b.json"
+		},
+		{
+			"id": "chat-templates-20",
+			"file": "chat-templates-20.5ccedddb.json"
+		},
+		{
+			"id": "chat-templates-21",
+			"file": "chat-templates-21.31db3a58.json"
+		},
+		{
+			"id": "chat-templates-22",
+			"file": "chat-templates-22.c69e35bf.json"
+		},
+		{
+			"id": "chat-templates-23",
+			"file": "chat-templates-23.52bc96a1.json"
+		},
+		{
+			"id": "chat-templates-24",
+			"file": "chat-templates-24.dd82106b.json"
+		},
+		{
+			"id": "chat-templates-25",
+			"file": "chat-templates-25.ab25e6a8.json"
+		},
+		{
+			"id": "chat-templates-26",
+			"file": "chat-templates-26.daea7524.json"
+		},
+		{
+			"id": "chat-templates-27",
+			"file": "chat-templates-27.cac1f646.json"
+		},
+		{
+			"id": "chat-templates-28",
+			"file": "chat-templates-28.a498e28a.json"
+		},
+		{
+			"id": "chat-templates-29",
+			"file": "chat-templates-29.dac6159f.json"
+		},
+		{
+			"id": "chat-templates-30",
+			"file": "chat-templates-30.9d3f6e61.json"
+		},
+		{
+			"id": "supervised-fine-tuning-01",
+			"file": "supervised-fine-tuning-01.8c9a5286.json"
+		},
+		{
+			"id": "supervised-fine-tuning-02",
+			"file": "supervised-fine-tuning-02.dad41d43.json"
+		},
+		{
+			"id": "supervised-fine-tuning-03",
+			"file": "supervised-fine-tuning-03.f76b75cf.json"
+		},
+		{
+			"id": "supervised-fine-tuning-04",
+			"file": "supervised-fine-tuning-04.b7cf2a27.json"
+		},
+		{
+			"id": "supervised-fine-tuning-05",
+			"file": "supervised-fine-tuning-05.7faddd11.json"
+		},
+		{
+			"id": "supervised-fine-tuning-06",
+			"file": "supervised-fine-tuning-06.c1032340.json"
+		},
+		{
+			"id": "supervised-fine-tuning-07",
+			"file": "supervised-fine-tuning-07.c4295a5b.json"
+		},
+		{
+			"id": "supervised-fine-tuning-08",
+			"file": "supervised-fine-tuning-08.ff44e5ca.json"
+		},
+		{
+			"id": "supervised-fine-tuning-09",
+			"file": "supervised-fine-tuning-09.03845593.json"
+		},
+		{
+			"id": "supervised-fine-tuning-10",
+			"file": "supervised-fine-tuning-10.a555db7f.json"
+		},
+		{
+			"id": "supervised-fine-tuning-11",
+			"file": "supervised-fine-tuning-11.7f469180.json"
+		},
+		{
+			"id": "supervised-fine-tuning-12",
+			"file": "supervised-fine-tuning-12.15533ba1.json"
+		},
+		{
+			"id": "supervised-fine-tuning-13",
+			"file": "supervised-fine-tuning-13.65e5b5cf.json"
+		},
+		{
+			"id": "supervised-fine-tuning-14",
+			"file": "supervised-fine-tuning-14.cd869fb5.json"
+		},
+		{
+			"id": "supervised-fine-tuning-15",
+			"file": "supervised-fine-tuning-15.f3235cec.json"
+		},
+		{
+			"id": "supervised-fine-tuning-16",
+			"file": "supervised-fine-tuning-16.947b22e1.json"
+		},
+		{
+			"id": "supervised-fine-tuning-17",
+			"file": "supervised-fine-tuning-17.5be3ac53.json"
+		},
+		{
+			"id": "supervised-fine-tuning-18",
+			"file": "supervised-fine-tuning-18.3e121fc4.json"
+		},
+		{
+			"id": "supervised-fine-tuning-19",
+			"file": "supervised-fine-tuning-19.ddd26560.json"
+		},
+		{
+			"id": "supervised-fine-tuning-20",
+			"file": "supervised-fine-tuning-20.9723bfaa.json"
+		},
+		{
+			"id": "supervised-fine-tuning-21",
+			"file": "supervised-fine-tuning-21.ec4d6c4c.json"
+		},
+		{
+			"id": "lora-and-peft-01",
+			"file": "lora-and-peft-01.1ed0d33f.json"
+		},
+		{
+			"id": "lora-and-peft-02",
+			"file": "lora-and-peft-02.a70c5bf1.json"
+		},
+		{
+			"id": "lora-and-peft-03",
+			"file": "lora-and-peft-03.6ebf8325.json"
+		},
+		{
+			"id": "lora-and-peft-04",
+			"file": "lora-and-peft-04.634072c2.json"
+		},
+		{
+			"id": "lora-and-peft-05",
+			"file": "lora-and-peft-05.f7b1f851.json"
+		},
+		{
+			"id": "lora-and-peft-06",
+			"file": "lora-and-peft-06.a1b47e81.json"
+		},
+		{
+			"id": "lora-and-peft-07",
+			"file": "lora-and-peft-07.bd660020.json"
+		},
+		{
+			"id": "lora-and-peft-08",
+			"file": "lora-and-peft-08.9d71cab8.json"
+		},
+		{
+			"id": "practical-exercises-01",
+			"file": "practical-exercises-01.9fb32501.json"
+		},
+		{
+			"id": "practical-exercises-02",
+			"file": "practical-exercises-02.cb9fafaf.json"
+		},
+		{
+			"id": "practical-exercises-03",
+			"file": "practical-exercises-03.f2473d7f.json"
+		},
+		{
+			"id": "practical-exercises-04",
+			"file": "practical-exercises-04.1ccda2a7.json"
+		},
+		{
+			"id": "practical-exercises-05",
+			"file": "practical-exercises-05.dcf1b8e6.json"
+		},
+		{
+			"id": "practical-exercises-06",
+			"file": "practical-exercises-06.80592fad.json"
+		},
+		{
+			"id": "practical-exercises-07",
+			"file": "practical-exercises-07.90cc4e79.json"
+		},
+		{
+			"id": "practical-exercises-08",
+			"file": "practical-exercises-08.855947bd.json"
+		},
+		{
+			"id": "practical-exercises-09",
+			"file": "practical-exercises-09.384b2b8c.json"
+		},
+		{
+			"id": "practical-exercises-10",
+			"file": "practical-exercises-10.591f225a.json"
+		},
+		{
+			"id": "practical-exercises-11",
+			"file": "practical-exercises-11.9560d705.json"
+		},
+		{
+			"id": "practical-exercises-12",
+			"file": "practical-exercises-12.af363436.json"
+		},
+		{
+			"id": "practical-exercises-13",
+			"file": "practical-exercises-13.147f4c13.json"
+		},
+		{
+			"id": "practical-exercises-14",
+			"file": "practical-exercises-14.15ca223b.json"
+		},
+		{
+			"id": "practical-exercises-15",
+			"file": "practical-exercises-15.0313bd90.json"
+		},
+		{
+			"id": "practical-exercises-16",
+			"file": "practical-exercises-16.faa43166.json"
+		},
+		{
+			"id": "practical-exercises-17",
+			"file": "practical-exercises-17.7c268e1a.json"
+		},
+		{
+			"id": "practical-exercises-18",
+			"file": "practical-exercises-18.43d326b3.json"
+		},
+		{
+			"id": "practical-exercises-19",
+			"file": "practical-exercises-19.fd537f8b.json"
+		},
+		{
+			"id": "practical-exercises-20",
+			"file": "practical-exercises-20.e54e13a9.json"
+		},
+		{
+			"id": "practical-exercises-21",
+			"file": "practical-exercises-21.888ef784.json"
+		},
+		{
+			"id": "practical-exercises-22",
+			"file": "practical-exercises-22.a9f4b09b.json"
+		},
+		{
+			"id": "practical-exercises-23",
+			"file": "practical-exercises-23.bff62bea.json"
+		},
+		{
+			"id": "practical-exercises-24",
+			"file": "practical-exercises-24.d4f6ce25.json"
+		},
+		{
+			"id": "practical-exercises-25",
+			"file": "practical-exercises-25.9b814b6e.json"
+		},
+		{
+			"id": "practical-exercises-26",
+			"file": "practical-exercises-26.7e008dcf.json"
+		},
+		{
+			"id": "practical-exercises-27",
+			"file": "practical-exercises-27.54902f11.json"
+		},
+		{
+			"id": "practical-exercises-28",
+			"file": "practical-exercises-28.a53e0a9d.json"
+		},
+		{
+			"id": "practical-exercises-29",
+			"file": "practical-exercises-29.a4e96b4a.json"
+		},
+		{
+			"id": "practical-exercises-30",
+			"file": "practical-exercises-30.3dc93bcc.json"
+		},
+		{
+			"id": "practical-exercises-31",
+			"file": "practical-exercises-31.f2c871a4.json"
+		},
+		{
+			"id": "practical-exercises-32",
+			"file": "practical-exercises-32.54cea288.json"
+		},
+		{
+			"id": "practical-exercises-33",
+			"file": "practical-exercises-33.322057a5.json"
+		},
+		{
+			"id": "practical-exercises-34",
+			"file": "practical-exercises-34.01ed83f5.json"
+		},
+		{
+			"id": "practical-exercises-35",
+			"file": "practical-exercises-35.3fcad49c.json"
+		},
+		{
+			"id": "training-with-hugging-face-jobs-01",
+			"file": "training-with-hugging-face-jobs-01.f02e5897.json"
+		},
+		{
+			"id": "training-with-hugging-face-jobs-02",
+			"file": "training-with-hugging-face-jobs-02.28a4f177.json"
+		},
+		{
+			"id": "training-with-hugging-face-jobs-03",
+			"file": "training-with-hugging-face-jobs-03.ec3d0766.json"
+		},
+		{
+			"id": "training-with-hugging-face-jobs-04",
+			"file": "training-with-hugging-face-jobs-04.d6f80fbe.json"
+		},
+		{
+			"id": "training-with-hugging-face-jobs-05",
+			"file": "training-with-hugging-face-jobs-05.5c1656c4.json"
+		},
+		{
+			"id": "training-with-hugging-face-jobs-06",
+			"file": "training-with-hugging-face-jobs-06.6c319fdd.json"
+		},
+		{
+			"id": "training-with-hugging-face-jobs-07",
+			"file": "training-with-hugging-face-jobs-07.68506251.json"
+		},
+		{
+			"id": "training-with-hugging-face-jobs-08",
+			"file": "training-with-hugging-face-jobs-08.c3dd5f7a.json"
+		},
+		{
+			"id": "submit-your-final-project-01",
+			"file": "submit-your-final-project-01.99482c80.json"
+		},
+		{
+			"id": "submit-your-final-project-02",
+			"file": "submit-your-final-project-02.68875355.json"
+		},
+		{
+			"id": "submit-your-final-project-03",
+			"file": "submit-your-final-project-03.0f406e30.json"
+		},
+		{
+			"id": "submit-your-final-project-04",
+			"file": "submit-your-final-project-04.9ee96274.json"
+		},
+		{
+			"id": "submit-your-final-project-05",
+			"file": "submit-your-final-project-05.8517aef7.json"
+		}
+	],
+	"groups": [
+		{
+			"id": "introduction-to-instruction-tuning",
+			"title": "Introduction to Instruction Tuning",
+			"sectionIds": [
+				"introduction-to-instruction-tuning-01",
+				"introduction-to-instruction-tuning-02",
+				"introduction-to-instruction-tuning-03",
+				"introduction-to-instruction-tuning-04"
+			]
+		},
+		{
+			"id": "chat-templates",
+			"title": "Chat Templates",
+			"sectionIds": [
+				"chat-templates-01",
+				"chat-templates-02",
+				"chat-templates-03",
+				"chat-templates-04",
+				"chat-templates-05",
+				"chat-templates-06",
+				"chat-templates-07",
+				"chat-templates-08",
+				"chat-templates-09",
+				"chat-templates-10",
+				"chat-templates-11",
+				"chat-templates-12",
+				"chat-templates-13",
+				"chat-templates-14",
+				"chat-templates-15",
+				"chat-templates-16",
+				"chat-templates-17",
+				"chat-templates-18",
+				"chat-templates-19",
+				"chat-templates-20",
+				"chat-templates-21",
+				"chat-templates-22",
+				"chat-templates-23",
+				"chat-templates-24",
+				"chat-templates-25",
+				"chat-templates-26",
+				"chat-templates-27",
+				"chat-templates-28",
+				"chat-templates-29",
+				"chat-templates-30"
+			]
+		},
+		{
+			"id": "supervised-fine-tuning",
+			"title": "Supervised Fine-Tuning",
+			"sectionIds": [
+				"supervised-fine-tuning-01",
+				"supervised-fine-tuning-02",
+				"supervised-fine-tuning-03",
+				"supervised-fine-tuning-04",
+				"supervised-fine-tuning-05",
+				"supervised-fine-tuning-06",
+				"supervised-fine-tuning-07",
+				"supervised-fine-tuning-08",
+				"supervised-fine-tuning-09",
+				"supervised-fine-tuning-10",
+				"supervised-fine-tuning-11",
+				"supervised-fine-tuning-12",
+				"supervised-fine-tuning-13",
+				"supervised-fine-tuning-14",
+				"supervised-fine-tuning-15",
+				"supervised-fine-tuning-16",
+				"supervised-fine-tuning-17",
+				"supervised-fine-tuning-18",
+				"supervised-fine-tuning-19",
+				"supervised-fine-tuning-20",
+				"supervised-fine-tuning-21"
+			]
+		},
+		{
+			"id": "lora-and-peft",
+			"title": "LoRA and PEFT",
+			"sectionIds": [
+				"lora-and-peft-01",
+				"lora-and-peft-02",
+				"lora-and-peft-03",
+				"lora-and-peft-04",
+				"lora-and-peft-05",
+				"lora-and-peft-06",
+				"lora-and-peft-07",
+				"lora-and-peft-08"
+			]
+		},
+		{
+			"id": "practical-exercises",
+			"title": "Practical Exercises",
+			"sectionIds": [
+				"practical-exercises-01",
+				"practical-exercises-02",
+				"practical-exercises-03",
+				"practical-exercises-04",
+				"practical-exercises-05",
+				"practical-exercises-06",
+				"practical-exercises-07",
+				"practical-exercises-08",
+				"practical-exercises-09",
+				"practical-exercises-10",
+				"practical-exercises-11",
+				"practical-exercises-12",
+				"practical-exercises-13",
+				"practical-exercises-14",
+				"practical-exercises-15",
+				"practical-exercises-16",
+				"practical-exercises-17",
+				"practical-exercises-18",
+				"practical-exercises-19",
+				"practical-exercises-20",
+				"practical-exercises-21",
+				"practical-exercises-22",
+				"practical-exercises-23",
+				"practical-exercises-24",
+				"practical-exercises-25",
+				"practical-exercises-26",
+				"practical-exercises-27",
+				"practical-exercises-28",
+				"practical-exercises-29",
+				"practical-exercises-30",
+				"practical-exercises-31",
+				"practical-exercises-32",
+				"practical-exercises-33",
+				"practical-exercises-34",
+				"practical-exercises-35"
+			]
+		},
+		{
+			"id": "training-with-hugging-face-jobs",
+			"title": "Training with Hugging Face Jobs",
+			"sectionIds": [
+				"training-with-hugging-face-jobs-01",
+				"training-with-hugging-face-jobs-02",
+				"training-with-hugging-face-jobs-03",
+				"training-with-hugging-face-jobs-04",
+				"training-with-hugging-face-jobs-05",
+				"training-with-hugging-face-jobs-06",
+				"training-with-hugging-face-jobs-07",
+				"training-with-hugging-face-jobs-08"
+			]
+		},
+		{
+			"id": "submit-your-final-project",
+			"title": "Submit your final project!",
+			"sectionIds": [
+				"submit-your-final-project-01",
+				"submit-your-final-project-02",
+				"submit-your-final-project-03",
+				"submit-your-final-project-04",
+				"submit-your-final-project-05"
+			]
+		}
+	]
+}

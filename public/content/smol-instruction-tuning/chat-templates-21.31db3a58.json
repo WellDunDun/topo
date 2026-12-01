@@ -1,0 +1,1674 @@
+{
+	"id": "chat-templates-21",
+	"title": "Tool Usage and Function Calling",
+	"text": "Tool Usage and Function Calling Modern chat templates support tool usage and function calling. Here's how to work with tools in SmolLM3: Defining Tools",
+	"code": "# Define available tools\ntools = [\n    {\n        \"type\": \"function\",\n        \"function\": {\n            \"name\": \"get_weather\",\n            \"description\": \"Get the current weather for a location\",\n            \"parameters\": {\n                \"type\": \"object\",\n                \"properties\": {\n                    \"location\": {\n                        \"type\": \"string\",\n                        \"description\": \"The city and state, e.g. San Francisco, CA\"\n                    },\n                    \"unit\": {\n                        \"type\": \"string\",\n                        \"enum\": [\"celsius\", \"fahrenheit\"],\n                        \"description\": \"The temperature unit\"\n                    }\n                },\n                \"required\": [\"location\"]\n            }\n        }\n    },\n    {\n        \"type\": \"function\", \n        \"function\": {\n            \"name\": \"calculate\",\n            \"description\": \"Perform mathematical calculations\",\n            \"parameters\": {\n                \"type\": \"object\",\n                \"properties\": {\n                    \"expression\": {\n                        \"type\": \"string\",\n                        \"description\": \"Mathematical expression to evaluate\"\n                    }\n                },\n                \"required\": [\"expression\"]\n            }\n        }\n    }\n]",
+	"contentHash": "57d0368f6df99ecc",
+	"wordTimings": [
+		{
+			"word": "Tool",
+			"start": 0.275,
+			"end": 0.55,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Usage",
+			"start": 0.55,
+			"end": 0.863,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "and",
+			"start": 0.863,
+			"end": 0.975,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Function",
+			"start": 0.975,
+			"end": 1.388,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Calling",
+			"start": 1.388,
+			"end": 2.05,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Modern",
+			"start": 2.695,
+			"end": 3.058,
+			"paragraphBreak": true
+		},
+		{
+			"word": "chat",
+			"start": 3.058,
+			"end": 3.32
+		},
+		{
+			"word": "templates",
+			"start": 3.32,
+			"end": 3.745
+		},
+		{
+			"word": "support",
+			"start": 3.745,
+			"end": 4.158
+		},
+		{
+			"word": "tool",
+			"start": 4.158,
+			"end": 4.445
+		},
+		{
+			"word": "usage",
+			"start": 4.445,
+			"end": 4.858
+		},
+		{
+			"word": "and",
+			"start": 4.858,
+			"end": 4.97
+		},
+		{
+			"word": "function",
+			"start": 4.97,
+			"end": 5.37
+		},
+		{
+			"word": "calling.",
+			"start": 5.37,
+			"end": 6.258
+		},
+		{
+			"word": "Here's",
+			"start": 6.258,
+			"end": 6.52
+		},
+		{
+			"word": "how",
+			"start": 6.52,
+			"end": 6.658
+		},
+		{
+			"word": "to",
+			"start": 6.658,
+			"end": 6.745
+		},
+		{
+			"word": "work",
+			"start": 6.745,
+			"end": 6.983
+		},
+		{
+			"word": "with",
+			"start": 6.983,
+			"end": 7.158
+		},
+		{
+			"word": "tools",
+			"start": 7.158,
+			"end": 7.595
+		},
+		{
+			"word": "in",
+			"start": 7.595,
+			"end": 7.758
+		},
+		{
+			"word": "SmolLM3:",
+			"start": 7.758,
+			"end": 9.47
+		},
+		{
+			"word": "Defining",
+			"start": 10.04,
+			"end": 10.515,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "Tools",
+			"start": 10.515,
+			"end": 11.265,
+			"style": {
+				"bold": true
+			}
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-define-available-tools-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Define available tools",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-tools-1": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "tools ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " [",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-2": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    {",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-type-function-3": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"type\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"function\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-function-4": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"function\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": {",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-name-get-weather-5": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "            ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"name\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"get_weather\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-description-get-the-curr-6": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "            ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"description\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"Get the current weather for a location\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-parameters-7": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "            ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"parameters\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": {",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-type-object-8": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "                ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"type\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"object\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-properties-9": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "                ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"properties\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": {",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-location-10": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "                    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"location\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": {",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-type-string-11": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "                        ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"type\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"string\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-description-the-city-and-12": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "                        ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"description\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"The city and state, e.g. San Francisco, CA\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-13": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "                    },",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-unit-14": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "                    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"unit\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": {",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-type-string-15": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "                        ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"type\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"string\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-enum-celsius-fahrenheit-16": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "                        ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"enum\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": [",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"celsius\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ", ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"fahrenheit\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "],",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-description-the-temperat-17": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "                        ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"description\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"The temperature unit\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-18": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "                    }",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-19": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "                },",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-required-location-20": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "                ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"required\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": [",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"location\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "]",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-21": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "            }",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-22": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        }",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-23": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    },",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-24": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    {",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-type-function-25": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"type\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"function\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ", ",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-function-26": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"function\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": {",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-name-calculate-27": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "            ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"name\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"calculate\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-description-perform-math-28": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "            ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"description\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"Perform mathematical calculations\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-parameters-29": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "            ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"parameters\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": {",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-type-object-30": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "                ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"type\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"object\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-properties-31": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "                ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"properties\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": {",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-expression-32": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "                    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"expression\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": {",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-type-string-33": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "                        ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"type\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"string\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-description-mathematical-34": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "                        ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"description\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"Mathematical expression to evaluate\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-35": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "                    }",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-36": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "                },",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-required-expression-37": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "                ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"required\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": [",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"expression\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "]",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-38": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "            }",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-39": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        }",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-40": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    }",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-41": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "]",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-define-available-tools-0",
+					"auto-tools-1",
+					"auto-line-2",
+					"auto-type-function-3",
+					"auto-function-4",
+					"auto-name-get-weather-5",
+					"auto-description-get-the-curr-6",
+					"auto-parameters-7",
+					"auto-type-object-8",
+					"auto-properties-9",
+					"auto-location-10",
+					"auto-type-string-11",
+					"auto-description-the-city-and-12",
+					"auto-line-13",
+					"auto-unit-14",
+					"auto-type-string-15",
+					"auto-enum-celsius-fahrenheit-16",
+					"auto-description-the-temperat-17",
+					"auto-line-18",
+					"auto-line-19",
+					"auto-required-location-20",
+					"auto-line-21",
+					"auto-line-22",
+					"auto-line-23",
+					"auto-line-24",
+					"auto-type-function-25",
+					"auto-function-26",
+					"auto-name-calculate-27",
+					"auto-description-perform-math-28",
+					"auto-parameters-29",
+					"auto-type-object-30",
+					"auto-properties-31",
+					"auto-expression-32",
+					"auto-type-string-33",
+					"auto-description-mathematical-34",
+					"auto-line-35",
+					"auto-line-36",
+					"auto-required-expression-37",
+					"auto-line-38",
+					"auto-line-39",
+					"auto-line-40",
+					"auto-line-41"
+				],
+				"state": {
+					"auto-define-available-tools-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-tools-1": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-2": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-type-function-3": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-function-4": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-name-get-weather-5": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-description-get-the-curr-6": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-parameters-7": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-type-object-8": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-properties-9": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-location-10": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-type-string-11": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-description-the-city-and-12": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-13": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-unit-14": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-type-string-15": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-enum-celsius-fahrenheit-16": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-description-the-temperat-17": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-18": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-19": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-required-location-20": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-21": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-22": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-23": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-24": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-type-function-25": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-function-26": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-name-calculate-27": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-description-perform-math-28": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-parameters-29": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-type-object-30": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-properties-31": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-expression-32": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-type-string-33": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-description-mathematical-34": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-35": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-36": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-required-expression-37": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-38": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-39": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-40": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-41": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 24
+	},
+	"groupId": "chat-templates",
+	"groupTitle": "Chat Templates",
+	"isFirstInGroup": false,
+	"audioFile": "chat-templates-21.723ce931.webm"
+}

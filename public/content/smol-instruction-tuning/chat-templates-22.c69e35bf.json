@@ -1,0 +1,1431 @@
+{
+	"id": "chat-templates-22",
+	"title": "Chat Templates with Tools",
+	"text": "Chat Templates with Tools",
+	"code": "# Conversation with tool usage\nmessages = [\n    {\"role\": \"system\", \"content\": \"You are a helpful assistant with access to tools.\"},\n    {\"role\": \"user\", \"content\": \"What's the weather like in Paris?\"},\n    {\n        \"role\": \"assistant\", \n        \"content\": \"I'll check the weather in Paris for you.\",\n        \"tool_calls\": [\n            {\n                \"id\": \"call_1\",\n                \"type\": \"function\",\n                \"function\": {\n                    \"name\": \"get_weather\",\n                    \"arguments\": '{\"location\": \"Paris, France\", \"unit\": \"celsius\"}'\n                }\n            }\n        ]\n    },\n    {\n        \"role\": \"tool\",\n        \"tool_call_id\": \"call_1\", \n        \"content\": '{\"temperature\": 22, \"condition\": \"sunny\", \"humidity\": 60}'\n    },\n    {\n        \"role\": \"assistant\",\n        \"content\": \"The weather in Paris is currently sunny with a temperature of 22°C and 60% humidity. It's a beautiful day!\"\n    }\n]\n\n# Apply chat template with tools\nformatted_with_tools = tokenizer.apply_chat_template(\n    messages,\n    tools=tools,\n    tokenize=False,\n    add_generation_prompt=False\n)\n\nprint(\"Chat template with tools:\")\nprint(formatted_with_tools)",
+	"contentHash": "68fb52c8c95082e6",
+	"wordTimings": [
+		{
+			"word": "Chat",
+			"start": 0.275,
+			"end": 0.5,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Templates",
+			"start": 0.5,
+			"end": 0.913,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "with",
+			"start": 0.913,
+			"end": 1.075,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Tools",
+			"start": 1.075,
+			"end": 1.75,
+			"style": {
+				"bold": true
+			}
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-conversation-with-tool-u-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Conversation with tool usage",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-messages-1": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "messages ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " [",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-role-system-content-you--2": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    {",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"role\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"system\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ", ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"content\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"You are a helpful assistant with access to tools.\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "},",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-role-user-content-what-s-3": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    {",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"role\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"user\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ", ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"content\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"What's the weather like in Paris?\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "},",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-4": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    {",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-role-assistant-5": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"role\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"assistant\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ", ",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-content-i-ll-check-the-w-6": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"content\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"I'll check the weather in Paris for you.\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-tool-calls-7": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"tool_calls\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": [",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-8": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "            {",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-id-call-1-9": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "                ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"id\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"call_1\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-type-function-10": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "                ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"type\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"function\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-function-11": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "                ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"function\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": {",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-name-get-weather-12": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "                    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"name\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"get_weather\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-arguments-location-paris-13": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "                    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"arguments\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "'{\"location\": \"Paris, France\", \"unit\": \"celsius\"}'",
+									"type": "default",
+									"color": "#9ECBFF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-14": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "                }",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-15": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "            }",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-16": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        ]",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-17": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    },",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-18": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    {",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-role-tool-19": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"role\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"tool\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-tool-call-id-call-1-20": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"tool_call_id\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"call_1\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ", ",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-content-temperature-22-c-21": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"content\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "'{\"temperature\": 22, \"condition\": \"sunny\", \"humidity\": 60}'",
+									"type": "default",
+									"color": "#9ECBFF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-22": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    },",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-23": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    {",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-role-assistant-24": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"role\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"assistant\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-content-the-weather-in-p-25": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"content\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"The weather in Paris is currently sunny with a temperature of 22°C and 60",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "% hu",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "midity. It's a beautiful day!\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-26": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    }",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-27": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "]",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-28": {
+					"parts": {
+						"auto-line-28-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-28-empty"
+					]
+				},
+				"auto-apply-chat-template-with-29": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Apply chat template with tools",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-formatted-with-tools-tok-30": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "formatted_with_tools ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " tokenizer.apply_chat_template(",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-messages-31": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    messages,",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-tools-tools-32": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    tools",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "tools,",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-tokenize-false-33": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    tokenize",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "False",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-add-generation-prompt-fa-34": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    add_generation_prompt",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "False",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-35": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-36": {
+					"parts": {
+						"auto-line-36-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-36-empty"
+					]
+				},
+				"auto-print-chat-template-with-37": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "print",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"Chat template with tools:\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-print-formatted-with-too-38": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "print",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "(formatted_with_tools)",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-conversation-with-tool-u-0",
+					"auto-messages-1",
+					"auto-role-system-content-you--2",
+					"auto-role-user-content-what-s-3",
+					"auto-line-4",
+					"auto-role-assistant-5",
+					"auto-content-i-ll-check-the-w-6",
+					"auto-tool-calls-7",
+					"auto-line-8",
+					"auto-id-call-1-9",
+					"auto-type-function-10",
+					"auto-function-11",
+					"auto-name-get-weather-12",
+					"auto-arguments-location-paris-13",
+					"auto-line-14",
+					"auto-line-15",
+					"auto-line-16",
+					"auto-line-17",
+					"auto-line-18",
+					"auto-role-tool-19",
+					"auto-tool-call-id-call-1-20",
+					"auto-content-temperature-22-c-21",
+					"auto-line-22",
+					"auto-line-23",
+					"auto-role-assistant-24",
+					"auto-content-the-weather-in-p-25",
+					"auto-line-26",
+					"auto-line-27",
+					"auto-line-28",
+					"auto-apply-chat-template-with-29",
+					"auto-formatted-with-tools-tok-30",
+					"auto-messages-31",
+					"auto-tools-tools-32",
+					"auto-tokenize-false-33",
+					"auto-add-generation-prompt-fa-34",
+					"auto-line-35",
+					"auto-line-36",
+					"auto-print-chat-template-with-37",
+					"auto-print-formatted-with-too-38"
+				],
+				"state": {
+					"auto-conversation-with-tool-u-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-messages-1": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-role-system-content-you--2": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-role-user-content-what-s-3": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-4": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-role-assistant-5": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-content-i-ll-check-the-w-6": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-tool-calls-7": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-8": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-id-call-1-9": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-type-function-10": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-function-11": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-name-get-weather-12": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-arguments-location-paris-13": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-14": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-15": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-16": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-17": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-18": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-role-tool-19": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-tool-call-id-call-1-20": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-content-temperature-22-c-21": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-22": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-23": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-role-assistant-24": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-content-the-weather-in-p-25": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-26": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-27": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-28": {
+						"parts": {
+							"auto-line-28-empty": true
+						},
+						"entering": true
+					},
+					"auto-apply-chat-template-with-29": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-formatted-with-tools-tok-30": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-messages-31": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-tools-tools-32": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-tokenize-false-33": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-add-generation-prompt-fa-34": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-35": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-36": {
+						"parts": {
+							"auto-line-36-empty": true
+						},
+						"entering": true
+					},
+					"auto-print-chat-template-with-37": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-print-formatted-with-too-38": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 4
+	},
+	"groupId": "chat-templates",
+	"groupTitle": "Chat Templates",
+	"isFirstInGroup": false,
+	"audioFile": "chat-templates-22.0df75624.webm"
+}

@@ -1,0 +1,1143 @@
+{
+	"id": "welcome-to-the-fine-tuning-course-02",
+	"title": "What does the course look like?",
+	"text": "What does the course look like? The course is composed of: Foundational Units: where you learn fine-tuning concepts in theory. Hands-on: where you'll learn to use established fine-tuning frameworks to adapt your models. These hands-on sections will have pre-configured environments. Use case assignments: where you'll apply the concepts you've learned to solve a real-world problem that you'll choose. Collaborations: We're collaborating with Hugging Face's partners to give you the latest fine-tuning implementations and tools. This course is a living project, evolving with your feedback and contributions! Feel free to open issues and PRs in GitHub, and engage in discussions in our Discord server. What's the syllabus? Here is the general syllabus for the course. A more detailed list of topics will be released with each unit. 1. Instruction Tuning. Supervised fine-tuning, chat templates, instruction following. ✅ 2. Evaluation. Benchmarks and custom domain evaluation. ✅ 3. Preference Alignment. Aligning models to human preferences with algorithms like DPO.. ✅ 4. Vision Language Models. Adapt and use multimodal models. ✅ 5. Reinforcement Learning. Optimizing models with based on reinforcement policies.. October 6. Synthetic Data. Generate synthetic datasets for custom domains. November 7. Award Ceremony. Showcase projects and celebrate. December",
+	"code": "",
+	"contentHash": "db607a0a094806e0",
+	"wordTimings": [
+		{
+			"word": "What",
+			"start": 0.275,
+			"end": 0.438,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "does",
+			"start": 0.438,
+			"end": 0.613,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "the",
+			"start": 0.613,
+			"end": 0.7,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "course",
+			"start": 0.7,
+			"end": 1,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "look",
+			"start": 1,
+			"end": 1.2,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "like?",
+			"start": 1.2,
+			"end": 1.9,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "The",
+			"start": 2.37,
+			"end": 2.445,
+			"paragraphBreak": true
+		},
+		{
+			"word": "course",
+			"start": 2.445,
+			"end": 2.77
+		},
+		{
+			"word": "is",
+			"start": 2.77,
+			"end": 2.92
+		},
+		{
+			"word": "composed",
+			"start": 2.92,
+			"end": 3.483
+		},
+		{
+			"word": "of:",
+			"start": 3.483,
+			"end": 4.045
+		},
+		{
+			"word": "Foundational",
+			"start": 4.54,
+			"end": 5.19,
+			"style": {
+				"italic": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Units:",
+			"start": 5.19,
+			"end": 5.915,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "where",
+			"start": 5.915,
+			"end": 6.065
+		},
+		{
+			"word": "you",
+			"start": 6.065,
+			"end": 6.215
+		},
+		{
+			"word": "learn",
+			"start": 6.215,
+			"end": 6.502
+		},
+		{
+			"word": "fine-tuning",
+			"start": 6.502,
+			"end": 7.14
+		},
+		{
+			"word": "concepts",
+			"start": 7.14,
+			"end": 7.665,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "in",
+			"start": 7.665,
+			"end": 7.815,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "theory.",
+			"start": 7.815,
+			"end": 8.59,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Hands-on:",
+			"start": 9.085,
+			"end": 9.96,
+			"style": {
+				"italic": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "where",
+			"start": 9.96,
+			"end": 10.11
+		},
+		{
+			"word": "you'll",
+			"start": 10.11,
+			"end": 10.285
+		},
+		{
+			"word": "learn",
+			"start": 10.285,
+			"end": 10.56
+		},
+		{
+			"word": "to",
+			"start": 10.56,
+			"end": 10.685,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "use",
+			"start": 10.685,
+			"end": 10.935,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "established",
+			"start": 10.935,
+			"end": 11.598,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "fine-tuning",
+			"start": 11.598,
+			"end": 12.273,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "frameworks",
+			"start": 12.273,
+			"end": 12.898,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "to",
+			"start": 12.898,
+			"end": 13.06
+		},
+		{
+			"word": "adapt",
+			"start": 13.06,
+			"end": 13.423
+		},
+		{
+			"word": "your",
+			"start": 13.423,
+			"end": 13.535
+		},
+		{
+			"word": "models.",
+			"start": 13.535,
+			"end": 14.61
+		},
+		{
+			"word": "These",
+			"start": 14.61,
+			"end": 14.91
+		},
+		{
+			"word": "hands-on",
+			"start": 14.91,
+			"end": 15.435
+		},
+		{
+			"word": "sections",
+			"start": 15.435,
+			"end": 16.06
+		},
+		{
+			"word": "will",
+			"start": 16.06,
+			"end": 16.185
+		},
+		{
+			"word": "have",
+			"start": 16.185,
+			"end": 16.423
+		},
+		{
+			"word": "pre-configured",
+			"start": 16.423,
+			"end": 17.197
+		},
+		{
+			"word": "environments.",
+			"start": 17.197,
+			"end": 18.285
+		},
+		{
+			"word": "Use",
+			"start": 18.805,
+			"end": 19.092,
+			"style": {
+				"italic": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "case",
+			"start": 19.092,
+			"end": 19.405,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "assignments:",
+			"start": 19.405,
+			"end": 20.455,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "where",
+			"start": 20.455,
+			"end": 20.605
+		},
+		{
+			"word": "you'll",
+			"start": 20.605,
+			"end": 20.78
+		},
+		{
+			"word": "apply",
+			"start": 20.78,
+			"end": 21.092
+		},
+		{
+			"word": "the",
+			"start": 21.092,
+			"end": 21.18
+		},
+		{
+			"word": "concepts",
+			"start": 21.18,
+			"end": 21.73
+		},
+		{
+			"word": "you've",
+			"start": 21.73,
+			"end": 21.93
+		},
+		{
+			"word": "learned",
+			"start": 21.93,
+			"end": 22.23
+		},
+		{
+			"word": "to",
+			"start": 22.23,
+			"end": 22.368
+		},
+		{
+			"word": "solve",
+			"start": 22.368,
+			"end": 22.755
+		},
+		{
+			"word": "a",
+			"start": 22.755,
+			"end": 22.868
+		},
+		{
+			"word": "real-world",
+			"start": 22.868,
+			"end": 23.505
+		},
+		{
+			"word": "problem",
+			"start": 23.505,
+			"end": 23.955
+		},
+		{
+			"word": "that",
+			"start": 23.955,
+			"end": 24.105
+		},
+		{
+			"word": "you'll",
+			"start": 24.105,
+			"end": 24.318
+		},
+		{
+			"word": "choose.",
+			"start": 24.318,
+			"end": 25.13
+		},
+		{
+			"word": "Collaborations:",
+			"start": 25.625,
+			"end": 27,
+			"style": {
+				"italic": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "We're",
+			"start": 27,
+			"end": 27.175
+		},
+		{
+			"word": "collaborating",
+			"start": 27.175,
+			"end": 27.925
+		},
+		{
+			"word": "with",
+			"start": 27.925,
+			"end": 28.113
+		},
+		{
+			"word": "Hugging",
+			"start": 28.113,
+			"end": 28.475
+		},
+		{
+			"word": "Face's",
+			"start": 28.475,
+			"end": 28.9
+		},
+		{
+			"word": "partners",
+			"start": 28.9,
+			"end": 29.713
+		},
+		{
+			"word": "to",
+			"start": 29.713,
+			"end": 29.85
+		},
+		{
+			"word": "give",
+			"start": 29.85,
+			"end": 30.025
+		},
+		{
+			"word": "you",
+			"start": 30.025,
+			"end": 30.175
+		},
+		{
+			"word": "the",
+			"start": 30.175,
+			"end": 30.313
+		},
+		{
+			"word": "latest",
+			"start": 30.313,
+			"end": 30.788
+		},
+		{
+			"word": "fine-tuning",
+			"start": 30.788,
+			"end": 31.45
+		},
+		{
+			"word": "implementations",
+			"start": 31.45,
+			"end": 32.375
+		},
+		{
+			"word": "and",
+			"start": 32.375,
+			"end": 32.5
+		},
+		{
+			"word": "tools.",
+			"start": 32.5,
+			"end": 33.375
+		},
+		{
+			"word": "This",
+			"start": 33.87,
+			"end": 34.07,
+			"paragraphBreak": true
+		},
+		{
+			"word": "course",
+			"start": 34.07,
+			"end": 34.508,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "is",
+			"start": 34.508,
+			"end": 34.645,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "a",
+			"start": 34.645,
+			"end": 34.758,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "living",
+			"start": 34.758,
+			"end": 35.07,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "project,",
+			"start": 35.07,
+			"end": 35.983,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "evolving",
+			"start": 35.983,
+			"end": 36.508,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "with",
+			"start": 36.508,
+			"end": 36.633,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "your",
+			"start": 36.633,
+			"end": 36.795,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "feedback",
+			"start": 36.795,
+			"end": 37.32,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "and",
+			"start": 37.32,
+			"end": 37.445,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "contributions!",
+			"start": 37.445,
+			"end": 38.92,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Feel",
+			"start": 38.92,
+			"end": 39.22
+		},
+		{
+			"word": "free",
+			"start": 39.22,
+			"end": 39.52
+		},
+		{
+			"word": "to",
+			"start": 39.52,
+			"end": 39.658
+		},
+		{
+			"word": "open",
+			"start": 39.658,
+			"end": 39.995
+		},
+		{
+			"word": "issues",
+			"start": 39.995,
+			"end": 40.47
+		},
+		{
+			"word": "and",
+			"start": 40.47,
+			"end": 40.595
+		},
+		{
+			"word": "PRs",
+			"start": 40.595,
+			"end": 41.12
+		},
+		{
+			"word": "in",
+			"start": 41.12,
+			"end": 41.27
+		},
+		{
+			"word": "GitHub,",
+			"start": 41.27,
+			"end": 42.033
+		},
+		{
+			"word": "and",
+			"start": 42.033,
+			"end": 42.17
+		},
+		{
+			"word": "engage",
+			"start": 42.17,
+			"end": 42.67
+		},
+		{
+			"word": "in",
+			"start": 42.67,
+			"end": 42.758
+		},
+		{
+			"word": "discussions",
+			"start": 42.758,
+			"end": 43.445
+		},
+		{
+			"word": "in",
+			"start": 43.445,
+			"end": 43.533
+		},
+		{
+			"word": "our",
+			"start": 43.533,
+			"end": 43.67
+		},
+		{
+			"word": "Discord",
+			"start": 43.67,
+			"end": 44.145
+		},
+		{
+			"word": "server.",
+			"start": 44.145,
+			"end": 44.97
+		},
+		{
+			"word": "What's",
+			"start": 45.515,
+			"end": 45.79,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "the",
+			"start": 45.79,
+			"end": 45.927,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "syllabus?",
+			"start": 45.927,
+			"end": 46.89,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Here",
+			"start": 47.385,
+			"end": 47.71,
+			"paragraphBreak": true
+		},
+		{
+			"word": "is",
+			"start": 47.71,
+			"end": 47.86
+		},
+		{
+			"word": "the",
+			"start": 47.86,
+			"end": 47.998
+		},
+		{
+			"word": "general",
+			"start": 47.998,
+			"end": 48.423,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "syllabus",
+			"start": 48.423,
+			"end": 48.91,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "for",
+			"start": 48.91,
+			"end": 49.023,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "the",
+			"start": 49.023,
+			"end": 49.11,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "course.",
+			"start": 49.11,
+			"end": 50.023,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "A",
+			"start": 50.023,
+			"end": 50.135
+		},
+		{
+			"word": "more",
+			"start": 50.135,
+			"end": 50.36
+		},
+		{
+			"word": "detailed",
+			"start": 50.36,
+			"end": 50.848
+		},
+		{
+			"word": "list",
+			"start": 50.848,
+			"end": 51.048
+		},
+		{
+			"word": "of",
+			"start": 51.048,
+			"end": 51.135
+		},
+		{
+			"word": "topics",
+			"start": 51.135,
+			"end": 51.635
+		},
+		{
+			"word": "will",
+			"start": 51.635,
+			"end": 51.748
+		},
+		{
+			"word": "be",
+			"start": 51.748,
+			"end": 51.885
+		},
+		{
+			"word": "released",
+			"start": 51.885,
+			"end": 52.385
+		},
+		{
+			"word": "with",
+			"start": 52.385,
+			"end": 52.56
+		},
+		{
+			"word": "each",
+			"start": 52.56,
+			"end": 52.785
+		},
+		{
+			"word": "unit.",
+			"start": 52.785,
+			"end": 53.535
+		},
+		{
+			"word": "1.",
+			"start": 54.055,
+			"end": 54.405,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Instruction",
+			"start": 54.405,
+			"end": 55.03
+		},
+		{
+			"word": "Tuning.",
+			"start": 55.03,
+			"end": 55.93
+		},
+		{
+			"word": "Supervised",
+			"start": 55.93,
+			"end": 56.58
+		},
+		{
+			"word": "fine-tuning,",
+			"start": 56.58,
+			"end": 57.468
+		},
+		{
+			"word": "chat",
+			"start": 57.468,
+			"end": 57.73
+		},
+		{
+			"word": "templates,",
+			"start": 57.73,
+			"end": 58.28
+		},
+		{
+			"word": "instruction",
+			"start": 58.28,
+			"end": 58.905
+		},
+		{
+			"word": "following.",
+			"start": 58.905,
+			"end": 59.83
+		},
+		{
+			"word": "✅",
+			"start": 59.93,
+			"end": 59.93
+		},
+		{
+			"word": "2.",
+			"start": 60.35,
+			"end": 60.738,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Evaluation.",
+			"start": 60.738,
+			"end": 61.938
+		},
+		{
+			"word": "Benchmarks",
+			"start": 61.938,
+			"end": 62.55
+		},
+		{
+			"word": "and",
+			"start": 62.55,
+			"end": 62.675
+		},
+		{
+			"word": "custom",
+			"start": 62.675,
+			"end": 63.15
+		},
+		{
+			"word": "domain",
+			"start": 63.15,
+			"end": 63.55
+		},
+		{
+			"word": "evaluation.",
+			"start": 63.55,
+			"end": 64.75
+		},
+		{
+			"word": "✅",
+			"start": 64.85,
+			"end": 64.85
+		},
+		{
+			"word": "3.",
+			"start": 65.27,
+			"end": 65.62,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Preference",
+			"start": 65.62,
+			"end": 66.07
+		},
+		{
+			"word": "Alignment.",
+			"start": 66.07,
+			"end": 67.058
+		},
+		{
+			"word": "Aligning",
+			"start": 67.058,
+			"end": 67.52
+		},
+		{
+			"word": "models",
+			"start": 67.52,
+			"end": 67.97
+		},
+		{
+			"word": "to",
+			"start": 67.97,
+			"end": 68.095
+		},
+		{
+			"word": "human",
+			"start": 68.095,
+			"end": 68.42
+		},
+		{
+			"word": "preferences",
+			"start": 68.42,
+			"end": 69.12
+		},
+		{
+			"word": "with",
+			"start": 69.12,
+			"end": 69.308
+		},
+		{
+			"word": "algorithms",
+			"start": 69.308,
+			"end": 70.02
+		},
+		{
+			"word": "like",
+			"start": 70.02,
+			"end": 70.258
+		},
+		{
+			"word": "DPO..",
+			"start": 70.258,
+			"end": 71.37
+		},
+		{
+			"word": "✅",
+			"start": 71.47,
+			"end": 71.47
+		},
+		{
+			"word": "4.",
+			"start": 71.89,
+			"end": 72.353,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Vision",
+			"start": 72.353,
+			"end": 72.715
+		},
+		{
+			"word": "Language",
+			"start": 72.715,
+			"end": 73.09
+		},
+		{
+			"word": "Models.",
+			"start": 73.09,
+			"end": 73.953
+		},
+		{
+			"word": "Adapt",
+			"start": 73.953,
+			"end": 74.415
+		},
+		{
+			"word": "and",
+			"start": 74.415,
+			"end": 74.54
+		},
+		{
+			"word": "use",
+			"start": 74.54,
+			"end": 74.803
+		},
+		{
+			"word": "multimodal",
+			"start": 74.803,
+			"end": 75.49
+		},
+		{
+			"word": "models.",
+			"start": 75.49,
+			"end": 76.34
+		},
+		{
+			"word": "✅",
+			"start": 76.44,
+			"end": 76.44
+		},
+		{
+			"word": "5.",
+			"start": 76.86,
+			"end": 77.323,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Reinforcement",
+			"start": 77.323,
+			"end": 78.085
+		},
+		{
+			"word": "Learning.",
+			"start": 78.085,
+			"end": 78.898
+		},
+		{
+			"word": "Optimizing",
+			"start": 78.898,
+			"end": 79.535
+		},
+		{
+			"word": "models",
+			"start": 79.535,
+			"end": 79.948
+		},
+		{
+			"word": "with",
+			"start": 79.948,
+			"end": 80.11
+		},
+		{
+			"word": "based",
+			"start": 80.11,
+			"end": 80.398
+		},
+		{
+			"word": "on",
+			"start": 80.398,
+			"end": 80.535
+		},
+		{
+			"word": "reinforcement",
+			"start": 80.535,
+			"end": 81.235
+		},
+		{
+			"word": "policies..",
+			"start": 81.235,
+			"end": 82.248
+		},
+		{
+			"word": "October",
+			"start": 82.248,
+			"end": 83.035
+		},
+		{
+			"word": "6.",
+			"start": 83.755,
+			"end": 84.193,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Synthetic",
+			"start": 84.193,
+			"end": 84.73
+		},
+		{
+			"word": "Data.",
+			"start": 84.73,
+			"end": 85.418
+		},
+		{
+			"word": "Generate",
+			"start": 85.418,
+			"end": 85.905
+		},
+		{
+			"word": "synthetic",
+			"start": 85.905,
+			"end": 86.455
+		},
+		{
+			"word": "datasets",
+			"start": 86.455,
+			"end": 87.005
+		},
+		{
+			"word": "for",
+			"start": 87.005,
+			"end": 87.13
+		},
+		{
+			"word": "custom",
+			"start": 87.13,
+			"end": 87.505
+		},
+		{
+			"word": "domains.",
+			"start": 87.505,
+			"end": 88.443
+		},
+		{
+			"word": "November",
+			"start": 88.443,
+			"end": 89.23
+		},
+		{
+			"word": "7.",
+			"start": 89.95,
+			"end": 90.275,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Award",
+			"start": 90.275,
+			"end": 90.6
+		},
+		{
+			"word": "Ceremony.",
+			"start": 90.6,
+			"end": 91.525
+		},
+		{
+			"word": "Showcase",
+			"start": 91.525,
+			"end": 92
+		},
+		{
+			"word": "projects",
+			"start": 92,
+			"end": 92.488
+		},
+		{
+			"word": "and",
+			"start": 92.488,
+			"end": 92.6
+		},
+		{
+			"word": "celebrate.",
+			"start": 92.6,
+			"end": 93.413
+		},
+		{
+			"word": "December",
+			"start": 93.413,
+			"end": 94.2
+		}
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 196
+	},
+	"groupId": "welcome-to-the-fine-tuning-course",
+	"groupTitle": "Welcome to the Fine-Tuning Course",
+	"isFirstInGroup": false,
+	"audioFile": "welcome-to-the-fine-tuning-course-02.9033b4d8.webm"
+}

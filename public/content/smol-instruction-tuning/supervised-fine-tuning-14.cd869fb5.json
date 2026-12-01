@@ -1,0 +1,854 @@
+{
+	"id": "supervised-fine-tuning-14",
+	"title": "Expected dataset type and format",
+	"text": "If your dataset is not in one of these formats, you can preprocess it to convert it into the expected format. Here is an example with the FreedomIntelligence/medical-o1-reasoning-SFT dataset:",
+	"code": "from datasets import load_dataset\n\ndataset = load_dataset(\"FreedomIntelligence/medical-o1-reasoning-SFT\", \"en\")\n\ndef preprocess_function(example):\n    return {\n        \"prompt\": [{\"role\": \"user\", \"content\": example[\"Question\"]}],\n        \"completion\": [\n            {\"role\": \"assistant\", \"content\": f\"<think>{example['Complex_CoT']}</think>{example['Response']}\"}\n        ],\n    }\n\ndataset = dataset.map(preprocess_function, remove_columns=[\"Question\", \"Response\", \"Complex_CoT\"])\nprint(next(iter(dataset[\"train\"])))",
+	"resources": [
+		{
+			"label": "FreedomIntelligence/medical-o1-reasoning-SFT",
+			"url": "https://huggingface.co/datasets/FreedomIntelligence/medical-o1-reasoning-SFT"
+		}
+	],
+	"contentHash": "7011e220857eadc4",
+	"wordTimings": [
+		{
+			"word": "If",
+			"start": 0.25,
+			"end": 0.4
+		},
+		{
+			"word": "your",
+			"start": 0.4,
+			"end": 0.55
+		},
+		{
+			"word": "dataset",
+			"start": 0.55,
+			"end": 1.163
+		},
+		{
+			"word": "is",
+			"start": 1.163,
+			"end": 1.338
+		},
+		{
+			"word": "not",
+			"start": 1.338,
+			"end": 1.575
+		},
+		{
+			"word": "in",
+			"start": 1.575,
+			"end": 1.675
+		},
+		{
+			"word": "one",
+			"start": 1.675,
+			"end": 1.813
+		},
+		{
+			"word": "of",
+			"start": 1.813,
+			"end": 1.888
+		},
+		{
+			"word": "these",
+			"start": 1.888,
+			"end": 2.1
+		},
+		{
+			"word": "formats,",
+			"start": 2.1,
+			"end": 3.025
+		},
+		{
+			"word": "you",
+			"start": 3.025,
+			"end": 3.15
+		},
+		{
+			"word": "can",
+			"start": 3.15,
+			"end": 3.325
+		},
+		{
+			"word": "preprocess",
+			"start": 3.325,
+			"end": 4
+		},
+		{
+			"word": "it",
+			"start": 4,
+			"end": 4.15
+		},
+		{
+			"word": "to",
+			"start": 4.15,
+			"end": 4.25
+		},
+		{
+			"word": "convert",
+			"start": 4.25,
+			"end": 4.7
+		},
+		{
+			"word": "it",
+			"start": 4.7,
+			"end": 4.85
+		},
+		{
+			"word": "into",
+			"start": 4.85,
+			"end": 5.125
+		},
+		{
+			"word": "the",
+			"start": 5.125,
+			"end": 5.275
+		},
+		{
+			"word": "expected",
+			"start": 5.275,
+			"end": 5.875
+		},
+		{
+			"word": "format.",
+			"start": 5.875,
+			"end": 6.925
+		},
+		{
+			"word": "Here",
+			"start": 6.925,
+			"end": 7.225
+		},
+		{
+			"word": "is",
+			"start": 7.225,
+			"end": 7.338
+		},
+		{
+			"word": "an",
+			"start": 7.338,
+			"end": 7.425
+		},
+		{
+			"word": "example",
+			"start": 7.425,
+			"end": 8.05
+		},
+		{
+			"word": "with",
+			"start": 8.05,
+			"end": 8.188
+		},
+		{
+			"word": "the",
+			"start": 8.188,
+			"end": 8.325
+		},
+		{
+			"word": "FreedomIntelligence/medical-o1-reasoning-SFT",
+			"start": 8.325,
+			"end": 12
+		},
+		{
+			"word": "dataset:",
+			"start": 12,
+			"end": 13
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-from-datasets-import-loa-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "from",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " datasets ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "import",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " load_dataset",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-1": {
+					"parts": {
+						"auto-line-1-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-1-empty"
+					]
+				},
+				"auto-dataset-load-dataset-fre-2": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "dataset ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " load_dataset(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"FreedomIntelligence/medical-o1-reasoning-SFT\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ", ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"en\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-3": {
+					"parts": {
+						"auto-line-3-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-3-empty"
+					]
+				},
+				"auto-def-preprocess-function--4": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "def",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "preprocess_function",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": "(example):",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-return-5": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "return",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " {",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-prompt-role-user-content-6": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"prompt\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": [{",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"role\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"user\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ", ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"content\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": example[",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"Question\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "]}],",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-completion-7": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"completion\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": [",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-role-assistant-content-f-8": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "            {",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"role\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"assistant\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ", ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"content\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "f",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "\"<think>",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "{",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "example[",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "'Complex_CoT'",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "]",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "}",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "</think>",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "{",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "example[",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "'Response'",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "]",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "}",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "}",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-9": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        ],",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-10": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    }",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-11": {
+					"parts": {
+						"auto-line-11-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-11-empty"
+					]
+				},
+				"auto-dataset-dataset-map-prep-12": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "dataset ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " dataset.map(preprocess_function, ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "remove_columns",
+									"type": "default",
+									"color": "#FFAB70"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "[",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"Question\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ", ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"Response\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ", ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"Complex_CoT\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "])",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-print-next-iter-dataset--13": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "print",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "next",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "iter",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "(dataset[",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"train\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "])))",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-from-datasets-import-loa-0",
+					"auto-line-1",
+					"auto-dataset-load-dataset-fre-2",
+					"auto-line-3",
+					"auto-def-preprocess-function--4",
+					"auto-return-5",
+					"auto-prompt-role-user-content-6",
+					"auto-completion-7",
+					"auto-role-assistant-content-f-8",
+					"auto-line-9",
+					"auto-line-10",
+					"auto-line-11",
+					"auto-dataset-dataset-map-prep-12",
+					"auto-print-next-iter-dataset--13"
+				],
+				"state": {
+					"auto-from-datasets-import-loa-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-1": {
+						"parts": {
+							"auto-line-1-empty": true
+						},
+						"entering": true
+					},
+					"auto-dataset-load-dataset-fre-2": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-3": {
+						"parts": {
+							"auto-line-3-empty": true
+						},
+						"entering": true
+					},
+					"auto-def-preprocess-function--4": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-return-5": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-prompt-role-user-content-6": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-completion-7": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-role-assistant-content-f-8": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-9": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-10": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-11": {
+						"parts": {
+							"auto-line-11-empty": true
+						},
+						"entering": true
+					},
+					"auto-dataset-dataset-map-prep-12": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-print-next-iter-dataset--13": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 29
+	},
+	"groupId": "supervised-fine-tuning",
+	"groupTitle": "Supervised Fine-Tuning",
+	"isFirstInGroup": false,
+	"audioFile": "supervised-fine-tuning-14.4e10add9.webm"
+}

@@ -1,0 +1,421 @@
+{
+	"wordTimings": [
+		{
+			"index": 0,
+			"word": "Using",
+			"start": 0.3,
+			"end": 0.65
+		},
+		{
+			"index": 1,
+			"word": "a",
+			"start": 0.65,
+			"end": 0.763
+		},
+		{
+			"index": 2,
+			"word": "VLM",
+			"start": 0.763,
+			"end": 1.325
+		},
+		{
+			"index": 3,
+			"word": "via",
+			"start": 1.325,
+			"end": 1.55
+		},
+		{
+			"index": 4,
+			"word": "Transformers",
+			"start": 1.55,
+			"end": 2.488
+		},
+		{
+			"index": 5,
+			"word": "(Full",
+			"start": 2.488,
+			"end": 2.775
+		},
+		{
+			"index": 6,
+			"word": "Control)",
+			"start": 2.775,
+			"end": 3.725
+		},
+		{
+			"index": 7,
+			"word": "For",
+			"start": 4.22,
+			"end": 4.345
+		},
+		{
+			"index": 8,
+			"word": "advanced",
+			"start": 4.345,
+			"end": 4.845
+		},
+		{
+			"index": 9,
+			"word": "use,",
+			"start": 4.845,
+			"end": 5.495
+		},
+		{
+			"index": 10,
+			"word": "you",
+			"start": 5.495,
+			"end": 5.595
+		},
+		{
+			"index": 11,
+			"word": "can",
+			"start": 5.595,
+			"end": 5.758
+		},
+		{
+			"index": 12,
+			"word": "access",
+			"start": 5.758,
+			"end": 6.307
+		},
+		{
+			"index": 13,
+			"word": "a",
+			"start": 6.307,
+			"end": 6.432
+		},
+		{
+			"index": 14,
+			"word": "VLM",
+			"start": 6.432,
+			"end": 7.17
+		},
+		{
+			"index": 15,
+			"word": "directly",
+			"start": 7.17,
+			"end": 7.758
+		},
+		{
+			"index": 16,
+			"word": "via",
+			"start": 7.758,
+			"end": 8.07
+		},
+		{
+			"index": 17,
+			"word": "🤗",
+			"start": 8.07,
+			"end": 8.07
+		},
+		{
+			"index": 18,
+			"word": "Transformers,",
+			"start": 8.07,
+			"end": 9.22
+		},
+		{
+			"index": 19,
+			"word": "giving",
+			"start": 9.22,
+			"end": 9.495
+		},
+		{
+			"index": 20,
+			"word": "you",
+			"start": 9.495,
+			"end": 9.67
+		},
+		{
+			"index": 21,
+			"word": "full",
+			"start": 9.67,
+			"end": 9.92
+		},
+		{
+			"index": 22,
+			"word": "control",
+			"start": 9.92,
+			"end": 10.52
+		},
+		{
+			"index": 23,
+			"word": "over",
+			"start": 10.52,
+			"end": 10.833
+		},
+		{
+			"index": 24,
+			"word": "each",
+			"start": 10.833,
+			"end": 11.07
+		},
+		{
+			"index": 25,
+			"word": "component.",
+			"start": 11.07,
+			"end": 12.208
+		},
+		{
+			"index": 26,
+			"word": "To",
+			"start": 12.208,
+			"end": 12.345
+		},
+		{
+			"index": 27,
+			"word": "reduce",
+			"start": 12.345,
+			"end": 12.833
+		},
+		{
+			"index": 28,
+			"word": "memory",
+			"start": 12.833,
+			"end": 13.22
+		},
+		{
+			"index": 29,
+			"word": "usage",
+			"start": 13.22,
+			"end": 13.733
+		},
+		{
+			"index": 30,
+			"word": "and",
+			"start": 13.733,
+			"end": 13.908
+		},
+		{
+			"index": 31,
+			"word": "speed",
+			"start": 13.908,
+			"end": 14.208
+		},
+		{
+			"index": 32,
+			"word": "up",
+			"start": 14.208,
+			"end": 14.333
+		},
+		{
+			"index": 33,
+			"word": "inference,",
+			"start": 14.333,
+			"end": 15.145
+		},
+		{
+			"index": 34,
+			"word": "we",
+			"start": 15.145,
+			"end": 15.295
+		},
+		{
+			"index": 35,
+			"word": "can",
+			"start": 15.295,
+			"end": 15.42
+		},
+		{
+			"index": 36,
+			"word": "apply",
+			"start": 15.42,
+			"end": 15.808
+		},
+		{
+			"index": 37,
+			"word": "4-bit",
+			"start": 15.808,
+			"end": 16.27
+		},
+		{
+			"index": 38,
+			"word": "quantization",
+			"start": 16.27,
+			"end": 17.083
+		},
+		{
+			"index": 39,
+			"word": "using",
+			"start": 17.083,
+			"end": 17.445
+		},
+		{
+			"index": 40,
+			"word": "bitsandbytes.",
+			"start": 17.445,
+			"end": 18.645
+		},
+		{
+			"index": 41,
+			"word": "Unlike",
+			"start": 19.14,
+			"end": 19.577
+		},
+		{
+			"index": 42,
+			"word": "standard",
+			"start": 19.577,
+			"end": 20.127
+		},
+		{
+			"index": 43,
+			"word": "LLM",
+			"start": 20.127,
+			"end": 20.665
+		},
+		{
+			"index": 44,
+			"word": "usage,",
+			"start": 20.665,
+			"end": 21.553
+		},
+		{
+			"index": 45,
+			"word": "VLMs",
+			"start": 21.553,
+			"end": 22.29
+		},
+		{
+			"index": 46,
+			"word": "require",
+			"start": 22.29,
+			"end": 22.752
+		},
+		{
+			"index": 47,
+			"word": "a",
+			"start": 22.752,
+			"end": 22.815
+		},
+		{
+			"index": 48,
+			"word": "processor",
+			"start": 22.815,
+			"end": 23.627
+		},
+		{
+			"index": 49,
+			"word": "instead",
+			"start": 23.627,
+			"end": 23.978
+		},
+		{
+			"index": 50,
+			"word": "of",
+			"start": 23.978,
+			"end": 24.065
+		},
+		{
+			"index": 51,
+			"word": "just",
+			"start": 24.065,
+			"end": 24.277
+		},
+		{
+			"index": 52,
+			"word": "a",
+			"start": 24.277,
+			"end": 24.34
+		},
+		{
+			"index": 53,
+			"word": "tokenizer.",
+			"start": 24.34,
+			"end": 25.728
+		},
+		{
+			"index": 54,
+			"word": "The",
+			"start": 25.728,
+			"end": 25.84
+		},
+		{
+			"index": 55,
+			"word": "processor",
+			"start": 25.84,
+			"end": 26.44
+		},
+		{
+			"index": 56,
+			"word": "handles",
+			"start": 26.44,
+			"end": 26.89
+		},
+		{
+			"index": 57,
+			"word": "both",
+			"start": 26.89,
+			"end": 27.178
+		},
+		{
+			"index": 58,
+			"word": "text",
+			"start": 27.178,
+			"end": 27.54
+		},
+		{
+			"index": 59,
+			"word": "tokenization",
+			"start": 27.54,
+			"end": 28.728
+		},
+		{
+			"index": 60,
+			"word": "and",
+			"start": 28.728,
+			"end": 28.978
+		},
+		{
+			"index": 61,
+			"word": "image",
+			"start": 28.978,
+			"end": 29.365
+		},
+		{
+			"index": 62,
+			"word": "preprocessing,",
+			"start": 29.365,
+			"end": 30.515
+		},
+		{
+			"index": 63,
+			"word": "streamlining",
+			"start": 30.515,
+			"end": 31.178
+		},
+		{
+			"index": 64,
+			"word": "the",
+			"start": 31.178,
+			"end": 31.265
+		},
+		{
+			"index": 65,
+			"word": "workflow",
+			"start": 31.265,
+			"end": 31.815
+		},
+		{
+			"index": 66,
+			"word": "for",
+			"start": 31.815,
+			"end": 31.978
+		},
+		{
+			"index": 67,
+			"word": "multimodal",
+			"start": 31.978,
+			"end": 32.69
+		},
+		{
+			"index": 68,
+			"word": "inputs.",
+			"start": 32.69,
+			"end": 33.615
+		}
+	],
+	"textHash": "ba011826c6665a16",
+	"wordCount": 69,
+	"source": "generated"
+}

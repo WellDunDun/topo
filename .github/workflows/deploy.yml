@@ -1,8 +1,6 @@
 name: Deploy
 
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
 
 concurrency:
@@ -12,7 +10,7 @@ concurrency:
 jobs:
   deploy:
     name: Deploy to Cloudflare
-    if: github.repository == 'kitlangton/effect-institute' && (github.ref == 'refs/heads/main' || github.event_name == 'workflow_dispatch')
+    if: github.repository == 'WellDunDun/fine-tune-along' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     environment: production
     steps:
@@ -24,16 +22,13 @@ jobs:
       - name: Build and deploy production
         shell: bash
         run: |
-          if [ -n "$CLOUDFLARE_API_TOKEN" ]; then
-            bun run cf:deploy
-          elif [ "$GITHUB_EVENT_NAME" = "workflow_dispatch" ]; then
-            echo "::error::CLOUDFLARE_API_TOKEN is not configured in the production environment."
+          if [ -z "$CLOUDFLARE_API_TOKEN" ] || [ -z "$CLOUDFLARE_ACCOUNT_ID" ] || [ -z "$VITE_SITE_URL" ]; then
+            echo "::error::Set the Cloudflare credentials and VITE_SITE_URL in the production environment."
             exit 1
-          else
-            echo "::notice::CLOUDFLARE_API_TOKEN not configured; running cf:deploy --dry-run verification only."
-            bun scripts/deploy/cf-deploy.ts production --dry-run
           fi
+          bun run cf:deploy
         env:
-          CONFIRM_PRODUCTION_DEPLOY: effect.institute
+          CONFIRM_PRODUCTION_DEPLOY: fine-tune-along
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          VITE_SITE_URL: ${{ vars.VITE_SITE_URL }}

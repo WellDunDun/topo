@@ -1,0 +1,721 @@
+{
+	"wordTimings": [
+		{
+			"index": 0,
+			"word": "The",
+			"start": 0.25,
+			"end": 0.35
+		},
+		{
+			"index": 1,
+			"word": "model",
+			"start": 0.35,
+			"end": 0.713
+		},
+		{
+			"index": 2,
+			"word": "generates",
+			"start": 0.713,
+			"end": 1.213
+		},
+		{
+			"index": 3,
+			"word": "a",
+			"start": 1.213,
+			"end": 1.275
+		},
+		{
+			"index": 4,
+			"word": "reponse,",
+			"start": 1.275,
+			"end": 2.1
+		},
+		{
+			"index": 5,
+			"word": "but",
+			"start": 2.1,
+			"end": 2.238
+		},
+		{
+			"index": 6,
+			"word": "it's",
+			"start": 2.238,
+			"end": 2.4
+		},
+		{
+			"index": 7,
+			"word": "not",
+			"start": 2.4,
+			"end": 2.625
+		},
+		{
+			"index": 8,
+			"word": "exactly",
+			"start": 2.625,
+			"end": 3.175
+		},
+		{
+			"index": 9,
+			"word": "correct.",
+			"start": 3.175,
+			"end": 4.15
+		},
+		{
+			"index": 10,
+			"word": "It",
+			"start": 4.15,
+			"end": 4.288
+		},
+		{
+			"index": 11,
+			"word": "could",
+			"start": 4.288,
+			"end": 4.388
+		},
+		{
+			"index": 12,
+			"word": "be",
+			"start": 4.388,
+			"end": 4.525
+		},
+		{
+			"index": 13,
+			"word": "improved",
+			"start": 4.525,
+			"end": 5.125
+		},
+		{
+			"index": 14,
+			"word": "with",
+			"start": 5.125,
+			"end": 5.275
+		},
+		{
+			"index": 15,
+			"word": "some",
+			"start": 5.275,
+			"end": 5.513
+		},
+		{
+			"index": 16,
+			"word": "fine-tuning.",
+			"start": 5.513,
+			"end": 6.8
+		},
+		{
+			"index": 17,
+			"word": "Now",
+			"start": 6.8,
+			"end": 7.05
+		},
+		{
+			"index": 18,
+			"word": "that",
+			"start": 7.05,
+			"end": 7.163
+		},
+		{
+			"index": 19,
+			"word": "we've",
+			"start": 7.163,
+			"end": 7.325
+		},
+		{
+			"index": 20,
+			"word": "seen",
+			"start": 7.325,
+			"end": 7.55
+		},
+		{
+			"index": 21,
+			"word": "how",
+			"start": 7.55,
+			"end": 7.688
+		},
+		{
+			"index": 22,
+			"word": "to",
+			"start": 7.688,
+			"end": 7.775
+		},
+		{
+			"index": 23,
+			"word": "build",
+			"start": 7.775,
+			"end": 8.063
+		},
+		{
+			"index": 24,
+			"word": "prompts",
+			"start": 8.063,
+			"end": 8.563
+		},
+		{
+			"index": 25,
+			"word": "and",
+			"start": 8.563,
+			"end": 8.713
+		},
+		{
+			"index": 26,
+			"word": "generate",
+			"start": 8.713,
+			"end": 9.163
+		},
+		{
+			"index": 27,
+			"word": "responses",
+			"start": 9.163,
+			"end": 9.9
+		},
+		{
+			"index": 28,
+			"word": "with",
+			"start": 9.9,
+			"end": 10.088
+		},
+		{
+			"index": 29,
+			"word": "SmolVLM2-2.2B-Instruct,",
+			"start": 10.088,
+			"end": 13.925
+		},
+		{
+			"index": 30,
+			"word": "it's",
+			"start": 13.925,
+			"end": 14.1
+		},
+		{
+			"index": 31,
+			"word": "time",
+			"start": 14.1,
+			"end": 14.45
+		},
+		{
+			"index": 32,
+			"word": "to",
+			"start": 14.45,
+			"end": 14.575
+		},
+		{
+			"index": 33,
+			"word": "learn",
+			"start": 14.575,
+			"end": 14.85
+		},
+		{
+			"index": 34,
+			"word": "how",
+			"start": 14.85,
+			"end": 15.025
+		},
+		{
+			"index": 35,
+			"word": "to",
+			"start": 15.025,
+			"end": 15.15
+		},
+		{
+			"index": 36,
+			"word": "adapt",
+			"start": 15.15,
+			"end": 15.625
+		},
+		{
+			"index": 37,
+			"word": "and",
+			"start": 15.625,
+			"end": 16.2
+		},
+		{
+			"index": 38,
+			"word": "fine-tune",
+			"start": 16.82,
+			"end": 17.283
+		},
+		{
+			"index": 39,
+			"word": "the",
+			"start": 17.283,
+			"end": 17.37
+		},
+		{
+			"index": 40,
+			"word": "model",
+			"start": 17.37,
+			"end": 17.858
+		},
+		{
+			"index": 41,
+			"word": "efficiently",
+			"start": 17.858,
+			"end": 18.445
+		},
+		{
+			"index": 42,
+			"word": "using",
+			"start": 18.445,
+			"end": 18.808
+		},
+		{
+			"index": 43,
+			"word": "LoRA",
+			"start": 18.808,
+			"end": 19.458
+		},
+		{
+			"index": 44,
+			"word": "(Low-Rank",
+			"start": 19.458,
+			"end": 20.02
+		},
+		{
+			"index": 45,
+			"word": "Adaptation).",
+			"start": 20.02,
+			"end": 21.433
+		},
+		{
+			"index": 46,
+			"word": "This",
+			"start": 21.433,
+			"end": 21.645
+		},
+		{
+			"index": 47,
+			"word": "approach",
+			"start": 21.645,
+			"end": 22.27
+		},
+		{
+			"index": 48,
+			"word": "allows",
+			"start": 22.27,
+			"end": 22.733
+		},
+		{
+			"index": 49,
+			"word": "training",
+			"start": 22.733,
+			"end": 23.158
+		},
+		{
+			"index": 50,
+			"word": "large",
+			"start": 23.158,
+			"end": 23.52
+		},
+		{
+			"index": 51,
+			"word": "models",
+			"start": 23.52,
+			"end": 23.97
+		},
+		{
+			"index": 52,
+			"word": "with",
+			"start": 23.97,
+			"end": 24.158
+		},
+		{
+			"index": 53,
+			"word": "fewer",
+			"start": 24.158,
+			"end": 24.495
+		},
+		{
+			"index": 54,
+			"word": "resources",
+			"start": 24.495,
+			"end": 25.52
+		},
+		{
+			"index": 55,
+			"word": "and",
+			"start": 25.52,
+			"end": 25.67
+		},
+		{
+			"index": 56,
+			"word": "prepares",
+			"start": 25.67,
+			"end": 26.108
+		},
+		{
+			"index": 57,
+			"word": "the",
+			"start": 26.108,
+			"end": 26.195
+		},
+		{
+			"index": 58,
+			"word": "model",
+			"start": 26.195,
+			"end": 26.57
+		},
+		{
+			"index": 59,
+			"word": "for",
+			"start": 26.57,
+			"end": 26.72
+		},
+		{
+			"index": 60,
+			"word": "specific",
+			"start": 26.72,
+			"end": 27.22
+		},
+		{
+			"index": 61,
+			"word": "downstream",
+			"start": 27.22,
+			"end": 27.82
+		},
+		{
+			"index": 62,
+			"word": "tasks.",
+			"start": 27.82,
+			"end": 28.77
+		},
+		{
+			"index": 63,
+			"word": "Exercise",
+			"start": 29.265,
+			"end": 29.903
+		},
+		{
+			"index": 64,
+			"word": "2:",
+			"start": 29.903,
+			"end": 30.452
+		},
+		{
+			"index": 65,
+			"word": "Fine-Tune",
+			"start": 30.452,
+			"end": 30.928
+		},
+		{
+			"index": 66,
+			"word": "the",
+			"start": 30.928,
+			"end": 31.015
+		},
+		{
+			"index": 67,
+			"word": "Model",
+			"start": 31.015,
+			"end": 31.39
+		},
+		{
+			"index": 68,
+			"word": "Using",
+			"start": 31.39,
+			"end": 31.74
+		},
+		{
+			"index": 69,
+			"word": "LoRA",
+			"start": 31.74,
+			"end": 32.365
+		},
+		{
+			"index": 70,
+			"word": "In",
+			"start": 33.11,
+			"end": 33.198
+		},
+		{
+			"index": 71,
+			"word": "this",
+			"start": 33.198,
+			"end": 33.385
+		},
+		{
+			"index": 72,
+			"word": "exercise,",
+			"start": 33.385,
+			"end": 34.41
+		},
+		{
+			"index": 73,
+			"word": "we'll",
+			"start": 34.41,
+			"end": 34.56
+		},
+		{
+			"index": 74,
+			"word": "apply",
+			"start": 34.56,
+			"end": 34.923
+		},
+		{
+			"index": 75,
+			"word": "LoRA",
+			"start": 34.923,
+			"end": 35.473
+		},
+		{
+			"index": 76,
+			"word": "(Low-Rank",
+			"start": 35.473,
+			"end": 36.01
+		},
+		{
+			"index": 77,
+			"word": "Adaptation)",
+			"start": 36.01,
+			"end": 37.135
+		},
+		{
+			"index": 78,
+			"word": "to",
+			"start": 37.135,
+			"end": 37.273
+		},
+		{
+			"index": 79,
+			"word": "fine-tune",
+			"start": 37.273,
+			"end": 37.873
+		},
+		{
+			"index": 80,
+			"word": "our",
+			"start": 37.873,
+			"end": 38.01
+		},
+		{
+			"index": 81,
+			"word": "Vision-Language",
+			"start": 38.01,
+			"end": 38.71
+		},
+		{
+			"index": 82,
+			"word": "Model",
+			"start": 38.71,
+			"end": 39.06
+		},
+		{
+			"index": 83,
+			"word": "efficiently.",
+			"start": 39.06,
+			"end": 40.16
+		},
+		{
+			"index": 84,
+			"word": "LoRA",
+			"start": 40.705,
+			"end": 41.08
+		},
+		{
+			"index": 85,
+			"word": "works",
+			"start": 41.08,
+			"end": 41.38
+		},
+		{
+			"index": 86,
+			"word": "by",
+			"start": 41.38,
+			"end": 41.555
+		},
+		{
+			"index": 87,
+			"word": "injecting",
+			"start": 41.555,
+			"end": 42.118
+		},
+		{
+			"index": 88,
+			"word": "trainable",
+			"start": 42.118,
+			"end": 42.655
+		},
+		{
+			"index": 89,
+			"word": "low-rank",
+			"start": 42.655,
+			"end": 43.105
+		},
+		{
+			"index": 90,
+			"word": "matrices",
+			"start": 43.105,
+			"end": 43.73
+		},
+		{
+			"index": 91,
+			"word": "into",
+			"start": 43.73,
+			"end": 43.98
+		},
+		{
+			"index": 92,
+			"word": "existing",
+			"start": 43.98,
+			"end": 44.505
+		},
+		{
+			"index": 93,
+			"word": "model",
+			"start": 44.505,
+			"end": 44.805
+		},
+		{
+			"index": 94,
+			"word": "layers,",
+			"start": 44.805,
+			"end": 45.743
+		},
+		{
+			"index": 95,
+			"word": "enabling",
+			"start": 45.743,
+			"end": 46.268
+		},
+		{
+			"index": 96,
+			"word": "large",
+			"start": 46.268,
+			"end": 46.605
+		},
+		{
+			"index": 97,
+			"word": "models",
+			"start": 46.605,
+			"end": 47.08
+		},
+		{
+			"index": 98,
+			"word": "to",
+			"start": 47.08,
+			"end": 47.168
+		},
+		{
+			"index": 99,
+			"word": "be",
+			"start": 47.168,
+			"end": 47.318
+		},
+		{
+			"index": 100,
+			"word": "fine-tuned",
+			"start": 47.318,
+			"end": 48.18
+		},
+		{
+			"index": 101,
+			"word": "with",
+			"start": 48.18,
+			"end": 48.355
+		},
+		{
+			"index": 102,
+			"word": "significantly",
+			"start": 48.355,
+			"end": 49.105
+		},
+		{
+			"index": 103,
+			"word": "fewer",
+			"start": 49.105,
+			"end": 49.468
+		},
+		{
+			"index": 104,
+			"word": "trainable",
+			"start": 49.468,
+			"end": 49.955
+		},
+		{
+			"index": 105,
+			"word": "parameters.",
+			"start": 49.955,
+			"end": 51.243
+		},
+		{
+			"index": 106,
+			"word": "This",
+			"start": 51.243,
+			"end": 51.455
+		},
+		{
+			"index": 107,
+			"word": "approach",
+			"start": 51.455,
+			"end": 51.93
+		},
+		{
+			"index": 108,
+			"word": "reduces",
+			"start": 51.93,
+			"end": 52.493
+		},
+		{
+			"index": 109,
+			"word": "memory",
+			"start": 52.493,
+			"end": 52.88
+		},
+		{
+			"index": 110,
+			"word": "usage",
+			"start": 52.88,
+			"end": 53.38
+		},
+		{
+			"index": 111,
+			"word": "and",
+			"start": 53.38,
+			"end": 53.518
+		},
+		{
+			"index": 112,
+			"word": "speeds",
+			"start": 53.518,
+			"end": 53.968
+		},
+		{
+			"index": 113,
+			"word": "up",
+			"start": 53.968,
+			"end": 54.13
+		},
+		{
+			"index": 114,
+			"word": "training",
+			"start": 54.13,
+			"end": 54.53
+		},
+		{
+			"index": 115,
+			"word": "while",
+			"start": 54.53,
+			"end": 54.805
+		},
+		{
+			"index": 116,
+			"word": "maintaining",
+			"start": 55.625,
+			"end": 56.225
+		},
+		{
+			"index": 117,
+			"word": "high",
+			"start": 56.225,
+			"end": 56.45
+		},
+		{
+			"index": 118,
+			"word": "performance.",
+			"start": 56.45,
+			"end": 57.45
+		}
+	],
+	"textHash": "b9e8df0bfdf82fdc",
+	"wordCount": 119,
+	"source": "generated"
+}

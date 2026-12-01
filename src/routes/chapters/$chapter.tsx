@@ -11,13 +11,10 @@ import {
 	chapterAtom,
 	completedSectionsFamily,
 	lastChapterAtom,
-	lastSectionCache,
-	lastSectionFamily,
 	narrationAtom,
 	progressHydratedFamily,
-	sectionParamAtom,
+	readLastSection,
 	sectionsAtom,
-	setActiveIndex,
 	setSections,
 	updateSections,
 } from "@/atoms/narration"
@@ -35,9 +32,7 @@ import { useChapterControls } from "@/hooks/useChapterControls"
 import { useNarrationHmr } from "@/hooks/useNarrationHmr"
 import { usePreloadComponents } from "@/hooks/usePreloadComponents"
 import { fetchChapterManifest, fetchChapterSections } from "@/lib/content/delivery"
-import type { ChapterManifest, SectionData } from "@/lib/tooling/types"
-
-const CHAPTER_OG_IMAGES = new Set(["intro", "basics"])
+import type { ChapterManifest } from "@/lib/tooling/types"
 
 export const Route = createFileRoute("/chapters/$chapter")({
 	ssr: false,
@@ -48,60 +43,8 @@ export const Route = createFileRoute("/chapters/$chapter")({
 			return null
 		}
 	},
-	head: ({ params }) => {
-		const chapterId = params.chapter
-		const imageUrl = CHAPTER_OG_IMAGES.has(chapterId)
-			? `https://www.effect.institute/og/${chapterId}.png`
-			: "https://www.effect.institute/og/home.png"
-
-		return {
-			meta: [
-				{
-					property: "og:image",
-					content: imageUrl,
-				},
-				{
-					property: "og:image:width",
-					content: "1200",
-				},
-				{
-					property: "og:image:height",
-					content: "630",
-				},
-				{
-					property: "og:image:alt",
-					content: `effect.institute chapter ${chapterId}`,
-				},
-				{
-					name: "twitter:image",
-					content: imageUrl,
-				},
-			],
-		}
-	},
 	component: ChapterPage,
 })
-
-// Cache lastSection values at module load time, BEFORE kvs atoms can overwrite them
-// (kvs has a bug where it writes default value while async load is pending)
-if (typeof window !== "undefined") {
-	const prefix = "effect-institute:lastSection:"
-	for (const key of Object.keys(localStorage)) {
-		if (!key.startsWith(prefix)) continue
-		const chapter = key.slice(prefix.length)
-		const raw = localStorage.getItem(key)
-		if (raw) {
-			try {
-				const value = JSON.parse(raw) as string
-				if (value) {
-					lastSectionCache.set(chapter, value)
-				}
-			} catch {
-				// Invalid JSON
-			}
-		}
-	}
-}
 
 function ChapterPage() {
 	const { chapter } = Route.useParams()
@@ -126,11 +69,6 @@ function ChapterPage() {
 	const isFinished = useAtomValue(isFinishedAtom)
 	const currentChapter = useAtomValue(chapterAtom)
 	const volume = useAtomValue(volumeAtom)
-
-	// URL param for active section (read-only, used only for initial navigation)
-	const sectionParam = useAtomValue(sectionParamAtom)
-	// Persisted last section from localStorage (via kvs atom)
-	const lastSection = useAtomValue(lastSectionFamily(chapter))
 
 	const { activeIndex } = state
 
@@ -224,39 +162,6 @@ function ChapterPage() {
 		}
 	}, [chapter])
 
-	// Helper to determine start index from URL param (one-time deep link) or persisted atom
-	const getStartIndex = (sections: readonly SectionData[]) => {
-		// Check for fresh param (used when navigating from previous chapter)
-		const url = new URL(window.location.href)
-		const isFresh = url.searchParams.has("fresh")
-		if (isFresh) {
-			// Clear fresh param after using
-			url.searchParams.delete("fresh")
-			window.history.replaceState({}, "", url.toString())
-			return 0
-		}
-
-		// Priority: URL deep link (one-time) > persisted lastSection > 0
-		if (sectionParam) {
-			const idx = sections.findIndex((s) => s.id === sectionParam)
-			if (idx >= 0) {
-				// Clear URL param after using (one-time deep link)
-				url.searchParams.delete("section")
-				window.history.replaceState({}, "", url.toString())
-				return idx
-			}
-		}
-		// Use cached value from module load (before kvs could overwrite it)
-		const cachedSection = lastSectionCache.get(chapter)
-		if (cachedSection) {
-			const idx = sections.findIndex((s) => s.id === cachedSection)
-			if (idx >= 0) {
-				return idx
-			}
-		}
-		return 0
-	}
-
 	// Load the manifest-selected chapter snapshot. In development, HMR bumps
 	// sectionsVersion after rebuilding the authoring artifacts.
 	useEffect(() => {
@@ -274,12 +179,27 @@ function ChapterPage() {
 				})
 				if (ignore) return
 
-				const startIndex = getStartIndex(loadedSections)
-				setState((prev) =>
-					prev.sections.length === 0 || prev.chapter !== chapter
-						? setSections(chapter, loadedSections, startIndex)(prev)
-						: updateSections(loadedSections)(prev),
-				)
+				const url = new URL(window.location.href)
+				const linkedSection = url.searchParams.get("section")
+				const requestedIndex = url.searchParams.has("fresh")
+					? 0
+					: loadedSections.findIndex((section) => section.id === linkedSection)
+				const explicitStart = requestedIndex >= 0
+				const savedSection = explicitStart ? null : readLastSection(chapter)
+				const startIndex = explicitStart
+					? requestedIndex
+					: loadedSections.findIndex((section) => section.id === savedSection)
+				setState((prev) => {
+					if (!explicitStart && prev.chapter === chapter && prev.sections.length > 0) {
+						return updateSections(loadedSections)(prev)
+					}
+					return setSections(chapter, loadedSections, startIndex)(prev)
+				})
+				if (explicitStart) {
+					url.searchParams.delete("fresh")
+					url.searchParams.delete("section")
+					window.history.replaceState(window.history.state, "", url)
+				}
 				setError(null)
 			} catch (err) {
 				if (!ignore) {
@@ -294,24 +214,6 @@ function ChapterPage() {
 	}, [chapter, sectionsVersion, setState, preloadedManifest])
 
 	useNarrationHmr({ chapter, refreshSections })
-
-	// Handle late kvs hydration: if lastSection changes after sections are loaded,
-	// and we're still at index 0 (haven't navigated), update to the hydrated position
-	const initializedChapterRef = useRef<string | null>(null)
-	useEffect(() => {
-		// Only act if:
-		// 1. We have a hydrated lastSection value
-		// 2. Sections are loaded
-		// 3. We're at the default position (index 0)
-		// 4. We haven't already handled this for this chapter
-		if (lastSection && sections.length > 0 && activeIndex === 0 && initializedChapterRef.current !== chapter) {
-			const idx = sections.findIndex((s) => s.id === lastSection)
-			if (idx > 0) {
-				setState(setActiveIndex(idx))
-				initializedChapterRef.current = chapter
-			}
-		}
-	}, [lastSection, sections, activeIndex, chapter, setState])
 
 	// Load progress from storage when sections are ready
 	useEffect(() => {

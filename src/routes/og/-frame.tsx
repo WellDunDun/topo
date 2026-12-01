@@ -1,4 +1,5 @@
 import { type CSSProperties, type ReactNode, useId } from "react"
+import { PROJECT_NAME } from "@/lib/project"
 
 const WIDTH = 1200
 const HEIGHT = 630
@@ -20,12 +21,12 @@ export function OGFrame({ children }: { children: ReactNode }) {
 					<div className="grid grid-cols-2 border-b border-white/20">
 						<Cell>
 							<div className="flex items-center gap-3">
-								<span>EFFECT.INSTITUTE</span>
+								<span>{PROJECT_NAME}</span>
 							</div>
 						</Cell>
 						<Cell className="justify-end text-white/60">
 							<div className="flex items-center gap-3">
-								<span>SEMI-INTERACTIVE LESSONS</span>
+								<span>NARRATED LESSONS</span>
 							</div>
 						</Cell>
 					</div>

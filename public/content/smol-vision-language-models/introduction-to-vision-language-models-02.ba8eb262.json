@@ -1,0 +1,1132 @@
+{
+	"id": "introduction-to-vision-language-models-02",
+	"title": "Latest trends",
+	"text": "Latest trends Adding vision to language models has unlocked many exciting directions, including: Reasoning-focused VLMs: solve complex problems using visual inputs. Specialized VLMs: e.g. object detection, segmentation, or document understanding. Vision-Language-Action models: generate end actions for robotics. Agentic VLMs: enable complex workflows like chatting with documents or interacting with computer through screenshots. Any-to-any models: expanding beyond vision and text to handle multiple input/output modalities (text, image, audio, video, etc.). Adapting Vision Language Models for specific needs Fine-tuning a VLM means adapting a pre-trained model to your dataset or task. You’ve already seen strategies like supervised fine-tuning (SFT) and preference alignment in previous units, the same ideas apply here. While the core tools and techniques remain similar to those used for LLMs, fine-tuning VLMs brings additional challenges. A key one is data representation: images must be carefully prepared so the model can effectively combine visual and textual information. Another factor is model size. VLMs are often much larger than LLMs, making efficiency critical. To keep training practical and cost-effective, we can rely on techniques like quantization and PEFT (Parameter-Efficient Fine-Tuning), as we explored in Unit 1. These approaches make fine-tuning more lightweight, enabling more users to adapt and experiment with powerful VLMs.",
+	"code": "",
+	"resources": [
+		{
+			"label": "supervised fine-tuning (SFT)",
+			"url": "https://github.com/huggingface/smol-course/blob/b712705327d1204353a1209e991334d441b4de7e/units/en/unit1/1.md"
+		},
+		{
+			"label": "preference alignment",
+			"url": "https://github.com/huggingface/smol-course/blob/b712705327d1204353a1209e991334d441b4de7e/units/en/unit2/1.md"
+		},
+		{
+			"label": "Unit 1",
+			"url": "https://github.com/huggingface/smol-course/blob/b712705327d1204353a1209e991334d441b4de7e/units/en/unit1/3a.md"
+		}
+	],
+	"contentHash": "2da88bf89a8dbac9",
+	"wordTimings": [
+		{
+			"word": "Latest",
+			"start": 0.4,
+			"end": 0.725,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "trends",
+			"start": 0.725,
+			"end": 1.475,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Adding",
+			"start": 2.17,
+			"end": 2.47,
+			"paragraphBreak": true
+		},
+		{
+			"word": "vision",
+			"start": 2.47,
+			"end": 2.82
+		},
+		{
+			"word": "to",
+			"start": 2.82,
+			"end": 2.945
+		},
+		{
+			"word": "language",
+			"start": 2.945,
+			"end": 3.32
+		},
+		{
+			"word": "models",
+			"start": 3.32,
+			"end": 4.058
+		},
+		{
+			"word": "has",
+			"start": 4.058,
+			"end": 4.27
+		},
+		{
+			"word": "unlocked",
+			"start": 4.27,
+			"end": 4.783
+		},
+		{
+			"word": "many",
+			"start": 4.783,
+			"end": 5.07
+		},
+		{
+			"word": "exciting",
+			"start": 5.07,
+			"end": 5.545
+		},
+		{
+			"word": "directions,",
+			"start": 5.545,
+			"end": 6.495
+		},
+		{
+			"word": "including:",
+			"start": 6.495,
+			"end": 7.47
+		},
+		{
+			"word": "Reasoning-focused",
+			"start": 7.99,
+			"end": 8.915,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "VLMs:",
+			"start": 8.915,
+			"end": 9.965,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "solve",
+			"start": 9.965,
+			"end": 10.34
+		},
+		{
+			"word": "complex",
+			"start": 10.34,
+			"end": 10.865
+		},
+		{
+			"word": "problems",
+			"start": 10.865,
+			"end": 11.415
+		},
+		{
+			"word": "using",
+			"start": 11.415,
+			"end": 11.74
+		},
+		{
+			"word": "visual",
+			"start": 11.74,
+			"end": 12.115
+		},
+		{
+			"word": "inputs.",
+			"start": 12.115,
+			"end": 13.015
+		},
+		{
+			"word": "Specialized",
+			"start": 13.51,
+			"end": 14.185,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "VLMs:",
+			"start": 14.185,
+			"end": 15.372,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "e.g.",
+			"start": 15.372,
+			"end": 15.785
+		},
+		{
+			"word": "object",
+			"start": 15.785,
+			"end": 16.185
+		},
+		{
+			"word": "detection,",
+			"start": 16.185,
+			"end": 16.96
+		},
+		{
+			"word": "segmentation,",
+			"start": 16.96,
+			"end": 17.885
+		},
+		{
+			"word": "or",
+			"start": 17.885,
+			"end": 18.035
+		},
+		{
+			"word": "document",
+			"start": 18.035,
+			"end": 18.473
+		},
+		{
+			"word": "understanding.",
+			"start": 18.473,
+			"end": 19.585
+		},
+		{
+			"word": "Vision-Language-Action",
+			"start": 20.105,
+			"end": 21.105,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "models:",
+			"start": 21.105,
+			"end": 21.918,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "generate",
+			"start": 21.918,
+			"end": 22.418
+		},
+		{
+			"word": "end",
+			"start": 22.418,
+			"end": 22.655
+		},
+		{
+			"word": "actions",
+			"start": 22.655,
+			"end": 23.18
+		},
+		{
+			"word": "for",
+			"start": 23.18,
+			"end": 23.305
+		},
+		{
+			"word": "robotics.",
+			"start": 23.305,
+			"end": 24.33
+		},
+		{
+			"word": "Agentic",
+			"start": 24.875,
+			"end": 25.375,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "VLMs:",
+			"start": 25.375,
+			"end": 26.463,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "enable",
+			"start": 26.463,
+			"end": 26.938
+		},
+		{
+			"word": "complex",
+			"start": 26.938,
+			"end": 27.5
+		},
+		{
+			"word": "workflows",
+			"start": 27.5,
+			"end": 28.125
+		},
+		{
+			"word": "like",
+			"start": 28.125,
+			"end": 28.363
+		},
+		{
+			"word": "chatting",
+			"start": 28.363,
+			"end": 28.713
+		},
+		{
+			"word": "with",
+			"start": 28.713,
+			"end": 28.85
+		},
+		{
+			"word": "documents",
+			"start": 28.85,
+			"end": 29.725
+		},
+		{
+			"word": "or",
+			"start": 29.725,
+			"end": 29.9
+		},
+		{
+			"word": "interacting",
+			"start": 29.9,
+			"end": 30.463
+		},
+		{
+			"word": "with",
+			"start": 30.463,
+			"end": 30.625
+		},
+		{
+			"word": "computer",
+			"start": 30.625,
+			"end": 31.15
+		},
+		{
+			"word": "through",
+			"start": 31.15,
+			"end": 31.35
+		},
+		{
+			"word": "screenshots.",
+			"start": 31.35,
+			"end": 32.5
+		},
+		{
+			"word": "Any-to-any",
+			"start": 33.02,
+			"end": 33.57,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "models:",
+			"start": 33.57,
+			"end": 34.558,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "expanding",
+			"start": 34.558,
+			"end": 35.17
+		},
+		{
+			"word": "beyond",
+			"start": 35.17,
+			"end": 35.595
+		},
+		{
+			"word": "vision",
+			"start": 35.595,
+			"end": 35.995
+		},
+		{
+			"word": "and",
+			"start": 35.995,
+			"end": 36.133
+		},
+		{
+			"word": "text",
+			"start": 36.133,
+			"end": 36.495
+		},
+		{
+			"word": "to",
+			"start": 36.495,
+			"end": 36.595
+		},
+		{
+			"word": "handle",
+			"start": 36.595,
+			"end": 36.97
+		},
+		{
+			"word": "multiple",
+			"start": 36.97,
+			"end": 37.508
+		},
+		{
+			"word": "input/output",
+			"start": 37.508,
+			"end": 38.258
+		},
+		{
+			"word": "modalities",
+			"start": 38.258,
+			"end": 38.945
+		},
+		{
+			"word": "(text,",
+			"start": 38.945,
+			"end": 39.745
+		},
+		{
+			"word": "image,",
+			"start": 39.745,
+			"end": 40.308
+		},
+		{
+			"word": "audio,",
+			"start": 40.308,
+			"end": 40.858
+		},
+		{
+			"word": "video,",
+			"start": 40.858,
+			"end": 41.395
+		},
+		{
+			"word": "etc.).",
+			"start": 41.395,
+			"end": 42.42
+		},
+		{
+			"word": "Adapting",
+			"start": 42.915,
+			"end": 43.39,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "Vision",
+			"start": 43.39,
+			"end": 43.69,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Language",
+			"start": 43.69,
+			"end": 44.09,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Models",
+			"start": 44.09,
+			"end": 44.665,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "for",
+			"start": 44.665,
+			"end": 44.79,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "specific",
+			"start": 44.79,
+			"end": 45.29,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "needs",
+			"start": 45.29,
+			"end": 45.965,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Fine-tuning",
+			"start": 46.585,
+			"end": 47.273,
+			"paragraphBreak": true
+		},
+		{
+			"word": "a",
+			"start": 47.273,
+			"end": 47.398
+		},
+		{
+			"word": "VLM",
+			"start": 47.398,
+			"end": 48.148
+		},
+		{
+			"word": "means",
+			"start": 48.148,
+			"end": 48.41
+		},
+		{
+			"word": "adapting",
+			"start": 48.41,
+			"end": 48.885
+		},
+		{
+			"word": "a",
+			"start": 48.885,
+			"end": 48.973
+		},
+		{
+			"word": "pre-trained",
+			"start": 48.973,
+			"end": 49.56
+		},
+		{
+			"word": "model",
+			"start": 49.56,
+			"end": 49.91
+		},
+		{
+			"word": "to",
+			"start": 49.91,
+			"end": 49.998
+		},
+		{
+			"word": "your",
+			"start": 49.998,
+			"end": 50.135
+		},
+		{
+			"word": "dataset",
+			"start": 50.135,
+			"end": 50.748
+		},
+		{
+			"word": "or",
+			"start": 50.748,
+			"end": 50.923
+		},
+		{
+			"word": "task.",
+			"start": 50.923,
+			"end": 52.023
+		},
+		{
+			"word": "You’ve",
+			"start": 52.023,
+			"end": 52.21
+		},
+		{
+			"word": "already",
+			"start": 52.21,
+			"end": 52.585
+		},
+		{
+			"word": "seen",
+			"start": 52.585,
+			"end": 52.81
+		},
+		{
+			"word": "strategies",
+			"start": 52.81,
+			"end": 53.51
+		},
+		{
+			"word": "like",
+			"start": 53.51,
+			"end": 53.76
+		},
+		{
+			"word": "supervised",
+			"start": 53.76,
+			"end": 54.485
+		},
+		{
+			"word": "fine-tuning",
+			"start": 54.485,
+			"end": 55.498
+		},
+		{
+			"word": "(SFT)",
+			"start": 55.498,
+			"end": 56.435
+		},
+		{
+			"word": "and",
+			"start": 56.435,
+			"end": 56.56
+		},
+		{
+			"word": "preference",
+			"start": 56.56,
+			"end": 56.96
+		},
+		{
+			"word": "alignment",
+			"start": 56.96,
+			"end": 57.485
+		},
+		{
+			"word": "in",
+			"start": 57.485,
+			"end": 57.635
+		},
+		{
+			"word": "previous",
+			"start": 57.635,
+			"end": 58.06
+		},
+		{
+			"word": "units,",
+			"start": 58.06,
+			"end": 58.835
+		},
+		{
+			"word": "the",
+			"start": 58.835,
+			"end": 58.973
+		},
+		{
+			"word": "same",
+			"start": 58.973,
+			"end": 59.323
+		},
+		{
+			"word": "ideas",
+			"start": 59.323,
+			"end": 59.835
+		},
+		{
+			"word": "apply",
+			"start": 59.835,
+			"end": 60.16
+		},
+		{
+			"word": "here.",
+			"start": 60.16,
+			"end": 60.835
+		},
+		{
+			"word": "While",
+			"start": 61.305,
+			"end": 61.468,
+			"paragraphBreak": true
+		},
+		{
+			"word": "the",
+			"start": 61.468,
+			"end": 61.555
+		},
+		{
+			"word": "core",
+			"start": 61.555,
+			"end": 61.805
+		},
+		{
+			"word": "tools",
+			"start": 61.805,
+			"end": 62.168
+		},
+		{
+			"word": "and",
+			"start": 62.168,
+			"end": 62.28
+		},
+		{
+			"word": "techniques",
+			"start": 62.28,
+			"end": 62.93
+		},
+		{
+			"word": "remain",
+			"start": 62.93,
+			"end": 63.38
+		},
+		{
+			"word": "similar",
+			"start": 63.38,
+			"end": 63.83
+		},
+		{
+			"word": "to",
+			"start": 63.83,
+			"end": 63.955
+		},
+		{
+			"word": "those",
+			"start": 63.955,
+			"end": 64.23
+		},
+		{
+			"word": "used",
+			"start": 64.23,
+			"end": 64.53
+		},
+		{
+			"word": "for",
+			"start": 64.53,
+			"end": 64.692
+		},
+		{
+			"word": "LLMs,",
+			"start": 64.692,
+			"end": 65.818
+		},
+		{
+			"word": "fine-tuning",
+			"start": 65.818,
+			"end": 66.543
+		},
+		{
+			"word": "VLMs",
+			"start": 66.543,
+			"end": 67.368
+		},
+		{
+			"word": "brings",
+			"start": 67.368,
+			"end": 67.73
+		},
+		{
+			"word": "additional",
+			"start": 67.73,
+			"end": 68.23
+		},
+		{
+			"word": "challenges.",
+			"start": 68.23,
+			"end": 69.518
+		},
+		{
+			"word": "A",
+			"start": 69.518,
+			"end": 69.643
+		},
+		{
+			"word": "key",
+			"start": 69.643,
+			"end": 69.905
+		},
+		{
+			"word": "one",
+			"start": 69.905,
+			"end": 70.13
+		},
+		{
+			"word": "is",
+			"start": 70.13,
+			"end": 70.293
+		},
+		{
+			"word": "data",
+			"start": 70.293,
+			"end": 70.63,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "representation:",
+			"start": 70.63,
+			"end": 72.068,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "images",
+			"start": 72.068,
+			"end": 72.718
+		},
+		{
+			"word": "must",
+			"start": 72.718,
+			"end": 72.968
+		},
+		{
+			"word": "be",
+			"start": 72.968,
+			"end": 73.118
+		},
+		{
+			"word": "carefully",
+			"start": 73.118,
+			"end": 73.605
+		},
+		{
+			"word": "prepared",
+			"start": 73.605,
+			"end": 74.455
+		},
+		{
+			"word": "so",
+			"start": 74.455,
+			"end": 74.63
+		},
+		{
+			"word": "the",
+			"start": 74.63,
+			"end": 74.73
+		},
+		{
+			"word": "model",
+			"start": 74.73,
+			"end": 75.08
+		},
+		{
+			"word": "can",
+			"start": 75.08,
+			"end": 75.205
+		},
+		{
+			"word": "effectively",
+			"start": 75.205,
+			"end": 75.805
+		},
+		{
+			"word": "combine",
+			"start": 75.805,
+			"end": 76.318
+		},
+		{
+			"word": "visual",
+			"start": 76.318,
+			"end": 76.843
+		},
+		{
+			"word": "and",
+			"start": 76.843,
+			"end": 77.355
+		},
+		{
+			"word": "textual",
+			"start": 77.95,
+			"end": 78.388
+		},
+		{
+			"word": "information.",
+			"start": 78.388,
+			"end": 79.538
+		},
+		{
+			"word": "Another",
+			"start": 79.538,
+			"end": 79.9
+		},
+		{
+			"word": "factor",
+			"start": 79.9,
+			"end": 80.363
+		},
+		{
+			"word": "is",
+			"start": 80.363,
+			"end": 80.538
+		},
+		{
+			"word": "model",
+			"start": 80.538,
+			"end": 80.938,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "size.",
+			"start": 80.938,
+			"end": 81.825,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "VLMs",
+			"start": 81.825,
+			"end": 82.55
+		},
+		{
+			"word": "are",
+			"start": 82.55,
+			"end": 82.713
+		},
+		{
+			"word": "often",
+			"start": 82.713,
+			"end": 83.075
+		},
+		{
+			"word": "much",
+			"start": 83.075,
+			"end": 83.363
+		},
+		{
+			"word": "larger",
+			"start": 83.363,
+			"end": 83.75
+		},
+		{
+			"word": "than",
+			"start": 83.75,
+			"end": 83.938
+		},
+		{
+			"word": "LLMs,",
+			"start": 83.938,
+			"end": 84.975
+		},
+		{
+			"word": "making",
+			"start": 84.975,
+			"end": 85.3
+		},
+		{
+			"word": "efficiency",
+			"start": 85.3,
+			"end": 85.825
+		},
+		{
+			"word": "critical.",
+			"start": 85.825,
+			"end": 86.7
+		},
+		{
+			"word": "To",
+			"start": 87.195,
+			"end": 87.295,
+			"paragraphBreak": true
+		},
+		{
+			"word": "keep",
+			"start": 87.295,
+			"end": 87.545
+		},
+		{
+			"word": "training",
+			"start": 87.545,
+			"end": 87.97
+		},
+		{
+			"word": "practical",
+			"start": 87.97,
+			"end": 88.545
+		},
+		{
+			"word": "and",
+			"start": 88.545,
+			"end": 88.67
+		},
+		{
+			"word": "cost-effective,",
+			"start": 88.67,
+			"end": 89.845
+		},
+		{
+			"word": "we",
+			"start": 89.845,
+			"end": 89.995
+		},
+		{
+			"word": "can",
+			"start": 89.995,
+			"end": 90.12
+		},
+		{
+			"word": "rely",
+			"start": 90.12,
+			"end": 90.545
+		},
+		{
+			"word": "on",
+			"start": 90.545,
+			"end": 90.733
+		},
+		{
+			"word": "techniques",
+			"start": 90.733,
+			"end": 91.32
+		},
+		{
+			"word": "like",
+			"start": 91.32,
+			"end": 91.545
+		},
+		{
+			"word": "quantization",
+			"start": 91.545,
+			"end": 92.433,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "and",
+			"start": 92.433,
+			"end": 92.583
+		},
+		{
+			"word": "PEFT",
+			"start": 92.583,
+			"end": 93.645,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "(Parameter-Efficient",
+			"start": 93.645,
+			"end": 94.57,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Fine-Tuning),",
+			"start": 94.57,
+			"end": 95.708,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "as",
+			"start": 95.708,
+			"end": 95.845
+		},
+		{
+			"word": "we",
+			"start": 95.845,
+			"end": 95.995
+		},
+		{
+			"word": "explored",
+			"start": 95.995,
+			"end": 96.57
+		},
+		{
+			"word": "in",
+			"start": 96.57,
+			"end": 96.695
+		},
+		{
+			"word": "Unit",
+			"start": 96.695,
+			"end": 96.945
+		},
+		{
+			"word": "1.",
+			"start": 96.945,
+			"end": 97.945
+		},
+		{
+			"word": "These",
+			"start": 97.945,
+			"end": 98.22
+		},
+		{
+			"word": "approaches",
+			"start": 98.22,
+			"end": 98.795
+		},
+		{
+			"word": "make",
+			"start": 98.795,
+			"end": 99.033
+		},
+		{
+			"word": "fine-tuning",
+			"start": 99.033,
+			"end": 99.72
+		},
+		{
+			"word": "more",
+			"start": 99.72,
+			"end": 99.945
+		},
+		{
+			"word": "lightweight,",
+			"start": 99.945,
+			"end": 100.708
+		},
+		{
+			"word": "enabling",
+			"start": 100.708,
+			"end": 101.22
+		},
+		{
+			"word": "more",
+			"start": 101.22,
+			"end": 101.445
+		},
+		{
+			"word": "users",
+			"start": 101.445,
+			"end": 101.858
+		},
+		{
+			"word": "to",
+			"start": 101.858,
+			"end": 102.345
+		},
+		{
+			"word": "adapt",
+			"start": 103.24,
+			"end": 103.64
+		},
+		{
+			"word": "and",
+			"start": 103.64,
+			"end": 103.753
+		},
+		{
+			"word": "experiment",
+			"start": 103.753,
+			"end": 104.328
+		},
+		{
+			"word": "with",
+			"start": 104.328,
+			"end": 104.503
+		},
+		{
+			"word": "powerful",
+			"start": 104.503,
+			"end": 105.015
+		},
+		{
+			"word": "VLMs.",
+			"start": 105.015,
+			"end": 106.04
+		}
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 201
+	},
+	"groupId": "introduction-to-vision-language-models",
+	"groupTitle": "Introduction to Vision Language Models",
+	"isFirstInGroup": false,
+	"audioFile": "introduction-to-vision-language-models-02.578d1883.webm"
+}

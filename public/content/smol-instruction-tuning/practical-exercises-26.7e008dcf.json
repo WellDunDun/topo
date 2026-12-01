@@ -1,0 +1,1687 @@
+{
+	"id": "practical-exercises-26",
+	"title": "Training Configuration",
+	"text": "Training Configuration We configure key knobs for SFT (batch size, sequence length, learning rate, logging/saving cadence) and enable optional tracking and Hub integration.",
+	"code": "# Configure training parameters\ntraining_config = SFTConfig(\n    # Model and data\n    output_dir=f\"./{new_model_name}\",\n    dataset_text_field=\"text\",\n    max_length=2048,\n    \n    # Training hyperparameters\n    per_device_train_batch_size=2,  # Adjust based on your GPU memory\n    gradient_accumulation_steps=2,\n    learning_rate=5e-5,\n    num_train_epochs=1,  # Start with 1 epoch\n    max_steps=500,  # Limit steps for demo\n    \n    # Optimization\n    warmup_steps=50,\n    weight_decay=0.01,\n    optim=\"adamw_torch\",\n    \n    # Logging and saving\n    logging_steps=10,\n    save_steps=100,\n    eval_steps=100,\n    save_total_limit=2,\n    \n    # Memory optimization\n    dataloader_num_workers=0,\n    train_sampling_strategy=\"group_by_length\",  # Group similar length sequences\n    \n    # Hugging Face Hub integration\n    push_to_hub=False,  # Set to True to upload to Hub\n    hub_model_id=f\"your-username/{new_model_name}\",\n    \n    # Experiment tracking\n    report_to=\"none\",\n    run_name=f\"{new_model_name}-training\",\n)\n\nprint(\"Training configuration set!\")\nprint(f\"Effective batch size: {training_config.per_device_train_batch_size * training_config.gradient_accumulation_steps}\")",
+	"contentHash": "9c0bdacc4be2a538",
+	"wordTimings": [
+		{
+			"word": "Training",
+			"start": 0.275,
+			"end": 0.675,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Configuration",
+			"start": 0.675,
+			"end": 1.775,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "We",
+			"start": 2.37,
+			"end": 2.47,
+			"paragraphBreak": true
+		},
+		{
+			"word": "configure",
+			"start": 2.47,
+			"end": 2.983
+		},
+		{
+			"word": "key",
+			"start": 2.983,
+			"end": 3.22
+		},
+		{
+			"word": "knobs",
+			"start": 3.22,
+			"end": 3.62
+		},
+		{
+			"word": "for",
+			"start": 3.62,
+			"end": 3.77
+		},
+		{
+			"word": "SFT",
+			"start": 3.77,
+			"end": 4.47
+		},
+		{
+			"word": "(batch",
+			"start": 4.47,
+			"end": 4.833
+		},
+		{
+			"word": "size,",
+			"start": 4.833,
+			"end": 5.558
+		},
+		{
+			"word": "sequence",
+			"start": 5.558,
+			"end": 6.02
+		},
+		{
+			"word": "length,",
+			"start": 6.02,
+			"end": 6.658
+		},
+		{
+			"word": "learning",
+			"start": 6.658,
+			"end": 7.045
+		},
+		{
+			"word": "rate,",
+			"start": 7.045,
+			"end": 7.683
+		},
+		{
+			"word": "logging/saving",
+			"start": 7.683,
+			"end": 8.545
+		},
+		{
+			"word": "cadence)",
+			"start": 8.545,
+			"end": 9.395
+		},
+		{
+			"word": "and",
+			"start": 9.395,
+			"end": 9.508
+		},
+		{
+			"word": "enable",
+			"start": 9.508,
+			"end": 9.907
+		},
+		{
+			"word": "optional",
+			"start": 9.907,
+			"end": 10.395
+		},
+		{
+			"word": "tracking",
+			"start": 10.395,
+			"end": 10.958
+		},
+		{
+			"word": "and",
+			"start": 10.958,
+			"end": 11.095
+		},
+		{
+			"word": "Hub",
+			"start": 11.095,
+			"end": 11.282
+		},
+		{
+			"word": "integration.",
+			"start": 11.282,
+			"end": 12.395
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-configure-training-param-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Configure training parameters",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-training-config-sftconfi-1": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "training_config ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " SFTConfig(",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-model-and-data-2": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "# Model and data",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-output-dir-f-new-model-n-3": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    output_dir",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "f",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "\"./",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "{",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "new_model_name",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "}",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-dataset-text-field-text-4": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    dataset_text_field",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "\"text\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-max-length-2048-5": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    max_length",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "2048",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-6": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-training-hyperparameters-7": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "# Training hyperparameters",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-per-device-train-batch-s-8": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    per_device_train_batch_size",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "2",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ",  ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "# Adjust based on your GPU memory",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-gradient-accumulation-st-9": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    gradient_accumulation_steps",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "2",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-learning-rate-5e-5-10": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    learning_rate",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "5e-5",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-num-train-epochs-1-start-11": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    num_train_epochs",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "1",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ",  ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "# Start with 1 epoch",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-max-steps-500-limit-step-12": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    max_steps",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "500",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ",  ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "# Limit steps for demo",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-13": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-optimization-14": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "# Optimization",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-warmup-steps-50-15": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    warmup_steps",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "50",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-weight-decay-0-01-16": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    weight_decay",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "0.01",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-optim-adamw-torch-17": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    optim",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "\"adamw_torch\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-18": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-logging-and-saving-19": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "# Logging and saving",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-logging-steps-10-20": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    logging_steps",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "10",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-save-steps-100-21": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    save_steps",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "100",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-eval-steps-100-22": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    eval_steps",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "100",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-save-total-limit-2-23": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    save_total_limit",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "2",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-24": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-memory-optimization-25": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "# Memory optimization",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-dataloader-num-workers-0-26": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    dataloader_num_workers",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "0",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-train-sampling-strategy--27": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    train_sampling_strategy",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "\"group_by_length\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ",  ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "# Group similar length sequences",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-28": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-hugging-face-hub-integra-29": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "# Hugging Face Hub integration",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-push-to-hub-false-set-to-30": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    push_to_hub",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "False",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ",  ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "# Set to True to upload to Hub",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-hub-model-id-f-your-user-31": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    hub_model_id",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "f",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "\"your-username/",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "{",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "new_model_name",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "}",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-32": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-experiment-tracking-33": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "# Experiment tracking",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-report-to-none-34": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    report_to",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "\"none\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-run-name-f-new-model-nam-35": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    run_name",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "f",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "{",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "new_model_name",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "}",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "-training\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-36": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-37": {
+					"parts": {
+						"auto-line-37-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-37-empty"
+					]
+				},
+				"auto-print-training-configura-38": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "print",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"Training configuration set!\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-print-f-effective-batch--39": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "print",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "f",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "\"Effective batch size: ",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "{",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "training_config.per_device_train_batch_size ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "*",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " training_config.gradient_accumulation_steps",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "}",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-configure-training-param-0",
+					"auto-training-config-sftconfi-1",
+					"auto-model-and-data-2",
+					"auto-output-dir-f-new-model-n-3",
+					"auto-dataset-text-field-text-4",
+					"auto-max-length-2048-5",
+					"auto-line-6",
+					"auto-training-hyperparameters-7",
+					"auto-per-device-train-batch-s-8",
+					"auto-gradient-accumulation-st-9",
+					"auto-learning-rate-5e-5-10",
+					"auto-num-train-epochs-1-start-11",
+					"auto-max-steps-500-limit-step-12",
+					"auto-line-13",
+					"auto-optimization-14",
+					"auto-warmup-steps-50-15",
+					"auto-weight-decay-0-01-16",
+					"auto-optim-adamw-torch-17",
+					"auto-line-18",
+					"auto-logging-and-saving-19",
+					"auto-logging-steps-10-20",
+					"auto-save-steps-100-21",
+					"auto-eval-steps-100-22",
+					"auto-save-total-limit-2-23",
+					"auto-line-24",
+					"auto-memory-optimization-25",
+					"auto-dataloader-num-workers-0-26",
+					"auto-train-sampling-strategy--27",
+					"auto-line-28",
+					"auto-hugging-face-hub-integra-29",
+					"auto-push-to-hub-false-set-to-30",
+					"auto-hub-model-id-f-your-user-31",
+					"auto-line-32",
+					"auto-experiment-tracking-33",
+					"auto-report-to-none-34",
+					"auto-run-name-f-new-model-nam-35",
+					"auto-line-36",
+					"auto-line-37",
+					"auto-print-training-configura-38",
+					"auto-print-f-effective-batch--39"
+				],
+				"state": {
+					"auto-configure-training-param-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-training-config-sftconfi-1": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-model-and-data-2": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-output-dir-f-new-model-n-3": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-dataset-text-field-text-4": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-max-length-2048-5": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-6": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-training-hyperparameters-7": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-per-device-train-batch-s-8": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-gradient-accumulation-st-9": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-learning-rate-5e-5-10": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-num-train-epochs-1-start-11": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-max-steps-500-limit-step-12": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-13": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-optimization-14": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-warmup-steps-50-15": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-weight-decay-0-01-16": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-optim-adamw-torch-17": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-18": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-logging-and-saving-19": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-logging-steps-10-20": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-save-steps-100-21": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-eval-steps-100-22": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-save-total-limit-2-23": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-24": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-memory-optimization-25": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-dataloader-num-workers-0-26": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-train-sampling-strategy--27": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-28": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-hugging-face-hub-integra-29": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-push-to-hub-false-set-to-30": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-hub-model-id-f-your-user-31": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-32": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-experiment-tracking-33": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-report-to-none-34": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-run-name-f-new-model-nam-35": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-36": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-37": {
+						"parts": {
+							"auto-line-37-empty": true
+						},
+						"entering": true
+					},
+					"auto-print-training-configura-38": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-print-f-effective-batch--39": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 23
+	},
+	"groupId": "practical-exercises",
+	"groupTitle": "Practical Exercises",
+	"isFirstInGroup": false,
+	"audioFile": "practical-exercises-26.de11fc35.webm"
+}

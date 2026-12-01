@@ -1,0 +1,42 @@
+{
+	"id": "smol-evaluation-lab",
+	"title": "4. Evaluation Lab",
+	"description": "Score a ticket router before and after LoRA tuning.",
+	"sections": [
+		{
+			"id": "define-the-test",
+			"file": "define-the-test.5ae1f756.json"
+		},
+		{
+			"id": "score-the-outputs",
+			"file": "score-the-outputs.1321c54c.json"
+		},
+		{
+			"id": "reproduce-the-run",
+			"file": "reproduce-the-run.b17ebb92.json"
+		}
+	],
+	"groups": [
+		{
+			"id": "test-design",
+			"title": "Define the test before training",
+			"sectionIds": [
+				"define-the-test"
+			]
+		},
+		{
+			"id": "output-scoring",
+			"title": "Score the outputs",
+			"sectionIds": [
+				"score-the-outputs"
+			]
+		},
+		{
+			"id": "run-reproduction",
+			"title": "Reproduce the run",
+			"sectionIds": [
+				"reproduce-the-run"
+			]
+		}
+	]
+}

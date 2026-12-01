@@ -1,0 +1,457 @@
+{
+	"id": "fine-tuning-vlms-06",
+	"title": "Quick Example",
+	"text": "Quick Example",
+	"code": "hf jobs uv run \\\n   --flavor a100-large \\\n   --secrets HF_TOKEN \\\n   --timeout 2h \\\n   \"https://raw.githubusercontent.com/huggingface/trl/main/trl/scripts/sft.py\" \\\n   --model_name_or_path HuggingFaceTB/SmolVLM2-2.2B-Instruct \\\n   --dataset_name HuggingFaceM4/ChartQA \\\n   --report_to trackio",
+	"contentHash": "9bd4e172dc4dec25",
+	"wordTimings": [
+		{
+			"word": "Quick",
+			"start": 0.325,
+			"end": 0.513,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Example",
+			"start": 0.513,
+			"end": 1.3,
+			"style": {
+				"bold": true
+			}
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-hf-jobs-uv-run-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "hf",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "jobs",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "uv",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "run",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\\",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-flavor-a100-large-1": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "   ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--flavor",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "a100-large",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\\",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-secrets-hf-token-2": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "   ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--secrets",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "HF_TOKEN",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\\",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-timeout-2h-3": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "   ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--timeout",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "2h",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\\",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-https-raw-githubusercont-4": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "   ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"https://raw.githubusercontent.com/huggingface/trl/main/trl/scripts/sft.py\"",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\\",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-model-name-or-path-huggi-5": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "   ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--model_name_or_path",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "HuggingFaceTB/SmolVLM2-2.2B-Instruct",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\\",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-dataset-name-huggingface-6": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "   ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--dataset_name",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "HuggingFaceM4/ChartQA",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\\",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-report-to-trackio-7": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "   ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--report_to",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "trackio",
+									"type": "default",
+									"color": "#9ECBFF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-hf-jobs-uv-run-0",
+					"auto-flavor-a100-large-1",
+					"auto-secrets-hf-token-2",
+					"auto-timeout-2h-3",
+					"auto-https-raw-githubusercont-4",
+					"auto-model-name-or-path-huggi-5",
+					"auto-dataset-name-huggingface-6",
+					"auto-report-to-trackio-7"
+				],
+				"state": {
+					"auto-hf-jobs-uv-run-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-flavor-a100-large-1": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-secrets-hf-token-2": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-timeout-2h-3": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-https-raw-githubusercont-4": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-model-name-or-path-huggi-5": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-dataset-name-huggingface-6": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-report-to-trackio-7": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 2
+	},
+	"groupId": "fine-tuning-vlms",
+	"groupTitle": "Fine-Tuning VLMs",
+	"isFirstInGroup": false,
+	"audioFile": "fine-tuning-vlms-06.9a93d7de.webm"
+}

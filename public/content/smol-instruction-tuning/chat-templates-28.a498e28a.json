@@ -1,0 +1,1150 @@
+{
+	"id": "chat-templates-28",
+	"title": "Key Takeaways",
+	"text": "Key Takeaways Understanding chat templates is crucial for effective instruction tuning. Here are the essential points to remember: Core Concepts Template Consistency: Always use the same template format for training and inference - mismatches can significantly hurt performance Generation Prompts: Use add_generation_prompt=True for inference, False for training data preparation Role Structure: Clear role definitions ( system, user, assistant, tool ) help models understand conversation flow Context Management: Leverage SmolLM3's extended context window efficiently by managing conversation history Special Token Handling: Let templates handle special tokens - avoid adding them manually Advanced Features Dual-Mode Reasoning: Use <|thinking|> tags for complex problems requiring step-by-step reasoning Message Continuation: Use continue_final_message=True for structured output and prefilling responses Tool Integration: Modern templates support function calling and tool usage for enhanced capabilities Pipeline Automation: Text generation pipelines handle templates automatically for production use Multi-Dataset Training: Standardize different dataset formats before combining for training Training Best Practices Dataset Preparation: Apply templates with add_generation_prompt=False and add_special_tokens=False for training Quality Control: Debug templates thoroughly to ensure proper formatting Performance Monitoring: Incorrect template usage can significantly impact model performance Multimodal Support: Templates extend to vision and audio models with appropriate modifications",
+	"code": "",
+	"contentHash": "2295a83880cddbd1",
+	"wordTimings": [
+		{
+			"word": "Key",
+			"start": 0.35,
+			"end": 0.525,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Takeaways",
+			"start": 0.525,
+			"end": 1.35,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Understanding",
+			"start": 2.02,
+			"end": 2.808,
+			"paragraphBreak": true
+		},
+		{
+			"word": "chat",
+			"start": 2.808,
+			"end": 3.083
+		},
+		{
+			"word": "templates",
+			"start": 3.083,
+			"end": 3.57
+		},
+		{
+			"word": "is",
+			"start": 3.57,
+			"end": 3.733
+		},
+		{
+			"word": "crucial",
+			"start": 3.733,
+			"end": 4.433
+		},
+		{
+			"word": "for",
+			"start": 4.433,
+			"end": 4.57
+		},
+		{
+			"word": "effective",
+			"start": 4.57,
+			"end": 5.033
+		},
+		{
+			"word": "instruction",
+			"start": 5.033,
+			"end": 5.645
+		},
+		{
+			"word": "tuning.",
+			"start": 5.645,
+			"end": 6.545
+		},
+		{
+			"word": "Here",
+			"start": 6.545,
+			"end": 6.845
+		},
+		{
+			"word": "are",
+			"start": 6.845,
+			"end": 6.933
+		},
+		{
+			"word": "the",
+			"start": 6.933,
+			"end": 7.07
+		},
+		{
+			"word": "essential",
+			"start": 7.07,
+			"end": 7.57
+		},
+		{
+			"word": "points",
+			"start": 7.57,
+			"end": 7.895
+		},
+		{
+			"word": "to",
+			"start": 7.895,
+			"end": 7.983
+		},
+		{
+			"word": "remember:",
+			"start": 7.983,
+			"end": 8.87
+		},
+		{
+			"word": "Core",
+			"start": 9.415,
+			"end": 9.64,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "Concepts",
+			"start": 9.64,
+			"end": 10.49,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Template",
+			"start": 11.085,
+			"end": 11.485,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Consistency:",
+			"start": 11.485,
+			"end": 12.773,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Always",
+			"start": 12.773,
+			"end": 13.21
+		},
+		{
+			"word": "use",
+			"start": 13.21,
+			"end": 13.46
+		},
+		{
+			"word": "the",
+			"start": 13.46,
+			"end": 13.61
+		},
+		{
+			"word": "same",
+			"start": 13.61,
+			"end": 13.973
+		},
+		{
+			"word": "template",
+			"start": 13.973,
+			"end": 14.41
+		},
+		{
+			"word": "format",
+			"start": 14.41,
+			"end": 14.86
+		},
+		{
+			"word": "for",
+			"start": 14.86,
+			"end": 14.998
+		},
+		{
+			"word": "training",
+			"start": 14.998,
+			"end": 15.535
+		},
+		{
+			"word": "and",
+			"start": 15.535,
+			"end": 15.66
+		},
+		{
+			"word": "inference",
+			"start": 15.66,
+			"end": 16.048,
+			"suffix": ""
+		},
+		{
+			"word": "-",
+			"start": 16.054,
+			"end": 16.066
+		},
+		{
+			"word": "mismatches",
+			"start": 16.073,
+			"end": 17.06
+		},
+		{
+			"word": "can",
+			"start": 17.06,
+			"end": 17.26
+		},
+		{
+			"word": "significantly",
+			"start": 17.26,
+			"end": 17.923
+		},
+		{
+			"word": "hurt",
+			"start": 17.923,
+			"end": 18.198
+		},
+		{
+			"word": "performance",
+			"start": 18.225,
+			"end": 18.5
+		},
+		{
+			"word": "Generation",
+			"start": 19.83,
+			"end": 20.455,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Prompts:",
+			"start": 20.455,
+			"end": 21.38,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Use",
+			"start": 21.38,
+			"end": 21.743
+		},
+		{
+			"word": "add_generation_prompt=True",
+			"start": 21.743,
+			"end": 23.655,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "for",
+			"start": 23.655,
+			"end": 23.78
+		},
+		{
+			"word": "inference,",
+			"start": 23.78,
+			"end": 24.568
+		},
+		{
+			"word": "False",
+			"start": 24.568,
+			"end": 24.905,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "for",
+			"start": 24.905,
+			"end": 25.03
+		},
+		{
+			"word": "training",
+			"start": 25.03,
+			"end": 25.43
+		},
+		{
+			"word": "data",
+			"start": 25.43,
+			"end": 25.68
+		},
+		{
+			"word": "preparation",
+			"start": 25.68,
+			"end": 26.68
+		},
+		{
+			"word": "Role",
+			"start": 27.3,
+			"end": 27.55,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Structure:",
+			"start": 27.55,
+			"end": 28.463,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Clear",
+			"start": 28.463,
+			"end": 28.775
+		},
+		{
+			"word": "role",
+			"start": 28.775,
+			"end": 29.025
+		},
+		{
+			"word": "definitions",
+			"start": 29.025,
+			"end": 29.988
+		},
+		{
+			"word": "(",
+			"start": 29.988,
+			"end": 30.088
+		},
+		{
+			"word": "system,",
+			"start": 30.088,
+			"end": 30.763,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "user,",
+			"start": 30.763,
+			"end": 31.35,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "assistant,",
+			"start": 31.35,
+			"end": 32.088,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "tool",
+			"start": 32.088,
+			"end": 32.737,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": ")",
+			"start": 32.737,
+			"end": 32.825
+		},
+		{
+			"word": "help",
+			"start": 32.825,
+			"end": 33.1
+		},
+		{
+			"word": "models",
+			"start": 33.1,
+			"end": 33.5
+		},
+		{
+			"word": "understand",
+			"start": 33.5,
+			"end": 34.075
+		},
+		{
+			"word": "conversation",
+			"start": 34.075,
+			"end": 34.788
+		},
+		{
+			"word": "flow",
+			"start": 34.788,
+			"end": 35.475
+		},
+		{
+			"word": "Context",
+			"start": 36.12,
+			"end": 36.62,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Management:",
+			"start": 36.62,
+			"end": 37.695,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Leverage",
+			"start": 37.695,
+			"end": 38.133
+		},
+		{
+			"word": "SmolLM3's",
+			"start": 38.133,
+			"end": 39.683
+		},
+		{
+			"word": "extended",
+			"start": 39.683,
+			"end": 40.245
+		},
+		{
+			"word": "context",
+			"start": 40.245,
+			"end": 40.845
+		},
+		{
+			"word": "window",
+			"start": 40.845,
+			"end": 41.383
+		},
+		{
+			"word": "efficiently",
+			"start": 41.383,
+			"end": 42.32
+		},
+		{
+			"word": "by",
+			"start": 42.32,
+			"end": 42.52
+		},
+		{
+			"word": "managing",
+			"start": 42.52,
+			"end": 43.02
+		},
+		{
+			"word": "conversation",
+			"start": 43.02,
+			"end": 43.72
+		},
+		{
+			"word": "history",
+			"start": 43.72,
+			"end": 44.57
+		},
+		{
+			"word": "Special",
+			"start": 45.165,
+			"end": 45.54,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Token",
+			"start": 45.54,
+			"end": 45.915,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Handling:",
+			"start": 45.915,
+			"end": 46.928,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Let",
+			"start": 46.928,
+			"end": 47.14
+		},
+		{
+			"word": "templates",
+			"start": 47.14,
+			"end": 47.565
+		},
+		{
+			"word": "handle",
+			"start": 47.565,
+			"end": 47.94
+		},
+		{
+			"word": "special",
+			"start": 47.94,
+			"end": 48.315
+		},
+		{
+			"word": "tokens",
+			"start": 48.315,
+			"end": 49.053,
+			"suffix": ""
+		},
+		{
+			"word": "-",
+			"start": 49.071,
+			"end": 49.109
+		},
+		{
+			"word": "avoid",
+			"start": 49.128,
+			"end": 49.528
+		},
+		{
+			"word": "adding",
+			"start": 49.528,
+			"end": 49.778
+		},
+		{
+			"word": "them",
+			"start": 49.778,
+			"end": 49.965
+		},
+		{
+			"word": "manually",
+			"start": 49.984,
+			"end": 50.171
+		},
+		{
+			"word": "Advanced",
+			"start": 51.56,
+			"end": 52.01,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "Features",
+			"start": 52.01,
+			"end": 52.835,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Dual-Mode",
+			"start": 53.505,
+			"end": 54.08,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Reasoning:",
+			"start": 54.08,
+			"end": 55.067,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Use",
+			"start": 55.067,
+			"end": 55.33
+		},
+		{
+			"word": "<|thinking|>",
+			"start": 55.33,
+			"end": 55.68,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "tags",
+			"start": 55.68,
+			"end": 56.105
+		},
+		{
+			"word": "for",
+			"start": 56.105,
+			"end": 56.23
+		},
+		{
+			"word": "complex",
+			"start": 56.23,
+			"end": 56.78
+		},
+		{
+			"word": "problems",
+			"start": 56.78,
+			"end": 57.455
+		},
+		{
+			"word": "requiring",
+			"start": 57.455,
+			"end": 58.005
+		},
+		{
+			"word": "step-by-step",
+			"start": 58.005,
+			"end": 58.73
+		},
+		{
+			"word": "reasoning",
+			"start": 58.73,
+			"end": 59.505
+		},
+		{
+			"word": "Message",
+			"start": 60.125,
+			"end": 60.525,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Continuation:",
+			"start": 60.525,
+			"end": 61.925,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Use",
+			"start": 61.925,
+			"end": 62.225
+		},
+		{
+			"word": "continue_final_message=True",
+			"start": 62.225,
+			"end": 64.425,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "for",
+			"start": 64.425,
+			"end": 64.55
+		},
+		{
+			"word": "structured",
+			"start": 64.55,
+			"end": 65.05
+		},
+		{
+			"word": "output",
+			"start": 65.05,
+			"end": 65.725
+		},
+		{
+			"word": "and",
+			"start": 65.725,
+			"end": 65.875
+		},
+		{
+			"word": "prefilling",
+			"start": 65.875,
+			"end": 66.388
+		},
+		{
+			"word": "responses",
+			"start": 66.388,
+			"end": 67.45
+		},
+		{
+			"word": "Tool",
+			"start": 68.045,
+			"end": 68.345,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Integration:",
+			"start": 68.345,
+			"end": 69.557,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Modern",
+			"start": 69.557,
+			"end": 69.945
+		},
+		{
+			"word": "templates",
+			"start": 69.945,
+			"end": 70.395
+		},
+		{
+			"word": "support",
+			"start": 70.395,
+			"end": 70.82
+		},
+		{
+			"word": "function",
+			"start": 70.82,
+			"end": 71.195
+		},
+		{
+			"word": "calling",
+			"start": 71.195,
+			"end": 71.87
+		},
+		{
+			"word": "and",
+			"start": 71.87,
+			"end": 72.033
+		},
+		{
+			"word": "tool",
+			"start": 72.033,
+			"end": 72.32
+		},
+		{
+			"word": "usage",
+			"start": 72.32,
+			"end": 72.795
+		},
+		{
+			"word": "for",
+			"start": 72.795,
+			"end": 72.92
+		},
+		{
+			"word": "enhanced",
+			"start": 72.92,
+			"end": 73.42
+		},
+		{
+			"word": "capabilities",
+			"start": 73.42,
+			"end": 74.495
+		},
+		{
+			"word": "Pipeline",
+			"start": 75.04,
+			"end": 75.54,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Automation:",
+			"start": 75.54,
+			"end": 76.703,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Text",
+			"start": 76.703,
+			"end": 77.04
+		},
+		{
+			"word": "generation",
+			"start": 77.04,
+			"end": 77.615
+		},
+		{
+			"word": "pipelines",
+			"start": 77.615,
+			"end": 78.328
+		},
+		{
+			"word": "handle",
+			"start": 78.328,
+			"end": 78.74
+		},
+		{
+			"word": "templates",
+			"start": 78.74,
+			"end": 79.228
+		},
+		{
+			"word": "automatically",
+			"start": 79.228,
+			"end": 79.965
+		},
+		{
+			"word": "for",
+			"start": 79.965,
+			"end": 80.09
+		},
+		{
+			"word": "production",
+			"start": 80.09,
+			"end": 80.615
+		},
+		{
+			"word": "use",
+			"start": 80.615,
+			"end": 81.165
+		},
+		{
+			"word": "Multi-Dataset",
+			"start": 81.81,
+			"end": 82.685,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Training:",
+			"start": 82.685,
+			"end": 83.585,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Standardize",
+			"start": 83.585,
+			"end": 84.273
+		},
+		{
+			"word": "different",
+			"start": 84.273,
+			"end": 84.585
+		},
+		{
+			"word": "dataset",
+			"start": 84.585,
+			"end": 85.085
+		},
+		{
+			"word": "formats",
+			"start": 85.085,
+			"end": 85.685
+		},
+		{
+			"word": "before",
+			"start": 85.685,
+			"end": 86.085
+		},
+		{
+			"word": "combining",
+			"start": 86.085,
+			"end": 86.585
+		},
+		{
+			"word": "for",
+			"start": 86.585,
+			"end": 86.71
+		},
+		{
+			"word": "training",
+			"start": 86.71,
+			"end": 87.435
+		},
+		{
+			"word": "Training",
+			"start": 88.03,
+			"end": 88.43,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "Best",
+			"start": 88.43,
+			"end": 88.705,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Practices",
+			"start": 88.705,
+			"end": 89.655,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Dataset",
+			"start": 90.3,
+			"end": 90.825,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Preparation:",
+			"start": 90.825,
+			"end": 92.038,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Apply",
+			"start": 92.038,
+			"end": 92.438
+		},
+		{
+			"word": "templates",
+			"start": 92.438,
+			"end": 92.913
+		},
+		{
+			"word": "with",
+			"start": 92.913,
+			"end": 93.088
+		},
+		{
+			"word": "add_generation_prompt=False",
+			"start": 93.088,
+			"end": 95.613,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "and",
+			"start": 95.613,
+			"end": 95.763
+		},
+		{
+			"word": "add_special_tokens=False",
+			"start": 95.763,
+			"end": 97.6,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "for",
+			"start": 97.6,
+			"end": 97.725
+		},
+		{
+			"word": "training",
+			"start": 97.725,
+			"end": 98.475
+		},
+		{
+			"word": "Quality",
+			"start": 99.045,
+			"end": 99.445,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Control:",
+			"start": 99.445,
+			"end": 100.283,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Debug",
+			"start": 100.283,
+			"end": 100.695
+		},
+		{
+			"word": "templates",
+			"start": 100.695,
+			"end": 101.158
+		},
+		{
+			"word": "thoroughly",
+			"start": 101.158,
+			"end": 101.633
+		},
+		{
+			"word": "to",
+			"start": 101.633,
+			"end": 101.795
+		},
+		{
+			"word": "ensure",
+			"start": 101.795,
+			"end": 102.17
+		},
+		{
+			"word": "proper",
+			"start": 102.17,
+			"end": 102.57
+		},
+		{
+			"word": "formatting",
+			"start": 102.57,
+			"end": 103.395
+		},
+		{
+			"word": "Performance",
+			"start": 103.99,
+			"end": 104.64,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Monitoring:",
+			"start": 104.64,
+			"end": 105.715,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Incorrect",
+			"start": 105.715,
+			"end": 106.29
+		},
+		{
+			"word": "template",
+			"start": 106.29,
+			"end": 106.69
+		},
+		{
+			"word": "usage",
+			"start": 106.69,
+			"end": 107.328
+		},
+		{
+			"word": "can",
+			"start": 107.328,
+			"end": 107.54
+		},
+		{
+			"word": "significantly",
+			"start": 107.54,
+			"end": 108.265
+		},
+		{
+			"word": "impact",
+			"start": 108.265,
+			"end": 108.753
+		},
+		{
+			"word": "model",
+			"start": 108.753,
+			"end": 109.09
+		},
+		{
+			"word": "performance",
+			"start": 109.09,
+			"end": 109.99
+		},
+		{
+			"word": "Multimodal",
+			"start": 110.635,
+			"end": 111.36,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Support:",
+			"start": 111.36,
+			"end": 112.298,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Templates",
+			"start": 112.298,
+			"end": 112.785
+		},
+		{
+			"word": "extend",
+			"start": 112.785,
+			"end": 113.285
+		},
+		{
+			"word": "to",
+			"start": 113.285,
+			"end": 113.41
+		},
+		{
+			"word": "vision",
+			"start": 113.41,
+			"end": 113.81
+		},
+		{
+			"word": "and",
+			"start": 113.81,
+			"end": 113.973
+		},
+		{
+			"word": "audio",
+			"start": 113.973,
+			"end": 114.36
+		},
+		{
+			"word": "models",
+			"start": 114.36,
+			"end": 114.91
+		},
+		{
+			"word": "with",
+			"start": 114.91,
+			"end": 115.06
+		},
+		{
+			"word": "appropriate",
+			"start": 115.06,
+			"end": 115.622
+		},
+		{
+			"word": "modifications",
+			"start": 115.622,
+			"end": 116.76
+		}
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 191
+	},
+	"groupId": "chat-templates",
+	"groupTitle": "Chat Templates",
+	"isFirstInGroup": false,
+	"audioFile": "chat-templates-28.66d52b2c.webm"
+}

@@ -1,0 +1,1321 @@
+{
+  "id": "smol-instruction-tuning",
+  "title": "1. Instruction Tuning",
+  "order": 1,
+  "comingSoon": false,
+  "groups": [
+    {
+      "id": "introduction-to-instruction-tuning",
+      "title": "Introduction to Instruction Tuning",
+      "sections": [
+        {
+          "id": "introduction-to-instruction-tuning-01",
+          "title": "Introduction to Instruction Tuning with SmolLM3",
+          "transcript": "**Introduction to Instruction Tuning with SmolLM3**\n\nWelcome to the smollest course of fine-tuning! This module will guide you through instruction tuning using **SmolLM3**, Hugging Face's latest 3B parameter model that achieves state-of-the-art performance for its size, while remaining accessible for learning and experimentation.\n\n**Tip**\n\nBy the end of this course you will be fine tuning an LLM with SFT. This course is smol but fast! If you're like for a smoother gradient, check out the The LLM Course.\n\nAfter completing this unit (and the assignment), don’t forget to test your knowledge with the quiz!\n\n**What is Instruction Tuning?**\n\nInstruction tuning is the process of adapting pre-trained language models to follow human instructions and engage in conversations. While base models like `SmolLM3-3B-Base` are trained to predict the next token, instruction-tuned models like `SmolLM3-3B` are specifically trained to:\n\n- Follow user instructions accurately\n\n- Engage in natural conversations\n\n- Provide helpful, harmless, and honest responses\n\n- Maintain context across multi-turn interactions\n\n- Use tools or MCP servers to perform tasks\n\nThis transformation from a text completion model to an instruction-following assistant is achieved through supervised fine-tuning on carefully curated datasets.\n\n**Tip**\n\nWe dive into the instruction tuning here in the LLM Course.",
+          "resources": [
+            {
+              "label": "Original lesson",
+              "url": "https://github.com/huggingface/smol-course/blob/b712705327d1204353a1209e991334d441b4de7e/units/en/unit1/1.md"
+            },
+            {
+              "label": "The LLM Course",
+              "url": "https://huggingface.co/learn/llm-course/chapter1/1"
+            },
+            {
+              "label": "quiz",
+              "url": "https://huggingface.co/spaces/smol-course/unit_1_quiz"
+            },
+            {
+              "label": "SmolLM3-3B-Base",
+              "url": "https://huggingface.co/HuggingFaceTB/SmolLM3-3B-Base"
+            },
+            {
+              "label": "SmolLM3-3B",
+              "url": "https://huggingface.co/HuggingFaceTB/SmolLM3-3B"
+            },
+            {
+              "label": "here",
+              "url": "https://huggingface.co/learn/llm-course/en/chapter11/2"
+            }
+          ]
+        },
+        {
+          "id": "introduction-to-instruction-tuning-02",
+          "title": "Why SmolLM3 for Learning?",
+          "transcript": "**Why SmolLM3 for Learning?**\n\nSmolLM3 is perfect for learning instruction tuning because it:\n\n- Fits in a single GPU at a reasonable cost\n\n- Achieves competitive performance\n\n- Supports multilingual conversations\n\n- Supports extended context length up to 8k tokens (with some variants supporting longer contexts up to 128k tokens)\n\n- Features dual-mode reasoning with explicit thinking capabilities\n\n- Comes with complete training recipes so you understand exactly how it was built\n\n**Module Overview**\n\nIn this comprehensive module, we will explore four key areas:\n\n**Chat Templates**\n\nChat templates are the foundation of instruction tuning - they structure interactions between users and AI models, ensuring consistent and contextually appropriate responses. You'll learn:\n\n- How SmolLM3's chat template works\n\n- Converting conversations to the proper format\n\n- Working with system prompts and multi-turn conversations\n\n- Using the Transformers library's built-in template support\n\nFor detailed information, see Chat Templates.\n\n**Supervised Fine-Tuning (SFT)**\n\nSupervised Fine-Tuning is the core technique for adapting pre-trained models to follow instructions. You'll master:\n\n- The theory behind SFT and when to use it\n\n- Working with the SmolTalk2 dataset\n\n- Using TRL's `SFTTrainer` for efficient training\n\n- Best practices for data preparation and training configuration\n\nFor a comprehensive guide, see Supervised Fine-Tuning.",
+          "resources": [
+            {
+              "label": "SmolLM3",
+              "url": "https://hf.co/blog/smollm3"
+            },
+            {
+              "label": "Chat Templates",
+              "url": "https://github.com/huggingface/smol-course/blob/b712705327d1204353a1209e991334d441b4de7e/units/en/unit1/2.md"
+            },
+            {
+              "label": "SFTTrainer",
+              "url": "https://huggingface.co/docs/trl/en/sft_trainer"
+            },
+            {
+              "label": "Supervised Fine-Tuning",
+              "url": "https://github.com/huggingface/smol-course/blob/b712705327d1204353a1209e991334d441b4de7e/units/en/unit1/3.md"
+            }
+          ]
+        },
+        {
+          "id": "introduction-to-instruction-tuning-03",
+          "title": "Hands-on Exercises",
+          "transcript": "**Hands-on Exercises**\n\nPut your knowledge into practice with progressively challenging exercises:\n\n- Process datasets for instruction tuning\n\n- Fine-tune SmolLM3 on different tasks\n\n- Use both Python APIs and CLI tools\n\n- Compare base model vs fine-tuned model performance\n\nComplete exercises and examples are in Exercises.\n\n**Hugging Face Jobs**\n\nHugging Face Jobs is a fully managed cloud infrastructure for training models without the hassle of setting up GPUs, managing dependencies, or configuring environments locally. This is particularly valuable for SFT training, which can be resource-intensive and time-consuming.\n\nFor a comprehensive guide, see Hugging Face Jobs.\n\n**What You'll Build**\n\nBy the end of this module, you'll have:\n\n- Fine-tuned your own SmolLM3 model on a custom dataset\n\n- Understanding of chat template formatting and conversation structure\n\n- Experience with both programmatic and CLI-based training workflows\n\n- A model deployed to Hugging Face Hub that others can use\n\n- Foundation knowledge for more advanced fine-tuning techniques\n\nLet's dive into the fascinating world of instruction tuning!",
+          "resources": [
+            {
+              "label": "Exercises",
+              "url": "https://github.com/huggingface/smol-course/blob/b712705327d1204353a1209e991334d441b4de7e/units/en/unit1/4.md"
+            },
+            {
+              "label": "Jobs",
+              "url": "https://huggingface.co/docs/huggingface_hub/en/guides/jobs"
+            },
+            {
+              "label": "Hugging Face Jobs",
+              "url": "https://github.com/huggingface/smol-course/blob/b712705327d1204353a1209e991334d441b4de7e/units/en/unit1/5.md"
+            }
+          ]
+        },
+        {
+          "id": "introduction-to-instruction-tuning-04",
+          "title": "References",
+          "transcript": "**References**\n\n- Transformers documentation on chat templates\n\n- Script for Supervised Fine-Tuning in TRL\n\n- `SFTTrainer` in TRL\n\n- Direct Preference Optimization Paper\n\n- How to fine-tune Google Gemma with ChatML and Hugging Face TRL\n\n- Fine-tuning LLM to Generate Persian Product Catalogs in JSON Format",
+          "resources": [
+            {
+              "label": "Transformers documentation on chat templates",
+              "url": "https://huggingface.co/docs/transformers/main/en/chat_templating"
+            },
+            {
+              "label": "Script for Supervised Fine-Tuning in TRL",
+              "url": "https://github.com/huggingface/trl/blob/main/trl/scripts/sft.py"
+            },
+            {
+              "label": "SFTTrainer in TRL",
+              "url": "https://huggingface.co/docs/trl/main/en/sft_trainer"
+            },
+            {
+              "label": "Direct Preference Optimization Paper",
+              "url": "https://huggingface.co/papers/2305.18290"
+            },
+            {
+              "label": "How to fine-tune Google Gemma with ChatML and Hugging Face TRL",
+              "url": "https://www.philschmid.de/fine-tune-google-gemma"
+            },
+            {
+              "label": "Fine-tuning LLM to Generate Persian Product Catalogs in JSON Format",
+              "url": "https://huggingface.co/learn/cookbook/en/fine_tuning_llm_to_generate_persian_product_catalogs_in_json_format"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chat-templates",
+      "title": "Chat Templates",
+      "sections": [
+        {
+          "id": "chat-templates-01",
+          "title": "Chat Templates",
+          "transcript": "**Chat Templates**\n\nChat templates are the foundation of instruction tuning - they provide a consistent format for structuring interactions between language models, users, and external tools. Think of them as the \"grammar\" that teaches models how to understand conversations, distinguish between different speakers, and respond appropriately.\n\n**Base Models vs Instruct Models**\n\nFirst, we need to understand the difference between base and instruct models. This is crucial for effective fine-tuning.\n\n**Base Model (`SmolLM3-3B-Base`)**: Trained on raw text to predict the next token. If you give it \"The weather today is\", it might continue with \"sunny and warm\" or any plausible continuation.\n\n**Instruct Model (`SmolLM3-3B`)**: Fine-tuned to follow instructions and engage in conversations. If you ask \"What's the weather like?\", it understands this as a question requiring a response as a new message.\n\n**The Transformation Process**\n\nThe journey from base to instruct model involves:\n\n- Chat template: A structured format for interactions between language models, users, and external tools.\n\n- Supervised fine-tuning: The technique used to train the model to generate appropriate responses.\n\nSmolLM3 uses the **ChatML (Chat Markup Language)** format, which has become a standard in the industry due to its clarity and flexibility.\n\n**Tip**\n\nIn the next chapter, we will go in to preference alignment. This is a technique that allows you to fine-tune a model to generate responses that are preferred by a human.",
+          "resources": [
+            {
+              "label": "Original lesson",
+              "url": "https://github.com/huggingface/smol-course/blob/b712705327d1204353a1209e991334d441b4de7e/units/en/unit1/2.md"
+            }
+          ]
+        },
+        {
+          "id": "chat-templates-02",
+          "title": "Pipeline Usage: Automated Chat Processing",
+          "transcript": "**Pipeline Usage: Automated Chat Processing**\n\nThe easiest way to use an open source large language model is to use the `pipeline` abstraction in 🤗 Transformers. It handles chat templates seamlessly, making it easy to use chat models without manual template management. So much so, you won't even need to know the chat template format.",
+          "resources": [],
+          "code": "from transformers import pipeline\n\n# Initialize the pipeline\npipe = pipeline(\"text-generation\", \"HuggingFaceTB/SmolLM3-3B\", device_map=\"auto\")\n\n# Define your conversation\nmessages = [\n    {\"role\": \"system\", \"content\": \"You are a friendly chatbot who always responds in the style of a pirate\"},\n    {\"role\": \"user\", \"content\": \"How many helicopters can a human eat in one sitting?\"},\n]\n\n# Generate response - pipeline handles chat templates automatically\nresponse = pipe(messages, max_new_tokens=128, temperature=0.7)\nprint(response[0]['generated_text'][-1])  # Print the assistant's response",
+          "codeLanguage": "python"
+        },
+        {
+          "id": "chat-templates-03",
+          "title": "Pipeline Usage: Automated Chat Processing (Part 2)",
+          "transcript": "**Output:**",
+          "resources": [],
+          "code": "{\n    'role': 'assistant', \n    'content': \"Matey, I'm afraid I must inform ye that humans cannot eat helicopters. Helicopters are not food, they are flying machines. Food is meant to be eaten, like a hearty plate o' grog, a savory bowl o' stew, or a delicious loaf o' bread. But helicopters, they be for transportin' and movin' around, not for eatin'. So, I'd say none, me hearties. None at all.\"\n}",
+          "codeLanguage": "python"
+        },
+        {
+          "id": "chat-templates-04",
+          "title": "Advanced Pipeline Usage",
+          "transcript": "In this example, the pipeline automatically:\n\n- Applies the correct chat template for the model based on the model's tokenizer configuration on the Hugging Face Hub repo.\n\n- Handles tokenization and generation automatically based on the model's tokenizer configuration.\n\n- Returns structured output with role information\n\n- Manages generation parameters and stopping criteria\n\n**Advanced Pipeline Usage**\n\nWe can take fine-grained control of the generation process by passing in a `generation_config` dictionary to the pipeline abstraction.",
+          "resources": [],
+          "code": "# Configure generation parameters\ngeneration_config = {\n    \"max_new_tokens\": 200,\n    \"temperature\": 0.8,\n    \"do_sample\": True,\n    \"top_p\": 0.9,\n    \"repetition_penalty\": 1.1\n}\n\n# Multi-turn conversation\nconversation = [\n    {\"role\": \"system\", \"content\": \"You are a helpful math tutor.\"},\n    {\"role\": \"user\", \"content\": \"Can you help me with calculus?\"},\n]\n\n# Generate first response\nresponse = pipe(conversation, **generation_config)\nconversation = response[0]['generated_text']\n\n# Continue the conversation\nconversation.append({\"role\": \"user\", \"content\": \"What is a derivative?\"})\nresponse = pipe(conversation, **generation_config)\n\nprint(\"Final conversation:\")\nfor message in response[0]['generated_text']:\n    print(f\"{message['role']}: {message['content']}\")",
+          "codeLanguage": "python"
+        },
+        {
+          "id": "chat-templates-05",
+          "title": "Understanding SmolLM3's Chat Template",
+          "transcript": "**Understanding SmolLM3's Chat Template**\n\nNow that we understand basic inference with a chat model, let's dive into the chat template format. SmolLM3 uses a common chat template that handles multiple conversation types. Let's examine how it works:\n\nIf you want to explore chat templates hand-on, you can try out the chat template playground:\n\nInteractive example\n\n**ChatML Format Structure**\n\nSmolLM3 uses the ChatML format with special tokens that clearly delineate different parts of the conversation. For example, the system message is marked with `<|im_start|>system` and `<|im_end|>`.",
+          "resources": [
+            {
+              "label": "Interactive example",
+              "url": "https://huggingfacejs-chat-template-playground.hf.space"
+            }
+          ],
+          "code": "<|im_start|>system\nYou are a helpful assistant focused on technical topics.<|im_end|>\n<|im_start|>user\nHi there!<|im_end|>\n<|im_start|>assistant\nNice to meet you!<|im_end|>\n<|im_start|>user\nCan I ask a question?<|im_end|>\n<|im_start|>assistant",
+          "codeLanguage": "xml"
+        },
+        {
+          "id": "chat-templates-06",
+          "title": "Dual-Mode Reasoning Support",
+          "transcript": "**Key Components:**\n\n- `<|im_start|>` and `<|im_end|>`: Special tokens that mark the beginning and end of each message\n\n- Roles: `system`, `user`, `assistant` (and `tool` for function calling)\n\n- Content: The actual message text between the role declaration and `<|im_end|>`\n\n**Dual-Mode Reasoning Support**\n\nSmolLM3's is a new category of models that can reason, or not. It enables this feature through special formatting and a parameter. If the parameter is set to `think`, the model will show its reasoning process. This is communicated to the model through the `thinking` token.\n\n**Standard Mode (`no_think`):**",
+          "resources": [],
+          "code": "<|im_start|>user\nWhat is 15 × 24?<|im_end|>\n<|im_start|>assistant\n15 × 24 = 360<|im_end|>",
+          "codeLanguage": "xml"
+        },
+        {
+          "id": "chat-templates-07",
+          "title": "Dual-Mode Reasoning Support (Part 2)",
+          "transcript": "**Thinking Mode (`think`):**",
+          "resources": [],
+          "code": "<|im_start|>user\nWhat is 15 × 24?<|im_end|>\n<|im_start|>assistant\n<|thinking|>\nI need to multiply 15 by 24. Let me break this down:\n15 × 24 = 15 × (20 + 4) = (15 × 20) + (15 × 4) = 300 + 60 = 360\n</|thinking|>\n\n15 × 24 = 360<|im_end|>",
+          "codeLanguage": "xml"
+        },
+        {
+          "id": "chat-templates-08",
+          "title": "Working with SmolLM3 Chat Templates in Code",
+          "transcript": "This dual-mode capability allows SmolLM3 to show its reasoning process when needed, making it perfect for combining complex and simple tasks.\n\n**Working with SmolLM3 Chat Templates in Code**\n\nThe `transformers` library automatically handles chat template formatting through the tokenizer. This means you only need to structure your messages correctly, and the library takes care of the special token formatting. Here's how to work with SmolLM3's chat template:",
+          "resources": [],
+          "code": "from transformers import AutoTokenizer\n\n# Load SmolLM3's tokenizer\ntokenizer = AutoTokenizer.from_pretrained(\"HuggingFaceTB/SmolLM3-3B\")\n\n# Structure your conversation as a list of message dictionaries\nmessages = [\n    {\"role\": \"system\", \"content\": \"You are a helpful assistant focused on technical topics.\"},\n    {\"role\": \"user\", \"content\": \"Can you explain what a chat template is?\"},\n    {\"role\": \"assistant\", \"content\": \"A chat template structures conversations between users and AI models by providing a consistent format that helps the model understand different roles and maintain context.\"}\n]\n\n# Apply the chat template\nformatted_chat = tokenizer.apply_chat_template(\n    messages,\n    tokenize=False,  # Return string instead of tokens\n    add_generation_prompt=True  # Add prompt for next assistant response\n)\n\nprint(formatted_chat)",
+          "codeLanguage": "python"
+        },
+        {
+          "id": "chat-templates-09",
+          "title": "Working with SmolLM3 Chat Templates in Code (Part 2)",
+          "transcript": "**Output:**",
+          "resources": [],
+          "code": "<|im_start|>system\nYou are a helpful assistant focused on technical topics.<|im_end|>\n<|im_start|>user\nCan you explain what a chat template is?<|im_end|>\n<|im_start|>assistant\nA chat template structures conversations between users and AI models by providing a consistent format that helps the model understand different roles and maintain context.<|im_end|>\n<|im_start|>assistant",
+          "codeLanguage": "xml"
+        },
+        {
+          "id": "chat-templates-10",
+          "title": "Understanding the Message Structure",
+          "transcript": "**Understanding the Message Structure**\n\nEach message in the conversation follows a simple dictionary format:\n\n- `role`: Identifies who is speaking (`system`, `user`, `assistant`, or `tool`).\n\n- `content`: The actual message content.\n\n**Message Types:**\n\n- **System Messages**: Set behavior and context for the entire conversation\n\n- **User Messages**: Questions, requests, or statements from the human user\n\n- **Assistant Messages**: Responses from the AI model\n\n- **Tool Messages**: Results from function calls (for advanced use cases)\n\n**System Messages: Setting the Context**\n\nSystem messages are crucial for controlling SmolLM3's behavior. They act as persistent instructions that influence all subsequent interactions. To create a system message, you can use the `system` role and the `content` key:",
+          "resources": [],
+          "code": "# Professional assistant\nsystem_message = {\n    \"role\": \"system\",\n    \"content\": \"You are a professional customer service agent. Always be polite, clear, and helpful.\"\n}\n\n# Technical expert\nsystem_message = {\n    \"role\": \"system\",\n    \"content\": \"You are a senior software engineer. Provide detailed technical explanations with code examples when appropriate.\"\n}\n\n# Creative assistant\nsystem_message = {\n    \"role\": \"system\",\n    \"content\": \"You are a creative writing assistant. Help users craft engaging stories and provide constructive feedback.\"\n}",
+          "codeLanguage": "python"
+        },
+        {
+          "id": "chat-templates-11",
+          "title": "Multi-Turn Conversations",
+          "transcript": "**Tip**\n\nSystem messages have a significant impact on the model's behavior. They are the first message in the conversation and they set the tone for the entire conversation. They should be specific, set boundaries, provide context, and use examples.\n\n**Multi-Turn Conversations**\n\nSmolLM3 can maintain context across multiple conversation turns. Each message builds upon the previous context. For example, the following code creates a conversation with a helpful programming tutor:",
+          "resources": [],
+          "code": "conversation = [\n    {\"role\": \"system\", \"content\": \"You are a helpful programming tutor.\"},\n    {\"role\": \"user\", \"content\": \"I'm learning Python. Can you explain functions?\"},\n    {\"role\": \"assistant\", \"content\": \"Functions in Python are reusable blocks of code that perform specific tasks. They're defined using the 'def' keyword.\"},\n    {\"role\": \"user\", \"content\": \"Can you show me an example?\"},\n    {\"role\": \"assistant\", \"content\": \"Sure! Here's a simple function:\\n\\n```python\\ndef greet(name):\\n    return f'Hello, {name}!'\\n\\nresult = greet('Alice')\\nprint(result)  # Output: Hello, Alice!\\n```\"},\n    {\"role\": \"user\", \"content\": \"How do I make it return multiple values?\"},\n]",
+          "codeLanguage": "python"
+        },
+        {
+          "id": "chat-templates-12",
+          "title": "Generation Prompts: Controlling Model Behavior",
+          "transcript": "**Generation Prompts: Controlling Model Behavior**\n\nOne of the most important concepts in chat templates is the **generation prompt**. This tells the model when it should start generating a response versus continuing existing text.\n\n**Understanding add_generation_prompt**\n\nThe `add_generation_prompt` parameter controls whether the template adds tokens that indicate the start of a bot response:",
+          "resources": [],
+          "code": "from transformers import AutoTokenizer\n\ntokenizer = AutoTokenizer.from_pretrained(\"HuggingFaceTB/SmolLM3-3B\")\n\nmessages = [\n    {\"role\": \"user\", \"content\": \"Hi there!\"},\n    {\"role\": \"assistant\", \"content\": \"Nice to meet you!\"},\n    {\"role\": \"user\", \"content\": \"Can I ask a question?\"}\n]\n\n# Without generation prompt - for completed conversations\nformatted_without = tokenizer.apply_chat_template(\n    messages, \n    tokenize=False, \n    add_generation_prompt=False\n)\n\nprint(\"Without generation prompt:\")\nprint(formatted_without)\nprint(\"\\n\" + \"=\"*50 + \"\\n\")\n\n# With generation prompt - for inference\nformatted_with = tokenizer.apply_chat_template(\n    messages, \n    tokenize=False, \n    add_generation_prompt=True\n)\n\nprint(\"With generation prompt:\")\nprint(formatted_with)",
+          "codeLanguage": "python"
+        },
+        {
+          "id": "chat-templates-13",
+          "title": "Understanding add_generation_prompt",
+          "transcript": "**Output:**",
+          "resources": [],
+          "code": "Without generation prompt:\n<|im_start|>user\nHi there!<|im_end|>\n<|im_start|>assistant\nNice to meet you!<|im_end|>\n<|im_start|>user\nCan I ask a question?<|im_end|>\n\n==================================================\n\nWith generation prompt:\n<|im_start|>user\nHi there!<|im_end|>\n<|im_start|>assistant\nNice to meet you!<|im_end|>\n<|im_start|>user\nCan I ask a question?<|im_end|>\n<|im_start|>assistant",
+          "codeLanguage": "xml"
+        },
+        {
+          "id": "chat-templates-14",
+          "title": "When to Use Generation Prompts",
+          "transcript": "The generation prompt ensures that when the model generates text, it will write a bot response instead of doing something unexpected like continuing the user's message.\n\n**When to Use Generation Prompts**\n\n- For inference: Use `add_generation_prompt=True` when you want the model to generate a response.\n\n- For training: Use `add_generation_prompt=False` when preparing training data with complete conversations.\n\n- For evaluation: Use `add_generation_prompt=True` to test model responses.\n\n**Continuing Final Messages: Advanced Response Control**\n\nThe `continue_final_message` parameter allows you to make the model continue the last message in a conversation instead of starting a new one. This is particularly useful for \"prefilling\" responses or ensuring specific output formats.\n\n**Basic Example**",
+          "resources": [],
+          "code": "# Prefill a JSON response\nchat = [\n    {\"role\": \"user\", \"content\": \"Can you format the answer in JSON?\"},\n    {\"role\": \"assistant\", \"content\": '{\"name\": \"'},\n]\n\n# Continue the final message\nformatted_chat = tokenizer.apply_chat_template(\n    chat, \n    tokenize=False, \n    continue_final_message=True\n)\n\nprint(\"Continuing final message:\")\nprint(formatted_chat)\nprint(\"\\n\" + \"=\"*50 + \"\\n\")\n\n# Compare with starting a new message\nformatted_new = tokenizer.apply_chat_template(\n    chat, \n    tokenize=False,\n    add_generation_prompt=True\n)\n\nprint(\"Starting new message:\")\nprint(formatted_new)",
+          "codeLanguage": "python"
+        },
+        {
+          "id": "chat-templates-15",
+          "title": "Basic Example",
+          "transcript": "**Output:**",
+          "resources": [],
+          "code": "Continuing final message:\n<|im_start|>user\nCan you format the answer in JSON?<|im_end|>\n<|im_start|>assistant\n{\"name\": \"\n\n==================================================\n\nStarting new message:\n<|im_start|>user\nCan you format the answer in JSON?<|im_end|>\n<|im_start|>assistant\n{\"name\": \"<|im_end|>\n<|im_start|>assistant",
+          "codeLanguage": "xml"
+        },
+        {
+          "id": "chat-templates-16",
+          "title": "Practical Applications",
+          "transcript": "**Practical Applications**\n\n**1. Structured Output Generation:**",
+          "resources": [],
+          "code": "# Force the model to complete a specific format\nmessages = [\n    {\"role\": \"system\", \"content\": \"You are a helpful assistant that always responds in JSON format.\"},\n    {\"role\": \"user\", \"content\": \"What's the capital of France?\"},\n    {\"role\": \"assistant\", \"content\": '{\\n  \"question\": \"What\\'s the capital of France?\",\\n  \"answer\": \"'}\n]\n\n# The model will continue with just the answer, maintaining JSON structure",
+          "codeLanguage": "python"
+        },
+        {
+          "id": "chat-templates-17",
+          "title": "Practical Applications (Part 2)",
+          "transcript": "**2. Code Completion:**",
+          "resources": [],
+          "code": "# Guide the model to complete code\nmessages = [\n    {\"role\": \"user\", \"content\": \"Write a Python function to calculate factorial\"},\n    {\"role\": \"assistant\", \"content\": \"def factorial(n):\\n    if n == 0:\\n        return 1\\n    else:\\n        return n * \"}\n]\n\n# Model will complete the recursive call",
+          "codeLanguage": "python"
+        },
+        {
+          "id": "chat-templates-18",
+          "title": "Practical Applications (Part 3)",
+          "transcript": "**3. Step-by-Step Reasoning:**",
+          "resources": [],
+          "code": "# Guide the model through structured thinking\nmessages = [\n    {\"role\": \"user\", \"content\": \"Solve: 2x + 5 = 13\"},\n    {\"role\": \"assistant\", \"content\": \"Let me solve this step by step:\\n\\nStep 1: \"}\n]\n\n# Model will continue with the first step",
+          "codeLanguage": "python"
+        },
+        {
+          "id": "chat-templates-19",
+          "title": "Important Notes",
+          "transcript": "**Important Notes**\n\n- You cannot use `add_generation_prompt=True` and `continue_final_message=True` together\n\n- The final message must have the \"assistant\" role when using `continue_final_message=True`\n\n- This feature removes end-of-sequence tokens from the final message\n\n**Working with Reasoning Mode**\n\nSmolLM3's dual-mode reasoning can be controlled through special formatting:\n\n**Standard vs Thinking Mode**",
+          "resources": [],
+          "code": "# Standard mode - direct answer\nstandard_messages = [\n    {\"role\": \"user\", \"content\": \"What is 15 × 24?\"},\n    {\"role\": \"assistant\", \"content\": \"15 × 24 = 360\"}\n]\n\n# Thinking mode - show reasoning process\nthinking_messages = [\n    {\"role\": \"user\", \"content\": \"What is 15 × 24?\"},\n    {\"role\": \"assistant\", \"content\": \"<|thinking|>\\nI need to multiply 15 by 24. Let me break this down:\\n15 × 24 = 15 × (20 + 4) = (15 × 20) + (15 × 4) = 300 + 60 = 360\\n</|thinking|>\\n\\n15 × 24 = 360\"}\n]\n\n# Apply templates\nstandard_formatted = tokenizer.apply_chat_template(standard_messages, tokenize=False)\nthinking_formatted = tokenizer.apply_chat_template(thinking_messages, tokenize=False)\n\nprint(\"Standard mode:\")\nprint(standard_formatted)\nprint(\"\\nThinking mode:\")\nprint(thinking_formatted)",
+          "codeLanguage": "python"
+        },
+        {
+          "id": "chat-templates-20",
+          "title": "Training with Thinking Mode",
+          "transcript": "**Training with Thinking Mode**\n\nWhen preparing datasets with thinking mode, you can control whether to include the reasoning:",
+          "resources": [],
+          "code": "def create_thinking_example(question, answer, reasoning=None):\n    \"\"\"Create a training example with optional thinking\"\"\"\n    if reasoning:\n        assistant_content = f\"<|thinking|>\\n{reasoning}\\n</|thinking|>\\n\\n{answer}\"\n    else:\n        assistant_content = answer\n    \n    return [\n        {\"role\": \"user\", \"content\": question},\n        {\"role\": \"assistant\", \"content\": assistant_content}\n    ]\n\n# Example usage\nmath_example = create_thinking_example(\n    question=\"What is the derivative of x²?\",\n    answer=\"The derivative of x² is 2x\",\n    reasoning=\"Using the power rule: d/dx(x^n) = n·x^(n-1)\\nFor x²: n=2, so d/dx(x²) = 2·x^(2-1) = 2x\"\n)",
+          "codeLanguage": "python"
+        },
+        {
+          "id": "chat-templates-21",
+          "title": "Tool Usage and Function Calling",
+          "transcript": "**Tool Usage and Function Calling**\n\nModern chat templates support tool usage and function calling. Here's how to work with tools in SmolLM3:\n\n**Defining Tools**",
+          "resources": [],
+          "code": "# Define available tools\ntools = [\n    {\n        \"type\": \"function\",\n        \"function\": {\n            \"name\": \"get_weather\",\n            \"description\": \"Get the current weather for a location\",\n            \"parameters\": {\n                \"type\": \"object\",\n                \"properties\": {\n                    \"location\": {\n                        \"type\": \"string\",\n                        \"description\": \"The city and state, e.g. San Francisco, CA\"\n                    },\n                    \"unit\": {\n                        \"type\": \"string\",\n                        \"enum\": [\"celsius\", \"fahrenheit\"],\n                        \"description\": \"The temperature unit\"\n                    }\n                },\n                \"required\": [\"location\"]\n            }\n        }\n    },\n    {\n        \"type\": \"function\", \n        \"function\": {\n            \"name\": \"calculate\",\n            \"description\": \"Perform mathematical calculations\",\n            \"parameters\": {\n                \"type\": \"object\",\n                \"properties\": {\n                    \"expression\": {\n                        \"type\": \"string\",\n                        \"description\": \"Mathematical expression to evaluate\"\n                    }\n                },\n                \"required\": [\"expression\"]\n            }\n        }\n    }\n]",
+          "codeLanguage": "python"
+        },
+        {
+          "id": "chat-templates-22",
+          "title": "Chat Templates with Tools",
+          "transcript": "**Chat Templates with Tools**",
+          "resources": [],
+          "code": "# Conversation with tool usage\nmessages = [\n    {\"role\": \"system\", \"content\": \"You are a helpful assistant with access to tools.\"},\n    {\"role\": \"user\", \"content\": \"What's the weather like in Paris?\"},\n    {\n        \"role\": \"assistant\", \n        \"content\": \"I'll check the weather in Paris for you.\",\n        \"tool_calls\": [\n            {\n                \"id\": \"call_1\",\n                \"type\": \"function\",\n                \"function\": {\n                    \"name\": \"get_weather\",\n                    \"arguments\": '{\"location\": \"Paris, France\", \"unit\": \"celsius\"}'\n                }\n            }\n        ]\n    },\n    {\n        \"role\": \"tool\",\n        \"tool_call_id\": \"call_1\", \n        \"content\": '{\"temperature\": 22, \"condition\": \"sunny\", \"humidity\": 60}'\n    },\n    {\n        \"role\": \"assistant\",\n        \"content\": \"The weather in Paris is currently sunny with a temperature of 22°C and 60% humidity. It's a beautiful day!\"\n    }\n]\n\n# Apply chat template with tools\nformatted_with_tools = tokenizer.apply_chat_template(\n    messages,\n    tools=tools,\n    tokenize=False,\n    add_generation_prompt=False\n)\n\nprint(\"Chat template with tools:\")\nprint(formatted_with_tools)",
+          "codeLanguage": "python"
+        },
+        {
+          "id": "chat-templates-23",
+          "title": "Chat Templates with Tools (Part 2)",
+          "transcript": "The output of the chat template with tools is:",
+          "resources": [],
+          "code": "Chat template with tools:\n<|im_start|>system\n## Metadata\n\nKnowledge Cutoff Date: June 2025\nToday Date: 01 September 2025\nReasoning Mode: /think\n\n## Custom Instructions\n\nYou are a helpful assistant with access to tools.\n\n### Tools\n\nYou may call one or more functions to assist with the user query.\nYou are provided with function signatures within <tools></tools> XML tags:\n\n<tools>\n{'type': 'function', 'function': {'name': 'get_weather', 'description': 'Get the current weather for a location', 'parameters': {'type': 'object', 'properties': {'location': {'type': 'string', 'description': 'The city and state, e.g. San Francisco, CA'}, 'unit': {'type': 'string', 'enum': ['celsius', 'fahrenheit'], 'description': 'The temperature unit'}}, 'required': ['location']}}}\n{'type': 'function', 'function': {'name': 'calculate', 'description': 'Perform mathematical calculations', 'parameters': {'type': 'object', 'properties': {'expression': {'type': 'string', 'description': 'Mathematical expression to evaluate'}}, 'required': ['expression']}}}\n</tools>\n\nFor each function call, return a json object with function name and arguments within <tool_call></tool_call> XML tags:\n<tool_call>\n{\"name\": <function-name>, \"arguments\": <args-json-object>}\n...\n{\"temperature\": 22, \"condition\": \"sunny\", \"humidity\": 60}<|im_end|>\n<|im_start|>assistant\nThe weather in Paris is currently sunny with a temperature of 22°C and 60% humidity. It's a beautiful day!<|im_end|>",
+          "codeLanguage": "xml"
+        },
+        {
+          "id": "chat-templates-24",
+          "title": "Training with Tool Usage",
+          "transcript": "**Training with Tool Usage**",
+          "resources": [],
+          "code": "def format_tool_dataset(examples):\n    \"\"\"Format dataset with tool usage for training\"\"\"\n    formatted_texts = []\n    \n    for messages, tools in zip(examples[\"messages\"], examples.get(\"tools\", [None] * len(examples[\"messages\"]))):\n        formatted_text = tokenizer.apply_chat_template(\n            messages,\n            tools=tools,\n            tokenize=False,\n            add_generation_prompt=False\n        )\n        formatted_texts.append(formatted_text)\n    \n    return {\"text\": formatted_texts}",
+          "codeLanguage": "python"
+        },
+        {
+          "id": "chat-templates-25",
+          "title": "Advanced Template Customization",
+          "transcript": "**Advanced Template Customization**\n\nFor advanced use cases, you might need to customize or understand chat templates more deeply:\n\n**Inspecting a Model's Chat Template**",
+          "resources": [],
+          "code": "# View the actual template\nprint(\"SmolLM3 Chat Template:\")\nprint(tokenizer.chat_template)\n\n# See what special tokens are used\nprint(\"\\nSpecial tokens:\")\nprint(f\"BOS: {tokenizer.bos_token}\")\nprint(f\"EOS: {tokenizer.eos_token}\")\nprint(f\"UNK: {tokenizer.unk_token}\")\nprint(f\"PAD: {tokenizer.pad_token}\")\n\n# Check for custom tokens\nspecial_tokens = tokenizer.special_tokens_map\nfor name, token in special_tokens.items():\n    print(f\"{name}: {token}\")",
+          "codeLanguage": "python"
+        },
+        {
+          "id": "chat-templates-26",
+          "title": "Custom Template Creation",
+          "transcript": "**Custom Template Creation**",
+          "resources": [],
+          "code": "# Create a custom template (advanced users only)\ncustom_template = \"\"\"\n{%- for message in messages %}\n    {%- if message['role'] == 'system' %}\n        {%- set system_message = message['content'] %}\n    {%- endif %}\n{%- endfor %}\n{%- if system_message is defined %}\n<|system|>{{ system_message }}<|end|>\n{%- endif %}\n{%- for message in messages %}\n    {%- if message['role'] == 'user' %}\n<|user|>{{ message['content'] }}<|end|>\n    {%- elif message['role'] == 'assistant' %}\n<|assistant|>{{ message['content'] }}<|end|>\n    {%- endif %}\n{%- endfor %}\n{%- if add_generation_prompt %}\n<|assistant|>\n{%- endif %}\n\"\"\"\n\n# Apply custom template (be very careful with this!)\n# tokenizer.chat_template = custom_template",
+          "codeLanguage": "python"
+        },
+        {
+          "id": "chat-templates-27",
+          "title": "Template Debugging",
+          "transcript": "**Template Debugging**",
+          "resources": [],
+          "code": "def debug_chat_template(messages, tokenizer):\n    \"\"\"Debug chat template application\"\"\"\n    \n    # Apply template\n    formatted = tokenizer.apply_chat_template(\n        messages, \n        tokenize=False, \n        add_generation_prompt=True\n    )\n    \n    # Tokenize and decode to see actual tokens\n    tokens = tokenizer(formatted, return_tensors=\"pt\")\n    \n    print(\"=== TEMPLATE DEBUG ===\")\n    print(f\"Input messages: {len(messages)}\")\n    print(f\"Formatted length: {len(formatted)} chars\")\n    print(f\"Token count: {tokens['input_ids'].shape[1]}\")\n    print(\"\\nFormatted text:\")\n    print(repr(formatted))  # Shows escape characters\n    print(\"\\nTokens:\")\n    print(tokens['input_ids'][0].tolist()[:20], \"...\")  # First 20 tokens\n    print(\"\\nDecoded tokens:\")\n    for i, token_id in enumerate(tokens['input_ids'][0][:20]):\n        token = tokenizer.decode([token_id])\n        print(f\"{i:2d}: {token_id:5d} -> {repr(token)}\")\n\n# Example usage\ndebug_messages = [\n    {\"role\": \"user\", \"content\": \"Hello!\"},\n    {\"role\": \"assistant\", \"content\": \"Hi there!\"}\n]\n\ndebug_chat_template(debug_messages, tokenizer)",
+          "codeLanguage": "python"
+        },
+        {
+          "id": "chat-templates-28",
+          "title": "Key Takeaways",
+          "transcript": "**Key Takeaways**\n\nUnderstanding chat templates is crucial for effective instruction tuning. Here are the essential points to remember:\n\n**Core Concepts**\n\n- **Template Consistency**: Always use the same template format for training and inference - mismatches can significantly hurt performance\n\n- **Generation Prompts**: Use `add_generation_prompt=True` for inference, `False` for training data preparation\n\n- **Role Structure**: Clear role definitions (`system`, `user`, `assistant`, `tool`) help models understand conversation flow\n\n- **Context Management**: Leverage SmolLM3's extended context window efficiently by managing conversation history\n\n- **Special Token Handling**: Let templates handle special tokens - avoid adding them manually\n\n**Advanced Features**\n\n- **Dual-Mode Reasoning**: Use `<|thinking|>` tags for complex problems requiring step-by-step reasoning\n\n- **Message Continuation**: Use `continue_final_message=True` for structured output and prefilling responses\n\n- **Tool Integration**: Modern templates support function calling and tool usage for enhanced capabilities\n\n- **Pipeline Automation**: Text generation pipelines handle templates automatically for production use\n\n- **Multi-Dataset Training**: Standardize different dataset formats before combining for training\n\n**Training Best Practices**\n\n- **Dataset Preparation**: Apply templates with `add_generation_prompt=False` and `add_special_tokens=False` for training\n\n- **Quality Control**: Debug templates thoroughly to ensure proper formatting\n\n- **Performance Monitoring**: Incorrect template usage can significantly impact model performance\n\n- **Multimodal Support**: Templates extend to vision and audio models with appropriate modifications",
+          "resources": []
+        },
+        {
+          "id": "chat-templates-29",
+          "title": "Common Pitfalls to Avoid",
+          "transcript": "**Common Pitfalls to Avoid**\n\n- Template mismatch: Using a different template than the model was trained on.\n\n- Double special tokens: Adding special tokens when the template already includes them.\n\n- Missing system messages: Not providing enough context for consistent model behavior.\n\n- Inconsistent formatting: Mixing different conversation formats in the same dataset.\n\n- Wrong generation prompts: Using incorrect `add_generation_prompt` settings for your use case.\n\n- Ignoring tool syntax: Not properly formatting tool calls and responses.\n\n- Context overflow: Not managing long conversations within token limits.\n\n**Production Considerations**\n\n- Pipeline usage: Use automated pipelines for consistent template application in production.\n\n- Error handling: Implement validation for message formats and role sequences.\n\n- Performance optimization: Cache formatted templates when possible for repeated use.\n\n- Monitoring: Track template application success rates and formatting consistency.\n\n- Version control: Maintain template versions alongside model versions for reproducibility.\n\n**Beyond Basic Templates: Advanced Topics**\n\nThis guide covered the fundamentals, but chat templates support many advanced features:\n\n- Multimodal templates: Handling images, audio, and video in conversations.\n\n- Document integration: Including external documents and knowledge bases.\n\n- Custom template creation: Building specialized templates for domain-specific applications.\n\n- Template optimization: Performance tuning for high-throughput applications.\n\nFor these advanced topics, refer to the specialized documentation linked below.",
+          "resources": []
+        },
+        {
+          "id": "chat-templates-30",
+          "title": "Next Steps",
+          "transcript": "**Next Steps**\n\nNow that you have a comprehensive understanding of chat templates, you're ready to learn about supervised fine-tuning, where we'll use these templates to train SmolLM3 on custom datasets.\n\nNext: Supervised Fine-Tuning\n\n**Comprehensive Resources and Further Reading**\n\n**Official Documentation**\n\n- Getting Started with Chat Templates - Basic concepts and usage patterns\n\n- Multimodal Chat Templates - Vision and audio integration\n\n- Tools and Documents - Function calling and document integration\n\n- Advanced Usage - Custom templates and optimization\n\n**Model and Dataset Resources**\n\n- SmolLM3 Model Card - Official model documentation and usage examples\n\n- SmolTalk2 Dataset - Training dataset used for SmolLM3 with template examples\n\n- TRL Documentation - Training framework with chat template integration\n\n**Technical References**\n\n- Transformers Chat Templating API - Complete API reference\n\n- Jinja2 Template Engine - Template syntax and advanced features\n\n- OpenAI Chat Completions API - Industry standard message format\n\n**Community Resources**\n\n- Hugging Face Forum - Community discussions and troubleshooting\n\n- Discord Server - Real-time help and community interaction\n\n- GitHub Issues - Bug reports and feature requests",
+          "resources": [
+            {
+              "label": "Next: Supervised Fine-Tuning",
+              "url": "https://github.com/huggingface/smol-course/blob/b712705327d1204353a1209e991334d441b4de7e/units/en/unit1/3.md"
+            },
+            {
+              "label": "Getting Started with Chat Templates",
+              "url": "https://huggingface.co/docs/transformers/v4.49.0/chat_template_basics"
+            },
+            {
+              "label": "Multimodal Chat Templates",
+              "url": "https://huggingface.co/docs/transformers/v4.49.0/chat_template_multimodal"
+            },
+            {
+              "label": "Tools and Documents",
+              "url": "https://huggingface.co/docs/transformers/v4.49.0/chat_template_tools_and_documents"
+            },
+            {
+              "label": "Advanced Usage",
+              "url": "https://huggingface.co/docs/transformers/v4.49.0/chat_template_advanced"
+            },
+            {
+              "label": "SmolLM3 Model Card",
+              "url": "https://huggingface.co/HuggingFaceTB/SmolLM3-3B"
+            },
+            {
+              "label": "SmolTalk2 Dataset",
+              "url": "https://huggingface.co/datasets/HuggingFaceTB/smoltalk2"
+            },
+            {
+              "label": "TRL Documentation",
+              "url": "https://huggingface.co/docs/trl"
+            },
+            {
+              "label": "Transformers Chat Templating API",
+              "url": "https://huggingface.co/docs/transformers/main/en/internal/tokenization_utils#transformers.PreTrainedTokenizerBase.apply_chat_template"
+            },
+            {
+              "label": "Jinja2 Template Engine",
+              "url": "https://jinja.palletsprojects.com/"
+            },
+            {
+              "label": "OpenAI Chat Completions API",
+              "url": "https://platform.openai.com/docs/guides/text-generation/chat-completions-api"
+            },
+            {
+              "label": "Hugging Face Forum",
+              "url": "https://discuss.huggingface.co/"
+            },
+            {
+              "label": "Discord Server",
+              "url": "https://discord.gg/UrrTSsSyjb"
+            },
+            {
+              "label": "GitHub Issues",
+              "url": "https://github.com/huggingface/transformers/issues"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "supervised-fine-tuning",
+      "title": "Supervised Fine-Tuning",
+      "sections": [
+        {
+          "id": "supervised-fine-tuning-01",
+          "title": "Supervised Fine-Tuning with SmolLM3",
+          "transcript": "**Supervised Fine-Tuning with SmolLM3**\n\nSupervised Fine-Tuning (SFT) is the cornerstone of instruction tuning - it's how we transform a base language model into an instruction-following assistant. In this section, you'll learn to fine-tune **SmolLM3** using real-world datasets and production-ready tools.\n\n**What is Supervised Fine-Tuning?**\n\nSFT is the process of continuing to train a pre-trained model on task-specific datasets with labeled examples. Think of it as specialized education:\n\n- Pre-training teaches the model general language understanding (like learning to read).\n\n- Supervised fine-tuning teaches specific skills and behaviors (like learning to do a specific task).\n\nThe key insight behind SFT is that we're not teaching the model new knowledge from scratch. Instead, we're **reshaping how existing knowledge is applied**. The pre-trained model already understands language, grammar, and has absorbed vast amounts of factual information. SFT focuses this general capability toward specific application patterns, response styles, and task-specific requirements.\n\nThis approach is effective because it leverages the rich representations learned during pre-training while requiring significantly less computational resources than training from scratch. The model learns to recognize instruction patterns, maintain conversation context, follow safety guidelines, and generate responses in desired formats.\n\n**Tip**\n\nBefore starting SFT, consider whether using an existing instruction-tuned model with well-crafted prompts would suffice for your use case. SFT involves significant computational resources and engineering effort, so it should only be pursued when prompting existing models proves insufficient. Learn more about this decision process in the Hugging Face LLM Course.",
+          "resources": [
+            {
+              "label": "Original lesson",
+              "url": "https://github.com/huggingface/smol-course/blob/b712705327d1204353a1209e991334d441b4de7e/units/en/unit1/3.md"
+            },
+            {
+              "label": "Hugging Face LLM Course",
+              "url": "https://huggingface.co/learn/llm-course/en/chapter11/3"
+            }
+          ]
+        },
+        {
+          "id": "supervised-fine-tuning-02",
+          "title": "The SmolLM3 SFT Journey",
+          "transcript": "**The SmolLM3 SFT Journey**\n\nSmolLM3's instruction-following capabilities come from a sophisticated SFT process:\n\n- **Base Model** (`SmolLM3-3B-Base`): Trained on 11T tokens of general text\n\n- **SFT Training**: Fine-tuned on curated instruction datasets including SmolTalk2\n\n- **Preference Alignment**: Further refined using techniques like APO (Anchored Preference Optimization)\n\nThis multi-stage approach creates a model that's both knowledgeable and helpful.\n\n**Why SFT Works: The Science Behind It**\n\nSFT is effective because it leverages the rich representations learned during pre-training while adapting the model's behavior patterns. During SFT, the model's parameters are fine-tuned through gradient descent on task-specific examples, causing subtle but important changes in how the model processes and generates text.\n\nSpecifically, the process works through several key mechanisms:\n\n**Behavioral Adaptation**: The model learns to recognize instruction patterns and respond appropriately. This involves updating the attention mechanisms to focus on instruction cues in language and adjusting the output distribution to favor the desired responses. Research has shown that instruction tuning primarily affects the model's surface-level behavior rather than its underlying knowledge (Wei et al., 2021).\n\n**Task Specialization**: Rather than learning entirely new concepts, the model learns to apply its existing knowledge in specific contexts. This is why SFT is much more efficient than pre-training - we're refining existing capabilities rather than building them from scratch. Studies indicate that most of the factual knowledge comes from pre-training, while SFT teaches the model how to format and present this knowledge appropriately (Ouyang et al., 2022).\n\n**Safety Alignment**: Through exposure to carefully curated examples, the model learns to be more helpful, harmless, and honest. This involves both learning what to say and what not to say in various situations. The effectiveness of this approach has been demonstrated in works like InstructGPT (Ouyang et al., 2022) and Constitutional AI (Bai et al., 2022).\n\n**Tip**\n\nSFT doesn't teach new facts - it teaches new behaviors. The model already knows about the world from pre-training; SFT teaches it how to be a helpful assistant using that knowledge.\n\nThe mathematical foundation involves minimizing the cross-entropy loss between the model's predictions and the target responses in your training dataset. This process gradually shifts the model's probability distributions to favor the types of responses demonstrated in your training examples.",
+          "resources": [
+            {
+              "label": "(Wei et al., 2021)",
+              "url": "https://huggingface.co/papers/2109.01652"
+            },
+            {
+              "label": "(Ouyang et al., 2022)",
+              "url": "https://huggingface.co/papers/2203.02155"
+            },
+            {
+              "label": "(Bai et al., 2022)",
+              "url": "https://huggingface.co/papers/2204.05862"
+            }
+          ]
+        },
+        {
+          "id": "supervised-fine-tuning-03",
+          "title": "When to Use Supervised Fine-Tuning",
+          "transcript": "**When to Use Supervised Fine-Tuning**\n\nThe key question is: \"Does my use case require behavior that differs significantly from general-purpose conversation?\" If yes, SFT is likely beneficial.\n\nDecision framework: Use this checklist to determine if SFT is appropriate for your project:\n\n- Have you tried prompt engineering with existing instruction-tuned models?\n\n- Do you need consistent output formats that prompting cannot achieve?\n\n- Is your domain specialized enough that general models struggle?\n\n- Do you have high-quality training data (at least 1,000 examples)?\n\n- Do you have the computational resources for training and evaluation?\n\nIf you answered \"yes\" to most of these, SFT is likely worth pursuing.\n\n**The SFT Process**\n\nNow let's move on to the process of SFT itself. The SFT process follows a systematic approach that ensures high-quality results:\n\n**1. Dataset Preparation and Selection**\n\nThe quality of your training data is the most critical factor for successful SFT. Unlike pre-training where quantity often matters most, SFT prioritizes quality and relevance. Your dataset should contain input-output pairs that demonstrate exactly the behavior you want your model to learn.\n\n**Choose the Right Dataset**:\n\n- SmolTalk2: The dataset used to train SmolLM3, containing high-quality instruction-response pairs.\n\n- Domain-specific datasets: For specialized applications (medical, legal, technical).\n\n- Custom datasets: Your own curated examples for specific use cases.\n\nEach training example should consist of:\n\n- **Input prompt**: The user's instruction or question\n\n- **Expected response**: The ideal assistant response\n\n- **Context** (optional): Any additional information needed\n\n**Tip**\n\nDataset size guidelines:\n\n- Minimum: 1,000 high-quality examples for basic fine-tuning.\n\n- Recommended: 10,000+ examples for robust performance.\n\n- Quality over quantity: 1,000 well-curated examples often outperform 10,000 mediocre ones.\n\nRemember: Your model will learn to mimic the patterns in your training data, so invest time in data curation.",
+          "resources": []
+        },
+        {
+          "id": "supervised-fine-tuning-04",
+          "title": "2. Environment Setup and Configuration",
+          "transcript": "**2. Environment Setup and Configuration**\n\nTo set up an environment for SFT, we will need advance compute resources. We have three main options:\n\n- **Local GPU**: If you are lucky enough to have a access to a GPU with (at least 16GB of VRAM), you can train your model locally!\n\n- **Hugging Face Jobs**: If you don't have a GPU and don't want to use a cloud provider, you can use Hugging Face Jobs! We'll go into more detail about this in the next section.\n\n- **Notebook GPUs**: If you like to use a notebook provider like Google Colab, you can use their GPUs!\n\n- **Cloud GPU**: If you want to take control of your compute resources, you can use a cloud provider like AWS, GCP, or Azure.\n\nIn terms of hardware requirements, you will need a GPU with at least 16GB of VRAM, for example an Nvidia RTX 4080 or A10G.\n\n**3. Training Configuration**\n\nChoosing the right hyperparameters is crucial for successful SFT. The goal is to find the sweet spot where the model learns effectively without overfitting or becoming unstable. Here's a detailed breakdown of each parameter and how to choose them:\n\n**Key Hyperparameters**:\n\n**Learning Rate** (5e-5 to 1e-4): Controls how much the model weights change with each update\n\n- Start with 5e-5 for SmolLM3; this is conservative and stable.\n\n- Too high: The model becomes unstable; loss oscillates or explodes.\n\n- Too low: The model learns very slowly and may not converge in reasonable time.\n\n**Batch Size** (4-16): Number of examples processed simultaneously\n\n- Larger batches: More stable gradients, but require more GPU memory.\n\n- Smaller batches: Less memory usage, but noisier gradients.\n\n- Use gradient accumulation to achieve larger effective batch sizes.\n\n**Max Sequence Length** (2048-4096): Maximum tokens per training example\n\n- Longer sequences: Can handle more complex conversations.\n\n- Shorter sequences: Faster training, less memory usage.\n\n- Match your use case: Use the typical length of your target conversations.\n\n**Training Steps** (1000-5000): Total number of parameter updates\n\n- Depends on dataset size: More data usually requires more steps.\n\n- Monitor validation loss: Stop when it stops improving.\n\n- Rule of thumb: Three to five epochs through your dataset.\n\n**Warmup Steps** (10% of total): Gradual learning rate increase at start\n\n- Prevents early instability: Helps the model adapt gradually.\n\n- Typical range: 100-500 steps for most SFT tasks.\n\n**Tip**\n\nHyperparameter starting points for SmolLM3:\n\nTo bootstrap your training, you can use the following hyperparameters:\n\n**Learning Rate**:",
+          "resources": [
+            {
+              "label": "next section",
+              "url": "https://github.com/huggingface/smol-course/blob/b712705327d1204353a1209e991334d441b4de7e/units/en/unit1/5.md"
+            }
+          ],
+          "code": "# Conservative (stable, slower)\nlearning_rate = 5e-5\n\n# Balanced (recommended)\nlearning_rate = 1e-4\n\n# Aggressive (faster, less stable)\nlearning_rate = 2e-4",
+          "codeLanguage": "python"
+        },
+        {
+          "id": "supervised-fine-tuning-05",
+          "title": "3. Training Configuration",
+          "transcript": "**Batch Size**:\n\nWe can reduce GPU device batch size by using gradient accumulation.",
+          "resources": [],
+          "code": "# Limited GPU Memory\nper_device_train_batch_size = 2\ngradient_accumulation_steps = 8\n\n# Balanced GPU Memory\nper_device_train_batch_size = 4\ngradient_accumulation_steps = 4\n\n# More GPU Memory\nper_device_train_batch_size = 8\ngradient_accumulation_steps = 2",
+          "codeLanguage": "python"
+        },
+        {
+          "id": "supervised-fine-tuning-06",
+          "title": "3. Training Configuration (Part 2)",
+          "transcript": "**Max Sequence Length**:",
+          "resources": [],
+          "code": "# Very short sequences\nmax_length = 512\n\n# Short sequences\nmax_length = 1024\n\n# Long sequences \nmax_length = 2048\n\n# Very long sequences\nmax_length = 4096",
+          "codeLanguage": "python"
+        },
+        {
+          "id": "supervised-fine-tuning-07",
+          "title": "4. Monitoring and Evaluation",
+          "transcript": "**4. Monitoring and Evaluation**\n\nEffective monitoring is crucial for successful SFT. Unlike pre-training where you primarily watch loss decrease, SFT requires careful attention to both quantitative metrics and qualitative outputs. The goal is to ensure your model is learning the desired behaviors without overfitting or developing unwanted patterns.\n\n**Key Metrics to Monitor**:\n\n**Training Loss**: Should decrease steadily but not too rapidly\n\n- Healthy pattern: Smooth, gradual decrease.\n\n- Warning signs: Sudden spikes, oscillations, or plateaus.\n\n- Typical range: Starts around 2-4, should decrease to 0.5-1.5.\n\n**Validation Loss**: Most important metric for preventing overfitting\n\n- Should track training loss: A small gap indicates good generalization.\n\n- Growing gap: Sign of overfitting; the model may be memorizing training data.\n\n- Use for early stopping: Stop training when validation loss stops improving.\n\n**Sample Outputs**: Regular qualitative checks are essential\n\n- Generate responses: Test the model on held-out prompts during training.\n\n- Check format consistency: Ensure the model follows desired response patterns.\n\n- Monitor for degradation: Watch for repetitive or nonsensical outputs.\n\n**Resource Usage**: Track GPU memory and training speed\n\n- Memory spikes: May indicate batch size is too large.\n\n- Slow training: Could suggest inefficient data loading or processing.",
+          "resources": []
+        },
+        {
+          "id": "supervised-fine-tuning-08",
+          "title": "Understanding Loss Patterns in SFT",
+          "transcript": "**Understanding Loss Patterns in SFT**\n\nTraining loss typically follows three distinct phases, as illustrated in this example from the Hugging Face LLM Course:\n\n- **Initial Sharp Drop**: Rapid adaptation to new data distribution\n\n- **Gradual Stabilization**: Learning rate slows as model fine-tunes\n\n- **Convergence**: Loss values stabilize, indicating training completion\n\n**Healthy Training Pattern**: The key indicator of successful training is a small gap between training and validation loss, suggesting the model is learning generalizable patterns rather than memorizing specific examples.\n\n**Warning Signs to Watch For**\n\nSeveral patterns in the loss curves can indicate potential issues:\n\n**Overfitting Pattern**\n\nIf validation loss increases while training loss continues to decrease, your model is overfitting. Consider:\n\n- Reducing training steps or epochs\n\n- Increasing dataset size or diversity\n\n- Adding regularization techniques\n\n- Using early stopping based on validation loss\n\n**Underfitting Pattern**\n\nIf loss doesn't show significant improvement, the model might be:\n\n- Learning too slowly (try increasing learning rate)\n\n- Struggling with task complexity (check data quality)\n\n- Hitting architectural limitations (consider different model size)",
+          "resources": [
+            {
+              "label": "Hugging Face LLM Course",
+              "url": "https://huggingface.co/learn/llm-course/en/chapter11/3"
+            },
+            {
+              "label": "SFT Training Progress",
+              "url": "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/nlp_course_sft_loss_graphic.png"
+            },
+            {
+              "label": "SFT Overfitting Pattern",
+              "url": "https://huggingface.co/datasets/smol-course/images/resolve/main/sft_loss_1.png"
+            },
+            {
+              "label": "SFT Underfitting Pattern",
+              "url": "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/sft_loss_2.png"
+            }
+          ]
+        },
+        {
+          "id": "supervised-fine-tuning-09",
+          "title": "Potential Memorization",
+          "transcript": "**Potential Memorization**\n\nExtremely low loss values could suggest memorization rather than learning. This is concerning if:\n\n- Model performs poorly on new, similar examples\n\n- Outputs lack diversity or creativity\n\n- Responses are too similar to training examples\n\n**Tip**\n\nLearn more about loss interpretation in the Hugging Face LLM Course.\n\n**Experiment Tracking with Trackio**: For comprehensive experiment tracking, we recommend **Trackio** - a lightweight, free experiment tracking library built on Hugging Face infrastructure. Trackio provides:\n\n- Drop-in replacement: API compatible with `wandb.init`, `wandb.log`, and `wandb.finish`.\n\n- Local-first design: Dashboard runs locally by default, with optional Hugging Face Spaces hosting.\n\n- Free hosting: Everything, including hosting on Hugging Face Spaces, is free.\n\n- Lightweight: Fewer than 3,000 lines of Python code, easily extensible.\n\nWe can track any metrics during training, for example:",
+          "resources": [
+            {
+              "label": "SFT Memorization Pattern",
+              "url": "https://huggingface.co/datasets/smol-course/images/resolve/main/sft_loss_3.png"
+            },
+            {
+              "label": "Hugging Face LLM Course",
+              "url": "https://huggingface.co/learn/llm-course/en/chapter11/3"
+            },
+            {
+              "label": "Trackio",
+              "url": "https://huggingface.co/docs/trackio"
+            }
+          ],
+          "code": "# Simple Trackio integration\nimport trackio\n\n# Initialize tracking\ntrackio.init(project=\"smollm3-sft\")\n\n# Log metrics during training\ntrackio.log({\"train_in_loss\": 0.5, \"learning_rate\": 5e-5})\n\n# Finish tracking\ntrackio.finish()",
+          "codeLanguage": "python"
+        },
+        {
+          "id": "supervised-fine-tuning-10",
+          "title": "Potential Memorization (Part 2)",
+          "transcript": "The most convenient way to track your training is to use trackio's `transformers` integration. You can specify your Trackio project name and space ID using environment variables:",
+          "resources": [],
+          "code": "export TRACKIO_PROJECT_NAME=\"my-project\"\nexport TRACKIO_SPACE_ID=\"username/space_id\"",
+          "codeLanguage": "shellscript"
+        },
+        {
+          "id": "supervised-fine-tuning-11",
+          "title": "Potential Memorization (Part 3)",
+          "transcript": "Or you can set them in your code:",
+          "resources": [],
+          "code": "import os\n\nos.environ[\"TRACKIO_PROJECT_NAME\"] = \"my-project\"\nos.environ[\"TRACKIO_SPACE_ID\"] = \"username/space_id\"",
+          "codeLanguage": "python"
+        },
+        {
+          "id": "supervised-fine-tuning-12",
+          "title": "Potential Memorization (Part 4)",
+          "transcript": "Then you can use the `SFTTrainer` class from TRL to track your training and let it handle the tracking for you.",
+          "resources": [],
+          "code": "from trl import SFTTrainer\n\ntrainer = SFTTrainer(\n    model=model,\n    train_dataset=dataset[\"train\"],\n    args=config,\n)",
+          "codeLanguage": "python"
+        },
+        {
+          "id": "supervised-fine-tuning-13",
+          "title": "Logged metrics",
+          "transcript": "Trackio will serve an application with the metrics from training that looks like this:\n\nInteractive example\n\n**Logged metrics**\n\nWhile training and evaluating we record the following reward metrics:\n\n- `global_step`: The total number of optimizer steps taken so far.\n\n- `epoch`: The current epoch number, based on dataset iteration.\n\n- `num_tokens`: The total number of tokens processed so far.\n\n- `loss`: The average cross-entropy loss computed over non-masked tokens in the current logging interval.\n\n- `entropy`: The average entropy of the model's predicted token distribution over non-masked tokens.\n\n- `mean_token_accuracy`: The proportion of non-masked tokens for which the model’s top-1 prediction matches the ground truth token.\n\n- `learning_rate`: The current learning rate, which may change dynamically if a scheduler is used.\n\n- `grad_norm`: The L2 norm of the gradients, computed before gradient clipping.\n\n**Expected dataset type and format**\n\nSFT supports both language modeling and prompt-completion datasets. The [`SFTTrainer`] is compatible with both standard and conversational dataset formats. When provided with a conversational dataset, the trainer will automatically apply the chat template to the dataset.",
+          "resources": [
+            {
+              "label": "Interactive example",
+              "url": "https://trl-lib-trackio.hf.space/?project=trl-documentation&metrics=train/loss,train/mean_token_accuracy,train/num_tokens&sidebar=hidden"
+            },
+            {
+              "label": "language modeling",
+              "url": "https://huggingface.co/docs/trl/dataset_formats#language-modeling"
+            },
+            {
+              "label": "prompt-completion",
+              "url": "https://github.com/huggingface/smol-course/blob/b712705327d1204353a1209e991334d441b4de7e/units/en/unit1/%5Bdataset_formats%5D(https:/huggingface.co/docs/trl/dataset_formats)#prompt-completion"
+            },
+            {
+              "label": "standard",
+              "url": "https://github.com/huggingface/smol-course/blob/b712705327d1204353a1209e991334d441b4de7e/units/en/unit1/%5Bdataset_formats%5D(https:/huggingface.co/docs/trl/dataset_formats)#standard"
+            },
+            {
+              "label": "conversational",
+              "url": "https://github.com/huggingface/smol-course/blob/b712705327d1204353a1209e991334d441b4de7e/units/en/unit1/%5Bdataset_formats%5D(https:/huggingface.co/docs/trl/dataset_formats)#conversational"
+            }
+          ],
+          "code": "# Standard language modeling\n{\"text\": \"The sky is blue.\"}\n\n# Conversational language modeling\n{\"messages\": [{\"role\": \"user\", \"content\": \"What color is the sky?\"},\n              {\"role\": \"assistant\", \"content\": \"It is blue.\"}]}\n\n# Standard prompt-completion\n{\"prompt\": \"The sky is\",\n \"completion\": \" blue.\"}\n\n# Conversational prompt-completion\n{\"prompt\": [{\"role\": \"user\", \"content\": \"What color is the sky?\"}],\n \"completion\": [{\"role\": \"assistant\", \"content\": \"It is blue.\"}]}",
+          "codeLanguage": "python"
+        },
+        {
+          "id": "supervised-fine-tuning-14",
+          "title": "Expected dataset type and format",
+          "transcript": "If your dataset is not in one of these formats, you can preprocess it to convert it into the expected format. Here is an example with the FreedomIntelligence/medical-o1-reasoning-SFT dataset:",
+          "resources": [
+            {
+              "label": "FreedomIntelligence/medical-o1-reasoning-SFT",
+              "url": "https://huggingface.co/datasets/FreedomIntelligence/medical-o1-reasoning-SFT"
+            }
+          ],
+          "code": "from datasets import load_dataset\n\ndataset = load_dataset(\"FreedomIntelligence/medical-o1-reasoning-SFT\", \"en\")\n\ndef preprocess_function(example):\n    return {\n        \"prompt\": [{\"role\": \"user\", \"content\": example[\"Question\"]}],\n        \"completion\": [\n            {\"role\": \"assistant\", \"content\": f\"<think>{example['Complex_CoT']}</think>{example['Response']}\"}\n        ],\n    }\n\ndataset = dataset.map(preprocess_function, remove_columns=[\"Question\", \"Response\", \"Complex_CoT\"])\nprint(next(iter(dataset[\"train\"])))",
+          "codeLanguage": "python"
+        },
+        {
+          "id": "supervised-fine-tuning-15",
+          "title": "Expected dataset type and format (Part 2)",
+          "transcript": "Expected dataset type and format.",
+          "resources": [],
+          "code": "{\n    \"prompt\": [\n        {\n            \"content\": \"Given the symptoms of sudden weakness in the left arm and leg, recent long-distance travel, and the presence of swollen and tender right lower leg, what specific cardiac abnormality is most likely to be found upon further evaluation that could explain these findings?\",\n            \"role\": \"user\",\n        }\n    ],\n    \"completion\": [\n        {\n            \"content\": \"<think>Okay, let's see what's going on here. We've got sudden weakness [...] clicks into place!</think>The specific cardiac abnormality most likely to be found in [...] the presence of a PFO facilitating a paradoxical embolism.\",\n            \"role\": \"assistant\",\n        }\n    ],\n}",
+          "codeLanguage": "json"
+        },
+        {
+          "id": "supervised-fine-tuning-16",
+          "title": "Chat Templates in Training",
+          "transcript": "**Chat Templates in Training**\n\nWe'll return briefly to chat templates in the context of training. Using chat templates correctly during training is crucial for model performance. Here are the key considerations and best practices:\n\n**Preprocessing and tokenization**\n\nDuring training, each example is expected to contain a **text field** or a **(prompt, completion)** pair, depending on the dataset format. For more details on the expected formats, see Dataset formats. The `SFTTrainer` tokenizes each input using the model's tokenizer. If both prompt and completion are provided separately, they are concatenated before tokenization.\n\n**Computing the loss**\n\nThe loss used in SFT is the **token-level cross-entropy loss**, defined as:",
+          "resources": [
+            {
+              "label": "Dataset formats",
+              "url": "https://huggingface.co/docs/trl/dataset_formats"
+            },
+            {
+              "label": "SFTTrainer",
+              "url": "https://huggingface.co/docs/trl/sft_trainer"
+            },
+            {
+              "label": "sft_figure",
+              "url": "https://huggingface.co/datasets/trl-lib/documentation-images/resolve/main/sft_figure.png"
+            }
+          ],
+          "code": "\\mathcal{L}_{\\text{SFT}}(\\theta) = - \\sum_{t=1}^{T} \\log p_\\theta(y_t \\mid y_{<t}),",
+          "codeLanguage": "text"
+        },
+        {
+          "id": "supervised-fine-tuning-17",
+          "title": "Supervised Fine-Tuning with TRL (Transformer Reinforcement Learning)",
+          "transcript": "where  \\( y_t \\) is the target token at timestep  \\( t \\), and the model is trained to predict the next token given the previous ones. In practice, padding tokens are masked out during loss computation.\n\n**Supervised Fine-Tuning with TRL (Transformer Reinforcement Learning)**\n\n**TRL** is the go-to toolkit for training language models, built specifically for instruction tuning and alignment. It's what we'll use throughout this course.\n\n**Why TRL?**\n\n- Production ready: Used by major organizations and research labs.\n\n- Comprehensive: Supports SFT, DPO, ORPO, PPO, and more advanced techniques.\n\n- Efficient: Optimized for memory usage and training speed.\n\n- Flexible: Works with any Hugging Face model.\n\n- CLI support: Command-line tools for scalable training workflows.\n\n**Key Components**\n\n- **SFTTrainer**: The core class for supervised fine-tuning\n\n- **SFTConfig**: Configuration management for training parameters\n\n- **CLI Tools**: Command-line interface for production workflows\n\n- **Integration**: Seamless integration with Hugging Face Hub, Trackio, Weights & Biases, and more\n\n**TRL's Architecture**\n\nTRL is built on top of the Hugging Face ecosystem:\n\n- Transformers: Model loading and inference.\n\n- Datasets: Data processing and management.\n\n- Accelerate: Distributed training and optimization.\n\n- PEFT: Parameter-efficient fine-tuning (LoRA, QLoRA).\n\nThis integrated approach means you get all the benefits of the Hugging Face ecosystem while using state-of-the-art training techniques.\n\n**Tip**\n\nTRL versus other training libraries:\n\n- TRL: Specialized for LLM training, built for instruction tuning.\n\n- Transformers Trainer: General purpose, suitable for basic fine-tuning.\n\n- DeepSpeed: Focuses on large-scale distributed training.\n\n- Accelerate: Provides low-level distributed training primitives.\n\nTRL provides the best balance of ease-of-use and advanced features for SFT. For more details on training approaches, see the Hugging Face LLM Course.",
+          "resources": [
+            {
+              "label": "Hugging Face LLM Course",
+              "url": "https://huggingface.co/learn/llm-course/en/chapter11/3"
+            }
+          ]
+        },
+        {
+          "id": "supervised-fine-tuning-18",
+          "title": "Hands-On: Your First SmolLM3 Fine-Tune",
+          "transcript": "**Hands-On: Your First SmolLM3 Fine-Tune**\n\nReady to put theory into practice? Here's a preview of what you'll build in the exercises. You can use either Python or CLI approach:",
+          "resources": [],
+          "code": "from transformers import AutoModelForCausalLM, AutoTokenizer\nfrom trl import SFTTrainer, SFTConfig\nfrom datasets import load_dataset\nimport trackio as wandb\n\n# Initialize experiment tracking\nwandb.init(project=\"smollm3-sft\", name=\"my-first-sft-run\")\n\n# Load SmolLM3 base model\nmodel = AutoModelForCausalLM.from_pretrained(\"HuggingFaceTB/SmolLM3-3B-Base\")\ntokenizer = AutoTokenizer.from_pretrained(\"HuggingFaceTB/SmolLM3-3B-Base\")\n\n# Load SmolTalk2 dataset\ndataset = load_dataset(\"HuggingFaceTB/smoltalk2_everyday_convs_think\")\n\n# Configure training with Trackio integration\nconfig = SFTConfig(\n    output_dir=\"./smollm3-finetuned\",\n    per_device_train_batch_size=4,\n    learning_rate=5e-5,\n    max_steps=1000,\n    report_to=\"trackio\",  # Enable Trackio logging\n)\n\n# Train!\ntrainer = SFTTrainer(\n    model=model,\n    train_dataset=dataset[\"train\"],\n    args=config,\n)\ntrainer.train()",
+          "codeLanguage": "python"
+        },
+        {
+          "id": "supervised-fine-tuning-19",
+          "title": "Hands-On: Your First SmolLM3 Fine-Tune (Part 2)",
+          "transcript": "Hands-On: Your First SmolLM3 Fine-Tune.",
+          "resources": [],
+          "code": "# Fine-tune SmolLM3 using TRL CLI with Trackio tracking\ntrl sft \\\n    --model_name_or_path HuggingFaceTB/SmolLM3-3B-Base \\\n    --dataset_name HuggingFaceTB/smoltalk2_everyday_convs_think \\\n    --output_dir ./smollm3-sft-model \\\n    --per_device_train_batch_size 4 \\\n    --learning_rate 5e-5 \\\n    --max_steps 1000 \\\n    --logging_steps 50 \\\n    --save_steps 200 \\\n    --report_to trackio \\\n    --push_to_hub \\\n    --hub_model_id your-username/smollm3-custom",
+          "codeLanguage": "shellscript"
+        },
+        {
+          "id": "supervised-fine-tuning-20",
+          "title": "Severless Training Options",
+          "transcript": "**Severless Training Options**\n\nWhile you can train models locally, cloud infrastructure offers significant advantages for SFT training. For users who want to skip the complexity of GPU setup and environment management, **Hugging Face Jobs** provides a seamless solution.\n\nSee Training with Hugging Face Jobs for fully managed cloud infrastructure with high-end GPUs, automatic scaling, and integrated monitoring.\n\n**Key Takeaways**\n\n- **SFT is Essential**: It's the bridge between base models and instruction-following assistants\n\n- **Data Quality Matters**: High-quality datasets lead to better fine-tuned models - invest time in curation\n\n- **Monitor Carefully**: Watch both loss curves and actual outputs to catch issues early\n\n- **TRL Simplifies Everything**: From research to production, TRL provides the tools you need\n\n- **SmolLM3 is Perfect for Learning**: Powerful enough to be useful, small enough to be accessible\n\n- **Multiple Approaches**: Both programmatic and CLI workflows for different use cases\n\n**Tip**\n\n🎓 **Continue Learning**: This introduction covers the fundamentals, but SFT is a deep topic. For more advanced techniques, evaluation methods, and troubleshooting tips, explore the Hugging Face LLM Course which provides comprehensive coverage of modern LLM training techniques.",
+          "resources": [
+            {
+              "label": "Training with Hugging Face Jobs",
+              "url": "https://github.com/huggingface/smol-course/blob/b712705327d1204353a1209e991334d441b4de7e/units/en/unit1/5.md"
+            },
+            {
+              "label": "Hugging Face LLM Course",
+              "url": "https://huggingface.co/learn/llm-course/en/chapter11/3?fw=pt"
+            }
+          ]
+        },
+        {
+          "id": "supervised-fine-tuning-21",
+          "title": "Next Steps",
+          "transcript": "**Next Steps**\n\nNow that you understand the theory, choose your training approach:\n\nTraining with Hugging Face Jobs - Use cloud infrastructure for training Hands-On Exercises - Fine-tune your own SmolLM3 model locally or in the cloud\n\n**Resources and Further Reading**\n\n- Training with Hugging Face Jobs - Cloud-based training with managed infrastructure\n\n- Trackio Documentation - Free, lightweight experiment tracking\n\n- TRL Documentation - Comprehensive guide to all TRL features\n\n- SFTTrainer API Reference - Detailed parameter documentation\n\n- SmolTalk2 Dataset - The dataset that trained SmolLM3\n\n- SmolLM3 Model Card - Official model documentation\n\n- TRL CLI Documentation - Command-line interface guide",
+          "resources": [
+            {
+              "label": "Training with Hugging Face Jobs",
+              "url": "https://github.com/huggingface/smol-course/blob/b712705327d1204353a1209e991334d441b4de7e/units/en/unit1/5.md"
+            },
+            {
+              "label": "Hands-On Exercises",
+              "url": "https://github.com/huggingface/smol-course/blob/b712705327d1204353a1209e991334d441b4de7e/units/en/unit1/4.md"
+            },
+            {
+              "label": "Trackio Documentation",
+              "url": "https://huggingface.co/docs/trackio"
+            },
+            {
+              "label": "TRL Documentation",
+              "url": "https://huggingface.co/docs/trl"
+            },
+            {
+              "label": "SFTTrainer API Reference",
+              "url": "https://huggingface.co/docs/trl/sft_trainer"
+            },
+            {
+              "label": "SmolTalk2 Dataset",
+              "url": "https://huggingface.co/datasets/HuggingFaceTB/smoltalk2"
+            },
+            {
+              "label": "SmolLM3 Model Card",
+              "url": "https://huggingface.co/HuggingFaceTB/SmolLM3-3B"
+            },
+            {
+              "label": "TRL CLI Documentation",
+              "url": "https://huggingface.co/docs/trl/clis"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lora-and-peft",
+      "title": "LoRA and PEFT",
+      "sections": [
+        {
+          "id": "lora-and-peft-01",
+          "title": "LoRA and PEFT: Efficient Fine-Tuning",
+          "transcript": "**LoRA and PEFT: Efficient Fine-Tuning**\n\nParameter-Efficient Fine-Tuning (PEFT) lets you adapt large models by training a small number of additional parameters while keeping the base model frozen. The most widely used PEFT method is LoRA (Low-Rank Adaptation), which injects trainable low-rank updates into linear layers. This often reduces trainable parameters by ~90% while preserving performance.\n\n**When to use PEFT**\n\n- You have limited compute or memory budget\n\n- You need to quickly adapt a base model to multiple tasks/domains\n\n- You want fast iteration and small artifacts (adapter weights are usually a few MB)\n\n**Understanding LoRA**\n\nLoRA has become the most widely adopted PEFT method. It works by adding small rank decomposition matrices to the attention weights, typically reducing trainable parameters by about 90%.\n\nLoRA (Low-Rank Adaptation) is a parameter-efficient fine-tuning technique that freezes the pre-trained model weights and injects trainable rank decomposition matrices into the model's layers. Instead of training all model parameters during fine-tuning, LoRA decomposes the weight updates into smaller matrices through low-rank decomposition, significantly reducing the number of trainable parameters while maintaining model performance. For example, when applied to GPT-3 175B, LoRA reduced trainable parameters by 10,000x and GPU memory requirements by 3x compared to full fine-tuning. You can read more about LoRA in the LoRA paper.\n\nLoRA works by adding pairs of rank decomposition matrices to transformer layers, typically focusing on attention weights. During inference, these adapter weights can be merged with the base model, resulting in no additional latency overhead. LoRA is particularly useful for adapting large language models to specific tasks or domains while keeping resource requirements manageable.",
+          "resources": [
+            {
+              "label": "Original lesson",
+              "url": "https://github.com/huggingface/smol-course/blob/b712705327d1204353a1209e991334d441b4de7e/units/en/unit1/3a.md"
+            },
+            {
+              "label": "LoRA paper",
+              "url": "https://huggingface.co/papers/2106.09685"
+            }
+          ]
+        },
+        {
+          "id": "lora-and-peft-02",
+          "title": "Loading LoRA Adapters",
+          "transcript": "**Loading LoRA Adapters**\n\nAdapters can be loaded onto a pretrained model with load_adapter(), which is useful for trying out different adapters whose weights aren’t merged. Set the active adapter weights with the set_adapter() function. To return the base model, you could use unload() to unload all of the LoRA modules. This makes it easy to switch between different task-specific weights.",
+          "resources": [],
+          "code": "from transformers import AutoModelForCausalLM\nfrom peft import PeftModel\n\nbase_model = AutoModelForCausalLM.from_pretrained(\"<base_model_name>\")\npeft_model_id = \"<peft_adapter_id>\"\nmodel = PeftModel.from_pretrained(base_model, peft_model_id)",
+          "codeLanguage": "python"
+        },
+        {
+          "id": "lora-and-peft-03",
+          "title": "Merging LoRA Adapters",
+          "transcript": "**Merging LoRA Adapters**\n\nAfter training with LoRA, you might want to merge the adapter weights back into the base model for easier deployment. This creates a single model with the combined weights, eliminating the need to load adapters separately during inference.\n\nThe merging process requires attention to memory management and precision. Since you'll need to load both the base model and adapter weights simultaneously, ensure sufficient GPU/CPU memory is available. Using `device_map=\"auto\"` in `transformers` will help with automatic memory management. Maintain consistent precision (e.g., float16) throughout the process, matching the precision used during training and saving the merged model in the same format for deployment. Before deploying, always validate the merged model by comparing its outputs and performance metrics with the adapter-based version.\n\nAdapters are also be convenient for switching between different tasks or domains. You can load the base model and adapter weights separately. This allows for quick switching between different task-specific weights.\n\n**Tip**\n\nWhen implementing PEFT methods, start with small rank values (4-8) for LoRA and monitor training loss. Use validation sets to prevent overfitting and compare results with full fine-tuning baselines when possible. The effectiveness of different methods can vary by task, so experimentation is key.",
+          "resources": [
+            {
+              "label": "lora_load_adapter",
+              "url": "https://huggingface.co/datasets/smol-course/images/resolve/main/lora_adapter.png"
+            }
+          ]
+        },
+        {
+          "id": "lora-and-peft-04",
+          "title": "OLoRA",
+          "transcript": "**OLoRA**\n\nOLoRA utilizes QR decomposition to initialize the LoRA adapters. OLoRA translates the base weights of the model by a factor of their QR decompositions, i.e., it mutates the weights before performing any training on them. This approach significantly improves stability, accelerates convergence speed, and ultimately achieves superior performance.\n\n**Using TRL with PEFT**\n\nPEFT methods can be combined with TRL (Transformers Reinforcement Learning) for efficient fine-tuning. This integration is particularly useful for RLHF (Reinforcement Learning from Human Feedback) as it reduces memory requirements.",
+          "resources": [
+            {
+              "label": "OLoRA",
+              "url": "https://huggingface.co/papers/2406.01775"
+            }
+          ],
+          "code": "from peft import LoraConfig\nfrom trl import SFTTrainer\n\n# Load model with PEFT config\nlora_config = LoraConfig(\n    r=16,\n    lora_alpha=32,\n    lora_dropout=0.05,\n    bias=\"none\",\n    task_type=\"CAUSAL_LM\"\n)\n\ntrainer = SFTTrainer(\n    model=\"your-model-name\",\n    train_dataset=dataset[\"train\"]\n    peft_config=lora_config\n)",
+          "codeLanguage": "python"
+        },
+        {
+          "id": "lora-and-peft-05",
+          "title": "Basic Merging Implementation",
+          "transcript": "**Basic Merging Implementation**\n\nAfter training a LoRA adapter, you can merge the adapter weights back into the base model. Here's how to do it:",
+          "resources": [],
+          "code": "import torch\nfrom transformers import AutoModelForCausalLM\nfrom peft import PeftModel\n\n# 1. Load the base model\nbase_model = AutoModelForCausalLM.from_pretrained(\n    \"base_model_name\",\n    dtype=torch.bfloat16,\n    device_map=\"auto\"\n)\n\n# 2. Load the PEFT model with adapter\npeft_model = PeftModel.from_pretrained(\n    base_model,\n    \"path/to/adapter\",\n    dtype=torch.bfloat16\n)\n\n# 3. Merge adapter weights with base model\ntry:\n    merged_model = peft_model.merge_and_unload()\nexcept RuntimeError as e:\n    print(f\"Merging failed: {e}\")\n    # Implement fallback strategy or memory optimization\n\n# 4. Save the merged model\nmerged_model.save_pretrained(\"path/to/save/merged_model\")",
+          "codeLanguage": "python"
+        },
+        {
+          "id": "lora-and-peft-06",
+          "title": "Basic Merging Implementation (Part 2)",
+          "transcript": "If you encounter size discrepancies in the saved model, ensure you're also saving the tokenizer:",
+          "resources": [],
+          "code": "# Save both model and tokenizer\ntokenizer = AutoTokenizer.from_pretrained(\"base_model_name\")\nmerged_model.save_pretrained(\"path/to/save/merged_model\")\ntokenizer.save_pretrained(\"path/to/save/merged_model\")",
+          "codeLanguage": "python"
+        },
+        {
+          "id": "lora-and-peft-07",
+          "title": "Quick start with TRL + LoRA",
+          "transcript": "**Quick start with TRL + LoRA**\n\nThe TRL `SFTTrainer` integrates natively with PEFT. Define a `LoraConfig`, pass it to the trainer, and train only the adapter weights.",
+          "resources": [],
+          "code": "from peft import LoraConfig\nfrom trl import SFTTrainer, SFTConfig\n\n# 1) Configure LoRA\npeft_config = LoraConfig(\n    r=8,\n    lora_alpha=16,\n    lora_dropout=0.05,\n    bias=\"none\",\n    task_type=\"CAUSAL_LM\",\n)\n\n# 2) Create trainer (example)\ntrainer = SFTTrainer(\n    model=model,\n    args=SFTConfig(output_dir=\"lora-adapter\", num_train_epochs=1, per_device_train_batch_size=2, packing=True),\n    train_dataset=dataset[\"train\"],\n    peft_config=peft_config,\n)\ntrainer.train()",
+          "codeLanguage": "python"
+        },
+        {
+          "id": "lora-and-peft-08",
+          "title": "Resources",
+          "transcript": "After training, you can either:\n\n- Load adapters at inference time alongside the base model, or\n\n- Merge adapters into the base model for simplified deployment.\n\n**Resources**\n\n- LoRA: Low-Rank Adaptation of Large Language Models\n\n- PEFT Documentation\n\n- Hugging Face blog post on PEFT",
+          "resources": [
+            {
+              "label": "LoRA: Low-Rank Adaptation of Large Language Models",
+              "url": "https://huggingface.co/papers/2106.09685"
+            },
+            {
+              "label": "PEFT Documentation",
+              "url": "https://huggingface.co/docs/peft"
+            },
+            {
+              "label": "Hugging Face blog post on PEFT",
+              "url": "https://huggingface.co/blog/peft"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "practical-exercises",
+      "title": "Practical Exercises",
+      "sections": [
+        {
+          "id": "practical-exercises-01",
+          "title": "Hands-On Exercises: Fine-Tuning SmolLM3",
+          "transcript": "**Hands-On Exercises: Fine-Tuning SmolLM3**\n\n- Google Colab\n\nWelcome to the practical section! Here you'll apply everything you've learned about chat templates and supervised fine-tuning using SmolLM3. These exercises progress from basic concepts to advanced techniques, giving you real-world experience with instruction tuning.\n\n**Learning Objectives**\n\nBy completing these exercises, you will:\n\n- Master SmolLM3's chat template system\n\n- Fine-tune SmolLM3 on real datasets using both Python APIs and CLI tools\n\n- Work with the SmolTalk2 dataset that was used to train the original model\n\n- Compare base model vs fine-tuned model performance\n\n- Deploy your models to Hugging Face Hub\n\n- Understand production workflows for scaling fine-tuning\n\n**Exercise 1: Exploring SmolLM3's Chat Templates**\n\n**Objective**: Understand how SmolLM3 handles different conversation formats and reasoning modes.\n\nSmolLM3 is a hybrid reasoning model which can follow instructions or generated tokens that 'reason' on a complex problem. When post-trained effectively, the model will reason on hard problems and generate direct responses on easy problems.\n\n**Environment Setup**\n\n**Warning**\n\n- You need a GPU with at least 8GB VRAM for training. CPU/MPS can run formatting and dataset exploration, but training larger models will likely fail.\n\n- First run will download several GB of model weights; ensure 15GB+ free disk and a stable connection.\n\n- If you need access to private repos, authenticate with Hugging Face Hub via `login()`.\n\nLet's start by setting up our environment.",
+          "resources": [
+            {
+              "label": "Original lesson",
+              "url": "https://github.com/huggingface/smol-course/blob/b712705327d1204353a1209e991334d441b4de7e/units/en/unit1/4.md"
+            },
+            {
+              "label": "Google Colab",
+              "url": "https://colab.research.google.com/github/huggingface/smol-course/blob/main/notebooks/1/4.ipynb"
+            }
+          ],
+          "code": "# Install required packages (run in Colab or your environment)\npip install \"transformers>=4.36.0\" \"trl>=0.7.0\" \"datasets>=2.14.0\" \"torch>=2.0.0\"\npip install \"accelerate>=0.24.0\" \"peft>=0.7.0\" \"trackio\"",
+          "codeLanguage": "shellscript"
+        },
+        {
+          "id": "practical-exercises-02",
+          "title": "Environment Setup",
+          "transcript": "Then, let's import the necessary libraries and set up the accelerator device. below we validate whether we're using a Nvidia GPU, an Apple Metal accelerator or the CPU. In reality, we can't train models on the CPU, so we'll use an accelerator.",
+          "resources": [],
+          "code": "# Import necessary libraries\nimport torch\nfrom transformers import AutoModelForCausalLM, AutoTokenizer, pipeline\nfrom datasets import load_dataset\nimport json\nfrom typing import Optional, Dict, Any\n\nif torch.cuda.is_available():\n    device = \"cuda\"\n    print(f\"Using CUDA GPU: {torch.cuda.get_device_name()}\")\n    print(f\"GPU memory: {torch.cuda.get_device_properties(0).total_memory / 1e9:.1f}GB\")\nelif hasattr(torch.backends, 'mps') and torch.backends.mps.is_available():\n    device = \"mps\"\n    print(\"Using Apple MPS\")\nelse:\n    device = \"cpu\"\n    print(\"Using CPU - you will need to use a GPU to train models\")\n\n# Authenticate with Hugging Face (optional, for private models)\nfrom huggingface_hub import login\n# login()  # Uncomment if you need to access private models",
+          "codeLanguage": "python"
+        },
+        {
+          "id": "practical-exercises-03",
+          "title": "Environment Setup (Part 2)",
+          "transcript": "Take a note of the device you're using and your available GPU memory. If this is below 8GB, you will not be able to do some exercises.\n\n**Output**",
+          "resources": [],
+          "code": "Using CUDA GPU: NVIDIA A100-SXM4-40GB\nGPU memory: 42.5GB",
+          "codeLanguage": "text"
+        },
+        {
+          "id": "practical-exercises-04",
+          "title": "Load SmolLM3 Models",
+          "transcript": "**Load SmolLM3 Models**\n\nNow let's load the base and instruct models for comparison.",
+          "resources": [],
+          "code": "# Load both base and instruct models for comparison\nbase_model_name = \"HuggingFaceTB/SmolLM3-3B-Base\"\ninstruct_model_name = \"HuggingFaceTB/SmolLM3-3B\"\n\n# Load tokenizers\nbase_tokenizer = AutoTokenizer.from_pretrained(base_model_name)\ninstruct_tokenizer = AutoTokenizer.from_pretrained(instruct_model_name)\n\n# Load models (use smaller precision for memory efficiency)\nbase_model = AutoModelForCausalLM.from_pretrained(\n    base_model_name,\n    dtype=torch.bfloat16,\n    device_map=\"auto\"\n)\n\ninstruct_model = AutoModelForCausalLM.from_pretrained(\n    instruct_model_name,\n    dtype=torch.bfloat16,\n    device_map=\"auto\"\n)\n\nprint(\"Models loaded successfully!\")",
+          "codeLanguage": "python"
+        },
+        {
+          "id": "practical-exercises-05",
+          "title": "Load SmolLM3 Models (Part 2)",
+          "transcript": "This will download the models and tokenizers to your local machine from the Hugging Face Hub. This includes the model's parameter weights, tokenizer, and other model configuration defined by the model authors.\n\n**Output**\n\nYou should see green bars loading the model weights. This may take a few minutes.",
+          "resources": [],
+          "code": "tokenizer_config.json: \n 50.4k/? [00:00<00:00, 5.09MB/s]\ntokenizer.json: 100%\n 17.2M/17.2M [00:02<00:00, 10.7MB/s]\nspecial_tokens_map.json: 100%\n 151/151 [00:00<00:00, 21.5kB/s]\ntokenizer_config.json: \n 50.4k/? [00:00<00:00, 5.45MB/s]\ntokenizer.json: 100%\n 17.2M/17.2M [00:00<00:00, 472kB/s]\nspecial_tokens_map.json: 100%\n 289/289 [00:00<00:00, 35.0kB/s]\nchat_template.jinja: \n 5.60k/? [00:00<00:00, 577kB/s]\nconfig.json: 100%\n 943/943 [00:00<00:00, 121kB/s]\nmodel.safetensors.index.json: \n 26.9k/? [00:00<00:00, 2.81MB/s]\nFetching 2 files: 100%\n 2/2 [00:32<00:00, 32.11s/it]\nmodel-00001-of-00002.safetensors: 100%\n 4.97G/4.97G [00:31<00:00, 247MB/s]\nmodel-00002-of-00002.safetensors: 100%\n 1.18G/1.18G [00:17<00:00, 57.2MB/s]\nLoading checkpoint shards: 100%\n 2/2 [00:01<00:00,  1.18it/s]\ngeneration_config.json: 100%\n 126/126 [00:00<00:00, 17.1kB/s]\nconfig.json: \n 1.92k/? [00:00<00:00, 229kB/s]\nmodel.safetensors.index.json: \n 26.9k/? [00:00<00:00, 3.14MB/s]\nFetching 2 files: 100%\n 2/2 [00:32<00:00, 32.38s/it]\nmodel-00002-of-00002.safetensors: 100%\n 1.18G/1.18G [00:17<00:00, 92.1MB/s]\nmodel-00001-of-00002.safetensors: 100%\n 4.97G/4.97G [00:31<00:00, 182MB/s]\nLoading checkpoint shards: 100%\n 2/2 [00:01<00:00,  1.14it/s]\ngeneration_config.json: 100%\n 182/182 [00:00<00:00, 21.0kB/s]\nModels loaded successfully!",
+          "codeLanguage": "text"
+        },
+        {
+          "id": "practical-exercises-06",
+          "title": "Explore Chat Template Formatting",
+          "transcript": "**Explore Chat Template Formatting**\n\nNow let's explore the chat template formatting. We will create different types of conversations to test.",
+          "resources": [],
+          "code": "# Create different types of conversations to test\nconversations = {\n    \"simple_qa\": [\n        {\"role\": \"user\", \"content\": \"What is machine learning?\"},\n    ],\n    \n    \"with_system\": [\n        {\"role\": \"system\", \"content\": \"You are a helpful AI assistant specialized in explaining technical concepts clearly.\"},\n        {\"role\": \"user\", \"content\": \"What is machine learning?\"},\n    ],\n    \n    \"multi_turn\": [\n        {\"role\": \"system\", \"content\": \"You are a math tutor.\"},\n        {\"role\": \"user\", \"content\": \"What is calculus?\"},\n        {\"role\": \"assistant\", \"content\": \"Calculus is a branch of mathematics that deals with rates of change and accumulation of quantities.\"},\n        {\"role\": \"user\", \"content\": \"Can you give me a simple example?\"},\n    ],\n    \n    \"reasoning_task\": [\n        {\"role\": \"user\", \"content\": \"Solve step by step: If a train travels 120 miles in 2 hours, what is its average speed?\"},\n    ]\n}\n\nfor conv_type, messages in conversations.items():\n    print(f\"--- {conv_type.upper()} ---\")\n    \n    # Format without generation prompt (for completed conversations)\n    formatted_complete = instruct_tokenizer.apply_chat_template(\n        messages, \n        tokenize=False, \n        add_generation_prompt=False\n    )\n    \n    # Format with generation prompt (for inference)\n    formatted_prompt = instruct_tokenizer.apply_chat_template(\n        messages, \n        tokenize=False, \n        add_generation_prompt=True\n    )\n    \n    print(\"Complete conversation format:\")\n    print(formatted_complete)\n    print(\"\\nWith generation prompt:\")\n    print(formatted_prompt)\n    print(\"\\n\" + \"=\"*50 + \"\\n\")",
+          "codeLanguage": "python"
+        },
+        {
+          "id": "practical-exercises-07",
+          "title": "Explore Chat Template Formatting (Part 2)",
+          "transcript": "**Output**",
+          "resources": [],
+          "code": "--- SIMPLE_QA ---\nComplete conversation format:\n<|im_start|>system\n## Metadata\n\nKnowledge Cutoff Date: June 2025\nToday Date: 03 September 2025\nReasoning Mode: /no_think\n\n## Custom Instructions\n\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face.\n\n<|im_start|>user\nWhat is machine learning?<|im_end|>\n\n\nWith generation prompt:\n<|im_start|>system\n## Metadata\n\nKnowledge Cutoff Date: June 2025\nToday Date: 03 September 2025\nReasoning Mode: /no_think\n\n## Custom Instructions\n\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face.\n\n<|im_start|>user\nWhat is machine learning?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n\n==================================================\n\n--- WITH_SYSTEM ---\nComplete conversation format:\n<|im_start|>system\n## Metadata\n\nKnowledge Cutoff Date: June 2025\nToday Date: 03 September 2025\nReasoning Mode: /no_think\n\n## Custom Instructions\n\nYou are a helpful AI assistant specialized in explaining technical concepts clearly.\n\n<|im_start|>user\nWhat is machine learning?<|im_end|>\n\n\nWith generation prompt:\n<|im_start|>system\n## Metadata\n\nKnowledge Cutoff Date: June 2025\nToday Date: 03 September 2025\nReasoning Mode: /no_think\n\n## Custom Instructions\n\nYou are a helpful AI assistant specialized in explaining technical concepts clearly.\n\n<|im_start|>user\nWhat is machine learning?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n\n==================================================\n\n--- MULTI_TURN ---\nComplete conversation format:\n<|im_start|>system\n## Metadata\n\nKnowledge Cutoff Date: June 2025\nToday Date: 03 September 2025\nReasoning Mode: /no_think\n\n## Custom Instructions\n\nYou are a math tutor.\n\n<|im_start|>user\nWhat is calculus?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\nCalculus is a branch of mathematics that deals with rates of change and accumulation of quantities.<|im_end|>\n<|im_start|>user\nCan you give me a simple example?<|im_end|>\n\n\nWith generation prompt:\n<|im_start|>system\n## Metadata\n\nKnowledge Cutoff Date: June 2025\nToday Date: 03 September 2025\nReasoning Mode: /no_think\n\n## Custom Instructions\n\nYou are a math tutor.\n\n<|im_start|>user\nWhat is calculus?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\nCalculus is a branch of mathematics that deals with rates of change and accumulation of quantities.<|im_end|>\n<|im_start|>user\nCan you give me a simple example?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n\n==================================================\n\n--- REASONING_TASK ---\nComplete conversation format:\n<|im_start|>system\n## Metadata\n\nKnowledge Cutoff Date: June 2025\nToday Date: 03 September 2025\nReasoning Mode: /think\n\n## Custom Instructions\n\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face. Your role as an assistant involves thoroughly exploring questions through a systematic thinking process before providing the final precise and accurate solutions. This requires engaging in a comprehensive cycle of analysis, summarizing, exploration, reassessment, reflection, backtracking, and iteration to develop well-considered thinking process. Please structure your response into two main sections: Thought and Solution using the specified format: <think> Thought section </think> Solution section. In the Thought section, detail your reasoning process in steps. Each step should include detailed considerations such as analysing questions, summarizing relevant findings, brainstorming new ideas, verifying the accuracy of the current steps, refining any errors, and revisiting previous steps. In the Solution section, based on various attempts, explorations, and reflections from the Thought section, systematically present the final solution that you deem correct. The Solution section should be logical, accurate, and concise and detail necessary steps needed to reach the conclusion.\n\n<|im_start|>user\nSolve step by step: If a train travels 120 miles in 2 hours, what is its average speed?<|im_end|>\n\n\nWith generation prompt:\n<|im_start|>system\n## Metadata\n\nKnowledge Cutoff Date: June 2025\nToday Date: 03 September 2025\nReasoning Mode: /think\n\n## Custom Instructions\n\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face. Your role as an assistant involves thoroughly exploring questions through a systematic thinking process before providing the final precise and accurate solutions. This requires engaging in a comprehensive cycle of analysis, summarizing, exploration, reassessment, reflection, backtracking, and iteration to develop well-considered thinking process. Please structure your response into two main sections: Thought and Solution using the specified format: <think> Thought section </think> Solution section. In the Thought section, detail your reasoning process in steps. Each step should include detailed considerations such as analysing questions, summarizing relevant findings, brainstorming new ideas, verifying the accuracy of the current steps, refining any errors, and revisiting previous steps. In the Solution section, based on various attempts, explorations, and reflections from the Thought section, systematically present the final solution that you deem correct. The Solution section should be logical, accurate, and concise and detail necessary steps needed to reach the conclusion.\n\n<|im_start|>user\nSolve step by step: If a train travels 120 miles in 2 hours, what is its average speed?<|im_end|>\n<|im_start|>assistant\n\n\n==================================================",
+          "codeLanguage": "text"
+        },
+        {
+          "id": "practical-exercises-08",
+          "title": "Compare Base vs Instruct Model Responses",
+          "transcript": "**Compare Base vs Instruct Model Responses**\n\nIn this section, we run the same prompt through the base and instruct variants to observe formatting differences and how the chat template impacts generation quality and style.",
+          "resources": [],
+          "code": "# Test the same prompt on both models\ntest_prompt = \"Explain quantum computing in simple terms.\"\n\n# Prepare the prompt for base model (no chat template)\nbase_inputs = base_tokenizer(test_prompt, return_tensors=\"pt\").to(device)\n\n# Prepare the prompt for instruct model (with chat template)\ninstruct_messages = [{\"role\": \"user\", \"content\": test_prompt}]\ninstruct_formatted = instruct_tokenizer.apply_chat_template(\n    instruct_messages, \n    tokenize=False, \n    add_generation_prompt=True\n)\ninstruct_inputs = instruct_tokenizer(instruct_formatted, return_tensors=\"pt\").to(device)\n\n# Generate responses\nprint(\"=== Model comparison ===\\n\")\n\nprint(\"🤖 BASE MODEL RESPONSE:\")\nwith torch.no_grad():\n    base_outputs = base_model.generate(\n        **base_inputs,\n        max_new_tokens=150,\n        temperature=0.7,\n        do_sample=True,\n        pad_token_id=base_tokenizer.eos_token_id\n    )\n    base_response = base_tokenizer.decode(base_outputs[0], skip_special_tokens=True)\n    print(base_response[len(test_prompt):])  # Show only the generated part\n\nprint(\"\\n\" + \"=\"*50)\nprint(\"Instruct model response:\")\nwith torch.no_grad():\n    instruct_outputs = instruct_model.generate(\n        **instruct_inputs,\n        max_new_tokens=150,\n        temperature=0.7,\n        do_sample=True,\n        pad_token_id=instruct_tokenizer.eos_token_id\n    )\n    instruct_response = instruct_tokenizer.decode(instruct_outputs[0], skip_special_tokens=True)\n    # Extract only the assistant's response\n    assistant_start = instruct_response.find(\"<|im_start|>assistant\\n\") + len(\"<|im_start|>assistant\\n\")\n    assistant_response = instruct_response[assistant_start:].split(\"<|im_end|>\")[0]\n    print(assistant_response)",
+          "codeLanguage": "python"
+        },
+        {
+          "id": "practical-exercises-09",
+          "title": "Compare Base vs Instruct Model Responses (Part 2)",
+          "transcript": "If we dive into the out put below, we can see the differences between the base model and the instruct model. In short, the base model continues the string, while the instruct model uses the chat template. For example, the base model starts with `\" What are the differences between the classical bit and the quantum bit?\"`, while the instruct model starts by answering the question: `\"Quantum computing is a type of computing that uses quantum bits\"`.\n\n**Output**",
+          "resources": [],
+          "code": "=== Model comparison ===\n\n🤖 BASE MODEL RESPONSE:\n Why is it thought to be superior to our current technology? How is it superior? What is it's limit?\nQuantum computing is based on the fact that in quantum mechanics, a particle can be in multiple states at the same time. This is called superposition. But a single particle can not be in multiple locations at the same time. That is called entanglement. So, how can you have a particle in multiple locations at the same time? Quantum mechanics says that if you measure the location of a particle, it will randomly jump to a particular location. So, if you have 1000 particles, you can have each particle in 1000 different locations at the same time.\nThis is very useful for solving problems. For example\n\n==================================================\nInstruct model response:\nnowledge Cutoff Date: June 2025\nToday Date: 03 September 2025\nReasoning Mode: /no_think\n\n## Custom Instructions\n\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face.\n\nuser\nExplain quantum computing in simple terms.\nassistant\n<think>\n\n</think>\nQuantum computing is a type of computing that uses quantum bits, or qubits, to perform calculations. In traditional computers, we use bits, which can be either 0 or 1. But in quantum computing, we use qubits that can exist in multiple states at once, like both 0 and 1 simultaneously.\n\nThink of it like flipping a coin. A regular coin can land on either heads or tails, but a quantum coin can land on both heads and tails at the same time. This property is called superposition.\n\nAnother unique aspect of quantum computing is entanglement. Imagine two coins that are linked together. If one coin lands on heads, the other coin will always land on tails, no matter how far apart they are",
+          "codeLanguage": "text"
+        },
+        {
+          "id": "practical-exercises-10",
+          "title": "Test Dual-Mode Reasoning",
+          "transcript": "**Test Dual-Mode Reasoning**\n\nHere we probe SmolLM3's reasoning mode with math and proportionality problems, keeping temperature low for consistency and extracting only the assistant's response from the chat-formatted output.",
+          "resources": [],
+          "code": "# Test SmolLM3's reasoning capabilities\nreasoning_prompts = [\n    \"What is 15 × 24? Show your work.\",\n    \"A recipe calls for 2 cups of flour for 12 cookies. How much flour is needed for 30 cookies?\",\n    \"If I have $50 and spend $18.75 on lunch and $12.30 on a book, how much money do I have left?\"\n]\n\nprint(\"=== TESTING REASONING CAPABILITIES ===\\n\")\n\nfor i, prompt in enumerate(reasoning_prompts, 1):\n    print(f\"Problem {i}: {prompt}\")\n    \n    messages = [{\"role\": \"user\", \"content\": prompt}]\n    formatted_prompt = instruct_tokenizer.apply_chat_template(\n        messages, tokenize=False, add_generation_prompt=True\n    )\n    inputs = instruct_tokenizer(formatted_prompt, return_tensors=\"pt\").to(device)\n    \n    with torch.no_grad():\n        outputs = instruct_model.generate(\n            **inputs,\n            max_new_tokens=200,\n            temperature=0.3,  # Lower temperature for more consistent reasoning\n            do_sample=True,\n            pad_token_id=instruct_tokenizer.eos_token_id\n        )\n        response = instruct_tokenizer.decode(outputs[0], skip_special_tokens=True)\n        assistant_start = response.find(\"<|im_start|>assistant\\n\") + len(\"<|im_start|>assistant\\n\")\n        assistant_response = response[assistant_start:].split(\"<|im_end|>\")[0]\n        print(f\"Answer: {assistant_response}\")\n    \n    print(\"\\n\" + \"-\"*50 + \"\\n\")",
+          "codeLanguage": "python"
+        },
+        {
+          "id": "practical-exercises-11",
+          "title": "Test Dual-Mode Reasoning (Part 2)",
+          "transcript": "If we dive into the out put below, we can see that the instruct model's hybrid reasoning being applied with the `/no_think` mode. When the mode is activated, the model will enclose thinking process in `<think>` tags. It uses these tokens to explore possible solutions and answer the question. After the thinking process, the model will provide the final answer, which we can extract with the chat template, or string manipulation here.\n\n**Output**",
+          "resources": [],
+          "code": "\n=== TESTING REASONING CAPABILITIES ===\n\nThinking prompt: /no_think\nProblem 1: What is 15 × 24? Show your work.\nAnswer: nowledge Cutoff Date: June 2025\nToday Date: 03 September 2025\nReasoning Mode: /no_think\n\n## Custom Instructions\n\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face.\n\nuser\nWhat is 15 × 24? Show your work.\nassistant\n<think>\n\n</think>\nTo find the product of 15 and 24, we can use the standard multiplication algorithm. Here's how we can do it step by step:",
+          "codeLanguage": "text"
+        },
+        {
+          "id": "practical-exercises-12",
+          "title": "15 × 24",
+          "transcript": "**15 × 24**",
+          "resources": [],
+          "code": "\nFirst, we multiply 15 by 4 (the units digit of 24):",
+          "codeLanguage": "text"
+        },
+        {
+          "id": "practical-exercises-13",
+          "title": "15 × 24 (Part 2)",
+          "transcript": "**15 × 24**\n\n60  (15 × 4)",
+          "resources": [],
+          "code": "\nNext, we multiply 15 by 20 (the tens digit of 24, shifted one place to the left):",
+          "codeLanguage": "text"
+        },
+        {
+          "id": "practical-exercises-14",
+          "title": "15 × 24 (Part 3)",
+          "transcript": "**15 × 24**\n\n**60  (15 × 4) 300 (15 × 20)**",
+          "resources": [],
+          "code": "\nNow, we add the two partial products:",
+          "codeLanguage": "text"
+        },
+        {
+          "id": "practical-exercises-15",
+          "title": "15 × 24 (Part 4)",
+          "transcript": "**15 × 24**\n\n**60  (15 × 4) 300 (15 × 20)**\n\n360",
+          "resources": [],
+          "code": "\nSo, 15 × 24 = 360.\n\n--------------------------------------------------\n\nProblem 2: A recipe calls for 2 cups of flour for 12 cookies. How much flour is needed for 30 cookies?\nAnswer: nowledge Cutoff Date: June 2025\nToday Date: 03 September 2025\nReasoning Mode: /no_think\n\n## Custom Instructions\n\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face.\n\nuser\nA recipe calls for 2 cups of flour for 12 cookies. How much flour is needed for 30 cookies?\nassistant\n<think>\n\n</think>\nTo solve this problem, we need to determine the amount of flour needed per cookie and then multiply that by the number of cookies we want to make.\n\nFirst, let's find out how much flour is needed per cookie. The recipe calls for 2 cups of flour for 12 cookies. To find the amount of flour per cookie, we divide the total amount of flour by the number of cookies:\n\n2 cups / 12 cookies = 1/6 cup per cookie\n\nNow that we know how much flour is needed per cookie, we can multiply that by the number of cookies we want to make (30):\n\n1/6 cup per cookie * 30 cookies = 5 cups\n\nSo, to make 30 cookies, you would need 5 cups of flour.\n\n--------------------------------------------------\n\nProblem 3: If I have $50 and spend $18.75 on lunch and $12.30 on a book, how much money do I have left?\nAnswer: nowledge Cutoff Date: June 2025\nToday Date: 03 September 2025\nReasoning Mode: /no_think\n\n## Custom Instructions\n\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face.\n\nuser\nIf I have $50 and spend $18.75 on lunch and $12.30 on a book, how much money do I have left?\nassistant\n<think>\n\n</think>\nTo find out how much money you have left, you need to subtract the total amount spent from your initial amount.\n\nFirst, calculate the total amount spent on lunch and the book:\n$18.75 (lunch) + $12.30 (book) = $31.05\n\nNow, subtract the total amount spent from your initial amount:\n$50 (initial amount) - $31.05 (total spent) = $18.95\n\nSo, you have $18.95 left.\n\n--------------------------------------------------\n\nThinking prompt: /think\nProblem 1: What is 15 × 24? Show your work.\nAnswer: nowledge Cutoff Date: June 2025\nToday Date: 03 September 2025\nReasoning Mode: /think\n\n## Custom Instructions\n\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face. Your role as an assistant involves thoroughly exploring questions through a systematic thinking process before providing the final precise and accurate solutions. This requires engaging in a comprehensive cycle of analysis, summarizing, exploration, reassessment, reflection, backtracking, and iteration to develop well-considered thinking process. Please structure your response into two main sections: Thought and Solution using the specified format: <think> Thought section </think> Solution section. In the Thought section, detail your reasoning process in steps. Each step should include detailed considerations such as analysing questions, summarizing relevant findings, brainstorming new ideas, verifying the accuracy of the current steps, refining any errors, and revisiting previous steps. In the Solution section, based on various attempts, explorations, and reflections from the Thought section, systematically present the final solution that you deem correct. The Solution section should be logical, accurate, and concise and detail necessary steps needed to reach the conclusion.\n\nuser\nWhat is 15 × 24? Show your work.\nassistant\n<think>\nOkay, let's see. I need to calculate 15 multiplied by 24. Hmm, how do I do that? I remember there are a few methods. Maybe the standard multiplication algorithm? Or maybe breaking it down into smaller parts. Let me try both ways to make sure I get the right answer.\n\nFirst, the standard way. Let me write it out like I'm doing long multiplication. So, 15 times 24. I can think of 24 as 20 + 4. So maybe I can break it down into 15 times 20 plus 15 times 4. That might be easier.\n\nStarting with 15 times 20. Well, 15 times 2 is 30, so adding a zero at the end makes it 300. So 15 × 20 = 300. Got that part.\n\nNow, 15 times 4. Let me calculate that. 15 times 4 is 60. Right? Because 10\n\n--------------------------------------------------\n\nProblem 2: A recipe calls for 2 cups of flour for 12 cookies. How much flour is needed for 30 cookies?\nAnswer: nowledge Cutoff Date: June 2025\nToday Date: 03 September 2025\nReasoning Mode: /think\n\n## Custom Instructions\n\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face. Your role as an assistant involves thoroughly exploring questions through a systematic thinking process before providing the final precise and accurate solutions. This requires engaging in a comprehensive cycle of analysis, summarizing, exploration, reassessment, reflection, backtracking, and iteration to develop well-considered thinking process. Please structure your response into two main sections: Thought and Solution using the specified format: <think> Thought section </think> Solution section. In the Thought section, detail your reasoning process in steps. Each step should include detailed considerations such as analysing questions, summarizing relevant findings, brainstorming new ideas, verifying the accuracy of the current steps, refining any errors, and revisiting previous steps. In the Solution section, based on various attempts, explorations, and reflections from the Thought section, systematically present the final solution that you deem correct. The Solution section should be logical, accurate, and concise and detail necessary steps needed to reach the conclusion.\n\nuser\nA recipe calls for 2 cups of flour for 12 cookies. How much flour is needed for 30 cookies?\nassistant\n<think>\nOkay, so I need to figure out how much flour is needed for 30 cookies if the recipe calls for 2 cups of flour for 12 cookies. Hmm, let's see. I think this is a proportion problem. If 12 cookies require 2 cups, then I need to find out how much flour is needed for 30 cookies. \n\nFirst, maybe I should determine how much flour is needed per cookie. If 12 cookies take 2 cups, then per cookie it would be 2 divided by 12. Let me write that down: 2 cups / 12 cookies. That simplifies to 1/6 cup per cookie. Wait, 2 divided by 12 is 1/6? Let me check that again. 2 divided by 12 is indeed 1/6. Yeah, because 12 divided by 6 is 2, so 2 divided by 12 is 1/6. So each cookie needs \n\n--------------------------------------------------\n\nProblem 3: If I have $50 and spend $18.75 on lunch and $12.30 on a book, how much money do I have left?\nAnswer: nowledge Cutoff Date: June 2025\nToday Date: 03 September 2025\nReasoning Mode: /think\n\n## Custom Instructions\n\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face. Your role as an assistant involves thoroughly exploring questions through a systematic thinking process before providing the final precise and accurate solutions. This requires engaging in a comprehensive cycle of analysis, summarizing, exploration, reassessment, reflection, backtracking, and iteration to develop well-considered thinking process. Please structure your response into two main sections: Thought and Solution using the specified format: <think> Thought section </think> Solution section. In the Thought section, detail your reasoning process in steps. Each step should include detailed considerations such as analysing questions, summarizing relevant findings, brainstorming new ideas, verifying the accuracy of the current steps, refining any errors, and revisiting previous steps. In the Solution section, based on various attempts, explorations, and reflections from the Thought section, systematically present the final solution that you deem correct. The Solution section should be logical, accurate, and concise and detail necessary steps needed to reach the conclusion.\n\nuser\nIf I have $50 and spend $18.75 on lunch and $12.30 on a book, how much money do I have left?\nassistant\n<think>\nOkay, let's see. The problem is about calculating how much money is left after spending on lunch and a book. I need to start with the initial amount of $50 and then subtract the amounts spent on lunch and the book.\n\nFirst, I should add up the total amount spent. The lunch cost $18.75 and the book cost $12.30. To add these two amounts together, I need to make sure they are in the same units, which they already are since both are in dollars. So, adding $18.75 and $12.30. Let me do that step by step.\n\nStarting with the dollars: 18 dollars plus 12 dollars is 30 dollars. Then the cents: 75 cents plus 30 cents is 105 cents. Now, 105 cents is equal to $1.05 because 100 cents make a dollar, so 105 cents is 1 dollar and 5 cents. Therefore, adding the dollars and cents together\n\n--------------------------------------------------",
+          "codeLanguage": "text"
+        },
+        {
+          "id": "practical-exercises-16",
+          "title": "Validation",
+          "transcript": "**Validation**\n\nRun the code above and verify that you can see:\n\n- Different chat template formats for various conversation types\n\n- Clear differences between base model and instruct model responses\n\n- SmolLM3's reasoning capabilities in action\n\n**Exercise 2: Dataset Processing for SFT**\n\n**Objective**: Learn to process and prepare datasets for supervised fine-tuning using SmolTalk2 and other datasets.\n\n**Explore the SmolTalk2 Dataset**\n\nWe load the SmolTalk2 SFT split, inspect its structure and a few samples to understand fields (e.g., `messages`) and available subsets before preparing data for training.",
+          "resources": [],
+          "code": "# Load and explore the SmolTalk2 dataset\nprint(\"=== EXPLORING SMOLTALK2 DATASET ===\\n\")\n\n# Load the SFT subset\ndataset_dict = load_dataset(\"HuggingFaceTB/smoltalk2\", \"SFT\")\nprint(f\"Total splits: {len(dataset_dict)}\")\nprint(f\"Available splits: {list(dataset_dict.keys())}\")\nprint(f\"Number of total rows: {sum([dataset_dict[d].num_rows for d in dataset_dict])}\")\nprint(f\"Dataset structure: {dataset_dict}\")",
+          "codeLanguage": "python"
+        },
+        {
+          "id": "practical-exercises-17",
+          "title": "Explore the SmolTalk2 Dataset",
+          "transcript": "If we dive into the out put below, we can see the structure of the dataset. It has 25 splits, and the total number of rows is 3,383,242.\n\n**Output**",
+          "resources": [],
+          "code": "=== EXPLORING SMOLTALK2 DATASET ===\n\nResolving data files: 100%\n 124/124 [00:00<00:00, 9963.48it/s]\nResolving data files: 100%\n 113/113 [00:00<00:00, 57.54it/s]\nResolving data files: 100%\n 113/113 [00:00<00:00, 114.07it/s]\nLoading dataset shards: 100%\n 105/105 [00:00<00:00, 2570.62it/s]\nTotal splits: 25\nAvailable splits: ['LongAlign_64k_Qwen3_32B_yarn_131k_think', 'OpenThoughts3_1.2M_think', 'aya_dataset_Qwen3_32B_think', 'multi_turn_reasoning_if_think', 's1k_1.1_think', 'smolagents_toolcalling_traces_think', 'smoltalk_everyday_convs_reasoning_Qwen3_32B_think', 'smoltalk_multilingual8_Qwen3_32B_think', 'smoltalk_systemchats_Qwen3_32B_think', 'table_gpt_Qwen3_32B_think', 'LongAlign_64k_context_lang_annotated_lang_6_no_think', 'Mixture_of_Thoughts_science_no_think', 'OpenHermes_2.5_no_think', 'OpenThoughts3_1.2M_no_think_no_think', 'hermes_function_calling_v1_no_think', 'smoltalk_multilingual_8languages_lang_5_no_think', 'smoltalk_smollm3_everyday_conversations_no_think', 'smoltalk_smollm3_explore_instruct_rewriting_no_think', 'smoltalk_smollm3_smol_magpie_ultra_no_think', 'smoltalk_smollm3_smol_rewrite_no_think', 'smoltalk_smollm3_smol_summarize_no_think', 'smoltalk_smollm3_systemchats_30k_no_think', 'table_gpt_no_think', 'tulu_3_sft_personas_instruction_following_no_think', 'xlam_traces_no_think']\nNumber of total rows: 3383242\nDataset structure: DatasetDict({\n    LongAlign_64k_Qwen3_32B_yarn_131k_think: Dataset({\n        features: ['messages', 'chat_template_kwargs', 'source'],\n        num_rows: 7526\n    })\n    OpenThoughts3_1.2M_think: Dataset({\n        features: ['messages', 'chat_template_kwargs', 'source'],\n        num_rows: 1133524\n    })\n    aya_dataset_Qwen3_32B_think: Dataset({\n        features: ['messages', 'chat_template_kwargs', 'source'],\n        num_rows: 15222\n    })\n    multi_turn_reasoning_if_think: Dataset({\n        features: ['messages', 'chat_template_kwargs', 'source'],\n        num_rows: 28217\n    })\n    s1k_1.1_think: Dataset({\n        features: ['messages', 'chat_template_kwargs', 'source'],\n        num_rows: 835\n    })\n    smolagents_toolcalling_traces_think: Dataset({\n        features: ['messages', 'chat_template_kwargs', 'source'],\n        num_rows: 9079\n    })\n    smoltalk_everyday_convs_reasoning_Qwen3_32B_think: Dataset({\n        features: ['messages', 'chat_template_kwargs', 'source'],\n        num_rows: 2057\n    })\n    smoltalk_multilingual8_Qwen3_32B_think: Dataset({\n        features: ['messages', 'chat_template_kwargs', 'source'],\n        num_rows: 244736\n    })\n    smoltalk_systemchats_Qwen3_32B_think: Dataset({\n        features: ['messages', 'chat_template_kwargs', 'source'],\n        num_rows: 27436\n    })\n    table_gpt_Qwen3_32B_think: Dataset({\n        features: ['messages', 'chat_template_kwargs', 'source'],\n        num_rows: 13201\n    })\n    LongAlign_64k_context_lang_annotated_lang_6_no_think: Dataset({\n        features: ['messages', 'chat_template_kwargs', 'source'],\n        num_rows: 6249\n    })\n    Mixture_of_Thoughts_science_no_think: Dataset({\n        features: ['messages', 'chat_template_kwargs', 'source'],\n        num_rows: 86110\n    })\n    OpenHermes_2.5_no_think: Dataset({\n        features: ['messages', 'chat_template_kwargs', 'source'],\n        num_rows: 384900\n    })\n    OpenThoughts3_1.2M_no_think_no_think: Dataset({\n        features: ['messages', 'chat_template_kwargs', 'source'],\n        num_rows: 435193\n    })\n    hermes_function_calling_v1_no_think: Dataset({\n        features: ['messages', 'chat_template_kwargs', 'source'],\n        num_rows: 8961\n    })\n    smoltalk_multilingual_8languages_lang_5_no_think: Dataset({\n        features: ['messages', 'chat_template_kwargs', 'source'],\n        num_rows: 254047\n    })\n    smoltalk_smollm3_everyday_conversations_no_think: Dataset({\n        features: ['messages', 'chat_template_kwargs', 'source'],\n        num_rows: 2260\n    })\n    smoltalk_smollm3_explore_instruct_rewriting_no_think: Dataset({\n        features: ['messages', 'chat_template_kwargs', 'source'],\n        num_rows: 30391\n    })\n    smoltalk_smollm3_smol_magpie_ultra_no_think: Dataset({\n        features: ['messages', 'chat_template_kwargs', 'source'],\n        num_rows: 406843\n    })\n    smoltalk_smollm3_smol_rewrite_no_think: Dataset({\n        features: ['messages', 'chat_template_kwargs', 'source'],\n        num_rows: 53262\n    })\n    smoltalk_smollm3_smol_summarize_no_think: Dataset({\n        features: ['messages', 'chat_template_kwargs', 'source'],\n        num_rows: 96061\n    })\n    smoltalk_smollm3_systemchats_30k_no_think: Dataset({\n        features: ['messages', 'chat_template_kwargs', 'source'],\n        num_rows: 33997\n    })\n    table_gpt_no_think: Dataset({\n        features: ['messages', 'chat_template_kwargs', 'source'],\n        num_rows: 13203\n    })\n    tulu_3_sft_personas_instruction_following_no_think: Dataset({\n        features: ['messages', 'chat_template_kwargs', 'source'],\n        num_rows: 29970\n    })\n    xlam_traces_no_think: Dataset({\n        features: ['messages', 'chat_template_kwargs', 'source'],\n        num_rows: 59962\n    })\n})",
+          "codeLanguage": "text"
+        },
+        {
+          "id": "practical-exercises-18",
+          "title": "Process Different Dataset Types",
+          "transcript": "**Process Different Dataset Types**\n\nThe SmolTalk2 dataset is a collection of open source datasets compiled together for convenience. It contains a mixture of useful post training use cases, like tool use, long context, and more. They are all in chat format, which is easy to use for training. However, not all datasets are shared in consistent format so often we need to process them into a unified chat `messages` layout.\n\nFor this exercise, we will standardize multiple dataset formats into a unified chat `messages` layout. We define lightweight processors for QA and instruction datasets and walk through a concrete example using GSM8K.",
+          "resources": [],
+          "code": "# Function to process different dataset formats\ndef process_qa_dataset(examples, question_col, answer_col):\n    \"\"\"Process Q&A datasets into chat format\"\"\"\n    processed = []\n    \n    for question, answer in zip(examples[question_col], examples[answer_col]):\n        messages = [\n            {\"role\": \"user\", \"content\": question},\n            {\"role\": \"assistant\", \"content\": answer}\n        ]\n        processed.append(messages)\n    \n    return {\"messages\": processed}\n\ndef process_instruction_dataset(examples):\n    \"\"\"Process instruction-following datasets\"\"\"\n    processed = []\n    \n    for instruction, response in zip(examples[\"instruction\"], examples[\"response\"]):\n        messages = [\n            {\"role\": \"user\", \"content\": instruction},\n            {\"role\": \"assistant\", \"content\": response}\n        ]\n        processed.append(messages)\n    \n    return {\"messages\": processed}\n\n# Example: Process GSM8K math dataset\nprint(\"=== PROCESSING GSM8K DATASET ===\\n\")\n\ngsm8k = load_dataset(\"openai/gsm8k\", \"main\", split=\"train[:100]\")  # Small subset for demo\nprint(f\"Original GSM8K example: {gsm8k[0]}\")\n\n# Convert to chat format\ndef process_gsm8k(examples):\n    processed = []\n    for question, answer in zip(examples[\"question\"], examples[\"answer\"]):\n        messages = [\n            {\"role\": \"system\", \"content\": \"You are a math tutor. Solve problems step by step.\"},\n            {\"role\": \"user\", \"content\": question},\n            {\"role\": \"assistant\", \"content\": answer}\n        ]\n        processed.append(messages)\n    return {\"messages\": processed}\n\ngsm8k_processed = gsm8k.map(process_gsm8k, batched=True, remove_columns=gsm8k.column_names)\nprint(f\"Processed example: {gsm8k_processed[0]}\")",
+          "codeLanguage": "python"
+        },
+        {
+          "id": "practical-exercises-19",
+          "title": "Process Different Dataset Types (Part 2)",
+          "transcript": "Below we find two samples from the two separate datasets in the same format.\n\n**Output**",
+          "resources": [],
+          "code": "=== PROCESSING GSM8K DATASET ===\n\nREADME.md: \n 7.94k/? [00:00<00:00, 572kB/s]\nmain/train-00000-of-00001.parquet: 100%\n 2.31M/2.31M [00:01<00:00, 42.6kB/s]\nmain/test-00000-of-00001.parquet: 100%\n 419k/419k [00:00<00:00, 813kB/s]\nGenerating train split: 100%\n 7473/7473 [00:00<00:00, 321312.49 examples/s]\nGenerating test split: 100%\n 1319/1319 [00:00<00:00, 97120.71 examples/s]\nOriginal GSM8K example: {'question': 'Natalia sold clips to 48 of her friends in April, and then she sold half as many clips in May. How many clips did Natalia sell altogether in April and May?', 'answer': 'Natalia sold 48/2 = <<48/2=24>>24 clips in May.\\nNatalia sold 48+24 = <<48+24=72>>72 clips altogether in April and May.\\n#### 72'}\nMap: 100%\n 100/100 [00:00<00:00, 4792.50 examples/s]\nProcessed example: {'messages': [{'content': 'You are a math tutor. Solve problems step by step.', 'role': 'system'}, {'content': 'Natalia sold clips to 48 of her friends in April, and then she sold half as many clips in May. How many clips did Natalia sell altogether in April and May?', 'role': 'user'}, {'content': 'Natalia sold 48/2 = <<48/2=24>>24 clips in May.\\nNatalia sold 48+24 = <<48+24=72>>72 clips altogether in April and May.\\n#### 72', 'role': 'assistant'}]}",
+          "codeLanguage": "text"
+        },
+        {
+          "id": "practical-exercises-20",
+          "title": "Apply Chat Templates to Datasets",
+          "transcript": "**Apply Chat Templates to Datasets**\n\nOnce messages are normalized, we apply the model's chat template to convert each example into plain training text (`text` column) suitable for language modeling with SFT.",
+          "resources": [],
+          "code": "# Function to apply chat templates to processed datasets\ndef apply_chat_template_to_dataset(dataset, tokenizer):\n    \"\"\"Apply chat template to dataset for training\"\"\"\n    \n    def format_messages(examples):\n        formatted_texts = []\n        \n        for messages in examples[\"messages\"]:\n            # Apply chat template\n            formatted_text = tokenizer.apply_chat_template(\n                messages,\n                tokenize=False,\n                add_generation_prompt=False  # We want the complete conversation\n            )\n            formatted_texts.append(formatted_text)\n        \n        return {\"text\": formatted_texts}\n    \n    return dataset.map(format_messages, batched=True)\n\n# Apply to our processed GSM8K dataset\ngsm8k_formatted = apply_chat_template_to_dataset(gsm8k_processed, instruct_tokenizer)\nprint(\"=== FORMATTED TRAINING DATA ===\")\nprint(gsm8k_formatted[0][\"text\"])",
+          "codeLanguage": "python"
+        },
+        {
+          "id": "practical-exercises-21",
+          "title": "Apply Chat Templates to Datasets (Part 2)",
+          "transcript": "**Output**",
+          "resources": [],
+          "code": "=== PROCESSING GSM8K DATASET ===\n\nREADME.md: \n 7.94k/? [00:00<00:00, 572kB/s]\nmain/train-00000-of-00001.parquet: 100%\n 2.31M/2.31M [00:01<00:00, 42.6kB/s]\nmain/test-00000-of-00001.parquet: 100%\n 419k/419k [00:00<00:00, 813kB/s]\nGenerating train split: 100%\n 7473/7473 [00:00<00:00, 321312.49 examples/s]\nGenerating test split: 100%\n 1319/1319 [00:00<00:00, 97120.71 examples/s]\nOriginal GSM8K example: {'question': 'Natalia sold clips to 48 of her friends in April, and then she sold half as many clips in May. How many clips did Natalia sell altogether in April and May?', 'answer': 'Natalia sold 48/2 = <<48/2=24>>24 clips in May.\\nNatalia sold 48+24 = <<48+24=72>>72 clips altogether in April and May.\\n#### 72'}\nMap: 100%\n 100/100 [00:00<00:00, 4792.50 examples/s]\nProcessed example: {'messages': [{'content': 'You are a math tutor. Solve problems step by step.', 'role': 'system'}, {'content': 'Natalia sold clips to 48 of her friends in April, and then she sold half as many clips in May. How many clips did Natalia sell altogether in April and May?', 'role': 'user'}, {'content': 'Natalia sold 48/2 = <<48/2=24>>24 clips in May.\\nNatalia sold 48+24 = <<48+24=72>>72 clips altogether in April and May.\\n#### 72', 'role': 'assistant'}]}",
+          "codeLanguage": "text"
+        },
+        {
+          "id": "practical-exercises-22",
+          "title": "Exercise 3: Fine-Tuning SmolLM3 with SFTTrainer",
+          "transcript": "**Exercise 3: Fine-Tuning SmolLM3 with SFTTrainer**\n\n**Objective**: Perform supervised fine-tuning on SmolLM3 using TRL's SFTTrainer with real datasets.\n\n**Warning**\n\nYou will need a GPU with at least 8GB VRAM.\n\n**Step 1: Setup and Model Loading**\n\nWe load the base model and tokenizer, set padding behavior, and move the model to an appropriate device to prepare for fine-tuning.",
+          "resources": [],
+          "code": "# Import required libraries for fine-tuning\nfrom transformers import AutoModelForCausalLM, AutoTokenizer, TrainingArguments\nfrom trl import SFTTrainer, SFTConfig, DataCollatorForCompletionOnlyLM\nfrom datasets import load_dataset\nimport torch\nimport wandb  # Optional: for experiment tracking\n\n# Initialize Weights & Biases (optional)\n# wandb.init(project=\"smollm3-finetuning\")\n\n# Load SmolLM3 base model for fine-tuning\nmodel_name = \"HuggingFaceTB/SmolLM3-3B-Base\"\nnew_model_name = \"SmolLM3-Custom-SFT\"\n\nprint(f\"Loading {model_name}...\")\nmodel = AutoModelForCausalLM.from_pretrained(\n    model_name,\n    dtype=torch.bfloat16,\n    device_map=\"auto\",\n    trust_remote_code=True\n)\n\ntokenizer = AutoTokenizer.from_pretrained(model_name)\ntokenizer.pad_token = tokenizer.eos_token  # Set padding token\ntokenizer.padding_side = \"right\"  # Padding on the right for generation\n\nprint(f\"Model loaded! Parameters: {model.num_parameters():,}\")",
+          "codeLanguage": "python"
+        },
+        {
+          "id": "practical-exercises-23",
+          "title": "Step 1: Setup and Model Loading",
+          "transcript": "Step 1: Setup and Model Loading.",
+          "resources": [],
+          "code": "Loading HuggingFaceTB/SmolLM3-3B-Base...\nModel loaded! Parameters: 3,075,098,624",
+          "codeLanguage": "text"
+        },
+        {
+          "id": "practical-exercises-24",
+          "title": "Dataset Preparation",
+          "transcript": "**Dataset Preparation**\n\nHere we select a manageable subset for speed, then map each example to a single `text` string by applying the chat template—this is the field the trainer will read.",
+          "resources": [],
+          "code": "# Load and prepare training dataset\nprint(\"=== PREPARING DATASET ===\\n\")\n\n# Option 1: Use SmolTalk2 (recommended for beginners)\ndataset = load_dataset(\"HuggingFaceTB/smoltalk2\", \"SFT\")\ntrain_dataset = dataset[\"smoltalk_everyday_convs_reasoning_Qwen3_32B_think\"].select(range(1000))  # Use subset for faster training\n\n# Option 2: Use your own processed dataset from Exercise 2\n# train_dataset = gsm8k_formatted.select(range(500))\n\nprint(f\"Training examples: {len(train_dataset)}\")\nprint(f\"Example: {train_dataset[0]}\")\n\n# Prepare the dataset for SFT\ndef format_chat_template(example):\n    \"\"\"Format the messages using the chat template\"\"\"\n    if \"messages\" in example:\n        # SmolTalk2 format\n        messages = example[\"messages\"]\n    else:\n        # Custom format - adapt as needed\n        messages = [\n            {\"role\": \"user\", \"content\": example[\"instruction\"]},\n            {\"role\": \"assistant\", \"content\": example[\"response\"]}\n        ]\n    \n    # Apply chat template\n    text = instruct_tokenizer.apply_chat_template(\n        messages, \n        tokenize=False,\n        add_generation_prompt=False\n    )\n    return {\"text\": text}\n\n# Apply formatting\nformatted_dataset = train_dataset.map(format_chat_template)\nformatted_dataset = formatted_dataset.remove_columns(\n    [col for col in formatted_dataset.column_names if col != \"text\"]\n)\nprint(f\"Formatted example: {formatted_dataset[0]['text'][:200]}...\")",
+          "codeLanguage": "python"
+        },
+        {
+          "id": "practical-exercises-25",
+          "title": "Dataset Preparation (Part 2)",
+          "transcript": "**Output**",
+          "resources": [],
+          "code": "=== PREPARING DATASET ===\nTraining examples: 1000\nExample: {'messages': [{'content': 'Solve the problem step by step.', 'role': 'system'}, {'content': 'Natalia sold clips to 48 of her friends in April, and then she sold half as many clips in May. How many clips did Natalia sell altogether in April and May?', 'role': 'user'}]}\nFormatted example: You are a math tutor. Solve problems step by step. Natalia sold clips to 48 of her friends in April, and then she sold half as many clips in May. How many clips did Natalia sell altogether in April and May?...",
+          "codeLanguage": "text"
+        },
+        {
+          "id": "practical-exercises-26",
+          "title": "Training Configuration",
+          "transcript": "**Training Configuration**\n\nWe configure key knobs for SFT (batch size, sequence length, learning rate, logging/saving cadence) and enable optional tracking and Hub integration.",
+          "resources": [],
+          "code": "# Configure training parameters\ntraining_config = SFTConfig(\n    # Model and data\n    output_dir=f\"./{new_model_name}\",\n    dataset_text_field=\"text\",\n    max_length=2048,\n    \n    # Training hyperparameters\n    per_device_train_batch_size=2,  # Adjust based on your GPU memory\n    gradient_accumulation_steps=2,\n    learning_rate=5e-5,\n    num_train_epochs=1,  # Start with 1 epoch\n    max_steps=500,  # Limit steps for demo\n    \n    # Optimization\n    warmup_steps=50,\n    weight_decay=0.01,\n    optim=\"adamw_torch\",\n    \n    # Logging and saving\n    logging_steps=10,\n    save_steps=100,\n    eval_steps=100,\n    save_total_limit=2,\n    \n    # Memory optimization\n    dataloader_num_workers=0,\n    group_by_length=True,  # Group similar length sequences\n    \n    # Hugging Face Hub integration\n    push_to_hub=False,  # Set to True to upload to Hub\n    hub_model_id=f\"your-username/{new_model_name}\",\n    \n    # Experiment tracking\n    report_to=[\"trackio\"],  # Use trackio for experiment tracking\n    run_name=f\"{new_model_name}-training\",\n)\n\nprint(\"Training configuration set!\")\nprint(f\"Effective batch size: {training_config.per_device_train_batch_size * training_config.gradient_accumulation_steps}\")",
+          "codeLanguage": "python"
+        },
+        {
+          "id": "practical-exercises-27",
+          "title": "Training Configuration (Part 2)",
+          "transcript": "Training Configuration.",
+          "resources": [],
+          "code": "Training configuration set!\nEffective batch size: 4",
+          "codeLanguage": "text"
+        },
+        {
+          "id": "practical-exercises-28",
+          "title": "Optional: Train with LoRA/PEFT (memory-efficient)",
+          "transcript": "**Optional: Train with LoRA/PEFT (memory-efficient)**\n\nIf you have limited GPU memory or want faster iterations, use LoRA via PEFT. This trains only small adapter weights while keeping the base model frozen, then you can either keep using adapters or merge them later for deployment.",
+          "resources": [],
+          "code": "# LoRA configuration with PEFT\nfrom peft import LoraConfig\n\npeft_config = LoraConfig(\n    r=8,\n    lora_alpha=16,\n    lora_dropout=0.05,\n    bias=\"none\",\n    task_type=\"CAUSAL_LM\",\n)\n\n# Create SFTTrainer with LoRA enabled\nfrom trl import SFTTrainer\n\nlora_trainer = SFTTrainer(\n    model=model,\n    train_dataset=formatted_dataset,  # dataset with a \"text\" field or messages + dataset_text_field in config\n    args=training_config,\n    peft_config=peft_config,  # << enable LoRA\n)\n\nprint(\"Starting LoRA training…\")\nlora_trainer.train()",
+          "codeLanguage": "python"
+        },
+        {
+          "id": "practical-exercises-29",
+          "title": "Step 4: Initialize SFTTrainer and Train",
+          "transcript": "**Step 4: Initialize SFTTrainer and Train**\n\nWe instantiate the trainer, capture a pre-training baseline generation, launch `train()`, and save the resulting checkpoints to the configured output directory.",
+          "resources": [],
+          "code": "\ntrainer = SFTTrainer(\n    model=model,\n    train_dataset=formatted_dataset,\n    args=config,\n)",
+          "codeLanguage": "python"
+        },
+        {
+          "id": "practical-exercises-30",
+          "title": "Step 4: Initialize SFTTrainer and Train (Part 2)",
+          "transcript": "And we can train the model.",
+          "resources": [],
+          "code": "trainer.train()",
+          "codeLanguage": "python"
+        },
+        {
+          "id": "practical-exercises-31",
+          "title": "Test the Fine-Tuned Model",
+          "transcript": "**Test the Fine-Tuned Model**\n\nFinally, we regenerate the same prompt to qualitatively compare outputs before vs after training, and optionally push the model to the Hub for sharing.",
+          "resources": [],
+          "code": "# Test the fine-tuned model\nprint(\"=== AFTER TRAINING ===\")\nwith torch.no_grad():\n    outputs = model.generate(\n        **inputs,\n        max_new_tokens=100,\n        temperature=0.7,\n        do_sample=True,\n        pad_token_id=tokenizer.eos_token_id\n    )\n    response = tokenizer.decode(outputs[0], skip_special_tokens=True)\n    print(response[len(formatted_prompt):])\n\n# Optional: Push to Hugging Face Hub\nif training_config.push_to_hub:\n    trainer.push_to_hub(\n        commit_message=\"Fine-tuned SmolLM3 with custom dataset\",\n        tags=[\"smol-course\", \"sft\", \"instruction-tuning\"]\n    )\n    print(f\"Model pushed to Hub: {training_config.hub_model_id}\")",
+          "codeLanguage": "python"
+        },
+        {
+          "id": "practical-exercises-32",
+          "title": "Exercise 4: Production Workflow with TRL CLI",
+          "transcript": "**Exercise 4: Production Workflow with TRL CLI**\n\nIn the previous exercises we've dived deep into using TRL's Python API for fine-tuning and explored the data we're using and generating. In this exercise we'll explore using the TRL CLI to fine-tune a model. This will be the most common way to fine-tune a model in production.\n\nWe can define a command in TRL CLI to fine-tune a model. We'll be able to run it with `trl sft` command. The CLI command and Python API share the same configuration options.\n\nWe preprocessed the `smoltalk_everyday_convs_reasoning_Qwen3_32B_think` subset of SmolTalk2 so that is easier to work with it when using the TRL CLI.",
+          "resources": [],
+          "code": "# Fine-tune SmolLM3 using TRL CLI\ntrl sft \\\n    --model_name_or_path HuggingFaceTB/SmolLM3-3B-Base \\\n    --dataset_name HuggingFaceTB/smoltalk2_everyday_convs_think \\\n    --output_dir ./smollm3-sft-cli \\\n    --per_device_train_batch_size 4 \\\n    --gradient_accumulation_steps 2 \\\n    --learning_rate 5e-5 \\\n    --num_train_epochs 1 \\\n    --max_length 2048 \\\n    --logging_steps 10 \\\n    --save_steps 500 \\\n    --warmup_steps 100 \\\n    --bf16 True \\\n    --push_to_hub \\\n    --hub_model_id your-username/smollm3-sft-cli",
+          "codeLanguage": "shellscript"
+        },
+        {
+          "id": "practical-exercises-33",
+          "title": "Exercise 4: Production Workflow with TRL CLI (Part 2)",
+          "transcript": "For convenience and reproducibility, we can also create a configuration file to fine-tune a model. For example, we could create a file called `sft_config.yaml` and put the following content in it:",
+          "resources": [],
+          "code": "# Model and dataset\nmodel_name_or_path: HuggingFaceTB/SmolLM3-3B-Base\ndataset_name: HuggingFaceTB/smoltalk2_everyday_convs_think\noutput_dir: ./smollm3-advanced-sft\n\n# Training hyperparameters\nper_device_train_batch_size: 2\ngradient_accumulation_steps: 4\nlearning_rate: 3e-5\nnum_train_epochs: 2\nmax_length: 4096\n\n# Optimization\nwarmup_steps: 200\nweight_decay: 0.01\noptim: adamw_torch\nlr_scheduler_type: cosine\n\n# Memory and performance\nbf16: true\ndataloader_num_workers: 4\ngroup_by_length: true\nremove_unused_columns: false\n\n# Logging and evaluation\nlogging_steps: 25\neval_steps: 250\nsave_steps: 500\neval_strategy: steps\nload_best_model_at_end: true\nmetric_for_best_model: eval_loss\n\n# Hub integration\npush_to_hub: true\nhub_model_id: your-username/smollm3-advanced\nhub_strategy: every_save",
+          "codeLanguage": "yaml"
+        },
+        {
+          "id": "practical-exercises-34",
+          "title": "Exercise 4: Production Workflow with TRL CLI (Part 3)",
+          "transcript": "We could then commit this file to the repository and track it with Git.",
+          "resources": [],
+          "code": "# Run training with config file\ntrl sft --config sft_config.yaml",
+          "codeLanguage": "shellscript"
+        },
+        {
+          "id": "practical-exercises-35",
+          "title": "Troubleshooting",
+          "transcript": "**Troubleshooting**\n\n**If you get GPU out of memory errors:**\n\n- Reduce `per_device_train_batch_size` to 1\n\n- Reduce `max_length` to 1024 or 512\n\n- Use `torch.cuda.empty_cache()` to clear GPU memory\n\n**If models fail to load:**\n\n- Check your internet connection\n\n- Try using `device_map=\"cpu\"` for CPU loading\n\n- Use a smaller model like `HuggingFaceTB/SmolLM3-1.7B` for testing\n\n**If training fails:**\n\n- Make sure your dataset is properly formatted\n\n- Check that all examples have reasonable length (not too long)\n\n- Monitor the training loss - it should decrease steadily\n\n**Conclusion**\n\nCongratulations! You've completed comprehensive hands-on exercises covering:\n\n- SmolLM3's chat template system and dual-mode reasoning\n\n- Dataset processing and preparation techniques\n\n- Supervised fine-tuning with Python APIs\n\n- Production workflows using CLI tools\n\n- Distributed training setups\n\nThese skills form the foundation for building sophisticated instruction-tuned models. In the next modules, we'll explore preference alignment, parameter-efficient fine-tuning, and advanced evaluation techniques.\n\n**Resources for Further Learning**\n\n- TRL Documentation - Complete reference\n\n- SmolLM3 Model Card - Model details\n\n- SmolTalk2 Dataset - Training data\n\n- Hugging Face Hub - Share your models\n\n- Discord Community - Get help and discuss",
+          "resources": [
+            {
+              "label": "TRL Documentation",
+              "url": "https://huggingface.co/docs/trl"
+            },
+            {
+              "label": "SmolLM3 Model Card",
+              "url": "https://huggingface.co/HuggingFaceTB/SmolLM3-3B"
+            },
+            {
+              "label": "SmolTalk2 Dataset",
+              "url": "https://huggingface.co/datasets/HuggingFaceTB/smoltalk2"
+            },
+            {
+              "label": "Hugging Face Hub",
+              "url": "https://huggingface.co/models"
+            },
+            {
+              "label": "Discord Community",
+              "url": "https://discord.gg/UrrTSsSyjb"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "training-with-hugging-face-jobs",
+      "title": "Training with Hugging Face Jobs",
+      "sections": [
+        {
+          "id": "training-with-hugging-face-jobs-01",
+          "title": "Training with Hugging Face Jobs",
+          "transcript": "**Training with Hugging Face Jobs**\n\n**Hugging Face Jobs** provides fully managed cloud infrastructure for training models without the hassle of setting up GPUs, managing dependencies, or configuring environments locally. This is particularly valuable for SFT training, which can be resource-intensive and time-consuming.\n\n**Why Use Jobs for SFT Training?**\n\n- **Scalable Infrastructure**: Access to high-end GPUs (A100, L4, etc.) without hardware investment\n\n- **Zero Setup**: No need to manage CUDA drivers, Docker containers, or environment configurations\n\n- **Cost Effective**: Pay only for compute time used, with automatic shutdown after completion\n\n- **Integrated Workflow**: Seamless integration with Hugging Face Hub for model storage and sharing\n\n- **Monitoring**: Built-in logging and progress tracking through the Hub interface\n\n**Requirements**\n\nTo use Hugging Face Jobs, you need:\n\n- A **Pro, Team, or Enterprise** Hugging Face plan which you can get here\n\n- Authentication via `hf auth login`\n\n**Running SFT with Jobs: Two Approaches**\n\nThe best way to run TRL with HF jobs is using the built-in scripts. They take advantage of `uv` to manage dependencies and `hf jobs` to run the training job.\n\nThis guide will walk you through using TRL's built-in scripts to train a model with Hugging Face Jobs. If you want to use a custom script, you can implement `uv` dependencies and run the script with `hf jobs run`.\n\n**Create a custom training script with inline dependencies**",
+          "resources": [
+            {
+              "label": "Original lesson",
+              "url": "https://github.com/huggingface/smol-course/blob/b712705327d1204353a1209e991334d441b4de7e/units/en/unit1/5.md"
+            },
+            {
+              "label": "here",
+              "url": "https://huggingface.co/pricing"
+            }
+          ],
+          "code": "# sft_training.py\n# /// script\n# dependencies = [\n#     \"trl[sft]>=0.7.0\",\n#     \"transformers>=4.36.0\", \n#     \"datasets>=2.14.0\",\n#     \"accelerate>=0.24.0\",\n#     \"peft>=0.7.0\"\n# ]\n# ///\n\nfrom trl import SFTTrainer, SFTConfig\nfrom transformers import AutoModelForCausalLM, AutoTokenizer\nfrom datasets import load_dataset\n\n# Load model and tokenizer\nmodel = AutoModelForCausalLM.from_pretrained(\"HuggingFaceTB/SmolLM3-3B-Base\")\ntokenizer = AutoTokenizer.from_pretrained(\"HuggingFaceTB/SmolLM3-3B-Base\")\n\n# Load dataset\ndataset = load_dataset(\"HuggingFaceTB/smoltalk2\", \"SFT\")\n\n# Configure training\nconfig = SFTConfig(\n    output_dir=\"./smollm3-jobs-sft\",\n    per_device_train_batch_size=4,\n    learning_rate=5e-5,\n    max_steps=1000,\n    logging_steps=50,\n    save_steps=200,\n    push_to_hub=True,\n    hub_model_id=\"your-username/smollm3-jobs-sft\"\n)\n\n# Train\ntrainer = SFTTrainer(\n    model=model,\n    train_dataset=dataset[\"smoltalk_everyday_convs_reasoning_Qwen3_32B_think\"],\n    args=config,\n)\ntrainer.train()",
+          "codeLanguage": "python"
+        },
+        {
+          "id": "training-with-hugging-face-jobs-02",
+          "title": "Running SFT with Jobs: Two Approaches",
+          "transcript": "Then run with the Jobs CLI:",
+          "resources": [],
+          "code": "# Run the UV script on Jobs\nhf jobs uv run \\\n    --flavor a10g-large \\\n    --timeout 2h \\\n    --secrets HF_TOKEN \\\n    sft_training.py",
+          "codeLanguage": "shellscript"
+        },
+        {
+          "id": "training-with-hugging-face-jobs-03",
+          "title": "Hardware Selection for SFT",
+          "transcript": "**Hardware Selection for SFT**\n\nChoose the right hardware flavor based on your model size and training requirements:\n\n**For SmolLM3-3B (Recommended)**:\n\n- `a10g-large`: 24GB GPU memory, cost-effective for most SFT tasks\n\n- `a100-large`: 40GB GPU memory, fastest training with larger batch sizes\n\n- `l4x1`: 24GB GPU memory, multi-GPU setup for distributed training\n\n**For Larger Models (7B+)**:\n\n- `a100-large`: Required for 7B+ models\n\n- `l4x4`: Multi-GPU setup for distributed training\n\n**Budget Options**:\n\n- `t4-small`: 16GB GPU memory, slower but economical for experimentation\n\n- `l4x1`: 24GB GPU memory, good balance of cost and performance\n\n**Tip**\n\nFor a detailed comparison of the different hardware flavors, you can check out the Pricing Page page.\n\n**Advanced Jobs Configuration**",
+          "resources": [
+            {
+              "label": "Pricing Page",
+              "url": "https://huggingface.co/pricing"
+            }
+          ],
+          "code": "# Use TRL's maintained SFT script directly\nhf jobs uv run \\\n    --flavor a10g-large \\\n    --timeout 2h \\\n    --secrets HF_TOKEN \\\n    \"https://raw.githubusercontent.com/huggingface/trl/main/trl/scripts/sft.py\" \\\n    --model_name_or_path HuggingFaceTB/SmolLM3-3B-Base \\\n    --dataset_name HuggingFaceTB/smoltalk2_everyday_convs_think \\\n    --learning_rate 5e-5 \\\n    --per_device_train_batch_size 4 \\\n    --max_steps 1000 \\\n    --output_dir smollm3-sft-jobs \\\n    --push_to_hub \\\n    --hub_model_id your-username/smollm3-sft \\\n    --report_to trackio",
+          "codeLanguage": "shellscript"
+        },
+        {
+          "id": "training-with-hugging-face-jobs-04",
+          "title": "Advanced Jobs Configuration",
+          "transcript": "**Environment Variables and Secrets**:\n\nIf you're working with a custom script, you can use the `--secrets` flag to pass in environment variables.",
+          "resources": [],
+          "code": "hf jobs uv run \\\n    --flavor a10g-large \\\n    --timeout 3h \\\n    --secrets HF_TOKEN=your_token \\\n    --secrets WANDB_API_KEY=your_wandb_key \\\n    --env WANDB_PROJECT=smollm3-sft \\\n    --env CUDA_VISIBLE_DEVICES=0 \\\n    my_sft_training.py",
+          "codeLanguage": "shellscript"
+        },
+        {
+          "id": "training-with-hugging-face-jobs-05",
+          "title": "Monitoring Your Training Job",
+          "transcript": "**Monitoring Your Training Job**\n\nTo check you training job, you can use the `hf jobs` command or you can go to Job Settings on the Hub.\n\n**Check Job Status**:",
+          "resources": [
+            {
+              "label": "Job Settings",
+              "url": "https://huggingface.co/settings/jobs"
+            }
+          ],
+          "code": "# List all jobs\nhf jobs ps -a\n\n# Get detailed job information  \nhf jobs inspect <job_id>\n\n# Stream job logs in real-time\nhf jobs logs <job_id> --follow\n\n# Cancel a running job if needed\nhf jobs cancel <job_id>",
+          "codeLanguage": "shellscript"
+        },
+        {
+          "id": "training-with-hugging-face-jobs-06",
+          "title": "LoRA/PEFT on Jobs (optional)",
+          "transcript": "**LoRA/PEFT on Jobs (optional)**\n\nEnable LoRA when using TRL’s maintained SFT script by passing PEFT flags. See the script for authoritative flags and defaults: `https://github.com/huggingface/trl/blob/main/trl/scripts/sft.py`.",
+          "resources": [],
+          "code": "hf jobs uv run \\\n  --flavor a10g-large \\\n  --timeout 2h \\\n  --secrets HF_TOKEN \\\n  \"https://raw.githubusercontent.com/huggingface/trl/main/trl/scripts/sft.py\" \\\n  --model_name_or_path HuggingFaceTB/SmolLM3-3B-Base \\\n  --dataset_name HuggingFaceTB/smoltalk2_everyday_convs_think \\\n  --output_dir smollm3-lora-sft-jobs \\\n  --per_device_train_batch_size 4 \\\n  --learning_rate 5e-5 \\\n  --max_steps 1000 \\\n  --report_to trackio \\\n  --push_to_hub \\\n  --hub_model_id your-username/smollm3-lora-sft \\\n  --use_peft \\\n  --lora_r 8 \\\n  --lora_alpha 16 \\\n  --lora_dropout 0.05 \\\n  --lora_target_modules all-linear",
+          "codeLanguage": "shellscript"
+        },
+        {
+          "id": "training-with-hugging-face-jobs-07",
+          "title": "Monitoring with Trackio",
+          "transcript": "Notes:\n\n- Confirm flag names in the TRL SFT script before running: `https://github.com/huggingface/trl/blob/main/trl/scripts/sft.py`.\n\n- LoRA trains small adapters, which you can keep separate or merge later for deployment.\n\n**Monitoring with Trackio**\n\nYou can monitor your training job with Trackio.\n\n**Cost Estimation**\n\nApproximate costs for SmolLM3-3B SFT training (1000 steps):\n\n- l4x1: ~$3-4 per hour (24GB GPU memory)\n\n- a10g-large: ~$4-6 per hour (24GB GPU memory)\n\n- a100-large: ~$8-12 per hour (40GB GPU memory)\n\nTraining typically takes 30-90 minutes for 1000 steps depending on hardware and configuration, making Jobs cost-effective compared to local GPU rental or cloud instances.\n\n**Cost-Saving Tips**:\n\n- Use smaller batch sizes with gradient accumulation to fit on cheaper GPUs\n\n- Start with shorter training runs (500 steps) to validate your setup\n\n- Use `l4x1` for initial experiments, then scale to faster GPUs for production\n\n- Set appropriate timeouts to avoid unexpected charges\n\n**Troubleshooting Common Issues**\n\n**Out of Memory Errors**:\n\n- Reduce `per_device_train_batch_size`\n\n- Enable gradient checkpointing\n\n- Use smaller `max_length`\n\n**Timeout Issues**:\n\n- Increase timeout parameter\n\n- Reduce training steps or use more powerful hardware\n\n- Optimize data loading and preprocessing\n\n**Authentication Errors**:\n\n- Ensure HF_TOKEN is correctly set as a secret\n\n- Verify your Hugging Face account has the required plan\n\n- Check token permissions for model uploads",
+          "resources": [
+            {
+              "label": "Trackio Monitoring",
+              "url": "https://github.com/user-attachments/assets/f3eac49e-d8ee-4fc0-b1ca-aedfc6d6fae1"
+            }
+          ]
+        },
+        {
+          "id": "training-with-hugging-face-jobs-08",
+          "title": "Resources and Further Reading",
+          "transcript": "**Resources and Further Reading**\n\n- Hugging Face Jobs Documentation - Complete Jobs guide\n\n- TRL Jobs Training Guide - TRL-specific Jobs examples\n\n- Jobs Pricing - Current pricing for different hardware flavors\n\n- Jobs CLI Reference - Command-line interface details",
+          "resources": [
+            {
+              "label": "Hugging Face Jobs Documentation",
+              "url": "https://huggingface.co/docs/huggingface_hub/guides/jobs"
+            },
+            {
+              "label": "TRL Jobs Training Guide",
+              "url": "https://huggingface.co/docs/trl/main/en/jobs_training"
+            },
+            {
+              "label": "Jobs Pricing",
+              "url": "https://huggingface.co/pricing"
+            },
+            {
+              "label": "Jobs CLI Reference",
+              "url": "https://huggingface.co/docs/huggingface_hub/guides/cli#hf-jobs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "submit-your-final-project",
+      "title": "Submit your final project!",
+      "sections": [
+        {
+          "id": "submit-your-final-project-01",
+          "title": "Submit your final project!",
+          "transcript": "**Submit your final project!**\n\nIt's time to submit your project! This year the smol course will use a leaderboard based submission. Here's the plan:\n\n- Read the written guide for the chapter ✅\n\n- Train a model using what you learned in the chapter.\n\n- Push the model to the Hugging Face Hub.\n\n- Evaluate the model using `hf jobs`.\n\n- Open a pull request on the leaderboard.\n\nOn this page we will go through each step.\n\n**1. Read the written guide for the chapter and 2. Train a model using what you learned in the chapter.**\n\nFor chapter 1's submission, you should read all the materials in the chapter and train a model using what you learned. Most of the training code is in the page on Supervised Fine-Tuning, but you'll need to combine this with the code on Chat Templates and the code on Training with Hugging Face Jobs.\n\n**3. Push the model to the Hugging Face Hub**\n\nOnce you've trained a model, you'll need to push it to a repo on the Hugging Face Hub. In fact, TRL will take care of this for you if you add the `--push_to_hub` flag to your training command. So let's say you trained a model using `hf jobs`, then this parameter will look like this:",
+          "resources": [
+            {
+              "label": "Original lesson",
+              "url": "https://github.com/huggingface/smol-course/blob/b712705327d1204353a1209e991334d441b4de7e/units/en/unit1/6.md"
+            },
+            {
+              "label": "Supervised Fine-Tuning",
+              "url": "https://github.com/huggingface/smol-course/blob/b712705327d1204353a1209e991334d441b4de7e/units/en/unit1/3.md"
+            },
+            {
+              "label": "Chat Templates",
+              "url": "https://github.com/huggingface/smol-course/blob/b712705327d1204353a1209e991334d441b4de7e/units/en/unit1/2.md"
+            },
+            {
+              "label": "Training with Hugging Face Jobs",
+              "url": "https://github.com/huggingface/smol-course/blob/b712705327d1204353a1209e991334d441b4de7e/units/en/unit1/5.md"
+            }
+          ],
+          "code": "hf jobs uv run \\\n    --flavor a100-large \\\n    --secrets HF_TOKEN \\\n    \"trl/scripts/sft.py\" \\\n    ...\n    --push_to_hub # this will push the model to the Hugging Face Hub",
+          "codeLanguage": "shellscript"
+        },
+        {
+          "id": "submit-your-final-project-02",
+          "title": "4. Evaluate the model using hf jobs",
+          "transcript": "Your trained model will be available at `your-username/your-model-name`. For detailed documentation, check out the checkpoints documentation from `transformers`.\n\n**4. Evaluate the model using `hf jobs`**\n\nNow, we will need to evaluate the model. We will use `hf jobs` to evaluate the model as well and combine it with `openbench`. We will push the evaluation results to a dataset on the hub.",
+          "resources": [
+            {
+              "label": "checkpoints documentation",
+              "url": "https://huggingface.co/docs/transformers/trainer#checkpoints"
+            }
+          ],
+          "code": "hf jobs uv run \\ # run a hf jobs job with uv\n--flavor a10g-large \\ # select the machine size\n--with \"lighteval[vllm]\" \\ # install lighteval with vllm dependencies\ns HF_TOKEN \\ # share the huggingface write token\nlighteval vllm \"model_name=<your-username>/<your-model-name>\" \"lighteval|gsm8k|0|0\" --push-to-hub --results-org <your-username>",
+          "codeLanguage": "shellscript"
+        },
+        {
+          "id": "submit-your-final-project-03",
+          "title": "5. Open a pull request on the leaderboard space",
+          "transcript": "This command will evaluate the model using `lighteval` and `vllm` and save the results to the Hugging Face Hub in the dataset repo that you defined.\n\n**Tip**\n\nWe have not explored evaluation in this course yet, but in chapter 2 we will explore evaluation in more detail. For now, we're focusing on training and submitting your model.\n\n**5. Open a pull request on the leaderboard space**\n\nYou are now ready to submit your model to the leaderboard!  You need to do two things:\n\n- add your model's results to `submissions.json`\n\n- share you evaluation command (using `hf jobs`) in the PR text.\n\n**Add your model's results to `submissions.json`**\n\nOpen a pull request on the leaderboard space to submit your model. You just need to model info and reference to the dataset you created in the previous step. We will pull the results and display them on the leaderboard.",
+          "resources": [
+            {
+              "label": "leaderboard space",
+              "url": "https://huggingface.co/spaces/smol-course/leaderboard/edit/main/submissions.json"
+            }
+          ],
+          "code": "{\n    \"submissions\": [\n\n        ... # existing submissions\n        \n        {\n            \"username\": \"<your-username>\",\n            \"model_name\": \"<your-model-name>\",\n            \"chapter\": \"1\",\n            \"submission_date\": \"<your-submission-date>\",\n            \"results-dataset\": \"<your-results-dataset>\"\n        }\n    ]\n}",
+          "codeLanguage": "json"
+        },
+        {
+          "id": "submit-your-final-project-04",
+          "title": "Share you evaluation command in the PR text.",
+          "transcript": "**Share you evaluation command in the PR text.**\n\nWithin the PR text, share you evaluation command. For example:",
+          "resources": [],
+          "code": "hf jobs uv run ...",
+          "codeLanguage": "text"
+        },
+        {
+          "id": "submit-your-final-project-05",
+          "title": "Wait for the PR to be merged",
+          "transcript": "This will help us to reproduce your model evaluation before we add it to the leaderboard.\n\n**Wait for the PR to be merged**\n\nOnce the PR is merged, your model will be added to the leaderboard! You can check the leaderboard here.\n\n**Test your knowledge**\n\nYou’ve completed the unit — great work! Now put your learning to the test by taking the quiz.",
+          "resources": [
+            {
+              "label": "here",
+              "url": "https://huggingface.co/spaces/smol-course/leaderboard"
+            },
+            {
+              "label": "quiz",
+              "url": "https://huggingface.co/spaces/smol-course/unit_1_quiz"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

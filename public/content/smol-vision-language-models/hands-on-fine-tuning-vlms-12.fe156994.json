@@ -1,0 +1,78 @@
+{
+	"id": "hands-on-fine-tuning-vlms-12",
+	"title": "Run inference (Part 2)",
+	"text": "Output",
+	"code": " 3.",
+	"contentHash": "72c3d06161adb0c4",
+	"wordTimings": [
+		{
+			"word": "Output",
+			"start": 0.375,
+			"end": 1.1,
+			"style": {
+				"bold": true
+			}
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-3-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": " 3.",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-3-0"
+				],
+				"state": {
+					"auto-3-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 1
+	},
+	"groupId": "hands-on-fine-tuning-vlms",
+	"groupTitle": "Hands-On Fine-Tuning VLMs",
+	"isFirstInGroup": false,
+	"audioFile": "hands-on-fine-tuning-vlms-12.4a9d76ad.webm"
+}

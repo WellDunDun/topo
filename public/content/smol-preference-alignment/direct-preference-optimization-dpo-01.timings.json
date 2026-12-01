@@ -1,0 +1,967 @@
+{
+	"wordTimings": [
+		{
+			"index": 0,
+			"word": "Direct",
+			"start": 0.275,
+			"end": 0.625
+		},
+		{
+			"index": 1,
+			"word": "Preference",
+			"start": 0.625,
+			"end": 1.025
+		},
+		{
+			"index": 2,
+			"word": "Optimization",
+			"start": 1.025,
+			"end": 1.988
+		},
+		{
+			"index": 3,
+			"word": "(DPO)",
+			"start": 1.988,
+			"end": 3.05
+		},
+		{
+			"index": 4,
+			"word": "Direct",
+			"start": 3.545,
+			"end": 3.945
+		},
+		{
+			"index": 5,
+			"word": "Preference",
+			"start": 3.945,
+			"end": 4.37
+		},
+		{
+			"index": 6,
+			"word": "Optimization",
+			"start": 4.37,
+			"end": 5.483
+		},
+		{
+			"index": 7,
+			"word": "(DPO)",
+			"start": 5.483,
+			"end": 6.508
+		},
+		{
+			"index": 8,
+			"word": "revolutionizes",
+			"start": 6.508,
+			"end": 7.42
+		},
+		{
+			"index": 9,
+			"word": "preference",
+			"start": 7.42,
+			"end": 7.87
+		},
+		{
+			"index": 10,
+			"word": "alignment",
+			"start": 7.87,
+			"end": 8.658
+		},
+		{
+			"index": 11,
+			"word": "by",
+			"start": 8.658,
+			"end": 8.845
+		},
+		{
+			"index": 12,
+			"word": "providing",
+			"start": 8.845,
+			"end": 9.32
+		},
+		{
+			"index": 13,
+			"word": "a",
+			"start": 9.32,
+			"end": 9.445
+		},
+		{
+			"index": 14,
+			"word": "simpler,",
+			"start": 9.445,
+			"end": 10.145
+		},
+		{
+			"index": 15,
+			"word": "more",
+			"start": 10.145,
+			"end": 10.383
+		},
+		{
+			"index": 16,
+			"word": "stable",
+			"start": 10.383,
+			"end": 10.858
+		},
+		{
+			"index": 17,
+			"word": "alternative",
+			"start": 10.858,
+			"end": 11.583
+		},
+		{
+			"index": 18,
+			"word": "to",
+			"start": 11.583,
+			"end": 11.733
+		},
+		{
+			"index": 19,
+			"word": "Reinforcement",
+			"start": 11.733,
+			"end": 12.495
+		},
+		{
+			"index": 20,
+			"word": "Learning",
+			"start": 12.495,
+			"end": 12.895
+		},
+		{
+			"index": 21,
+			"word": "from",
+			"start": 12.895,
+			"end": 13.108
+		},
+		{
+			"index": 22,
+			"word": "Human",
+			"start": 13.108,
+			"end": 13.483
+		},
+		{
+			"index": 23,
+			"word": "Feedback",
+			"start": 13.483,
+			"end": 14.245
+		},
+		{
+			"index": 24,
+			"word": "(RLHF).",
+			"start": 14.245,
+			"end": 15.758
+		},
+		{
+			"index": 25,
+			"word": "Instead",
+			"start": 15.758,
+			"end": 16.133
+		},
+		{
+			"index": 26,
+			"word": "of",
+			"start": 16.133,
+			"end": 16.22
+		},
+		{
+			"index": 27,
+			"word": "training",
+			"start": 16.22,
+			"end": 16.645
+		},
+		{
+			"index": 28,
+			"word": "separate",
+			"start": 16.645,
+			"end": 17.07
+		},
+		{
+			"index": 29,
+			"word": "reward",
+			"start": 17.07,
+			"end": 17.47
+		},
+		{
+			"index": 30,
+			"word": "models",
+			"start": 17.47,
+			"end": 18.17
+		},
+		{
+			"index": 31,
+			"word": "and",
+			"start": 18.17,
+			"end": 18.32
+		},
+		{
+			"index": 32,
+			"word": "using",
+			"start": 18.32,
+			"end": 18.67
+		},
+		{
+			"index": 33,
+			"word": "complex",
+			"start": 18.67,
+			"end": 19.67
+		},
+		{
+			"index": 34,
+			"word": "reinforcement",
+			"start": 20.29,
+			"end": 21.115
+		},
+		{
+			"index": 35,
+			"word": "learning",
+			"start": 21.115,
+			"end": 21.49
+		},
+		{
+			"index": 36,
+			"word": "algorithms,",
+			"start": 21.49,
+			"end": 22.627
+		},
+		{
+			"index": 37,
+			"word": "DPO",
+			"start": 22.627,
+			"end": 23.29
+		},
+		{
+			"index": 38,
+			"word": "directly",
+			"start": 23.29,
+			"end": 23.815
+		},
+		{
+			"index": 39,
+			"word": "optimizes",
+			"start": 23.815,
+			"end": 24.527
+		},
+		{
+			"index": 40,
+			"word": "language",
+			"start": 24.527,
+			"end": 24.915
+		},
+		{
+			"index": 41,
+			"word": "models",
+			"start": 24.915,
+			"end": 25.578
+		},
+		{
+			"index": 42,
+			"word": "using",
+			"start": 25.578,
+			"end": 25.94
+		},
+		{
+			"index": 43,
+			"word": "human",
+			"start": 25.94,
+			"end": 26.265
+		},
+		{
+			"index": 44,
+			"word": "preference",
+			"start": 26.265,
+			"end": 26.715
+		},
+		{
+			"index": 45,
+			"word": "data.",
+			"start": 26.715,
+			"end": 27.465
+		},
+		{
+			"index": 46,
+			"word": "Understanding",
+			"start": 27.96,
+			"end": 28.585
+		},
+		{
+			"index": 47,
+			"word": "DPO",
+			"start": 28.585,
+			"end": 29.41
+		},
+		{
+			"index": 48,
+			"word": "Traditional",
+			"start": 30.08,
+			"end": 30.717
+		},
+		{
+			"index": 49,
+			"word": "RLHF",
+			"start": 30.717,
+			"end": 31.605
+		},
+		{
+			"index": 50,
+			"word": "approaches",
+			"start": 31.605,
+			"end": 32.13
+		},
+		{
+			"index": 51,
+			"word": "require",
+			"start": 32.13,
+			"end": 32.667
+		},
+		{
+			"index": 52,
+			"word": "multiple",
+			"start": 32.667,
+			"end": 33.155
+		},
+		{
+			"index": 53,
+			"word": "components",
+			"start": 33.155,
+			"end": 33.78
+		},
+		{
+			"index": 54,
+			"word": "and",
+			"start": 33.78,
+			"end": 33.905
+		},
+		{
+			"index": 55,
+			"word": "training",
+			"start": 33.905,
+			"end": 34.305
+		},
+		{
+			"index": 56,
+			"word": "stages.",
+			"start": 34.305,
+			"end": 35.368
+		},
+		{
+			"index": 57,
+			"word": "As",
+			"start": 35.368,
+			"end": 35.593
+		},
+		{
+			"index": 58,
+			"word": "the",
+			"start": 35.593,
+			"end": 35.68
+		},
+		{
+			"index": 59,
+			"word": "diagram",
+			"start": 35.68,
+			"end": 36.268
+		},
+		{
+			"index": 60,
+			"word": "shows,",
+			"start": 36.268,
+			"end": 36.98
+		},
+		{
+			"index": 61,
+			"word": "it",
+			"start": 36.98,
+			"end": 37.105
+		},
+		{
+			"index": 62,
+			"word": "involves:",
+			"start": 37.105,
+			"end": 38.13
+		},
+		{
+			"index": 63,
+			"word": "Training",
+			"start": 38.625,
+			"end": 39.075
+		},
+		{
+			"index": 64,
+			"word": "a",
+			"start": 39.075,
+			"end": 39.175
+		},
+		{
+			"index": 65,
+			"word": "reward",
+			"start": 39.175,
+			"end": 39.625
+		},
+		{
+			"index": 66,
+			"word": "model",
+			"start": 39.625,
+			"end": 40.25
+		},
+		{
+			"index": 67,
+			"word": "to",
+			"start": 40.25,
+			"end": 40.375
+		},
+		{
+			"index": 68,
+			"word": "predict",
+			"start": 40.375,
+			"end": 40.825
+		},
+		{
+			"index": 69,
+			"word": "human",
+			"start": 40.825,
+			"end": 41.15
+		},
+		{
+			"index": 70,
+			"word": "preferences",
+			"start": 41.15,
+			"end": 42.163
+		},
+		{
+			"index": 71,
+			"word": "based",
+			"start": 42.163,
+			"end": 42.513
+		},
+		{
+			"index": 72,
+			"word": "on",
+			"start": 42.513,
+			"end": 42.65
+		},
+		{
+			"index": 73,
+			"word": "preferred",
+			"start": 42.65,
+			"end": 43.3
+		},
+		{
+			"index": 74,
+			"word": "and",
+			"start": 43.3,
+			"end": 43.425
+		},
+		{
+			"index": 75,
+			"word": "rejected",
+			"start": 43.425,
+			"end": 43.913
+		},
+		{
+			"index": 76,
+			"word": "responses.",
+			"start": 43.913,
+			"end": 45.05
+		},
+		{
+			"index": 77,
+			"word": "Using",
+			"start": 45.57,
+			"end": 45.933
+		},
+		{
+			"index": 78,
+			"word": "reinforcement",
+			"start": 45.933,
+			"end": 46.745
+		},
+		{
+			"index": 79,
+			"word": "learning",
+			"start": 46.745,
+			"end": 47.07
+		},
+		{
+			"index": 80,
+			"word": "algorithms",
+			"start": 47.07,
+			"end": 47.958
+		},
+		{
+			"index": 81,
+			"word": "like",
+			"start": 47.958,
+			"end": 48.208
+		},
+		{
+			"index": 82,
+			"word": "PPO",
+			"start": 48.208,
+			"end": 49.295
+		},
+		{
+			"index": 83,
+			"word": "to",
+			"start": 49.295,
+			"end": 49.458
+		},
+		{
+			"index": 84,
+			"word": "optimize",
+			"start": 49.458,
+			"end": 50.033
+		},
+		{
+			"index": 85,
+			"word": "the",
+			"start": 50.033,
+			"end": 50.12
+		},
+		{
+			"index": 86,
+			"word": "policy",
+			"start": 50.12,
+			"end": 50.733
+		},
+		{
+			"index": 87,
+			"word": "against",
+			"start": 50.733,
+			"end": 51.083
+		},
+		{
+			"index": 88,
+			"word": "the",
+			"start": 51.083,
+			"end": 51.17
+		},
+		{
+			"index": 89,
+			"word": "reward",
+			"start": 51.17,
+			"end": 51.57
+		},
+		{
+			"index": 90,
+			"word": "model.",
+			"start": 51.57,
+			"end": 52.37
+		},
+		{
+			"index": 91,
+			"word": "DPO",
+			"start": 52.89,
+			"end": 53.64
+		},
+		{
+			"index": 92,
+			"word": "simplifies",
+			"start": 53.64,
+			"end": 54.29
+		},
+		{
+			"index": 93,
+			"word": "this",
+			"start": 54.29,
+			"end": 54.465
+		},
+		{
+			"index": 94,
+			"word": "process",
+			"start": 54.465,
+			"end": 54.99
+		},
+		{
+			"index": 95,
+			"word": "dramatically",
+			"start": 54.99,
+			"end": 56.015
+		},
+		{
+			"index": 96,
+			"word": "by",
+			"start": 56.015,
+			"end": 56.228
+		},
+		{
+			"index": 97,
+			"word": "skipping",
+			"start": 56.228,
+			"end": 56.578
+		},
+		{
+			"index": 98,
+			"word": "the",
+			"start": 56.578,
+			"end": 56.665
+		},
+		{
+			"index": 99,
+			"word": "reward",
+			"start": 56.665,
+			"end": 57.065
+		},
+		{
+			"index": 100,
+			"word": "model",
+			"start": 57.065,
+			"end": 57.79
+		},
+		{
+			"index": 101,
+			"word": "and",
+			"start": 57.79,
+			"end": 57.94
+		},
+		{
+			"index": 102,
+			"word": "using",
+			"start": 57.94,
+			"end": 58.29
+		},
+		{
+			"index": 103,
+			"word": "a",
+			"start": 58.29,
+			"end": 58.403
+		},
+		{
+			"index": 104,
+			"word": "binary",
+			"start": 58.403,
+			"end": 58.903
+		},
+		{
+			"index": 105,
+			"word": "cross-entropy",
+			"start": 58.903,
+			"end": 59.615
+		},
+		{
+			"index": 106,
+			"word": "loss",
+			"start": 59.615,
+			"end": 60.178
+		},
+		{
+			"index": 107,
+			"word": "to",
+			"start": 60.178,
+			"end": 60.29
+		},
+		{
+			"index": 108,
+			"word": "directly",
+			"start": 60.29,
+			"end": 60.878
+		},
+		{
+			"index": 109,
+			"word": "optimize",
+			"start": 60.878,
+			"end": 61.49
+		},
+		{
+			"index": 110,
+			"word": "the",
+			"start": 61.49,
+			"end": 61.59
+		},
+		{
+			"index": 111,
+			"word": "language",
+			"start": 61.59,
+			"end": 61.965
+		},
+		{
+			"index": 112,
+			"word": "model.",
+			"start": 61.965,
+			"end": 62.765
+		},
+		{
+			"index": 113,
+			"word": "First,",
+			"start": 63.285,
+			"end": 63.81
+		},
+		{
+			"index": 114,
+			"word": "training",
+			"start": 63.81,
+			"end": 64.16
+		},
+		{
+			"index": 115,
+			"word": "a",
+			"start": 64.16,
+			"end": 64.272
+		},
+		{
+			"index": 116,
+			"word": "SFT",
+			"start": 64.272,
+			"end": 64.835
+		},
+		{
+			"index": 117,
+			"word": "model",
+			"start": 64.835,
+			"end": 65.16
+		},
+		{
+			"index": 118,
+			"word": "to",
+			"start": 65.16,
+			"end": 65.285
+		},
+		{
+			"index": 119,
+			"word": "follow",
+			"start": 65.285,
+			"end": 65.598
+		},
+		{
+			"index": 120,
+			"word": "instructions.",
+			"start": 65.598,
+			"end": 66.71
+		},
+		{
+			"index": 121,
+			"word": "Then,",
+			"start": 67.23,
+			"end": 67.768
+		},
+		{
+			"index": 122,
+			"word": "training",
+			"start": 67.768,
+			"end": 68.18
+		},
+		{
+			"index": 123,
+			"word": "a",
+			"start": 68.18,
+			"end": 68.293
+		},
+		{
+			"index": 124,
+			"word": "DPO",
+			"start": 68.293,
+			"end": 68.93
+		},
+		{
+			"index": 125,
+			"word": "model",
+			"start": 68.93,
+			"end": 69.568
+		},
+		{
+			"index": 126,
+			"word": "to",
+			"start": 69.568,
+			"end": 69.705
+		},
+		{
+			"index": 127,
+			"word": "directly",
+			"start": 69.705,
+			"end": 70.268
+		},
+		{
+			"index": 128,
+			"word": "optimize",
+			"start": 70.268,
+			"end": 70.855
+		},
+		{
+			"index": 129,
+			"word": "the",
+			"start": 70.855,
+			"end": 70.955
+		},
+		{
+			"index": 130,
+			"word": "language",
+			"start": 70.955,
+			"end": 71.33
+		},
+		{
+			"index": 131,
+			"word": "model",
+			"start": 71.33,
+			"end": 71.955
+		},
+		{
+			"index": 132,
+			"word": "using",
+			"start": 71.955,
+			"end": 72.33
+		},
+		{
+			"index": 133,
+			"word": "preference",
+			"start": 72.33,
+			"end": 72.83
+		},
+		{
+			"index": 134,
+			"word": "data",
+			"start": 72.83,
+			"end": 73.155
+		},
+		{
+			"index": 135,
+			"word": "itself.",
+			"start": 73.155,
+			"end": 74.08
+		},
+		{
+			"index": 136,
+			"word": "Tip",
+			"start": 74.675,
+			"end": 75.125
+		},
+		{
+			"index": 137,
+			"word": "DPO",
+			"start": 75.895,
+			"end": 76.633
+		},
+		{
+			"index": 138,
+			"word": "has",
+			"start": 76.633,
+			"end": 76.845
+		},
+		{
+			"index": 139,
+			"word": "proven",
+			"start": 76.845,
+			"end": 77.245
+		},
+		{
+			"index": 140,
+			"word": "so",
+			"start": 77.245,
+			"end": 77.47
+		},
+		{
+			"index": 141,
+			"word": "effective",
+			"start": 77.47,
+			"end": 78.395
+		},
+		{
+			"index": 142,
+			"word": "that",
+			"start": 78.395,
+			"end": 78.558
+		},
+		{
+			"index": 143,
+			"word": "it's",
+			"start": 78.558,
+			"end": 78.67
+		},
+		{
+			"index": 144,
+			"word": "been",
+			"start": 78.67,
+			"end": 78.883
+		},
+		{
+			"index": 145,
+			"word": "used",
+			"start": 78.883,
+			"end": 79.17
+		},
+		{
+			"index": 146,
+			"word": "to",
+			"start": 79.17,
+			"end": 79.308
+		},
+		{
+			"index": 147,
+			"word": "train",
+			"start": 79.308,
+			"end": 79.67
+		},
+		{
+			"index": 148,
+			"word": "production",
+			"start": 79.67,
+			"end": 80.145
+		},
+		{
+			"index": 149,
+			"word": "models",
+			"start": 80.145,
+			"end": 80.745
+		},
+		{
+			"index": 150,
+			"word": "like",
+			"start": 80.745,
+			"end": 80.983
+		},
+		{
+			"index": 151,
+			"word": "Meta's",
+			"start": 80.983,
+			"end": 81.345
+		},
+		{
+			"index": 152,
+			"word": "Llama",
+			"start": 81.345,
+			"end": 81.658
+		},
+		{
+			"index": 153,
+			"word": "series",
+			"start": 81.658,
+			"end": 82.445
+		},
+		{
+			"index": 154,
+			"word": "and",
+			"start": 82.445,
+			"end": 82.633
+		},
+		{
+			"index": 155,
+			"word": "many",
+			"start": 82.633,
+			"end": 82.945
+		},
+		{
+			"index": 156,
+			"word": "other",
+			"start": 82.945,
+			"end": 83.258
+		},
+		{
+			"index": 157,
+			"word": "state-of-the-art",
+			"start": 83.258,
+			"end": 84.02
+		},
+		{
+			"index": 158,
+			"word": "language",
+			"start": 84.02,
+			"end": 84.395
+		},
+		{
+			"index": 159,
+			"word": "models.",
+			"start": 84.395,
+			"end": 85.27
+		}
+	],
+	"textHash": "36450aac62d20798",
+	"wordCount": 160,
+	"source": "generated"
+}

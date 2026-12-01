@@ -1,0 +1,1015 @@
+{
+	"wordTimings": [
+		{
+			"index": 0,
+			"word": "Trackio",
+			"start": 0.275,
+			"end": 0.9
+		},
+		{
+			"index": 1,
+			"word": "will",
+			"start": 0.9,
+			"end": 1.088
+		},
+		{
+			"index": 2,
+			"word": "serve",
+			"start": 1.088,
+			"end": 1.338
+		},
+		{
+			"index": 3,
+			"word": "an",
+			"start": 1.338,
+			"end": 1.425
+		},
+		{
+			"index": 4,
+			"word": "application",
+			"start": 1.425,
+			"end": 2.488
+		},
+		{
+			"index": 5,
+			"word": "with",
+			"start": 2.488,
+			"end": 2.638
+		},
+		{
+			"index": 6,
+			"word": "the",
+			"start": 2.638,
+			"end": 2.725
+		},
+		{
+			"index": 7,
+			"word": "metrics",
+			"start": 2.725,
+			"end": 3.2
+		},
+		{
+			"index": 8,
+			"word": "from",
+			"start": 3.2,
+			"end": 3.4
+		},
+		{
+			"index": 9,
+			"word": "training",
+			"start": 3.4,
+			"end": 3.825
+		},
+		{
+			"index": 10,
+			"word": "that",
+			"start": 3.825,
+			"end": 4
+		},
+		{
+			"index": 11,
+			"word": "looks",
+			"start": 4,
+			"end": 4.238
+		},
+		{
+			"index": 12,
+			"word": "like",
+			"start": 4.238,
+			"end": 4.45
+		},
+		{
+			"index": 13,
+			"word": "this:",
+			"start": 4.45,
+			"end": 5.15
+		},
+		{
+			"index": 14,
+			"word": "Interactive",
+			"start": 5.67,
+			"end": 6.258
+		},
+		{
+			"index": 15,
+			"word": "example",
+			"start": 6.258,
+			"end": 6.995
+		},
+		{
+			"index": 16,
+			"word": "Logged",
+			"start": 7.765,
+			"end": 8.065
+		},
+		{
+			"index": 17,
+			"word": "metrics",
+			"start": 8.065,
+			"end": 8.89
+		},
+		{
+			"index": 18,
+			"word": "While",
+			"start": 9.51,
+			"end": 9.723
+		},
+		{
+			"index": 19,
+			"word": "training",
+			"start": 9.723,
+			"end": 10.285
+		},
+		{
+			"index": 20,
+			"word": "and",
+			"start": 10.285,
+			"end": 10.397
+		},
+		{
+			"index": 21,
+			"word": "evaluating",
+			"start": 10.397,
+			"end": 11.348
+		},
+		{
+			"index": 22,
+			"word": "we",
+			"start": 11.348,
+			"end": 11.51
+		},
+		{
+			"index": 23,
+			"word": "record",
+			"start": 11.51,
+			"end": 11.898
+		},
+		{
+			"index": 24,
+			"word": "the",
+			"start": 11.898,
+			"end": 11.997
+		},
+		{
+			"index": 25,
+			"word": "following",
+			"start": 11.997,
+			"end": 12.46
+		},
+		{
+			"index": 26,
+			"word": "reward",
+			"start": 12.46,
+			"end": 12.835
+		},
+		{
+			"index": 27,
+			"word": "metrics:",
+			"start": 12.835,
+			"end": 13.785
+		},
+		{
+			"index": 28,
+			"word": "global_step:",
+			"start": 14.28,
+			"end": 15.28
+		},
+		{
+			"index": 29,
+			"word": "The",
+			"start": 15.28,
+			"end": 15.418
+		},
+		{
+			"index": 30,
+			"word": "total",
+			"start": 15.418,
+			"end": 15.805
+		},
+		{
+			"index": 31,
+			"word": "number",
+			"start": 15.805,
+			"end": 16.043
+		},
+		{
+			"index": 32,
+			"word": "of",
+			"start": 16.043,
+			"end": 16.168
+		},
+		{
+			"index": 33,
+			"word": "optimizer",
+			"start": 16.168,
+			"end": 16.78
+		},
+		{
+			"index": 34,
+			"word": "steps",
+			"start": 16.78,
+			"end": 17.155
+		},
+		{
+			"index": 35,
+			"word": "taken",
+			"start": 17.155,
+			"end": 17.505
+		},
+		{
+			"index": 36,
+			"word": "so",
+			"start": 17.505,
+			"end": 17.718
+		},
+		{
+			"index": 37,
+			"word": "far.",
+			"start": 17.718,
+			"end": 18.455
+		},
+		{
+			"index": 38,
+			"word": "epoch:",
+			"start": 18.975,
+			"end": 19.5
+		},
+		{
+			"index": 39,
+			"word": "The",
+			"start": 19.5,
+			"end": 19.6
+		},
+		{
+			"index": 40,
+			"word": "current",
+			"start": 19.6,
+			"end": 19.925
+		},
+		{
+			"index": 41,
+			"word": "epoch",
+			"start": 19.925,
+			"end": 20.225
+		},
+		{
+			"index": 42,
+			"word": "number,",
+			"start": 20.225,
+			"end": 20.875
+		},
+		{
+			"index": 43,
+			"word": "based",
+			"start": 20.875,
+			"end": 21.188
+		},
+		{
+			"index": 44,
+			"word": "on",
+			"start": 21.188,
+			"end": 21.375
+		},
+		{
+			"index": 45,
+			"word": "dataset",
+			"start": 21.375,
+			"end": 21.863
+		},
+		{
+			"index": 46,
+			"word": "iteration.",
+			"start": 21.863,
+			"end": 22.95
+		},
+		{
+			"index": 47,
+			"word": "num_tokens:",
+			"start": 23.47,
+			"end": 24.495
+		},
+		{
+			"index": 48,
+			"word": "The",
+			"start": 24.495,
+			"end": 24.595
+		},
+		{
+			"index": 49,
+			"word": "total",
+			"start": 24.595,
+			"end": 24.945
+		},
+		{
+			"index": 50,
+			"word": "number",
+			"start": 24.945,
+			"end": 25.183
+		},
+		{
+			"index": 51,
+			"word": "of",
+			"start": 25.183,
+			"end": 25.27
+		},
+		{
+			"index": 52,
+			"word": "tokens",
+			"start": 25.27,
+			"end": 25.67
+		},
+		{
+			"index": 53,
+			"word": "processed",
+			"start": 25.67,
+			"end": 26.195
+		},
+		{
+			"index": 54,
+			"word": "so",
+			"start": 26.195,
+			"end": 26.408
+		},
+		{
+			"index": 55,
+			"word": "far.",
+			"start": 26.408,
+			"end": 27.17
+		},
+		{
+			"index": 56,
+			"word": "loss:",
+			"start": 27.74,
+			"end": 28.39
+		},
+		{
+			"index": 57,
+			"word": "The",
+			"start": 28.39,
+			"end": 28.553
+		},
+		{
+			"index": 58,
+			"word": "average",
+			"start": 28.553,
+			"end": 28.94
+		},
+		{
+			"index": 59,
+			"word": "cross-entropy",
+			"start": 28.94,
+			"end": 29.615
+		},
+		{
+			"index": 60,
+			"word": "loss",
+			"start": 29.615,
+			"end": 29.94
+		},
+		{
+			"index": 61,
+			"word": "computed",
+			"start": 29.94,
+			"end": 30.415
+		},
+		{
+			"index": 62,
+			"word": "over",
+			"start": 30.415,
+			"end": 30.678
+		},
+		{
+			"index": 63,
+			"word": "non-masked",
+			"start": 30.678,
+			"end": 31.34
+		},
+		{
+			"index": 64,
+			"word": "tokens",
+			"start": 31.34,
+			"end": 32.215
+		},
+		{
+			"index": 65,
+			"word": "in",
+			"start": 32.215,
+			"end": 32.328
+		},
+		{
+			"index": 66,
+			"word": "the",
+			"start": 32.328,
+			"end": 32.415
+		},
+		{
+			"index": 67,
+			"word": "current",
+			"start": 32.415,
+			"end": 32.74
+		},
+		{
+			"index": 68,
+			"word": "logging",
+			"start": 32.74,
+			"end": 33.078
+		},
+		{
+			"index": 69,
+			"word": "interval.",
+			"start": 33.078,
+			"end": 33.915
+		},
+		{
+			"index": 70,
+			"word": "entropy:",
+			"start": 34.41,
+			"end": 35.185
+		},
+		{
+			"index": 71,
+			"word": "The",
+			"start": 35.185,
+			"end": 35.348
+		},
+		{
+			"index": 72,
+			"word": "average",
+			"start": 35.348,
+			"end": 35.773
+		},
+		{
+			"index": 73,
+			"word": "entropy",
+			"start": 35.773,
+			"end": 36.173
+		},
+		{
+			"index": 74,
+			"word": "of",
+			"start": 36.173,
+			"end": 36.247
+		},
+		{
+			"index": 75,
+			"word": "the",
+			"start": 36.247,
+			"end": 36.335
+		},
+		{
+			"index": 76,
+			"word": "model's",
+			"start": 36.335,
+			"end": 37.048
+		},
+		{
+			"index": 77,
+			"word": "predicted",
+			"start": 37.048,
+			"end": 37.548
+		},
+		{
+			"index": 78,
+			"word": "token",
+			"start": 37.548,
+			"end": 37.935
+		},
+		{
+			"index": 79,
+			"word": "distribution",
+			"start": 37.935,
+			"end": 38.848
+		},
+		{
+			"index": 80,
+			"word": "over",
+			"start": 38.848,
+			"end": 39.122
+		},
+		{
+			"index": 81,
+			"word": "non-masked",
+			"start": 39.122,
+			"end": 39.76
+		},
+		{
+			"index": 82,
+			"word": "tokens.",
+			"start": 39.76,
+			"end": 40.735
+		},
+		{
+			"index": 83,
+			"word": "mean_token_accuracy:",
+			"start": 41.255,
+			"end": 42.88
+		},
+		{
+			"index": 84,
+			"word": "The",
+			"start": 42.88,
+			"end": 42.98
+		},
+		{
+			"index": 85,
+			"word": "proportion",
+			"start": 42.98,
+			"end": 43.58
+		},
+		{
+			"index": 86,
+			"word": "of",
+			"start": 43.58,
+			"end": 43.743
+		},
+		{
+			"index": 87,
+			"word": "non-masked",
+			"start": 43.743,
+			"end": 44.43
+		},
+		{
+			"index": 88,
+			"word": "tokens",
+			"start": 44.43,
+			"end": 45.268
+		},
+		{
+			"index": 89,
+			"word": "for",
+			"start": 45.268,
+			"end": 45.393
+		},
+		{
+			"index": 90,
+			"word": "which",
+			"start": 45.393,
+			"end": 45.58
+		},
+		{
+			"index": 91,
+			"word": "the",
+			"start": 45.58,
+			"end": 45.68
+		},
+		{
+			"index": 92,
+			"word": "model’s",
+			"start": 45.68,
+			"end": 46.118
+		},
+		{
+			"index": 93,
+			"word": "top-1",
+			"start": 46.118,
+			"end": 46.63
+		},
+		{
+			"index": 94,
+			"word": "prediction",
+			"start": 46.63,
+			"end": 47.33
+		},
+		{
+			"index": 95,
+			"word": "matches",
+			"start": 47.33,
+			"end": 47.805
+		},
+		{
+			"index": 96,
+			"word": "the",
+			"start": 47.805,
+			"end": 47.905
+		},
+		{
+			"index": 97,
+			"word": "ground",
+			"start": 47.905,
+			"end": 48.255
+		},
+		{
+			"index": 98,
+			"word": "truth",
+			"start": 48.255,
+			"end": 48.53
+		},
+		{
+			"index": 99,
+			"word": "token.",
+			"start": 48.53,
+			"end": 49.405
+		},
+		{
+			"index": 100,
+			"word": "learning_rate:",
+			"start": 49.95,
+			"end": 50.975
+		},
+		{
+			"index": 101,
+			"word": "The",
+			"start": 50.975,
+			"end": 51.113
+		},
+		{
+			"index": 102,
+			"word": "current",
+			"start": 51.113,
+			"end": 51.475
+		},
+		{
+			"index": 103,
+			"word": "learning",
+			"start": 51.475,
+			"end": 51.8
+		},
+		{
+			"index": 104,
+			"word": "rate,",
+			"start": 51.8,
+			"end": 52.275
+		},
+		{
+			"index": 105,
+			"word": "which",
+			"start": 52.275,
+			"end": 52.475
+		},
+		{
+			"index": 106,
+			"word": "may",
+			"start": 52.475,
+			"end": 52.663
+		},
+		{
+			"index": 107,
+			"word": "change",
+			"start": 52.663,
+			"end": 53
+		},
+		{
+			"index": 108,
+			"word": "dynamically",
+			"start": 53,
+			"end": 53.763
+		},
+		{
+			"index": 109,
+			"word": "if",
+			"start": 53.763,
+			"end": 53.888
+		},
+		{
+			"index": 110,
+			"word": "a",
+			"start": 53.888,
+			"end": 53.95
+		},
+		{
+			"index": 111,
+			"word": "scheduler",
+			"start": 53.95,
+			"end": 54.45
+		},
+		{
+			"index": 112,
+			"word": "is",
+			"start": 54.45,
+			"end": 54.6
+		},
+		{
+			"index": 113,
+			"word": "used.",
+			"start": 54.6,
+			"end": 55.4
+		},
+		{
+			"index": 114,
+			"word": "grad_norm:",
+			"start": 55.895,
+			"end": 56.82
+		},
+		{
+			"index": 115,
+			"word": "The",
+			"start": 56.82,
+			"end": 56.982
+		},
+		{
+			"index": 116,
+			"word": "L2",
+			"start": 56.982,
+			"end": 57.47
+		},
+		{
+			"index": 117,
+			"word": "norm",
+			"start": 57.47,
+			"end": 57.707
+		},
+		{
+			"index": 118,
+			"word": "of",
+			"start": 57.707,
+			"end": 57.783
+		},
+		{
+			"index": 119,
+			"word": "the",
+			"start": 57.783,
+			"end": 57.87
+		},
+		{
+			"index": 120,
+			"word": "gradients,",
+			"start": 57.87,
+			"end": 58.695
+		},
+		{
+			"index": 121,
+			"word": "computed",
+			"start": 58.695,
+			"end": 59.22
+		},
+		{
+			"index": 122,
+			"word": "before",
+			"start": 59.22,
+			"end": 59.595
+		},
+		{
+			"index": 123,
+			"word": "gradient",
+			"start": 59.595,
+			"end": 59.995
+		},
+		{
+			"index": 124,
+			"word": "clipping.",
+			"start": 59.995,
+			"end": 60.82
+		},
+		{
+			"index": 125,
+			"word": "Expected",
+			"start": 61.315,
+			"end": 61.815
+		},
+		{
+			"index": 126,
+			"word": "dataset",
+			"start": 61.815,
+			"end": 62.24
+		},
+		{
+			"index": 127,
+			"word": "type",
+			"start": 62.24,
+			"end": 62.603
+		},
+		{
+			"index": 128,
+			"word": "and",
+			"start": 62.603,
+			"end": 62.74
+		},
+		{
+			"index": 129,
+			"word": "format",
+			"start": 62.74,
+			"end": 63.415
+		},
+		{
+			"index": 130,
+			"word": "SFT",
+			"start": 64.06,
+			"end": 64.697
+		},
+		{
+			"index": 131,
+			"word": "supports",
+			"start": 64.697,
+			"end": 65.185
+		},
+		{
+			"index": 132,
+			"word": "both",
+			"start": 65.185,
+			"end": 65.447
+		},
+		{
+			"index": 133,
+			"word": "language",
+			"start": 65.447,
+			"end": 65.935
+		},
+		{
+			"index": 134,
+			"word": "modeling",
+			"start": 65.935,
+			"end": 66.572
+		},
+		{
+			"index": 135,
+			"word": "and",
+			"start": 66.572,
+			"end": 66.76
+		},
+		{
+			"index": 136,
+			"word": "prompt-completion",
+			"start": 66.76,
+			"end": 67.56
+		},
+		{
+			"index": 137,
+			"word": "datasets.",
+			"start": 67.56,
+			"end": 68.798
+		},
+		{
+			"index": 138,
+			"word": "The",
+			"start": 68.798,
+			"end": 68.985
+		},
+		{
+			"index": 139,
+			"word": "[",
+			"start": 68.985,
+			"end": 69.06
+		},
+		{
+			"index": 140,
+			"word": "SFTTrainer",
+			"start": 69.06,
+			"end": 70.273
+		},
+		{
+			"index": 141,
+			"word": "]",
+			"start": 70.273,
+			"end": 70.36
+		},
+		{
+			"index": 142,
+			"word": "is",
+			"start": 70.36,
+			"end": 70.51
+		},
+		{
+			"index": 143,
+			"word": "compatible",
+			"start": 70.51,
+			"end": 71.21
+		},
+		{
+			"index": 144,
+			"word": "with",
+			"start": 71.21,
+			"end": 71.385
+		},
+		{
+			"index": 145,
+			"word": "both",
+			"start": 71.385,
+			"end": 71.66
+		},
+		{
+			"index": 146,
+			"word": "standard",
+			"start": 71.66,
+			"end": 72.51
+		},
+		{
+			"index": 147,
+			"word": "and",
+			"start": 72.51,
+			"end": 72.748
+		},
+		{
+			"index": 148,
+			"word": "conversational",
+			"start": 72.748,
+			"end": 73.56
+		},
+		{
+			"index": 149,
+			"word": "dataset",
+			"start": 73.56,
+			"end": 74.035
+		},
+		{
+			"index": 150,
+			"word": "formats.",
+			"start": 74.035,
+			"end": 75.11
+		},
+		{
+			"index": 151,
+			"word": "When",
+			"start": 75.11,
+			"end": 75.26
+		},
+		{
+			"index": 152,
+			"word": "provided",
+			"start": 75.26,
+			"end": 75.748
+		},
+		{
+			"index": 153,
+			"word": "with",
+			"start": 75.748,
+			"end": 75.873
+		},
+		{
+			"index": 154,
+			"word": "a",
+			"start": 75.873,
+			"end": 75.935
+		},
+		{
+			"index": 155,
+			"word": "conversational",
+			"start": 75.935,
+			"end": 76.735
+		},
+		{
+			"index": 156,
+			"word": "dataset,",
+			"start": 76.735,
+			"end": 77.585
+		},
+		{
+			"index": 157,
+			"word": "the",
+			"start": 77.585,
+			"end": 77.685
+		},
+		{
+			"index": 158,
+			"word": "trainer",
+			"start": 77.685,
+			"end": 78.11
+		},
+		{
+			"index": 159,
+			"word": "will",
+			"start": 78.11,
+			"end": 78.335
+		},
+		{
+			"index": 160,
+			"word": "automatically",
+			"start": 78.335,
+			"end": 79.135
+		},
+		{
+			"index": 161,
+			"word": "apply",
+			"start": 79.135,
+			"end": 80.01
+		},
+		{
+			"index": 162,
+			"word": "the",
+			"start": 80.605,
+			"end": 80.718
+		},
+		{
+			"index": 163,
+			"word": "chat",
+			"start": 80.718,
+			"end": 81.005
+		},
+		{
+			"index": 164,
+			"word": "template",
+			"start": 81.005,
+			"end": 81.405
+		},
+		{
+			"index": 165,
+			"word": "to",
+			"start": 81.405,
+			"end": 81.493
+		},
+		{
+			"index": 166,
+			"word": "the",
+			"start": 81.493,
+			"end": 81.58
+		},
+		{
+			"index": 167,
+			"word": "dataset.",
+			"start": 81.58,
+			"end": 82.53
+		}
+	],
+	"textHash": "a29a241edc7f2fbc",
+	"wordCount": 168,
+	"source": "generated"
+}

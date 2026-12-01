@@ -1,0 +1,387 @@
+{
+	"id": "supervised-fine-tuning-06",
+	"title": "3. Training Configuration (Part 2)",
+	"text": "Max Sequence Length:",
+	"code": "# Very short sequences\nmax_length = 512\n\n# Short sequences\nmax_length = 1024\n\n# Long sequences \nmax_length = 2048\n\n# Very long sequences\nmax_length = 4096",
+	"contentHash": "f0e87a06c0db8747",
+	"wordTimings": [
+		{
+			"word": "Max",
+			"start": 0.325,
+			"end": 0.6,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Sequence",
+			"start": 0.6,
+			"end": 1.05,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Length:",
+			"start": 1.05,
+			"end": 1.825,
+			"style": {
+				"bold": true
+			}
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-very-short-sequences-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Very short sequences",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-max-length-512-1": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "max_length ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "512",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-2": {
+					"parts": {
+						"auto-line-2-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-2-empty"
+					]
+				},
+				"auto-short-sequences-3": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Short sequences",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-max-length-1024-4": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "max_length ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "1024",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-5": {
+					"parts": {
+						"auto-line-5-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-5-empty"
+					]
+				},
+				"auto-long-sequences-6": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Long sequences ",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-max-length-2048-7": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "max_length ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "2048",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-8": {
+					"parts": {
+						"auto-line-8-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-8-empty"
+					]
+				},
+				"auto-very-long-sequences-9": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Very long sequences",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-max-length-4096-10": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "max_length ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "4096",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-very-short-sequences-0",
+					"auto-max-length-512-1",
+					"auto-line-2",
+					"auto-short-sequences-3",
+					"auto-max-length-1024-4",
+					"auto-line-5",
+					"auto-long-sequences-6",
+					"auto-max-length-2048-7",
+					"auto-line-8",
+					"auto-very-long-sequences-9",
+					"auto-max-length-4096-10"
+				],
+				"state": {
+					"auto-very-short-sequences-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-max-length-512-1": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-2": {
+						"parts": {
+							"auto-line-2-empty": true
+						},
+						"entering": true
+					},
+					"auto-short-sequences-3": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-max-length-1024-4": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-5": {
+						"parts": {
+							"auto-line-5-empty": true
+						},
+						"entering": true
+					},
+					"auto-long-sequences-6": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-max-length-2048-7": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-8": {
+						"parts": {
+							"auto-line-8-empty": true
+						},
+						"entering": true
+					},
+					"auto-very-long-sequences-9": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-max-length-4096-10": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 3
+	},
+	"groupId": "supervised-fine-tuning",
+	"groupTitle": "Supervised Fine-Tuning",
+	"isFirstInGroup": false,
+	"audioFile": "supervised-fine-tuning-06.1ee63aed.webm"
+}

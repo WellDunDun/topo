@@ -1,0 +1,1639 @@
+{
+	"wordTimings": [
+		{
+			"index": 0,
+			"word": "Introduction",
+			"start": 0.275,
+			"end": 0.925
+		},
+		{
+			"index": 1,
+			"word": "to",
+			"start": 0.925,
+			"end": 1.025
+		},
+		{
+			"index": 2,
+			"word": "Preference",
+			"start": 1.025,
+			"end": 1.45
+		},
+		{
+			"index": 3,
+			"word": "Alignment",
+			"start": 1.45,
+			"end": 2.138
+		},
+		{
+			"index": 4,
+			"word": "with",
+			"start": 2.138,
+			"end": 2.338
+		},
+		{
+			"index": 5,
+			"word": "SmolLM3",
+			"start": 2.338,
+			"end": 3.75
+		},
+		{
+			"index": 6,
+			"word": "Welcome",
+			"start": 4.395,
+			"end": 4.82
+		},
+		{
+			"index": 7,
+			"word": "to",
+			"start": 4.82,
+			"end": 4.945
+		},
+		{
+			"index": 8,
+			"word": "Unit",
+			"start": 4.945,
+			"end": 5.233
+		},
+		{
+			"index": 9,
+			"word": "3",
+			"start": 5.233,
+			"end": 5.52
+		},
+		{
+			"index": 10,
+			"word": "of",
+			"start": 5.52,
+			"end": 5.608
+		},
+		{
+			"index": 11,
+			"word": "the",
+			"start": 5.608,
+			"end": 5.745
+		},
+		{
+			"index": 12,
+			"word": "smollest",
+			"start": 5.745,
+			"end": 6.27
+		},
+		{
+			"index": 13,
+			"word": "course",
+			"start": 6.27,
+			"end": 6.645
+		},
+		{
+			"index": 14,
+			"word": "on",
+			"start": 6.645,
+			"end": 6.858
+		},
+		{
+			"index": 15,
+			"word": "fine-tuning!",
+			"start": 6.858,
+			"end": 8.108
+		},
+		{
+			"index": 16,
+			"word": "This",
+			"start": 8.108,
+			"end": 8.32
+		},
+		{
+			"index": 17,
+			"word": "module",
+			"start": 8.32,
+			"end": 8.745
+		},
+		{
+			"index": 18,
+			"word": "will",
+			"start": 8.745,
+			"end": 8.907
+		},
+		{
+			"index": 19,
+			"word": "guide",
+			"start": 8.907,
+			"end": 9.22
+		},
+		{
+			"index": 20,
+			"word": "you",
+			"start": 9.22,
+			"end": 9.37
+		},
+		{
+			"index": 21,
+			"word": "through",
+			"start": 9.37,
+			"end": 9.57
+		},
+		{
+			"index": 22,
+			"word": "preference",
+			"start": 9.57,
+			"end": 9.97
+		},
+		{
+			"index": 23,
+			"word": "alignment",
+			"start": 9.97,
+			"end": 10.695
+		},
+		{
+			"index": 24,
+			"word": "using",
+			"start": 10.695,
+			"end": 11.07
+		},
+		{
+			"index": 25,
+			"word": "SmolLM3,",
+			"start": 11.07,
+			"end": 12.782
+		},
+		{
+			"index": 26,
+			"word": "building",
+			"start": 12.782,
+			"end": 13.195
+		},
+		{
+			"index": 27,
+			"word": "on",
+			"start": 13.195,
+			"end": 13.333
+		},
+		{
+			"index": 28,
+			"word": "the",
+			"start": 13.333,
+			"end": 13.445
+		},
+		{
+			"index": 29,
+			"word": "instruction",
+			"start": 13.445,
+			"end": 14.083
+		},
+		{
+			"index": 30,
+			"word": "tuning",
+			"start": 14.083,
+			"end": 14.445
+		},
+		{
+			"index": 31,
+			"word": "foundation",
+			"start": 14.445,
+			"end": 15.333
+		},
+		{
+			"index": 32,
+			"word": "from",
+			"start": 15.333,
+			"end": 15.545
+		},
+		{
+			"index": 33,
+			"word": "Unit",
+			"start": 15.545,
+			"end": 15.82
+		},
+		{
+			"index": 34,
+			"word": "1.",
+			"start": 15.82,
+			"end": 16.858
+		},
+		{
+			"index": 35,
+			"word": "You'll",
+			"start": 16.858,
+			"end": 17.045
+		},
+		{
+			"index": 36,
+			"word": "learn",
+			"start": 17.045,
+			"end": 17.295
+		},
+		{
+			"index": 37,
+			"word": "how",
+			"start": 17.295,
+			"end": 17.495
+		},
+		{
+			"index": 38,
+			"word": "to",
+			"start": 17.495,
+			"end": 17.645
+		},
+		{
+			"index": 39,
+			"word": "align",
+			"start": 17.645,
+			"end": 18.045
+		},
+		{
+			"index": 40,
+			"word": "language",
+			"start": 18.045,
+			"end": 18.42
+		},
+		{
+			"index": 41,
+			"word": "models",
+			"start": 18.42,
+			"end": 18.82
+		},
+		{
+			"index": 42,
+			"word": "with",
+			"start": 18.82,
+			"end": 18.97
+		},
+		{
+			"index": 43,
+			"word": "human",
+			"start": 18.97,
+			"end": 19.745
+		},
+		{
+			"index": 44,
+			"word": "preferences",
+			"start": 20.315,
+			"end": 20.965
+		},
+		{
+			"index": 45,
+			"word": "using",
+			"start": 20.965,
+			"end": 21.29
+		},
+		{
+			"index": 46,
+			"word": "Direct",
+			"start": 21.29,
+			"end": 21.715
+		},
+		{
+			"index": 47,
+			"word": "Preference",
+			"start": 21.715,
+			"end": 22.14
+		},
+		{
+			"index": 48,
+			"word": "Optimization",
+			"start": 22.14,
+			"end": 23.178
+		},
+		{
+			"index": 49,
+			"word": "(DPO)",
+			"start": 23.178,
+			"end": 24.34
+		},
+		{
+			"index": 50,
+			"word": "to",
+			"start": 24.34,
+			"end": 24.465
+		},
+		{
+			"index": 51,
+			"word": "create",
+			"start": 24.465,
+			"end": 24.828
+		},
+		{
+			"index": 52,
+			"word": "more",
+			"start": 24.828,
+			"end": 25.065
+		},
+		{
+			"index": 53,
+			"word": "helpful,",
+			"start": 25.065,
+			"end": 25.778
+		},
+		{
+			"index": 54,
+			"word": "harmless,",
+			"start": 25.778,
+			"end": 26.39
+		},
+		{
+			"index": 55,
+			"word": "and",
+			"start": 26.39,
+			"end": 26.553
+		},
+		{
+			"index": 56,
+			"word": "honest",
+			"start": 26.553,
+			"end": 27.003
+		},
+		{
+			"index": 57,
+			"word": "AI",
+			"start": 27.003,
+			"end": 27.39
+		},
+		{
+			"index": 58,
+			"word": "assistants.",
+			"start": 27.39,
+			"end": 28.34
+		},
+		{
+			"index": 59,
+			"word": "Tip",
+			"start": 28.935,
+			"end": 29.385
+		},
+		{
+			"index": 60,
+			"word": "By",
+			"start": 30.105,
+			"end": 30.243
+		},
+		{
+			"index": 61,
+			"word": "the",
+			"start": 30.243,
+			"end": 30.393
+		},
+		{
+			"index": 62,
+			"word": "end",
+			"start": 30.393,
+			"end": 30.618
+		},
+		{
+			"index": 63,
+			"word": "of",
+			"start": 30.618,
+			"end": 30.693
+		},
+		{
+			"index": 64,
+			"word": "this",
+			"start": 30.693,
+			"end": 30.855
+		},
+		{
+			"index": 65,
+			"word": "unit",
+			"start": 30.855,
+			"end": 31.33
+		},
+		{
+			"index": 66,
+			"word": "you",
+			"start": 31.33,
+			"end": 31.493
+		},
+		{
+			"index": 67,
+			"word": "will",
+			"start": 31.493,
+			"end": 31.593
+		},
+		{
+			"index": 68,
+			"word": "be",
+			"start": 31.593,
+			"end": 31.73
+		},
+		{
+			"index": 69,
+			"word": "aligning",
+			"start": 31.73,
+			"end": 32.18
+		},
+		{
+			"index": 70,
+			"word": "an",
+			"start": 32.18,
+			"end": 32.318
+		},
+		{
+			"index": 71,
+			"word": "LLM",
+			"start": 32.318,
+			"end": 32.955
+		},
+		{
+			"index": 72,
+			"word": "with",
+			"start": 32.955,
+			"end": 33.105
+		},
+		{
+			"index": 73,
+			"word": "human",
+			"start": 33.105,
+			"end": 33.43
+		},
+		{
+			"index": 74,
+			"word": "preferences",
+			"start": 33.43,
+			"end": 34.243
+		},
+		{
+			"index": 75,
+			"word": "using",
+			"start": 34.243,
+			"end": 34.605
+		},
+		{
+			"index": 76,
+			"word": "Direct",
+			"start": 34.605,
+			"end": 35.03
+		},
+		{
+			"index": 77,
+			"word": "Preference",
+			"start": 35.03,
+			"end": 35.48
+		},
+		{
+			"index": 78,
+			"word": "Optimization",
+			"start": 35.48,
+			"end": 36.543
+		},
+		{
+			"index": 79,
+			"word": "(DPO).",
+			"start": 36.543,
+			"end": 37.743
+		},
+		{
+			"index": 80,
+			"word": "This",
+			"start": 37.743,
+			"end": 37.955
+		},
+		{
+			"index": 81,
+			"word": "course",
+			"start": 37.955,
+			"end": 38.28
+		},
+		{
+			"index": 82,
+			"word": "is",
+			"start": 38.28,
+			"end": 38.43
+		},
+		{
+			"index": 83,
+			"word": "smol",
+			"start": 38.43,
+			"end": 38.855
+		},
+		{
+			"index": 84,
+			"word": "but",
+			"start": 38.855,
+			"end": 39.043
+		},
+		{
+			"index": 85,
+			"word": "fast!",
+			"start": 39.043,
+			"end": 40.005
+		},
+		{
+			"index": 86,
+			"word": "If",
+			"start": 40.005,
+			"end": 40.143
+		},
+		{
+			"index": 87,
+			"word": "you're",
+			"start": 40.143,
+			"end": 40.255
+		},
+		{
+			"index": 88,
+			"word": "looking",
+			"start": 40.255,
+			"end": 40.555
+		},
+		{
+			"index": 89,
+			"word": "for",
+			"start": 40.555,
+			"end": 40.668
+		},
+		{
+			"index": 90,
+			"word": "a",
+			"start": 40.668,
+			"end": 40.768
+		},
+		{
+			"index": 91,
+			"word": "smoother",
+			"start": 40.768,
+			"end": 41.13
+		},
+		{
+			"index": 92,
+			"word": "gradient,",
+			"start": 41.13,
+			"end": 41.918
+		},
+		{
+			"index": 93,
+			"word": "check",
+			"start": 41.918,
+			"end": 42.143
+		},
+		{
+			"index": 94,
+			"word": "out",
+			"start": 42.143,
+			"end": 42.318
+		},
+		{
+			"index": 95,
+			"word": "the",
+			"start": 42.318,
+			"end": 42.405
+		},
+		{
+			"index": 96,
+			"word": "The",
+			"start": 42.405,
+			"end": 42.593
+		},
+		{
+			"index": 97,
+			"word": "LLM",
+			"start": 42.593,
+			"end": 43.13
+		},
+		{
+			"index": 98,
+			"word": "Course.",
+			"start": 43.13,
+			"end": 43.98
+		},
+		{
+			"index": 99,
+			"word": "After",
+			"start": 44.475,
+			"end": 44.75
+		},
+		{
+			"index": 100,
+			"word": "completing",
+			"start": 44.75,
+			"end": 45.25
+		},
+		{
+			"index": 101,
+			"word": "this",
+			"start": 45.25,
+			"end": 45.425
+		},
+		{
+			"index": 102,
+			"word": "unit",
+			"start": 45.425,
+			"end": 45.963
+		},
+		{
+			"index": 103,
+			"word": "(and",
+			"start": 45.963,
+			"end": 46.138
+		},
+		{
+			"index": 104,
+			"word": "the",
+			"start": 46.138,
+			"end": 46.225
+		},
+		{
+			"index": 105,
+			"word": "assignment),",
+			"start": 46.225,
+			"end": 47.25
+		},
+		{
+			"index": 106,
+			"word": "don’t",
+			"start": 47.25,
+			"end": 47.525
+		},
+		{
+			"index": 107,
+			"word": "forget",
+			"start": 47.525,
+			"end": 47.825
+		},
+		{
+			"index": 108,
+			"word": "to",
+			"start": 47.825,
+			"end": 47.95
+		},
+		{
+			"index": 109,
+			"word": "test",
+			"start": 47.95,
+			"end": 48.213
+		},
+		{
+			"index": 110,
+			"word": "your",
+			"start": 48.213,
+			"end": 48.325
+		},
+		{
+			"index": 111,
+			"word": "knowledge",
+			"start": 48.325,
+			"end": 48.738
+		},
+		{
+			"index": 112,
+			"word": "with",
+			"start": 48.738,
+			"end": 48.863
+		},
+		{
+			"index": 113,
+			"word": "the",
+			"start": 48.863,
+			"end": 48.95
+		},
+		{
+			"index": 114,
+			"word": "quiz!",
+			"start": 48.95,
+			"end": 49.8
+		},
+		{
+			"index": 115,
+			"word": "What",
+			"start": 50.295,
+			"end": 50.42
+		},
+		{
+			"index": 116,
+			"word": "is",
+			"start": 50.42,
+			"end": 50.57
+		},
+		{
+			"index": 117,
+			"word": "Preference",
+			"start": 50.57,
+			"end": 51.02
+		},
+		{
+			"index": 118,
+			"word": "Alignment?",
+			"start": 51.02,
+			"end": 51.945
+		},
+		{
+			"index": 119,
+			"word": "While",
+			"start": 52.415,
+			"end": 52.64
+		},
+		{
+			"index": 120,
+			"word": "supervised",
+			"start": 52.64,
+			"end": 53.378
+		},
+		{
+			"index": 121,
+			"word": "fine-tuning",
+			"start": 53.378,
+			"end": 54.277
+		},
+		{
+			"index": 122,
+			"word": "(SFT)",
+			"start": 54.277,
+			"end": 55.353
+		},
+		{
+			"index": 123,
+			"word": "teaches",
+			"start": 55.353,
+			"end": 55.765
+		},
+		{
+			"index": 124,
+			"word": "models",
+			"start": 55.765,
+			"end": 56.19
+		},
+		{
+			"index": 125,
+			"word": "to",
+			"start": 56.19,
+			"end": 56.328
+		},
+		{
+			"index": 126,
+			"word": "follow",
+			"start": 56.328,
+			"end": 56.678
+		},
+		{
+			"index": 127,
+			"word": "instructions",
+			"start": 56.678,
+			"end": 57.578
+		},
+		{
+			"index": 128,
+			"word": "and",
+			"start": 57.578,
+			"end": 57.703
+		},
+		{
+			"index": 129,
+			"word": "engage",
+			"start": 57.703,
+			"end": 58.19
+		},
+		{
+			"index": 130,
+			"word": "in",
+			"start": 58.19,
+			"end": 58.315
+		},
+		{
+			"index": 131,
+			"word": "conversations,",
+			"start": 58.315,
+			"end": 59.59
+		},
+		{
+			"index": 132,
+			"word": "preference",
+			"start": 59.59,
+			"end": 60.015
+		},
+		{
+			"index": 133,
+			"word": "alignment",
+			"start": 60.015,
+			"end": 60.628
+		},
+		{
+			"index": 134,
+			"word": "takes",
+			"start": 60.628,
+			"end": 60.94
+		},
+		{
+			"index": 135,
+			"word": "this",
+			"start": 60.94,
+			"end": 61.177
+		},
+		{
+			"index": 136,
+			"word": "further",
+			"start": 61.177,
+			"end": 61.565
+		},
+		{
+			"index": 137,
+			"word": "by",
+			"start": 61.565,
+			"end": 61.753
+		},
+		{
+			"index": 138,
+			"word": "training",
+			"start": 61.753,
+			"end": 62.165
+		},
+		{
+			"index": 139,
+			"word": "models",
+			"start": 62.165,
+			"end": 62.728
+		},
+		{
+			"index": 140,
+			"word": "to",
+			"start": 62.728,
+			"end": 62.878
+		},
+		{
+			"index": 141,
+			"word": "generate",
+			"start": 62.878,
+			"end": 63.353
+		},
+		{
+			"index": 142,
+			"word": "responses",
+			"start": 63.353,
+			"end": 64.09
+		},
+		{
+			"index": 143,
+			"word": "that",
+			"start": 64.09,
+			"end": 64.24
+		},
+		{
+			"index": 144,
+			"word": "match",
+			"start": 64.24,
+			"end": 64.565
+		},
+		{
+			"index": 145,
+			"word": "human",
+			"start": 64.565,
+			"end": 64.89
+		},
+		{
+			"index": 146,
+			"word": "preferences.",
+			"start": 64.89,
+			"end": 66.19
+		},
+		{
+			"index": 147,
+			"word": "It's",
+			"start": 66.19,
+			"end": 66.428
+		},
+		{
+			"index": 148,
+			"word": "the",
+			"start": 66.428,
+			"end": 66.515
+		},
+		{
+			"index": 149,
+			"word": "process",
+			"start": 66.515,
+			"end": 66.99
+		},
+		{
+			"index": 150,
+			"word": "of",
+			"start": 66.99,
+			"end": 67.115
+		},
+		{
+			"index": 151,
+			"word": "making",
+			"start": 67.115,
+			"end": 67.94
+		},
+		{
+			"index": 152,
+			"word": "AI",
+			"start": 68.585,
+			"end": 68.96
+		},
+		{
+			"index": 153,
+			"word": "systems",
+			"start": 68.96,
+			"end": 69.485
+		},
+		{
+			"index": 154,
+			"word": "more",
+			"start": 69.485,
+			"end": 69.735
+		},
+		{
+			"index": 155,
+			"word": "aligned",
+			"start": 69.735,
+			"end": 70.235
+		},
+		{
+			"index": 156,
+			"word": "with",
+			"start": 70.235,
+			"end": 70.398
+		},
+		{
+			"index": 157,
+			"word": "what",
+			"start": 70.398,
+			"end": 70.548
+		},
+		{
+			"index": 158,
+			"word": "humans",
+			"start": 70.548,
+			"end": 70.998
+		},
+		{
+			"index": 159,
+			"word": "actually",
+			"start": 70.998,
+			"end": 71.448
+		},
+		{
+			"index": 160,
+			"word": "want,",
+			"start": 71.448,
+			"end": 72.173
+		},
+		{
+			"index": 161,
+			"word": "rather",
+			"start": 72.173,
+			"end": 72.56
+		},
+		{
+			"index": 162,
+			"word": "than",
+			"start": 72.56,
+			"end": 72.71
+		},
+		{
+			"index": 163,
+			"word": "just",
+			"start": 72.71,
+			"end": 72.973
+		},
+		{
+			"index": 164,
+			"word": "following",
+			"start": 72.973,
+			"end": 73.435
+		},
+		{
+			"index": 165,
+			"word": "instructions",
+			"start": 73.435,
+			"end": 74.185
+		},
+		{
+			"index": 166,
+			"word": "literally.",
+			"start": 74.185,
+			"end": 75.348
+		},
+		{
+			"index": 167,
+			"word": "In",
+			"start": 75.348,
+			"end": 75.523
+		},
+		{
+			"index": 168,
+			"word": "simple",
+			"start": 75.523,
+			"end": 75.86
+		},
+		{
+			"index": 169,
+			"word": "terms,",
+			"start": 75.86,
+			"end": 76.585
+		},
+		{
+			"index": 170,
+			"word": "it",
+			"start": 76.585,
+			"end": 76.698
+		},
+		{
+			"index": 171,
+			"word": "makes",
+			"start": 76.698,
+			"end": 76.973
+		},
+		{
+			"index": 172,
+			"word": "language",
+			"start": 76.973,
+			"end": 77.41
+		},
+		{
+			"index": 173,
+			"word": "models",
+			"start": 77.41,
+			"end": 77.823
+		},
+		{
+			"index": 174,
+			"word": "better",
+			"start": 77.823,
+			"end": 78.21
+		},
+		{
+			"index": 175,
+			"word": "for",
+			"start": 78.21,
+			"end": 78.335
+		},
+		{
+			"index": 176,
+			"word": "applications",
+			"start": 78.335,
+			"end": 79.16
+		},
+		{
+			"index": 177,
+			"word": "in",
+			"start": 79.16,
+			"end": 79.248
+		},
+		{
+			"index": 178,
+			"word": "the",
+			"start": 79.248,
+			"end": 79.335
+		},
+		{
+			"index": 179,
+			"word": "real",
+			"start": 79.335,
+			"end": 79.61
+		},
+		{
+			"index": 180,
+			"word": "world.",
+			"start": 79.61,
+			"end": 80.41
+		},
+		{
+			"index": 181,
+			"word": "Preference",
+			"start": 80.88,
+			"end": 81.28
+		},
+		{
+			"index": 182,
+			"word": "alignment",
+			"start": 81.28,
+			"end": 81.893
+		},
+		{
+			"index": 183,
+			"word": "addresses",
+			"start": 81.893,
+			"end": 82.43
+		},
+		{
+			"index": 184,
+			"word": "several",
+			"start": 82.43,
+			"end": 82.843
+		},
+		{
+			"index": 185,
+			"word": "key",
+			"start": 82.843,
+			"end": 83.093
+		},
+		{
+			"index": 186,
+			"word": "challenges",
+			"start": 83.093,
+			"end": 83.818
+		},
+		{
+			"index": 187,
+			"word": "in",
+			"start": 83.818,
+			"end": 83.992
+		},
+		{
+			"index": 188,
+			"word": "AI",
+			"start": 83.992,
+			"end": 84.38
+		},
+		{
+			"index": 189,
+			"word": "development.",
+			"start": 84.38,
+			"end": 85.605
+		},
+		{
+			"index": 190,
+			"word": "Models",
+			"start": 85.605,
+			"end": 86.117
+		},
+		{
+			"index": 191,
+			"word": "trained",
+			"start": 86.117,
+			"end": 86.542
+		},
+		{
+			"index": 192,
+			"word": "with",
+			"start": 86.542,
+			"end": 86.705
+		},
+		{
+			"index": 193,
+			"word": "preference",
+			"start": 86.705,
+			"end": 87.13
+		},
+		{
+			"index": 194,
+			"word": "alignment",
+			"start": 87.13,
+			"end": 87.805
+		},
+		{
+			"index": 195,
+			"word": "demonstrate",
+			"start": 87.805,
+			"end": 88.492
+		},
+		{
+			"index": 196,
+			"word": "improved",
+			"start": 88.492,
+			"end": 89.055
+		},
+		{
+			"index": 197,
+			"word": "behavior",
+			"start": 89.055,
+			"end": 89.667
+		},
+		{
+			"index": 198,
+			"word": "across",
+			"start": 89.667,
+			"end": 90.093
+		},
+		{
+			"index": 199,
+			"word": "multiple",
+			"start": 90.093,
+			"end": 90.58
+		},
+		{
+			"index": 200,
+			"word": "areas.",
+			"start": 90.58,
+			"end": 91.617
+		},
+		{
+			"index": 201,
+			"word": "They",
+			"start": 91.617,
+			"end": 91.818
+		},
+		{
+			"index": 202,
+			"word": "generate",
+			"start": 91.818,
+			"end": 92.318
+		},
+		{
+			"index": 203,
+			"word": "fewer",
+			"start": 92.318,
+			"end": 92.667
+		},
+		{
+			"index": 204,
+			"word": "harmful,",
+			"start": 92.667,
+			"end": 93.417
+		},
+		{
+			"index": 205,
+			"word": "biased,",
+			"start": 93.417,
+			"end": 94.167
+		},
+		{
+			"index": 206,
+			"word": "or",
+			"start": 94.167,
+			"end": 94.355
+		},
+		{
+			"index": 207,
+			"word": "inappropriate",
+			"start": 94.355,
+			"end": 94.943
+		},
+		{
+			"index": 208,
+			"word": "responses,",
+			"start": 94.943,
+			"end": 95.88
+		},
+		{
+			"index": 209,
+			"word": "and",
+			"start": 95.88,
+			"end": 96.455
+		},
+		{
+			"index": 210,
+			"word": "their",
+			"start": 97.025,
+			"end": 97.2
+		},
+		{
+			"index": 211,
+			"word": "outputs",
+			"start": 97.2,
+			"end": 97.725
+		},
+		{
+			"index": 212,
+			"word": "become",
+			"start": 97.725,
+			"end": 98.113
+		},
+		{
+			"index": 213,
+			"word": "more",
+			"start": 98.113,
+			"end": 98.363
+		},
+		{
+			"index": 214,
+			"word": "useful",
+			"start": 98.363,
+			"end": 98.913
+		},
+		{
+			"index": 215,
+			"word": "and",
+			"start": 98.913,
+			"end": 99.075
+		},
+		{
+			"index": 216,
+			"word": "relevant",
+			"start": 99.075,
+			"end": 99.55
+		},
+		{
+			"index": 217,
+			"word": "to",
+			"start": 99.55,
+			"end": 99.688
+		},
+		{
+			"index": 218,
+			"word": "actual",
+			"start": 99.688,
+			"end": 100.175
+		},
+		{
+			"index": 219,
+			"word": "human",
+			"start": 100.175,
+			"end": 100.5
+		},
+		{
+			"index": 220,
+			"word": "needs.",
+			"start": 100.5,
+			"end": 101.475
+		},
+		{
+			"index": 221,
+			"word": "Such",
+			"start": 101.475,
+			"end": 101.775
+		},
+		{
+			"index": 222,
+			"word": "models",
+			"start": 101.775,
+			"end": 102.175
+		},
+		{
+			"index": 223,
+			"word": "provide",
+			"start": 102.175,
+			"end": 102.625
+		},
+		{
+			"index": 224,
+			"word": "more",
+			"start": 102.625,
+			"end": 102.863
+		},
+		{
+			"index": 225,
+			"word": "truthful",
+			"start": 102.863,
+			"end": 103.338
+		},
+		{
+			"index": 226,
+			"word": "answers",
+			"start": 103.338,
+			"end": 103.9
+		},
+		{
+			"index": 227,
+			"word": "while",
+			"start": 103.9,
+			"end": 104.1
+		},
+		{
+			"index": 228,
+			"word": "reducing",
+			"start": 104.1,
+			"end": 104.625
+		},
+		{
+			"index": 229,
+			"word": "hallucinations,",
+			"start": 104.625,
+			"end": 106
+		},
+		{
+			"index": 230,
+			"word": "and",
+			"start": 106,
+			"end": 106.113
+		},
+		{
+			"index": 231,
+			"word": "their",
+			"start": 106.113,
+			"end": 106.25
+		},
+		{
+			"index": 232,
+			"word": "responses",
+			"start": 106.25,
+			"end": 106.988
+		},
+		{
+			"index": 233,
+			"word": "better",
+			"start": 106.988,
+			"end": 107.325
+		},
+		{
+			"index": 234,
+			"word": "reflect",
+			"start": 107.325,
+			"end": 107.813
+		},
+		{
+			"index": 235,
+			"word": "human",
+			"start": 107.813,
+			"end": 108.175
+		},
+		{
+			"index": 236,
+			"word": "values",
+			"start": 108.175,
+			"end": 108.725
+		},
+		{
+			"index": 237,
+			"word": "and",
+			"start": 108.725,
+			"end": 108.85
+		},
+		{
+			"index": 238,
+			"word": "ethics.",
+			"start": 108.85,
+			"end": 109.838
+		},
+		{
+			"index": 239,
+			"word": "Overall,",
+			"start": 109.838,
+			"end": 110.725
+		},
+		{
+			"index": 240,
+			"word": "preference-aligned",
+			"start": 110.725,
+			"end": 111.5
+		},
+		{
+			"index": 241,
+			"word": "models",
+			"start": 111.5,
+			"end": 112.35
+		},
+		{
+			"index": 242,
+			"word": "exhibit",
+			"start": 112.945,
+			"end": 113.37
+		},
+		{
+			"index": 243,
+			"word": "enhanced",
+			"start": 113.37,
+			"end": 113.87
+		},
+		{
+			"index": 244,
+			"word": "coherence,",
+			"start": 113.87,
+			"end": 114.745
+		},
+		{
+			"index": 245,
+			"word": "relevance,",
+			"start": 114.745,
+			"end": 115.395
+		},
+		{
+			"index": 246,
+			"word": "and",
+			"start": 115.395,
+			"end": 115.508
+		},
+		{
+			"index": 247,
+			"word": "response",
+			"start": 115.508,
+			"end": 115.97
+		},
+		{
+			"index": 248,
+			"word": "quality.",
+			"start": 115.97,
+			"end": 116.87
+		},
+		{
+			"index": 249,
+			"word": "Tip",
+			"start": 117.465,
+			"end": 117.915
+		},
+		{
+			"index": 250,
+			"word": "For",
+			"start": 118.66,
+			"end": 118.773
+		},
+		{
+			"index": 251,
+			"word": "a",
+			"start": 118.773,
+			"end": 118.873
+		},
+		{
+			"index": 252,
+			"word": "deeper",
+			"start": 118.873,
+			"end": 119.235
+		},
+		{
+			"index": 253,
+			"word": "dive",
+			"start": 119.235,
+			"end": 119.623
+		},
+		{
+			"index": 254,
+			"word": "into",
+			"start": 119.623,
+			"end": 119.86
+		},
+		{
+			"index": 255,
+			"word": "alignment",
+			"start": 119.86,
+			"end": 120.335
+		},
+		{
+			"index": 256,
+			"word": "techniques,",
+			"start": 120.335,
+			"end": 121.348
+		},
+		{
+			"index": 257,
+			"word": "check",
+			"start": 121.348,
+			"end": 121.61
+		},
+		{
+			"index": 258,
+			"word": "out",
+			"start": 121.61,
+			"end": 121.81
+		},
+		{
+			"index": 259,
+			"word": "the",
+			"start": 121.81,
+			"end": 121.91
+		},
+		{
+			"index": 260,
+			"word": "Direct",
+			"start": 121.91,
+			"end": 122.36
+		},
+		{
+			"index": 261,
+			"word": "Preference",
+			"start": 122.36,
+			"end": 122.81
+		},
+		{
+			"index": 262,
+			"word": "Optimization",
+			"start": 122.81,
+			"end": 123.56
+		},
+		{
+			"index": 263,
+			"word": "paper",
+			"start": 123.56,
+			"end": 124.31
+		},
+		{
+			"index": 264,
+			"word": "which",
+			"start": 124.31,
+			"end": 124.535
+		},
+		{
+			"index": 265,
+			"word": "is",
+			"start": 124.535,
+			"end": 124.673
+		},
+		{
+			"index": 266,
+			"word": "the",
+			"start": 124.673,
+			"end": 124.81
+		},
+		{
+			"index": 267,
+			"word": "original",
+			"start": 124.81,
+			"end": 125.285
+		},
+		{
+			"index": 268,
+			"word": "paper",
+			"start": 125.285,
+			"end": 125.76
+		},
+		{
+			"index": 269,
+			"word": "that",
+			"start": 125.76,
+			"end": 125.96
+		},
+		{
+			"index": 270,
+			"word": "introduced",
+			"start": 125.96,
+			"end": 126.635
+		},
+		{
+			"index": 271,
+			"word": "DPO.",
+			"start": 126.635,
+			"end": 127.76
+		}
+	],
+	"textHash": "ad78752207c53923",
+	"wordCount": 272,
+	"source": "generated"
+}

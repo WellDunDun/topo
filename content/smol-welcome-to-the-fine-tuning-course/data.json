@@ -1,0 +1,112 @@
+{
+  "id": "smol-welcome-to-the-fine-tuning-course",
+  "title": "0. Welcome to the Fine-Tuning Course",
+  "order": 0,
+  "comingSoon": false,
+  "groups": [
+    {
+      "id": "welcome-to-the-fine-tuning-course",
+      "title": "Welcome to the Fine-Tuning Course",
+      "sections": [
+        {
+          "id": "welcome-to-the-fine-tuning-course-01",
+          "title": "Welcome to the 🤗 smol-course",
+          "transcript": "**Welcome to the 🤗 smol-course**\n\nWelcome to the comprehensive (and smollest) course to **Fine-Tuning Language Models**!\n\nThis free course will take you on a journey, **from beginner to expert**, in understanding, implementing, and optimizing fine-tuning techniques for large language models.\n\nThis first unit will help you onboard:\n\n- Discover the **course's syllabus**.\n\n- **Get more information about the certification process and the schedule**.\n\n- Get to know the team behind the course.\n\n- Create your **account**.\n\n- **Sign-up to our Discord server**, and meet your classmates and us.\n\nLet's get started!\n\n**Tip**\n\nThis course is smol but fast! It's for software developers and engineers looking to fast track their LLM fine-tuning skills. If that's not you, check out the LLM Course.\n\n**What to expect from this course?**\n\nIn this course, you will:\n\n- 📖 Study instruction tuning, supervised fine-tuning, preference alignment, evaluation, vision language models… and more!\n\n- 🧑‍💻 Learn to use established fine-tuning frameworks and tools like TRL and Transformers.\n\n- 💾 Share your projects and explore fine-tuning applications created by the community.\n\n- 🏆 Participate in challenges where you will evaluate your fine-tuned models against other students.\n\n- 🎓 Earn a certificate of completion by completing assignments.\n\nAt the end of this course, you'll understand **how to fine-tune language models effectively and build specialized AI applications using the latest fine-tuning techniques**.\n\nDon't forget to **sign up to the course!**",
+          "resources": [
+            {
+              "label": "Original lesson",
+              "url": "https://github.com/huggingface/smol-course/blob/b712705327d1204353a1209e991334d441b4de7e/units/en/unit0/1.mdx"
+            },
+            {
+              "label": "Fine-Tuning Course thumbnail",
+              "url": "https://github.com/huggingface/smol-course/blob/main/banner.png?raw=true"
+            },
+            {
+              "label": "LLM Course",
+              "url": "https://huggingface.co/learn/llm-course/"
+            },
+            {
+              "label": "sign up to the course!",
+              "url": "https://huggingface.co/smol-course"
+            }
+          ]
+        },
+        {
+          "id": "welcome-to-the-fine-tuning-course-02",
+          "title": "What does the course look like?",
+          "transcript": "**What does the course look like?**\n\nThe course is composed of:\n\n- *Foundational Units*: where you learn fine-tuning **concepts in theory**.\n\n- *Hands-on*: where you'll learn **to use established fine-tuning frameworks** to adapt your models. These hands-on sections will have pre-configured environments.\n\n- *Use case assignments*: where you'll apply the concepts you've learned to solve a real-world problem that you'll choose.\n\n- *Collaborations*: We're collaborating with Hugging Face's partners to give you the latest fine-tuning implementations and tools.\n\nThis **course is a living project, evolving with your feedback and contributions!** Feel free to open issues and PRs in GitHub, and engage in discussions in our Discord server.\n\n**What's the syllabus?**\n\nHere is the **general syllabus for the course**. A more detailed list of topics will be released with each unit.\n\n- 1. Instruction Tuning. Supervised fine-tuning, chat templates, instruction following. ✅\n\n- 2. Evaluation. Benchmarks and custom domain evaluation. ✅\n\n- 3. Preference Alignment. Aligning models to human preferences with algorithms like DPO.. ✅\n\n- 4. Vision Language Models. Adapt and use multimodal models. ✅\n\n- 5. Reinforcement Learning. Optimizing models with based on reinforcement policies.. October\n\n- 6. Synthetic Data. Generate synthetic datasets for custom domains. November\n\n- 7. Award Ceremony. Showcase projects and celebrate. December",
+          "resources": []
+        },
+        {
+          "id": "welcome-to-the-fine-tuning-course-03",
+          "title": "What are the prerequisites?",
+          "transcript": "**What are the prerequisites?**\n\nTo be able to follow this course, you should have:\n\n- Basic understanding of AI and LLM concepts\n\n- Familiarity with Python programming and machine learning fundamentals\n\n- Experience with PyTorch or similar deep learning frameworks\n\n- Understanding of transformers architecture basics\n\nIf you don't have any of these, don't worry. Check out the LLM Course to get started.\n\n**Tip**\n\nThe above courses are not prerequisites in themselves, so if you understand the concepts of LLMs and transformers, you can start the course now!\n\n**What tools do I need?**\n\nYou only need 2 things:\n\n- *A computer* with an internet connection and preferably GPU access (Hugging Face Pro works great).\n\n- An *account*: to access the course resources and create projects. If you don't have an account yet, you can create one here (it's free).\n\n**The Certification Process**\n\nYou can choose to follow this course *in audit mode*, or do the activities and *get one of the two certificates we'll issue*. If you audit the course, you can participate in all the challenges and do assignments if you want, and **you don't need to notify us**.\n\nThe certification process is **completely free**:\n\n- *To get a certification for fundamentals*: you need to complete Unit 1 of the course. This is intended for students that want to understand instruction tuning basics without building advanced applications.\n\n- *To get a certificate of completion*: you need to complete all course units and submit a final project. This is intended for students that want to demonstrate mastery of fine-tuning techniques.",
+          "resources": [
+            {
+              "label": "LLM Course",
+              "url": "https://huggingface.co/learn/llm-course/"
+            },
+            {
+              "label": "Hugging Face Pro",
+              "url": "https://huggingface.co/pro"
+            },
+            {
+              "label": "here",
+              "url": "https://huggingface.co/join"
+            }
+          ]
+        },
+        {
+          "id": "welcome-to-the-fine-tuning-course-04",
+          "title": "What is the recommended pace?",
+          "transcript": "**What is the recommended pace?**\n\nEach chapter in this course is designed **to be completed in 1 week, with approximately 3-4 hours of work per week**.\n\nSince there's a deadline, we provide you a recommended pace:\n\n**How to get the most out of the course?**\n\nTo get the most out of the course, we have some advice:\n\n- Join study groups in Discord: Studying in groups is always easier. To do that, you need to join our discord server and verify your account.\n\n- **Do the quizzes and assignments**: The best way to learn is through hands-on practice and self-assessment.\n\n- **Define a schedule to stay in sync**: You can use our recommended pace schedule below or create yours.\n\n**Who are we**\n\nAbout the authors:\n\n**Ben Burtenshaw**\n\nBen is a Machine Learning Engineer at Hugging Face who focuses on building LLM applications, with post training and agentic approaches. Follow Ben on the Hub to see his latest projects.\n\n**Acknowledgments**\n\nWe would like to extend our gratitude to the following individuals and partners for their invaluable contributions and support:\n\n- Hugging Face Transformers\n\n- TRL (Transformer Reinforcement Learning)\n\n- PEFT (Parameter-Efficient Fine-Tuning)",
+          "resources": [
+            {
+              "label": "Fine-Tuning Course thumbnail",
+              "url": "https://github.com/huggingface/smol-course/blob/rerelease-chapter-1/schedule.png?raw=true"
+            },
+            {
+              "label": "Join study groups in Discord",
+              "url": "https://discord.gg/UrrTSsSyjb"
+            },
+            {
+              "label": "Course advice",
+              "url": "https://huggingface.co/datasets/mcp-course/images/resolve/main/unit0/3.png"
+            },
+            {
+              "label": "Follow Ben on the Hub",
+              "url": "https://huggingface.co/burtenshaw"
+            },
+            {
+              "label": "Hugging Face Transformers",
+              "url": "https://huggingface.co/docs/transformers"
+            },
+            {
+              "label": "TRL (Transformer Reinforcement Learning)",
+              "url": "https://huggingface.co/docs/trl"
+            },
+            {
+              "label": "PEFT (Parameter-Efficient Fine-Tuning)",
+              "url": "https://huggingface.co/docs/peft"
+            }
+          ]
+        },
+        {
+          "id": "welcome-to-the-fine-tuning-course-05",
+          "title": "I found a bug, or I want to improve the course",
+          "transcript": "**I found a bug, or I want to improve the course**\n\nContributions are **welcome** 🤗\n\n- If you *found a bug 🐛 in a notebook*, please open an issue and **describe the problem**.\n\n- If you *want to improve the course*, you can open a Pull Request.\n\n- If you *want to add a full section or a new unit*, the best is to open an issue and **describe what content you want to add before starting to write it so that we can guide you**.\n\n**I still have questions**\n\nPlease ask your question in our discord server #fine-tuning-course-questions.\n\nNow that you have all the information, let's get on board ⛵",
+          "resources": [
+            {
+              "label": "open an issue",
+              "url": "https://github.com/huggingface/smol-course/issues/new"
+            },
+            {
+              "label": "open a Pull Request",
+              "url": "https://github.com/huggingface/smol-course/pulls"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

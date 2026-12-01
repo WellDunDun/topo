@@ -1,0 +1,2359 @@
+{
+	"wordTimings": [
+		{
+			"index": 0,
+			"word": "2.",
+			"start": 0.3,
+			"end": 0.55
+		},
+		{
+			"index": 1,
+			"word": "Environment",
+			"start": 0.55,
+			"end": 1.075
+		},
+		{
+			"index": 2,
+			"word": "Setup",
+			"start": 1.075,
+			"end": 1.675
+		},
+		{
+			"index": 3,
+			"word": "and",
+			"start": 1.675,
+			"end": 1.825
+		},
+		{
+			"index": 4,
+			"word": "Configuration",
+			"start": 1.825,
+			"end": 2.95
+		},
+		{
+			"index": 5,
+			"word": "To",
+			"start": 3.545,
+			"end": 3.658
+		},
+		{
+			"index": 6,
+			"word": "set",
+			"start": 3.658,
+			"end": 3.858
+		},
+		{
+			"index": 7,
+			"word": "up",
+			"start": 3.858,
+			"end": 3.983
+		},
+		{
+			"index": 8,
+			"word": "an",
+			"start": 3.983,
+			"end": 4.058
+		},
+		{
+			"index": 9,
+			"word": "environment",
+			"start": 4.058,
+			"end": 4.62
+		},
+		{
+			"index": 10,
+			"word": "for",
+			"start": 4.62,
+			"end": 4.77
+		},
+		{
+			"index": 11,
+			"word": "SFT,",
+			"start": 4.77,
+			"end": 5.77
+		},
+		{
+			"index": 12,
+			"word": "we",
+			"start": 5.77,
+			"end": 5.92
+		},
+		{
+			"index": 13,
+			"word": "will",
+			"start": 5.92,
+			"end": 6.07
+		},
+		{
+			"index": 14,
+			"word": "need",
+			"start": 6.07,
+			"end": 6.32
+		},
+		{
+			"index": 15,
+			"word": "advance",
+			"start": 6.32,
+			"end": 6.795
+		},
+		{
+			"index": 16,
+			"word": "compute",
+			"start": 6.795,
+			"end": 7.195
+		},
+		{
+			"index": 17,
+			"word": "resources.",
+			"start": 7.195,
+			"end": 8.37
+		},
+		{
+			"index": 18,
+			"word": "We",
+			"start": 8.37,
+			"end": 8.495
+		},
+		{
+			"index": 19,
+			"word": "have",
+			"start": 8.495,
+			"end": 8.72
+		},
+		{
+			"index": 20,
+			"word": "three",
+			"start": 8.72,
+			"end": 9.02
+		},
+		{
+			"index": 21,
+			"word": "main",
+			"start": 9.02,
+			"end": 9.27
+		},
+		{
+			"index": 22,
+			"word": "options:",
+			"start": 9.27,
+			"end": 10.195
+		},
+		{
+			"index": 23,
+			"word": "Local",
+			"start": 10.715,
+			"end": 11.077
+		},
+		{
+			"index": 24,
+			"word": "GPU:",
+			"start": 11.077,
+			"end": 12.19
+		},
+		{
+			"index": 25,
+			"word": "If",
+			"start": 12.19,
+			"end": 12.327
+		},
+		{
+			"index": 26,
+			"word": "you",
+			"start": 12.327,
+			"end": 12.44
+		},
+		{
+			"index": 27,
+			"word": "are",
+			"start": 12.44,
+			"end": 12.59
+		},
+		{
+			"index": 28,
+			"word": "lucky",
+			"start": 12.59,
+			"end": 12.878
+		},
+		{
+			"index": 29,
+			"word": "enough",
+			"start": 12.878,
+			"end": 13.165
+		},
+		{
+			"index": 30,
+			"word": "to",
+			"start": 13.165,
+			"end": 13.265
+		},
+		{
+			"index": 31,
+			"word": "have",
+			"start": 13.265,
+			"end": 13.452
+		},
+		{
+			"index": 32,
+			"word": "a",
+			"start": 13.452,
+			"end": 13.552
+		},
+		{
+			"index": 33,
+			"word": "access",
+			"start": 13.552,
+			"end": 14.04
+		},
+		{
+			"index": 34,
+			"word": "to",
+			"start": 14.04,
+			"end": 14.165
+		},
+		{
+			"index": 35,
+			"word": "a",
+			"start": 14.165,
+			"end": 14.278
+		},
+		{
+			"index": 36,
+			"word": "GPU",
+			"start": 14.278,
+			"end": 14.94
+		},
+		{
+			"index": 37,
+			"word": "with",
+			"start": 14.94,
+			"end": 15.403
+		},
+		{
+			"index": 38,
+			"word": "(at",
+			"start": 15.403,
+			"end": 15.577
+		},
+		{
+			"index": 39,
+			"word": "least",
+			"start": 15.577,
+			"end": 15.827
+		},
+		{
+			"index": 40,
+			"word": "16GB",
+			"start": 15.827,
+			"end": 16.703
+		},
+		{
+			"index": 41,
+			"word": "of",
+			"start": 16.703,
+			"end": 16.79
+		},
+		{
+			"index": 42,
+			"word": "VRAM),",
+			"start": 16.79,
+			"end": 17.64
+		},
+		{
+			"index": 43,
+			"word": "you",
+			"start": 17.64,
+			"end": 17.765
+		},
+		{
+			"index": 44,
+			"word": "can",
+			"start": 17.765,
+			"end": 17.978
+		},
+		{
+			"index": 45,
+			"word": "train",
+			"start": 17.978,
+			"end": 18.252
+		},
+		{
+			"index": 46,
+			"word": "your",
+			"start": 18.252,
+			"end": 18.365
+		},
+		{
+			"index": 47,
+			"word": "model",
+			"start": 18.365,
+			"end": 18.715
+		},
+		{
+			"index": 48,
+			"word": "locally!",
+			"start": 18.715,
+			"end": 19.665
+		},
+		{
+			"index": 49,
+			"word": "Hugging",
+			"start": 20.16,
+			"end": 20.523
+		},
+		{
+			"index": 50,
+			"word": "Face",
+			"start": 20.523,
+			"end": 20.873
+		},
+		{
+			"index": 51,
+			"word": "Jobs:",
+			"start": 20.873,
+			"end": 21.685
+		},
+		{
+			"index": 52,
+			"word": "If",
+			"start": 21.685,
+			"end": 21.835
+		},
+		{
+			"index": 53,
+			"word": "you",
+			"start": 21.835,
+			"end": 21.923
+		},
+		{
+			"index": 54,
+			"word": "don't",
+			"start": 21.923,
+			"end": 22.11
+		},
+		{
+			"index": 55,
+			"word": "have",
+			"start": 22.11,
+			"end": 22.298
+		},
+		{
+			"index": 56,
+			"word": "a",
+			"start": 22.298,
+			"end": 22.373
+		},
+		{
+			"index": 57,
+			"word": "GPU",
+			"start": 22.373,
+			"end": 23.223
+		},
+		{
+			"index": 58,
+			"word": "and",
+			"start": 23.223,
+			"end": 23.36
+		},
+		{
+			"index": 59,
+			"word": "don't",
+			"start": 23.36,
+			"end": 23.56
+		},
+		{
+			"index": 60,
+			"word": "want",
+			"start": 23.56,
+			"end": 23.723
+		},
+		{
+			"index": 61,
+			"word": "to",
+			"start": 23.723,
+			"end": 23.81
+		},
+		{
+			"index": 62,
+			"word": "use",
+			"start": 23.81,
+			"end": 23.973
+		},
+		{
+			"index": 63,
+			"word": "a",
+			"start": 23.973,
+			"end": 24.073
+		},
+		{
+			"index": 64,
+			"word": "cloud",
+			"start": 24.073,
+			"end": 24.46
+		},
+		{
+			"index": 65,
+			"word": "provider,",
+			"start": 24.46,
+			"end": 25.285
+		},
+		{
+			"index": 66,
+			"word": "you",
+			"start": 25.285,
+			"end": 25.435
+		},
+		{
+			"index": 67,
+			"word": "can",
+			"start": 25.435,
+			"end": 25.56
+		},
+		{
+			"index": 68,
+			"word": "use",
+			"start": 25.56,
+			"end": 25.823
+		},
+		{
+			"index": 69,
+			"word": "Hugging",
+			"start": 25.823,
+			"end": 26.198
+		},
+		{
+			"index": 70,
+			"word": "Face",
+			"start": 26.198,
+			"end": 26.51
+		},
+		{
+			"index": 71,
+			"word": "Jobs!",
+			"start": 26.51,
+			"end": 27.46
+		},
+		{
+			"index": 72,
+			"word": "We'll",
+			"start": 27.46,
+			"end": 27.61
+		},
+		{
+			"index": 73,
+			"word": "go",
+			"start": 27.61,
+			"end": 27.773
+		},
+		{
+			"index": 74,
+			"word": "into",
+			"start": 27.773,
+			"end": 27.985
+		},
+		{
+			"index": 75,
+			"word": "more",
+			"start": 27.985,
+			"end": 28.21
+		},
+		{
+			"index": 76,
+			"word": "detail",
+			"start": 28.21,
+			"end": 28.71
+		},
+		{
+			"index": 77,
+			"word": "about",
+			"start": 28.71,
+			"end": 29.01
+		},
+		{
+			"index": 78,
+			"word": "this",
+			"start": 29.01,
+			"end": 29.26
+		},
+		{
+			"index": 79,
+			"word": "in",
+			"start": 29.26,
+			"end": 29.348
+		},
+		{
+			"index": 80,
+			"word": "the",
+			"start": 29.348,
+			"end": 29.435
+		},
+		{
+			"index": 81,
+			"word": "next",
+			"start": 29.435,
+			"end": 29.71
+		},
+		{
+			"index": 82,
+			"word": "section.",
+			"start": 29.71,
+			"end": 30.61
+		},
+		{
+			"index": 83,
+			"word": "Notebook",
+			"start": 31.13,
+			"end": 31.618
+		},
+		{
+			"index": 84,
+			"word": "GPUs:",
+			"start": 31.618,
+			"end": 32.705
+		},
+		{
+			"index": 85,
+			"word": "If",
+			"start": 32.705,
+			"end": 32.88
+		},
+		{
+			"index": 86,
+			"word": "you",
+			"start": 32.88,
+			"end": 32.98
+		},
+		{
+			"index": 87,
+			"word": "like",
+			"start": 32.98,
+			"end": 33.18
+		},
+		{
+			"index": 88,
+			"word": "to",
+			"start": 33.18,
+			"end": 33.28
+		},
+		{
+			"index": 89,
+			"word": "use",
+			"start": 33.28,
+			"end": 33.468
+		},
+		{
+			"index": 90,
+			"word": "a",
+			"start": 33.468,
+			"end": 33.555
+		},
+		{
+			"index": 91,
+			"word": "notebook",
+			"start": 33.555,
+			"end": 33.98
+		},
+		{
+			"index": 92,
+			"word": "provider",
+			"start": 33.98,
+			"end": 34.48
+		},
+		{
+			"index": 93,
+			"word": "like",
+			"start": 34.48,
+			"end": 34.718
+		},
+		{
+			"index": 94,
+			"word": "Google",
+			"start": 34.718,
+			"end": 35.055
+		},
+		{
+			"index": 95,
+			"word": "Colab,",
+			"start": 35.055,
+			"end": 35.805
+		},
+		{
+			"index": 96,
+			"word": "you",
+			"start": 35.805,
+			"end": 35.955
+		},
+		{
+			"index": 97,
+			"word": "can",
+			"start": 35.955,
+			"end": 36.08
+		},
+		{
+			"index": 98,
+			"word": "use",
+			"start": 36.08,
+			"end": 36.33
+		},
+		{
+			"index": 99,
+			"word": "their",
+			"start": 36.33,
+			"end": 36.518
+		},
+		{
+			"index": 100,
+			"word": "GPUs!",
+			"start": 36.518,
+			"end": 37.705
+		},
+		{
+			"index": 101,
+			"word": "Cloud",
+			"start": 38.175,
+			"end": 38.537
+		},
+		{
+			"index": 102,
+			"word": "GPU:",
+			"start": 38.537,
+			"end": 39.65
+		},
+		{
+			"index": 103,
+			"word": "If",
+			"start": 39.65,
+			"end": 39.825
+		},
+		{
+			"index": 104,
+			"word": "you",
+			"start": 39.825,
+			"end": 39.925
+		},
+		{
+			"index": 105,
+			"word": "want",
+			"start": 39.925,
+			"end": 40.088
+		},
+		{
+			"index": 106,
+			"word": "to",
+			"start": 40.088,
+			"end": 40.175
+		},
+		{
+			"index": 107,
+			"word": "take",
+			"start": 40.175,
+			"end": 40.4
+		},
+		{
+			"index": 108,
+			"word": "control",
+			"start": 40.4,
+			"end": 40.863
+		},
+		{
+			"index": 109,
+			"word": "of",
+			"start": 40.863,
+			"end": 40.938
+		},
+		{
+			"index": 110,
+			"word": "your",
+			"start": 40.938,
+			"end": 41.05
+		},
+		{
+			"index": 111,
+			"word": "compute",
+			"start": 41.05,
+			"end": 41.425
+		},
+		{
+			"index": 112,
+			"word": "resources,",
+			"start": 41.425,
+			"end": 42.425
+		},
+		{
+			"index": 113,
+			"word": "you",
+			"start": 42.425,
+			"end": 42.55
+		},
+		{
+			"index": 114,
+			"word": "can",
+			"start": 42.55,
+			"end": 42.675
+		},
+		{
+			"index": 115,
+			"word": "use",
+			"start": 42.675,
+			"end": 42.863
+		},
+		{
+			"index": 116,
+			"word": "a",
+			"start": 42.863,
+			"end": 42.938
+		},
+		{
+			"index": 117,
+			"word": "cloud",
+			"start": 42.938,
+			"end": 43.325
+		},
+		{
+			"index": 118,
+			"word": "provider",
+			"start": 43.325,
+			"end": 43.8
+		},
+		{
+			"index": 119,
+			"word": "like",
+			"start": 43.8,
+			"end": 44.037
+		},
+		{
+			"index": 120,
+			"word": "AWS,",
+			"start": 44.037,
+			"end": 45.213
+		},
+		{
+			"index": 121,
+			"word": "GCP,",
+			"start": 45.213,
+			"end": 46.125
+		},
+		{
+			"index": 122,
+			"word": "or",
+			"start": 46.125,
+			"end": 46.287
+		},
+		{
+			"index": 123,
+			"word": "Azure.",
+			"start": 46.287,
+			"end": 47.15
+		},
+		{
+			"index": 124,
+			"word": "In",
+			"start": 47.645,
+			"end": 47.745
+		},
+		{
+			"index": 125,
+			"word": "terms",
+			"start": 47.745,
+			"end": 48.033
+		},
+		{
+			"index": 126,
+			"word": "of",
+			"start": 48.033,
+			"end": 48.12
+		},
+		{
+			"index": 127,
+			"word": "hardware",
+			"start": 48.12,
+			"end": 48.52
+		},
+		{
+			"index": 128,
+			"word": "requirements,",
+			"start": 48.52,
+			"end": 49.545
+		},
+		{
+			"index": 129,
+			"word": "you",
+			"start": 49.545,
+			"end": 49.695
+		},
+		{
+			"index": 130,
+			"word": "will",
+			"start": 49.695,
+			"end": 49.82
+		},
+		{
+			"index": 131,
+			"word": "need",
+			"start": 49.82,
+			"end": 50.008
+		},
+		{
+			"index": 132,
+			"word": "a",
+			"start": 50.008,
+			"end": 50.082
+		},
+		{
+			"index": 133,
+			"word": "GPU",
+			"start": 50.082,
+			"end": 50.795
+		},
+		{
+			"index": 134,
+			"word": "with",
+			"start": 50.795,
+			"end": 50.945
+		},
+		{
+			"index": 135,
+			"word": "at",
+			"start": 50.945,
+			"end": 51.045
+		},
+		{
+			"index": 136,
+			"word": "least",
+			"start": 51.045,
+			"end": 51.345
+		},
+		{
+			"index": 137,
+			"word": "16GB",
+			"start": 51.345,
+			"end": 52.283
+		},
+		{
+			"index": 138,
+			"word": "of",
+			"start": 52.283,
+			"end": 52.37
+		},
+		{
+			"index": 139,
+			"word": "VRAM,",
+			"start": 52.37,
+			"end": 53.295
+		},
+		{
+			"index": 140,
+			"word": "for",
+			"start": 53.295,
+			"end": 53.408
+		},
+		{
+			"index": 141,
+			"word": "example",
+			"start": 53.408,
+			"end": 54.008
+		},
+		{
+			"index": 142,
+			"word": "an",
+			"start": 54.008,
+			"end": 54.12
+		},
+		{
+			"index": 143,
+			"word": "Nvidia",
+			"start": 54.12,
+			"end": 54.545
+		},
+		{
+			"index": 144,
+			"word": "RTX",
+			"start": 54.545,
+			"end": 55.207
+		},
+		{
+			"index": 145,
+			"word": "4080",
+			"start": 55.207,
+			"end": 56.12
+		},
+		{
+			"index": 146,
+			"word": "or",
+			"start": 56.12,
+			"end": 56.332
+		},
+		{
+			"index": 147,
+			"word": "A10G.",
+			"start": 56.332,
+			"end": 57.57
+		},
+		{
+			"index": 148,
+			"word": "3.",
+			"start": 58.165,
+			"end": 58.653
+		},
+		{
+			"index": 149,
+			"word": "Training",
+			"start": 58.653,
+			"end": 59.015
+		},
+		{
+			"index": 150,
+			"word": "Configuration",
+			"start": 59.015,
+			"end": 60.115
+		},
+		{
+			"index": 151,
+			"word": "Choosing",
+			"start": 60.76,
+			"end": 61.135
+		},
+		{
+			"index": 152,
+			"word": "the",
+			"start": 61.135,
+			"end": 61.235
+		},
+		{
+			"index": 153,
+			"word": "right",
+			"start": 61.235,
+			"end": 61.485
+		},
+		{
+			"index": 154,
+			"word": "hyperparameters",
+			"start": 61.485,
+			"end": 62.498
+		},
+		{
+			"index": 155,
+			"word": "is",
+			"start": 62.498,
+			"end": 62.673
+		},
+		{
+			"index": 156,
+			"word": "crucial",
+			"start": 62.673,
+			"end": 63.285
+		},
+		{
+			"index": 157,
+			"word": "for",
+			"start": 63.285,
+			"end": 63.435
+		},
+		{
+			"index": 158,
+			"word": "successful",
+			"start": 63.435,
+			"end": 64.035
+		},
+		{
+			"index": 159,
+			"word": "SFT.",
+			"start": 64.035,
+			"end": 65.273
+		},
+		{
+			"index": 160,
+			"word": "The",
+			"start": 65.273,
+			"end": 65.41
+		},
+		{
+			"index": 161,
+			"word": "goal",
+			"start": 65.41,
+			"end": 65.81
+		},
+		{
+			"index": 162,
+			"word": "is",
+			"start": 65.81,
+			"end": 65.96
+		},
+		{
+			"index": 163,
+			"word": "to",
+			"start": 65.96,
+			"end": 66.085
+		},
+		{
+			"index": 164,
+			"word": "find",
+			"start": 66.085,
+			"end": 66.348
+		},
+		{
+			"index": 165,
+			"word": "the",
+			"start": 66.348,
+			"end": 66.448
+		},
+		{
+			"index": 166,
+			"word": "sweet",
+			"start": 66.448,
+			"end": 66.785
+		},
+		{
+			"index": 167,
+			"word": "spot",
+			"start": 66.785,
+			"end": 67.423
+		},
+		{
+			"index": 168,
+			"word": "where",
+			"start": 67.423,
+			"end": 67.573
+		},
+		{
+			"index": 169,
+			"word": "the",
+			"start": 67.573,
+			"end": 67.66
+		},
+		{
+			"index": 170,
+			"word": "model",
+			"start": 67.66,
+			"end": 68.035
+		},
+		{
+			"index": 171,
+			"word": "learns",
+			"start": 68.035,
+			"end": 68.435
+		},
+		{
+			"index": 172,
+			"word": "effectively",
+			"start": 68.435,
+			"end": 69.323
+		},
+		{
+			"index": 173,
+			"word": "without",
+			"start": 69.323,
+			"end": 69.685
+		},
+		{
+			"index": 174,
+			"word": "overfitting",
+			"start": 69.685,
+			"end": 70.498
+		},
+		{
+			"index": 175,
+			"word": "or",
+			"start": 70.498,
+			"end": 70.635
+		},
+		{
+			"index": 176,
+			"word": "becoming",
+			"start": 70.635,
+			"end": 71.135
+		},
+		{
+			"index": 177,
+			"word": "unstable.",
+			"start": 71.135,
+			"end": 72.423
+		},
+		{
+			"index": 178,
+			"word": "Here's",
+			"start": 72.423,
+			"end": 72.723
+		},
+		{
+			"index": 179,
+			"word": "a",
+			"start": 72.723,
+			"end": 72.785
+		},
+		{
+			"index": 180,
+			"word": "detailed",
+			"start": 72.785,
+			"end": 73.31
+		},
+		{
+			"index": 181,
+			"word": "breakdown",
+			"start": 73.31,
+			"end": 73.935
+		},
+		{
+			"index": 182,
+			"word": "of",
+			"start": 73.935,
+			"end": 74.06
+		},
+		{
+			"index": 183,
+			"word": "each",
+			"start": 74.06,
+			"end": 74.285
+		},
+		{
+			"index": 184,
+			"word": "parameter",
+			"start": 74.285,
+			"end": 75.085
+		},
+		{
+			"index": 185,
+			"word": "and",
+			"start": 75.085,
+			"end": 75.235
+		},
+		{
+			"index": 186,
+			"word": "how",
+			"start": 75.235,
+			"end": 75.485
+		},
+		{
+			"index": 187,
+			"word": "to",
+			"start": 75.485,
+			"end": 75.985
+		},
+		{
+			"index": 188,
+			"word": "choose",
+			"start": 77.105,
+			"end": 77.405
+		},
+		{
+			"index": 189,
+			"word": "them:",
+			"start": 77.405,
+			"end": 78.205
+		},
+		{
+			"index": 190,
+			"word": "Key",
+			"start": 78.7,
+			"end": 78.925
+		},
+		{
+			"index": 191,
+			"word": "Hyperparameters:",
+			"start": 78.925,
+			"end": 80.3
+		},
+		{
+			"index": 192,
+			"word": "Learning",
+			"start": 80.82,
+			"end": 81.17
+		},
+		{
+			"index": 193,
+			"word": "Rate",
+			"start": 81.17,
+			"end": 81.583
+		},
+		{
+			"index": 194,
+			"word": "(5e-5",
+			"start": 81.583,
+			"end": 82.345
+		},
+		{
+			"index": 195,
+			"word": "to",
+			"start": 82.345,
+			"end": 82.445
+		},
+		{
+			"index": 196,
+			"word": "1e-4):",
+			"start": 82.445,
+			"end": 83.557
+		},
+		{
+			"index": 197,
+			"word": "Controls",
+			"start": 83.557,
+			"end": 84.12
+		},
+		{
+			"index": 198,
+			"word": "how",
+			"start": 84.12,
+			"end": 84.295
+		},
+		{
+			"index": 199,
+			"word": "much",
+			"start": 84.295,
+			"end": 84.545
+		},
+		{
+			"index": 200,
+			"word": "the",
+			"start": 84.545,
+			"end": 84.645
+		},
+		{
+			"index": 201,
+			"word": "model",
+			"start": 84.645,
+			"end": 84.97
+		},
+		{
+			"index": 202,
+			"word": "weights",
+			"start": 84.97,
+			"end": 85.283
+		},
+		{
+			"index": 203,
+			"word": "change",
+			"start": 85.283,
+			"end": 85.733
+		},
+		{
+			"index": 204,
+			"word": "with",
+			"start": 85.733,
+			"end": 85.908
+		},
+		{
+			"index": 205,
+			"word": "each",
+			"start": 85.908,
+			"end": 86.145
+		},
+		{
+			"index": 206,
+			"word": "update",
+			"start": 86.145,
+			"end": 86.87
+		},
+		{
+			"index": 207,
+			"word": "Start",
+			"start": 87.49,
+			"end": 87.753
+		},
+		{
+			"index": 208,
+			"word": "with",
+			"start": 87.753,
+			"end": 87.915
+		},
+		{
+			"index": 209,
+			"word": "5e-5",
+			"start": 87.915,
+			"end": 88.64
+		},
+		{
+			"index": 210,
+			"word": "for",
+			"start": 88.64,
+			"end": 88.79
+		},
+		{
+			"index": 211,
+			"word": "SmolLM3;",
+			"start": 88.79,
+			"end": 90.215
+		},
+		{
+			"index": 212,
+			"word": "this",
+			"start": 90.215,
+			"end": 90.44
+		},
+		{
+			"index": 213,
+			"word": "is",
+			"start": 90.44,
+			"end": 90.59
+		},
+		{
+			"index": 214,
+			"word": "conservative",
+			"start": 90.59,
+			"end": 91.353
+		},
+		{
+			"index": 215,
+			"word": "and",
+			"start": 91.353,
+			"end": 91.503
+		},
+		{
+			"index": 216,
+			"word": "stable.",
+			"start": 91.503,
+			"end": 92.39
+		},
+		{
+			"index": 217,
+			"word": "Too",
+			"start": 92.885,
+			"end": 93.06
+		},
+		{
+			"index": 218,
+			"word": "high:",
+			"start": 93.06,
+			"end": 93.485
+		},
+		{
+			"index": 219,
+			"word": "The",
+			"start": 93.485,
+			"end": 93.585
+		},
+		{
+			"index": 220,
+			"word": "model",
+			"start": 93.585,
+			"end": 93.923
+		},
+		{
+			"index": 221,
+			"word": "becomes",
+			"start": 93.923,
+			"end": 94.26
+		},
+		{
+			"index": 222,
+			"word": "unstable;",
+			"start": 94.26,
+			"end": 95.223
+		},
+		{
+			"index": 223,
+			"word": "loss",
+			"start": 95.223,
+			"end": 95.548
+		},
+		{
+			"index": 224,
+			"word": "oscillates",
+			"start": 95.548,
+			"end": 96.135
+		},
+		{
+			"index": 225,
+			"word": "or",
+			"start": 96.135,
+			"end": 96.26
+		},
+		{
+			"index": 226,
+			"word": "explodes.",
+			"start": 96.26,
+			"end": 97.36
+		},
+		{
+			"index": 227,
+			"word": "Too",
+			"start": 97.855,
+			"end": 98.03
+		},
+		{
+			"index": 228,
+			"word": "low:",
+			"start": 98.03,
+			"end": 98.555
+		},
+		{
+			"index": 229,
+			"word": "The",
+			"start": 98.555,
+			"end": 98.655
+		},
+		{
+			"index": 230,
+			"word": "model",
+			"start": 98.655,
+			"end": 99.03
+		},
+		{
+			"index": 231,
+			"word": "learns",
+			"start": 99.03,
+			"end": 99.355
+		},
+		{
+			"index": 232,
+			"word": "very",
+			"start": 99.355,
+			"end": 99.668
+		},
+		{
+			"index": 233,
+			"word": "slowly",
+			"start": 99.668,
+			"end": 100.405
+		},
+		{
+			"index": 234,
+			"word": "and",
+			"start": 100.405,
+			"end": 100.543
+		},
+		{
+			"index": 235,
+			"word": "may",
+			"start": 100.543,
+			"end": 100.705
+		},
+		{
+			"index": 236,
+			"word": "not",
+			"start": 100.705,
+			"end": 100.93
+		},
+		{
+			"index": 237,
+			"word": "converge",
+			"start": 100.93,
+			"end": 101.455
+		},
+		{
+			"index": 238,
+			"word": "in",
+			"start": 101.455,
+			"end": 101.605
+		},
+		{
+			"index": 239,
+			"word": "reasonable",
+			"start": 101.605,
+			"end": 102.155
+		},
+		{
+			"index": 240,
+			"word": "time.",
+			"start": 102.155,
+			"end": 102.955
+		},
+		{
+			"index": 241,
+			"word": "Batch",
+			"start": 103.45,
+			"end": 103.725
+		},
+		{
+			"index": 242,
+			"word": "Size",
+			"start": 103.725,
+			"end": 104.138
+		},
+		{
+			"index": 243,
+			"word": "(4-16):",
+			"start": 104.138,
+			"end": 105.238
+		},
+		{
+			"index": 244,
+			"word": "Number",
+			"start": 105.238,
+			"end": 105.488
+		},
+		{
+			"index": 245,
+			"word": "of",
+			"start": 105.488,
+			"end": 105.563
+		},
+		{
+			"index": 246,
+			"word": "examples",
+			"start": 105.563,
+			"end": 106.1
+		},
+		{
+			"index": 247,
+			"word": "processed",
+			"start": 106.1,
+			"end": 106.688
+		},
+		{
+			"index": 248,
+			"word": "simultaneously",
+			"start": 106.688,
+			"end": 108
+		},
+		{
+			"index": 249,
+			"word": "Larger",
+			"start": 108.595,
+			"end": 108.92
+		},
+		{
+			"index": 250,
+			"word": "batches:",
+			"start": 108.92,
+			"end": 109.833
+		},
+		{
+			"index": 251,
+			"word": "More",
+			"start": 109.833,
+			"end": 110.07
+		},
+		{
+			"index": 252,
+			"word": "stable",
+			"start": 110.07,
+			"end": 110.445
+		},
+		{
+			"index": 253,
+			"word": "gradients,",
+			"start": 110.445,
+			"end": 111.22
+		},
+		{
+			"index": 254,
+			"word": "but",
+			"start": 111.22,
+			"end": 111.358
+		},
+		{
+			"index": 255,
+			"word": "require",
+			"start": 111.358,
+			"end": 111.845
+		},
+		{
+			"index": 256,
+			"word": "more",
+			"start": 111.845,
+			"end": 112.083
+		},
+		{
+			"index": 257,
+			"word": "GPU",
+			"start": 112.083,
+			"end": 112.67
+		},
+		{
+			"index": 258,
+			"word": "memory.",
+			"start": 112.67,
+			"end": 113.545
+		},
+		{
+			"index": 259,
+			"word": "Smaller",
+			"start": 114.065,
+			"end": 114.415
+		},
+		{
+			"index": 260,
+			"word": "batches:",
+			"start": 114.415,
+			"end": 115.215
+		},
+		{
+			"index": 261,
+			"word": "Less",
+			"start": 115.215,
+			"end": 115.44
+		},
+		{
+			"index": 262,
+			"word": "memory",
+			"start": 115.44,
+			"end": 115.79
+		},
+		{
+			"index": 263,
+			"word": "usage,",
+			"start": 115.79,
+			"end": 116.303
+		},
+		{
+			"index": 264,
+			"word": "but",
+			"start": 116.303,
+			"end": 116.453
+		},
+		{
+			"index": 265,
+			"word": "noisier",
+			"start": 116.453,
+			"end": 116.915
+		},
+		{
+			"index": 266,
+			"word": "gradients.",
+			"start": 116.915,
+			"end": 117.89
+		},
+		{
+			"index": 267,
+			"word": "Use",
+			"start": 118.41,
+			"end": 118.673
+		},
+		{
+			"index": 268,
+			"word": "gradient",
+			"start": 118.673,
+			"end": 119.11
+		},
+		{
+			"index": 269,
+			"word": "accumulation",
+			"start": 119.11,
+			"end": 120.21
+		},
+		{
+			"index": 270,
+			"word": "to",
+			"start": 120.21,
+			"end": 120.385
+		},
+		{
+			"index": 271,
+			"word": "achieve",
+			"start": 120.385,
+			"end": 120.873
+		},
+		{
+			"index": 272,
+			"word": "larger",
+			"start": 120.873,
+			"end": 121.26
+		},
+		{
+			"index": 273,
+			"word": "effective",
+			"start": 121.26,
+			"end": 121.735
+		},
+		{
+			"index": 274,
+			"word": "batch",
+			"start": 121.735,
+			"end": 122.035
+		},
+		{
+			"index": 275,
+			"word": "sizes.",
+			"start": 122.035,
+			"end": 122.985
+		},
+		{
+			"index": 276,
+			"word": "Max",
+			"start": 123.505,
+			"end": 123.78
+		},
+		{
+			"index": 277,
+			"word": "Sequence",
+			"start": 123.78,
+			"end": 124.205
+		},
+		{
+			"index": 278,
+			"word": "Length",
+			"start": 124.205,
+			"end": 124.768
+		},
+		{
+			"index": 279,
+			"word": "(2048-4096):",
+			"start": 124.768,
+			"end": 127.093
+		},
+		{
+			"index": 280,
+			"word": "Maximum",
+			"start": 127.093,
+			"end": 127.63
+		},
+		{
+			"index": 281,
+			"word": "tokens",
+			"start": 127.63,
+			"end": 128.155
+		},
+		{
+			"index": 282,
+			"word": "per",
+			"start": 128.155,
+			"end": 128.28
+		},
+		{
+			"index": 283,
+			"word": "training",
+			"start": 128.28,
+			"end": 128.655
+		},
+		{
+			"index": 284,
+			"word": "example",
+			"start": 128.655,
+			"end": 129.43
+		},
+		{
+			"index": 285,
+			"word": "Longer",
+			"start": 130.075,
+			"end": 130.475
+		},
+		{
+			"index": 286,
+			"word": "sequences:",
+			"start": 130.475,
+			"end": 131.475
+		},
+		{
+			"index": 287,
+			"word": "Can",
+			"start": 131.475,
+			"end": 131.625
+		},
+		{
+			"index": 288,
+			"word": "handle",
+			"start": 131.625,
+			"end": 132
+		},
+		{
+			"index": 289,
+			"word": "more",
+			"start": 132,
+			"end": 132.225
+		},
+		{
+			"index": 290,
+			"word": "complex",
+			"start": 132.225,
+			"end": 132.775
+		},
+		{
+			"index": 291,
+			"word": "conversations.",
+			"start": 132.775,
+			"end": 134
+		},
+		{
+			"index": 292,
+			"word": "Shorter",
+			"start": 134.545,
+			"end": 134.895
+		},
+		{
+			"index": 293,
+			"word": "sequences:",
+			"start": 134.895,
+			"end": 135.908
+		},
+		{
+			"index": 294,
+			"word": "Faster",
+			"start": 135.908,
+			"end": 136.295
+		},
+		{
+			"index": 295,
+			"word": "training,",
+			"start": 136.295,
+			"end": 136.795
+		},
+		{
+			"index": 296,
+			"word": "less",
+			"start": 136.795,
+			"end": 137.02
+		},
+		{
+			"index": 297,
+			"word": "memory",
+			"start": 137.02,
+			"end": 137.395
+		},
+		{
+			"index": 298,
+			"word": "usage.",
+			"start": 137.395,
+			"end": 138.27
+		},
+		{
+			"index": 299,
+			"word": "Match",
+			"start": 138.79,
+			"end": 139.14
+		},
+		{
+			"index": 300,
+			"word": "your",
+			"start": 139.14,
+			"end": 139.265
+		},
+		{
+			"index": 301,
+			"word": "use",
+			"start": 139.265,
+			"end": 139.49
+		},
+		{
+			"index": 302,
+			"word": "case:",
+			"start": 139.49,
+			"end": 140.253
+		},
+		{
+			"index": 303,
+			"word": "Use",
+			"start": 140.253,
+			"end": 140.54
+		},
+		{
+			"index": 304,
+			"word": "the",
+			"start": 140.54,
+			"end": 140.678
+		},
+		{
+			"index": 305,
+			"word": "typical",
+			"start": 140.678,
+			"end": 141.115
+		},
+		{
+			"index": 306,
+			"word": "length",
+			"start": 141.115,
+			"end": 141.403
+		},
+		{
+			"index": 307,
+			"word": "of",
+			"start": 141.403,
+			"end": 141.478
+		},
+		{
+			"index": 308,
+			"word": "your",
+			"start": 141.478,
+			"end": 141.59
+		},
+		{
+			"index": 309,
+			"word": "target",
+			"start": 141.59,
+			"end": 141.965
+		},
+		{
+			"index": 310,
+			"word": "conversations.",
+			"start": 141.965,
+			"end": 143.19
+		},
+		{
+			"index": 311,
+			"word": "Training",
+			"start": 143.66,
+			"end": 144.01
+		},
+		{
+			"index": 312,
+			"word": "Steps",
+			"start": 144.01,
+			"end": 144.573
+		},
+		{
+			"index": 313,
+			"word": "(1000-5000):",
+			"start": 144.573,
+			"end": 146.473
+		},
+		{
+			"index": 314,
+			"word": "Total",
+			"start": 146.473,
+			"end": 146.86
+		},
+		{
+			"index": 315,
+			"word": "number",
+			"start": 146.86,
+			"end": 147.185
+		},
+		{
+			"index": 316,
+			"word": "of",
+			"start": 147.185,
+			"end": 147.285
+		},
+		{
+			"index": 317,
+			"word": "parameter",
+			"start": 147.285,
+			"end": 147.885
+		},
+		{
+			"index": 318,
+			"word": "updates",
+			"start": 147.885,
+			"end": 148.685
+		},
+		{
+			"index": 319,
+			"word": "Depends",
+			"start": 149.28,
+			"end": 149.642
+		},
+		{
+			"index": 320,
+			"word": "on",
+			"start": 149.642,
+			"end": 149.805
+		},
+		{
+			"index": 321,
+			"word": "dataset",
+			"start": 149.805,
+			"end": 150.28
+		},
+		{
+			"index": 322,
+			"word": "size:",
+			"start": 150.28,
+			"end": 151.043
+		},
+		{
+			"index": 323,
+			"word": "More",
+			"start": 151.043,
+			"end": 151.28
+		},
+		{
+			"index": 324,
+			"word": "data",
+			"start": 151.28,
+			"end": 151.618
+		},
+		{
+			"index": 325,
+			"word": "usually",
+			"start": 151.618,
+			"end": 152.055
+		},
+		{
+			"index": 326,
+			"word": "requires",
+			"start": 152.055,
+			"end": 152.58
+		},
+		{
+			"index": 327,
+			"word": "more",
+			"start": 152.58,
+			"end": 152.805
+		},
+		{
+			"index": 328,
+			"word": "steps.",
+			"start": 152.805,
+			"end": 153.63
+		},
+		{
+			"index": 329,
+			"word": "Monitor",
+			"start": 154.175,
+			"end": 154.575
+		},
+		{
+			"index": 330,
+			"word": "validation",
+			"start": 154.575,
+			"end": 155.225
+		},
+		{
+			"index": 331,
+			"word": "loss:",
+			"start": 155.225,
+			"end": 155.913
+		},
+		{
+			"index": 332,
+			"word": "Stop",
+			"start": 155.913,
+			"end": 156.237
+		},
+		{
+			"index": 333,
+			"word": "when",
+			"start": 156.237,
+			"end": 156.362
+		},
+		{
+			"index": 334,
+			"word": "it",
+			"start": 156.362,
+			"end": 156.45
+		},
+		{
+			"index": 335,
+			"word": "stops",
+			"start": 156.45,
+			"end": 156.788
+		},
+		{
+			"index": 336,
+			"word": "improving.",
+			"start": 156.788,
+			"end": 157.725
+		},
+		{
+			"index": 337,
+			"word": "Rule",
+			"start": 158.27,
+			"end": 158.508
+		},
+		{
+			"index": 338,
+			"word": "of",
+			"start": 158.508,
+			"end": 158.62
+		},
+		{
+			"index": 339,
+			"word": "thumb:",
+			"start": 158.62,
+			"end": 159.207
+		},
+		{
+			"index": 340,
+			"word": "Three",
+			"start": 159.207,
+			"end": 159.433
+		},
+		{
+			"index": 341,
+			"word": "to",
+			"start": 159.433,
+			"end": 159.545
+		},
+		{
+			"index": 342,
+			"word": "five",
+			"start": 159.545,
+			"end": 159.908
+		},
+		{
+			"index": 343,
+			"word": "epochs",
+			"start": 159.908,
+			"end": 160.295
+		},
+		{
+			"index": 344,
+			"word": "through",
+			"start": 160.295,
+			"end": 160.457
+		},
+		{
+			"index": 345,
+			"word": "your",
+			"start": 160.457,
+			"end": 160.57
+		},
+		{
+			"index": 346,
+			"word": "dataset.",
+			"start": 160.57,
+			"end": 161.52
+		},
+		{
+			"index": 347,
+			"word": "Warmup",
+			"start": 162.04,
+			"end": 162.415
+		},
+		{
+			"index": 348,
+			"word": "Steps",
+			"start": 162.415,
+			"end": 162.865
+		},
+		{
+			"index": 349,
+			"word": "(10%",
+			"start": 162.865,
+			"end": 163.478
+		},
+		{
+			"index": 350,
+			"word": "of",
+			"start": 163.478,
+			"end": 163.565
+		},
+		{
+			"index": 351,
+			"word": "total):",
+			"start": 163.565,
+			"end": 164.328
+		},
+		{
+			"index": 352,
+			"word": "Gradual",
+			"start": 164.328,
+			"end": 164.79
+		},
+		{
+			"index": 353,
+			"word": "learning",
+			"start": 164.79,
+			"end": 165.14
+		},
+		{
+			"index": 354,
+			"word": "rate",
+			"start": 165.14,
+			"end": 165.39
+		},
+		{
+			"index": 355,
+			"word": "increase",
+			"start": 165.39,
+			"end": 165.84
+		},
+		{
+			"index": 356,
+			"word": "at",
+			"start": 165.84,
+			"end": 165.94
+		},
+		{
+			"index": 357,
+			"word": "start",
+			"start": 165.94,
+			"end": 166.565
+		},
+		{
+			"index": 358,
+			"word": "Prevents",
+			"start": 167.185,
+			"end": 167.598
+		},
+		{
+			"index": 359,
+			"word": "early",
+			"start": 167.598,
+			"end": 167.96
+		},
+		{
+			"index": 360,
+			"word": "instability:",
+			"start": 167.96,
+			"end": 169.023
+		},
+		{
+			"index": 361,
+			"word": "Helps",
+			"start": 169.023,
+			"end": 169.323
+		},
+		{
+			"index": 362,
+			"word": "the",
+			"start": 169.323,
+			"end": 169.41
+		},
+		{
+			"index": 363,
+			"word": "model",
+			"start": 169.41,
+			"end": 169.785
+		},
+		{
+			"index": 364,
+			"word": "adapt",
+			"start": 169.785,
+			"end": 170.185
+		},
+		{
+			"index": 365,
+			"word": "gradually.",
+			"start": 170.185,
+			"end": 171.185
+		},
+		{
+			"index": 366,
+			"word": "Typical",
+			"start": 171.68,
+			"end": 172.08
+		},
+		{
+			"index": 367,
+			"word": "range:",
+			"start": 172.08,
+			"end": 172.943
+		},
+		{
+			"index": 368,
+			"word": "100-500",
+			"start": 172.943,
+			"end": 174.155
+		},
+		{
+			"index": 369,
+			"word": "steps",
+			"start": 174.155,
+			"end": 174.605
+		},
+		{
+			"index": 370,
+			"word": "for",
+			"start": 174.605,
+			"end": 174.73
+		},
+		{
+			"index": 371,
+			"word": "most",
+			"start": 174.73,
+			"end": 175.018
+		},
+		{
+			"index": 372,
+			"word": "SFT",
+			"start": 175.018,
+			"end": 175.555
+		},
+		{
+			"index": 373,
+			"word": "tasks.",
+			"start": 175.555,
+			"end": 176.48
+		},
+		{
+			"index": 374,
+			"word": "Tip",
+			"start": 177.075,
+			"end": 177.525
+		},
+		{
+			"index": 375,
+			"word": "Hyperparameter",
+			"start": 178.27,
+			"end": 179.095
+		},
+		{
+			"index": 376,
+			"word": "starting",
+			"start": 179.095,
+			"end": 179.445
+		},
+		{
+			"index": 377,
+			"word": "points",
+			"start": 179.445,
+			"end": 179.77
+		},
+		{
+			"index": 378,
+			"word": "for",
+			"start": 179.77,
+			"end": 179.933
+		},
+		{
+			"index": 379,
+			"word": "SmolLM3:",
+			"start": 179.933,
+			"end": 181.495
+		},
+		{
+			"index": 380,
+			"word": "To",
+			"start": 181.99,
+			"end": 182.115
+		},
+		{
+			"index": 381,
+			"word": "bootstrap",
+			"start": 182.115,
+			"end": 182.578
+		},
+		{
+			"index": 382,
+			"word": "your",
+			"start": 182.578,
+			"end": 182.69
+		},
+		{
+			"index": 383,
+			"word": "training,",
+			"start": 182.69,
+			"end": 183.44
+		},
+		{
+			"index": 384,
+			"word": "you",
+			"start": 183.44,
+			"end": 183.59
+		},
+		{
+			"index": 385,
+			"word": "can",
+			"start": 183.59,
+			"end": 183.74
+		},
+		{
+			"index": 386,
+			"word": "use",
+			"start": 183.74,
+			"end": 183.953
+		},
+		{
+			"index": 387,
+			"word": "the",
+			"start": 183.953,
+			"end": 184.09
+		},
+		{
+			"index": 388,
+			"word": "following",
+			"start": 184.09,
+			"end": 184.59
+		},
+		{
+			"index": 389,
+			"word": "hyperparameters:",
+			"start": 184.59,
+			"end": 185.965
+		},
+		{
+			"index": 390,
+			"word": "Learning",
+			"start": 186.585,
+			"end": 186.96
+		},
+		{
+			"index": 391,
+			"word": "Rate:",
+			"start": 186.96,
+			"end": 187.735
+		}
+	],
+	"textHash": "2a2f37c73136d7d8",
+	"wordCount": 392,
+	"source": "generated"
+}

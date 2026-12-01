@@ -1,0 +1,39 @@
+{
+	"id": "smol-welcome-to-the-fine-tuning-course",
+	"title": "0. Welcome to the Fine-Tuning Course",
+	"sections": [
+		{
+			"id": "welcome-to-the-fine-tuning-course-01",
+			"file": "welcome-to-the-fine-tuning-course-01.22f358fd.json"
+		},
+		{
+			"id": "welcome-to-the-fine-tuning-course-02",
+			"file": "welcome-to-the-fine-tuning-course-02.e3fd01aa.json"
+		},
+		{
+			"id": "welcome-to-the-fine-tuning-course-03",
+			"file": "welcome-to-the-fine-tuning-course-03.da2b71ee.json"
+		},
+		{
+			"id": "welcome-to-the-fine-tuning-course-04",
+			"file": "welcome-to-the-fine-tuning-course-04.78c18c84.json"
+		},
+		{
+			"id": "welcome-to-the-fine-tuning-course-05",
+			"file": "welcome-to-the-fine-tuning-course-05.0b3145b8.json"
+		}
+	],
+	"groups": [
+		{
+			"id": "welcome-to-the-fine-tuning-course",
+			"title": "Welcome to the Fine-Tuning Course",
+			"sectionIds": [
+				"welcome-to-the-fine-tuning-course-01",
+				"welcome-to-the-fine-tuning-course-02",
+				"welcome-to-the-fine-tuning-course-03",
+				"welcome-to-the-fine-tuning-course-04",
+				"welcome-to-the-fine-tuning-course-05"
+			]
+		}
+	]
+}

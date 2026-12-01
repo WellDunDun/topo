@@ -1,0 +1,517 @@
+{
+	"wordTimings": [
+		{
+			"index": 0,
+			"word": "Understanding",
+			"start": 0.275,
+			"end": 0.875
+		},
+		{
+			"index": 1,
+			"word": "SmolLM3's",
+			"start": 0.875,
+			"end": 2.063
+		},
+		{
+			"index": 2,
+			"word": "Chat",
+			"start": 2.063,
+			"end": 2.35
+		},
+		{
+			"index": 3,
+			"word": "Template",
+			"start": 2.35,
+			"end": 3.05
+		},
+		{
+			"index": 4,
+			"word": "Now",
+			"start": 3.695,
+			"end": 3.92
+		},
+		{
+			"index": 5,
+			"word": "that",
+			"start": 3.92,
+			"end": 4.058
+		},
+		{
+			"index": 6,
+			"word": "we",
+			"start": 4.058,
+			"end": 4.195
+		},
+		{
+			"index": 7,
+			"word": "understand",
+			"start": 4.195,
+			"end": 4.808
+		},
+		{
+			"index": 8,
+			"word": "basic",
+			"start": 4.808,
+			"end": 5.245
+		},
+		{
+			"index": 9,
+			"word": "inference",
+			"start": 5.245,
+			"end": 5.658
+		},
+		{
+			"index": 10,
+			"word": "with",
+			"start": 5.658,
+			"end": 5.783
+		},
+		{
+			"index": 11,
+			"word": "a",
+			"start": 5.783,
+			"end": 5.858
+		},
+		{
+			"index": 12,
+			"word": "chat",
+			"start": 5.858,
+			"end": 6.12
+		},
+		{
+			"index": 13,
+			"word": "model,",
+			"start": 6.12,
+			"end": 6.833
+		},
+		{
+			"index": 14,
+			"word": "let's",
+			"start": 6.833,
+			"end": 7.12
+		},
+		{
+			"index": 15,
+			"word": "dive",
+			"start": 7.12,
+			"end": 7.483
+		},
+		{
+			"index": 16,
+			"word": "into",
+			"start": 7.483,
+			"end": 7.658
+		},
+		{
+			"index": 17,
+			"word": "the",
+			"start": 7.658,
+			"end": 7.758
+		},
+		{
+			"index": 18,
+			"word": "chat",
+			"start": 7.758,
+			"end": 8.02
+		},
+		{
+			"index": 19,
+			"word": "template",
+			"start": 8.02,
+			"end": 8.395
+		},
+		{
+			"index": 20,
+			"word": "format.",
+			"start": 8.395,
+			"end": 9.433
+		},
+		{
+			"index": 21,
+			"word": "SmolLM3",
+			"start": 9.433,
+			"end": 11.108
+		},
+		{
+			"index": 22,
+			"word": "uses",
+			"start": 11.108,
+			"end": 11.52
+		},
+		{
+			"index": 23,
+			"word": "a",
+			"start": 11.52,
+			"end": 11.633
+		},
+		{
+			"index": 24,
+			"word": "common",
+			"start": 11.633,
+			"end": 12.058
+		},
+		{
+			"index": 25,
+			"word": "chat",
+			"start": 12.058,
+			"end": 12.32
+		},
+		{
+			"index": 26,
+			"word": "template",
+			"start": 12.32,
+			"end": 12.958
+		},
+		{
+			"index": 27,
+			"word": "that",
+			"start": 12.958,
+			"end": 13.12
+		},
+		{
+			"index": 28,
+			"word": "handles",
+			"start": 13.12,
+			"end": 13.62
+		},
+		{
+			"index": 29,
+			"word": "multiple",
+			"start": 13.62,
+			"end": 14.12
+		},
+		{
+			"index": 30,
+			"word": "conversation",
+			"start": 14.12,
+			"end": 14.795
+		},
+		{
+			"index": 31,
+			"word": "types.",
+			"start": 14.795,
+			"end": 15.758
+		},
+		{
+			"index": 32,
+			"word": "Let's",
+			"start": 15.758,
+			"end": 16.008
+		},
+		{
+			"index": 33,
+			"word": "examine",
+			"start": 16.008,
+			"end": 16.52
+		},
+		{
+			"index": 34,
+			"word": "how",
+			"start": 16.52,
+			"end": 16.708
+		},
+		{
+			"index": 35,
+			"word": "it",
+			"start": 16.708,
+			"end": 16.795
+		},
+		{
+			"index": 36,
+			"word": "works:",
+			"start": 16.795,
+			"end": 17.595
+		},
+		{
+			"index": 37,
+			"word": "If",
+			"start": 18.065,
+			"end": 18.215
+		},
+		{
+			"index": 38,
+			"word": "you",
+			"start": 18.215,
+			"end": 18.315
+		},
+		{
+			"index": 39,
+			"word": "want",
+			"start": 18.315,
+			"end": 18.503
+		},
+		{
+			"index": 40,
+			"word": "to",
+			"start": 18.503,
+			"end": 18.59
+		},
+		{
+			"index": 41,
+			"word": "explore",
+			"start": 18.59,
+			"end": 19.078
+		},
+		{
+			"index": 42,
+			"word": "chat",
+			"start": 19.078,
+			"end": 19.34
+		},
+		{
+			"index": 43,
+			"word": "templates",
+			"start": 19.34,
+			"end": 19.74
+		},
+		{
+			"index": 44,
+			"word": "hand-on,",
+			"start": 19.74,
+			"end": 20.59
+		},
+		{
+			"index": 45,
+			"word": "you",
+			"start": 20.59,
+			"end": 20.74
+		},
+		{
+			"index": 46,
+			"word": "can",
+			"start": 20.74,
+			"end": 20.865
+		},
+		{
+			"index": 47,
+			"word": "try",
+			"start": 20.865,
+			"end": 21.14
+		},
+		{
+			"index": 48,
+			"word": "out",
+			"start": 21.14,
+			"end": 21.328
+		},
+		{
+			"index": 49,
+			"word": "the",
+			"start": 21.328,
+			"end": 21.428
+		},
+		{
+			"index": 50,
+			"word": "chat",
+			"start": 21.428,
+			"end": 21.765
+		},
+		{
+			"index": 51,
+			"word": "template",
+			"start": 21.765,
+			"end": 22.165
+		},
+		{
+			"index": 52,
+			"word": "playground:",
+			"start": 22.165,
+			"end": 23.14
+		},
+		{
+			"index": 53,
+			"word": "Interactive",
+			"start": 23.66,
+			"end": 24.248
+		},
+		{
+			"index": 54,
+			"word": "example",
+			"start": 24.248,
+			"end": 24.985
+		},
+		{
+			"index": 55,
+			"word": "ChatML",
+			"start": 25.63,
+			"end": 26.18
+		},
+		{
+			"index": 56,
+			"word": "Format",
+			"start": 26.18,
+			"end": 26.53
+		},
+		{
+			"index": 57,
+			"word": "Structure",
+			"start": 26.53,
+			"end": 27.28
+		},
+		{
+			"index": 58,
+			"word": "SmolLM3",
+			"start": 27.95,
+			"end": 29.438
+		},
+		{
+			"index": 59,
+			"word": "uses",
+			"start": 29.438,
+			"end": 29.9
+		},
+		{
+			"index": 60,
+			"word": "the",
+			"start": 29.9,
+			"end": 30.013
+		},
+		{
+			"index": 61,
+			"word": "ChatML",
+			"start": 30.013,
+			"end": 30.662
+		},
+		{
+			"index": 62,
+			"word": "format",
+			"start": 30.662,
+			"end": 31.175
+		},
+		{
+			"index": 63,
+			"word": "with",
+			"start": 31.175,
+			"end": 31.35
+		},
+		{
+			"index": 64,
+			"word": "special",
+			"start": 31.35,
+			"end": 31.725
+		},
+		{
+			"index": 65,
+			"word": "tokens",
+			"start": 31.725,
+			"end": 32.438
+		},
+		{
+			"index": 66,
+			"word": "that",
+			"start": 32.438,
+			"end": 32.663
+		},
+		{
+			"index": 67,
+			"word": "clearly",
+			"start": 32.663,
+			"end": 33.125
+		},
+		{
+			"index": 68,
+			"word": "delineate",
+			"start": 33.125,
+			"end": 33.7
+		},
+		{
+			"index": 69,
+			"word": "different",
+			"start": 33.7,
+			"end": 34
+		},
+		{
+			"index": 70,
+			"word": "parts",
+			"start": 34,
+			"end": 34.313
+		},
+		{
+			"index": 71,
+			"word": "of",
+			"start": 34.313,
+			"end": 34.387
+		},
+		{
+			"index": 72,
+			"word": "the",
+			"start": 34.387,
+			"end": 34.475
+		},
+		{
+			"index": 73,
+			"word": "conversation.",
+			"start": 34.475,
+			"end": 35.838
+		},
+		{
+			"index": 74,
+			"word": "For",
+			"start": 35.838,
+			"end": 35.988
+		},
+		{
+			"index": 75,
+			"word": "example,",
+			"start": 35.988,
+			"end": 36.875
+		},
+		{
+			"index": 76,
+			"word": "the",
+			"start": 36.875,
+			"end": 37.013
+		},
+		{
+			"index": 77,
+			"word": "system",
+			"start": 37.013,
+			"end": 37.35
+		},
+		{
+			"index": 78,
+			"word": "message",
+			"start": 37.35,
+			"end": 37.775
+		},
+		{
+			"index": 79,
+			"word": "is",
+			"start": 37.775,
+			"end": 37.938
+		},
+		{
+			"index": 80,
+			"word": "marked",
+			"start": 37.938,
+			"end": 38.275
+		},
+		{
+			"index": 81,
+			"word": "with",
+			"start": 38.275,
+			"end": 38.463
+		},
+		{
+			"index": 82,
+			"word": "<|im_start|>system",
+			"start": 38.463,
+			"end": 39.813
+		},
+		{
+			"index": 83,
+			"word": "and",
+			"start": 39.813,
+			"end": 40.037
+		},
+		{
+			"index": 84,
+			"word": "<|im_end|>.",
+			"start": 40.037,
+			"end": 41
+		}
+	],
+	"textHash": "61afc76413d58050",
+	"wordCount": 85,
+	"source": "generated"
+}

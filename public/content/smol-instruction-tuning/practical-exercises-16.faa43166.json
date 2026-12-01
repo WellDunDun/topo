@@ -1,0 +1,975 @@
+{
+	"id": "practical-exercises-16",
+	"title": "Validation",
+	"text": "Validation Run the code above and verify that you can see: Different chat template formats for various conversation types Clear differences between base model and instruct model responses SmolLM3's reasoning capabilities in action Exercise 2: Dataset Processing for SFT Objective: Learn to process and prepare datasets for supervised fine-tuning using SmolTalk2 and other datasets. Explore the SmolTalk2 Dataset We load the SmolTalk2 SFT split, inspect its structure and a few samples to understand fields (e.g., messages ) and available subsets before preparing data for training.",
+	"code": "# Load and explore the SmolTalk2 dataset\nprint(\"=== EXPLORING SMOLTALK2 DATASET ===\\n\")\n\n# Load the SFT subset\ndataset_dict = load_dataset(\"HuggingFaceTB/smoltalk2\", \"SFT\")\nprint(f\"Total splits: {len(dataset_dict)}\")\nprint(f\"Available splits: {list(dataset_dict.keys())}\")\nprint(f\"Number of total rows: {sum([dataset_dict[d].num_rows for d in dataset_dict])}\")\nprint(f\"Dataset structure: {dataset_dict}\")",
+	"contentHash": "9a734bdcf9daa360",
+	"wordTimings": [
+		{
+			"word": "Validation",
+			"start": 0.375,
+			"end": 1.375,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Run",
+			"start": 2.12,
+			"end": 2.308,
+			"paragraphBreak": true
+		},
+		{
+			"word": "the",
+			"start": 2.308,
+			"end": 2.395
+		},
+		{
+			"word": "code",
+			"start": 2.395,
+			"end": 2.745
+		},
+		{
+			"word": "above",
+			"start": 2.745,
+			"end": 3.032
+		},
+		{
+			"word": "and",
+			"start": 3.032,
+			"end": 3.145
+		},
+		{
+			"word": "verify",
+			"start": 3.145,
+			"end": 3.67
+		},
+		{
+			"word": "that",
+			"start": 3.67,
+			"end": 3.795
+		},
+		{
+			"word": "you",
+			"start": 3.795,
+			"end": 3.895
+		},
+		{
+			"word": "can",
+			"start": 3.895,
+			"end": 4.108
+		},
+		{
+			"word": "see:",
+			"start": 4.108,
+			"end": 4.795
+		},
+		{
+			"word": "Different",
+			"start": 5.29,
+			"end": 5.565,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "chat",
+			"start": 5.565,
+			"end": 5.84
+		},
+		{
+			"word": "template",
+			"start": 5.84,
+			"end": 6.215
+		},
+		{
+			"word": "formats",
+			"start": 6.215,
+			"end": 6.903
+		},
+		{
+			"word": "for",
+			"start": 6.903,
+			"end": 7.078
+		},
+		{
+			"word": "various",
+			"start": 7.078,
+			"end": 7.54
+		},
+		{
+			"word": "conversation",
+			"start": 7.54,
+			"end": 8.24
+		},
+		{
+			"word": "types",
+			"start": 8.24,
+			"end": 8.89
+		},
+		{
+			"word": "Clear",
+			"start": 9.485,
+			"end": 9.76,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "differences",
+			"start": 9.76,
+			"end": 10.31
+		},
+		{
+			"word": "between",
+			"start": 10.31,
+			"end": 10.66
+		},
+		{
+			"word": "base",
+			"start": 10.66,
+			"end": 10.96
+		},
+		{
+			"word": "model",
+			"start": 10.96,
+			"end": 11.635
+		},
+		{
+			"word": "and",
+			"start": 11.635,
+			"end": 11.773
+		},
+		{
+			"word": "instruct",
+			"start": 11.773,
+			"end": 12.31
+		},
+		{
+			"word": "model",
+			"start": 12.31,
+			"end": 12.598
+		},
+		{
+			"word": "responses",
+			"start": 12.598,
+			"end": 13.61
+		},
+		{
+			"word": "SmolLM3's",
+			"start": 14.23,
+			"end": 15.493,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "reasoning",
+			"start": 15.493,
+			"end": 15.93
+		},
+		{
+			"word": "capabilities",
+			"start": 15.93,
+			"end": 16.655
+		},
+		{
+			"word": "in",
+			"start": 16.655,
+			"end": 16.793
+		},
+		{
+			"word": "action",
+			"start": 16.793,
+			"end": 17.505
+		},
+		{
+			"word": "Exercise",
+			"start": 18.1,
+			"end": 18.738,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "2:",
+			"start": 18.738,
+			"end": 19.313,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Dataset",
+			"start": 19.313,
+			"end": 19.8,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Processing",
+			"start": 19.8,
+			"end": 20.4,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "for",
+			"start": 20.4,
+			"end": 20.55,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "SFT",
+			"start": 20.55,
+			"end": 21.475,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Objective:",
+			"start": 22.095,
+			"end": 23.108,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "Learn",
+			"start": 23.108,
+			"end": 23.395
+		},
+		{
+			"word": "to",
+			"start": 23.395,
+			"end": 23.495
+		},
+		{
+			"word": "process",
+			"start": 23.495,
+			"end": 24.045
+		},
+		{
+			"word": "and",
+			"start": 24.045,
+			"end": 24.158
+		},
+		{
+			"word": "prepare",
+			"start": 24.158,
+			"end": 24.52
+		},
+		{
+			"word": "datasets",
+			"start": 24.52,
+			"end": 25.07
+		},
+		{
+			"word": "for",
+			"start": 25.07,
+			"end": 25.245
+		},
+		{
+			"word": "supervised",
+			"start": 25.245,
+			"end": 25.92
+		},
+		{
+			"word": "fine-tuning",
+			"start": 25.92,
+			"end": 26.833
+		},
+		{
+			"word": "using",
+			"start": 26.833,
+			"end": 27.183
+		},
+		{
+			"word": "SmolTalk2",
+			"start": 27.183,
+			"end": 28.37
+		},
+		{
+			"word": "and",
+			"start": 28.37,
+			"end": 28.52
+		},
+		{
+			"word": "other",
+			"start": 28.52,
+			"end": 28.77
+		},
+		{
+			"word": "datasets.",
+			"start": 28.77,
+			"end": 29.82
+		},
+		{
+			"word": "Explore",
+			"start": 30.315,
+			"end": 30.703,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "the",
+			"start": 30.703,
+			"end": 30.79,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "SmolTalk2",
+			"start": 30.79,
+			"end": 31.59,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Dataset",
+			"start": 31.59,
+			"end": 32.415,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "We",
+			"start": 33.035,
+			"end": 33.16,
+			"paragraphBreak": true
+		},
+		{
+			"word": "load",
+			"start": 33.16,
+			"end": 33.398
+		},
+		{
+			"word": "the",
+			"start": 33.398,
+			"end": 33.497
+		},
+		{
+			"word": "SmolTalk2",
+			"start": 33.497,
+			"end": 34.523
+		},
+		{
+			"word": "SFT",
+			"start": 34.523,
+			"end": 35.085
+		},
+		{
+			"word": "split,",
+			"start": 35.085,
+			"end": 35.81
+		},
+		{
+			"word": "inspect",
+			"start": 35.81,
+			"end": 36.298
+		},
+		{
+			"word": "its",
+			"start": 36.298,
+			"end": 36.435
+		},
+		{
+			"word": "structure",
+			"start": 36.435,
+			"end": 37.285
+		},
+		{
+			"word": "and",
+			"start": 37.285,
+			"end": 37.423
+		},
+		{
+			"word": "a",
+			"start": 37.423,
+			"end": 37.497
+		},
+		{
+			"word": "few",
+			"start": 37.497,
+			"end": 37.747
+		},
+		{
+			"word": "samples",
+			"start": 37.747,
+			"end": 38.26
+		},
+		{
+			"word": "to",
+			"start": 38.26,
+			"end": 38.385
+		},
+		{
+			"word": "understand",
+			"start": 38.385,
+			"end": 38.997
+		},
+		{
+			"word": "fields",
+			"start": 38.997,
+			"end": 39.76
+		},
+		{
+			"word": "(e.g.,",
+			"start": 39.76,
+			"end": 40.548
+		},
+		{
+			"word": "messages",
+			"start": 40.548,
+			"end": 41.435,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": ")",
+			"start": 41.435,
+			"end": 41.51
+		},
+		{
+			"word": "and",
+			"start": 41.51,
+			"end": 41.623
+		},
+		{
+			"word": "available",
+			"start": 41.623,
+			"end": 42.173
+		},
+		{
+			"word": "subsets",
+			"start": 42.173,
+			"end": 42.735
+		},
+		{
+			"word": "before",
+			"start": 42.735,
+			"end": 43.11
+		},
+		{
+			"word": "preparing",
+			"start": 43.11,
+			"end": 43.61
+		},
+		{
+			"word": "data",
+			"start": 43.61,
+			"end": 43.91
+		},
+		{
+			"word": "for",
+			"start": 43.91,
+			"end": 44.035
+		},
+		{
+			"word": "training.",
+			"start": 44.035,
+			"end": 44.91
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-load-and-explore-the-smo-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Load and explore the SmolTalk2 dataset",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-print-exploring-smoltalk-1": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "print",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"=== EXPLORING SMOLTALK2 DATASET ===",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "\\n",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-2": {
+					"parts": {
+						"auto-line-2-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-2-empty"
+					]
+				},
+				"auto-load-the-sft-subset-3": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Load the SFT subset",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-dataset-dict-load-datase-4": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "dataset_dict ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " load_dataset(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"HuggingFaceTB/smoltalk2\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ", ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"SFT\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-print-f-total-splits-len-5": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "print",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "f",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "\"Total splits: ",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "{len",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "(dataset_dict)",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "}",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-print-f-available-splits-6": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "print",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "f",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "\"Available splits: ",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "{list",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "(dataset_dict.keys())",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "}",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-print-f-number-of-total--7": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "print",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "f",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "\"Number of total rows: ",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "{sum",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "([dataset_dict[d].num_rows ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "for",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " d ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "in",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " dataset_dict])",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "}",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-print-f-dataset-structur-8": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "print",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "f",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "\"Dataset structure: ",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "{",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "dataset_dict",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "}",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-load-and-explore-the-smo-0",
+					"auto-print-exploring-smoltalk-1",
+					"auto-line-2",
+					"auto-load-the-sft-subset-3",
+					"auto-dataset-dict-load-datase-4",
+					"auto-print-f-total-splits-len-5",
+					"auto-print-f-available-splits-6",
+					"auto-print-f-number-of-total--7",
+					"auto-print-f-dataset-structur-8"
+				],
+				"state": {
+					"auto-load-and-explore-the-smo-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-print-exploring-smoltalk-1": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-2": {
+						"parts": {
+							"auto-line-2-empty": true
+						},
+						"entering": true
+					},
+					"auto-load-the-sft-subset-3": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-dataset-dict-load-datase-4": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-print-f-total-splits-len-5": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-print-f-available-splits-6": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-print-f-number-of-total--7": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-print-f-dataset-structur-8": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 85
+	},
+	"groupId": "practical-exercises",
+	"groupTitle": "Practical Exercises",
+	"isFirstInGroup": false,
+	"audioFile": "practical-exercises-16.113f0ab8.webm"
+}

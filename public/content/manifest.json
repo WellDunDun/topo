@@ -1,18 +1,56 @@
 {
 	"chapters": [
 		{
+			"id": "smol-welcome-to-the-fine-tuning-course",
+			"title": "0. Welcome to the Fine-Tuning Course",
+			"order": 1,
+			"sectionsCount": 5
+		},
+		{
 			"id": "intro",
 			"title": "Introduction to Effect",
 			"description": "Why Effect exists and the problems it solves",
-			"order": 1,
+			"order": 2,
 			"sectionsCount": 17
+		},
+		{
+			"id": "smol-instruction-tuning",
+			"title": "1. Instruction Tuning",
+			"order": 3,
+			"sectionsCount": 111
 		},
 		{
 			"id": "basics",
 			"title": "Effect Basics",
 			"description": "Constructing, running, and composing basic Effects",
-			"order": 2,
+			"order": 4,
 			"sectionsCount": 16
+		},
+		{
+			"id": "smol-preference-alignment",
+			"title": "2. Preference Alignment",
+			"order": 5,
+			"sectionsCount": 27
+		},
+		{
+			"id": "smol-vision-language-models",
+			"title": "3. Vision Language Models",
+			"order": 6,
+			"sectionsCount": 40
+		},
+		{
+			"id": "smol-evaluation-lab",
+			"title": "4. Evaluation Lab",
+			"description": "Score a ticket router before and after LoRA tuning.",
+			"order": 7,
+			"sectionsCount": 3
+		},
+		{
+			"id": "smol-tool-calling-lab",
+			"title": "5. Tool Calling Lab",
+			"description": "Train a small assistant and check whether its tool calls complete the task.",
+			"order": 8,
+			"sectionsCount": 3
 		}
 	]
 }

@@ -1,0 +1,1281 @@
+{
+	"id": "advanced-dpo-techniques-01",
+	"title": "Hands-On Exercise: Direct Preference Optimization with SmolLM3",
+	"text": "Hands-On Exercise: Direct Preference Optimization with SmolLM3 Google Colab Welcome to the hands-on section for Direct Preference Optimization! In this exercise, you'll apply everything you've learned about preference alignment by training SmolLM3 using DPO. You'll then submit your results to the course leaderboard using Hugging Face Jobs. Tip Prerequisites: This exercise assumes you have completed Unit 1 (Instruction Tuning) or are familiar with instruction-tuned models. DPO requires a model that has already been fine-tuned to follow instructions. Exercise: Direct Preference Optimization Training Objective: Train SmolLM3 using DPO to create a preference-aligned language model and submit it to the leaderboard. Environment Setup Warning You need a Hugging Face Pro, Team, or Enterprise plan to use HF Jobs for training DPO training requires significant compute resources - we recommend using HF Jobs with GPU instances Local training requires a GPU with at least 16GB VRAM for SmolLM3-3B First run will download several GB of model weights and datasets Let's start by setting up our environment and exploring DPO concepts locally before scaling to HF Jobs.",
+	"code": "uv run --locked --script labs/post-training/run.py sft --output .authoring/recipe-sft\n\nuv run --locked --script labs/post-training/run.py dpo \\\n  --sft-adapter .authoring/recipe-sft/adapter --output .authoring/recipe-dpo",
+	"resources": [
+		{
+			"label": "Run the pinned DPO recipe",
+			"url": "https://github.com/WellDunDun/fine-tune-along/tree/main/labs/post-training#2-preference-tuning"
+		},
+		{
+			"label": "Original lesson",
+			"url": "https://github.com/huggingface/smol-course/blob/b712705327d1204353a1209e991334d441b4de7e/units/en/unit2/3.md"
+		}
+	],
+	"note": {
+		"title": "Updated preference-tuning exercise",
+		"body": "The pinned recipe uses TRL 1.19 and starts from the adapter you saved in the text SFT exercise. It compares outputs on the same held-out tickets after DPO. The original lesson records the course-era cloud setup.",
+		"links": [
+			{
+				"label": "TRL 1.19 DPO configuration",
+				"url": "https://huggingface.co/docs/trl/v1.19.0/dpo_trainer#trl.DPOConfig"
+			}
+		]
+	},
+	"contentHash": "b4768b535cfc2529",
+	"wordTimings": [
+		{
+			"word": "Hands-On",
+			"start": 0.275,
+			"end": 0.8,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Exercise:",
+			"start": 0.8,
+			"end": 1.875,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Direct",
+			"start": 1.875,
+			"end": 2.25,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Preference",
+			"start": 2.25,
+			"end": 2.65,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Optimization",
+			"start": 2.65,
+			"end": 3.4,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "with",
+			"start": 3.4,
+			"end": 3.588,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "SmolLM3",
+			"start": 3.588,
+			"end": 5.025,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Google",
+			"start": 5.77,
+			"end": 6.095,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Colab",
+			"start": 6.095,
+			"end": 6.695
+		},
+		{
+			"word": "Welcome",
+			"start": 7.515,
+			"end": 7.965,
+			"paragraphBreak": true
+		},
+		{
+			"word": "to",
+			"start": 7.965,
+			"end": 8.053
+		},
+		{
+			"word": "the",
+			"start": 8.053,
+			"end": 8.14
+		},
+		{
+			"word": "hands-on",
+			"start": 8.14,
+			"end": 8.665
+		},
+		{
+			"word": "section",
+			"start": 8.665,
+			"end": 9.14
+		},
+		{
+			"word": "for",
+			"start": 9.14,
+			"end": 9.265
+		},
+		{
+			"word": "Direct",
+			"start": 9.265,
+			"end": 9.69
+		},
+		{
+			"word": "Preference",
+			"start": 9.69,
+			"end": 10.115
+		},
+		{
+			"word": "Optimization!",
+			"start": 10.115,
+			"end": 11.503
+		},
+		{
+			"word": "In",
+			"start": 11.503,
+			"end": 11.64
+		},
+		{
+			"word": "this",
+			"start": 11.64,
+			"end": 11.84
+		},
+		{
+			"word": "exercise,",
+			"start": 11.84,
+			"end": 12.94
+		},
+		{
+			"word": "you'll",
+			"start": 12.94,
+			"end": 13.115
+		},
+		{
+			"word": "apply",
+			"start": 13.115,
+			"end": 13.478
+		},
+		{
+			"word": "everything",
+			"start": 13.478,
+			"end": 13.965
+		},
+		{
+			"word": "you've",
+			"start": 13.965,
+			"end": 14.165
+		},
+		{
+			"word": "learned",
+			"start": 14.165,
+			"end": 14.453
+		},
+		{
+			"word": "about",
+			"start": 14.453,
+			"end": 14.715
+		},
+		{
+			"word": "preference",
+			"start": 14.715,
+			"end": 15.165
+		},
+		{
+			"word": "alignment",
+			"start": 15.165,
+			"end": 15.853
+		},
+		{
+			"word": "by",
+			"start": 15.853,
+			"end": 16.04
+		},
+		{
+			"word": "training",
+			"start": 16.04,
+			"end": 16.465
+		},
+		{
+			"word": "SmolLM3",
+			"start": 16.465,
+			"end": 18.103
+		},
+		{
+			"word": "using",
+			"start": 18.103,
+			"end": 18.502
+		},
+		{
+			"word": "DPO.",
+			"start": 18.502,
+			"end": 19.828
+		},
+		{
+			"word": "You'll",
+			"start": 19.828,
+			"end": 20.015
+		},
+		{
+			"word": "then",
+			"start": 20.015,
+			"end": 20.252
+		},
+		{
+			"word": "submit",
+			"start": 20.252,
+			"end": 20.603
+		},
+		{
+			"word": "your",
+			"start": 20.603,
+			"end": 20.715
+		},
+		{
+			"word": "results",
+			"start": 20.715,
+			"end": 21.19
+		},
+		{
+			"word": "to",
+			"start": 21.19,
+			"end": 21.278
+		},
+		{
+			"word": "the",
+			"start": 21.278,
+			"end": 21.365
+		},
+		{
+			"word": "course",
+			"start": 21.365,
+			"end": 21.752
+		},
+		{
+			"word": "leaderboard",
+			"start": 21.752,
+			"end": 22.765
+		},
+		{
+			"word": "using",
+			"start": 23.46,
+			"end": 23.81
+		},
+		{
+			"word": "Hugging",
+			"start": 23.81,
+			"end": 24.135
+		},
+		{
+			"word": "Face",
+			"start": 24.135,
+			"end": 24.435
+		},
+		{
+			"word": "Jobs.",
+			"start": 24.435,
+			"end": 25.235
+		},
+		{
+			"word": "Tip",
+			"start": 25.83,
+			"end": 26.28,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "Prerequisites:",
+			"start": 27,
+			"end": 28.175,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "This",
+			"start": 28.175,
+			"end": 28.388
+		},
+		{
+			"word": "exercise",
+			"start": 28.388,
+			"end": 29.1
+		},
+		{
+			"word": "assumes",
+			"start": 29.1,
+			"end": 29.7
+		},
+		{
+			"word": "you",
+			"start": 29.7,
+			"end": 29.788
+		},
+		{
+			"word": "have",
+			"start": 29.788,
+			"end": 29.925
+		},
+		{
+			"word": "completed",
+			"start": 29.925,
+			"end": 30.463
+		},
+		{
+			"word": "Unit",
+			"start": 30.463,
+			"end": 30.813
+		},
+		{
+			"word": "1",
+			"start": 30.813,
+			"end": 31.15
+		},
+		{
+			"word": "(Instruction",
+			"start": 31.15,
+			"end": 31.775
+		},
+		{
+			"word": "Tuning)",
+			"start": 31.775,
+			"end": 32.612
+		},
+		{
+			"word": "or",
+			"start": 32.612,
+			"end": 32.913
+		},
+		{
+			"word": "are",
+			"start": 32.913,
+			"end": 33.075
+		},
+		{
+			"word": "familiar",
+			"start": 33.075,
+			"end": 33.625
+		},
+		{
+			"word": "with",
+			"start": 33.625,
+			"end": 33.8
+		},
+		{
+			"word": "instruction-tuned",
+			"start": 33.8,
+			"end": 34.65
+		},
+		{
+			"word": "models.",
+			"start": 34.65,
+			"end": 35.775
+		},
+		{
+			"word": "DPO",
+			"start": 35.775,
+			"end": 36.55
+		},
+		{
+			"word": "requires",
+			"start": 36.55,
+			"end": 37.038
+		},
+		{
+			"word": "a",
+			"start": 37.038,
+			"end": 37.1
+		},
+		{
+			"word": "model",
+			"start": 37.1,
+			"end": 37.525
+		},
+		{
+			"word": "that",
+			"start": 37.525,
+			"end": 37.663
+		},
+		{
+			"word": "has",
+			"start": 37.663,
+			"end": 37.838
+		},
+		{
+			"word": "already",
+			"start": 37.838,
+			"end": 38.225
+		},
+		{
+			"word": "been",
+			"start": 38.225,
+			"end": 38.413
+		},
+		{
+			"word": "fine-tuned",
+			"start": 38.413,
+			"end": 39.15
+		},
+		{
+			"word": "to",
+			"start": 39.15,
+			"end": 39.275
+		},
+		{
+			"word": "follow",
+			"start": 39.275,
+			"end": 39.588
+		},
+		{
+			"word": "instructions.",
+			"start": 39.588,
+			"end": 40.775
+		},
+		{
+			"word": "Exercise:",
+			"start": 41.27,
+			"end": 42.195,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "Direct",
+			"start": 42.195,
+			"end": 42.595,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Preference",
+			"start": 42.595,
+			"end": 42.995,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Optimization",
+			"start": 42.995,
+			"end": 43.77,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Training",
+			"start": 43.77,
+			"end": 44.47,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Objective:",
+			"start": 45.065,
+			"end": 46.053,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "Train",
+			"start": 46.053,
+			"end": 46.402
+		},
+		{
+			"word": "SmolLM3",
+			"start": 46.402,
+			"end": 47.953
+		},
+		{
+			"word": "using",
+			"start": 47.953,
+			"end": 48.378
+		},
+		{
+			"word": "DPO",
+			"start": 48.378,
+			"end": 49.09
+		},
+		{
+			"word": "to",
+			"start": 49.09,
+			"end": 49.215
+		},
+		{
+			"word": "create",
+			"start": 49.215,
+			"end": 49.527
+		},
+		{
+			"word": "a",
+			"start": 49.527,
+			"end": 49.59
+		},
+		{
+			"word": "preference-aligned",
+			"start": 49.59,
+			"end": 50.34
+		},
+		{
+			"word": "language",
+			"start": 50.34,
+			"end": 50.715
+		},
+		{
+			"word": "model",
+			"start": 50.715,
+			"end": 51.415
+		},
+		{
+			"word": "and",
+			"start": 51.415,
+			"end": 51.578
+		},
+		{
+			"word": "submit",
+			"start": 51.578,
+			"end": 51.94
+		},
+		{
+			"word": "it",
+			"start": 51.94,
+			"end": 52.065
+		},
+		{
+			"word": "to",
+			"start": 52.065,
+			"end": 52.152
+		},
+		{
+			"word": "the",
+			"start": 52.152,
+			"end": 52.24
+		},
+		{
+			"word": "leaderboard.",
+			"start": 52.24,
+			"end": 53.24
+		},
+		{
+			"word": "Environment",
+			"start": 53.785,
+			"end": 54.423,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "Setup",
+			"start": 54.423,
+			"end": 55.035,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Warning",
+			"start": 55.805,
+			"end": 56.48,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "You",
+			"start": 57.2,
+			"end": 57.287,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "need",
+			"start": 57.287,
+			"end": 57.463
+		},
+		{
+			"word": "a",
+			"start": 57.463,
+			"end": 57.525
+		},
+		{
+			"word": "Hugging",
+			"start": 57.525,
+			"end": 57.85,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Face",
+			"start": 57.85,
+			"end": 58.188,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Pro,",
+			"start": 58.188,
+			"end": 58.863,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Team,",
+			"start": 58.863,
+			"end": 59.55,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "or",
+			"start": 59.55,
+			"end": 59.7,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Enterprise",
+			"start": 59.7,
+			"end": 60.2,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "plan",
+			"start": 60.2,
+			"end": 60.6
+		},
+		{
+			"word": "to",
+			"start": 60.6,
+			"end": 60.7
+		},
+		{
+			"word": "use",
+			"start": 60.7,
+			"end": 60.938
+		},
+		{
+			"word": "HF",
+			"start": 60.938,
+			"end": 61.4
+		},
+		{
+			"word": "Jobs",
+			"start": 61.4,
+			"end": 61.775
+		},
+		{
+			"word": "for",
+			"start": 61.775,
+			"end": 61.9
+		},
+		{
+			"word": "training",
+			"start": 61.9,
+			"end": 62.625
+		},
+		{
+			"word": "DPO",
+			"start": 63.245,
+			"end": 63.82,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "training",
+			"start": 63.82,
+			"end": 64.37
+		},
+		{
+			"word": "requires",
+			"start": 64.37,
+			"end": 64.87
+		},
+		{
+			"word": "significant",
+			"start": 64.87,
+			"end": 65.42
+		},
+		{
+			"word": "compute",
+			"start": 65.42,
+			"end": 65.795
+		},
+		{
+			"word": "resources",
+			"start": 65.795,
+			"end": 66.883,
+			"suffix": ""
+		},
+		{
+			"word": "-",
+			"start": 66.883,
+			"end": 66.97
+		},
+		{
+			"word": "we",
+			"start": 66.97,
+			"end": 67.12
+		},
+		{
+			"word": "recommend",
+			"start": 67.12,
+			"end": 67.683
+		},
+		{
+			"word": "using",
+			"start": 67.683,
+			"end": 68.033
+		},
+		{
+			"word": "HF",
+			"start": 68.033,
+			"end": 68.52
+		},
+		{
+			"word": "Jobs",
+			"start": 68.52,
+			"end": 69.183
+		},
+		{
+			"word": "with",
+			"start": 69.183,
+			"end": 69.408
+		},
+		{
+			"word": "GPU",
+			"start": 69.408,
+			"end": 69.995
+		},
+		{
+			"word": "instances",
+			"start": 69.995,
+			"end": 71.02
+		},
+		{
+			"word": "Local",
+			"start": 71.615,
+			"end": 71.89,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "training",
+			"start": 71.89,
+			"end": 72.415
+		},
+		{
+			"word": "requires",
+			"start": 72.415,
+			"end": 72.878
+		},
+		{
+			"word": "a",
+			"start": 72.878,
+			"end": 72.953
+		},
+		{
+			"word": "GPU",
+			"start": 72.953,
+			"end": 73.715
+		},
+		{
+			"word": "with",
+			"start": 73.715,
+			"end": 73.865
+		},
+		{
+			"word": "at",
+			"start": 73.865,
+			"end": 73.965
+		},
+		{
+			"word": "least",
+			"start": 73.965,
+			"end": 74.253
+		},
+		{
+			"word": "16GB",
+			"start": 74.253,
+			"end": 75.14
+		},
+		{
+			"word": "VRAM",
+			"start": 75.14,
+			"end": 75.94
+		},
+		{
+			"word": "for",
+			"start": 75.94,
+			"end": 76.128
+		},
+		{
+			"word": "SmolLM3-3B",
+			"start": 76.128,
+			"end": 78.465
+		},
+		{
+			"word": "First",
+			"start": 79.11,
+			"end": 79.41,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "run",
+			"start": 79.41,
+			"end": 79.648
+		},
+		{
+			"word": "will",
+			"start": 79.648,
+			"end": 79.76
+		},
+		{
+			"word": "download",
+			"start": 79.76,
+			"end": 80.298
+		},
+		{
+			"word": "several",
+			"start": 80.298,
+			"end": 80.723
+		},
+		{
+			"word": "GB",
+			"start": 80.723,
+			"end": 81.135
+		},
+		{
+			"word": "of",
+			"start": 81.135,
+			"end": 81.26
+		},
+		{
+			"word": "model",
+			"start": 81.26,
+			"end": 81.635
+		},
+		{
+			"word": "weights",
+			"start": 81.635,
+			"end": 82.285
+		},
+		{
+			"word": "and",
+			"start": 82.285,
+			"end": 82.435
+		},
+		{
+			"word": "datasets",
+			"start": 82.435,
+			"end": 83.335
+		},
+		{
+			"word": "Let's",
+			"start": 83.93,
+			"end": 84.155,
+			"paragraphBreak": true
+		},
+		{
+			"word": "start",
+			"start": 84.155,
+			"end": 84.48
+		},
+		{
+			"word": "by",
+			"start": 84.48,
+			"end": 84.668
+		},
+		{
+			"word": "setting",
+			"start": 84.668,
+			"end": 84.993
+		},
+		{
+			"word": "up",
+			"start": 84.993,
+			"end": 85.143
+		},
+		{
+			"word": "our",
+			"start": 85.143,
+			"end": 85.268
+		},
+		{
+			"word": "environment",
+			"start": 85.268,
+			"end": 86.18
+		},
+		{
+			"word": "and",
+			"start": 86.18,
+			"end": 86.318
+		},
+		{
+			"word": "exploring",
+			"start": 86.318,
+			"end": 86.918
+		},
+		{
+			"word": "DPO",
+			"start": 86.918,
+			"end": 87.455
+		},
+		{
+			"word": "concepts",
+			"start": 87.455,
+			"end": 88.343
+		},
+		{
+			"word": "locally",
+			"start": 88.343,
+			"end": 88.93
+		},
+		{
+			"word": "before",
+			"start": 88.93,
+			"end": 89.293
+		},
+		{
+			"word": "scaling",
+			"start": 89.293,
+			"end": 89.78
+		},
+		{
+			"word": "to",
+			"start": 89.78,
+			"end": 89.918
+		},
+		{
+			"word": "HF",
+			"start": 89.918,
+			"end": 90.418
+		},
+		{
+			"word": "Jobs.",
+			"start": 90.418,
+			"end": 91.305
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-uv-run-locked-script-lab-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "uv",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "run",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--locked",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--script",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "labs/post-training/run.py",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "sft",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--output",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": ".authoring/recipe-sft",
+									"type": "default",
+									"color": "#9ECBFF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-1": {
+					"parts": {
+						"auto-line-1-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-1-empty"
+					]
+				},
+				"auto-uv-run-locked-script-lab-2": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "uv",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "run",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--locked",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--script",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "labs/post-training/run.py",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "dpo",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\\",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-sft-adapter-authoring-re-3": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "  ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--sft-adapter",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": ".authoring/recipe-sft/adapter",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--output",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": ".authoring/recipe-dpo",
+									"type": "default",
+									"color": "#9ECBFF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-uv-run-locked-script-lab-0",
+					"auto-line-1",
+					"auto-uv-run-locked-script-lab-2",
+					"auto-sft-adapter-authoring-re-3"
+				],
+				"state": {
+					"auto-uv-run-locked-script-lab-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-1": {
+						"parts": {
+							"auto-line-1-empty": true
+						},
+						"entering": true
+					},
+					"auto-uv-run-locked-script-lab-2": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-sft-adapter-authoring-re-3": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 173
+	},
+	"groupId": "advanced-dpo-techniques",
+	"groupTitle": "Advanced DPO Techniques",
+	"isFirstInGroup": true,
+	"audioFile": "advanced-dpo-techniques-01.b66c0498.webm"
+}

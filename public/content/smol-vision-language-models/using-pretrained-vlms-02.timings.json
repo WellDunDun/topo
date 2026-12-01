@@ -1,0 +1,193 @@
+{
+	"wordTimings": [
+		{
+			"index": 0,
+			"word": "Chat",
+			"start": 0.375,
+			"end": 0.6
+		},
+		{
+			"index": 1,
+			"word": "Format",
+			"start": 0.6,
+			"end": 1.25
+		},
+		{
+			"index": 2,
+			"word": "Many",
+			"start": 1.995,
+			"end": 2.295
+		},
+		{
+			"index": 3,
+			"word": "VLMs",
+			"start": 2.295,
+			"end": 2.983
+		},
+		{
+			"index": 4,
+			"word": "support",
+			"start": 2.983,
+			"end": 3.407
+		},
+		{
+			"index": 5,
+			"word": "chat-like",
+			"start": 3.407,
+			"end": 3.833
+		},
+		{
+			"index": 6,
+			"word": "interactions,",
+			"start": 3.833,
+			"end": 4.87
+		},
+		{
+			"index": 7,
+			"word": "with",
+			"start": 4.87,
+			"end": 5.07
+		},
+		{
+			"index": 8,
+			"word": "messages",
+			"start": 5.07,
+			"end": 5.57
+		},
+		{
+			"index": 9,
+			"word": "structured",
+			"start": 5.57,
+			"end": 6.145
+		},
+		{
+			"index": 10,
+			"word": "as:",
+			"start": 6.145,
+			"end": 6.82
+		},
+		{
+			"index": 11,
+			"word": "System",
+			"start": 7.34,
+			"end": 7.665
+		},
+		{
+			"index": 12,
+			"word": "message:",
+			"start": 7.665,
+			"end": 8.453
+		},
+		{
+			"index": 13,
+			"word": "sets",
+			"start": 8.453,
+			"end": 8.765
+		},
+		{
+			"index": 14,
+			"word": "context:",
+			"start": 8.765,
+			"end": 9.74
+		},
+		{
+			"index": 15,
+			"word": "\"You are an assistant analyzing visual data.\"",
+			"start": 9.74,
+			"end": 12.69
+		},
+		{
+			"index": 16,
+			"word": "User",
+			"start": 13.235,
+			"end": 13.535
+		},
+		{
+			"index": 17,
+			"word": "queries:",
+			"start": 13.535,
+			"end": 14.26
+		},
+		{
+			"index": 18,
+			"word": "combine",
+			"start": 14.26,
+			"end": 14.698
+		},
+		{
+			"index": 19,
+			"word": "text",
+			"start": 14.698,
+			"end": 15.073
+		},
+		{
+			"index": 20,
+			"word": "and",
+			"start": 15.073,
+			"end": 15.173
+		},
+		{
+			"index": 21,
+			"word": "images.",
+			"start": 15.173,
+			"end": 16.085
+		},
+		{
+			"index": 22,
+			"word": "Assistant",
+			"start": 16.58,
+			"end": 17.018
+		},
+		{
+			"index": 23,
+			"word": "responses:",
+			"start": 17.018,
+			"end": 18.155
+		},
+		{
+			"index": 24,
+			"word": "generated",
+			"start": 18.155,
+			"end": 18.768
+		},
+		{
+			"index": 25,
+			"word": "text",
+			"start": 18.768,
+			"end": 19.23
+		},
+		{
+			"index": 26,
+			"word": "based",
+			"start": 19.23,
+			"end": 19.543
+		},
+		{
+			"index": 27,
+			"word": "on",
+			"start": 19.543,
+			"end": 19.743
+		},
+		{
+			"index": 28,
+			"word": "multimodal",
+			"start": 19.743,
+			"end": 20.43
+		},
+		{
+			"index": 29,
+			"word": "analysis.",
+			"start": 20.43,
+			"end": 21.48
+		},
+		{
+			"index": 30,
+			"word": "Example:",
+			"start": 22.075,
+			"end": 23.125
+		}
+	],
+	"textHash": "40a2726b4e52a6da",
+	"wordCount": 31,
+	"source": "generated"
+}

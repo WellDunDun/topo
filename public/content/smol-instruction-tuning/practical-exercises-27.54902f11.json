@@ -1,0 +1,104 @@
+{
+	"id": "practical-exercises-27",
+	"title": "Training Configuration (Part 2)",
+	"text": "Training Configuration.",
+	"code": "Training configuration set!\nEffective batch size: 4",
+	"contentHash": "874568bbe720d935",
+	"wordTimings": [
+		{
+			"word": "Training",
+			"start": 0.275,
+			"end": 0.7
+		},
+		{
+			"word": "Configuration.",
+			"start": 0.7,
+			"end": 1.975
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-training-configuration-s-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Training configuration set!",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-effective-batch-size-4-1": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Effective batch size: 4",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-training-configuration-s-0",
+					"auto-effective-batch-size-4-1"
+				],
+				"state": {
+					"auto-training-configuration-s-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-effective-batch-size-4-1": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 2
+	},
+	"groupId": "practical-exercises",
+	"groupTitle": "Practical Exercises",
+	"isFirstInGroup": false,
+	"audioFile": "practical-exercises-27.5e8dc5fe.webm"
+}

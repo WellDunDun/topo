@@ -1,0 +1,1868 @@
+{
+	"id": "hands-on-fine-tuning-vlms-19",
+	"title": "Exercise 3: Production Workflow with TRL CLI",
+	"text": "With the foundations of Python-based fine-tuning and LoRA in place, we can now move this workflow to a production environment using the TRL CLI. This approach lets you automate fine-tuning and create reproducible pipelines without writing full Python scripts. Exercise 3: Production Workflow with TRL CLI In the previous exercises, we focused on using the Python API to fine-tune SmolVLM2-2.2B-Instruct, exploring dataset preparation and generating chat-style prompts. In this exercise, we’ll demonstrate how to perform fine-tuning using the TRL CLI, a common workflow in production environments. The CLI allows you to run experiments and manage training without writing Python scripts. If you want a refresher, we previously introduced this tool here, and the same concepts and troubleshooting tips apply. The TRL CLI leverages the same logic and configuration options as the Python API but presents them through a simple command-line interface. This means you can define everything—from the model and dataset to training hyperparameters and output location—in a single command. The example below shows how to fine-tune SmolVLM2-2.2B-Instruct on the trl-lib/llava-instruct-mix dataset, using LoRA for parameter-efficient fine-tuning, mixed precision for faster training, and optional push-to-Hub for sharing your model. The dataset now is different. We are using a different dataset here because it already comes formatted in the expected VLM structure, as discussed earlier. --model_name_or_path specifies the base model to fine-tune. --dataset_name and --dataset_config define the dataset and subset. --output_dir sets the local directory for saving the fine-tuned model. --per_device_train_batch_size and --gradient_accumulation_steps control effective batch size and memory usage. --learning_rate, --num_train_epochs, and --max_length define the core training hyperparameters. --bf16 enables mixed precision for faster and more memory-efficient training on compatible GPUs. --push_to_hub and --hub_model_id allow automatic upload of the trained model to your Hugging Face Hub repository. Using the TRL CLI is functionally equivalent to writing a full Python training script, but it’s faster to configure, easier to reproduce, and ideal for production pipelines or automated training workflows.",
+	"code": "uv run --locked --script labs/post-training/run.py vision --output .authoring/recipe-vision",
+	"resources": [
+		{
+			"label": "Run the pinned vision recipe",
+			"url": "https://github.com/WellDunDun/fine-tune-along/tree/main/labs/post-training#3-vision-fine-tuning"
+		},
+		{
+			"label": "here",
+			"url": "https://github.com/huggingface/smol-course/blob/b712705327d1204353a1209e991334d441b4de7e/units/en/unit1/4.md#exercise-4-production-workflow-with-trl-cli"
+		}
+	],
+	"note": {
+		"title": "Updated vision exercise",
+		"body": "The pinned recipe uses the 256 million parameter SmolVLM2 and synthetic bar charts. Its SFT configuration keeps max_length set to None so the processor can keep the image tokens. It saves each held-out chart and paired outputs from the original model and the reloaded adapter.",
+		"links": [
+			{
+				"label": "Current vision trainer",
+				"url": "https://huggingface.co/docs/trl/v1.19.0/sft_trainer#training-vision-language-models"
+			}
+		]
+	},
+	"contentHash": "009156b47f5107ee",
+	"wordTimings": [
+		{
+			"word": "With",
+			"start": 0.25,
+			"end": 0.363
+		},
+		{
+			"word": "the",
+			"start": 0.363,
+			"end": 0.45
+		},
+		{
+			"word": "foundations",
+			"start": 0.45,
+			"end": 1.225
+		},
+		{
+			"word": "of",
+			"start": 1.225,
+			"end": 1.363
+		},
+		{
+			"word": "Python-based",
+			"start": 1.363,
+			"end": 2.188
+		},
+		{
+			"word": "fine-tuning",
+			"start": 2.188,
+			"end": 2.938
+		},
+		{
+			"word": "and",
+			"start": 2.938,
+			"end": 3.1
+		},
+		{
+			"word": "LoRA",
+			"start": 3.1,
+			"end": 3.5
+		},
+		{
+			"word": "in",
+			"start": 3.5,
+			"end": 3.625
+		},
+		{
+			"word": "place,",
+			"start": 3.625,
+			"end": 4.45
+		},
+		{
+			"word": "we",
+			"start": 4.45,
+			"end": 4.575
+		},
+		{
+			"word": "can",
+			"start": 4.575,
+			"end": 4.725
+		},
+		{
+			"word": "now",
+			"start": 4.725,
+			"end": 4.95
+		},
+		{
+			"word": "move",
+			"start": 4.95,
+			"end": 5.225
+		},
+		{
+			"word": "this",
+			"start": 5.225,
+			"end": 5.45
+		},
+		{
+			"word": "workflow",
+			"start": 5.45,
+			"end": 6
+		},
+		{
+			"word": "to",
+			"start": 6,
+			"end": 6.088
+		},
+		{
+			"word": "a",
+			"start": 6.088,
+			"end": 6.15
+		},
+		{
+			"word": "production",
+			"start": 6.15,
+			"end": 6.588,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "environment",
+			"start": 6.588,
+			"end": 7.388,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "using",
+			"start": 7.388,
+			"end": 7.8
+		},
+		{
+			"word": "the",
+			"start": 7.8,
+			"end": 7.938
+		},
+		{
+			"word": "TRL",
+			"start": 7.938,
+			"end": 8.625,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "CLI.",
+			"start": 8.625,
+			"end": 9.9,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "This",
+			"start": 9.9,
+			"end": 10.15
+		},
+		{
+			"word": "approach",
+			"start": 10.15,
+			"end": 10.825
+		},
+		{
+			"word": "lets",
+			"start": 10.825,
+			"end": 11.088
+		},
+		{
+			"word": "you",
+			"start": 11.088,
+			"end": 11.225
+		},
+		{
+			"word": "automate",
+			"start": 11.225,
+			"end": 11.738
+		},
+		{
+			"word": "fine-tuning",
+			"start": 11.738,
+			"end": 12.688
+		},
+		{
+			"word": "and",
+			"start": 12.688,
+			"end": 12.838
+		},
+		{
+			"word": "create",
+			"start": 12.838,
+			"end": 13.288
+		},
+		{
+			"word": "reproducible",
+			"start": 13.288,
+			"end": 14.025
+		},
+		{
+			"word": "pipelines",
+			"start": 14.025,
+			"end": 14.763
+		},
+		{
+			"word": "without",
+			"start": 14.763,
+			"end": 15.1
+		},
+		{
+			"word": "writing",
+			"start": 15.1,
+			"end": 15.875
+		},
+		{
+			"word": "full",
+			"start": 16.495,
+			"end": 16.72
+		},
+		{
+			"word": "Python",
+			"start": 16.72,
+			"end": 17.195
+		},
+		{
+			"word": "scripts.",
+			"start": 17.195,
+			"end": 18.02
+		},
+		{
+			"word": "Exercise",
+			"start": 18.515,
+			"end": 19.14,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "3:",
+			"start": 19.14,
+			"end": 19.69,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Production",
+			"start": 19.69,
+			"end": 20.165,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Workflow",
+			"start": 20.165,
+			"end": 20.64,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "with",
+			"start": 20.64,
+			"end": 20.827,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "TRL",
+			"start": 20.827,
+			"end": 21.353,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "CLI",
+			"start": 21.353,
+			"end": 22.09,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "In",
+			"start": 22.785,
+			"end": 22.873,
+			"paragraphBreak": true
+		},
+		{
+			"word": "the",
+			"start": 22.873,
+			"end": 22.96
+		},
+		{
+			"word": "previous",
+			"start": 22.96,
+			"end": 23.385
+		},
+		{
+			"word": "exercises,",
+			"start": 23.385,
+			"end": 24.535
+		},
+		{
+			"word": "we",
+			"start": 24.535,
+			"end": 24.698
+		},
+		{
+			"word": "focused",
+			"start": 24.698,
+			"end": 25.073
+		},
+		{
+			"word": "on",
+			"start": 25.073,
+			"end": 25.235
+		},
+		{
+			"word": "using",
+			"start": 25.235,
+			"end": 25.548
+		},
+		{
+			"word": "the",
+			"start": 25.548,
+			"end": 25.648
+		},
+		{
+			"word": "Python",
+			"start": 25.648,
+			"end": 26.148
+		},
+		{
+			"word": "API",
+			"start": 26.148,
+			"end": 27.06
+		},
+		{
+			"word": "to",
+			"start": 27.06,
+			"end": 27.223
+		},
+		{
+			"word": "fine-tune",
+			"start": 27.223,
+			"end": 27.823
+		},
+		{
+			"word": "SmolVLM2-2.2B-Instruct,",
+			"start": 27.823,
+			"end": 31.848,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "exploring",
+			"start": 31.848,
+			"end": 32.435
+		},
+		{
+			"word": "dataset",
+			"start": 32.435,
+			"end": 32.91
+		},
+		{
+			"word": "preparation",
+			"start": 32.91,
+			"end": 33.723
+		},
+		{
+			"word": "and",
+			"start": 33.723,
+			"end": 33.873
+		},
+		{
+			"word": "generating",
+			"start": 33.873,
+			"end": 34.473
+		},
+		{
+			"word": "chat-style",
+			"start": 34.473,
+			"end": 35.035
+		},
+		{
+			"word": "prompts.",
+			"start": 35.035,
+			"end": 35.91
+		},
+		{
+			"word": "In",
+			"start": 36.43,
+			"end": 36.518,
+			"paragraphBreak": true
+		},
+		{
+			"word": "this",
+			"start": 36.518,
+			"end": 36.705
+		},
+		{
+			"word": "exercise,",
+			"start": 36.705,
+			"end": 37.755
+		},
+		{
+			"word": "we’ll",
+			"start": 37.755,
+			"end": 37.93
+		},
+		{
+			"word": "demonstrate",
+			"start": 37.93,
+			"end": 38.505
+		},
+		{
+			"word": "how",
+			"start": 38.505,
+			"end": 38.68
+		},
+		{
+			"word": "to",
+			"start": 38.68,
+			"end": 38.78
+		},
+		{
+			"word": "perform",
+			"start": 38.78,
+			"end": 39.268
+		},
+		{
+			"word": "fine-tuning",
+			"start": 39.268,
+			"end": 40.043
+		},
+		{
+			"word": "using",
+			"start": 40.043,
+			"end": 40.368
+		},
+		{
+			"word": "the",
+			"start": 40.368,
+			"end": 40.493
+		},
+		{
+			"word": "TRL",
+			"start": 40.493,
+			"end": 41.143,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "CLI,",
+			"start": 41.143,
+			"end": 42.093,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "a",
+			"start": 42.093,
+			"end": 42.218
+		},
+		{
+			"word": "common",
+			"start": 42.218,
+			"end": 42.605
+		},
+		{
+			"word": "workflow",
+			"start": 42.605,
+			"end": 43.18
+		},
+		{
+			"word": "in",
+			"start": 43.18,
+			"end": 43.305
+		},
+		{
+			"word": "production",
+			"start": 43.305,
+			"end": 43.743
+		},
+		{
+			"word": "environments.",
+			"start": 43.743,
+			"end": 44.943
+		},
+		{
+			"word": "The",
+			"start": 44.943,
+			"end": 45.093
+		},
+		{
+			"word": "CLI",
+			"start": 45.093,
+			"end": 45.793
+		},
+		{
+			"word": "allows",
+			"start": 45.793,
+			"end": 46.205
+		},
+		{
+			"word": "you",
+			"start": 46.205,
+			"end": 46.355
+		},
+		{
+			"word": "to",
+			"start": 46.355,
+			"end": 46.48
+		},
+		{
+			"word": "run",
+			"start": 46.48,
+			"end": 46.73
+		},
+		{
+			"word": "experiments",
+			"start": 46.73,
+			"end": 47.48
+		},
+		{
+			"word": "and",
+			"start": 47.48,
+			"end": 47.605
+		},
+		{
+			"word": "manage",
+			"start": 47.605,
+			"end": 48.043
+		},
+		{
+			"word": "training",
+			"start": 48.043,
+			"end": 48.668
+		},
+		{
+			"word": "without",
+			"start": 48.668,
+			"end": 49.03
+		},
+		{
+			"word": "writing",
+			"start": 49.03,
+			"end": 49.38
+		},
+		{
+			"word": "Python",
+			"start": 49.38,
+			"end": 49.855
+		},
+		{
+			"word": "scripts.",
+			"start": 49.855,
+			"end": 50.73
+		},
+		{
+			"word": "If",
+			"start": 50.73,
+			"end": 50.905
+		},
+		{
+			"word": "you",
+			"start": 50.905,
+			"end": 51.005
+		},
+		{
+			"word": "want",
+			"start": 51.005,
+			"end": 51.255
+		},
+		{
+			"word": "a",
+			"start": 51.255,
+			"end": 51.705
+		},
+		{
+			"word": "refresher,",
+			"start": 52.5,
+			"end": 53.275
+		},
+		{
+			"word": "we",
+			"start": 53.275,
+			"end": 53.438
+		},
+		{
+			"word": "previously",
+			"start": 53.438,
+			"end": 53.988
+		},
+		{
+			"word": "introduced",
+			"start": 53.988,
+			"end": 54.525
+		},
+		{
+			"word": "this",
+			"start": 54.525,
+			"end": 54.7
+		},
+		{
+			"word": "tool",
+			"start": 54.7,
+			"end": 54.975
+		},
+		{
+			"word": "here,",
+			"start": 54.975,
+			"end": 55.6
+		},
+		{
+			"word": "and",
+			"start": 55.6,
+			"end": 55.713
+		},
+		{
+			"word": "the",
+			"start": 55.713,
+			"end": 55.813
+		},
+		{
+			"word": "same",
+			"start": 55.813,
+			"end": 56.15
+		},
+		{
+			"word": "concepts",
+			"start": 56.15,
+			"end": 56.8
+		},
+		{
+			"word": "and",
+			"start": 56.8,
+			"end": 56.925
+		},
+		{
+			"word": "troubleshooting",
+			"start": 56.925,
+			"end": 57.55
+		},
+		{
+			"word": "tips",
+			"start": 57.55,
+			"end": 57.85
+		},
+		{
+			"word": "apply.",
+			"start": 57.85,
+			"end": 58.7
+		},
+		{
+			"word": "The",
+			"start": 59.17,
+			"end": 59.283,
+			"paragraphBreak": true
+		},
+		{
+			"word": "TRL",
+			"start": 59.283,
+			"end": 59.92
+		},
+		{
+			"word": "CLI",
+			"start": 59.92,
+			"end": 60.633
+		},
+		{
+			"word": "leverages",
+			"start": 60.633,
+			"end": 61.195
+		},
+		{
+			"word": "the",
+			"start": 61.195,
+			"end": 61.345
+		},
+		{
+			"word": "same",
+			"start": 61.345,
+			"end": 61.708
+		},
+		{
+			"word": "logic",
+			"start": 61.708,
+			"end": 62.195
+		},
+		{
+			"word": "and",
+			"start": 62.195,
+			"end": 62.32
+		},
+		{
+			"word": "configuration",
+			"start": 62.32,
+			"end": 63.02
+		},
+		{
+			"word": "options",
+			"start": 63.02,
+			"end": 63.72
+		},
+		{
+			"word": "as",
+			"start": 63.72,
+			"end": 63.883
+		},
+		{
+			"word": "the",
+			"start": 63.883,
+			"end": 63.97
+		},
+		{
+			"word": "Python",
+			"start": 63.97,
+			"end": 64.457
+		},
+		{
+			"word": "API",
+			"start": 64.457,
+			"end": 65.57
+		},
+		{
+			"word": "but",
+			"start": 65.57,
+			"end": 65.745
+		},
+		{
+			"word": "presents",
+			"start": 65.745,
+			"end": 66.27
+		},
+		{
+			"word": "them",
+			"start": 66.27,
+			"end": 66.533
+		},
+		{
+			"word": "through",
+			"start": 66.533,
+			"end": 66.745
+		},
+		{
+			"word": "a",
+			"start": 66.745,
+			"end": 66.883
+		},
+		{
+			"word": "simple",
+			"start": 66.883,
+			"end": 67.358
+		},
+		{
+			"word": "command-line",
+			"start": 67.358,
+			"end": 67.995
+		},
+		{
+			"word": "interface.",
+			"start": 67.995,
+			"end": 69.233
+		},
+		{
+			"word": "This",
+			"start": 69.233,
+			"end": 69.47
+		},
+		{
+			"word": "means",
+			"start": 69.47,
+			"end": 69.845
+		},
+		{
+			"word": "you",
+			"start": 69.845,
+			"end": 69.995
+		},
+		{
+			"word": "can",
+			"start": 69.995,
+			"end": 70.12
+		},
+		{
+			"word": "define",
+			"start": 70.12,
+			"end": 70.608
+		},
+		{
+			"word": "everything—from",
+			"start": 70.608,
+			"end": 71.783
+		},
+		{
+			"word": "the",
+			"start": 71.783,
+			"end": 71.87
+		},
+		{
+			"word": "model",
+			"start": 71.87,
+			"end": 72.308
+		},
+		{
+			"word": "and",
+			"start": 72.308,
+			"end": 72.445
+		},
+		{
+			"word": "dataset",
+			"start": 72.445,
+			"end": 73.158
+		},
+		{
+			"word": "to",
+			"start": 73.158,
+			"end": 73.308
+		},
+		{
+			"word": "training",
+			"start": 73.308,
+			"end": 73.745
+		},
+		{
+			"word": "hyperparameters",
+			"start": 73.745,
+			"end": 74.695
+		},
+		{
+			"word": "and",
+			"start": 74.695,
+			"end": 75.27
+		},
+		{
+			"word": "output",
+			"start": 75.915,
+			"end": 76.227
+		},
+		{
+			"word": "location—in",
+			"start": 76.227,
+			"end": 77.152
+		},
+		{
+			"word": "a",
+			"start": 77.152,
+			"end": 77.253
+		},
+		{
+			"word": "single",
+			"start": 77.253,
+			"end": 77.54
+		},
+		{
+			"word": "command.",
+			"start": 77.54,
+			"end": 78.44
+		},
+		{
+			"word": "The",
+			"start": 78.91,
+			"end": 79.035,
+			"paragraphBreak": true
+		},
+		{
+			"word": "example",
+			"start": 79.035,
+			"end": 79.535
+		},
+		{
+			"word": "below",
+			"start": 79.535,
+			"end": 79.947
+		},
+		{
+			"word": "shows",
+			"start": 79.947,
+			"end": 80.235
+		},
+		{
+			"word": "how",
+			"start": 80.235,
+			"end": 80.435
+		},
+		{
+			"word": "to",
+			"start": 80.435,
+			"end": 80.572
+		},
+		{
+			"word": "fine-tune",
+			"start": 80.572,
+			"end": 81.148
+		},
+		{
+			"word": "SmolVLM2-2.2B-Instruct",
+			"start": 81.148,
+			"end": 85.135,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "on",
+			"start": 85.135,
+			"end": 85.248
+		},
+		{
+			"word": "the",
+			"start": 85.248,
+			"end": 85.373
+		},
+		{
+			"word": "trl-lib/llava-instruct-mix",
+			"start": 85.373,
+			"end": 87.71,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "dataset,",
+			"start": 87.71,
+			"end": 88.773
+		},
+		{
+			"word": "using",
+			"start": 88.773,
+			"end": 89.135
+		},
+		{
+			"word": "LoRA",
+			"start": 89.135,
+			"end": 89.56
+		},
+		{
+			"word": "for",
+			"start": 89.56,
+			"end": 89.685
+		},
+		{
+			"word": "parameter-efficient",
+			"start": 89.685,
+			"end": 90.635
+		},
+		{
+			"word": "fine-tuning,",
+			"start": 90.635,
+			"end": 91.673
+		},
+		{
+			"word": "mixed",
+			"start": 91.673,
+			"end": 92.01
+		},
+		{
+			"word": "precision",
+			"start": 92.01,
+			"end": 92.51
+		},
+		{
+			"word": "for",
+			"start": 92.51,
+			"end": 92.673
+		},
+		{
+			"word": "faster",
+			"start": 92.673,
+			"end": 93.06
+		},
+		{
+			"word": "training,",
+			"start": 93.06,
+			"end": 93.86
+		},
+		{
+			"word": "and",
+			"start": 93.86,
+			"end": 94.023
+		},
+		{
+			"word": "optional",
+			"start": 94.023,
+			"end": 94.51
+		},
+		{
+			"word": "push-to-Hub",
+			"start": 94.51,
+			"end": 95.185
+		},
+		{
+			"word": "for",
+			"start": 95.185,
+			"end": 95.348
+		},
+		{
+			"word": "sharing",
+			"start": 95.348,
+			"end": 95.697
+		},
+		{
+			"word": "your",
+			"start": 95.697,
+			"end": 95.81
+		},
+		{
+			"word": "model.",
+			"start": 95.81,
+			"end": 96.635
+		},
+		{
+			"word": "The",
+			"start": 97.13,
+			"end": 97.205
+		},
+		{
+			"word": "dataset",
+			"start": 97.205,
+			"end": 97.655
+		},
+		{
+			"word": "now",
+			"start": 97.655,
+			"end": 98.043
+		},
+		{
+			"word": "is",
+			"start": 98.043,
+			"end": 98.205
+		},
+		{
+			"word": "different.",
+			"start": 98.205,
+			"end": 99.03
+		},
+		{
+			"word": "We",
+			"start": 99.525,
+			"end": 99.625,
+			"paragraphBreak": true
+		},
+		{
+			"word": "are",
+			"start": 99.625,
+			"end": 99.738
+		},
+		{
+			"word": "using",
+			"start": 99.738,
+			"end": 100.1
+		},
+		{
+			"word": "a",
+			"start": 100.1,
+			"end": 100.213
+		},
+		{
+			"word": "different",
+			"start": 100.213,
+			"end": 100.525
+		},
+		{
+			"word": "dataset",
+			"start": 100.525,
+			"end": 101.025
+		},
+		{
+			"word": "here",
+			"start": 101.025,
+			"end": 101.575
+		},
+		{
+			"word": "because",
+			"start": 101.575,
+			"end": 101.863
+		},
+		{
+			"word": "it",
+			"start": 101.863,
+			"end": 101.95
+		},
+		{
+			"word": "already",
+			"start": 101.95,
+			"end": 102.325
+		},
+		{
+			"word": "comes",
+			"start": 102.325,
+			"end": 102.688
+		},
+		{
+			"word": "formatted",
+			"start": 102.688,
+			"end": 103.225
+		},
+		{
+			"word": "in",
+			"start": 103.225,
+			"end": 103.313
+		},
+		{
+			"word": "the",
+			"start": 103.313,
+			"end": 103.425
+		},
+		{
+			"word": "expected",
+			"start": 103.425,
+			"end": 104.038
+		},
+		{
+			"word": "VLM",
+			"start": 104.038,
+			"end": 104.575
+		},
+		{
+			"word": "structure,",
+			"start": 104.575,
+			"end": 105.525
+		},
+		{
+			"word": "as",
+			"start": 105.525,
+			"end": 105.725
+		},
+		{
+			"word": "discussed",
+			"start": 105.725,
+			"end": 106.25
+		},
+		{
+			"word": "earlier.",
+			"start": 106.25,
+			"end": 107.15,
+			"suffix": ""
+		},
+		{
+			"word": "--model_name_or_path",
+			"start": 107.67,
+			"end": 108.708,
+			"style": {
+				"code": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "specifies",
+			"start": 108.708,
+			"end": 109.358
+		},
+		{
+			"word": "the",
+			"start": 109.358,
+			"end": 109.445
+		},
+		{
+			"word": "base",
+			"start": 109.445,
+			"end": 109.745
+		},
+		{
+			"word": "model",
+			"start": 109.745,
+			"end": 110.12
+		},
+		{
+			"word": "to",
+			"start": 110.12,
+			"end": 110.245
+		},
+		{
+			"word": "fine-tune.",
+			"start": 110.245,
+			"end": 111.295,
+			"suffix": ""
+		},
+		{
+			"word": "--dataset_name",
+			"start": 111.815,
+			"end": 112.653,
+			"style": {
+				"code": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "and",
+			"start": 112.653,
+			"end": 112.79,
+			"suffix": ""
+		},
+		{
+			"word": "--dataset_config",
+			"start": 112.79,
+			"end": 114.04,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "define",
+			"start": 114.04,
+			"end": 114.478
+		},
+		{
+			"word": "the",
+			"start": 114.478,
+			"end": 114.565
+		},
+		{
+			"word": "dataset",
+			"start": 114.565,
+			"end": 115.14
+		},
+		{
+			"word": "and",
+			"start": 115.14,
+			"end": 115.265
+		},
+		{
+			"word": "subset.",
+			"start": 115.265,
+			"end": 116.19,
+			"suffix": ""
+		},
+		{
+			"word": "--output_dir",
+			"start": 116.685,
+			"end": 117.473,
+			"style": {
+				"code": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "sets",
+			"start": 117.473,
+			"end": 117.785
+		},
+		{
+			"word": "the",
+			"start": 117.785,
+			"end": 117.91
+		},
+		{
+			"word": "local",
+			"start": 117.91,
+			"end": 118.21
+		},
+		{
+			"word": "directory",
+			"start": 118.21,
+			"end": 119.06
+		},
+		{
+			"word": "for",
+			"start": 119.06,
+			"end": 119.248
+		},
+		{
+			"word": "saving",
+			"start": 119.248,
+			"end": 119.598
+		},
+		{
+			"word": "the",
+			"start": 119.598,
+			"end": 119.697
+		},
+		{
+			"word": "fine-tuned",
+			"start": 119.697,
+			"end": 120.235
+		},
+		{
+			"word": "model.",
+			"start": 120.235,
+			"end": 121.035,
+			"suffix": ""
+		},
+		{
+			"word": "--per_device_train_batch_size",
+			"start": 121.505,
+			"end": 123.018,
+			"style": {
+				"code": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "and",
+			"start": 123.018,
+			"end": 123.155,
+			"suffix": ""
+		},
+		{
+			"word": "--gradient_accumulation_steps",
+			"start": 123.155,
+			"end": 124.98,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "control",
+			"start": 124.98,
+			"end": 125.605
+		},
+		{
+			"word": "effective",
+			"start": 125.605,
+			"end": 126.08
+		},
+		{
+			"word": "batch",
+			"start": 126.08,
+			"end": 126.417
+		},
+		{
+			"word": "size",
+			"start": 126.417,
+			"end": 127.08
+		},
+		{
+			"word": "and",
+			"start": 127.08,
+			"end": 127.23
+		},
+		{
+			"word": "memory",
+			"start": 127.23,
+			"end": 127.63
+		},
+		{
+			"word": "usage.",
+			"start": 127.63,
+			"end": 128.505,
+			"suffix": ""
+		},
+		{
+			"word": "--learning_rate,",
+			"start": 129.05,
+			"end": 129.9,
+			"style": {
+				"code": true
+			},
+			"paragraphBreak": true,
+			"listItem": true,
+			"suffix": ""
+		},
+		{
+			"word": "--num_train_epochs,",
+			"start": 129.9,
+			"end": 130.775,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "and",
+			"start": 130.775,
+			"end": 130.9,
+			"suffix": ""
+		},
+		{
+			"word": "--max_length",
+			"start": 130.9,
+			"end": 131.625,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "define",
+			"start": 131.625,
+			"end": 132.038
+		},
+		{
+			"word": "the",
+			"start": 132.038,
+			"end": 132.125
+		},
+		{
+			"word": "core",
+			"start": 132.125,
+			"end": 132.438
+		},
+		{
+			"word": "training",
+			"start": 132.438,
+			"end": 132.85
+		},
+		{
+			"word": "hyperparameters.",
+			"start": 132.85,
+			"end": 134.2,
+			"suffix": ""
+		},
+		{
+			"word": "--bf16",
+			"start": 134.72,
+			"end": 135.145,
+			"style": {
+				"code": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "enables",
+			"start": 135.17,
+			"end": 135.658
+		},
+		{
+			"word": "mixed",
+			"start": 135.658,
+			"end": 135.932
+		},
+		{
+			"word": "precision",
+			"start": 135.932,
+			"end": 136.408
+		},
+		{
+			"word": "for",
+			"start": 136.408,
+			"end": 136.595
+		},
+		{
+			"word": "faster",
+			"start": 136.595,
+			"end": 137.533
+		},
+		{
+			"word": "and",
+			"start": 137.533,
+			"end": 137.658
+		},
+		{
+			"word": "more",
+			"start": 137.658,
+			"end": 137.908
+		},
+		{
+			"word": "memory-efficient",
+			"start": 137.908,
+			"end": 138.595
+		},
+		{
+			"word": "training",
+			"start": 138.595,
+			"end": 139.27
+		},
+		{
+			"word": "on",
+			"start": 139.27,
+			"end": 139.408
+		},
+		{
+			"word": "compatible",
+			"start": 139.408,
+			"end": 140.057
+		},
+		{
+			"word": "GPUs.",
+			"start": 140.057,
+			"end": 141.145,
+			"suffix": ""
+		},
+		{
+			"word": "--push_to_hub",
+			"start": 141.665,
+			"end": 142.353,
+			"style": {
+				"code": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "and",
+			"start": 142.353,
+			"end": 142.49,
+			"suffix": ""
+		},
+		{
+			"word": "--hub_model_id",
+			"start": 142.49,
+			"end": 143.552,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "allow",
+			"start": 143.552,
+			"end": 143.99
+		},
+		{
+			"word": "automatic",
+			"start": 143.99,
+			"end": 144.653
+		},
+		{
+			"word": "upload",
+			"start": 144.653,
+			"end": 145.078
+		},
+		{
+			"word": "of",
+			"start": 145.078,
+			"end": 145.153
+		},
+		{
+			"word": "the",
+			"start": 145.153,
+			"end": 145.24
+		},
+		{
+			"word": "trained",
+			"start": 145.24,
+			"end": 145.565
+		},
+		{
+			"word": "model",
+			"start": 145.565,
+			"end": 146.265
+		},
+		{
+			"word": "to",
+			"start": 146.265,
+			"end": 146.378
+		},
+		{
+			"word": "your",
+			"start": 146.378,
+			"end": 146.515
+		},
+		{
+			"word": "Hugging",
+			"start": 146.515,
+			"end": 146.878
+		},
+		{
+			"word": "Face",
+			"start": 146.878,
+			"end": 147.215
+		},
+		{
+			"word": "Hub",
+			"start": 147.215,
+			"end": 147.44
+		},
+		{
+			"word": "repository.",
+			"start": 147.44,
+			"end": 148.64
+		},
+		{
+			"word": "Using",
+			"start": 149.185,
+			"end": 149.535,
+			"paragraphBreak": true
+		},
+		{
+			"word": "the",
+			"start": 149.535,
+			"end": 149.673
+		},
+		{
+			"word": "TRL",
+			"start": 149.673,
+			"end": 150.273
+		},
+		{
+			"word": "CLI",
+			"start": 150.273,
+			"end": 150.998
+		},
+		{
+			"word": "is",
+			"start": 150.998,
+			"end": 151.198
+		},
+		{
+			"word": "functionally",
+			"start": 151.198,
+			"end": 151.735
+		},
+		{
+			"word": "equivalent",
+			"start": 151.735,
+			"end": 152.26
+		},
+		{
+			"word": "to",
+			"start": 152.26,
+			"end": 152.385
+		},
+		{
+			"word": "writing",
+			"start": 152.385,
+			"end": 152.76
+		},
+		{
+			"word": "a",
+			"start": 152.76,
+			"end": 152.898
+		},
+		{
+			"word": "full",
+			"start": 152.898,
+			"end": 153.273
+		},
+		{
+			"word": "Python",
+			"start": 153.273,
+			"end": 153.785
+		},
+		{
+			"word": "training",
+			"start": 153.785,
+			"end": 154.185
+		},
+		{
+			"word": "script,",
+			"start": 154.185,
+			"end": 155.085
+		},
+		{
+			"word": "but",
+			"start": 155.085,
+			"end": 155.223
+		},
+		{
+			"word": "it’s",
+			"start": 155.223,
+			"end": 155.385
+		},
+		{
+			"word": "faster",
+			"start": 155.385,
+			"end": 155.86
+		},
+		{
+			"word": "to",
+			"start": 155.86,
+			"end": 155.985
+		},
+		{
+			"word": "configure,",
+			"start": 155.985,
+			"end": 157.023
+		},
+		{
+			"word": "easier",
+			"start": 157.023,
+			"end": 157.485
+		},
+		{
+			"word": "to",
+			"start": 157.485,
+			"end": 157.61
+		},
+		{
+			"word": "reproduce,",
+			"start": 157.61,
+			"end": 158.585
+		},
+		{
+			"word": "and",
+			"start": 158.585,
+			"end": 158.723
+		},
+		{
+			"word": "ideal",
+			"start": 158.723,
+			"end": 159.16
+		},
+		{
+			"word": "for",
+			"start": 159.16,
+			"end": 159.285
+		},
+		{
+			"word": "production",
+			"start": 159.285,
+			"end": 159.76
+		},
+		{
+			"word": "pipelines",
+			"start": 159.76,
+			"end": 160.473
+		},
+		{
+			"word": "or",
+			"start": 160.473,
+			"end": 160.66
+		},
+		{
+			"word": "automated",
+			"start": 160.66,
+			"end": 161.235
+		},
+		{
+			"word": "training",
+			"start": 161.235,
+			"end": 161.61
+		},
+		{
+			"word": "workflows.",
+			"start": 161.61,
+			"end": 162.635
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-uv-run-locked-script-lab-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "uv",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "run",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--locked",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--script",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "labs/post-training/run.py",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "vision",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--output",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": ".authoring/recipe-vision",
+									"type": "default",
+									"color": "#9ECBFF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-uv-run-locked-script-lab-0"
+				],
+				"state": {
+					"auto-uv-run-locked-script-lab-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 318
+	},
+	"groupId": "hands-on-fine-tuning-vlms",
+	"groupTitle": "Hands-On Fine-Tuning VLMs",
+	"isFirstInGroup": false,
+	"audioFile": "hands-on-fine-tuning-vlms-19.0ad5c2d9.webm"
+}

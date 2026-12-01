@@ -1,0 +1,1049 @@
+{
+	"id": "practical-exercises-20",
+	"title": "Apply Chat Templates to Datasets",
+	"text": "Apply Chat Templates to Datasets Once messages are normalized, we apply the model's chat template to convert each example into plain training text ( text column) suitable for language modeling with SFT.",
+	"code": "# Function to apply chat templates to processed datasets\ndef apply_chat_template_to_dataset(dataset, tokenizer):\n    \"\"\"Apply chat template to dataset for training\"\"\"\n    \n    def format_messages(examples):\n        formatted_texts = []\n        \n        for messages in examples[\"messages\"]:\n            # Apply chat template\n            formatted_text = tokenizer.apply_chat_template(\n                messages,\n                tokenize=False,\n                add_generation_prompt=False  # We want the complete conversation\n            )\n            formatted_texts.append(formatted_text)\n        \n        return {\"text\": formatted_texts}\n    \n    return dataset.map(format_messages, batched=True)\n\n# Apply to our processed GSM8K dataset\ngsm8k_formatted = apply_chat_template_to_dataset(gsm8k_processed, instruct_tokenizer)\nprint(\"=== FORMATTED TRAINING DATA ===\")\nprint(gsm8k_formatted[0][\"text\"])",
+	"contentHash": "63892b57c79929bd",
+	"wordTimings": [
+		{
+			"word": "Apply",
+			"start": 0.275,
+			"end": 0.563,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Chat",
+			"start": 0.563,
+			"end": 0.825,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Templates",
+			"start": 0.825,
+			"end": 1.25,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "to",
+			"start": 1.25,
+			"end": 1.375,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Datasets",
+			"start": 1.375,
+			"end": 2.25,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Once",
+			"start": 2.87,
+			"end": 3.17,
+			"paragraphBreak": true
+		},
+		{
+			"word": "messages",
+			"start": 3.17,
+			"end": 3.695
+		},
+		{
+			"word": "are",
+			"start": 3.695,
+			"end": 3.845
+		},
+		{
+			"word": "normalized,",
+			"start": 3.845,
+			"end": 4.87
+		},
+		{
+			"word": "we",
+			"start": 4.87,
+			"end": 5.02
+		},
+		{
+			"word": "apply",
+			"start": 5.02,
+			"end": 5.345
+		},
+		{
+			"word": "the",
+			"start": 5.345,
+			"end": 5.445
+		},
+		{
+			"word": "model's",
+			"start": 5.445,
+			"end": 5.933
+		},
+		{
+			"word": "chat",
+			"start": 5.933,
+			"end": 6.195
+		},
+		{
+			"word": "template",
+			"start": 6.195,
+			"end": 6.62
+		},
+		{
+			"word": "to",
+			"start": 6.62,
+			"end": 6.72
+		},
+		{
+			"word": "convert",
+			"start": 6.72,
+			"end": 7.183
+		},
+		{
+			"word": "each",
+			"start": 7.183,
+			"end": 7.42
+		},
+		{
+			"word": "example",
+			"start": 7.42,
+			"end": 7.97
+		},
+		{
+			"word": "into",
+			"start": 7.97,
+			"end": 8.195
+		},
+		{
+			"word": "plain",
+			"start": 8.195,
+			"end": 8.52
+		},
+		{
+			"word": "training",
+			"start": 8.52,
+			"end": 8.895
+		},
+		{
+			"word": "text",
+			"start": 8.895,
+			"end": 9.745
+		},
+		{
+			"word": "(",
+			"start": 9.745,
+			"end": 9.845
+		},
+		{
+			"word": "text",
+			"start": 9.845,
+			"end": 10.195,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "column)",
+			"start": 10.195,
+			"end": 11.083
+		},
+		{
+			"word": "suitable",
+			"start": 11.083,
+			"end": 11.57
+		},
+		{
+			"word": "for",
+			"start": 11.57,
+			"end": 11.72
+		},
+		{
+			"word": "language",
+			"start": 11.72,
+			"end": 12.17
+		},
+		{
+			"word": "modeling",
+			"start": 12.17,
+			"end": 12.695
+		},
+		{
+			"word": "with",
+			"start": 12.695,
+			"end": 12.87
+		},
+		{
+			"word": "SFT.",
+			"start": 12.87,
+			"end": 13.995
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-function-to-apply-chat-t-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Function to apply chat templates to processed datasets",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-def-apply-chat-template--1": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "def",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "apply_chat_template_to_dataset",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": "(dataset, tokenizer):",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-apply-chat-template-to-d-2": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"\"\"Apply chat template to dataset for training\"\"\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-3": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-def-format-messages-exam-4": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "def",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "format_messages",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": "(examples):",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-formatted-texts-5": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        formatted_texts ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " []",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-6": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        ",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-for-messages-in-examples-7": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "for",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " messages ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "in",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " examples[",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"messages\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "]:",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-apply-chat-template-8": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "            ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "# Apply chat template",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-formatted-text-tokenizer-9": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "            formatted_text ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " tokenizer.apply_chat_template(",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-messages-10": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "                messages,",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-tokenize-false-11": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "                tokenize",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "False",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-add-generation-prompt-fa-12": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "                add_generation_prompt",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "False",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "  ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "# We want the complete conversation",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-13": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "            )",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-formatted-texts-append-f-14": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "            formatted_texts.append(formatted_text)",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-15": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        ",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-return-text-formatted-te-16": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "return",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " {",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"text\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": formatted_texts}",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-17": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-return-dataset-map-forma-18": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "return",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " dataset.map(format_messages, ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "batched",
+									"type": "default",
+									"color": "#FFAB70"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "True",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-19": {
+					"parts": {
+						"auto-line-19-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-19-empty"
+					]
+				},
+				"auto-apply-to-our-processed-g-20": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Apply to our processed GSM8K dataset",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-gsm8k-formatted-apply-ch-21": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "gsm8k_formatted ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " apply_chat_template_to_dataset(gsm8k_processed, instruct_tokenizer)",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-print-formatted-training-22": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "print",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"=== FORMATTED TRAINING DATA ===\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-print-gsm8k-formatted-0--23": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "print",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "(gsm8k_formatted[",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "0",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "][",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"text\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "])",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-function-to-apply-chat-t-0",
+					"auto-def-apply-chat-template--1",
+					"auto-apply-chat-template-to-d-2",
+					"auto-line-3",
+					"auto-def-format-messages-exam-4",
+					"auto-formatted-texts-5",
+					"auto-line-6",
+					"auto-for-messages-in-examples-7",
+					"auto-apply-chat-template-8",
+					"auto-formatted-text-tokenizer-9",
+					"auto-messages-10",
+					"auto-tokenize-false-11",
+					"auto-add-generation-prompt-fa-12",
+					"auto-line-13",
+					"auto-formatted-texts-append-f-14",
+					"auto-line-15",
+					"auto-return-text-formatted-te-16",
+					"auto-line-17",
+					"auto-return-dataset-map-forma-18",
+					"auto-line-19",
+					"auto-apply-to-our-processed-g-20",
+					"auto-gsm8k-formatted-apply-ch-21",
+					"auto-print-formatted-training-22",
+					"auto-print-gsm8k-formatted-0--23"
+				],
+				"state": {
+					"auto-function-to-apply-chat-t-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-def-apply-chat-template--1": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-apply-chat-template-to-d-2": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-3": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-def-format-messages-exam-4": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-formatted-texts-5": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-6": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-for-messages-in-examples-7": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-apply-chat-template-8": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-formatted-text-tokenizer-9": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-messages-10": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-tokenize-false-11": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-add-generation-prompt-fa-12": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-13": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-formatted-texts-append-f-14": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-15": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-return-text-formatted-te-16": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-17": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-return-dataset-map-forma-18": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-19": {
+						"parts": {
+							"auto-line-19-empty": true
+						},
+						"entering": true
+					},
+					"auto-apply-to-our-processed-g-20": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-gsm8k-formatted-apply-ch-21": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-print-formatted-training-22": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-print-gsm8k-formatted-0--23": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 32
+	},
+	"groupId": "practical-exercises",
+	"groupTitle": "Practical Exercises",
+	"isFirstInGroup": false,
+	"audioFile": "practical-exercises-20.c4e85214.webm"
+}

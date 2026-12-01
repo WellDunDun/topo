@@ -46,7 +46,8 @@ export function GroupOutline({ groupBoundaries, sections, onSelectSection }: Gro
 					const isGroupActive = activeIndex >= group.firstIndex && activeIndex <= group.lastIndex
 
 					// Get sections for this group (only used in dev mode)
-					const groupSections = isDev ? sections.slice(group.firstIndex, group.lastIndex + 1) : []
+					const groupSections =
+						isDev && group.firstIndex < group.lastIndex ? sections.slice(group.firstIndex, group.lastIndex + 1) : []
 
 					return (
 						<div key={group.groupId}>
@@ -85,7 +86,7 @@ export function GroupOutline({ groupBoundaries, sections, onSelectSection }: Gro
 							</button>
 
 							{/* Nested section list - dev mode only */}
-							{isDev && (
+							{groupSections.length > 0 && (
 								<div className="bg-black" style={{ borderBottom: "1px solid var(--border-subtle)" }}>
 									{groupSections.map((section, i) => {
 										const sectionIndex = group.firstIndex + i
@@ -116,7 +117,7 @@ export function GroupOutline({ groupBoundaries, sections, onSelectSection }: Gro
 														backgroundColor: isCompleted ? EMERALD_REST : BG_INACTIVE,
 													}}
 												/>
-												<span>{section.id}</span>
+												<span>{section.title ?? section.id}</span>
 											</button>
 										)
 									})}

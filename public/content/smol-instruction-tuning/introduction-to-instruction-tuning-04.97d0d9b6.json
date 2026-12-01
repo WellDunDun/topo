@@ -1,0 +1,261 @@
+{
+	"id": "introduction-to-instruction-tuning-04",
+	"title": "References",
+	"text": "References Transformers documentation on chat templates Script for Supervised Fine-Tuning in TRL SFTTrainer in TRL Direct Preference Optimization Paper How to fine-tune Google Gemma with ChatML and Hugging Face TRL Fine-tuning LLM to Generate Persian Product Catalogs in JSON Format",
+	"code": "",
+	"resources": [
+		{
+			"label": "Transformers documentation on chat templates",
+			"url": "https://huggingface.co/docs/transformers/main/en/chat_templating"
+		},
+		{
+			"label": "Script for Supervised Fine-Tuning in TRL",
+			"url": "https://github.com/huggingface/trl/blob/main/trl/scripts/sft.py"
+		},
+		{
+			"label": "SFTTrainer in TRL",
+			"url": "https://huggingface.co/docs/trl/main/en/sft_trainer"
+		},
+		{
+			"label": "Direct Preference Optimization Paper",
+			"url": "https://huggingface.co/papers/2305.18290"
+		},
+		{
+			"label": "How to fine-tune Google Gemma with ChatML and Hugging Face TRL",
+			"url": "https://www.philschmid.de/fine-tune-google-gemma"
+		},
+		{
+			"label": "Fine-tuning LLM to Generate Persian Product Catalogs in JSON Format",
+			"url": "https://huggingface.co/learn/cookbook/en/fine_tuning_llm_to_generate_persian_product_catalogs_in_json_format"
+		}
+	],
+	"contentHash": "156c6cd64f0ba52e",
+	"wordTimings": [
+		{
+			"word": "References",
+			"start": 0.4,
+			"end": 1.45,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Transformers",
+			"start": 2.07,
+			"end": 2.795,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "documentation",
+			"start": 2.795,
+			"end": 3.645
+		},
+		{
+			"word": "on",
+			"start": 3.645,
+			"end": 3.833
+		},
+		{
+			"word": "chat",
+			"start": 3.833,
+			"end": 4.095
+		},
+		{
+			"word": "templates",
+			"start": 4.095,
+			"end": 4.845
+		},
+		{
+			"word": "Script",
+			"start": 5.44,
+			"end": 5.74,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "for",
+			"start": 5.74,
+			"end": 5.878
+		},
+		{
+			"word": "Supervised",
+			"start": 5.878,
+			"end": 6.465
+		},
+		{
+			"word": "Fine-Tuning",
+			"start": 6.465,
+			"end": 7.153
+		},
+		{
+			"word": "in",
+			"start": 7.153,
+			"end": 7.315
+		},
+		{
+			"word": "TRL",
+			"start": 7.315,
+			"end": 8.09
+		},
+		{
+			"word": "SFTTrainer",
+			"start": 8.71,
+			"end": 9.585,
+			"style": {
+				"code": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "in",
+			"start": 9.585,
+			"end": 9.735
+		},
+		{
+			"word": "TRL",
+			"start": 9.735,
+			"end": 10.485
+		},
+		{
+			"word": "Direct",
+			"start": 11.105,
+			"end": 11.455,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Preference",
+			"start": 11.455,
+			"end": 11.88
+		},
+		{
+			"word": "Optimization",
+			"start": 11.88,
+			"end": 12.693
+		},
+		{
+			"word": "Paper",
+			"start": 12.693,
+			"end": 13.38
+		},
+		{
+			"word": "How",
+			"start": 14.05,
+			"end": 14.163,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "to",
+			"start": 14.163,
+			"end": 14.275
+		},
+		{
+			"word": "fine-tune",
+			"start": 14.275,
+			"end": 14.8
+		},
+		{
+			"word": "Google",
+			"start": 14.8,
+			"end": 15.125
+		},
+		{
+			"word": "Gemma",
+			"start": 15.125,
+			"end": 15.725
+		},
+		{
+			"word": "with",
+			"start": 15.725,
+			"end": 15.938
+		},
+		{
+			"word": "ChatML",
+			"start": 15.938,
+			"end": 16.65
+		},
+		{
+			"word": "and",
+			"start": 16.65,
+			"end": 16.775
+		},
+		{
+			"word": "Hugging",
+			"start": 16.775,
+			"end": 17.125
+		},
+		{
+			"word": "Face",
+			"start": 17.125,
+			"end": 17.438
+		},
+		{
+			"word": "TRL",
+			"start": 17.438,
+			"end": 18.275
+		},
+		{
+			"word": "Fine-tuning",
+			"start": 18.92,
+			"end": 19.633,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "LLM",
+			"start": 19.633,
+			"end": 20.57
+		},
+		{
+			"word": "to",
+			"start": 20.57,
+			"end": 20.72
+		},
+		{
+			"word": "Generate",
+			"start": 20.72,
+			"end": 21.17
+		},
+		{
+			"word": "Persian",
+			"start": 21.17,
+			"end": 21.52
+		},
+		{
+			"word": "Product",
+			"start": 21.52,
+			"end": 21.87
+		},
+		{
+			"word": "Catalogs",
+			"start": 21.87,
+			"end": 22.795
+		},
+		{
+			"word": "in",
+			"start": 22.795,
+			"end": 22.983
+		},
+		{
+			"word": "JSON",
+			"start": 22.983,
+			"end": 23.72
+		},
+		{
+			"word": "Format",
+			"start": 23.72,
+			"end": 24.395
+		}
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 40
+	},
+	"groupId": "introduction-to-instruction-tuning",
+	"groupTitle": "Introduction to Instruction Tuning",
+	"isFirstInGroup": false,
+	"audioFile": "introduction-to-instruction-tuning-04.a8849e88.webm"
+}

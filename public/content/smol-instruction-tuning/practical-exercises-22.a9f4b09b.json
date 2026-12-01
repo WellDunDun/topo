@@ -1,0 +1,1195 @@
+{
+	"id": "practical-exercises-22",
+	"title": "Exercise 3: Fine-Tuning SmolLM3 with SFTTrainer",
+	"text": "Exercise 3: Fine-Tuning SmolLM3 with SFTTrainer Objective: Perform supervised fine-tuning on SmolLM3 using TRL's SFTTrainer with real datasets. Warning You will need a GPU with at least 8GB VRAM. Step 1: Setup and Model Loading We load the base model and tokenizer, set padding behavior, and move the model to an appropriate device to prepare for fine-tuning.",
+	"code": "# Import required libraries for fine-tuning\nfrom transformers import AutoModelForCausalLM, AutoTokenizer, TrainingArguments\nfrom trl import SFTTrainer, SFTConfig\nfrom datasets import load_dataset\nimport torch\n\n# Load SmolLM3 base model for fine-tuning\nmodel_name = \"HuggingFaceTB/SmolLM3-3B-Base\"\nnew_model_name = \"SmolLM3-Custom-SFT\"\n\nprint(f\"Loading {model_name}...\")\nmodel = AutoModelForCausalLM.from_pretrained(\n    model_name,\n    dtype=torch.bfloat16,\n    device_map=\"auto\",\n    trust_remote_code=True\n)\n\ntokenizer = AutoTokenizer.from_pretrained(model_name)\ntokenizer.pad_token = tokenizer.eos_token  # Set padding token\ntokenizer.padding_side = \"right\"  # Padding on the right for generation\n\nprint(f\"Model loaded! Parameters: {model.num_parameters():,}\")",
+	"resources": [
+		{
+			"label": "Run the pinned SFT recipe",
+			"url": "https://github.com/WellDunDun/fine-tune-along/tree/main/labs/post-training#1-supervised-fine-tuning"
+		}
+	],
+	"contentHash": "6c8ad7d1cbbf48d1",
+	"wordTimings": [
+		{
+			"word": "Exercise",
+			"start": 0.275,
+			"end": 0.875,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "3:",
+			"start": 0.875,
+			"end": 1.563,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Fine-Tuning",
+			"start": 1.563,
+			"end": 2.188,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "SmolLM3",
+			"start": 2.188,
+			"end": 3.438,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "with",
+			"start": 3.438,
+			"end": 3.638,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "SFTTrainer",
+			"start": 3.638,
+			"end": 4.8,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Objective:",
+			"start": 5.445,
+			"end": 6.345,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "Perform",
+			"start": 6.345,
+			"end": 6.783
+		},
+		{
+			"word": "supervised",
+			"start": 6.783,
+			"end": 7.445
+		},
+		{
+			"word": "fine-tuning",
+			"start": 7.445,
+			"end": 8.07
+		},
+		{
+			"word": "on",
+			"start": 8.07,
+			"end": 8.282
+		},
+		{
+			"word": "SmolLM3",
+			"start": 8.282,
+			"end": 9.808
+		},
+		{
+			"word": "using",
+			"start": 9.808,
+			"end": 10.183
+		},
+		{
+			"word": "TRL's",
+			"start": 10.183,
+			"end": 10.933
+		},
+		{
+			"word": "SFTTrainer",
+			"start": 10.933,
+			"end": 11.92
+		},
+		{
+			"word": "with",
+			"start": 11.92,
+			"end": 12.108
+		},
+		{
+			"word": "real",
+			"start": 12.108,
+			"end": 12.395
+		},
+		{
+			"word": "datasets.",
+			"start": 12.395,
+			"end": 13.395
+		},
+		{
+			"word": "Warning",
+			"start": 14.015,
+			"end": 14.69,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "You",
+			"start": 15.41,
+			"end": 15.498,
+			"paragraphBreak": true
+		},
+		{
+			"word": "will",
+			"start": 15.498,
+			"end": 15.61
+		},
+		{
+			"word": "need",
+			"start": 15.61,
+			"end": 15.798
+		},
+		{
+			"word": "a",
+			"start": 15.798,
+			"end": 15.873
+		},
+		{
+			"word": "GPU",
+			"start": 15.873,
+			"end": 16.697
+		},
+		{
+			"word": "with",
+			"start": 16.697,
+			"end": 16.86
+		},
+		{
+			"word": "at",
+			"start": 16.86,
+			"end": 16.947
+		},
+		{
+			"word": "least",
+			"start": 16.947,
+			"end": 17.223
+		},
+		{
+			"word": "8GB",
+			"start": 17.223,
+			"end": 17.885
+		},
+		{
+			"word": "VRAM.",
+			"start": 17.885,
+			"end": 18.735
+		},
+		{
+			"word": "Step",
+			"start": 19.23,
+			"end": 19.505,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "1:",
+			"start": 19.505,
+			"end": 19.993,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Setup",
+			"start": 19.993,
+			"end": 20.393,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "and",
+			"start": 20.393,
+			"end": 20.505,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Model",
+			"start": 20.505,
+			"end": 20.855,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Loading",
+			"start": 20.855,
+			"end": 21.505,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "We",
+			"start": 22.1,
+			"end": 22.225,
+			"paragraphBreak": true
+		},
+		{
+			"word": "load",
+			"start": 22.225,
+			"end": 22.488
+		},
+		{
+			"word": "the",
+			"start": 22.488,
+			"end": 22.588
+		},
+		{
+			"word": "base",
+			"start": 22.588,
+			"end": 22.925
+		},
+		{
+			"word": "model",
+			"start": 22.925,
+			"end": 23.3
+		},
+		{
+			"word": "and",
+			"start": 23.3,
+			"end": 23.425
+		},
+		{
+			"word": "tokenizer,",
+			"start": 23.425,
+			"end": 24.563
+		},
+		{
+			"word": "set",
+			"start": 24.563,
+			"end": 24.825
+		},
+		{
+			"word": "padding",
+			"start": 24.825,
+			"end": 25.175
+		},
+		{
+			"word": "behavior,",
+			"start": 25.175,
+			"end": 26.125
+		},
+		{
+			"word": "and",
+			"start": 26.125,
+			"end": 26.25
+		},
+		{
+			"word": "move",
+			"start": 26.25,
+			"end": 26.487
+		},
+		{
+			"word": "the",
+			"start": 26.487,
+			"end": 26.575
+		},
+		{
+			"word": "model",
+			"start": 26.575,
+			"end": 26.987
+		},
+		{
+			"word": "to",
+			"start": 26.987,
+			"end": 27.138
+		},
+		{
+			"word": "an",
+			"start": 27.138,
+			"end": 27.225
+		},
+		{
+			"word": "appropriate",
+			"start": 27.225,
+			"end": 27.8
+		},
+		{
+			"word": "device",
+			"start": 27.8,
+			"end": 28.362
+		},
+		{
+			"word": "to",
+			"start": 28.362,
+			"end": 28.475
+		},
+		{
+			"word": "prepare",
+			"start": 28.475,
+			"end": 28.85
+		},
+		{
+			"word": "for",
+			"start": 28.85,
+			"end": 28.987
+		},
+		{
+			"word": "fine-tuning.",
+			"start": 28.987,
+			"end": 30.125
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-import-required-librarie-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Import required libraries for fine-tuning",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-from-transformers-import-1": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "from",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " transformers ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "import",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " AutoModelForCausalLM, AutoTokenizer, TrainingArguments",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-from-trl-import-sfttrain-2": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "from",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " trl ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "import",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " SFTTrainer, SFTConfig",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-from-datasets-import-loa-3": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "from",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " datasets ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "import",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " load_dataset",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-import-torch-4": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "import",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " torch",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-5": {
+					"parts": {
+						"auto-line-5-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-5-empty"
+					]
+				},
+				"auto-load-smollm3-base-model--6": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Load SmolLM3 base model for fine-tuning",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-model-name-huggingfacetb-7": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "model_name ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"HuggingFaceTB/SmolLM3-3B-Base\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-new-model-name-smollm3-c-8": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "new_model_name ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"SmolLM3-Custom-SFT\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-9": {
+					"parts": {
+						"auto-line-9-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-9-empty"
+					]
+				},
+				"auto-print-f-loading-model-na-10": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "print",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "f",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "\"Loading ",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "{",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "model_name",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "}",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "...\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-model-automodelforcausal-11": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "model ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " AutoModelForCausalLM.from_pretrained(",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-model-name-12": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    model_name,",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-dtype-torch-bfloat16-13": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    dtype",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "torch.bfloat16,",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-device-map-auto-14": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    device_map",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "\"auto\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-trust-remote-code-true-15": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    trust_remote_code",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "True",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-16": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-17": {
+					"parts": {
+						"auto-line-17-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-17-empty"
+					]
+				},
+				"auto-tokenizer-autotokenizer--18": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "tokenizer ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " AutoTokenizer.from_pretrained(model_name)",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-tokenizer-pad-token-toke-19": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "tokenizer.pad_token ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " tokenizer.eos_token  ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "# Set padding token",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-tokenizer-padding-side-r-20": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "tokenizer.padding_side ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"right\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "  ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "# Padding on the right for generation",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-21": {
+					"parts": {
+						"auto-line-21-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-21-empty"
+					]
+				},
+				"auto-print-f-model-loaded-par-22": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "print",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "f",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "\"Model loaded! Parameters: ",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "{",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "model.num_parameters()",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": ":,",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "}",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-import-required-librarie-0",
+					"auto-from-transformers-import-1",
+					"auto-from-trl-import-sfttrain-2",
+					"auto-from-datasets-import-loa-3",
+					"auto-import-torch-4",
+					"auto-line-5",
+					"auto-load-smollm3-base-model--6",
+					"auto-model-name-huggingfacetb-7",
+					"auto-new-model-name-smollm3-c-8",
+					"auto-line-9",
+					"auto-print-f-loading-model-na-10",
+					"auto-model-automodelforcausal-11",
+					"auto-model-name-12",
+					"auto-dtype-torch-bfloat16-13",
+					"auto-device-map-auto-14",
+					"auto-trust-remote-code-true-15",
+					"auto-line-16",
+					"auto-line-17",
+					"auto-tokenizer-autotokenizer--18",
+					"auto-tokenizer-pad-token-toke-19",
+					"auto-tokenizer-padding-side-r-20",
+					"auto-line-21",
+					"auto-print-f-model-loaded-par-22"
+				],
+				"state": {
+					"auto-import-required-librarie-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-from-transformers-import-1": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-from-trl-import-sfttrain-2": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-from-datasets-import-loa-3": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-import-torch-4": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-5": {
+						"parts": {
+							"auto-line-5-empty": true
+						},
+						"entering": true
+					},
+					"auto-load-smollm3-base-model--6": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-model-name-huggingfacetb-7": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-new-model-name-smollm3-c-8": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-9": {
+						"parts": {
+							"auto-line-9-empty": true
+						},
+						"entering": true
+					},
+					"auto-print-f-loading-model-na-10": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-model-automodelforcausal-11": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-model-name-12": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-dtype-torch-bfloat16-13": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-device-map-auto-14": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-trust-remote-code-true-15": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-16": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-17": {
+						"parts": {
+							"auto-line-17-empty": true
+						},
+						"entering": true
+					},
+					"auto-tokenizer-autotokenizer--18": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-tokenizer-pad-token-toke-19": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-tokenizer-padding-side-r-20": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-21": {
+						"parts": {
+							"auto-line-21-empty": true
+						},
+						"entering": true
+					},
+					"auto-print-f-model-loaded-par-22": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 57
+	},
+	"groupId": "practical-exercises",
+	"groupTitle": "Practical Exercises",
+	"isFirstInGroup": false,
+	"audioFile": "practical-exercises-22.c789bf97.webm"
+}

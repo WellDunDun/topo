@@ -1,0 +1,42 @@
+{
+	"id": "smol-tool-calling-lab",
+	"title": "5. Tool Calling Lab",
+	"description": "Train a small assistant and check whether its tool calls complete the task.",
+	"sections": [
+		{
+			"id": "define-the-tool-contract",
+			"file": "define-the-tool-contract.0a77c15d.json"
+		},
+		{
+			"id": "run-the-proposals",
+			"file": "run-the-proposals.67c9d000.json"
+		},
+		{
+			"id": "train-the-tool-caller",
+			"file": "train-the-tool-caller.2365a55b.json"
+		}
+	],
+	"groups": [
+		{
+			"id": "tool-contract",
+			"title": "Define the tool contract",
+			"sectionIds": [
+				"define-the-tool-contract"
+			]
+		},
+		{
+			"id": "dispatch-and-score",
+			"title": "Run and score the calls",
+			"sectionIds": [
+				"run-the-proposals"
+			]
+		},
+		{
+			"id": "tool-tuning",
+			"title": "Train a tool-calling adapter",
+			"sectionIds": [
+				"train-the-tool-caller"
+			]
+		}
+	]
+}

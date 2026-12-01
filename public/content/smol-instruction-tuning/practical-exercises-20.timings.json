@@ -1,0 +1,199 @@
+{
+	"wordTimings": [
+		{
+			"index": 0,
+			"word": "Apply",
+			"start": 0.275,
+			"end": 0.563
+		},
+		{
+			"index": 1,
+			"word": "Chat",
+			"start": 0.563,
+			"end": 0.825
+		},
+		{
+			"index": 2,
+			"word": "Templates",
+			"start": 0.825,
+			"end": 1.25
+		},
+		{
+			"index": 3,
+			"word": "to",
+			"start": 1.25,
+			"end": 1.375
+		},
+		{
+			"index": 4,
+			"word": "Datasets",
+			"start": 1.375,
+			"end": 2.25
+		},
+		{
+			"index": 5,
+			"word": "Once",
+			"start": 2.87,
+			"end": 3.17
+		},
+		{
+			"index": 6,
+			"word": "messages",
+			"start": 3.17,
+			"end": 3.695
+		},
+		{
+			"index": 7,
+			"word": "are",
+			"start": 3.695,
+			"end": 3.845
+		},
+		{
+			"index": 8,
+			"word": "normalized,",
+			"start": 3.845,
+			"end": 4.87
+		},
+		{
+			"index": 9,
+			"word": "we",
+			"start": 4.87,
+			"end": 5.02
+		},
+		{
+			"index": 10,
+			"word": "apply",
+			"start": 5.02,
+			"end": 5.345
+		},
+		{
+			"index": 11,
+			"word": "the",
+			"start": 5.345,
+			"end": 5.445
+		},
+		{
+			"index": 12,
+			"word": "model's",
+			"start": 5.445,
+			"end": 5.933
+		},
+		{
+			"index": 13,
+			"word": "chat",
+			"start": 5.933,
+			"end": 6.195
+		},
+		{
+			"index": 14,
+			"word": "template",
+			"start": 6.195,
+			"end": 6.62
+		},
+		{
+			"index": 15,
+			"word": "to",
+			"start": 6.62,
+			"end": 6.72
+		},
+		{
+			"index": 16,
+			"word": "convert",
+			"start": 6.72,
+			"end": 7.183
+		},
+		{
+			"index": 17,
+			"word": "each",
+			"start": 7.183,
+			"end": 7.42
+		},
+		{
+			"index": 18,
+			"word": "example",
+			"start": 7.42,
+			"end": 7.97
+		},
+		{
+			"index": 19,
+			"word": "into",
+			"start": 7.97,
+			"end": 8.195
+		},
+		{
+			"index": 20,
+			"word": "plain",
+			"start": 8.195,
+			"end": 8.52
+		},
+		{
+			"index": 21,
+			"word": "training",
+			"start": 8.52,
+			"end": 8.895
+		},
+		{
+			"index": 22,
+			"word": "text",
+			"start": 8.895,
+			"end": 9.745
+		},
+		{
+			"index": 23,
+			"word": "(",
+			"start": 9.745,
+			"end": 9.845
+		},
+		{
+			"index": 24,
+			"word": "text",
+			"start": 9.845,
+			"end": 10.195
+		},
+		{
+			"index": 25,
+			"word": "column)",
+			"start": 10.195,
+			"end": 11.083
+		},
+		{
+			"index": 26,
+			"word": "suitable",
+			"start": 11.083,
+			"end": 11.57
+		},
+		{
+			"index": 27,
+			"word": "for",
+			"start": 11.57,
+			"end": 11.72
+		},
+		{
+			"index": 28,
+			"word": "language",
+			"start": 11.72,
+			"end": 12.17
+		},
+		{
+			"index": 29,
+			"word": "modeling",
+			"start": 12.17,
+			"end": 12.695
+		},
+		{
+			"index": 30,
+			"word": "with",
+			"start": 12.695,
+			"end": 12.87
+		},
+		{
+			"index": 31,
+			"word": "SFT.",
+			"start": 12.87,
+			"end": 13.995
+		}
+	],
+	"textHash": "49bef1e25b545303",
+	"wordCount": 32,
+	"source": "generated"
+}

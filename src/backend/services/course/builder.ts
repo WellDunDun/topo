@@ -214,7 +214,7 @@ export const makeBuilder = (ctx: CourseContext, loader: Loader, pruner: ReturnTy
 			}
 
 			// Prepare output (exclude helper fields)
-			const { parsedWords: _parsedWords, warnings: _warnings, animation: _animation, ...rest } = compiled
+			const { parsedWords: _parsedWords, warnings: _warnings, animation, codeLanguage, ...rest } = compiled
 
 			if (validatePublishedArtifacts && !audioFile) {
 				return yield* failWith("Published narrated section has no audio artifact")
@@ -223,8 +223,9 @@ export const makeBuilder = (ctx: CourseContext, loader: Loader, pruner: ReturnTy
 				return yield* failWith(`Unknown narrated component: ${rest.componentFlow.name}`)
 			}
 
-			const animation = compiled.animation
-			const slideshowData = animation ? yield* Effect.promise(() => compileSlideshow(animation)) : undefined
+			const slideshowData = animation
+				? yield* Effect.promise(() => compileSlideshow(animation, codeLanguage))
+				: undefined
 			const steps = animation?.steps
 
 			// Precompute step times when timings match the transcript

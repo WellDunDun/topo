@@ -23,7 +23,7 @@
 
 import type { Animation } from "@/lib/animated-code/animation"
 import type { StepBuilder } from "@/lib/animated-code/flow"
-import { ChapterId, GroupId, SectionId } from "@/lib/tooling/types"
+import { ChapterId, GroupId, SectionId, type SectionNote } from "@/lib/tooling/types"
 
 export type { StepBuilder } from "@/lib/animated-code/flow"
 // Re-export flow builder for convenience (sections use `on` to define steps)
@@ -42,16 +42,21 @@ export type CodeDef = string | AnimatedCodeFlow
 
 export interface SectionDef {
 	readonly id: SectionId
+	readonly title?: string
 	/** Markdown transcript with **bold**, *italic*, `code` */
 	readonly transcript: string
 	/** Static code string or animated code block */
 	readonly code?: CodeDef
+	/** Syntax highlighting language, defaulting to TypeScript */
+	readonly codeLanguage?: string
 	/** Step-driven component flow */
 	readonly component?: ComponentFlow
 	/** Dictionary definitions for words (word → definition) */
 	readonly glossary?: Record<string, string>
 	/** Hyperlinks for words (word → URL) */
 	readonly links?: Record<string, string>
+	readonly resources?: readonly { readonly label: string; readonly url: string }[]
+	readonly note?: SectionNote
 }
 
 // ============================================================================

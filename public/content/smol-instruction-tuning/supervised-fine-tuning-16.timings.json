@@ -1,0 +1,637 @@
+{
+	"wordTimings": [
+		{
+			"index": 0,
+			"word": "Chat",
+			"start": 0.275,
+			"end": 0.5
+		},
+		{
+			"index": 1,
+			"word": "Templates",
+			"start": 0.5,
+			"end": 0.913
+		},
+		{
+			"index": 2,
+			"word": "in",
+			"start": 0.913,
+			"end": 1
+		},
+		{
+			"index": 3,
+			"word": "Training",
+			"start": 1,
+			"end": 1.7
+		},
+		{
+			"index": 4,
+			"word": "We'll",
+			"start": 2.295,
+			"end": 2.42
+		},
+		{
+			"index": 5,
+			"word": "return",
+			"start": 2.42,
+			"end": 2.858
+		},
+		{
+			"index": 6,
+			"word": "briefly",
+			"start": 2.858,
+			"end": 3.37
+		},
+		{
+			"index": 7,
+			"word": "to",
+			"start": 3.37,
+			"end": 3.508
+		},
+		{
+			"index": 8,
+			"word": "chat",
+			"start": 3.508,
+			"end": 3.77
+		},
+		{
+			"index": 9,
+			"word": "templates",
+			"start": 3.77,
+			"end": 4.27
+		},
+		{
+			"index": 10,
+			"word": "in",
+			"start": 4.27,
+			"end": 4.358
+		},
+		{
+			"index": 11,
+			"word": "the",
+			"start": 4.358,
+			"end": 4.445
+		},
+		{
+			"index": 12,
+			"word": "context",
+			"start": 4.445,
+			"end": 5.008
+		},
+		{
+			"index": 13,
+			"word": "of",
+			"start": 5.008,
+			"end": 5.095
+		},
+		{
+			"index": 14,
+			"word": "training.",
+			"start": 5.095,
+			"end": 6.058
+		},
+		{
+			"index": 15,
+			"word": "Using",
+			"start": 6.058,
+			"end": 6.445
+		},
+		{
+			"index": 16,
+			"word": "chat",
+			"start": 6.445,
+			"end": 6.72
+		},
+		{
+			"index": 17,
+			"word": "templates",
+			"start": 6.72,
+			"end": 7.17
+		},
+		{
+			"index": 18,
+			"word": "correctly",
+			"start": 7.17,
+			"end": 7.695
+		},
+		{
+			"index": 19,
+			"word": "during",
+			"start": 7.695,
+			"end": 7.945
+		},
+		{
+			"index": 20,
+			"word": "training",
+			"start": 7.945,
+			"end": 8.62
+		},
+		{
+			"index": 21,
+			"word": "is",
+			"start": 8.62,
+			"end": 8.82
+		},
+		{
+			"index": 22,
+			"word": "crucial",
+			"start": 8.82,
+			"end": 9.37
+		},
+		{
+			"index": 23,
+			"word": "for",
+			"start": 9.37,
+			"end": 9.52
+		},
+		{
+			"index": 24,
+			"word": "model",
+			"start": 9.52,
+			"end": 9.845
+		},
+		{
+			"index": 25,
+			"word": "performance.",
+			"start": 9.845,
+			"end": 11.02
+		},
+		{
+			"index": 26,
+			"word": "Here",
+			"start": 11.02,
+			"end": 11.295
+		},
+		{
+			"index": 27,
+			"word": "are",
+			"start": 11.295,
+			"end": 11.383
+		},
+		{
+			"index": 28,
+			"word": "the",
+			"start": 11.383,
+			"end": 11.508
+		},
+		{
+			"index": 29,
+			"word": "key",
+			"start": 11.508,
+			"end": 11.77
+		},
+		{
+			"index": 30,
+			"word": "considerations",
+			"start": 11.77,
+			"end": 12.77
+		},
+		{
+			"index": 31,
+			"word": "and",
+			"start": 12.77,
+			"end": 12.945
+		},
+		{
+			"index": 32,
+			"word": "best",
+			"start": 12.945,
+			"end": 13.22
+		},
+		{
+			"index": 33,
+			"word": "practices:",
+			"start": 13.22,
+			"end": 14.37
+		},
+		{
+			"index": 34,
+			"word": "Preprocessing",
+			"start": 14.84,
+			"end": 15.64
+		},
+		{
+			"index": 35,
+			"word": "and",
+			"start": 15.64,
+			"end": 15.765
+		},
+		{
+			"index": 36,
+			"word": "tokenization",
+			"start": 15.765,
+			"end": 16.89
+		},
+		{
+			"index": 37,
+			"word": "During",
+			"start": 17.485,
+			"end": 17.76
+		},
+		{
+			"index": 38,
+			"word": "training,",
+			"start": 17.76,
+			"end": 18.585
+		},
+		{
+			"index": 39,
+			"word": "each",
+			"start": 18.585,
+			"end": 18.81
+		},
+		{
+			"index": 40,
+			"word": "example",
+			"start": 18.81,
+			"end": 19.36
+		},
+		{
+			"index": 41,
+			"word": "is",
+			"start": 19.36,
+			"end": 19.51
+		},
+		{
+			"index": 42,
+			"word": "expected",
+			"start": 19.51,
+			"end": 20.085
+		},
+		{
+			"index": 43,
+			"word": "to",
+			"start": 20.085,
+			"end": 20.185
+		},
+		{
+			"index": 44,
+			"word": "contain",
+			"start": 20.185,
+			"end": 20.585
+		},
+		{
+			"index": 45,
+			"word": "a",
+			"start": 20.585,
+			"end": 20.673
+		},
+		{
+			"index": 46,
+			"word": "text",
+			"start": 20.673,
+			"end": 21.01
+		},
+		{
+			"index": 47,
+			"word": "field",
+			"start": 21.01,
+			"end": 21.423
+		},
+		{
+			"index": 48,
+			"word": "or",
+			"start": 21.423,
+			"end": 21.61
+		},
+		{
+			"index": 49,
+			"word": "a",
+			"start": 21.61,
+			"end": 21.71
+		},
+		{
+			"index": 50,
+			"word": "(prompt,",
+			"start": 21.71,
+			"end": 22.36
+		},
+		{
+			"index": 51,
+			"word": "completion)",
+			"start": 22.36,
+			"end": 22.935
+		},
+		{
+			"index": 52,
+			"word": "pair,",
+			"start": 22.935,
+			"end": 23.585
+		},
+		{
+			"index": 53,
+			"word": "depending",
+			"start": 23.585,
+			"end": 24.048
+		},
+		{
+			"index": 54,
+			"word": "on",
+			"start": 24.048,
+			"end": 24.148
+		},
+		{
+			"index": 55,
+			"word": "the",
+			"start": 24.148,
+			"end": 24.235
+		},
+		{
+			"index": 56,
+			"word": "dataset",
+			"start": 24.235,
+			"end": 24.76
+		},
+		{
+			"index": 57,
+			"word": "format.",
+			"start": 24.76,
+			"end": 25.748
+		},
+		{
+			"index": 58,
+			"word": "For",
+			"start": 25.748,
+			"end": 25.91
+		},
+		{
+			"index": 59,
+			"word": "more",
+			"start": 25.91,
+			"end": 26.135
+		},
+		{
+			"index": 60,
+			"word": "details",
+			"start": 26.135,
+			"end": 26.698
+		},
+		{
+			"index": 61,
+			"word": "on",
+			"start": 26.698,
+			"end": 26.798
+		},
+		{
+			"index": 62,
+			"word": "the",
+			"start": 26.798,
+			"end": 26.885
+		},
+		{
+			"index": 63,
+			"word": "expected",
+			"start": 26.885,
+			"end": 27.435
+		},
+		{
+			"index": 64,
+			"word": "formats,",
+			"start": 27.435,
+			"end": 28.26
+		},
+		{
+			"index": 65,
+			"word": "see",
+			"start": 28.26,
+			"end": 28.485
+		},
+		{
+			"index": 66,
+			"word": "Dataset",
+			"start": 28.485,
+			"end": 28.985
+		},
+		{
+			"index": 67,
+			"word": "formats.",
+			"start": 28.985,
+			"end": 30.098
+		},
+		{
+			"index": 68,
+			"word": "The",
+			"start": 30.098,
+			"end": 30.273
+		},
+		{
+			"index": 69,
+			"word": "SFTTrainer",
+			"start": 30.273,
+			"end": 31.223
+		},
+		{
+			"index": 70,
+			"word": "tokenizes",
+			"start": 31.223,
+			"end": 31.998
+		},
+		{
+			"index": 71,
+			"word": "each",
+			"start": 31.998,
+			"end": 32.285
+		},
+		{
+			"index": 72,
+			"word": "input",
+			"start": 32.285,
+			"end": 32.685
+		},
+		{
+			"index": 73,
+			"word": "using",
+			"start": 32.685,
+			"end": 33.035
+		},
+		{
+			"index": 74,
+			"word": "the",
+			"start": 33.035,
+			"end": 33.435
+		},
+		{
+			"index": 75,
+			"word": "model's",
+			"start": 34.23,
+			"end": 34.693
+		},
+		{
+			"index": 76,
+			"word": "tokenizer.",
+			"start": 34.693,
+			"end": 35.955
+		},
+		{
+			"index": 77,
+			"word": "If",
+			"start": 35.955,
+			"end": 36.155
+		},
+		{
+			"index": 78,
+			"word": "both",
+			"start": 36.155,
+			"end": 36.443
+		},
+		{
+			"index": 79,
+			"word": "prompt",
+			"start": 36.443,
+			"end": 36.868
+		},
+		{
+			"index": 80,
+			"word": "and",
+			"start": 36.868,
+			"end": 37.005
+		},
+		{
+			"index": 81,
+			"word": "completion",
+			"start": 37.005,
+			"end": 37.605
+		},
+		{
+			"index": 82,
+			"word": "are",
+			"start": 37.605,
+			"end": 37.705
+		},
+		{
+			"index": 83,
+			"word": "provided",
+			"start": 37.705,
+			"end": 38.218
+		},
+		{
+			"index": 84,
+			"word": "separately,",
+			"start": 38.218,
+			"end": 39.13
+		},
+		{
+			"index": 85,
+			"word": "they",
+			"start": 39.13,
+			"end": 39.28
+		},
+		{
+			"index": 86,
+			"word": "are",
+			"start": 39.28,
+			"end": 39.405
+		},
+		{
+			"index": 87,
+			"word": "concatenated",
+			"start": 39.405,
+			"end": 40.155
+		},
+		{
+			"index": 88,
+			"word": "before",
+			"start": 40.155,
+			"end": 40.48
+		},
+		{
+			"index": 89,
+			"word": "tokenization.",
+			"start": 40.48,
+			"end": 41.805
+		},
+		{
+			"index": 90,
+			"word": "Computing",
+			"start": 42.325,
+			"end": 42.738
+		},
+		{
+			"index": 91,
+			"word": "the",
+			"start": 42.738,
+			"end": 42.825
+		},
+		{
+			"index": 92,
+			"word": "loss",
+			"start": 42.825,
+			"end": 43.475
+		},
+		{
+			"index": 93,
+			"word": "The",
+			"start": 44.145,
+			"end": 44.245
+		},
+		{
+			"index": 94,
+			"word": "loss",
+			"start": 44.245,
+			"end": 44.607
+		},
+		{
+			"index": 95,
+			"word": "used",
+			"start": 44.607,
+			"end": 44.908
+		},
+		{
+			"index": 96,
+			"word": "in",
+			"start": 44.908,
+			"end": 45.02
+		},
+		{
+			"index": 97,
+			"word": "SFT",
+			"start": 45.02,
+			"end": 45.87
+		},
+		{
+			"index": 98,
+			"word": "is",
+			"start": 45.87,
+			"end": 46.033
+		},
+		{
+			"index": 99,
+			"word": "the",
+			"start": 46.033,
+			"end": 46.158
+		},
+		{
+			"index": 100,
+			"word": "token-level",
+			"start": 46.158,
+			"end": 46.87
+		},
+		{
+			"index": 101,
+			"word": "cross-entropy",
+			"start": 46.87,
+			"end": 47.52
+		},
+		{
+			"index": 102,
+			"word": "loss,",
+			"start": 47.52,
+			"end": 48.22
+		},
+		{
+			"index": 103,
+			"word": "defined",
+			"start": 48.22,
+			"end": 48.795
+		},
+		{
+			"index": 104,
+			"word": "as:",
+			"start": 48.795,
+			"end": 49.47
+		}
+	],
+	"textHash": "66bf122a052d2146",
+	"wordCount": 105,
+	"source": "generated"
+}

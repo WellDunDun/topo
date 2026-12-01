@@ -1,0 +1,49 @@
+{
+	"id": "smol-evaluation-lab",
+	"title": "4. Evaluation Lab",
+	"description": "Score a ticket router before and after LoRA tuning.",
+	"order": 4,
+	"comingSoon": false,
+	"groups": [
+		{
+			"id": "test-design",
+			"title": "Define the test before training",
+			"sections": [
+				{
+					"id": "define-the-test",
+					"transcript": "**Define the test before training**\n\nIn this lab, you will compare two versions of the same small model on a support ticket router. Both versions receive the same instructions and the same tickets. One uses the starting checkpoint with a prompt. The other uses the same checkpoint with a low rank adapter.\n\nEach response must be a JSON object with one route. Billing covers payment questions. Access covers sign-in and account recovery. Delivery covers physical shipments. Send the ticket to review if the request is unclear, outside those routes, or needs more than one team.\n\nThe model trained on one set of fictional tickets. We kept twenty-four different tickets out of training and kept them fixed for the comparison. A valid response has the right shape. A correct response also sends the ticket to the right place. Score those separately.",
+					"code": "{\n  \"route\": \"needs_review\"\n}",
+					"codeLanguage": "json"
+				}
+			]
+		},
+		{
+			"id": "output-scoring",
+			"title": "Score the outputs",
+			"sections": [
+				{
+					"id": "score-the-outputs",
+					"transcript": "**Score the outputs**\n\nStart with ticket one. Both answers choose billing, but the baseline wraps its answer in a Markdown code block. A service expecting raw JSON would reject it.\n\nSelect Score all tickets. Check the strict score first. Then compare the row that removes one surrounding code fence. This second pass isolates some formatting errors so you can see how often each model picked the right route.\n\nNow open ticket eighteen. It asks about account access and a delivery. The baseline chose review inside its code block. The tuned model produces valid JSON and chooses access, which drops the delivery request. A higher aggregate score can still hide a regression.\n\nFind another mistake and decide whether you would ship the adapter. Pick a minimum review recall before deciding how many ambiguous tickets you can afford to send to the wrong team.",
+					"component": { "name": "EvaluationLab", "flow": [] }
+				}
+			]
+		},
+		{
+			"id": "run-reproduction",
+			"title": "Reproduce the run",
+			"sections": [
+				{
+					"id": "reproduce-the-run",
+					"transcript": "**Reproduce the run**\n\nThe scorecard uses real outputs from a small open weight Qwen model. We used one hundred twenty-eight training examples and an eight example development split. Only the assistant reply contributed to the supervised training loss. Both passes used greedy decoding with the same checkpoint revision, prompt, and token limit.\n\nYou can run the scorer with the saved outputs using Bun. To reproduce training, use the locked Python script. It saves the adapter and the raw predictions. Then point the same scorer at your new results. The published run used Apple Metal on a Mac. The Python script also has a CUDA option.\n\nTreat the twenty-four tickets as a teaching sample. Review mistakes by category and collect fresh examples before drawing conclusions about real support traffic.",
+					"code": "bun labs/evaluation/check.ts\n\nuv run --locked --script labs/evaluation/train.py --output /tmp/ticket-routing-run\nbun labs/evaluation/check.ts /tmp/ticket-routing-run/results.json",
+					"codeLanguage": "shellscript",
+					"resources": [
+						{ "label": "Lab source and training instructions", "url": "https://github.com/WellDunDun/fine-tune-along/tree/main/labs/evaluation" },
+						{ "label": "Qwen model card", "url": "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct" },
+						{ "label": "Hugging Face evaluation lesson", "url": "https://huggingface.co/learn/llm-course/en/chapter11/5" }
+					]
+				}
+			]
+		}
+	]
+}

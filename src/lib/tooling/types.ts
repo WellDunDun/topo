@@ -73,10 +73,21 @@ export class DebugInfo extends Schema.Class<DebugInfo>("DebugInfo")({
 
 // --- Section data ---
 
+const SectionResource = Schema.Struct({ label: Schema.String, url: Schema.String })
+const SectionNote = Schema.Struct({
+	title: Schema.String,
+	body: Schema.String,
+	links: Schema.Array(SectionResource),
+})
+export type SectionNote = typeof SectionNote.Type
+
 export class SectionData extends Schema.Class<SectionData>("SectionData")({
 	id: SectionId,
+	title: Schema.optional(Schema.String),
 	text: Schema.String,
 	code: Schema.String,
+	resources: Schema.optional(Schema.Array(SectionResource)),
+	note: Schema.optional(SectionNote),
 	/** Hash of authored transcript and initial code used for change detection. */
 	contentHash: Schema.String,
 	wordTimings: Schema.Array(WordTiming),

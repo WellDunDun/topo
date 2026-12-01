@@ -1,0 +1,232 @@
+{
+	"id": "smol-vision-language-models",
+	"title": "3. Vision Language Models",
+	"sections": [
+		{
+			"id": "introduction-to-vision-language-models-01",
+			"file": "introduction-to-vision-language-models-01.1ffff564.json"
+		},
+		{
+			"id": "introduction-to-vision-language-models-02",
+			"file": "introduction-to-vision-language-models-02.ba8eb262.json"
+		},
+		{
+			"id": "introduction-to-vision-language-models-03",
+			"file": "introduction-to-vision-language-models-03.89a84d91.json"
+		},
+		{
+			"id": "introduction-to-vision-language-models-04",
+			"file": "introduction-to-vision-language-models-04.f0a7b845.json"
+		},
+		{
+			"id": "using-pretrained-vlms-01",
+			"file": "using-pretrained-vlms-01.e116fad6.json"
+		},
+		{
+			"id": "using-pretrained-vlms-02",
+			"file": "using-pretrained-vlms-02.352ffb32.json"
+		},
+		{
+			"id": "using-pretrained-vlms-03",
+			"file": "using-pretrained-vlms-03.508562b6.json"
+		},
+		{
+			"id": "using-pretrained-vlms-04",
+			"file": "using-pretrained-vlms-04.b8b73f6a.json"
+		},
+		{
+			"id": "using-pretrained-vlms-05",
+			"file": "using-pretrained-vlms-05.0f48ace5.json"
+		},
+		{
+			"id": "using-pretrained-vlms-06",
+			"file": "using-pretrained-vlms-06.8504404b.json"
+		},
+		{
+			"id": "using-pretrained-vlms-07",
+			"file": "using-pretrained-vlms-07.8081261e.json"
+		},
+		{
+			"id": "using-pretrained-vlms-08",
+			"file": "using-pretrained-vlms-08.5e1bb216.json"
+		},
+		{
+			"id": "fine-tuning-vlms-01",
+			"file": "fine-tuning-vlms-01.4f69efc4.json"
+		},
+		{
+			"id": "fine-tuning-vlms-02",
+			"file": "fine-tuning-vlms-02.d73d466e.json"
+		},
+		{
+			"id": "fine-tuning-vlms-03",
+			"file": "fine-tuning-vlms-03.59f4dcee.json"
+		},
+		{
+			"id": "fine-tuning-vlms-04",
+			"file": "fine-tuning-vlms-04.b780bfd7.json"
+		},
+		{
+			"id": "fine-tuning-vlms-05",
+			"file": "fine-tuning-vlms-05.1b72ccba.json"
+		},
+		{
+			"id": "fine-tuning-vlms-06",
+			"file": "fine-tuning-vlms-06.ddd8d44a.json"
+		},
+		{
+			"id": "fine-tuning-vlms-07",
+			"file": "fine-tuning-vlms-07.29b7bc3d.json"
+		},
+		{
+			"id": "hands-on-fine-tuning-vlms-01",
+			"file": "hands-on-fine-tuning-vlms-01.3c517317.json"
+		},
+		{
+			"id": "hands-on-fine-tuning-vlms-02",
+			"file": "hands-on-fine-tuning-vlms-02.456a1ca5.json"
+		},
+		{
+			"id": "hands-on-fine-tuning-vlms-03",
+			"file": "hands-on-fine-tuning-vlms-03.992a35ee.json"
+		},
+		{
+			"id": "hands-on-fine-tuning-vlms-04",
+			"file": "hands-on-fine-tuning-vlms-04.981667c1.json"
+		},
+		{
+			"id": "hands-on-fine-tuning-vlms-05",
+			"file": "hands-on-fine-tuning-vlms-05.75551801.json"
+		},
+		{
+			"id": "hands-on-fine-tuning-vlms-06",
+			"file": "hands-on-fine-tuning-vlms-06.41082ce0.json"
+		},
+		{
+			"id": "hands-on-fine-tuning-vlms-07",
+			"file": "hands-on-fine-tuning-vlms-07.33a74eea.json"
+		},
+		{
+			"id": "hands-on-fine-tuning-vlms-08",
+			"file": "hands-on-fine-tuning-vlms-08.3c578f6e.json"
+		},
+		{
+			"id": "hands-on-fine-tuning-vlms-09",
+			"file": "hands-on-fine-tuning-vlms-09.ad0c94b1.json"
+		},
+		{
+			"id": "hands-on-fine-tuning-vlms-10",
+			"file": "hands-on-fine-tuning-vlms-10.9b6759b1.json"
+		},
+		{
+			"id": "hands-on-fine-tuning-vlms-11",
+			"file": "hands-on-fine-tuning-vlms-11.944ceccf.json"
+		},
+		{
+			"id": "hands-on-fine-tuning-vlms-12",
+			"file": "hands-on-fine-tuning-vlms-12.fe156994.json"
+		},
+		{
+			"id": "hands-on-fine-tuning-vlms-13",
+			"file": "hands-on-fine-tuning-vlms-13.d615abc3.json"
+		},
+		{
+			"id": "hands-on-fine-tuning-vlms-14",
+			"file": "hands-on-fine-tuning-vlms-14.ab7bbd44.json"
+		},
+		{
+			"id": "hands-on-fine-tuning-vlms-15",
+			"file": "hands-on-fine-tuning-vlms-15.3ab1f78f.json"
+		},
+		{
+			"id": "hands-on-fine-tuning-vlms-16",
+			"file": "hands-on-fine-tuning-vlms-16.35a7aa9f.json"
+		},
+		{
+			"id": "hands-on-fine-tuning-vlms-17",
+			"file": "hands-on-fine-tuning-vlms-17.e8ee34b0.json"
+		},
+		{
+			"id": "hands-on-fine-tuning-vlms-18",
+			"file": "hands-on-fine-tuning-vlms-18.44724a89.json"
+		},
+		{
+			"id": "hands-on-fine-tuning-vlms-19",
+			"file": "hands-on-fine-tuning-vlms-19.4634bbd7.json"
+		},
+		{
+			"id": "hands-on-fine-tuning-vlms-20",
+			"file": "hands-on-fine-tuning-vlms-20.dadc3010.json"
+		},
+		{
+			"id": "hands-on-fine-tuning-vlms-21",
+			"file": "hands-on-fine-tuning-vlms-21.6821911f.json"
+		}
+	],
+	"groups": [
+		{
+			"id": "introduction-to-vision-language-models",
+			"title": "Introduction to Vision Language Models",
+			"sectionIds": [
+				"introduction-to-vision-language-models-01",
+				"introduction-to-vision-language-models-02",
+				"introduction-to-vision-language-models-03",
+				"introduction-to-vision-language-models-04"
+			]
+		},
+		{
+			"id": "using-pretrained-vlms",
+			"title": "Using Pretrained VLMs",
+			"sectionIds": [
+				"using-pretrained-vlms-01",
+				"using-pretrained-vlms-02",
+				"using-pretrained-vlms-03",
+				"using-pretrained-vlms-04",
+				"using-pretrained-vlms-05",
+				"using-pretrained-vlms-06",
+				"using-pretrained-vlms-07",
+				"using-pretrained-vlms-08"
+			]
+		},
+		{
+			"id": "fine-tuning-vlms",
+			"title": "Fine-Tuning VLMs",
+			"sectionIds": [
+				"fine-tuning-vlms-01",
+				"fine-tuning-vlms-02",
+				"fine-tuning-vlms-03",
+				"fine-tuning-vlms-04",
+				"fine-tuning-vlms-05",
+				"fine-tuning-vlms-06",
+				"fine-tuning-vlms-07"
+			]
+		},
+		{
+			"id": "hands-on-fine-tuning-vlms",
+			"title": "Hands-On Fine-Tuning VLMs",
+			"sectionIds": [
+				"hands-on-fine-tuning-vlms-01",
+				"hands-on-fine-tuning-vlms-02",
+				"hands-on-fine-tuning-vlms-03",
+				"hands-on-fine-tuning-vlms-04",
+				"hands-on-fine-tuning-vlms-05",
+				"hands-on-fine-tuning-vlms-06",
+				"hands-on-fine-tuning-vlms-07",
+				"hands-on-fine-tuning-vlms-08",
+				"hands-on-fine-tuning-vlms-09",
+				"hands-on-fine-tuning-vlms-10",
+				"hands-on-fine-tuning-vlms-11",
+				"hands-on-fine-tuning-vlms-12",
+				"hands-on-fine-tuning-vlms-13",
+				"hands-on-fine-tuning-vlms-14",
+				"hands-on-fine-tuning-vlms-15",
+				"hands-on-fine-tuning-vlms-16",
+				"hands-on-fine-tuning-vlms-17",
+				"hands-on-fine-tuning-vlms-18",
+				"hands-on-fine-tuning-vlms-19",
+				"hands-on-fine-tuning-vlms-20",
+				"hands-on-fine-tuning-vlms-21"
+			]
+		}
+	]
+}

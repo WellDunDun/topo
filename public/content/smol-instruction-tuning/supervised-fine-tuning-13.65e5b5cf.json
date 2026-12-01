@@ -1,0 +1,1559 @@
+{
+	"id": "supervised-fine-tuning-13",
+	"title": "Logged metrics",
+	"text": "Trackio will serve an application with the metrics from training that looks like this: Interactive example Logged metrics While training and evaluating we record the following reward metrics: global_step: The total number of optimizer steps taken so far. epoch: The current epoch number, based on dataset iteration. num_tokens: The total number of tokens processed so far. loss: The average cross-entropy loss computed over non-masked tokens in the current logging interval. entropy: The average entropy of the model's predicted token distribution over non-masked tokens. mean_token_accuracy: The proportion of non-masked tokens for which the model’s top-1 prediction matches the ground truth token. learning_rate: The current learning rate, which may change dynamically if a scheduler is used. grad_norm: The L2 norm of the gradients, computed before gradient clipping. Expected dataset type and format SFT supports both language modeling and prompt-completion datasets. The [ SFTTrainer ] is compatible with both standard and conversational dataset formats. When provided with a conversational dataset, the trainer will automatically apply the chat template to the dataset.",
+	"code": "# Standard language modeling\n{\"text\": \"The sky is blue.\"}\n\n# Conversational language modeling\n{\"messages\": [{\"role\": \"user\", \"content\": \"What color is the sky?\"},\n              {\"role\": \"assistant\", \"content\": \"It is blue.\"}]}\n\n# Standard prompt-completion\n{\"prompt\": \"The sky is\",\n \"completion\": \" blue.\"}\n\n# Conversational prompt-completion\n{\"prompt\": [{\"role\": \"user\", \"content\": \"What color is the sky?\"}],\n \"completion\": [{\"role\": \"assistant\", \"content\": \"It is blue.\"}]}",
+	"resources": [
+		{
+			"label": "Interactive example",
+			"url": "https://trl-lib-trackio.hf.space/?project=trl-documentation&metrics=train/loss,train/mean_token_accuracy,train/num_tokens&sidebar=hidden"
+		},
+		{
+			"label": "language modeling",
+			"url": "https://huggingface.co/docs/trl/dataset_formats#language-modeling"
+		},
+		{
+			"label": "prompt-completion",
+			"url": "https://github.com/huggingface/smol-course/blob/b712705327d1204353a1209e991334d441b4de7e/units/en/unit1/%5Bdataset_formats%5D(https:/huggingface.co/docs/trl/dataset_formats)#prompt-completion"
+		},
+		{
+			"label": "standard",
+			"url": "https://github.com/huggingface/smol-course/blob/b712705327d1204353a1209e991334d441b4de7e/units/en/unit1/%5Bdataset_formats%5D(https:/huggingface.co/docs/trl/dataset_formats)#standard"
+		},
+		{
+			"label": "conversational",
+			"url": "https://github.com/huggingface/smol-course/blob/b712705327d1204353a1209e991334d441b4de7e/units/en/unit1/%5Bdataset_formats%5D(https:/huggingface.co/docs/trl/dataset_formats)#conversational"
+		}
+	],
+	"contentHash": "8c9760dc3458d25d",
+	"wordTimings": [
+		{
+			"word": "Trackio",
+			"start": 0.275,
+			"end": 0.9
+		},
+		{
+			"word": "will",
+			"start": 0.9,
+			"end": 1.088
+		},
+		{
+			"word": "serve",
+			"start": 1.088,
+			"end": 1.338
+		},
+		{
+			"word": "an",
+			"start": 1.338,
+			"end": 1.425
+		},
+		{
+			"word": "application",
+			"start": 1.425,
+			"end": 2.488
+		},
+		{
+			"word": "with",
+			"start": 2.488,
+			"end": 2.638
+		},
+		{
+			"word": "the",
+			"start": 2.638,
+			"end": 2.725
+		},
+		{
+			"word": "metrics",
+			"start": 2.725,
+			"end": 3.2
+		},
+		{
+			"word": "from",
+			"start": 3.2,
+			"end": 3.4
+		},
+		{
+			"word": "training",
+			"start": 3.4,
+			"end": 3.825
+		},
+		{
+			"word": "that",
+			"start": 3.825,
+			"end": 4
+		},
+		{
+			"word": "looks",
+			"start": 4,
+			"end": 4.238
+		},
+		{
+			"word": "like",
+			"start": 4.238,
+			"end": 4.45
+		},
+		{
+			"word": "this:",
+			"start": 4.45,
+			"end": 5.15
+		},
+		{
+			"word": "Interactive",
+			"start": 5.67,
+			"end": 6.258,
+			"paragraphBreak": true
+		},
+		{
+			"word": "example",
+			"start": 6.258,
+			"end": 6.995
+		},
+		{
+			"word": "Logged",
+			"start": 7.765,
+			"end": 8.065,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "metrics",
+			"start": 8.065,
+			"end": 8.89,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "While",
+			"start": 9.51,
+			"end": 9.723,
+			"paragraphBreak": true
+		},
+		{
+			"word": "training",
+			"start": 9.723,
+			"end": 10.285
+		},
+		{
+			"word": "and",
+			"start": 10.285,
+			"end": 10.397
+		},
+		{
+			"word": "evaluating",
+			"start": 10.397,
+			"end": 11.348
+		},
+		{
+			"word": "we",
+			"start": 11.348,
+			"end": 11.51
+		},
+		{
+			"word": "record",
+			"start": 11.51,
+			"end": 11.898
+		},
+		{
+			"word": "the",
+			"start": 11.898,
+			"end": 11.997
+		},
+		{
+			"word": "following",
+			"start": 11.997,
+			"end": 12.46
+		},
+		{
+			"word": "reward",
+			"start": 12.46,
+			"end": 12.835
+		},
+		{
+			"word": "metrics:",
+			"start": 12.835,
+			"end": 13.785
+		},
+		{
+			"word": "global_step:",
+			"start": 14.28,
+			"end": 15.28,
+			"style": {
+				"code": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "The",
+			"start": 15.28,
+			"end": 15.418
+		},
+		{
+			"word": "total",
+			"start": 15.418,
+			"end": 15.805
+		},
+		{
+			"word": "number",
+			"start": 15.805,
+			"end": 16.043
+		},
+		{
+			"word": "of",
+			"start": 16.043,
+			"end": 16.168
+		},
+		{
+			"word": "optimizer",
+			"start": 16.168,
+			"end": 16.78
+		},
+		{
+			"word": "steps",
+			"start": 16.78,
+			"end": 17.155
+		},
+		{
+			"word": "taken",
+			"start": 17.155,
+			"end": 17.505
+		},
+		{
+			"word": "so",
+			"start": 17.505,
+			"end": 17.718
+		},
+		{
+			"word": "far.",
+			"start": 17.718,
+			"end": 18.455
+		},
+		{
+			"word": "epoch:",
+			"start": 18.975,
+			"end": 19.5,
+			"style": {
+				"code": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "The",
+			"start": 19.5,
+			"end": 19.6
+		},
+		{
+			"word": "current",
+			"start": 19.6,
+			"end": 19.925
+		},
+		{
+			"word": "epoch",
+			"start": 19.925,
+			"end": 20.225
+		},
+		{
+			"word": "number,",
+			"start": 20.225,
+			"end": 20.875
+		},
+		{
+			"word": "based",
+			"start": 20.875,
+			"end": 21.188
+		},
+		{
+			"word": "on",
+			"start": 21.188,
+			"end": 21.375
+		},
+		{
+			"word": "dataset",
+			"start": 21.375,
+			"end": 21.863
+		},
+		{
+			"word": "iteration.",
+			"start": 21.863,
+			"end": 22.95
+		},
+		{
+			"word": "num_tokens:",
+			"start": 23.47,
+			"end": 24.495,
+			"style": {
+				"code": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "The",
+			"start": 24.495,
+			"end": 24.595
+		},
+		{
+			"word": "total",
+			"start": 24.595,
+			"end": 24.945
+		},
+		{
+			"word": "number",
+			"start": 24.945,
+			"end": 25.183
+		},
+		{
+			"word": "of",
+			"start": 25.183,
+			"end": 25.27
+		},
+		{
+			"word": "tokens",
+			"start": 25.27,
+			"end": 25.67
+		},
+		{
+			"word": "processed",
+			"start": 25.67,
+			"end": 26.195
+		},
+		{
+			"word": "so",
+			"start": 26.195,
+			"end": 26.408
+		},
+		{
+			"word": "far.",
+			"start": 26.408,
+			"end": 27.17
+		},
+		{
+			"word": "loss:",
+			"start": 27.74,
+			"end": 28.39,
+			"style": {
+				"code": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "The",
+			"start": 28.39,
+			"end": 28.553
+		},
+		{
+			"word": "average",
+			"start": 28.553,
+			"end": 28.94
+		},
+		{
+			"word": "cross-entropy",
+			"start": 28.94,
+			"end": 29.615
+		},
+		{
+			"word": "loss",
+			"start": 29.615,
+			"end": 29.94
+		},
+		{
+			"word": "computed",
+			"start": 29.94,
+			"end": 30.415
+		},
+		{
+			"word": "over",
+			"start": 30.415,
+			"end": 30.678
+		},
+		{
+			"word": "non-masked",
+			"start": 30.678,
+			"end": 31.34
+		},
+		{
+			"word": "tokens",
+			"start": 31.34,
+			"end": 32.215
+		},
+		{
+			"word": "in",
+			"start": 32.215,
+			"end": 32.328
+		},
+		{
+			"word": "the",
+			"start": 32.328,
+			"end": 32.415
+		},
+		{
+			"word": "current",
+			"start": 32.415,
+			"end": 32.74
+		},
+		{
+			"word": "logging",
+			"start": 32.74,
+			"end": 33.078
+		},
+		{
+			"word": "interval.",
+			"start": 33.078,
+			"end": 33.915
+		},
+		{
+			"word": "entropy:",
+			"start": 34.41,
+			"end": 35.185,
+			"style": {
+				"code": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "The",
+			"start": 35.185,
+			"end": 35.348
+		},
+		{
+			"word": "average",
+			"start": 35.348,
+			"end": 35.773
+		},
+		{
+			"word": "entropy",
+			"start": 35.773,
+			"end": 36.173
+		},
+		{
+			"word": "of",
+			"start": 36.173,
+			"end": 36.247
+		},
+		{
+			"word": "the",
+			"start": 36.247,
+			"end": 36.335
+		},
+		{
+			"word": "model's",
+			"start": 36.335,
+			"end": 37.048
+		},
+		{
+			"word": "predicted",
+			"start": 37.048,
+			"end": 37.548
+		},
+		{
+			"word": "token",
+			"start": 37.548,
+			"end": 37.935
+		},
+		{
+			"word": "distribution",
+			"start": 37.935,
+			"end": 38.848
+		},
+		{
+			"word": "over",
+			"start": 38.848,
+			"end": 39.122
+		},
+		{
+			"word": "non-masked",
+			"start": 39.122,
+			"end": 39.76
+		},
+		{
+			"word": "tokens.",
+			"start": 39.76,
+			"end": 40.735
+		},
+		{
+			"word": "mean_token_accuracy:",
+			"start": 41.255,
+			"end": 42.88,
+			"style": {
+				"code": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "The",
+			"start": 42.88,
+			"end": 42.98
+		},
+		{
+			"word": "proportion",
+			"start": 42.98,
+			"end": 43.58
+		},
+		{
+			"word": "of",
+			"start": 43.58,
+			"end": 43.743
+		},
+		{
+			"word": "non-masked",
+			"start": 43.743,
+			"end": 44.43
+		},
+		{
+			"word": "tokens",
+			"start": 44.43,
+			"end": 45.268
+		},
+		{
+			"word": "for",
+			"start": 45.268,
+			"end": 45.393
+		},
+		{
+			"word": "which",
+			"start": 45.393,
+			"end": 45.58
+		},
+		{
+			"word": "the",
+			"start": 45.58,
+			"end": 45.68
+		},
+		{
+			"word": "model’s",
+			"start": 45.68,
+			"end": 46.118
+		},
+		{
+			"word": "top-1",
+			"start": 46.118,
+			"end": 46.63
+		},
+		{
+			"word": "prediction",
+			"start": 46.63,
+			"end": 47.33
+		},
+		{
+			"word": "matches",
+			"start": 47.33,
+			"end": 47.805
+		},
+		{
+			"word": "the",
+			"start": 47.805,
+			"end": 47.905
+		},
+		{
+			"word": "ground",
+			"start": 47.905,
+			"end": 48.255
+		},
+		{
+			"word": "truth",
+			"start": 48.255,
+			"end": 48.53
+		},
+		{
+			"word": "token.",
+			"start": 48.53,
+			"end": 49.405
+		},
+		{
+			"word": "learning_rate:",
+			"start": 49.95,
+			"end": 50.975,
+			"style": {
+				"code": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "The",
+			"start": 50.975,
+			"end": 51.113
+		},
+		{
+			"word": "current",
+			"start": 51.113,
+			"end": 51.475
+		},
+		{
+			"word": "learning",
+			"start": 51.475,
+			"end": 51.8
+		},
+		{
+			"word": "rate,",
+			"start": 51.8,
+			"end": 52.275
+		},
+		{
+			"word": "which",
+			"start": 52.275,
+			"end": 52.475
+		},
+		{
+			"word": "may",
+			"start": 52.475,
+			"end": 52.663
+		},
+		{
+			"word": "change",
+			"start": 52.663,
+			"end": 53
+		},
+		{
+			"word": "dynamically",
+			"start": 53,
+			"end": 53.763
+		},
+		{
+			"word": "if",
+			"start": 53.763,
+			"end": 53.888
+		},
+		{
+			"word": "a",
+			"start": 53.888,
+			"end": 53.95
+		},
+		{
+			"word": "scheduler",
+			"start": 53.95,
+			"end": 54.45
+		},
+		{
+			"word": "is",
+			"start": 54.45,
+			"end": 54.6
+		},
+		{
+			"word": "used.",
+			"start": 54.6,
+			"end": 55.4
+		},
+		{
+			"word": "grad_norm:",
+			"start": 55.895,
+			"end": 56.82,
+			"style": {
+				"code": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "The",
+			"start": 56.82,
+			"end": 56.982
+		},
+		{
+			"word": "L2",
+			"start": 56.982,
+			"end": 57.47
+		},
+		{
+			"word": "norm",
+			"start": 57.47,
+			"end": 57.707
+		},
+		{
+			"word": "of",
+			"start": 57.707,
+			"end": 57.783
+		},
+		{
+			"word": "the",
+			"start": 57.783,
+			"end": 57.87
+		},
+		{
+			"word": "gradients,",
+			"start": 57.87,
+			"end": 58.695
+		},
+		{
+			"word": "computed",
+			"start": 58.695,
+			"end": 59.22
+		},
+		{
+			"word": "before",
+			"start": 59.22,
+			"end": 59.595
+		},
+		{
+			"word": "gradient",
+			"start": 59.595,
+			"end": 59.995
+		},
+		{
+			"word": "clipping.",
+			"start": 59.995,
+			"end": 60.82
+		},
+		{
+			"word": "Expected",
+			"start": 61.315,
+			"end": 61.815,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "dataset",
+			"start": 61.815,
+			"end": 62.24,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "type",
+			"start": 62.24,
+			"end": 62.603,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "and",
+			"start": 62.603,
+			"end": 62.74,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "format",
+			"start": 62.74,
+			"end": 63.415,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "SFT",
+			"start": 64.06,
+			"end": 64.697,
+			"paragraphBreak": true
+		},
+		{
+			"word": "supports",
+			"start": 64.697,
+			"end": 65.185
+		},
+		{
+			"word": "both",
+			"start": 65.185,
+			"end": 65.447
+		},
+		{
+			"word": "language",
+			"start": 65.447,
+			"end": 65.935
+		},
+		{
+			"word": "modeling",
+			"start": 65.935,
+			"end": 66.572
+		},
+		{
+			"word": "and",
+			"start": 66.572,
+			"end": 66.76
+		},
+		{
+			"word": "prompt-completion",
+			"start": 66.76,
+			"end": 67.56
+		},
+		{
+			"word": "datasets.",
+			"start": 67.56,
+			"end": 68.798
+		},
+		{
+			"word": "The",
+			"start": 68.798,
+			"end": 68.985
+		},
+		{
+			"word": "[",
+			"start": 68.985,
+			"end": 69.06
+		},
+		{
+			"word": "SFTTrainer",
+			"start": 69.06,
+			"end": 70.273,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "]",
+			"start": 70.273,
+			"end": 70.36
+		},
+		{
+			"word": "is",
+			"start": 70.36,
+			"end": 70.51
+		},
+		{
+			"word": "compatible",
+			"start": 70.51,
+			"end": 71.21
+		},
+		{
+			"word": "with",
+			"start": 71.21,
+			"end": 71.385
+		},
+		{
+			"word": "both",
+			"start": 71.385,
+			"end": 71.66
+		},
+		{
+			"word": "standard",
+			"start": 71.66,
+			"end": 72.51
+		},
+		{
+			"word": "and",
+			"start": 72.51,
+			"end": 72.748
+		},
+		{
+			"word": "conversational",
+			"start": 72.748,
+			"end": 73.56
+		},
+		{
+			"word": "dataset",
+			"start": 73.56,
+			"end": 74.035
+		},
+		{
+			"word": "formats.",
+			"start": 74.035,
+			"end": 75.11
+		},
+		{
+			"word": "When",
+			"start": 75.11,
+			"end": 75.26
+		},
+		{
+			"word": "provided",
+			"start": 75.26,
+			"end": 75.748
+		},
+		{
+			"word": "with",
+			"start": 75.748,
+			"end": 75.873
+		},
+		{
+			"word": "a",
+			"start": 75.873,
+			"end": 75.935
+		},
+		{
+			"word": "conversational",
+			"start": 75.935,
+			"end": 76.735
+		},
+		{
+			"word": "dataset,",
+			"start": 76.735,
+			"end": 77.585
+		},
+		{
+			"word": "the",
+			"start": 77.585,
+			"end": 77.685
+		},
+		{
+			"word": "trainer",
+			"start": 77.685,
+			"end": 78.11
+		},
+		{
+			"word": "will",
+			"start": 78.11,
+			"end": 78.335
+		},
+		{
+			"word": "automatically",
+			"start": 78.335,
+			"end": 79.135
+		},
+		{
+			"word": "apply",
+			"start": 79.135,
+			"end": 80.01
+		},
+		{
+			"word": "the",
+			"start": 80.605,
+			"end": 80.718
+		},
+		{
+			"word": "chat",
+			"start": 80.718,
+			"end": 81.005
+		},
+		{
+			"word": "template",
+			"start": 81.005,
+			"end": 81.405
+		},
+		{
+			"word": "to",
+			"start": 81.405,
+			"end": 81.493
+		},
+		{
+			"word": "the",
+			"start": 81.493,
+			"end": 81.58
+		},
+		{
+			"word": "dataset.",
+			"start": 81.58,
+			"end": 82.53
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-standard-language-modeli-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Standard language modeling",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-text-the-sky-is-blue-1": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "{",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"text\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"The sky is blue.\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "}",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-2": {
+					"parts": {
+						"auto-line-2-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-2-empty"
+					]
+				},
+				"auto-conversational-language--3": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Conversational language modeling",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-messages-role-user-conte-4": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "{",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"messages\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": [{",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"role\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"user\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ", ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"content\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"What color is the sky?\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "},",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-role-assistant-content-i-5": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "              {",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"role\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"assistant\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ", ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"content\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"It is blue.\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "}]}",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-6": {
+					"parts": {
+						"auto-line-6-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-6-empty"
+					]
+				},
+				"auto-standard-prompt-completi-7": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Standard prompt-completion",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-prompt-the-sky-is-8": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "{",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"prompt\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"The sky is\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-completion-blue-9": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"completion\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\" blue.\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "}",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-10": {
+					"parts": {
+						"auto-line-10-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-10-empty"
+					]
+				},
+				"auto-conversational-prompt-co-11": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Conversational prompt-completion",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-prompt-role-user-content-12": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "{",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"prompt\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": [{",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"role\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"user\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ", ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"content\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"What color is the sky?\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "}],",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-completion-role-assistan-13": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"completion\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": [{",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"role\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"assistant\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ", ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"content\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"It is blue.\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "}]}",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-standard-language-modeli-0",
+					"auto-text-the-sky-is-blue-1",
+					"auto-line-2",
+					"auto-conversational-language--3",
+					"auto-messages-role-user-conte-4",
+					"auto-role-assistant-content-i-5",
+					"auto-line-6",
+					"auto-standard-prompt-completi-7",
+					"auto-prompt-the-sky-is-8",
+					"auto-completion-blue-9",
+					"auto-line-10",
+					"auto-conversational-prompt-co-11",
+					"auto-prompt-role-user-content-12",
+					"auto-completion-role-assistan-13"
+				],
+				"state": {
+					"auto-standard-language-modeli-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-text-the-sky-is-blue-1": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-2": {
+						"parts": {
+							"auto-line-2-empty": true
+						},
+						"entering": true
+					},
+					"auto-conversational-language--3": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-messages-role-user-conte-4": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-role-assistant-content-i-5": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-6": {
+						"parts": {
+							"auto-line-6-empty": true
+						},
+						"entering": true
+					},
+					"auto-standard-prompt-completi-7": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-prompt-the-sky-is-8": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-completion-blue-9": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-10": {
+						"parts": {
+							"auto-line-10-empty": true
+						},
+						"entering": true
+					},
+					"auto-conversational-prompt-co-11": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-prompt-role-user-content-12": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-completion-role-assistan-13": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 168
+	},
+	"groupId": "supervised-fine-tuning",
+	"groupTitle": "Supervised Fine-Tuning",
+	"isFirstInGroup": false,
+	"audioFile": "supervised-fine-tuning-13.c6730ac4.webm"
+}

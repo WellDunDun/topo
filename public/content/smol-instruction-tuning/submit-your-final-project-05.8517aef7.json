@@ -1,0 +1,377 @@
+{
+	"id": "submit-your-final-project-05",
+	"title": "Wait for the PR to be merged",
+	"text": "This will help us to reproduce your model evaluation before we add it to the leaderboard. Wait for the PR to be merged Once the PR is merged, your model will be added to the leaderboard! You can check the leaderboard here. Test your knowledge You’ve completed the unit — great work! Now put your learning to the test by taking the quiz.",
+	"code": "",
+	"resources": [
+		{
+			"label": "here",
+			"url": "https://huggingface.co/spaces/smol-course/leaderboard"
+		},
+		{
+			"label": "quiz",
+			"url": "https://huggingface.co/spaces/smol-course/unit_1_quiz"
+		}
+	],
+	"contentHash": "734093be4dfd882b",
+	"wordTimings": [
+		{
+			"word": "This",
+			"start": 0.275,
+			"end": 0.475
+		},
+		{
+			"word": "will",
+			"start": 0.475,
+			"end": 0.6
+		},
+		{
+			"word": "help",
+			"start": 0.6,
+			"end": 0.838
+		},
+		{
+			"word": "us",
+			"start": 0.838,
+			"end": 1.025
+		},
+		{
+			"word": "to",
+			"start": 1.025,
+			"end": 1.15
+		},
+		{
+			"word": "reproduce",
+			"start": 1.15,
+			"end": 1.75
+		},
+		{
+			"word": "your",
+			"start": 1.75,
+			"end": 1.913
+		},
+		{
+			"word": "model",
+			"start": 1.913,
+			"end": 2.3
+		},
+		{
+			"word": "evaluation",
+			"start": 2.3,
+			"end": 3.4
+		},
+		{
+			"word": "before",
+			"start": 3.4,
+			"end": 3.8
+		},
+		{
+			"word": "we",
+			"start": 3.8,
+			"end": 3.988
+		},
+		{
+			"word": "add",
+			"start": 3.988,
+			"end": 4.2
+		},
+		{
+			"word": "it",
+			"start": 4.2,
+			"end": 4.325
+		},
+		{
+			"word": "to",
+			"start": 4.325,
+			"end": 4.413
+		},
+		{
+			"word": "the",
+			"start": 4.413,
+			"end": 4.5
+		},
+		{
+			"word": "leaderboard.",
+			"start": 4.5,
+			"end": 5.525
+		},
+		{
+			"word": "Wait",
+			"start": 6.02,
+			"end": 6.22,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "for",
+			"start": 6.22,
+			"end": 6.333,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "the",
+			"start": 6.333,
+			"end": 6.42,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "PR",
+			"start": 6.42,
+			"end": 6.795,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "to",
+			"start": 6.795,
+			"end": 6.883,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "be",
+			"start": 6.883,
+			"end": 7.02,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "merged",
+			"start": 7.02,
+			"end": 7.62,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Once",
+			"start": 8.265,
+			"end": 8.54,
+			"paragraphBreak": true
+		},
+		{
+			"word": "the",
+			"start": 8.54,
+			"end": 8.64
+		},
+		{
+			"word": "PR",
+			"start": 8.64,
+			"end": 9.04
+		},
+		{
+			"word": "is",
+			"start": 9.04,
+			"end": 9.19
+		},
+		{
+			"word": "merged,",
+			"start": 9.19,
+			"end": 9.84
+		},
+		{
+			"word": "your",
+			"start": 9.84,
+			"end": 10.04
+		},
+		{
+			"word": "model",
+			"start": 10.04,
+			"end": 10.403
+		},
+		{
+			"word": "will",
+			"start": 10.403,
+			"end": 10.503
+		},
+		{
+			"word": "be",
+			"start": 10.503,
+			"end": 10.653
+		},
+		{
+			"word": "added",
+			"start": 10.653,
+			"end": 10.965
+		},
+		{
+			"word": "to",
+			"start": 10.965,
+			"end": 11.053
+		},
+		{
+			"word": "the",
+			"start": 11.053,
+			"end": 11.14
+		},
+		{
+			"word": "leaderboard!",
+			"start": 11.14,
+			"end": 12.178
+		},
+		{
+			"word": "You",
+			"start": 12.178,
+			"end": 12.315
+		},
+		{
+			"word": "can",
+			"start": 12.315,
+			"end": 12.503
+		},
+		{
+			"word": "check",
+			"start": 12.503,
+			"end": 12.765
+		},
+		{
+			"word": "the",
+			"start": 12.765,
+			"end": 12.865
+		},
+		{
+			"word": "leaderboard",
+			"start": 12.865,
+			"end": 13.39
+		},
+		{
+			"word": "here.",
+			"start": 13.39,
+			"end": 14.04
+		},
+		{
+			"word": "Test",
+			"start": 14.585,
+			"end": 14.823,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "your",
+			"start": 14.823,
+			"end": 14.935,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "knowledge",
+			"start": 14.935,
+			"end": 15.785,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "You’ve",
+			"start": 16.28,
+			"end": 16.455,
+			"paragraphBreak": true
+		},
+		{
+			"word": "completed",
+			"start": 16.455,
+			"end": 16.943
+		},
+		{
+			"word": "the",
+			"start": 16.943,
+			"end": 17.043
+		},
+		{
+			"word": "unit",
+			"start": 17.043,
+			"end": 17.48,
+			"suffix": ""
+		},
+		{
+			"word": "—",
+			"start": 17.48,
+			"end": 17.555
+		},
+		{
+			"word": "great",
+			"start": 17.555,
+			"end": 17.83
+		},
+		{
+			"word": "work!",
+			"start": 17.83,
+			"end": 18.592
+		},
+		{
+			"word": "Now",
+			"start": 18.592,
+			"end": 18.83
+		},
+		{
+			"word": "put",
+			"start": 18.83,
+			"end": 18.967
+		},
+		{
+			"word": "your",
+			"start": 18.967,
+			"end": 19.08
+		},
+		{
+			"word": "learning",
+			"start": 19.08,
+			"end": 19.43
+		},
+		{
+			"word": "to",
+			"start": 19.43,
+			"end": 19.518
+		},
+		{
+			"word": "the",
+			"start": 19.518,
+			"end": 19.605
+		},
+		{
+			"word": "test",
+			"start": 19.605,
+			"end": 20.03
+		},
+		{
+			"word": "by",
+			"start": 20.03,
+			"end": 20.205
+		},
+		{
+			"word": "taking",
+			"start": 20.205,
+			"end": 20.568
+		},
+		{
+			"word": "the",
+			"start": 20.568,
+			"end": 20.655
+		},
+		{
+			"word": "quiz.",
+			"start": 20.655,
+			"end": 21.505
+		}
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 63
+	},
+	"groupId": "submit-your-final-project",
+	"groupTitle": "Submit your final project!",
+	"isFirstInGroup": false,
+	"audioFile": "submit-your-final-project-05.2bcaf1d1.webm"
+}

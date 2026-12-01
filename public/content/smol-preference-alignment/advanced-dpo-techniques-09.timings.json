@@ -1,0 +1,91 @@
+{
+	"wordTimings": [
+		{
+			"index": 0,
+			"word": "Monitor",
+			"start": 0.3,
+			"end": 0.688
+		},
+		{
+			"index": 1,
+			"word": "Your",
+			"start": 0.688,
+			"end": 0.825
+		},
+		{
+			"index": 2,
+			"word": "Training",
+			"start": 0.825,
+			"end": 1.2
+		},
+		{
+			"index": 3,
+			"word": "Job",
+			"start": 1.2,
+			"end": 1.75
+		},
+		{
+			"index": 4,
+			"word": "Track",
+			"start": 2.52,
+			"end": 2.758
+		},
+		{
+			"index": 5,
+			"word": "your",
+			"start": 2.758,
+			"end": 2.87
+		},
+		{
+			"index": 6,
+			"word": "DPO",
+			"start": 2.87,
+			"end": 3.37
+		},
+		{
+			"index": 7,
+			"word": "training",
+			"start": 3.37,
+			"end": 3.72
+		},
+		{
+			"index": 8,
+			"word": "progress",
+			"start": 3.72,
+			"end": 4.495
+		},
+		{
+			"index": 9,
+			"word": "using",
+			"start": 4.495,
+			"end": 4.808
+		},
+		{
+			"index": 10,
+			"word": "the",
+			"start": 4.808,
+			"end": 4.933
+		},
+		{
+			"index": 11,
+			"word": "HF",
+			"start": 4.933,
+			"end": 5.395
+		},
+		{
+			"index": 12,
+			"word": "Jobs",
+			"start": 5.395,
+			"end": 5.795
+		},
+		{
+			"index": 13,
+			"word": "CLI:",
+			"start": 5.795,
+			"end": 6.77
+		}
+	],
+	"textHash": "424618c019f18788",
+	"wordCount": 14,
+	"source": "generated"
+}

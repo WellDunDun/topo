@@ -1,0 +1,1603 @@
+{
+	"wordTimings": [
+		{
+			"index": 0,
+			"word": "Introduction",
+			"start": 0.275,
+			"end": 1.088
+		},
+		{
+			"index": 1,
+			"word": "to",
+			"start": 1.088,
+			"end": 1.225
+		},
+		{
+			"index": 2,
+			"word": "Vision",
+			"start": 1.225,
+			"end": 1.55
+		},
+		{
+			"index": 3,
+			"word": "Language",
+			"start": 1.55,
+			"end": 1.95
+		},
+		{
+			"index": 4,
+			"word": "Models",
+			"start": 1.95,
+			"end": 2.675
+		},
+		{
+			"index": 5,
+			"word": "Vision",
+			"start": 3.345,
+			"end": 3.67
+		},
+		{
+			"index": 6,
+			"word": "Language",
+			"start": 3.67,
+			"end": 4.095
+		},
+		{
+			"index": 7,
+			"word": "Models",
+			"start": 4.095,
+			"end": 4.733
+		},
+		{
+			"index": 8,
+			"word": "(VLMs)",
+			"start": 4.733,
+			"end": 5.87
+		},
+		{
+			"index": 9,
+			"word": "can",
+			"start": 5.87,
+			"end": 5.983
+		},
+		{
+			"index": 10,
+			"word": "understand",
+			"start": 5.983,
+			"end": 6.545
+		},
+		{
+			"index": 11,
+			"word": "both",
+			"start": 6.545,
+			"end": 6.795
+		},
+		{
+			"index": 12,
+			"word": "images",
+			"start": 6.795,
+			"end": 7.333
+		},
+		{
+			"index": 13,
+			"word": "and",
+			"start": 7.333,
+			"end": 7.508
+		},
+		{
+			"index": 14,
+			"word": "text",
+			"start": 7.508,
+			"end": 7.983
+		},
+		{
+			"index": 15,
+			"word": "simultaneously,",
+			"start": 7.983,
+			"end": 9.408
+		},
+		{
+			"index": 16,
+			"word": "enabling",
+			"start": 9.408,
+			"end": 9.933
+		},
+		{
+			"index": 17,
+			"word": "tasks",
+			"start": 9.933,
+			"end": 10.42
+		},
+		{
+			"index": 18,
+			"word": "like",
+			"start": 10.42,
+			"end": 10.645
+		},
+		{
+			"index": 19,
+			"word": "image",
+			"start": 10.645,
+			"end": 10.945
+		},
+		{
+			"index": 20,
+			"word": "captioning,",
+			"start": 10.945,
+			"end": 11.833
+		},
+		{
+			"index": 21,
+			"word": "visual",
+			"start": 11.833,
+			"end": 12.22
+		},
+		{
+			"index": 22,
+			"word": "question",
+			"start": 12.22,
+			"end": 12.67
+		},
+		{
+			"index": 23,
+			"word": "answering,",
+			"start": 12.67,
+			"end": 13.433
+		},
+		{
+			"index": 24,
+			"word": "and",
+			"start": 13.433,
+			"end": 13.633
+		},
+		{
+			"index": 25,
+			"word": "multimodal",
+			"start": 13.633,
+			"end": 14.345
+		},
+		{
+			"index": 26,
+			"word": "reasoning.",
+			"start": 14.345,
+			"end": 15.52
+		},
+		{
+			"index": 27,
+			"word": "Just",
+			"start": 15.52,
+			"end": 15.782
+		},
+		{
+			"index": 28,
+			"word": "like",
+			"start": 15.782,
+			"end": 16.008
+		},
+		{
+			"index": 29,
+			"word": "LLMs,",
+			"start": 16.008,
+			"end": 17.058
+		},
+		{
+			"index": 30,
+			"word": "VLMs",
+			"start": 17.058,
+			"end": 17.795
+		},
+		{
+			"index": 31,
+			"word": "are",
+			"start": 17.795,
+			"end": 17.895
+		},
+		{
+			"index": 32,
+			"word": "trained",
+			"start": 17.895,
+			"end": 18.208
+		},
+		{
+			"index": 33,
+			"word": "to",
+			"start": 18.208,
+			"end": 18.295
+		},
+		{
+			"index": 34,
+			"word": "predict",
+			"start": 18.295,
+			"end": 18.658
+		},
+		{
+			"index": 35,
+			"word": "the",
+			"start": 18.658,
+			"end": 18.745
+		},
+		{
+			"index": 36,
+			"word": "next",
+			"start": 18.745,
+			"end": 19.02
+		},
+		{
+			"index": 37,
+			"word": "token",
+			"start": 19.02,
+			"end": 19.62
+		},
+		{
+			"index": 38,
+			"word": "—",
+			"start": 19.62,
+			"end": 19.695
+		},
+		{
+			"index": 39,
+			"word": "but",
+			"start": 19.695,
+			"end": 20.145
+		},
+		{
+			"index": 40,
+			"word": "with",
+			"start": 20.69,
+			"end": 20.778
+		},
+		{
+			"index": 41,
+			"word": "the",
+			"start": 20.778,
+			"end": 20.903
+		},
+		{
+			"index": 42,
+			"word": "added",
+			"start": 20.903,
+			"end": 21.203
+		},
+		{
+			"index": 43,
+			"word": "ability",
+			"start": 21.203,
+			"end": 21.69
+		},
+		{
+			"index": 44,
+			"word": "to",
+			"start": 21.69,
+			"end": 21.79
+		},
+		{
+			"index": 45,
+			"word": "process",
+			"start": 21.79,
+			"end": 22.303
+		},
+		{
+			"index": 46,
+			"word": "visual",
+			"start": 22.303,
+			"end": 22.678
+		},
+		{
+			"index": 47,
+			"word": "information.",
+			"start": 22.678,
+			"end": 23.878
+		},
+		{
+			"index": 48,
+			"word": "For",
+			"start": 23.878,
+			"end": 24.028
+		},
+		{
+			"index": 49,
+			"word": "example,",
+			"start": 24.028,
+			"end": 24.89
+		},
+		{
+			"index": 50,
+			"word": "HuggingFaceTB/SmolVLM2-2.2B-Base",
+			"start": 24.89,
+			"end": 29.44
+		},
+		{
+			"index": 51,
+			"word": "is",
+			"start": 29.44,
+			"end": 29.553
+		},
+		{
+			"index": 52,
+			"word": "a",
+			"start": 29.553,
+			"end": 29.653
+		},
+		{
+			"index": 53,
+			"word": "base",
+			"start": 29.653,
+			"end": 30.078
+		},
+		{
+			"index": 54,
+			"word": "VLM",
+			"start": 30.078,
+			"end": 30.59
+		},
+		{
+			"index": 55,
+			"word": "model,",
+			"start": 30.59,
+			"end": 31.365
+		},
+		{
+			"index": 56,
+			"word": "while",
+			"start": 31.365,
+			"end": 31.565
+		},
+		{
+			"index": 57,
+			"word": "HuggingFaceTB/SmolVLM2-2.2B-Instruct",
+			"start": 31.565,
+			"end": 36.328
+		},
+		{
+			"index": 58,
+			"word": "is",
+			"start": 36.328,
+			"end": 36.49
+		},
+		{
+			"index": 59,
+			"word": "instruction-tuned",
+			"start": 36.49,
+			"end": 37.44
+		},
+		{
+			"index": 60,
+			"word": "for",
+			"start": 37.44,
+			"end": 37.615
+		},
+		{
+			"index": 61,
+			"word": "chat-like",
+			"start": 37.615,
+			"end": 38.053
+		},
+		{
+			"index": 62,
+			"word": "interactions",
+			"start": 38.053,
+			"end": 38.728
+		},
+		{
+			"index": 63,
+			"word": "with",
+			"start": 38.728,
+			"end": 38.865
+		},
+		{
+			"index": 64,
+			"word": "users.",
+			"start": 38.865,
+			"end": 39.79
+		},
+		{
+			"index": 65,
+			"word": "In",
+			"start": 40.31,
+			"end": 40.41
+		},
+		{
+			"index": 66,
+			"word": "this",
+			"start": 40.41,
+			"end": 40.61
+		},
+		{
+			"index": 67,
+			"word": "unit,",
+			"start": 40.61,
+			"end": 41.01
+		},
+		{
+			"index": 68,
+			"word": "we",
+			"start": 41.01,
+			"end": 41.16
+		},
+		{
+			"index": 69,
+			"word": "will",
+			"start": 41.16,
+			"end": 41.285
+		},
+		{
+			"index": 70,
+			"word": "explore",
+			"start": 41.285,
+			"end": 41.785
+		},
+		{
+			"index": 71,
+			"word": "how",
+			"start": 41.785,
+			"end": 41.985
+		},
+		{
+			"index": 72,
+			"word": "these",
+			"start": 41.985,
+			"end": 42.21
+		},
+		{
+			"index": 73,
+			"word": "models",
+			"start": 42.21,
+			"end": 42.585
+		},
+		{
+			"index": 74,
+			"word": "are",
+			"start": 42.585,
+			"end": 42.735
+		},
+		{
+			"index": 75,
+			"word": "built,",
+			"start": 42.735,
+			"end": 43.435
+		},
+		{
+			"index": 76,
+			"word": "how",
+			"start": 43.435,
+			"end": 43.635
+		},
+		{
+			"index": 77,
+			"word": "they",
+			"start": 43.635,
+			"end": 43.81
+		},
+		{
+			"index": 78,
+			"word": "work,",
+			"start": 43.81,
+			"end": 44.398
+		},
+		{
+			"index": 79,
+			"word": "and,",
+			"start": 44.398,
+			"end": 44.585
+		},
+		{
+			"index": 80,
+			"word": "most",
+			"start": 44.585,
+			"end": 44.835
+		},
+		{
+			"index": 81,
+			"word": "importantly,",
+			"start": 44.835,
+			"end": 45.848
+		},
+		{
+			"index": 82,
+			"word": "how",
+			"start": 45.848,
+			"end": 46.035
+		},
+		{
+			"index": 83,
+			"word": "you",
+			"start": 46.035,
+			"end": 46.135
+		},
+		{
+			"index": 84,
+			"word": "can",
+			"start": 46.135,
+			"end": 46.348
+		},
+		{
+			"index": 85,
+			"word": "use",
+			"start": 46.348,
+			"end": 46.71
+		},
+		{
+			"index": 86,
+			"word": "and",
+			"start": 46.71,
+			"end": 46.835
+		},
+		{
+			"index": 87,
+			"word": "adapt",
+			"start": 46.835,
+			"end": 47.198
+		},
+		{
+			"index": 88,
+			"word": "them",
+			"start": 47.198,
+			"end": 47.385
+		},
+		{
+			"index": 89,
+			"word": "for",
+			"start": 47.385,
+			"end": 47.497
+		},
+		{
+			"index": 90,
+			"word": "your",
+			"start": 47.497,
+			"end": 47.635
+		},
+		{
+			"index": 91,
+			"word": "own",
+			"start": 47.635,
+			"end": 47.885
+		},
+		{
+			"index": 92,
+			"word": "projects.",
+			"start": 47.885,
+			"end": 48.935
+		},
+		{
+			"index": 93,
+			"word": "Tip",
+			"start": 49.53,
+			"end": 49.98
+		},
+		{
+			"index": 94,
+			"word": "By",
+			"start": 50.7,
+			"end": 50.838
+		},
+		{
+			"index": 95,
+			"word": "the",
+			"start": 50.838,
+			"end": 50.975
+		},
+		{
+			"index": 96,
+			"word": "end",
+			"start": 50.975,
+			"end": 51.163
+		},
+		{
+			"index": 97,
+			"word": "of",
+			"start": 51.163,
+			"end": 51.238
+		},
+		{
+			"index": 98,
+			"word": "this",
+			"start": 51.238,
+			"end": 51.4
+		},
+		{
+			"index": 99,
+			"word": "unit,",
+			"start": 51.4,
+			"end": 52.025
+		},
+		{
+			"index": 100,
+			"word": "you’ll",
+			"start": 52.025,
+			"end": 52.213
+		},
+		{
+			"index": 101,
+			"word": "fine-tune",
+			"start": 52.213,
+			"end": 52.825
+		},
+		{
+			"index": 102,
+			"word": "a",
+			"start": 52.825,
+			"end": 52.938
+		},
+		{
+			"index": 103,
+			"word": "VLM",
+			"start": 52.938,
+			"end": 53.738
+		},
+		{
+			"index": 104,
+			"word": "using",
+			"start": 53.738,
+			"end": 54.038
+		},
+		{
+			"index": 105,
+			"word": "the",
+			"start": 54.038,
+			"end": 54.15
+		},
+		{
+			"index": 106,
+			"word": "same",
+			"start": 54.15,
+			"end": 54.5
+		},
+		{
+			"index": 107,
+			"word": "techniques",
+			"start": 54.5,
+			"end": 55.05
+		},
+		{
+			"index": 108,
+			"word": "you’ve",
+			"start": 55.05,
+			"end": 55.225
+		},
+		{
+			"index": 109,
+			"word": "already",
+			"start": 55.225,
+			"end": 55.6
+		},
+		{
+			"index": 110,
+			"word": "learned",
+			"start": 55.6,
+			"end": 55.975
+		},
+		{
+			"index": 111,
+			"word": "in",
+			"start": 55.975,
+			"end": 56.125
+		},
+		{
+			"index": 112,
+			"word": "previous",
+			"start": 56.125,
+			"end": 56.55
+		},
+		{
+			"index": 113,
+			"word": "units",
+			"start": 56.55,
+			"end": 57.213
+		},
+		{
+			"index": 114,
+			"word": "(like",
+			"start": 57.213,
+			"end": 57.475
+		},
+		{
+			"index": 115,
+			"word": "SFT).",
+			"start": 57.475,
+			"end": 58.675
+		},
+		{
+			"index": 116,
+			"word": "As",
+			"start": 58.675,
+			"end": 58.875
+		},
+		{
+			"index": 117,
+			"word": "ever,",
+			"start": 58.875,
+			"end": 59.375
+		},
+		{
+			"index": 118,
+			"word": "this",
+			"start": 59.375,
+			"end": 59.575
+		},
+		{
+			"index": 119,
+			"word": "unit",
+			"start": 59.575,
+			"end": 59.85
+		},
+		{
+			"index": 120,
+			"word": "is",
+			"start": 59.85,
+			"end": 60
+		},
+		{
+			"index": 121,
+			"word": "smol",
+			"start": 60,
+			"end": 60.45
+		},
+		{
+			"index": 122,
+			"word": "but",
+			"start": 60.45,
+			"end": 60.638
+		},
+		{
+			"index": 123,
+			"word": "fast!",
+			"start": 60.638,
+			"end": 61.525
+		},
+		{
+			"index": 124,
+			"word": "If",
+			"start": 61.995,
+			"end": 62.17
+		},
+		{
+			"index": 125,
+			"word": "you’re",
+			"start": 62.17,
+			"end": 62.295
+		},
+		{
+			"index": 126,
+			"word": "looking",
+			"start": 62.295,
+			"end": 62.62
+		},
+		{
+			"index": 127,
+			"word": "for",
+			"start": 62.62,
+			"end": 62.745
+		},
+		{
+			"index": 128,
+			"word": "a",
+			"start": 62.745,
+			"end": 62.857
+		},
+		{
+			"index": 129,
+			"word": "deeper",
+			"start": 62.857,
+			"end": 63.22
+		},
+		{
+			"index": 130,
+			"word": "dive",
+			"start": 63.22,
+			"end": 63.607
+		},
+		{
+			"index": 131,
+			"word": "into",
+			"start": 63.607,
+			"end": 63.795
+		},
+		{
+			"index": 132,
+			"word": "computer",
+			"start": 63.795,
+			"end": 64.245
+		},
+		{
+			"index": 133,
+			"word": "vision,",
+			"start": 64.245,
+			"end": 65.058
+		},
+		{
+			"index": 134,
+			"word": "check",
+			"start": 65.058,
+			"end": 65.295
+		},
+		{
+			"index": 135,
+			"word": "out",
+			"start": 65.295,
+			"end": 65.483
+		},
+		{
+			"index": 136,
+			"word": "The",
+			"start": 65.483,
+			"end": 65.57
+		},
+		{
+			"index": 137,
+			"word": "Community",
+			"start": 65.57,
+			"end": 66.145
+		},
+		{
+			"index": 138,
+			"word": "Computer",
+			"start": 66.145,
+			"end": 66.57
+		},
+		{
+			"index": 139,
+			"word": "Vision",
+			"start": 66.57,
+			"end": 66.895
+		},
+		{
+			"index": 140,
+			"word": "Course.",
+			"start": 66.895,
+			"end": 67.72
+		},
+		{
+			"index": 141,
+			"word": "After",
+			"start": 68.215,
+			"end": 68.49
+		},
+		{
+			"index": 142,
+			"word": "completing",
+			"start": 68.49,
+			"end": 68.99
+		},
+		{
+			"index": 143,
+			"word": "this",
+			"start": 68.99,
+			"end": 69.165
+		},
+		{
+			"index": 144,
+			"word": "unit",
+			"start": 69.165,
+			"end": 69.703
+		},
+		{
+			"index": 145,
+			"word": "(and",
+			"start": 69.703,
+			"end": 69.878
+		},
+		{
+			"index": 146,
+			"word": "the",
+			"start": 69.878,
+			"end": 69.965
+		},
+		{
+			"index": 147,
+			"word": "assignment),",
+			"start": 69.965,
+			"end": 70.99
+		},
+		{
+			"index": 148,
+			"word": "don’t",
+			"start": 70.99,
+			"end": 71.265
+		},
+		{
+			"index": 149,
+			"word": "forget",
+			"start": 71.265,
+			"end": 71.565
+		},
+		{
+			"index": 150,
+			"word": "to",
+			"start": 71.565,
+			"end": 71.69
+		},
+		{
+			"index": 151,
+			"word": "test",
+			"start": 71.69,
+			"end": 71.953
+		},
+		{
+			"index": 152,
+			"word": "your",
+			"start": 71.953,
+			"end": 72.065
+		},
+		{
+			"index": 153,
+			"word": "knowledge",
+			"start": 72.065,
+			"end": 72.477
+		},
+		{
+			"index": 154,
+			"word": "with",
+			"start": 72.477,
+			"end": 72.602
+		},
+		{
+			"index": 155,
+			"word": "the",
+			"start": 72.602,
+			"end": 72.69
+		},
+		{
+			"index": 156,
+			"word": "quiz!",
+			"start": 72.69,
+			"end": 73.54
+		},
+		{
+			"index": 157,
+			"word": "What",
+			"start": 74.035,
+			"end": 74.148
+		},
+		{
+			"index": 158,
+			"word": "are",
+			"start": 74.148,
+			"end": 74.235
+		},
+		{
+			"index": 159,
+			"word": "Vision",
+			"start": 74.235,
+			"end": 74.585
+		},
+		{
+			"index": 160,
+			"word": "Language",
+			"start": 74.585,
+			"end": 75.01
+		},
+		{
+			"index": 161,
+			"word": "Models?",
+			"start": 75.01,
+			"end": 75.885
+		},
+		{
+			"index": 162,
+			"word": "VLMs",
+			"start": 76.43,
+			"end": 77.08
+		},
+		{
+			"index": 163,
+			"word": "process",
+			"start": 77.08,
+			"end": 77.83
+		},
+		{
+			"index": 164,
+			"word": "image",
+			"start": 77.83,
+			"end": 78.318
+		},
+		{
+			"index": 165,
+			"word": "alongside",
+			"start": 78.318,
+			"end": 78.968
+		},
+		{
+			"index": 166,
+			"word": "text",
+			"start": 78.968,
+			"end": 79.33
+		},
+		{
+			"index": 167,
+			"word": "to",
+			"start": 79.33,
+			"end": 79.48
+		},
+		{
+			"index": 168,
+			"word": "enable",
+			"start": 79.48,
+			"end": 79.943
+		},
+		{
+			"index": 169,
+			"word": "tasks",
+			"start": 79.943,
+			"end": 80.48
+		},
+		{
+			"index": 170,
+			"word": "like",
+			"start": 80.48,
+			"end": 80.718
+		},
+		{
+			"index": 171,
+			"word": "image",
+			"start": 80.718,
+			"end": 81.08
+		},
+		{
+			"index": 172,
+			"word": "captioning,",
+			"start": 81.08,
+			"end": 82.093
+		},
+		{
+			"index": 173,
+			"word": "visual",
+			"start": 82.093,
+			"end": 82.48
+		},
+		{
+			"index": 174,
+			"word": "question",
+			"start": 82.48,
+			"end": 82.93
+		},
+		{
+			"index": 175,
+			"word": "answering,",
+			"start": 82.93,
+			"end": 83.768
+		},
+		{
+			"index": 176,
+			"word": "and",
+			"start": 83.768,
+			"end": 83.943
+		},
+		{
+			"index": 177,
+			"word": "multimodal",
+			"start": 83.943,
+			"end": 84.655
+		},
+		{
+			"index": 178,
+			"word": "reasoning.",
+			"start": 84.655,
+			"end": 85.605
+		},
+		{
+			"index": 179,
+			"word": "A",
+			"start": 86.1,
+			"end": 86.188
+		},
+		{
+			"index": 180,
+			"word": "typical",
+			"start": 86.188,
+			"end": 86.675
+		},
+		{
+			"index": 181,
+			"word": "VLM",
+			"start": 86.675,
+			"end": 87.325
+		},
+		{
+			"index": 182,
+			"word": "architecture",
+			"start": 87.325,
+			"end": 88.275
+		},
+		{
+			"index": 183,
+			"word": "consists",
+			"start": 88.275,
+			"end": 88.85
+		},
+		{
+			"index": 184,
+			"word": "of",
+			"start": 88.85,
+			"end": 88.938
+		},
+		{
+			"index": 185,
+			"word": "an",
+			"start": 88.938,
+			"end": 89.075
+		},
+		{
+			"index": 186,
+			"word": "image",
+			"start": 89.075,
+			"end": 89.475
+		},
+		{
+			"index": 187,
+			"word": "encoder",
+			"start": 89.475,
+			"end": 90.013
+		},
+		{
+			"index": 188,
+			"word": "to",
+			"start": 90.013,
+			"end": 90.175
+		},
+		{
+			"index": 189,
+			"word": "extract",
+			"start": 90.175,
+			"end": 90.738
+		},
+		{
+			"index": 190,
+			"word": "visual",
+			"start": 90.738,
+			"end": 91.125
+		},
+		{
+			"index": 191,
+			"word": "features,",
+			"start": 91.125,
+			"end": 92.075
+		},
+		{
+			"index": 192,
+			"word": "a",
+			"start": 92.075,
+			"end": 92.175
+		},
+		{
+			"index": 193,
+			"word": "projection",
+			"start": 92.175,
+			"end": 92.75
+		},
+		{
+			"index": 194,
+			"word": "layer",
+			"start": 92.75,
+			"end": 93.138
+		},
+		{
+			"index": 195,
+			"word": "to",
+			"start": 93.138,
+			"end": 93.3
+		},
+		{
+			"index": 196,
+			"word": "align",
+			"start": 93.3,
+			"end": 93.713
+		},
+		{
+			"index": 197,
+			"word": "visual",
+			"start": 93.713,
+			"end": 94.213
+		},
+		{
+			"index": 198,
+			"word": "and",
+			"start": 94.213,
+			"end": 94.363
+		},
+		{
+			"index": 199,
+			"word": "textual",
+			"start": 94.363,
+			"end": 94.875
+		},
+		{
+			"index": 200,
+			"word": "representations,",
+			"start": 94.875,
+			"end": 96.325
+		},
+		{
+			"index": 201,
+			"word": "and",
+			"start": 96.325,
+			"end": 96.45
+		},
+		{
+			"index": 202,
+			"word": "a",
+			"start": 96.45,
+			"end": 96.563
+		},
+		{
+			"index": 203,
+			"word": "language",
+			"start": 96.563,
+			"end": 97
+		},
+		{
+			"index": 204,
+			"word": "model",
+			"start": 97,
+			"end": 97.375
+		},
+		{
+			"index": 205,
+			"word": "to",
+			"start": 97.375,
+			"end": 97.5
+		},
+		{
+			"index": 206,
+			"word": "process",
+			"start": 97.5,
+			"end": 98.138
+		},
+		{
+			"index": 207,
+			"word": "or",
+			"start": 98.138,
+			"end": 98.313
+		},
+		{
+			"index": 208,
+			"word": "generate",
+			"start": 98.313,
+			"end": 98.775
+		},
+		{
+			"index": 209,
+			"word": "text.",
+			"start": 98.775,
+			"end": 99.775
+		},
+		{
+			"index": 210,
+			"word": "This",
+			"start": 99.775,
+			"end": 100.025
+		},
+		{
+			"index": 211,
+			"word": "allows",
+			"start": 100.025,
+			"end": 100.425
+		},
+		{
+			"index": 212,
+			"word": "the",
+			"start": 100.425,
+			"end": 100.525
+		},
+		{
+			"index": 213,
+			"word": "model",
+			"start": 100.525,
+			"end": 100.9
+		},
+		{
+			"index": 214,
+			"word": "to",
+			"start": 100.9,
+			"end": 101.05
+		},
+		{
+			"index": 215,
+			"word": "establish",
+			"start": 101.05,
+			"end": 102.05
+		},
+		{
+			"index": 216,
+			"word": "connections",
+			"start": 102.67,
+			"end": 103.295
+		},
+		{
+			"index": 217,
+			"word": "between",
+			"start": 103.295,
+			"end": 103.67
+		},
+		{
+			"index": 218,
+			"word": "visual",
+			"start": 103.67,
+			"end": 104.045
+		},
+		{
+			"index": 219,
+			"word": "elements",
+			"start": 104.045,
+			"end": 104.795
+		},
+		{
+			"index": 220,
+			"word": "and",
+			"start": 104.795,
+			"end": 104.945
+		},
+		{
+			"index": 221,
+			"word": "language",
+			"start": 104.945,
+			"end": 105.345
+		},
+		{
+			"index": 222,
+			"word": "concepts.",
+			"start": 105.345,
+			"end": 106.395
+		},
+		{
+			"index": 223,
+			"word": "VLMs",
+			"start": 106.94,
+			"end": 107.902
+		},
+		{
+			"index": 224,
+			"word": "can",
+			"start": 107.902,
+			"end": 108.053
+		},
+		{
+			"index": 225,
+			"word": "be",
+			"start": 108.053,
+			"end": 108.203
+		},
+		{
+			"index": 226,
+			"word": "used",
+			"start": 108.203,
+			"end": 108.615
+		},
+		{
+			"index": 227,
+			"word": "in",
+			"start": 108.615,
+			"end": 108.765
+		},
+		{
+			"index": 228,
+			"word": "different",
+			"start": 108.765,
+			"end": 109.065
+		},
+		{
+			"index": 229,
+			"word": "configurations",
+			"start": 109.065,
+			"end": 110.203
+		},
+		{
+			"index": 230,
+			"word": "depending",
+			"start": 110.203,
+			"end": 110.703
+		},
+		{
+			"index": 231,
+			"word": "on",
+			"start": 110.703,
+			"end": 110.803
+		},
+		{
+			"index": 232,
+			"word": "the",
+			"start": 110.803,
+			"end": 110.89
+		},
+		{
+			"index": 233,
+			"word": "use",
+			"start": 110.89,
+			"end": 111.14
+		},
+		{
+			"index": 234,
+			"word": "case.",
+			"start": 111.14,
+			"end": 112.065
+		},
+		{
+			"index": 235,
+			"word": "Base",
+			"start": 112.065,
+			"end": 112.415
+		},
+		{
+			"index": 236,
+			"word": "models",
+			"start": 112.415,
+			"end": 112.878
+		},
+		{
+			"index": 237,
+			"word": "handle",
+			"start": 112.878,
+			"end": 113.277
+		},
+		{
+			"index": 238,
+			"word": "general",
+			"start": 113.277,
+			"end": 113.74
+		},
+		{
+			"index": 239,
+			"word": "vision-language",
+			"start": 113.74,
+			"end": 114.44
+		},
+		{
+			"index": 240,
+			"word": "tasks,",
+			"start": 114.44,
+			"end": 115.29
+		},
+		{
+			"index": 241,
+			"word": "while",
+			"start": 115.29,
+			"end": 115.527
+		},
+		{
+			"index": 242,
+			"word": "chat-optimized",
+			"start": 115.527,
+			"end": 116.415
+		},
+		{
+			"index": 243,
+			"word": "variants",
+			"start": 116.415,
+			"end": 117.053
+		},
+		{
+			"index": 244,
+			"word": "support",
+			"start": 117.053,
+			"end": 117.49
+		},
+		{
+			"index": 245,
+			"word": "conversational",
+			"start": 117.49,
+			"end": 118.253
+		},
+		{
+			"index": 246,
+			"word": "interactions.",
+			"start": 118.253,
+			"end": 119.553
+		},
+		{
+			"index": 247,
+			"word": "Some",
+			"start": 119.553,
+			"end": 119.84
+		},
+		{
+			"index": 248,
+			"word": "models",
+			"start": 119.84,
+			"end": 120.265
+		},
+		{
+			"index": 249,
+			"word": "include",
+			"start": 120.265,
+			"end": 120.665
+		},
+		{
+			"index": 250,
+			"word": "additional",
+			"start": 120.665,
+			"end": 121.165
+		},
+		{
+			"index": 251,
+			"word": "components",
+			"start": 121.165,
+			"end": 121.74
+		},
+		{
+			"index": 252,
+			"word": "for",
+			"start": 121.74,
+			"end": 122.34
+		},
+		{
+			"index": 253,
+			"word": "grounding",
+			"start": 123.06,
+			"end": 123.485
+		},
+		{
+			"index": 254,
+			"word": "predictions",
+			"start": 123.485,
+			"end": 124.11
+		},
+		{
+			"index": 255,
+			"word": "in",
+			"start": 124.11,
+			"end": 124.26
+		},
+		{
+			"index": 256,
+			"word": "visual",
+			"start": 124.26,
+			"end": 124.635
+		},
+		{
+			"index": 257,
+			"word": "evidence",
+			"start": 124.635,
+			"end": 125.51
+		},
+		{
+			"index": 258,
+			"word": "or",
+			"start": 125.51,
+			"end": 125.697
+		},
+		{
+			"index": 259,
+			"word": "specializing",
+			"start": 125.697,
+			"end": 126.485
+		},
+		{
+			"index": 260,
+			"word": "in",
+			"start": 126.485,
+			"end": 126.635
+		},
+		{
+			"index": 261,
+			"word": "specific",
+			"start": 126.635,
+			"end": 127.135
+		},
+		{
+			"index": 262,
+			"word": "tasks",
+			"start": 127.135,
+			"end": 127.773
+		},
+		{
+			"index": 263,
+			"word": "like",
+			"start": 127.773,
+			"end": 128.023
+		},
+		{
+			"index": 264,
+			"word": "object",
+			"start": 128.023,
+			"end": 128.422
+		},
+		{
+			"index": 265,
+			"word": "detection.",
+			"start": 128.422,
+			"end": 129.41
+		}
+	],
+	"textHash": "0c59f338cab6657b",
+	"wordCount": 266,
+	"source": "generated"
+}

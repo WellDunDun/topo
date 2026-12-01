@@ -1,0 +1,1032 @@
+{
+	"id": "lora-and-peft-05",
+	"title": "Basic Merging Implementation",
+	"text": "Basic Merging Implementation After training a LoRA adapter, you can merge the adapter weights back into the base model. Here's how to do it:",
+	"code": "import torch\nfrom transformers import AutoModelForCausalLM\nfrom peft import PeftModel\n\n# 1. Load the base model\nbase_model = AutoModelForCausalLM.from_pretrained(\n    \"base_model_name\",\n    dtype=torch.bfloat16,\n    device_map=\"auto\"\n)\n\n# 2. Load the PEFT model with adapter\npeft_model = PeftModel.from_pretrained(\n    base_model,\n    \"path/to/adapter\",\n    dtype=torch.bfloat16\n)\n\n# 3. Merge adapter weights with base model\ntry:\n    merged_model = peft_model.merge_and_unload()\nexcept RuntimeError as e:\n    print(f\"Merging failed: {e}\")\n    # Implement fallback strategy or memory optimization\n\n# 4. Save the merged model\nmerged_model.save_pretrained(\"path/to/save/merged_model\")",
+	"contentHash": "b1dcf33f14abb040",
+	"wordTimings": [
+		{
+			"word": "Basic",
+			"start": 0.275,
+			"end": 0.675,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Merging",
+			"start": 0.675,
+			"end": 1.013,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Implementation",
+			"start": 1.013,
+			"end": 2.05,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "After",
+			"start": 2.645,
+			"end": 2.92,
+			"paragraphBreak": true
+		},
+		{
+			"word": "training",
+			"start": 2.92,
+			"end": 3.295
+		},
+		{
+			"word": "a",
+			"start": 3.295,
+			"end": 3.395
+		},
+		{
+			"word": "LoRA",
+			"start": 3.395,
+			"end": 3.795
+		},
+		{
+			"word": "adapter,",
+			"start": 3.795,
+			"end": 4.545
+		},
+		{
+			"word": "you",
+			"start": 4.545,
+			"end": 4.695
+		},
+		{
+			"word": "can",
+			"start": 4.695,
+			"end": 4.895
+		},
+		{
+			"word": "merge",
+			"start": 4.895,
+			"end": 5.183
+		},
+		{
+			"word": "the",
+			"start": 5.183,
+			"end": 5.32
+		},
+		{
+			"word": "adapter",
+			"start": 5.32,
+			"end": 5.82
+		},
+		{
+			"word": "weights",
+			"start": 5.82,
+			"end": 6.12
+		},
+		{
+			"word": "back",
+			"start": 6.12,
+			"end": 6.358
+		},
+		{
+			"word": "into",
+			"start": 6.358,
+			"end": 6.533
+		},
+		{
+			"word": "the",
+			"start": 6.533,
+			"end": 6.62
+		},
+		{
+			"word": "base",
+			"start": 6.62,
+			"end": 6.92
+		},
+		{
+			"word": "model.",
+			"start": 6.92,
+			"end": 7.783
+		},
+		{
+			"word": "Here's",
+			"start": 7.783,
+			"end": 8.095
+		},
+		{
+			"word": "how",
+			"start": 8.095,
+			"end": 8.233
+		},
+		{
+			"word": "to",
+			"start": 8.233,
+			"end": 8.32
+		},
+		{
+			"word": "do",
+			"start": 8.32,
+			"end": 8.508
+		},
+		{
+			"word": "it:",
+			"start": 8.508,
+			"end": 9.095
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-import-torch-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "import",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " torch",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-from-transformers-import-1": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "from",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " transformers ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "import",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " AutoModelForCausalLM",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-from-peft-import-peftmod-2": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "from",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " peft ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "import",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " PeftModel",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-3": {
+					"parts": {
+						"auto-line-3-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-3-empty"
+					]
+				},
+				"auto-1-load-the-base-model-4": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# 1. Load the base model",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-base-model-automodelforc-5": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "base_model ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " AutoModelForCausalLM.from_pretrained(",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-base-model-name-6": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"base_model_name\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-dtype-torch-bfloat16-7": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    dtype",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "torch.bfloat16,",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-device-map-auto-8": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    device_map",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "\"auto\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-9": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-10": {
+					"parts": {
+						"auto-line-10-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-10-empty"
+					]
+				},
+				"auto-2-load-the-peft-model-wi-11": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# 2. Load the PEFT model with adapter",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-peft-model-peftmodel-fro-12": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "peft_model ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " PeftModel.from_pretrained(",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-base-model-13": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    base_model,",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-path-to-adapter-14": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"path/to/adapter\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-dtype-torch-bfloat16-15": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    dtype",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "torch.bfloat16",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-16": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-17": {
+					"parts": {
+						"auto-line-17-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-17-empty"
+					]
+				},
+				"auto-3-merge-adapter-weights--18": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# 3. Merge adapter weights with base model",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-try-19": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "try",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": ":",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-merged-model-peft-model--20": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    merged_model ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " peft_model.merge_and_unload()",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-except-runtimeerror-as-e-21": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "except",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "RuntimeError",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "as",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " e:",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-print-f-merging-failed-e-22": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "print",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "f",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "\"Merging failed: ",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "{",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "e",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "}",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-implement-fallback-strat-23": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "# Implement fallback strategy or memory optimization",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-24": {
+					"parts": {
+						"auto-line-24-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-24-empty"
+					]
+				},
+				"auto-4-save-the-merged-model-25": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# 4. Save the merged model",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-merged-model-save-pretra-26": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "merged_model.save_pretrained(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"path/to/save/merged_model\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-import-torch-0",
+					"auto-from-transformers-import-1",
+					"auto-from-peft-import-peftmod-2",
+					"auto-line-3",
+					"auto-1-load-the-base-model-4",
+					"auto-base-model-automodelforc-5",
+					"auto-base-model-name-6",
+					"auto-dtype-torch-bfloat16-7",
+					"auto-device-map-auto-8",
+					"auto-line-9",
+					"auto-line-10",
+					"auto-2-load-the-peft-model-wi-11",
+					"auto-peft-model-peftmodel-fro-12",
+					"auto-base-model-13",
+					"auto-path-to-adapter-14",
+					"auto-dtype-torch-bfloat16-15",
+					"auto-line-16",
+					"auto-line-17",
+					"auto-3-merge-adapter-weights--18",
+					"auto-try-19",
+					"auto-merged-model-peft-model--20",
+					"auto-except-runtimeerror-as-e-21",
+					"auto-print-f-merging-failed-e-22",
+					"auto-implement-fallback-strat-23",
+					"auto-line-24",
+					"auto-4-save-the-merged-model-25",
+					"auto-merged-model-save-pretra-26"
+				],
+				"state": {
+					"auto-import-torch-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-from-transformers-import-1": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-from-peft-import-peftmod-2": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-3": {
+						"parts": {
+							"auto-line-3-empty": true
+						},
+						"entering": true
+					},
+					"auto-1-load-the-base-model-4": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-base-model-automodelforc-5": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-base-model-name-6": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-dtype-torch-bfloat16-7": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-device-map-auto-8": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-9": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-10": {
+						"parts": {
+							"auto-line-10-empty": true
+						},
+						"entering": true
+					},
+					"auto-2-load-the-peft-model-wi-11": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-peft-model-peftmodel-fro-12": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-base-model-13": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-path-to-adapter-14": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-dtype-torch-bfloat16-15": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-16": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-17": {
+						"parts": {
+							"auto-line-17-empty": true
+						},
+						"entering": true
+					},
+					"auto-3-merge-adapter-weights--18": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-try-19": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-merged-model-peft-model--20": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-except-runtimeerror-as-e-21": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-print-f-merging-failed-e-22": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-implement-fallback-strat-23": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-24": {
+						"parts": {
+							"auto-line-24-empty": true
+						},
+						"entering": true
+					},
+					"auto-4-save-the-merged-model-25": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-merged-model-save-pretra-26": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 24
+	},
+	"groupId": "lora-and-peft",
+	"groupTitle": "LoRA and PEFT",
+	"isFirstInGroup": false,
+	"audioFile": "lora-and-peft-05.370da1b5.webm"
+}

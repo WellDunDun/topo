@@ -1,5 +1,6 @@
 import { createRootRoute, HeadContent, Scripts } from "@tanstack/react-router"
 import { useAudioUnlock } from "@/hooks/useAudioUnlock"
+import { PROJECT_DESCRIPTION, PROJECT_NAME, SITE_ORIGIN } from "@/lib/project"
 import { DefaultNotFoundComponent } from "../router"
 
 import "../styles.css"
@@ -9,92 +10,27 @@ const criticalCss = `html,body{background:#000;margin:0;color:#f1efe8}`
 export const Route = createRootRoute({
 	head: () => ({
 		meta: [
-			{
-				charSet: "utf-8",
-			},
-			{
-				name: "viewport",
-				content: "width=device-width, initial-scale=1",
-			},
-			{
-				name: "theme-color",
-				content: "#000000",
-			},
-			{
-				title: "effect.institute",
-			},
-			{
-				name: "description",
-				content: "Strange, semi-interactive lessons for learning Effect.",
-			},
-			{
-				property: "og:title",
-				content: "effect.institute",
-			},
-			{
-				property: "og:description",
-				content: "Strange, semi-interactive lessons for learning Effect.",
-			},
-			{
-				property: "og:url",
-				content: "https://www.effect.institute",
-			},
-			{
-				property: "og:site_name",
-				content: "effect.institute",
-			},
-			{
-				property: "og:locale",
-				content: "en_US",
-			},
-			{
-				property: "og:image",
-				content: "https://www.effect.institute/og/home.png",
-			},
-			{
-				property: "og:image:width",
-				content: "1200",
-			},
-			{
-				property: "og:image:height",
-				content: "630",
-			},
-			{
-				property: "og:image:alt",
-				content: "effect.institute - Interactive Effect Lessons",
-			},
-			{
-				property: "og:image:type",
-				content: "image/png",
-			},
-			{
-				property: "og:type",
-				content: "website",
-			},
-			{
-				name: "twitter:card",
-				content: "summary_large_image",
-			},
-			{
-				name: "twitter:site",
-				content: "@kitlangton",
-			},
-			{
-				name: "twitter:title",
-				content: "effect.institute",
-			},
-			{
-				name: "twitter:description",
-				content: "Strange, semi-interactive lessons for learning Effect.",
-			},
-			{
-				name: "twitter:image",
-				content: "https://www.effect.institute/og/home.png",
-			},
-			{
-				name: "twitter:url",
-				content: "https://www.effect.institute",
-			},
+			{ charSet: "utf-8" },
+			{ name: "viewport", content: "width=device-width, initial-scale=1" },
+			{ name: "theme-color", content: "#000000" },
+			{ title: PROJECT_NAME },
+			{ name: "description", content: PROJECT_DESCRIPTION },
+			{ property: "og:title", content: PROJECT_NAME },
+			{ property: "og:description", content: PROJECT_DESCRIPTION },
+			{ property: "og:site_name", content: PROJECT_NAME },
+			{ property: "og:type", content: "website" },
+			{ name: "twitter:title", content: PROJECT_NAME },
+			{ name: "twitter:description", content: PROJECT_DESCRIPTION },
+			...(SITE_ORIGIN
+				? [
+						{ property: "og:image", content: `${SITE_ORIGIN}/og/home.png` },
+						{ property: "og:image:width", content: "1200" },
+						{ property: "og:image:height", content: "630" },
+						{ property: "og:image:alt", content: PROJECT_NAME },
+						{ name: "twitter:card", content: "summary_large_image" },
+						{ name: "twitter:image", content: `${SITE_ORIGIN}/og/home.png` },
+					]
+				: []),
 		],
 		links: [
 			{

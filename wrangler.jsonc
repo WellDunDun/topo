@@ -2,9 +2,9 @@
   "$schema": "node_modules/wrangler/config-schema.json",
   // Top-level config is local/dev so a bare `wrangler deploy` can never touch production.
   // Production lives under `env.production` and deploys only via `bun run cf:deploy`
-  // with CONFIRM_PRODUCTION_DEPLOY=effect.institute.
+  // with CONFIRM_PRODUCTION_DEPLOY=fine-tune-along.
   // Routes are inheritable in Wrangler: never add routes or custom domains at the top level.
-  "name": "effect-institute-dev",
+  "name": "fine-tune-along-dev",
   "compatibility_date": "2026-05-25",
   "compatibility_flags": ["nodejs_compat"],
   "main": "src/worker.ts",
@@ -20,12 +20,9 @@
   },
   "env": {
     "production": {
-      "name": "effect-institute",
-      "workers_dev": true,
-      "routes": [
-        { "pattern": "www.effect.institute/*", "zone_name": "effect.institute" },
-        { "pattern": "effect.institute/*", "zone_name": "effect.institute" }
-      ]
+      "name": "fine-tune-along",
+      "workers_dev": false,
+      "routes": [{ "pattern": "smol.danielpetro.dev", "custom_domain": true }]
     }
   }
 }

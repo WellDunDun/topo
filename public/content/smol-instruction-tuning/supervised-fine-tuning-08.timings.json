@@ -1,0 +1,979 @@
+{
+	"wordTimings": [
+		{
+			"index": 0,
+			"word": "Understanding",
+			"start": 0.275,
+			"end": 0.875
+		},
+		{
+			"index": 1,
+			"word": "Loss",
+			"start": 0.875,
+			"end": 1.175
+		},
+		{
+			"index": 2,
+			"word": "Patterns",
+			"start": 1.175,
+			"end": 1.688
+		},
+		{
+			"index": 3,
+			"word": "in",
+			"start": 1.688,
+			"end": 1.8
+		},
+		{
+			"index": 4,
+			"word": "SFT",
+			"start": 1.8,
+			"end": 2.725
+		},
+		{
+			"index": 5,
+			"word": "Training",
+			"start": 3.345,
+			"end": 3.72
+		},
+		{
+			"index": 6,
+			"word": "loss",
+			"start": 3.72,
+			"end": 4.108
+		},
+		{
+			"index": 7,
+			"word": "typically",
+			"start": 4.108,
+			"end": 4.533
+		},
+		{
+			"index": 8,
+			"word": "follows",
+			"start": 4.533,
+			"end": 4.97
+		},
+		{
+			"index": 9,
+			"word": "three",
+			"start": 4.97,
+			"end": 5.32
+		},
+		{
+			"index": 10,
+			"word": "distinct",
+			"start": 5.32,
+			"end": 5.745
+		},
+		{
+			"index": 11,
+			"word": "phases,",
+			"start": 5.745,
+			"end": 6.77
+		},
+		{
+			"index": 12,
+			"word": "as",
+			"start": 6.77,
+			"end": 6.983
+		},
+		{
+			"index": 13,
+			"word": "illustrated",
+			"start": 6.983,
+			"end": 7.62
+		},
+		{
+			"index": 14,
+			"word": "in",
+			"start": 7.62,
+			"end": 7.708
+		},
+		{
+			"index": 15,
+			"word": "this",
+			"start": 7.708,
+			"end": 7.87
+		},
+		{
+			"index": 16,
+			"word": "example",
+			"start": 7.87,
+			"end": 8.633
+		},
+		{
+			"index": 17,
+			"word": "from",
+			"start": 8.633,
+			"end": 8.783
+		},
+		{
+			"index": 18,
+			"word": "the",
+			"start": 8.783,
+			"end": 8.87
+		},
+		{
+			"index": 19,
+			"word": "Hugging",
+			"start": 8.87,
+			"end": 9.233
+		},
+		{
+			"index": 20,
+			"word": "Face",
+			"start": 9.233,
+			"end": 9.683
+		},
+		{
+			"index": 21,
+			"word": "LLM",
+			"start": 9.683,
+			"end": 10.195
+		},
+		{
+			"index": 22,
+			"word": "Course:",
+			"start": 10.195,
+			"end": 11.045
+		},
+		{
+			"index": 23,
+			"word": "Initial",
+			"start": 11.54,
+			"end": 11.978
+		},
+		{
+			"index": 24,
+			"word": "Sharp",
+			"start": 11.978,
+			"end": 12.29
+		},
+		{
+			"index": 25,
+			"word": "Drop:",
+			"start": 12.29,
+			"end": 13.028
+		},
+		{
+			"index": 26,
+			"word": "Rapid",
+			"start": 13.028,
+			"end": 13.39
+		},
+		{
+			"index": 27,
+			"word": "adaptation",
+			"start": 13.39,
+			"end": 14.115
+		},
+		{
+			"index": 28,
+			"word": "to",
+			"start": 14.115,
+			"end": 14.24
+		},
+		{
+			"index": 29,
+			"word": "new",
+			"start": 14.24,
+			"end": 14.415
+		},
+		{
+			"index": 30,
+			"word": "data",
+			"start": 14.415,
+			"end": 14.715
+		},
+		{
+			"index": 31,
+			"word": "distribution",
+			"start": 14.715,
+			"end": 15.69
+		},
+		{
+			"index": 32,
+			"word": "Gradual",
+			"start": 16.285,
+			"end": 16.735
+		},
+		{
+			"index": 33,
+			"word": "Stabilization:",
+			"start": 16.735,
+			"end": 17.923
+		},
+		{
+			"index": 34,
+			"word": "Learning",
+			"start": 17.923,
+			"end": 18.285
+		},
+		{
+			"index": 35,
+			"word": "rate",
+			"start": 18.285,
+			"end": 18.535
+		},
+		{
+			"index": 36,
+			"word": "slows",
+			"start": 18.535,
+			"end": 19.023
+		},
+		{
+			"index": 37,
+			"word": "as",
+			"start": 19.023,
+			"end": 19.185
+		},
+		{
+			"index": 38,
+			"word": "model",
+			"start": 19.185,
+			"end": 19.535
+		},
+		{
+			"index": 39,
+			"word": "fine-tunes",
+			"start": 19.535,
+			"end": 20.51
+		},
+		{
+			"index": 40,
+			"word": "Convergence:",
+			"start": 21.13,
+			"end": 22.168
+		},
+		{
+			"index": 41,
+			"word": "Loss",
+			"start": 22.168,
+			"end": 22.455
+		},
+		{
+			"index": 42,
+			"word": "values",
+			"start": 22.455,
+			"end": 22.855
+		},
+		{
+			"index": 43,
+			"word": "stabilize,",
+			"start": 22.855,
+			"end": 23.68
+		},
+		{
+			"index": 44,
+			"word": "indicating",
+			"start": 23.68,
+			"end": 24.205
+		},
+		{
+			"index": 45,
+			"word": "training",
+			"start": 24.205,
+			"end": 24.58
+		},
+		{
+			"index": 46,
+			"word": "completion",
+			"start": 24.58,
+			"end": 25.43
+		},
+		{
+			"index": 47,
+			"word": "Healthy",
+			"start": 26.025,
+			"end": 26.413
+		},
+		{
+			"index": 48,
+			"word": "Training",
+			"start": 26.413,
+			"end": 26.825
+		},
+		{
+			"index": 49,
+			"word": "Pattern:",
+			"start": 26.825,
+			"end": 27.8
+		},
+		{
+			"index": 50,
+			"word": "The",
+			"start": 27.8,
+			"end": 27.938
+		},
+		{
+			"index": 51,
+			"word": "key",
+			"start": 27.938,
+			"end": 28.2
+		},
+		{
+			"index": 52,
+			"word": "indicator",
+			"start": 28.2,
+			"end": 28.825
+		},
+		{
+			"index": 53,
+			"word": "of",
+			"start": 28.825,
+			"end": 28.925
+		},
+		{
+			"index": 54,
+			"word": "successful",
+			"start": 28.925,
+			"end": 29.525
+		},
+		{
+			"index": 55,
+			"word": "training",
+			"start": 29.525,
+			"end": 30.275
+		},
+		{
+			"index": 56,
+			"word": "is",
+			"start": 30.275,
+			"end": 30.413
+		},
+		{
+			"index": 57,
+			"word": "a",
+			"start": 30.413,
+			"end": 30.525
+		},
+		{
+			"index": 58,
+			"word": "small",
+			"start": 30.525,
+			"end": 30.925
+		},
+		{
+			"index": 59,
+			"word": "gap",
+			"start": 30.925,
+			"end": 31.25
+		},
+		{
+			"index": 60,
+			"word": "between",
+			"start": 31.25,
+			"end": 31.613
+		},
+		{
+			"index": 61,
+			"word": "training",
+			"start": 31.613,
+			"end": 32.163
+		},
+		{
+			"index": 62,
+			"word": "and",
+			"start": 32.163,
+			"end": 32.3
+		},
+		{
+			"index": 63,
+			"word": "validation",
+			"start": 32.3,
+			"end": 32.95
+		},
+		{
+			"index": 64,
+			"word": "loss,",
+			"start": 32.95,
+			"end": 33.838
+		},
+		{
+			"index": 65,
+			"word": "suggesting",
+			"start": 33.838,
+			"end": 34.4
+		},
+		{
+			"index": 66,
+			"word": "the",
+			"start": 34.4,
+			"end": 34.5
+		},
+		{
+			"index": 67,
+			"word": "model",
+			"start": 34.5,
+			"end": 34.938
+		},
+		{
+			"index": 68,
+			"word": "is",
+			"start": 34.938,
+			"end": 35.113
+		},
+		{
+			"index": 69,
+			"word": "learning",
+			"start": 35.113,
+			"end": 35.6
+		},
+		{
+			"index": 70,
+			"word": "generalizable",
+			"start": 35.6,
+			"end": 36.425
+		},
+		{
+			"index": 71,
+			"word": "patterns",
+			"start": 36.425,
+			"end": 37.238
+		},
+		{
+			"index": 72,
+			"word": "rather",
+			"start": 37.238,
+			"end": 37.65
+		},
+		{
+			"index": 73,
+			"word": "than",
+			"start": 37.65,
+			"end": 37.838
+		},
+		{
+			"index": 74,
+			"word": "memorizing",
+			"start": 37.838,
+			"end": 38.55
+		},
+		{
+			"index": 75,
+			"word": "specific",
+			"start": 38.55,
+			"end": 39.025
+		},
+		{
+			"index": 76,
+			"word": "examples.",
+			"start": 39.025,
+			"end": 40.125
+		},
+		{
+			"index": 77,
+			"word": "Warning",
+			"start": 40.645,
+			"end": 40.995
+		},
+		{
+			"index": 78,
+			"word": "Signs",
+			"start": 40.995,
+			"end": 41.345
+		},
+		{
+			"index": 79,
+			"word": "to",
+			"start": 41.345,
+			"end": 41.445
+		},
+		{
+			"index": 80,
+			"word": "Watch",
+			"start": 41.445,
+			"end": 41.745
+		},
+		{
+			"index": 81,
+			"word": "For",
+			"start": 41.745,
+			"end": 42.195
+		},
+		{
+			"index": 82,
+			"word": "Several",
+			"start": 42.94,
+			"end": 43.29
+		},
+		{
+			"index": 83,
+			"word": "patterns",
+			"start": 43.29,
+			"end": 43.728
+		},
+		{
+			"index": 84,
+			"word": "in",
+			"start": 43.728,
+			"end": 43.803
+		},
+		{
+			"index": 85,
+			"word": "the",
+			"start": 43.803,
+			"end": 43.89
+		},
+		{
+			"index": 86,
+			"word": "loss",
+			"start": 43.89,
+			"end": 44.19
+		},
+		{
+			"index": 87,
+			"word": "curves",
+			"start": 44.19,
+			"end": 44.865
+		},
+		{
+			"index": 88,
+			"word": "can",
+			"start": 44.865,
+			"end": 45.09
+		},
+		{
+			"index": 89,
+			"word": "indicate",
+			"start": 45.09,
+			"end": 45.54
+		},
+		{
+			"index": 90,
+			"word": "potential",
+			"start": 45.54,
+			"end": 45.99
+		},
+		{
+			"index": 91,
+			"word": "issues:",
+			"start": 45.99,
+			"end": 46.865
+		},
+		{
+			"index": 92,
+			"word": "Overfitting",
+			"start": 47.41,
+			"end": 47.935
+		},
+		{
+			"index": 93,
+			"word": "Pattern",
+			"start": 47.935,
+			"end": 48.66
+		},
+		{
+			"index": 94,
+			"word": "If",
+			"start": 49.33,
+			"end": 49.505
+		},
+		{
+			"index": 95,
+			"word": "validation",
+			"start": 49.505,
+			"end": 50.155
+		},
+		{
+			"index": 96,
+			"word": "loss",
+			"start": 50.155,
+			"end": 50.48
+		},
+		{
+			"index": 97,
+			"word": "increases",
+			"start": 50.48,
+			"end": 51.105
+		},
+		{
+			"index": 98,
+			"word": "while",
+			"start": 51.105,
+			"end": 51.343
+		},
+		{
+			"index": 99,
+			"word": "training",
+			"start": 51.343,
+			"end": 51.755
+		},
+		{
+			"index": 100,
+			"word": "loss",
+			"start": 51.755,
+			"end": 52.08
+		},
+		{
+			"index": 101,
+			"word": "continues",
+			"start": 52.08,
+			"end": 52.605
+		},
+		{
+			"index": 102,
+			"word": "to",
+			"start": 52.605,
+			"end": 52.692
+		},
+		{
+			"index": 103,
+			"word": "decrease,",
+			"start": 52.692,
+			"end": 53.505
+		},
+		{
+			"index": 104,
+			"word": "your",
+			"start": 53.505,
+			"end": 53.705
+		},
+		{
+			"index": 105,
+			"word": "model",
+			"start": 53.705,
+			"end": 54.143
+		},
+		{
+			"index": 106,
+			"word": "is",
+			"start": 54.143,
+			"end": 54.305
+		},
+		{
+			"index": 107,
+			"word": "overfitting.",
+			"start": 54.305,
+			"end": 55.393
+		},
+		{
+			"index": 108,
+			"word": "Consider:",
+			"start": 55.393,
+			"end": 56.38
+		},
+		{
+			"index": 109,
+			"word": "Reducing",
+			"start": 56.875,
+			"end": 57.35
+		},
+		{
+			"index": 110,
+			"word": "training",
+			"start": 57.35,
+			"end": 57.725
+		},
+		{
+			"index": 111,
+			"word": "steps",
+			"start": 57.725,
+			"end": 58.1
+		},
+		{
+			"index": 112,
+			"word": "or",
+			"start": 58.1,
+			"end": 58.25
+		},
+		{
+			"index": 113,
+			"word": "epochs",
+			"start": 58.25,
+			"end": 58.9
+		},
+		{
+			"index": 114,
+			"word": "Increasing",
+			"start": 59.52,
+			"end": 60.045
+		},
+		{
+			"index": 115,
+			"word": "dataset",
+			"start": 60.045,
+			"end": 60.495
+		},
+		{
+			"index": 116,
+			"word": "size",
+			"start": 60.495,
+			"end": 61.058
+		},
+		{
+			"index": 117,
+			"word": "or",
+			"start": 61.058,
+			"end": 61.195
+		},
+		{
+			"index": 118,
+			"word": "diversity",
+			"start": 61.195,
+			"end": 62.195
+		},
+		{
+			"index": 119,
+			"word": "Adding",
+			"start": 62.815,
+			"end": 63.115
+		},
+		{
+			"index": 120,
+			"word": "regularization",
+			"start": 63.115,
+			"end": 63.94
+		},
+		{
+			"index": 121,
+			"word": "techniques",
+			"start": 63.94,
+			"end": 64.74
+		},
+		{
+			"index": 122,
+			"word": "Using",
+			"start": 65.385,
+			"end": 65.71
+		},
+		{
+			"index": 123,
+			"word": "early",
+			"start": 65.71,
+			"end": 66.01
+		},
+		{
+			"index": 124,
+			"word": "stopping",
+			"start": 66.01,
+			"end": 66.697
+		},
+		{
+			"index": 125,
+			"word": "based",
+			"start": 66.697,
+			"end": 66.973
+		},
+		{
+			"index": 126,
+			"word": "on",
+			"start": 66.973,
+			"end": 67.085
+		},
+		{
+			"index": 127,
+			"word": "validation",
+			"start": 67.085,
+			"end": 67.685
+		},
+		{
+			"index": 128,
+			"word": "loss",
+			"start": 67.685,
+			"end": 68.31
+		},
+		{
+			"index": 129,
+			"word": "Underfitting",
+			"start": 68.955,
+			"end": 69.48
+		},
+		{
+			"index": 130,
+			"word": "Pattern",
+			"start": 69.48,
+			"end": 70.18
+		},
+		{
+			"index": 131,
+			"word": "If",
+			"start": 70.825,
+			"end": 71
+		},
+		{
+			"index": 132,
+			"word": "loss",
+			"start": 71,
+			"end": 71.325
+		},
+		{
+			"index": 133,
+			"word": "doesn't",
+			"start": 71.325,
+			"end": 71.613
+		},
+		{
+			"index": 134,
+			"word": "show",
+			"start": 71.613,
+			"end": 71.888
+		},
+		{
+			"index": 135,
+			"word": "significant",
+			"start": 71.888,
+			"end": 72.463
+		},
+		{
+			"index": 136,
+			"word": "improvement,",
+			"start": 72.463,
+			"end": 73.325
+		},
+		{
+			"index": 137,
+			"word": "the",
+			"start": 73.325,
+			"end": 73.45
+		},
+		{
+			"index": 138,
+			"word": "model",
+			"start": 73.45,
+			"end": 73.825
+		},
+		{
+			"index": 139,
+			"word": "might",
+			"start": 73.825,
+			"end": 74.05
+		},
+		{
+			"index": 140,
+			"word": "be:",
+			"start": 74.05,
+			"end": 74.75
+		},
+		{
+			"index": 141,
+			"word": "Learning",
+			"start": 75.27,
+			"end": 75.608
+		},
+		{
+			"index": 142,
+			"word": "too",
+			"start": 75.608,
+			"end": 75.833
+		},
+		{
+			"index": 143,
+			"word": "slowly",
+			"start": 75.833,
+			"end": 76.483
+		},
+		{
+			"index": 144,
+			"word": "(try",
+			"start": 76.483,
+			"end": 76.87
+		},
+		{
+			"index": 145,
+			"word": "increasing",
+			"start": 76.87,
+			"end": 77.42
+		},
+		{
+			"index": 146,
+			"word": "learning",
+			"start": 77.42,
+			"end": 77.745
+		},
+		{
+			"index": 147,
+			"word": "rate)",
+			"start": 77.745,
+			"end": 78.445
+		},
+		{
+			"index": 148,
+			"word": "Struggling",
+			"start": 78.965,
+			"end": 79.453
+		},
+		{
+			"index": 149,
+			"word": "with",
+			"start": 79.453,
+			"end": 79.615
+		},
+		{
+			"index": 150,
+			"word": "task",
+			"start": 79.615,
+			"end": 79.99
+		},
+		{
+			"index": 151,
+			"word": "complexity",
+			"start": 79.99,
+			"end": 80.84
+		},
+		{
+			"index": 152,
+			"word": "(check",
+			"start": 80.84,
+			"end": 81.165
+		},
+		{
+			"index": 153,
+			"word": "data",
+			"start": 81.165,
+			"end": 81.44
+		},
+		{
+			"index": 154,
+			"word": "quality)",
+			"start": 81.44,
+			"end": 82.365
+		},
+		{
+			"index": 155,
+			"word": "Hitting",
+			"start": 82.86,
+			"end": 83.185
+		},
+		{
+			"index": 156,
+			"word": "architectural",
+			"start": 83.185,
+			"end": 83.848
+		},
+		{
+			"index": 157,
+			"word": "limitations",
+			"start": 83.848,
+			"end": 84.923
+		},
+		{
+			"index": 158,
+			"word": "(consider",
+			"start": 84.923,
+			"end": 85.485
+		},
+		{
+			"index": 159,
+			"word": "different",
+			"start": 85.485,
+			"end": 85.785
+		},
+		{
+			"index": 160,
+			"word": "model",
+			"start": 85.785,
+			"end": 86.135
+		},
+		{
+			"index": 161,
+			"word": "size)",
+			"start": 86.135,
+			"end": 86.985
+		}
+	],
+	"textHash": "605e92287970f6c3",
+	"wordCount": 162,
+	"source": "generated"
+}

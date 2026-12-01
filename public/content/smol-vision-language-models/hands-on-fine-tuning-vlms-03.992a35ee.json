@@ -1,0 +1,471 @@
+{
+	"id": "hands-on-fine-tuning-vlms-03",
+	"title": "Load the model and processor",
+	"text": "Load the model and processor 1. Select the device We start by selecting the device where the model will run. It can be a GPU ( cuda ), Apple Silicon ( mps ), or the CPU as a fallback.",
+	"code": "device = (\n    \"cuda\"\n    if torch.cuda.is_available()\n    else \"mps\" if torch.backends.mps.is_available() else \"cpu\"\n)",
+	"contentHash": "8836afa92f2f6ff1",
+	"wordTimings": [
+		{
+			"word": "Load",
+			"start": 0.325,
+			"end": 0.538,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "the",
+			"start": 0.538,
+			"end": 0.625,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "model",
+			"start": 0.625,
+			"end": 1.05,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "and",
+			"start": 1.05,
+			"end": 1.175,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "processor",
+			"start": 1.175,
+			"end": 2.025,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "1.",
+			"start": 2.695,
+			"end": 3.133,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "Select",
+			"start": 3.133,
+			"end": 3.508,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "the",
+			"start": 3.508,
+			"end": 3.583,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "device",
+			"start": 3.583,
+			"end": 4.245,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "We",
+			"start": 4.865,
+			"end": 4.99,
+			"paragraphBreak": true
+		},
+		{
+			"word": "start",
+			"start": 4.99,
+			"end": 5.315
+		},
+		{
+			"word": "by",
+			"start": 5.315,
+			"end": 5.49
+		},
+		{
+			"word": "selecting",
+			"start": 5.49,
+			"end": 5.953
+		},
+		{
+			"word": "the",
+			"start": 5.953,
+			"end": 6.04
+		},
+		{
+			"word": "device",
+			"start": 6.04,
+			"end": 6.453
+		},
+		{
+			"word": "where",
+			"start": 6.453,
+			"end": 6.578
+		},
+		{
+			"word": "the",
+			"start": 6.578,
+			"end": 6.665
+		},
+		{
+			"word": "model",
+			"start": 6.665,
+			"end": 6.978
+		},
+		{
+			"word": "will",
+			"start": 6.978,
+			"end": 7.14
+		},
+		{
+			"word": "run.",
+			"start": 7.14,
+			"end": 8.015
+		},
+		{
+			"word": "It",
+			"start": 8.015,
+			"end": 8.165
+		},
+		{
+			"word": "can",
+			"start": 8.165,
+			"end": 8.278
+		},
+		{
+			"word": "be",
+			"start": 8.278,
+			"end": 8.415
+		},
+		{
+			"word": "a",
+			"start": 8.415,
+			"end": 8.528
+		},
+		{
+			"word": "GPU",
+			"start": 8.528,
+			"end": 9.403
+		},
+		{
+			"word": "(",
+			"start": 9.403,
+			"end": 9.49
+		},
+		{
+			"word": "cuda",
+			"start": 9.49,
+			"end": 10.065,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "),",
+			"start": 10.065,
+			"end": 10.19
+		},
+		{
+			"word": "Apple",
+			"start": 10.19,
+			"end": 10.49
+		},
+		{
+			"word": "Silicon",
+			"start": 10.49,
+			"end": 11.09
+		},
+		{
+			"word": "(",
+			"start": 11.09,
+			"end": 11.165
+		},
+		{
+			"word": "mps",
+			"start": 11.165,
+			"end": 12.128,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "),",
+			"start": 12.128,
+			"end": 12.24
+		},
+		{
+			"word": "or",
+			"start": 12.24,
+			"end": 12.365
+		},
+		{
+			"word": "the",
+			"start": 12.365,
+			"end": 12.503
+		},
+		{
+			"word": "CPU",
+			"start": 12.503,
+			"end": 13.203
+		},
+		{
+			"word": "as",
+			"start": 13.203,
+			"end": 13.328
+		},
+		{
+			"word": "a",
+			"start": 13.328,
+			"end": 13.39
+		},
+		{
+			"word": "fallback.",
+			"start": 13.39,
+			"end": 14.29
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-device-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "device ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " (",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-cuda-1": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"cuda\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-if-torch-cuda-is-availab-2": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "if",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " torch.cuda.is_available()",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-else-mps-if-torch-backen-3": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "else",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"mps\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "if",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " torch.backends.mps.is_available() ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "else",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"cpu\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-4": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-device-0",
+					"auto-cuda-1",
+					"auto-if-torch-cuda-is-availab-2",
+					"auto-else-mps-if-torch-backen-3",
+					"auto-line-4"
+				],
+				"state": {
+					"auto-device-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-cuda-1": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-if-torch-cuda-is-availab-2": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-else-mps-if-torch-backen-3": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-4": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 39
+	},
+	"groupId": "hands-on-fine-tuning-vlms",
+	"groupTitle": "Hands-On Fine-Tuning VLMs",
+	"isFirstInGroup": false,
+	"audioFile": "hands-on-fine-tuning-vlms-03.e5c9463d.webm"
+}

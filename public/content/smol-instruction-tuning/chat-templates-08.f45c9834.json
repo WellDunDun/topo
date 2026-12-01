@@ -1,0 +1,1103 @@
+{
+	"id": "chat-templates-08",
+	"title": "Working with SmolLM3 Chat Templates in Code",
+	"text": "This dual-mode capability allows SmolLM3 to show its reasoning process when needed, making it perfect for combining complex and simple tasks. Working with SmolLM3 Chat Templates in Code The transformers library automatically handles chat template formatting through the tokenizer. This means you only need to structure your messages correctly, and the library takes care of the special token formatting. Here's how to work with SmolLM3's chat template:",
+	"code": "from transformers import AutoTokenizer\n\n# Load SmolLM3's tokenizer\ntokenizer = AutoTokenizer.from_pretrained(\"HuggingFaceTB/SmolLM3-3B\")\n\n# Structure your conversation as a list of message dictionaries\nmessages = [\n    {\"role\": \"system\", \"content\": \"You are a helpful assistant focused on technical topics.\"},\n    {\"role\": \"user\", \"content\": \"Can you explain what a chat template is?\"},\n    {\"role\": \"assistant\", \"content\": \"A chat template structures conversations between users and AI models by providing a consistent format that helps the model understand different roles and maintain context.\"}\n]\n\n# Apply the chat template\nformatted_chat = tokenizer.apply_chat_template(\n    messages,\n    tokenize=False,  # Return string instead of tokens\n    add_generation_prompt=True  # Add prompt for next assistant response\n)\n\nprint(formatted_chat)",
+	"contentHash": "715b755f9583c6aa",
+	"wordTimings": [
+		{
+			"word": "This",
+			"start": 0.275,
+			"end": 0.513
+		},
+		{
+			"word": "dual-mode",
+			"start": 0.513,
+			"end": 1.05
+		},
+		{
+			"word": "capability",
+			"start": 1.05,
+			"end": 1.875
+		},
+		{
+			"word": "allows",
+			"start": 1.875,
+			"end": 2.325
+		},
+		{
+			"word": "SmolLM3",
+			"start": 2.325,
+			"end": 4
+		},
+		{
+			"word": "to",
+			"start": 4,
+			"end": 4.163
+		},
+		{
+			"word": "show",
+			"start": 4.163,
+			"end": 4.4
+		},
+		{
+			"word": "its",
+			"start": 4.4,
+			"end": 4.613
+		},
+		{
+			"word": "reasoning",
+			"start": 4.613,
+			"end": 5.075
+		},
+		{
+			"word": "process",
+			"start": 5.075,
+			"end": 5.575
+		},
+		{
+			"word": "when",
+			"start": 5.575,
+			"end": 5.725
+		},
+		{
+			"word": "needed,",
+			"start": 5.725,
+			"end": 6.525
+		},
+		{
+			"word": "making",
+			"start": 6.525,
+			"end": 6.825
+		},
+		{
+			"word": "it",
+			"start": 6.825,
+			"end": 6.925
+		},
+		{
+			"word": "perfect",
+			"start": 6.925,
+			"end": 7.425
+		},
+		{
+			"word": "for",
+			"start": 7.425,
+			"end": 7.55
+		},
+		{
+			"word": "combining",
+			"start": 7.55,
+			"end": 8.063
+		},
+		{
+			"word": "complex",
+			"start": 8.063,
+			"end": 8.713
+		},
+		{
+			"word": "and",
+			"start": 8.713,
+			"end": 8.888
+		},
+		{
+			"word": "simple",
+			"start": 8.888,
+			"end": 9.225
+		},
+		{
+			"word": "tasks.",
+			"start": 9.225,
+			"end": 10.175
+		},
+		{
+			"word": "Working",
+			"start": 10.67,
+			"end": 10.958,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "with",
+			"start": 10.958,
+			"end": 11.12,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "SmolLM3",
+			"start": 11.12,
+			"end": 12.22,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Chat",
+			"start": 12.22,
+			"end": 12.495,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Templates",
+			"start": 12.495,
+			"end": 12.945,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "in",
+			"start": 12.945,
+			"end": 13.095,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Code",
+			"start": 13.095,
+			"end": 13.77,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "The",
+			"start": 14.39,
+			"end": 14.465,
+			"paragraphBreak": true
+		},
+		{
+			"word": "transformers",
+			"start": 14.465,
+			"end": 15.19,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "library",
+			"start": 15.19,
+			"end": 15.79
+		},
+		{
+			"word": "automatically",
+			"start": 15.79,
+			"end": 16.628
+		},
+		{
+			"word": "handles",
+			"start": 16.628,
+			"end": 17.103
+		},
+		{
+			"word": "chat",
+			"start": 17.103,
+			"end": 17.403
+		},
+		{
+			"word": "template",
+			"start": 17.403,
+			"end": 17.853
+		},
+		{
+			"word": "formatting",
+			"start": 17.853,
+			"end": 18.415
+		},
+		{
+			"word": "through",
+			"start": 18.415,
+			"end": 18.603
+		},
+		{
+			"word": "the",
+			"start": 18.603,
+			"end": 18.69
+		},
+		{
+			"word": "tokenizer.",
+			"start": 18.69,
+			"end": 20.04
+		},
+		{
+			"word": "This",
+			"start": 20.04,
+			"end": 20.29
+		},
+		{
+			"word": "means",
+			"start": 20.29,
+			"end": 20.665
+		},
+		{
+			"word": "you",
+			"start": 20.665,
+			"end": 20.828
+		},
+		{
+			"word": "only",
+			"start": 20.828,
+			"end": 21.14
+		},
+		{
+			"word": "need",
+			"start": 21.14,
+			"end": 21.34
+		},
+		{
+			"word": "to",
+			"start": 21.34,
+			"end": 21.465
+		},
+		{
+			"word": "structure",
+			"start": 21.465,
+			"end": 21.915
+		},
+		{
+			"word": "your",
+			"start": 21.915,
+			"end": 22.04
+		},
+		{
+			"word": "messages",
+			"start": 22.04,
+			"end": 22.565
+		},
+		{
+			"word": "correctly,",
+			"start": 22.565,
+			"end": 23.49
+		},
+		{
+			"word": "and",
+			"start": 23.49,
+			"end": 23.603
+		},
+		{
+			"word": "the",
+			"start": 23.603,
+			"end": 23.69
+		},
+		{
+			"word": "library",
+			"start": 23.69,
+			"end": 24.203
+		},
+		{
+			"word": "takes",
+			"start": 24.203,
+			"end": 24.528
+		},
+		{
+			"word": "care",
+			"start": 24.528,
+			"end": 24.865
+		},
+		{
+			"word": "of",
+			"start": 24.865,
+			"end": 24.953
+		},
+		{
+			"word": "the",
+			"start": 24.953,
+			"end": 25.078
+		},
+		{
+			"word": "special",
+			"start": 25.078,
+			"end": 25.54
+		},
+		{
+			"word": "token",
+			"start": 25.54,
+			"end": 25.94
+		},
+		{
+			"word": "formatting.",
+			"start": 25.94,
+			"end": 27.003
+		},
+		{
+			"word": "Here's",
+			"start": 27.003,
+			"end": 27.315
+		},
+		{
+			"word": "how",
+			"start": 27.315,
+			"end": 27.465
+		},
+		{
+			"word": "to",
+			"start": 27.465,
+			"end": 27.59
+		},
+		{
+			"word": "work",
+			"start": 27.59,
+			"end": 28.19
+		},
+		{
+			"word": "with",
+			"start": 28.81,
+			"end": 28.96
+		},
+		{
+			"word": "SmolLM3's",
+			"start": 28.96,
+			"end": 29.897
+		},
+		{
+			"word": "chat",
+			"start": 29.897,
+			"end": 30.16
+		},
+		{
+			"word": "template:",
+			"start": 30.16,
+			"end": 31.035
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-from-transformers-import-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "from",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " transformers ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "import",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " AutoTokenizer",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-1": {
+					"parts": {
+						"auto-line-1-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-1-empty"
+					]
+				},
+				"auto-load-smollm3-s-tokenizer-2": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Load SmolLM3's tokenizer",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-tokenizer-autotokenizer--3": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "tokenizer ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " AutoTokenizer.from_pretrained(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"HuggingFaceTB/SmolLM3-3B\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-4": {
+					"parts": {
+						"auto-line-4-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-4-empty"
+					]
+				},
+				"auto-structure-your-conversat-5": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Structure your conversation as a list of message dictionaries",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-messages-6": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "messages ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " [",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-role-system-content-you--7": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    {",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"role\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"system\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ", ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"content\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"You are a helpful assistant focused on technical topics.\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "},",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-role-user-content-can-yo-8": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    {",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"role\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"user\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ", ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"content\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"Can you explain what a chat template is?\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "},",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-role-assistant-content-a-9": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    {",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"role\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"assistant\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ", ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"content\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"A chat template structures conversations between users and AI models by providing a consistent format that helps the model understand different roles and maintain context.\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "}",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-10": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "]",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-11": {
+					"parts": {
+						"auto-line-11-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-11-empty"
+					]
+				},
+				"auto-apply-the-chat-template-12": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Apply the chat template",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-formatted-chat-tokenizer-13": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "formatted_chat ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " tokenizer.apply_chat_template(",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-messages-14": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    messages,",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-tokenize-false-return-st-15": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    tokenize",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "False",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ",  ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "# Return string instead of tokens",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-add-generation-prompt-tr-16": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    add_generation_prompt",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "True",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "  ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "# Add prompt for next assistant response",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-17": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-18": {
+					"parts": {
+						"auto-line-18-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-18-empty"
+					]
+				},
+				"auto-print-formatted-chat-19": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "print",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "(formatted_chat)",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-from-transformers-import-0",
+					"auto-line-1",
+					"auto-load-smollm3-s-tokenizer-2",
+					"auto-tokenizer-autotokenizer--3",
+					"auto-line-4",
+					"auto-structure-your-conversat-5",
+					"auto-messages-6",
+					"auto-role-system-content-you--7",
+					"auto-role-user-content-can-yo-8",
+					"auto-role-assistant-content-a-9",
+					"auto-line-10",
+					"auto-line-11",
+					"auto-apply-the-chat-template-12",
+					"auto-formatted-chat-tokenizer-13",
+					"auto-messages-14",
+					"auto-tokenize-false-return-st-15",
+					"auto-add-generation-prompt-tr-16",
+					"auto-line-17",
+					"auto-line-18",
+					"auto-print-formatted-chat-19"
+				],
+				"state": {
+					"auto-from-transformers-import-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-1": {
+						"parts": {
+							"auto-line-1-empty": true
+						},
+						"entering": true
+					},
+					"auto-load-smollm3-s-tokenizer-2": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-tokenizer-autotokenizer--3": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-4": {
+						"parts": {
+							"auto-line-4-empty": true
+						},
+						"entering": true
+					},
+					"auto-structure-your-conversat-5": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-messages-6": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-role-system-content-you--7": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-role-user-content-can-yo-8": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-role-assistant-content-a-9": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-10": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-11": {
+						"parts": {
+							"auto-line-11-empty": true
+						},
+						"entering": true
+					},
+					"auto-apply-the-chat-template-12": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-formatted-chat-tokenizer-13": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-messages-14": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-tokenize-false-return-st-15": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-add-generation-prompt-tr-16": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-17": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-18": {
+						"parts": {
+							"auto-line-18-empty": true
+						},
+						"entering": true
+					},
+					"auto-print-formatted-chat-19": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 67
+	},
+	"groupId": "chat-templates",
+	"groupTitle": "Chat Templates",
+	"isFirstInGroup": false,
+	"audioFile": "chat-templates-08.9e4e3776.webm"
+}

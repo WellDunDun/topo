@@ -1,0 +1,367 @@
+{
+	"wordTimings": [
+		{
+			"index": 0,
+			"word": "Your",
+			"start": 0.275,
+			"end": 0.425
+		},
+		{
+			"index": 1,
+			"word": "trained",
+			"start": 0.425,
+			"end": 0.725
+		},
+		{
+			"index": 2,
+			"word": "model",
+			"start": 0.725,
+			"end": 1.1
+		},
+		{
+			"index": 3,
+			"word": "will",
+			"start": 1.1,
+			"end": 1.213
+		},
+		{
+			"index": 4,
+			"word": "be",
+			"start": 1.213,
+			"end": 1.35
+		},
+		{
+			"index": 5,
+			"word": "available",
+			"start": 1.35,
+			"end": 1.963
+		},
+		{
+			"index": 6,
+			"word": "at",
+			"start": 1.963,
+			"end": 2.1
+		},
+		{
+			"index": 7,
+			"word": "your-username/your-model-name.",
+			"start": 2.1,
+			"end": 4.35
+		},
+		{
+			"index": 8,
+			"word": "For",
+			"start": 4.35,
+			"end": 4.5
+		},
+		{
+			"index": 9,
+			"word": "detailed",
+			"start": 4.5,
+			"end": 5
+		},
+		{
+			"index": 10,
+			"word": "documentation,",
+			"start": 5,
+			"end": 6.263
+		},
+		{
+			"index": 11,
+			"word": "check",
+			"start": 6.263,
+			"end": 6.525
+		},
+		{
+			"index": 12,
+			"word": "out",
+			"start": 6.525,
+			"end": 6.725
+		},
+		{
+			"index": 13,
+			"word": "the",
+			"start": 6.725,
+			"end": 6.838
+		},
+		{
+			"index": 14,
+			"word": "checkpoints",
+			"start": 6.838,
+			"end": 7.375
+		},
+		{
+			"index": 15,
+			"word": "documentation",
+			"start": 7.375,
+			"end": 8.3
+		},
+		{
+			"index": 16,
+			"word": "from",
+			"start": 8.3,
+			"end": 8.475
+		},
+		{
+			"index": 17,
+			"word": "transformers.",
+			"start": 8.475,
+			"end": 9.725
+		},
+		{
+			"index": 18,
+			"word": "**4.",
+			"start": 10.245,
+			"end": 11.358
+		},
+		{
+			"index": 19,
+			"word": "Evaluate",
+			"start": 11.358,
+			"end": 11.808
+		},
+		{
+			"index": 20,
+			"word": "the",
+			"start": 11.808,
+			"end": 11.895
+		},
+		{
+			"index": 21,
+			"word": "model",
+			"start": 11.895,
+			"end": 12.27
+		},
+		{
+			"index": 22,
+			"word": "using",
+			"start": 12.27,
+			"end": 12.583
+		},
+		{
+			"index": 23,
+			"word": "hf jobs",
+			"start": 12.583,
+			"end": 13.808
+		},
+		{
+			"index": 24,
+			"word": "**",
+			"start": 13.93,
+			"end": 13.97
+		},
+		{
+			"index": 25,
+			"word": "Now,",
+			"start": 14.39,
+			"end": 14.84
+		},
+		{
+			"index": 26,
+			"word": "we",
+			"start": 14.84,
+			"end": 14.99
+		},
+		{
+			"index": 27,
+			"word": "will",
+			"start": 14.99,
+			"end": 15.14
+		},
+		{
+			"index": 28,
+			"word": "need",
+			"start": 15.14,
+			"end": 15.365
+		},
+		{
+			"index": 29,
+			"word": "to",
+			"start": 15.365,
+			"end": 15.49
+		},
+		{
+			"index": 30,
+			"word": "evaluate",
+			"start": 15.49,
+			"end": 16.052
+		},
+		{
+			"index": 31,
+			"word": "the",
+			"start": 16.052,
+			"end": 16.14
+		},
+		{
+			"index": 32,
+			"word": "model.",
+			"start": 16.14,
+			"end": 16.965
+		},
+		{
+			"index": 33,
+			"word": "We",
+			"start": 16.965,
+			"end": 17.078
+		},
+		{
+			"index": 34,
+			"word": "will",
+			"start": 17.078,
+			"end": 17.19
+		},
+		{
+			"index": 35,
+			"word": "use",
+			"start": 17.19,
+			"end": 17.49
+		},
+		{
+			"index": 36,
+			"word": "hf jobs",
+			"start": 17.49,
+			"end": 18.49
+		},
+		{
+			"index": 37,
+			"word": "to",
+			"start": 18.49,
+			"end": 18.64
+		},
+		{
+			"index": 38,
+			"word": "evaluate",
+			"start": 18.64,
+			"end": 19.203
+		},
+		{
+			"index": 39,
+			"word": "the",
+			"start": 19.203,
+			"end": 19.29
+		},
+		{
+			"index": 40,
+			"word": "model",
+			"start": 19.29,
+			"end": 19.678
+		},
+		{
+			"index": 41,
+			"word": "as",
+			"start": 19.678,
+			"end": 19.853
+		},
+		{
+			"index": 42,
+			"word": "well",
+			"start": 19.853,
+			"end": 20.465
+		},
+		{
+			"index": 43,
+			"word": "and",
+			"start": 20.465,
+			"end": 20.615
+		},
+		{
+			"index": 44,
+			"word": "combine",
+			"start": 20.615,
+			"end": 21.065
+		},
+		{
+			"index": 45,
+			"word": "it",
+			"start": 21.065,
+			"end": 21.215
+		},
+		{
+			"index": 46,
+			"word": "with",
+			"start": 21.215,
+			"end": 21.403
+		},
+		{
+			"index": 47,
+			"word": "openbench.",
+			"start": 21.403,
+			"end": 22.69
+		},
+		{
+			"index": 48,
+			"word": "We",
+			"start": 22.69,
+			"end": 22.803
+		},
+		{
+			"index": 49,
+			"word": "will",
+			"start": 22.803,
+			"end": 22.915
+		},
+		{
+			"index": 50,
+			"word": "push",
+			"start": 22.915,
+			"end": 23.19
+		},
+		{
+			"index": 51,
+			"word": "the",
+			"start": 23.19,
+			"end": 23.315
+		},
+		{
+			"index": 52,
+			"word": "evaluation",
+			"start": 23.315,
+			"end": 24.04
+		},
+		{
+			"index": 53,
+			"word": "results",
+			"start": 24.04,
+			"end": 24.515
+		},
+		{
+			"index": 54,
+			"word": "to",
+			"start": 24.515,
+			"end": 24.64
+		},
+		{
+			"index": 55,
+			"word": "a",
+			"start": 24.64,
+			"end": 24.74
+		},
+		{
+			"index": 56,
+			"word": "dataset",
+			"start": 24.74,
+			"end": 25.252
+		},
+		{
+			"index": 57,
+			"word": "on",
+			"start": 25.252,
+			"end": 25.353
+		},
+		{
+			"index": 58,
+			"word": "the",
+			"start": 25.353,
+			"end": 25.44
+		},
+		{
+			"index": 59,
+			"word": "hub.",
+			"start": 25.44,
+			"end": 26.165
+		}
+	],
+	"textHash": "79317d061b5d6cc2",
+	"wordCount": 60,
+	"source": "generated"
+}

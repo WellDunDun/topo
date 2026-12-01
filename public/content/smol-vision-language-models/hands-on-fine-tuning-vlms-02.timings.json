@@ -1,0 +1,61 @@
+{
+	"wordTimings": [
+		{
+			"index": 0,
+			"word": "Import",
+			"start": 0.3,
+			"end": 0.725
+		},
+		{
+			"index": 1,
+			"word": "dependencies",
+			"start": 0.725,
+			"end": 1.775
+		},
+		{
+			"index": 2,
+			"word": "Now,",
+			"start": 2.42,
+			"end": 2.895
+		},
+		{
+			"index": 3,
+			"word": "import",
+			"start": 2.895,
+			"end": 3.283
+		},
+		{
+			"index": 4,
+			"word": "the",
+			"start": 3.283,
+			"end": 3.37
+		},
+		{
+			"index": 5,
+			"word": "main",
+			"start": 3.37,
+			"end": 3.608
+		},
+		{
+			"index": 6,
+			"word": "dependencies",
+			"start": 3.608,
+			"end": 4.27
+		},
+		{
+			"index": 7,
+			"word": "we'll",
+			"start": 4.27,
+			"end": 4.42
+		},
+		{
+			"index": 8,
+			"word": "use:",
+			"start": 4.42,
+			"end": 5.145
+		}
+	],
+	"textHash": "dc85d53f3d8ec773",
+	"wordCount": 9,
+	"source": "generated"
+}

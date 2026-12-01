@@ -1,0 +1,1055 @@
+{
+	"id": "supervised-fine-tuning-09",
+	"title": "Potential Memorization",
+	"text": "Potential Memorization Extremely low loss values could suggest memorization rather than learning. This is concerning if: Model performs poorly on new, similar examples Outputs lack diversity or creativity Responses are too similar to training examples Tip Learn more about loss interpretation in the Hugging Face LLM Course. Experiment Tracking with Trackio: For comprehensive experiment tracking, we recommend Trackio - a lightweight, free experiment tracking library built on Hugging Face infrastructure. Trackio provides: Drop-in replacement: API compatible with wandb.init, wandb.log, and wandb.finish. Local-first design: Dashboard runs locally by default, with optional Hugging Face Spaces hosting. Free hosting: Everything, including hosting on Hugging Face Spaces, is free. Lightweight: Fewer than 3,000 lines of Python code, easily extensible. We can track any metrics during training, for example:",
+	"code": "# Simple Trackio integration\nimport trackio\n\n# Initialize tracking\ntrackio.init(project=\"smollm3-sft\")\n\n# Log metrics during training\ntrackio.log({\"train_in_loss\": 0.5, \"learning_rate\": 5e-5})\n\n# Finish tracking\ntrackio.finish()",
+	"resources": [
+		{
+			"label": "SFT Memorization Pattern",
+			"url": "https://huggingface.co/datasets/smol-course/images/resolve/main/sft_loss_3.png"
+		},
+		{
+			"label": "Hugging Face LLM Course",
+			"url": "https://huggingface.co/learn/llm-course/en/chapter11/3"
+		},
+		{
+			"label": "Trackio",
+			"url": "https://huggingface.co/docs/trackio"
+		}
+	],
+	"contentHash": "f7981d64e454a519",
+	"wordTimings": [
+		{
+			"word": "Potential",
+			"start": 0.25,
+			"end": 0.775,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Memorization",
+			"start": 0.775,
+			"end": 1.775,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Extremely",
+			"start": 2.395,
+			"end": 3.058,
+			"paragraphBreak": true
+		},
+		{
+			"word": "low",
+			"start": 3.058,
+			"end": 3.345
+		},
+		{
+			"word": "loss",
+			"start": 3.345,
+			"end": 3.62
+		},
+		{
+			"word": "values",
+			"start": 3.62,
+			"end": 4.258
+		},
+		{
+			"word": "could",
+			"start": 4.258,
+			"end": 4.47
+		},
+		{
+			"word": "suggest",
+			"start": 4.47,
+			"end": 4.97
+		},
+		{
+			"word": "memorization",
+			"start": 4.97,
+			"end": 5.895
+		},
+		{
+			"word": "rather",
+			"start": 5.895,
+			"end": 6.233
+		},
+		{
+			"word": "than",
+			"start": 6.233,
+			"end": 6.37
+		},
+		{
+			"word": "learning.",
+			"start": 6.37,
+			"end": 7.308
+		},
+		{
+			"word": "This",
+			"start": 7.308,
+			"end": 7.545
+		},
+		{
+			"word": "is",
+			"start": 7.545,
+			"end": 7.695
+		},
+		{
+			"word": "concerning",
+			"start": 7.695,
+			"end": 8.333
+		},
+		{
+			"word": "if:",
+			"start": 8.333,
+			"end": 8.92
+		},
+		{
+			"word": "Model",
+			"start": 9.44,
+			"end": 9.79,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "performs",
+			"start": 9.79,
+			"end": 10.265
+		},
+		{
+			"word": "poorly",
+			"start": 10.265,
+			"end": 10.615
+		},
+		{
+			"word": "on",
+			"start": 10.615,
+			"end": 10.79
+		},
+		{
+			"word": "new,",
+			"start": 10.79,
+			"end": 11.353
+		},
+		{
+			"word": "similar",
+			"start": 11.353,
+			"end": 11.753
+		},
+		{
+			"word": "examples",
+			"start": 11.753,
+			"end": 12.64
+		},
+		{
+			"word": "Outputs",
+			"start": 13.26,
+			"end": 13.685,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "lack",
+			"start": 13.685,
+			"end": 13.96
+		},
+		{
+			"word": "diversity",
+			"start": 13.96,
+			"end": 14.76
+		},
+		{
+			"word": "or",
+			"start": 14.76,
+			"end": 14.91
+		},
+		{
+			"word": "creativity",
+			"start": 14.91,
+			"end": 15.96
+		},
+		{
+			"word": "Responses",
+			"start": 16.53,
+			"end": 17.318,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "are",
+			"start": 17.318,
+			"end": 17.493
+		},
+		{
+			"word": "too",
+			"start": 17.493,
+			"end": 17.717
+		},
+		{
+			"word": "similar",
+			"start": 17.717,
+			"end": 18.13
+		},
+		{
+			"word": "to",
+			"start": 18.13,
+			"end": 18.23
+		},
+		{
+			"word": "training",
+			"start": 18.23,
+			"end": 18.592
+		},
+		{
+			"word": "examples",
+			"start": 18.592,
+			"end": 19.455
+		},
+		{
+			"word": "Tip",
+			"start": 20.175,
+			"end": 20.625,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "Learn",
+			"start": 21.395,
+			"end": 21.67,
+			"paragraphBreak": true
+		},
+		{
+			"word": "more",
+			"start": 21.67,
+			"end": 21.883
+		},
+		{
+			"word": "about",
+			"start": 21.883,
+			"end": 22.17
+		},
+		{
+			"word": "loss",
+			"start": 22.17,
+			"end": 22.482
+		},
+		{
+			"word": "interpretation",
+			"start": 22.482,
+			"end": 23.595
+		},
+		{
+			"word": "in",
+			"start": 23.595,
+			"end": 23.708
+		},
+		{
+			"word": "the",
+			"start": 23.708,
+			"end": 23.795
+		},
+		{
+			"word": "Hugging",
+			"start": 23.795,
+			"end": 24.158
+		},
+		{
+			"word": "Face",
+			"start": 24.158,
+			"end": 24.583
+		},
+		{
+			"word": "LLM",
+			"start": 24.583,
+			"end": 25.095
+		},
+		{
+			"word": "Course.",
+			"start": 25.095,
+			"end": 25.92
+		},
+		{
+			"word": "Experiment",
+			"start": 26.415,
+			"end": 27.04,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "Tracking",
+			"start": 27.04,
+			"end": 27.428,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "with",
+			"start": 27.428,
+			"end": 27.565,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Trackio:",
+			"start": 27.565,
+			"end": 28.54,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "For",
+			"start": 28.54,
+			"end": 28.69
+		},
+		{
+			"word": "comprehensive",
+			"start": 28.69,
+			"end": 29.353
+		},
+		{
+			"word": "experiment",
+			"start": 29.353,
+			"end": 29.89
+		},
+		{
+			"word": "tracking,",
+			"start": 29.89,
+			"end": 30.64
+		},
+		{
+			"word": "we",
+			"start": 30.64,
+			"end": 30.79
+		},
+		{
+			"word": "recommend",
+			"start": 30.79,
+			"end": 31.265
+		},
+		{
+			"word": "Trackio",
+			"start": 31.265,
+			"end": 32.115,
+			"style": {
+				"bold": true
+			},
+			"suffix": ""
+		},
+		{
+			"word": "-",
+			"start": 32.115,
+			"end": 32.252
+		},
+		{
+			"word": "a",
+			"start": 32.252,
+			"end": 32.377
+		},
+		{
+			"word": "lightweight,",
+			"start": 32.377,
+			"end": 33.153
+		},
+		{
+			"word": "free",
+			"start": 33.153,
+			"end": 33.415
+		},
+		{
+			"word": "experiment",
+			"start": 33.415,
+			"end": 34.04
+		},
+		{
+			"word": "tracking",
+			"start": 34.04,
+			"end": 34.465
+		},
+		{
+			"word": "library",
+			"start": 34.465,
+			"end": 35.028
+		},
+		{
+			"word": "built",
+			"start": 35.028,
+			"end": 35.315
+		},
+		{
+			"word": "on",
+			"start": 35.315,
+			"end": 35.528
+		},
+		{
+			"word": "Hugging",
+			"start": 35.528,
+			"end": 35.903
+		},
+		{
+			"word": "Face",
+			"start": 35.903,
+			"end": 36.24
+		},
+		{
+			"word": "infrastructure.",
+			"start": 36.24,
+			"end": 37.628
+		},
+		{
+			"word": "Trackio",
+			"start": 37.628,
+			"end": 38.19
+		},
+		{
+			"word": "provides:",
+			"start": 38.19,
+			"end": 39.165
+		},
+		{
+			"word": "Drop-in",
+			"start": 39.66,
+			"end": 40.06,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "replacement:",
+			"start": 40.06,
+			"end": 41.122
+		},
+		{
+			"word": "API",
+			"start": 41.122,
+			"end": 41.71
+		},
+		{
+			"word": "compatible",
+			"start": 41.71,
+			"end": 42.273
+		},
+		{
+			"word": "with",
+			"start": 42.273,
+			"end": 42.435
+		},
+		{
+			"word": "wandb.init,",
+			"start": 42.435,
+			"end": 43.61,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "wandb.log,",
+			"start": 43.61,
+			"end": 44.698,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "and",
+			"start": 44.698,
+			"end": 44.81
+		},
+		{
+			"word": "wandb.finish.",
+			"start": 44.81,
+			"end": 46.285,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "Local-first",
+			"start": 46.805,
+			"end": 47.43,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "design:",
+			"start": 47.43,
+			"end": 48.368
+		},
+		{
+			"word": "Dashboard",
+			"start": 48.368,
+			"end": 48.98
+		},
+		{
+			"word": "runs",
+			"start": 48.98,
+			"end": 49.255
+		},
+		{
+			"word": "locally",
+			"start": 49.255,
+			"end": 49.655
+		},
+		{
+			"word": "by",
+			"start": 49.655,
+			"end": 49.83
+		},
+		{
+			"word": "default,",
+			"start": 49.83,
+			"end": 50.555
+		},
+		{
+			"word": "with",
+			"start": 50.555,
+			"end": 50.743
+		},
+		{
+			"word": "optional",
+			"start": 50.743,
+			"end": 51.23
+		},
+		{
+			"word": "Hugging",
+			"start": 51.23,
+			"end": 51.593
+		},
+		{
+			"word": "Face",
+			"start": 51.593,
+			"end": 51.88
+		},
+		{
+			"word": "Spaces",
+			"start": 51.88,
+			"end": 52.38
+		},
+		{
+			"word": "hosting.",
+			"start": 52.38,
+			"end": 53.28
+		},
+		{
+			"word": "Free",
+			"start": 53.8,
+			"end": 54,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "hosting:",
+			"start": 54,
+			"end": 54.913
+		},
+		{
+			"word": "Everything,",
+			"start": 54.913,
+			"end": 55.538
+		},
+		{
+			"word": "including",
+			"start": 55.538,
+			"end": 55.925
+		},
+		{
+			"word": "hosting",
+			"start": 55.925,
+			"end": 56.338
+		},
+		{
+			"word": "on",
+			"start": 56.338,
+			"end": 56.45
+		},
+		{
+			"word": "Hugging",
+			"start": 56.45,
+			"end": 56.8
+		},
+		{
+			"word": "Face",
+			"start": 56.8,
+			"end": 57.05
+		},
+		{
+			"word": "Spaces,",
+			"start": 57.05,
+			"end": 57.788
+		},
+		{
+			"word": "is",
+			"start": 57.788,
+			"end": 57.963
+		},
+		{
+			"word": "free.",
+			"start": 57.963,
+			"end": 58.725
+		},
+		{
+			"word": "Lightweight:",
+			"start": 59.245,
+			"end": 59.858,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Fewer",
+			"start": 59.858,
+			"end": 60.158
+		},
+		{
+			"word": "than",
+			"start": 60.158,
+			"end": 60.333
+		},
+		{
+			"word": "3,000",
+			"start": 60.333,
+			"end": 61.045
+		},
+		{
+			"word": "lines",
+			"start": 61.045,
+			"end": 61.383
+		},
+		{
+			"word": "of",
+			"start": 61.383,
+			"end": 61.47
+		},
+		{
+			"word": "Python",
+			"start": 61.47,
+			"end": 61.945
+		},
+		{
+			"word": "code,",
+			"start": 61.945,
+			"end": 62.633
+		},
+		{
+			"word": "easily",
+			"start": 62.633,
+			"end": 63.07
+		},
+		{
+			"word": "extensible.",
+			"start": 63.07,
+			"end": 64.145
+		},
+		{
+			"word": "We",
+			"start": 64.615,
+			"end": 64.715,
+			"paragraphBreak": true
+		},
+		{
+			"word": "can",
+			"start": 64.715,
+			"end": 64.84
+		},
+		{
+			"word": "track",
+			"start": 64.84,
+			"end": 65.165
+		},
+		{
+			"word": "any",
+			"start": 65.165,
+			"end": 65.365
+		},
+		{
+			"word": "metrics",
+			"start": 65.365,
+			"end": 65.815
+		},
+		{
+			"word": "during",
+			"start": 65.815,
+			"end": 66.065
+		},
+		{
+			"word": "training,",
+			"start": 66.065,
+			"end": 66.74
+		},
+		{
+			"word": "for",
+			"start": 66.74,
+			"end": 66.852
+		},
+		{
+			"word": "example:",
+			"start": 66.852,
+			"end": 67.79
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-simple-trackio-integrati-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Simple Trackio integration",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-import-trackio-1": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "import",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " trackio",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-2": {
+					"parts": {
+						"auto-line-2-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-2-empty"
+					]
+				},
+				"auto-initialize-tracking-3": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Initialize tracking",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-trackio-init-project-smo-4": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "trackio.init(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "project",
+									"type": "default",
+									"color": "#FFAB70"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "\"smollm3-sft\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-5": {
+					"parts": {
+						"auto-line-5-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-5-empty"
+					]
+				},
+				"auto-log-metrics-during-train-6": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Log metrics during training",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-trackio-log-train-in-los-7": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "trackio.log({",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"train_in_loss\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "0.5",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ", ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"learning_rate\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "5e-5",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "})",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-8": {
+					"parts": {
+						"auto-line-8-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-8-empty"
+					]
+				},
+				"auto-finish-tracking-9": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Finish tracking",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-trackio-finish-10": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "trackio.finish()",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-simple-trackio-integrati-0",
+					"auto-import-trackio-1",
+					"auto-line-2",
+					"auto-initialize-tracking-3",
+					"auto-trackio-init-project-smo-4",
+					"auto-line-5",
+					"auto-log-metrics-during-train-6",
+					"auto-trackio-log-train-in-los-7",
+					"auto-line-8",
+					"auto-finish-tracking-9",
+					"auto-trackio-finish-10"
+				],
+				"state": {
+					"auto-simple-trackio-integrati-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-import-trackio-1": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-2": {
+						"parts": {
+							"auto-line-2-empty": true
+						},
+						"entering": true
+					},
+					"auto-initialize-tracking-3": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-trackio-init-project-smo-4": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-5": {
+						"parts": {
+							"auto-line-5-empty": true
+						},
+						"entering": true
+					},
+					"auto-log-metrics-during-train-6": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-trackio-log-train-in-los-7": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-8": {
+						"parts": {
+							"auto-line-8-empty": true
+						},
+						"entering": true
+					},
+					"auto-finish-tracking-9": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-trackio-finish-10": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 124
+	},
+	"groupId": "supervised-fine-tuning",
+	"groupTitle": "Supervised Fine-Tuning",
+	"isFirstInGroup": false,
+	"audioFile": "supervised-fine-tuning-09.306db81d.webm"
+}

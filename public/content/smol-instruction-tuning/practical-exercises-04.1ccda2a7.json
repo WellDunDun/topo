@@ -1,0 +1,772 @@
+{
+	"id": "practical-exercises-04",
+	"title": "Load SmolLM3 Models",
+	"text": "Load SmolLM3 Models Now let's load the base and instruct models for comparison.",
+	"code": "# Load both base and instruct models for comparison\nbase_model_name = \"HuggingFaceTB/SmolLM3-3B-Base\"\ninstruct_model_name = \"HuggingFaceTB/SmolLM3-3B\"\n\n# Load tokenizers\nbase_tokenizer = AutoTokenizer.from_pretrained(base_model_name)\ninstruct_tokenizer = AutoTokenizer.from_pretrained(instruct_model_name)\n\n# Load models (use smaller precision for memory efficiency)\nbase_model = AutoModelForCausalLM.from_pretrained(\n    base_model_name,\n    dtype=torch.bfloat16,\n    device_map=\"auto\"\n)\n\ninstruct_model = AutoModelForCausalLM.from_pretrained(\n    instruct_model_name,\n    dtype=torch.bfloat16,\n    device_map=\"auto\"\n)\n\nprint(\"Models loaded successfully!\")",
+	"contentHash": "b12a38c0c78f175c",
+	"wordTimings": [
+		{
+			"word": "Load",
+			"start": 0.3,
+			"end": 0.55,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "SmolLM3",
+			"start": 0.55,
+			"end": 1.45,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Models",
+			"start": 1.45,
+			"end": 2.175,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Now",
+			"start": 2.845,
+			"end": 3.108,
+			"paragraphBreak": true
+		},
+		{
+			"word": "let's",
+			"start": 3.108,
+			"end": 3.395
+		},
+		{
+			"word": "load",
+			"start": 3.395,
+			"end": 3.608
+		},
+		{
+			"word": "the",
+			"start": 3.608,
+			"end": 3.695
+		},
+		{
+			"word": "base",
+			"start": 3.695,
+			"end": 4.308
+		},
+		{
+			"word": "and",
+			"start": 4.308,
+			"end": 4.433
+		},
+		{
+			"word": "instruct",
+			"start": 4.433,
+			"end": 4.92
+		},
+		{
+			"word": "models",
+			"start": 4.92,
+			"end": 5.345
+		},
+		{
+			"word": "for",
+			"start": 5.345,
+			"end": 5.47
+		},
+		{
+			"word": "comparison.",
+			"start": 5.47,
+			"end": 6.57
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-load-both-base-and-instr-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Load both base and instruct models for comparison",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-base-model-name-huggingf-1": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "base_model_name ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"HuggingFaceTB/SmolLM3-3B-Base\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-instruct-model-name-hugg-2": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "instruct_model_name ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"HuggingFaceTB/SmolLM3-3B\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-3": {
+					"parts": {
+						"auto-line-3-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-3-empty"
+					]
+				},
+				"auto-load-tokenizers-4": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Load tokenizers",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-base-tokenizer-autotoken-5": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "base_tokenizer ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " AutoTokenizer.from_pretrained(base_model_name)",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-instruct-tokenizer-autot-6": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "instruct_tokenizer ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " AutoTokenizer.from_pretrained(instruct_model_name)",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-7": {
+					"parts": {
+						"auto-line-7-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-7-empty"
+					]
+				},
+				"auto-load-models-use-smaller--8": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Load models (use smaller precision for memory efficiency)",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-base-model-automodelforc-9": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "base_model ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " AutoModelForCausalLM.from_pretrained(",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-base-model-name-10": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    base_model_name,",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-dtype-torch-bfloat16-11": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    dtype",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "torch.bfloat16,",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-device-map-auto-12": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    device_map",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "\"auto\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-13": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-14": {
+					"parts": {
+						"auto-line-14-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-14-empty"
+					]
+				},
+				"auto-instruct-model-automodel-15": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "instruct_model ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " AutoModelForCausalLM.from_pretrained(",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-instruct-model-name-16": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    instruct_model_name,",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-dtype-torch-bfloat16-17": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    dtype",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "torch.bfloat16,",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-device-map-auto-18": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    device_map",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "\"auto\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-19": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-20": {
+					"parts": {
+						"auto-line-20-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-20-empty"
+					]
+				},
+				"auto-print-models-loaded-succ-21": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "print",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"Models loaded successfully!\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-load-both-base-and-instr-0",
+					"auto-base-model-name-huggingf-1",
+					"auto-instruct-model-name-hugg-2",
+					"auto-line-3",
+					"auto-load-tokenizers-4",
+					"auto-base-tokenizer-autotoken-5",
+					"auto-instruct-tokenizer-autot-6",
+					"auto-line-7",
+					"auto-load-models-use-smaller--8",
+					"auto-base-model-automodelforc-9",
+					"auto-base-model-name-10",
+					"auto-dtype-torch-bfloat16-11",
+					"auto-device-map-auto-12",
+					"auto-line-13",
+					"auto-line-14",
+					"auto-instruct-model-automodel-15",
+					"auto-instruct-model-name-16",
+					"auto-dtype-torch-bfloat16-17",
+					"auto-device-map-auto-18",
+					"auto-line-19",
+					"auto-line-20",
+					"auto-print-models-loaded-succ-21"
+				],
+				"state": {
+					"auto-load-both-base-and-instr-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-base-model-name-huggingf-1": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-instruct-model-name-hugg-2": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-3": {
+						"parts": {
+							"auto-line-3-empty": true
+						},
+						"entering": true
+					},
+					"auto-load-tokenizers-4": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-base-tokenizer-autotoken-5": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-instruct-tokenizer-autot-6": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-7": {
+						"parts": {
+							"auto-line-7-empty": true
+						},
+						"entering": true
+					},
+					"auto-load-models-use-smaller--8": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-base-model-automodelforc-9": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-base-model-name-10": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-dtype-torch-bfloat16-11": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-device-map-auto-12": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-13": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-14": {
+						"parts": {
+							"auto-line-14-empty": true
+						},
+						"entering": true
+					},
+					"auto-instruct-model-automodel-15": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-instruct-model-name-16": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-dtype-torch-bfloat16-17": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-device-map-auto-18": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-19": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-20": {
+						"parts": {
+							"auto-line-20-empty": true
+						},
+						"entering": true
+					},
+					"auto-print-models-loaded-succ-21": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 13
+	},
+	"groupId": "practical-exercises",
+	"groupTitle": "Practical Exercises",
+	"isFirstInGroup": false,
+	"audioFile": "practical-exercises-04.c37d94bc.webm"
+}

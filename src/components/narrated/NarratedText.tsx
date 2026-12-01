@@ -2,7 +2,7 @@ import { useAtomSet, useAtomValue } from "@effect/atom-react"
 import { ArrowRightIcon, ArrowSquareOutIcon, BookOpenIcon } from "@phosphor-icons/react"
 import { Atom, AsyncResult as Result } from "effect/reactivity"
 import { motion } from "motion/react"
-import { memo, useCallback, useEffect, useMemo, useRef, useState } from "react"
+import { memo, useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from "react"
 import { audioStateAtom, recentSeekAtom, seekToAtom } from "@/atoms/audioPlayer"
 import { optionHeldAtom, overrideTooltipAtom } from "@/atoms/cursor"
 import type { SectionData } from "@/atoms/narration"
@@ -144,6 +144,7 @@ const OPACITY_INACTIVE = 0.3
 interface WordProps {
 	word: WordTiming
 	wordState: WordState
+	isCurrentWord?: boolean
 	isPlaying: boolean
 	inactive?: boolean
 	onWordClick?: ((wordTime: number) => void) | undefined
@@ -242,6 +243,7 @@ const springSnap = { type: "spring" as const, visualDuration: 0.2, bounce: 0 }
 const Word = memo(function Word({
 	word,
 	wordState,
+	isCurrentWord,
 	isPlaying,
 	inactive,
 	onWordClick,
@@ -335,6 +337,7 @@ const Word = memo(function Word({
 
 	return (
 		<motion.span
+			data-current-word={isCurrentWord ? "" : undefined}
 			initial={false}
 			animate={{ opacity, textShadow }}
 			transition={transition}
@@ -363,6 +366,7 @@ const Word = memo(function Word({
 interface NarratedSectionProps {
 	section: SectionData
 	isActive: boolean
+	onCurrentWord?: ((word: HTMLSpanElement | null) => void) | undefined
 }
 
 /** Static atom that never updates - used for inactive sections */
@@ -417,9 +421,14 @@ function useTextBlocks(wordTimings: readonly WordTiming[]) {
  * Uses conditional atom subscription: active sections subscribe to audioStateAtom,
  * inactive sections use a static atom that never updates (no re-renders).
  */
-export const NarratedSection = memo(function NarratedSection({ section, isActive }: NarratedSectionProps) {
+export const NarratedSection = memo(function NarratedSection({
+	section,
+	isActive,
+	onCurrentWord,
+}: NarratedSectionProps) {
 	const seekTo = useAtomSet(seekToAtom)
 	const [cmdHeld, setCmdHeld] = useState(false)
+	const transcriptRef = useRef<HTMLDivElement>(null)
 
 	// Recent seek state for fast transitions
 	const recentSeek = useAtomValue(recentSeekAtom)
@@ -464,8 +473,18 @@ export const NarratedSection = memo(function NarratedSection({ section, isActive
 
 	// Extract values from result
 	const audioState = Result.isSuccess(audioResult) ? audioResult.value : null
-	const currentTime = audioState?.currentTime ?? 0
-	const isPlaying = audioState?.playbackState === "playing"
+	const currentAudio = audioState?.loadedSectionId === section.id ? audioState : null
+	const currentTime = currentAudio?.currentTime ?? 0
+	const isPlaying = currentAudio?.playbackState === "playing"
+	const firstUpcomingWord = onCurrentWord
+		? section.wordTimings.findIndex((word) => word.start + WORD_START_OFFSET > currentTime)
+		: 0
+	const currentWordIndex = firstUpcomingWord < 0 ? section.wordTimings.length - 1 : Math.max(0, firstUpcomingWord - 1)
+
+	useLayoutEffect(() => {
+		if (!onCurrentWord) return
+		onCurrentWord(transcriptRef.current?.querySelector<HTMLSpanElement>("[data-current-word]") ?? null)
+	}, [currentWordIndex, onCurrentWord, section.wordTimings])
 
 	// Enable word click to seek (active section only)
 	const onWordClick = isActive ? seekTo : undefined
@@ -507,6 +526,7 @@ export const NarratedSection = memo(function NarratedSection({ section, isActive
 						key={`${word.word}-${idx}`}
 						word={word}
 						wordState={wordState}
+						isCurrentWord={onCurrentWord !== undefined && idx === currentWordIndex}
 						isPlaying={isPlaying}
 						onWordClick={onWordClick}
 						cmdHeld={cmdHeld}
@@ -532,7 +552,13 @@ export const NarratedSection = memo(function NarratedSection({ section, isActive
 	}
 
 	return (
-		<motion.div initial={false} animate={{ opacity: containerOpacity }} transition={springActive} className="space-y-4">
+		<motion.div
+			ref={transcriptRef}
+			initial={false}
+			animate={{ opacity: containerOpacity }}
+			transition={springActive}
+			className="space-y-4"
+		>
 			{groupedBlocks.map((group, gIndex) => {
 				if (group.isList) {
 					// Render as unordered list

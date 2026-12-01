@@ -1,0 +1,1231 @@
+{
+	"id": "chat-templates-10",
+	"title": "Understanding the Message Structure",
+	"text": "Understanding the Message Structure Each message in the conversation follows a simple dictionary format: role: Identifies who is speaking ( system, user, assistant, or tool ). content: The actual message content. Message Types: System Messages: Set behavior and context for the entire conversation User Messages: Questions, requests, or statements from the human user Assistant Messages: Responses from the AI model Tool Messages: Results from function calls (for advanced use cases) System Messages: Setting the Context System messages are crucial for controlling SmolLM3's behavior. They act as persistent instructions that influence all subsequent interactions. To create a system message, you can use the system role and the content key:",
+	"code": "# Professional assistant\nsystem_message = {\n    \"role\": \"system\",\n    \"content\": \"You are a professional customer service agent. Always be polite, clear, and helpful.\"\n}\n\n# Technical expert\nsystem_message = {\n    \"role\": \"system\",\n    \"content\": \"You are a senior software engineer. Provide detailed technical explanations with code examples when appropriate.\"\n}\n\n# Creative assistant\nsystem_message = {\n    \"role\": \"system\",\n    \"content\": \"You are a creative writing assistant. Help users craft engaging stories and provide constructive feedback.\"\n}",
+	"contentHash": "71a8dd1fbf40c03d",
+	"wordTimings": [
+		{
+			"word": "Understanding",
+			"start": 0.275,
+			"end": 0.913,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "the",
+			"start": 0.913,
+			"end": 1,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Message",
+			"start": 1,
+			"end": 1.4,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Structure",
+			"start": 1.4,
+			"end": 2.15,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Each",
+			"start": 2.82,
+			"end": 3.108,
+			"paragraphBreak": true
+		},
+		{
+			"word": "message",
+			"start": 3.108,
+			"end": 3.583
+		},
+		{
+			"word": "in",
+			"start": 3.583,
+			"end": 3.657
+		},
+		{
+			"word": "the",
+			"start": 3.657,
+			"end": 3.745
+		},
+		{
+			"word": "conversation",
+			"start": 3.745,
+			"end": 4.858
+		},
+		{
+			"word": "follows",
+			"start": 4.858,
+			"end": 5.295
+		},
+		{
+			"word": "a",
+			"start": 5.295,
+			"end": 5.42
+		},
+		{
+			"word": "simple",
+			"start": 5.42,
+			"end": 5.795
+		},
+		{
+			"word": "dictionary",
+			"start": 5.795,
+			"end": 6.27
+		},
+		{
+			"word": "format:",
+			"start": 6.27,
+			"end": 7.12
+		},
+		{
+			"word": "role:",
+			"start": 7.665,
+			"end": 8.102,
+			"style": {
+				"code": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Identifies",
+			"start": 8.102,
+			"end": 8.703
+		},
+		{
+			"word": "who",
+			"start": 8.703,
+			"end": 8.803
+		},
+		{
+			"word": "is",
+			"start": 8.803,
+			"end": 8.89
+		},
+		{
+			"word": "speaking",
+			"start": 8.89,
+			"end": 9.365
+		},
+		{
+			"word": "(",
+			"start": 9.365,
+			"end": 9.44
+		},
+		{
+			"word": "system,",
+			"start": 9.44,
+			"end": 10.128,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "user,",
+			"start": 10.128,
+			"end": 10.665,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "assistant,",
+			"start": 10.665,
+			"end": 11.253,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "or",
+			"start": 11.253,
+			"end": 11.403
+		},
+		{
+			"word": "tool",
+			"start": 11.403,
+			"end": 12.065,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": ").",
+			"start": 12.065,
+			"end": 12.165
+		},
+		{
+			"word": "content:",
+			"start": 12.66,
+			"end": 13.335,
+			"style": {
+				"code": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "The",
+			"start": 13.335,
+			"end": 13.498
+		},
+		{
+			"word": "actual",
+			"start": 13.498,
+			"end": 13.885
+		},
+		{
+			"word": "message",
+			"start": 13.885,
+			"end": 14.26
+		},
+		{
+			"word": "content.",
+			"start": 14.26,
+			"end": 15.235
+		},
+		{
+			"word": "Message",
+			"start": 15.855,
+			"end": 16.23,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "Types:",
+			"start": 16.23,
+			"end": 17.08,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "System",
+			"start": 17.6,
+			"end": 17.925,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Messages:",
+			"start": 17.925,
+			"end": 18.913,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Set",
+			"start": 18.913,
+			"end": 19.113
+		},
+		{
+			"word": "behavior",
+			"start": 19.113,
+			"end": 19.675
+		},
+		{
+			"word": "and",
+			"start": 19.675,
+			"end": 19.8
+		},
+		{
+			"word": "context",
+			"start": 19.8,
+			"end": 20.45
+		},
+		{
+			"word": "for",
+			"start": 20.45,
+			"end": 20.563
+		},
+		{
+			"word": "the",
+			"start": 20.563,
+			"end": 20.7
+		},
+		{
+			"word": "entire",
+			"start": 20.7,
+			"end": 21.225
+		},
+		{
+			"word": "conversation",
+			"start": 21.225,
+			"end": 22.275
+		},
+		{
+			"word": "User",
+			"start": 22.945,
+			"end": 23.245,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Messages:",
+			"start": 23.245,
+			"end": 24.17,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Questions,",
+			"start": 24.17,
+			"end": 24.733
+		},
+		{
+			"word": "requests,",
+			"start": 24.733,
+			"end": 25.37
+		},
+		{
+			"word": "or",
+			"start": 25.37,
+			"end": 25.533
+		},
+		{
+			"word": "statements",
+			"start": 25.533,
+			"end": 26.02
+		},
+		{
+			"word": "from",
+			"start": 26.02,
+			"end": 26.158
+		},
+		{
+			"word": "the",
+			"start": 26.158,
+			"end": 26.245
+		},
+		{
+			"word": "human",
+			"start": 26.245,
+			"end": 26.57
+		},
+		{
+			"word": "user",
+			"start": 26.57,
+			"end": 27.17
+		},
+		{
+			"word": "Assistant",
+			"start": 27.815,
+			"end": 28.252,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Messages:",
+			"start": 28.252,
+			"end": 29.115,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Responses",
+			"start": 29.115,
+			"end": 29.765
+		},
+		{
+			"word": "from",
+			"start": 29.765,
+			"end": 29.903
+		},
+		{
+			"word": "the",
+			"start": 29.903,
+			"end": 30.053
+		},
+		{
+			"word": "AI",
+			"start": 30.053,
+			"end": 30.415
+		},
+		{
+			"word": "model",
+			"start": 30.415,
+			"end": 31.04
+		},
+		{
+			"word": "Tool",
+			"start": 31.66,
+			"end": 31.91,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Messages:",
+			"start": 31.91,
+			"end": 32.848,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Results",
+			"start": 32.848,
+			"end": 33.31
+		},
+		{
+			"word": "from",
+			"start": 33.31,
+			"end": 33.485
+		},
+		{
+			"word": "function",
+			"start": 33.485,
+			"end": 33.885
+		},
+		{
+			"word": "calls",
+			"start": 33.885,
+			"end": 34.36
+		},
+		{
+			"word": "(for",
+			"start": 34.36,
+			"end": 34.535
+		},
+		{
+			"word": "advanced",
+			"start": 34.535,
+			"end": 35.01
+		},
+		{
+			"word": "use",
+			"start": 35.01,
+			"end": 35.21
+		},
+		{
+			"word": "cases)",
+			"start": 35.21,
+			"end": 36.16
+		},
+		{
+			"word": "System",
+			"start": 36.68,
+			"end": 37.03,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "Messages:",
+			"start": 37.03,
+			"end": 37.868,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Setting",
+			"start": 37.868,
+			"end": 38.168,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "the",
+			"start": 38.168,
+			"end": 38.255,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Context",
+			"start": 38.255,
+			"end": 39.08,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "System",
+			"start": 39.75,
+			"end": 40.05,
+			"paragraphBreak": true
+		},
+		{
+			"word": "messages",
+			"start": 40.05,
+			"end": 40.613
+		},
+		{
+			"word": "are",
+			"start": 40.613,
+			"end": 40.788
+		},
+		{
+			"word": "crucial",
+			"start": 40.788,
+			"end": 41.275
+		},
+		{
+			"word": "for",
+			"start": 41.275,
+			"end": 41.4
+		},
+		{
+			"word": "controlling",
+			"start": 41.4,
+			"end": 42.063
+		},
+		{
+			"word": "SmolLM3's",
+			"start": 42.063,
+			"end": 43.325
+		},
+		{
+			"word": "behavior.",
+			"start": 43.325,
+			"end": 44.438
+		},
+		{
+			"word": "They",
+			"start": 44.438,
+			"end": 44.638
+		},
+		{
+			"word": "act",
+			"start": 44.638,
+			"end": 44.95
+		},
+		{
+			"word": "as",
+			"start": 44.95,
+			"end": 45.1
+		},
+		{
+			"word": "persistent",
+			"start": 45.1,
+			"end": 45.65
+		},
+		{
+			"word": "instructions",
+			"start": 45.65,
+			"end": 46.563
+		},
+		{
+			"word": "that",
+			"start": 46.563,
+			"end": 46.725
+		},
+		{
+			"word": "influence",
+			"start": 46.725,
+			"end": 47.325
+		},
+		{
+			"word": "all",
+			"start": 47.325,
+			"end": 47.688
+		},
+		{
+			"word": "subsequent",
+			"start": 47.688,
+			"end": 48.213
+		},
+		{
+			"word": "interactions.",
+			"start": 48.213,
+			"end": 49.513
+		},
+		{
+			"word": "To",
+			"start": 49.513,
+			"end": 49.65
+		},
+		{
+			"word": "create",
+			"start": 49.65,
+			"end": 49.988
+		},
+		{
+			"word": "a",
+			"start": 49.988,
+			"end": 50.063
+		},
+		{
+			"word": "system",
+			"start": 50.063,
+			"end": 50.4
+		},
+		{
+			"word": "message,",
+			"start": 50.4,
+			"end": 51.2
+		},
+		{
+			"word": "you",
+			"start": 51.2,
+			"end": 51.3
+		},
+		{
+			"word": "can",
+			"start": 51.3,
+			"end": 51.425
+		},
+		{
+			"word": "use",
+			"start": 51.425,
+			"end": 51.675
+		},
+		{
+			"word": "the",
+			"start": 51.675,
+			"end": 51.788
+		},
+		{
+			"word": "system",
+			"start": 51.788,
+			"end": 52.15,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "role",
+			"start": 52.15,
+			"end": 52.75
+		},
+		{
+			"word": "and",
+			"start": 52.75,
+			"end": 52.888
+		},
+		{
+			"word": "the",
+			"start": 52.888,
+			"end": 52.975
+		},
+		{
+			"word": "content",
+			"start": 52.975,
+			"end": 53.488,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "key:",
+			"start": 53.488,
+			"end": 54.225
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-professional-assistant-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Professional assistant",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-system-message-1": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "system_message ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " {",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-role-system-2": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"role\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"system\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-content-you-are-a-profes-3": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"content\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"You are a professional customer service agent. Always be polite, clear, and helpful.\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-4": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "}",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-5": {
+					"parts": {
+						"auto-line-5-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-5-empty"
+					]
+				},
+				"auto-technical-expert-6": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Technical expert",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-system-message-7": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "system_message ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " {",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-role-system-8": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"role\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"system\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-content-you-are-a-senior-9": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"content\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"You are a senior software engineer. Provide detailed technical explanations with code examples when appropriate.\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-10": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "}",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-11": {
+					"parts": {
+						"auto-line-11-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-11-empty"
+					]
+				},
+				"auto-creative-assistant-12": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Creative assistant",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-system-message-13": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "system_message ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " {",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-role-system-14": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"role\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"system\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-content-you-are-a-creati-15": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"content\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"You are a creative writing assistant. Help users craft engaging stories and provide constructive feedback.\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-16": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "}",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-professional-assistant-0",
+					"auto-system-message-1",
+					"auto-role-system-2",
+					"auto-content-you-are-a-profes-3",
+					"auto-line-4",
+					"auto-line-5",
+					"auto-technical-expert-6",
+					"auto-system-message-7",
+					"auto-role-system-8",
+					"auto-content-you-are-a-senior-9",
+					"auto-line-10",
+					"auto-line-11",
+					"auto-creative-assistant-12",
+					"auto-system-message-13",
+					"auto-role-system-14",
+					"auto-content-you-are-a-creati-15",
+					"auto-line-16"
+				],
+				"state": {
+					"auto-professional-assistant-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-system-message-1": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-role-system-2": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-content-you-are-a-profes-3": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-4": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-5": {
+						"parts": {
+							"auto-line-5-empty": true
+						},
+						"entering": true
+					},
+					"auto-technical-expert-6": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-system-message-7": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-role-system-8": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-content-you-are-a-senior-9": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-10": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-11": {
+						"parts": {
+							"auto-line-11-empty": true
+						},
+						"entering": true
+					},
+					"auto-creative-assistant-12": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-system-message-13": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-role-system-14": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-content-you-are-a-creati-15": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-16": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 108
+	},
+	"groupId": "chat-templates",
+	"groupTitle": "Chat Templates",
+	"isFirstInGroup": false,
+	"audioFile": "chat-templates-10.2439b51b.webm"
+}

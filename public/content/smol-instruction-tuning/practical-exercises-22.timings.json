@@ -1,0 +1,349 @@
+{
+	"wordTimings": [
+		{
+			"index": 0,
+			"word": "Exercise",
+			"start": 0.275,
+			"end": 0.875
+		},
+		{
+			"index": 1,
+			"word": "3:",
+			"start": 0.875,
+			"end": 1.563
+		},
+		{
+			"index": 2,
+			"word": "Fine-Tuning",
+			"start": 1.563,
+			"end": 2.188
+		},
+		{
+			"index": 3,
+			"word": "SmolLM3",
+			"start": 2.188,
+			"end": 3.438
+		},
+		{
+			"index": 4,
+			"word": "with",
+			"start": 3.438,
+			"end": 3.638
+		},
+		{
+			"index": 5,
+			"word": "SFTTrainer",
+			"start": 3.638,
+			"end": 4.8
+		},
+		{
+			"index": 6,
+			"word": "Objective:",
+			"start": 5.445,
+			"end": 6.345
+		},
+		{
+			"index": 7,
+			"word": "Perform",
+			"start": 6.345,
+			"end": 6.783
+		},
+		{
+			"index": 8,
+			"word": "supervised",
+			"start": 6.783,
+			"end": 7.445
+		},
+		{
+			"index": 9,
+			"word": "fine-tuning",
+			"start": 7.445,
+			"end": 8.07
+		},
+		{
+			"index": 10,
+			"word": "on",
+			"start": 8.07,
+			"end": 8.282
+		},
+		{
+			"index": 11,
+			"word": "SmolLM3",
+			"start": 8.282,
+			"end": 9.808
+		},
+		{
+			"index": 12,
+			"word": "using",
+			"start": 9.808,
+			"end": 10.183
+		},
+		{
+			"index": 13,
+			"word": "TRL's",
+			"start": 10.183,
+			"end": 10.933
+		},
+		{
+			"index": 14,
+			"word": "SFTTrainer",
+			"start": 10.933,
+			"end": 11.92
+		},
+		{
+			"index": 15,
+			"word": "with",
+			"start": 11.92,
+			"end": 12.108
+		},
+		{
+			"index": 16,
+			"word": "real",
+			"start": 12.108,
+			"end": 12.395
+		},
+		{
+			"index": 17,
+			"word": "datasets.",
+			"start": 12.395,
+			"end": 13.395
+		},
+		{
+			"index": 18,
+			"word": "Warning",
+			"start": 14.015,
+			"end": 14.69
+		},
+		{
+			"index": 19,
+			"word": "You",
+			"start": 15.41,
+			"end": 15.498
+		},
+		{
+			"index": 20,
+			"word": "will",
+			"start": 15.498,
+			"end": 15.61
+		},
+		{
+			"index": 21,
+			"word": "need",
+			"start": 15.61,
+			"end": 15.798
+		},
+		{
+			"index": 22,
+			"word": "a",
+			"start": 15.798,
+			"end": 15.873
+		},
+		{
+			"index": 23,
+			"word": "GPU",
+			"start": 15.873,
+			"end": 16.697
+		},
+		{
+			"index": 24,
+			"word": "with",
+			"start": 16.697,
+			"end": 16.86
+		},
+		{
+			"index": 25,
+			"word": "at",
+			"start": 16.86,
+			"end": 16.947
+		},
+		{
+			"index": 26,
+			"word": "least",
+			"start": 16.947,
+			"end": 17.223
+		},
+		{
+			"index": 27,
+			"word": "8GB",
+			"start": 17.223,
+			"end": 17.885
+		},
+		{
+			"index": 28,
+			"word": "VRAM.",
+			"start": 17.885,
+			"end": 18.735
+		},
+		{
+			"index": 29,
+			"word": "Step",
+			"start": 19.23,
+			"end": 19.505
+		},
+		{
+			"index": 30,
+			"word": "1:",
+			"start": 19.505,
+			"end": 19.993
+		},
+		{
+			"index": 31,
+			"word": "Setup",
+			"start": 19.993,
+			"end": 20.393
+		},
+		{
+			"index": 32,
+			"word": "and",
+			"start": 20.393,
+			"end": 20.505
+		},
+		{
+			"index": 33,
+			"word": "Model",
+			"start": 20.505,
+			"end": 20.855
+		},
+		{
+			"index": 34,
+			"word": "Loading",
+			"start": 20.855,
+			"end": 21.505
+		},
+		{
+			"index": 35,
+			"word": "We",
+			"start": 22.1,
+			"end": 22.225
+		},
+		{
+			"index": 36,
+			"word": "load",
+			"start": 22.225,
+			"end": 22.488
+		},
+		{
+			"index": 37,
+			"word": "the",
+			"start": 22.488,
+			"end": 22.588
+		},
+		{
+			"index": 38,
+			"word": "base",
+			"start": 22.588,
+			"end": 22.925
+		},
+		{
+			"index": 39,
+			"word": "model",
+			"start": 22.925,
+			"end": 23.3
+		},
+		{
+			"index": 40,
+			"word": "and",
+			"start": 23.3,
+			"end": 23.425
+		},
+		{
+			"index": 41,
+			"word": "tokenizer,",
+			"start": 23.425,
+			"end": 24.563
+		},
+		{
+			"index": 42,
+			"word": "set",
+			"start": 24.563,
+			"end": 24.825
+		},
+		{
+			"index": 43,
+			"word": "padding",
+			"start": 24.825,
+			"end": 25.175
+		},
+		{
+			"index": 44,
+			"word": "behavior,",
+			"start": 25.175,
+			"end": 26.125
+		},
+		{
+			"index": 45,
+			"word": "and",
+			"start": 26.125,
+			"end": 26.25
+		},
+		{
+			"index": 46,
+			"word": "move",
+			"start": 26.25,
+			"end": 26.487
+		},
+		{
+			"index": 47,
+			"word": "the",
+			"start": 26.487,
+			"end": 26.575
+		},
+		{
+			"index": 48,
+			"word": "model",
+			"start": 26.575,
+			"end": 26.987
+		},
+		{
+			"index": 49,
+			"word": "to",
+			"start": 26.987,
+			"end": 27.138
+		},
+		{
+			"index": 50,
+			"word": "an",
+			"start": 27.138,
+			"end": 27.225
+		},
+		{
+			"index": 51,
+			"word": "appropriate",
+			"start": 27.225,
+			"end": 27.8
+		},
+		{
+			"index": 52,
+			"word": "device",
+			"start": 27.8,
+			"end": 28.362
+		},
+		{
+			"index": 53,
+			"word": "to",
+			"start": 28.362,
+			"end": 28.475
+		},
+		{
+			"index": 54,
+			"word": "prepare",
+			"start": 28.475,
+			"end": 28.85
+		},
+		{
+			"index": 55,
+			"word": "for",
+			"start": 28.85,
+			"end": 28.987
+		},
+		{
+			"index": 56,
+			"word": "fine-tuning.",
+			"start": 28.987,
+			"end": 30.125
+		}
+	],
+	"textHash": "dfea3858464a7d1e",
+	"wordCount": 57,
+	"source": "generated"
+}

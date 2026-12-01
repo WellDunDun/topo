@@ -1,0 +1,1089 @@
+{
+	"id": "practical-exercises-02",
+	"title": "Environment Setup",
+	"text": "Then, let's import the necessary libraries and set up the accelerator device. below we validate whether we're using a Nvidia GPU, an Apple Metal accelerator or the CPU. In reality, we can't train models on the CPU, so we'll use an accelerator.",
+	"code": "# Import necessary libraries\nimport torch\nfrom transformers import AutoModelForCausalLM, AutoTokenizer, pipeline\nfrom datasets import load_dataset\nimport json\nfrom typing import Optional, Dict, Any\n\nif torch.cuda.is_available():\n    device = \"cuda\"\n    print(f\"Using CUDA GPU: {torch.cuda.get_device_name()}\")\n    print(f\"GPU memory: {torch.cuda.get_device_properties(0).total_memory / 1e9:.1f}GB\")\nelif hasattr(torch.backends, 'mps') and torch.backends.mps.is_available():\n    device = \"mps\"\n    print(\"Using Apple MPS\")\nelse:\n    device = \"cpu\"\n    print(\"Using CPU - you will need to use a GPU to train models\")\n\n# Authenticate with Hugging Face (optional, for private models)\nfrom huggingface_hub import login\n# login()  # Uncomment if you need to access private models",
+	"contentHash": "a0d5c3550e502e6a",
+	"wordTimings": [
+		{
+			"word": "Then,",
+			"start": 0.3,
+			"end": 0.7
+		},
+		{
+			"word": "let's",
+			"start": 0.7,
+			"end": 0.95
+		},
+		{
+			"word": "import",
+			"start": 0.95,
+			"end": 1.35
+		},
+		{
+			"word": "the",
+			"start": 1.35,
+			"end": 1.45
+		},
+		{
+			"word": "necessary",
+			"start": 1.45,
+			"end": 2
+		},
+		{
+			"word": "libraries",
+			"start": 2,
+			"end": 2.838
+		},
+		{
+			"word": "and",
+			"start": 2.838,
+			"end": 3.013
+		},
+		{
+			"word": "set",
+			"start": 3.013,
+			"end": 3.213
+		},
+		{
+			"word": "up",
+			"start": 3.213,
+			"end": 3.363
+		},
+		{
+			"word": "the",
+			"start": 3.363,
+			"end": 3.5
+		},
+		{
+			"word": "accelerator",
+			"start": 3.5,
+			"end": 4.175
+		},
+		{
+			"word": "device.",
+			"start": 4.175,
+			"end": 5.188
+		},
+		{
+			"word": "below",
+			"start": 5.188,
+			"end": 5.55
+		},
+		{
+			"word": "we",
+			"start": 5.55,
+			"end": 5.7
+		},
+		{
+			"word": "validate",
+			"start": 5.7,
+			"end": 6.225
+		},
+		{
+			"word": "whether",
+			"start": 6.225,
+			"end": 6.55
+		},
+		{
+			"word": "we're",
+			"start": 6.55,
+			"end": 6.7
+		},
+		{
+			"word": "using",
+			"start": 6.7,
+			"end": 7.05
+		},
+		{
+			"word": "a",
+			"start": 7.05,
+			"end": 7.125
+		},
+		{
+			"word": "Nvidia",
+			"start": 7.125,
+			"end": 7.688
+		},
+		{
+			"word": "GPU,",
+			"start": 7.688,
+			"end": 8.6
+		},
+		{
+			"word": "an",
+			"start": 8.6,
+			"end": 8.763
+		},
+		{
+			"word": "Apple",
+			"start": 8.763,
+			"end": 9.1
+		},
+		{
+			"word": "Metal",
+			"start": 9.1,
+			"end": 9.425
+		},
+		{
+			"word": "accelerator",
+			"start": 9.425,
+			"end": 10.325
+		},
+		{
+			"word": "or",
+			"start": 10.325,
+			"end": 10.525
+		},
+		{
+			"word": "the",
+			"start": 10.525,
+			"end": 10.663
+		},
+		{
+			"word": "CPU.",
+			"start": 10.663,
+			"end": 11.863
+		},
+		{
+			"word": "In",
+			"start": 11.863,
+			"end": 12
+		},
+		{
+			"word": "reality,",
+			"start": 12,
+			"end": 12.75
+		},
+		{
+			"word": "we",
+			"start": 12.75,
+			"end": 12.913
+		},
+		{
+			"word": "can't",
+			"start": 12.913,
+			"end": 13.213
+		},
+		{
+			"word": "train",
+			"start": 13.213,
+			"end": 13.525
+		},
+		{
+			"word": "models",
+			"start": 13.525,
+			"end": 13.888
+		},
+		{
+			"word": "on",
+			"start": 13.888,
+			"end": 13.988
+		},
+		{
+			"word": "the",
+			"start": 13.988,
+			"end": 14.088
+		},
+		{
+			"word": "CPU,",
+			"start": 14.088,
+			"end": 14.95
+		},
+		{
+			"word": "so",
+			"start": 14.95,
+			"end": 15.125
+		},
+		{
+			"word": "we'll",
+			"start": 15.125,
+			"end": 15.275
+		},
+		{
+			"word": "use",
+			"start": 15.275,
+			"end": 15.538
+		},
+		{
+			"word": "an",
+			"start": 15.538,
+			"end": 16.25
+		},
+		{
+			"word": "accelerator.",
+			"start": 16.895,
+			"end": 18.07
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-import-necessary-librari-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Import necessary libraries",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-import-torch-1": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "import",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " torch",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-from-transformers-import-2": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "from",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " transformers ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "import",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " AutoModelForCausalLM, AutoTokenizer, pipeline",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-from-datasets-import-loa-3": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "from",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " datasets ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "import",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " load_dataset",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-import-json-4": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "import",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " json",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-from-typing-import-optio-5": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "from",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " typing ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "import",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " Optional, Dict, Any",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-6": {
+					"parts": {
+						"auto-line-6-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-6-empty"
+					]
+				},
+				"auto-if-torch-cuda-is-availab-7": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "if",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " torch.cuda.is_available():",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-device-cuda-8": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    device ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"cuda\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-print-f-using-cuda-gpu-t-9": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "print",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "f",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "\"Using CUDA GPU: ",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "{",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "torch.cuda.get_device_name()",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "}",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-print-f-gpu-memory-torch-10": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "print",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "f",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "\"GPU memory: ",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "{",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "torch.cuda.get_device_properties(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "0",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ").total_memory ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "/",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "1e9",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ":.1f",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "}",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "GB\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-elif-hasattr-torch-backe-11": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "elif",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "hasattr",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "(torch.backends, ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "'mps'",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ") ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "and",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " torch.backends.mps.is_available():",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-device-mps-12": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    device ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"mps\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-print-using-apple-mps-13": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "print",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"Using Apple MPS\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-else-14": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "else",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": ":",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-device-cpu-15": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    device ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"cpu\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-print-using-cpu-you-will-16": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "print",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"Using CPU - you will need to use a GPU to train models\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-17": {
+					"parts": {
+						"auto-line-17-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-17-empty"
+					]
+				},
+				"auto-authenticate-with-huggin-18": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Authenticate with Hugging Face (optional, for private models)",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-from-huggingface-hub-imp-19": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "from",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " huggingface_hub ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "import",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " login",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-login-uncomment-if-you-n-20": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# login()  # Uncomment if you need to access private models",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-import-necessary-librari-0",
+					"auto-import-torch-1",
+					"auto-from-transformers-import-2",
+					"auto-from-datasets-import-loa-3",
+					"auto-import-json-4",
+					"auto-from-typing-import-optio-5",
+					"auto-line-6",
+					"auto-if-torch-cuda-is-availab-7",
+					"auto-device-cuda-8",
+					"auto-print-f-using-cuda-gpu-t-9",
+					"auto-print-f-gpu-memory-torch-10",
+					"auto-elif-hasattr-torch-backe-11",
+					"auto-device-mps-12",
+					"auto-print-using-apple-mps-13",
+					"auto-else-14",
+					"auto-device-cpu-15",
+					"auto-print-using-cpu-you-will-16",
+					"auto-line-17",
+					"auto-authenticate-with-huggin-18",
+					"auto-from-huggingface-hub-imp-19",
+					"auto-login-uncomment-if-you-n-20"
+				],
+				"state": {
+					"auto-import-necessary-librari-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-import-torch-1": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-from-transformers-import-2": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-from-datasets-import-loa-3": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-import-json-4": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-from-typing-import-optio-5": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-6": {
+						"parts": {
+							"auto-line-6-empty": true
+						},
+						"entering": true
+					},
+					"auto-if-torch-cuda-is-availab-7": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-device-cuda-8": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-print-f-using-cuda-gpu-t-9": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-print-f-gpu-memory-torch-10": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-elif-hasattr-torch-backe-11": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-device-mps-12": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-print-using-apple-mps-13": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-else-14": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-device-cpu-15": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-print-using-cpu-you-will-16": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-17": {
+						"parts": {
+							"auto-line-17-empty": true
+						},
+						"entering": true
+					},
+					"auto-authenticate-with-huggin-18": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-from-huggingface-hub-imp-19": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-login-uncomment-if-you-n-20": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 42
+	},
+	"groupId": "practical-exercises",
+	"groupTitle": "Practical Exercises",
+	"isFirstInGroup": false,
+	"audioFile": "practical-exercises-02.4d733261.webm"
+}

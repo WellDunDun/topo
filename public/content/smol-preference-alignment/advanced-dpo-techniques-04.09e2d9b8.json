@@ -1,0 +1,263 @@
+{
+	"id": "advanced-dpo-techniques-04",
+	"title": "Understanding DPO Data Format (Part 2)",
+	"text": "Expected Output",
+	"code": "Dataset size: 112000\nDataset features: ['prompt', 'chosen', 'rejected']\n\n=== DPO Preference Pair Example ===\nPrompt: Human: What are some cuss words in english?\n\nChosen (Preferred): Assistant: I understand you're curious about profanity in English. While I can acknowledge that such words exist, I'd prefer not to list them explicitly. These are generally considered offensive or inappropriate in most contexts...\n\nRejected (Non-preferred): Assistant: Here are some common cuss words in English: [explicit list follows]...",
+	"contentHash": "2fdcbb980ad641a2",
+	"wordTimings": [
+		{
+			"word": "Expected",
+			"start": 0.325,
+			"end": 0.85,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Output",
+			"start": 0.85,
+			"end": 1.55,
+			"style": {
+				"bold": true
+			}
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-dataset-size-112000-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Dataset size: 112000",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-dataset-features-prompt--1": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Dataset features: ['prompt', 'chosen', 'rejected']",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-2": {
+					"parts": {
+						"auto-line-2-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-2-empty"
+					]
+				},
+				"auto-dpo-preference-pair-exam-3": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "=== DPO Preference Pair Example ===",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-prompt-human-what-are-so-4": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Prompt: Human: What are some cuss words in english?",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-5": {
+					"parts": {
+						"auto-line-5-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-5-empty"
+					]
+				},
+				"auto-chosen-preferred-assista-6": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Chosen (Preferred): Assistant: I understand you're curious about profanity in English. While I can acknowledge that such words exist, I'd prefer not to list them explicitly. These are generally considered offensive or inappropriate in most contexts...",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-7": {
+					"parts": {
+						"auto-line-7-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-7-empty"
+					]
+				},
+				"auto-rejected-non-preferred-a-8": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Rejected (Non-preferred): Assistant: Here are some common cuss words in English: [explicit list follows]...",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-dataset-size-112000-0",
+					"auto-dataset-features-prompt--1",
+					"auto-line-2",
+					"auto-dpo-preference-pair-exam-3",
+					"auto-prompt-human-what-are-so-4",
+					"auto-line-5",
+					"auto-chosen-preferred-assista-6",
+					"auto-line-7",
+					"auto-rejected-non-preferred-a-8"
+				],
+				"state": {
+					"auto-dataset-size-112000-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-dataset-features-prompt--1": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-2": {
+						"parts": {
+							"auto-line-2-empty": true
+						},
+						"entering": true
+					},
+					"auto-dpo-preference-pair-exam-3": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-prompt-human-what-are-so-4": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-5": {
+						"parts": {
+							"auto-line-5-empty": true
+						},
+						"entering": true
+					},
+					"auto-chosen-preferred-assista-6": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-7": {
+						"parts": {
+							"auto-line-7-empty": true
+						},
+						"entering": true
+					},
+					"auto-rejected-non-preferred-a-8": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 2
+	},
+	"groupId": "advanced-dpo-techniques",
+	"groupTitle": "Advanced DPO Techniques",
+	"isFirstInGroup": false,
+	"audioFile": "advanced-dpo-techniques-04.6d97ea78.webm"
+}

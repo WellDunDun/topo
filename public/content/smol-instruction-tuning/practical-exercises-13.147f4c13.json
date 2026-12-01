@@ -1,0 +1,134 @@
+{
+	"id": "practical-exercises-13",
+	"title": "15 × 24 (Part 2)",
+	"text": "15 × 24 60 (15 × 4)",
+	"code": "\nNext, we multiply 15 by 20 (the tens digit of 24, shifted one place to the left):",
+	"contentHash": "f9d60e368cd8ea45",
+	"wordTimings": [
+		{
+			"word": "15",
+			"start": 0.275,
+			"end": 0.65,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "×",
+			"start": 0.65,
+			"end": 1.025,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "24",
+			"start": 1.025,
+			"end": 1.85,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "60",
+			"start": 2.545,
+			"end": 3.02,
+			"paragraphBreak": true
+		},
+		{
+			"word": "(15",
+			"start": 3.02,
+			"end": 3.445
+		},
+		{
+			"word": "×",
+			"start": 3.445,
+			"end": 3.77
+		},
+		{
+			"word": "4)",
+			"start": 3.77,
+			"end": 4.47
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-line-0": {
+					"parts": {
+						"auto-line-0-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-0-empty"
+					]
+				},
+				"auto-next-we-multiply-15-by-2-1": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Next, we multiply 15 by 20 (the tens digit of 24, shifted one place to the left):",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-line-0",
+					"auto-next-we-multiply-15-by-2-1"
+				],
+				"state": {
+					"auto-line-0": {
+						"parts": {
+							"auto-line-0-empty": true
+						},
+						"entering": true
+					},
+					"auto-next-we-multiply-15-by-2-1": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 7
+	},
+	"groupId": "practical-exercises",
+	"groupTitle": "Practical Exercises",
+	"isFirstInGroup": false,
+	"audioFile": "practical-exercises-13.b1a31aeb.webm"
+}

@@ -1,0 +1,917 @@
+{
+	"id": "chat-templates-02",
+	"title": "Pipeline Usage: Automated Chat Processing",
+	"text": "Pipeline Usage: Automated Chat Processing The easiest way to use an open source large language model is to use the pipeline abstraction in 🤗 Transformers. It handles chat templates seamlessly, making it easy to use chat models without manual template management. So much so, you won't even need to know the chat template format.",
+	"code": "from transformers import pipeline\n\n# Initialize the pipeline\npipe = pipeline(\"text-generation\", \"HuggingFaceTB/SmolLM3-3B\", device_map=\"auto\")\n\n# Define your conversation\nmessages = [\n    {\"role\": \"system\", \"content\": \"You are a friendly chatbot who always responds in the style of a pirate\"},\n    {\"role\": \"user\", \"content\": \"How many helicopters can a human eat in one sitting?\"},\n]\n\n# Generate response - pipeline handles chat templates automatically\nresponse = pipe(messages, max_new_tokens=128, temperature=0.7)\nprint(response[0]['generated_text'][-1])  # Print the assistant's response",
+	"contentHash": "53d4d5a80405dc33",
+	"wordTimings": [
+		{
+			"word": "Pipeline",
+			"start": 0.25,
+			"end": 0.7,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Usage:",
+			"start": 0.7,
+			"end": 1.488,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Automated",
+			"start": 1.488,
+			"end": 2.075,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Chat",
+			"start": 2.075,
+			"end": 2.325,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Processing",
+			"start": 2.325,
+			"end": 3.25,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "The",
+			"start": 3.82,
+			"end": 3.958,
+			"paragraphBreak": true
+		},
+		{
+			"word": "easiest",
+			"start": 3.958,
+			"end": 4.445
+		},
+		{
+			"word": "way",
+			"start": 4.445,
+			"end": 4.645
+		},
+		{
+			"word": "to",
+			"start": 4.645,
+			"end": 4.77
+		},
+		{
+			"word": "use",
+			"start": 4.77,
+			"end": 5.008
+		},
+		{
+			"word": "an",
+			"start": 5.008,
+			"end": 5.133
+		},
+		{
+			"word": "open",
+			"start": 5.133,
+			"end": 5.558
+		},
+		{
+			"word": "source",
+			"start": 5.558,
+			"end": 5.92
+		},
+		{
+			"word": "large",
+			"start": 5.92,
+			"end": 6.22
+		},
+		{
+			"word": "language",
+			"start": 6.22,
+			"end": 6.595
+		},
+		{
+			"word": "model",
+			"start": 6.595,
+			"end": 7.27
+		},
+		{
+			"word": "is",
+			"start": 7.27,
+			"end": 7.445
+		},
+		{
+			"word": "to",
+			"start": 7.445,
+			"end": 7.583
+		},
+		{
+			"word": "use",
+			"start": 7.583,
+			"end": 7.845
+		},
+		{
+			"word": "the",
+			"start": 7.845,
+			"end": 7.958
+		},
+		{
+			"word": "pipeline",
+			"start": 7.958,
+			"end": 8.483,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "abstraction",
+			"start": 8.483,
+			"end": 9.12
+		},
+		{
+			"word": "in",
+			"start": 9.12,
+			"end": 9.245
+		},
+		{
+			"word": "🤗",
+			"start": 9.245,
+			"end": 9.245
+		},
+		{
+			"word": "Transformers.",
+			"start": 9.245,
+			"end": 10.62
+		},
+		{
+			"word": "It",
+			"start": 10.62,
+			"end": 10.77
+		},
+		{
+			"word": "handles",
+			"start": 10.77,
+			"end": 11.208
+		},
+		{
+			"word": "chat",
+			"start": 11.208,
+			"end": 11.495
+		},
+		{
+			"word": "templates",
+			"start": 11.495,
+			"end": 11.945
+		},
+		{
+			"word": "seamlessly,",
+			"start": 11.945,
+			"end": 12.895
+		},
+		{
+			"word": "making",
+			"start": 12.895,
+			"end": 13.195
+		},
+		{
+			"word": "it",
+			"start": 13.195,
+			"end": 13.333
+		},
+		{
+			"word": "easy",
+			"start": 13.333,
+			"end": 13.67
+		},
+		{
+			"word": "to",
+			"start": 13.67,
+			"end": 13.77
+		},
+		{
+			"word": "use",
+			"start": 13.77,
+			"end": 14.008
+		},
+		{
+			"word": "chat",
+			"start": 14.008,
+			"end": 14.27
+		},
+		{
+			"word": "models",
+			"start": 14.27,
+			"end": 14.695
+		},
+		{
+			"word": "without",
+			"start": 14.695,
+			"end": 15.058
+		},
+		{
+			"word": "manual",
+			"start": 15.058,
+			"end": 15.52
+		},
+		{
+			"word": "template",
+			"start": 15.52,
+			"end": 15.92
+		},
+		{
+			"word": "management.",
+			"start": 15.92,
+			"end": 16.995
+		},
+		{
+			"word": "So",
+			"start": 16.995,
+			"end": 17.195
+		},
+		{
+			"word": "much",
+			"start": 17.195,
+			"end": 17.433
+		},
+		{
+			"word": "so,",
+			"start": 17.433,
+			"end": 17.857
+		},
+		{
+			"word": "you",
+			"start": 17.857,
+			"end": 18.37
+		},
+		{
+			"word": "won't",
+			"start": 19.165,
+			"end": 19.328
+		},
+		{
+			"word": "even",
+			"start": 19.328,
+			"end": 19.59
+		},
+		{
+			"word": "need",
+			"start": 19.59,
+			"end": 19.965
+		},
+		{
+			"word": "to",
+			"start": 19.965,
+			"end": 20.09
+		},
+		{
+			"word": "know",
+			"start": 20.09,
+			"end": 20.303
+		},
+		{
+			"word": "the",
+			"start": 20.303,
+			"end": 20.428
+		},
+		{
+			"word": "chat",
+			"start": 20.428,
+			"end": 20.74
+		},
+		{
+			"word": "template",
+			"start": 20.74,
+			"end": 21.14
+		},
+		{
+			"word": "format.",
+			"start": 21.14,
+			"end": 21.99
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-from-transformers-import-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "from",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " transformers ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "import",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " pipeline",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-1": {
+					"parts": {
+						"auto-line-1-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-1-empty"
+					]
+				},
+				"auto-initialize-the-pipeline-2": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Initialize the pipeline",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-pipe-pipeline-text-gener-3": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "pipe ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " pipeline(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"text-generation\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ", ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"HuggingFaceTB/SmolLM3-3B\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ", ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "device_map",
+									"type": "default",
+									"color": "#FFAB70"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "\"auto\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-4": {
+					"parts": {
+						"auto-line-4-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-4-empty"
+					]
+				},
+				"auto-define-your-conversation-5": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Define your conversation",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-messages-6": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "messages ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " [",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-role-system-content-you--7": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    {",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"role\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"system\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ", ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"content\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"You are a friendly chatbot who always responds in the style of a pirate\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "},",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-role-user-content-how-ma-8": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    {",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"role\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"user\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ", ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"content\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"How many helicopters can a human eat in one sitting?\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "},",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-9": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "]",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-10": {
+					"parts": {
+						"auto-line-10-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-10-empty"
+					]
+				},
+				"auto-generate-response-pipeli-11": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Generate response - pipeline handles chat templates automatically",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-response-pipe-messages-m-12": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "response ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " pipe(messages, ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "max_new_tokens",
+									"type": "default",
+									"color": "#FFAB70"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "128",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ", ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "temperature",
+									"type": "default",
+									"color": "#FFAB70"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "0.7",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-print-response-0-generat-13": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "print",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "(response[",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "0",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "][",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "'generated_text'",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "][",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "-",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "1",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "])  ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "# Print the assistant's response",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-from-transformers-import-0",
+					"auto-line-1",
+					"auto-initialize-the-pipeline-2",
+					"auto-pipe-pipeline-text-gener-3",
+					"auto-line-4",
+					"auto-define-your-conversation-5",
+					"auto-messages-6",
+					"auto-role-system-content-you--7",
+					"auto-role-user-content-how-ma-8",
+					"auto-line-9",
+					"auto-line-10",
+					"auto-generate-response-pipeli-11",
+					"auto-response-pipe-messages-m-12",
+					"auto-print-response-0-generat-13"
+				],
+				"state": {
+					"auto-from-transformers-import-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-1": {
+						"parts": {
+							"auto-line-1-empty": true
+						},
+						"entering": true
+					},
+					"auto-initialize-the-pipeline-2": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-pipe-pipeline-text-gener-3": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-4": {
+						"parts": {
+							"auto-line-4-empty": true
+						},
+						"entering": true
+					},
+					"auto-define-your-conversation-5": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-messages-6": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-role-system-content-you--7": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-role-user-content-how-ma-8": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-9": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-10": {
+						"parts": {
+							"auto-line-10-empty": true
+						},
+						"entering": true
+					},
+					"auto-generate-response-pipeli-11": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-response-pipe-messages-m-12": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-print-response-0-generat-13": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 54
+	},
+	"groupId": "chat-templates",
+	"groupTitle": "Chat Templates",
+	"isFirstInGroup": false,
+	"audioFile": "chat-templates-02.7645f4a4.webm"
+}

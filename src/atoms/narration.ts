@@ -1,28 +1,23 @@
-import { Schema } from "effect"
 import { Atom } from "effect/reactivity"
 import type { SectionData } from "@/lib/tooling/types"
 import { sectionPlaybackAtom } from "./audioPlayer"
-import { frontendKeyValueRuntime } from "./runtime"
 
 export type { SectionData }
-
-export const lastSectionCache = new Map<string, string>()
-
-// --- URL search param for active section ---
-export const sectionParamAtom = Atom.searchParam("section")
 
 // --- Last visited chapter (for highlighting on home page) ---
 export const lastChapterAtom = Atom.make<string | null>(null).pipe(Atom.keepAlive)
 
-// --- Per-chapter last section (persisted to localStorage) ---
-export const lastSectionFamily = Atom.family((chapter: string) =>
-	Atom.kvs({
-		runtime: frontendKeyValueRuntime,
-		key: `effect-institute:lastSection:${chapter}`,
-		schema: Schema.String,
-		defaultValue: () => "",
-	}),
-)
+const lastSectionKey = (chapter: string) => `effect-institute:lastSection:${chapter}`
+
+export function readLastSection(chapter: string): string | null {
+	try {
+		const raw = window.localStorage.getItem(lastSectionKey(chapter))
+		const section: unknown = raw === null ? null : JSON.parse(raw)
+		return typeof section === "string" ? section : null
+	} catch {
+		return null
+	}
+}
 
 export interface NarrationState {
 	/** Current chapter ID */
@@ -89,13 +84,6 @@ export const setSections =
 		activeIndex: Math.max(0, Math.min(startIndex, sections.length - 1)),
 	})
 
-export const setActiveIndex =
-	(activeIndex: number) =>
-	(prev: NarrationState): NarrationState => ({
-		...prev,
-		activeIndex,
-	})
-
 /** Update sections in place without resetting activeIndex (for HMR) */
 export const updateSections =
 	(sections: readonly SectionData[]) =>
@@ -122,9 +110,11 @@ export const goToSectionAtom = Atom.writable(
 		const chapter = ctx.get(chapterAtom)
 		const section = sections[index]
 		if (section && chapter) {
-			lastSectionCache.set(chapter, section.id)
-			// Persist to localStorage via kvs atom
-			ctx.set(lastSectionFamily(chapter), section.id)
+			try {
+				window.localStorage.setItem(lastSectionKey(chapter), JSON.stringify(section.id))
+			} catch {
+				// Navigation works even when browser storage is unavailable.
+			}
 			// Update narrationAtom.activeIndex immediately
 			const prev = ctx.get(narrationAtom)
 			ctx.set(narrationAtom, {

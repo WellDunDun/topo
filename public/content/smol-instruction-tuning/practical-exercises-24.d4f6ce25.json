@@ -1,0 +1,1751 @@
+{
+	"id": "practical-exercises-24",
+	"title": "Dataset Preparation",
+	"text": "Dataset Preparation Here we select a manageable subset for speed, then map each example to a single text string by applying the chat template—this is the field the trainer will read.",
+	"code": "# Load and prepare training dataset\nprint(\"=== PREPARING DATASET ===\\n\")\n\n# Option 1: Use SmolTalk2 (recommended for beginners)\ndataset = load_dataset(\"HuggingFaceTB/smoltalk2\", \"SFT\")\ntrain_dataset = dataset[\"smoltalk_everyday_convs_reasoning_Qwen3_32B_think\"].select(range(1000))  # Use subset for faster training\n\n# Option 2: Use your own processed dataset from Exercise 2\n# train_dataset = gsm8k_formatted.select(range(500))\n\nprint(f\"Training examples: {len(train_dataset)}\")\nprint(f\"Example: {train_dataset[0]}\")\n\n# Prepare the dataset for SFT\ndef format_chat_template(example):\n    \"\"\"Format the messages using the chat template\"\"\"\n    if \"messages\" in example:\n        # SmolTalk2 format\n        messages = example[\"messages\"]\n    else:\n        # Custom format - adapt as needed\n        messages = [\n            {\"role\": \"user\", \"content\": example[\"instruction\"]},\n            {\"role\": \"assistant\", \"content\": example[\"response\"]}\n        ]\n    \n    # Apply chat template\n    text = instruct_tokenizer.apply_chat_template(\n        messages, \n        tokenize=False,\n        add_generation_prompt=False\n    )\n    return {\"text\": text}\n\n# Apply formatting\nformatted_dataset = train_dataset.map(format_chat_template)\nformatted_dataset = formatted_dataset.remove_columns(\n    [col for col in formatted_dataset.column_names if col != \"text\"]\n)\nprint(f\"Formatted example: {formatted_dataset[0]['text'][:200]}...\")",
+	"contentHash": "14547e0e1e5e1666",
+	"wordTimings": [
+		{
+			"word": "Dataset",
+			"start": 0.3,
+			"end": 0.775,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Preparation",
+			"start": 0.775,
+			"end": 1.725,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Here",
+			"start": 2.345,
+			"end": 2.545,
+			"paragraphBreak": true
+		},
+		{
+			"word": "we",
+			"start": 2.545,
+			"end": 2.683
+		},
+		{
+			"word": "select",
+			"start": 2.683,
+			"end": 3.095
+		},
+		{
+			"word": "a",
+			"start": 3.095,
+			"end": 3.207
+		},
+		{
+			"word": "manageable",
+			"start": 3.207,
+			"end": 3.795
+		},
+		{
+			"word": "subset",
+			"start": 3.795,
+			"end": 4.245
+		},
+		{
+			"word": "for",
+			"start": 4.245,
+			"end": 4.408
+		},
+		{
+			"word": "speed,",
+			"start": 4.408,
+			"end": 5.27
+		},
+		{
+			"word": "then",
+			"start": 5.27,
+			"end": 5.495
+		},
+		{
+			"word": "map",
+			"start": 5.495,
+			"end": 5.795
+		},
+		{
+			"word": "each",
+			"start": 5.795,
+			"end": 6.02
+		},
+		{
+			"word": "example",
+			"start": 6.02,
+			"end": 6.595
+		},
+		{
+			"word": "to",
+			"start": 6.595,
+			"end": 6.72
+		},
+		{
+			"word": "a",
+			"start": 6.72,
+			"end": 6.833
+		},
+		{
+			"word": "single",
+			"start": 6.833,
+			"end": 7.208
+		},
+		{
+			"word": "text",
+			"start": 7.208,
+			"end": 7.608,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "string",
+			"start": 7.608,
+			"end": 8.133
+		},
+		{
+			"word": "by",
+			"start": 8.133,
+			"end": 8.32
+		},
+		{
+			"word": "applying",
+			"start": 8.32,
+			"end": 8.758
+		},
+		{
+			"word": "the",
+			"start": 8.758,
+			"end": 8.858
+		},
+		{
+			"word": "chat",
+			"start": 8.858,
+			"end": 9.12
+		},
+		{
+			"word": "template—this",
+			"start": 9.12,
+			"end": 10.32
+		},
+		{
+			"word": "is",
+			"start": 10.32,
+			"end": 10.47
+		},
+		{
+			"word": "the",
+			"start": 10.47,
+			"end": 10.62
+		},
+		{
+			"word": "field",
+			"start": 10.62,
+			"end": 11.02
+		},
+		{
+			"word": "the",
+			"start": 11.02,
+			"end": 11.12
+		},
+		{
+			"word": "trainer",
+			"start": 11.12,
+			"end": 11.545
+		},
+		{
+			"word": "will",
+			"start": 11.545,
+			"end": 11.72
+		},
+		{
+			"word": "read.",
+			"start": 11.72,
+			"end": 12.495
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-load-and-prepare-trainin-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Load and prepare training dataset",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-print-preparing-dataset--1": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "print",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"=== PREPARING DATASET ===",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "\\n",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-2": {
+					"parts": {
+						"auto-line-2-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-2-empty"
+					]
+				},
+				"auto-option-1-use-smoltalk2-r-3": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Option 1: Use SmolTalk2 (recommended for beginners)",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-dataset-load-dataset-hug-4": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "dataset ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " load_dataset(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"HuggingFaceTB/smoltalk2\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ", ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"SFT\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-train-dataset-dataset-sm-5": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "train_dataset ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " dataset[",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"smoltalk_everyday_convs_reasoning_Qwen3_32B_think\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "].select(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "range",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "1000",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "))  ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "# Use subset for faster training",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-6": {
+					"parts": {
+						"auto-line-6-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-6-empty"
+					]
+				},
+				"auto-option-2-use-your-own-pr-7": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Option 2: Use your own processed dataset from Exercise 2",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-train-dataset-gsm8k-form-8": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# train_dataset = gsm8k_formatted.select(range(500))",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-9": {
+					"parts": {
+						"auto-line-9-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-9-empty"
+					]
+				},
+				"auto-print-f-training-example-10": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "print",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "f",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "\"Training examples: ",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "{len",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "(train_dataset)",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "}",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-print-f-example-train-da-11": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "print",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "f",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "\"Example: ",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "{",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "train_dataset[",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "0",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "]",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "}",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-12": {
+					"parts": {
+						"auto-line-12-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-12-empty"
+					]
+				},
+				"auto-prepare-the-dataset-for--13": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Prepare the dataset for SFT",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-def-format-chat-template-14": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "def",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "format_chat_template",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": "(example):",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-format-the-messages-usin-15": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"\"\"Format the messages using the chat template\"\"\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-if-messages-in-example-16": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "if",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"messages\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "in",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " example:",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-smoltalk2-format-17": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "# SmolTalk2 format",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-messages-example-message-18": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        messages ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " example[",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"messages\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "]",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-else-19": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "else",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": ":",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-custom-format-adapt-as-n-20": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "# Custom format - adapt as needed",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-messages-21": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        messages ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " [",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-role-user-content-exampl-22": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "            {",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"role\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"user\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ", ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"content\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": example[",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"instruction\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "]},",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-role-assistant-content-e-23": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "            {",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"role\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"assistant\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ", ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"content\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": example[",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"response\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "]}",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-24": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        ]",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-25": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-apply-chat-template-26": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "# Apply chat template",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-text-instruct-tokenizer--27": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    text ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " instruct_tokenizer.apply_chat_template(",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-messages-28": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        messages, ",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-tokenize-false-29": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        tokenize",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "False",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-add-generation-prompt-fa-30": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        add_generation_prompt",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "False",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-31": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    )",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-return-text-text-32": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "return",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " {",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"text\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": text}",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-33": {
+					"parts": {
+						"auto-line-33-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-33-empty"
+					]
+				},
+				"auto-apply-formatting-34": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Apply formatting",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-formatted-dataset-train--35": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "formatted_dataset ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " train_dataset.map(format_chat_template)",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-formatted-dataset-format-36": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "formatted_dataset ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " formatted_dataset.remove_columns(",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-col-for-col-in-formatted-37": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    [col ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "for",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " col ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "in",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " formatted_dataset.column_names ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "if",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " col ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "!=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"text\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "]",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-38": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-print-f-formatted-exampl-39": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "print",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "f",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "\"Formatted example: ",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "{",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "formatted_dataset[",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "0",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "][",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "'text'",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "][:",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "200",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "]",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "}",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "...\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-load-and-prepare-trainin-0",
+					"auto-print-preparing-dataset--1",
+					"auto-line-2",
+					"auto-option-1-use-smoltalk2-r-3",
+					"auto-dataset-load-dataset-hug-4",
+					"auto-train-dataset-dataset-sm-5",
+					"auto-line-6",
+					"auto-option-2-use-your-own-pr-7",
+					"auto-train-dataset-gsm8k-form-8",
+					"auto-line-9",
+					"auto-print-f-training-example-10",
+					"auto-print-f-example-train-da-11",
+					"auto-line-12",
+					"auto-prepare-the-dataset-for--13",
+					"auto-def-format-chat-template-14",
+					"auto-format-the-messages-usin-15",
+					"auto-if-messages-in-example-16",
+					"auto-smoltalk2-format-17",
+					"auto-messages-example-message-18",
+					"auto-else-19",
+					"auto-custom-format-adapt-as-n-20",
+					"auto-messages-21",
+					"auto-role-user-content-exampl-22",
+					"auto-role-assistant-content-e-23",
+					"auto-line-24",
+					"auto-line-25",
+					"auto-apply-chat-template-26",
+					"auto-text-instruct-tokenizer--27",
+					"auto-messages-28",
+					"auto-tokenize-false-29",
+					"auto-add-generation-prompt-fa-30",
+					"auto-line-31",
+					"auto-return-text-text-32",
+					"auto-line-33",
+					"auto-apply-formatting-34",
+					"auto-formatted-dataset-train--35",
+					"auto-formatted-dataset-format-36",
+					"auto-col-for-col-in-formatted-37",
+					"auto-line-38",
+					"auto-print-f-formatted-exampl-39"
+				],
+				"state": {
+					"auto-load-and-prepare-trainin-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-print-preparing-dataset--1": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-2": {
+						"parts": {
+							"auto-line-2-empty": true
+						},
+						"entering": true
+					},
+					"auto-option-1-use-smoltalk2-r-3": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-dataset-load-dataset-hug-4": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-train-dataset-dataset-sm-5": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-6": {
+						"parts": {
+							"auto-line-6-empty": true
+						},
+						"entering": true
+					},
+					"auto-option-2-use-your-own-pr-7": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-train-dataset-gsm8k-form-8": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-9": {
+						"parts": {
+							"auto-line-9-empty": true
+						},
+						"entering": true
+					},
+					"auto-print-f-training-example-10": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-print-f-example-train-da-11": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-12": {
+						"parts": {
+							"auto-line-12-empty": true
+						},
+						"entering": true
+					},
+					"auto-prepare-the-dataset-for--13": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-def-format-chat-template-14": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-format-the-messages-usin-15": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-if-messages-in-example-16": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-smoltalk2-format-17": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-messages-example-message-18": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-else-19": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-custom-format-adapt-as-n-20": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-messages-21": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-role-user-content-exampl-22": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-role-assistant-content-e-23": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-24": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-25": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-apply-chat-template-26": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-text-instruct-tokenizer--27": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-messages-28": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-tokenize-false-29": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-add-generation-prompt-fa-30": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-31": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-return-text-text-32": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-33": {
+						"parts": {
+							"auto-line-33-empty": true
+						},
+						"entering": true
+					},
+					"auto-apply-formatting-34": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-formatted-dataset-train--35": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-formatted-dataset-format-36": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-col-for-col-in-formatted-37": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-38": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-print-f-formatted-exampl-39": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 31
+	},
+	"groupId": "practical-exercises",
+	"groupTitle": "Practical Exercises",
+	"isFirstInGroup": false,
+	"audioFile": "practical-exercises-24.b31cb682.webm"
+}

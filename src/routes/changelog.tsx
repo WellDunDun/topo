@@ -11,7 +11,7 @@ import {
 import { createFileRoute, Link, useNavigate } from "@tanstack/react-router"
 import { Fragment, type ReactNode } from "react"
 import { NAV_BAR_HEIGHT } from "@/components/chapters/constants"
-import { FooterEffectLink } from "@/components/chapters/FooterEffectLink"
+import { PlayerCredit } from "@/components/chapters/PlayerCredit"
 import { FooterLinks } from "@/components/FooterLinks"
 import { useHotkeys } from "@/hooks/useHotkeys"
 import changelogData from "../../content/changelog"
@@ -155,12 +155,12 @@ function ChangelogPage() {
 					>
 						<HouseIcon size={16} weight="fill" />
 					</Link>
-					<h1 className="text-xs uppercase tracking-[0.3em] text-white/40">Changelog</h1>
+					<h1 className="text-xs uppercase tracking-[0.3em] text-white/40">Effect Institute history</h1>
 					<a
 						href="https://github.com/kitlangton/effect-institute"
 						target="_blank"
 						rel="noopener noreferrer"
-						aria-label="GitHub repository"
+						aria-label="Original Effect Institute on GitHub"
 						className="flex items-center px-4 h-full border-l border-[var(--border-subtle)] text-white/30 hover:text-white/60 hover:bg-white/5"
 					>
 						<GithubLogoIcon size={16} weight="fill" />
@@ -234,7 +234,7 @@ function ChangelogPage() {
 					className="flex-none bg-black border-t border-[var(--border-subtle)] flex items-center justify-between mt-auto"
 					style={{ height: NAV_BAR_HEIGHT }}
 				>
-					<FooterEffectLink />
+					<PlayerCredit />
 					<div className="flex items-center h-full">
 						<FooterLinks />
 					</div>

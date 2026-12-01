@@ -6,10 +6,10 @@ import { createPortal } from "react-dom"
 import { feedbackModalOpenAtom } from "@/atoms/globalState"
 import { chapterAtom } from "@/atoms/narration"
 import { useHotkeys } from "@/hooks/useHotkeys"
+import { PROJECT_REPO_URL } from "@/lib/project"
 
 export type FeedbackSentiment = "up" | "meh" | "down"
 
-const GITHUB_NEW_ISSUE_URL = "https://github.com/kitlangton/effect-institute/issues/new"
 const NOTES_MAX = 2000
 
 type FeedbackWidgetProps = {
@@ -53,7 +53,7 @@ function buildGitHubIssueUrl(opts: {
 		title,
 		body: lines.join("\n").trim(),
 	})
-	return `${GITHUB_NEW_ISSUE_URL}?${params.toString()}`
+	return `${PROJECT_REPO_URL}/issues/new?${params.toString()}`
 }
 
 export function FeedbackWidget({

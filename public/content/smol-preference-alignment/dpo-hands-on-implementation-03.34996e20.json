@@ -1,0 +1,539 @@
+{
+	"id": "dpo-hands-on-implementation-03",
+	"title": "4. Evaluate the model using hf jobs",
+	"text": "Your trained model will be available at your-username/your-model-name. For detailed documentation, check out the checkpoints documentation from transformers. **4. Evaluate the model using hf jobs ** Now, we will evaluate your DPO-aligned model. We will use hf jobs to evaluate the model and combine it with lighteval. We will push the evaluation results to a dataset on the hub. Tip For DPO evaluation, we use tasks that test both helpfulness and safety aspects of alignment, including truthfulqa, gsm8k, and other alignment-focused benchmarks.",
+	"code": "bun labs/evaluation/check.ts .authoring/recipe-dpo/results.json",
+	"resources": [
+		{
+			"label": "Run the pinned DPO recipe",
+			"url": "https://github.com/WellDunDun/fine-tune-along/tree/main/labs/post-training#2-preference-tuning"
+		},
+		{
+			"label": "checkpoints documentation",
+			"url": "https://huggingface.co/docs/transformers/trainer#checkpoints"
+		}
+	],
+	"note": {
+		"title": "Score your saved model outputs",
+		"body": "The command scores the saved outputs on the Evaluation Lab’s held-out tickets. The recorded lesson describes the original cohort benchmark and leaderboard.",
+		"links": [
+			{
+				"label": "Open the Evaluation Lab",
+				"url": "/chapters/smol-evaluation-lab"
+			}
+		]
+	},
+	"contentHash": "d93ba10d536cfa49",
+	"wordTimings": [
+		{
+			"word": "Your",
+			"start": 0.275,
+			"end": 0.425
+		},
+		{
+			"word": "trained",
+			"start": 0.425,
+			"end": 0.725
+		},
+		{
+			"word": "model",
+			"start": 0.725,
+			"end": 1.1
+		},
+		{
+			"word": "will",
+			"start": 1.1,
+			"end": 1.213
+		},
+		{
+			"word": "be",
+			"start": 1.213,
+			"end": 1.35
+		},
+		{
+			"word": "available",
+			"start": 1.35,
+			"end": 1.963
+		},
+		{
+			"word": "at",
+			"start": 1.963,
+			"end": 2.1
+		},
+		{
+			"word": "your-username/your-model-name.",
+			"start": 2.1,
+			"end": 4.35,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "For",
+			"start": 4.35,
+			"end": 4.5
+		},
+		{
+			"word": "detailed",
+			"start": 4.5,
+			"end": 5
+		},
+		{
+			"word": "documentation,",
+			"start": 5,
+			"end": 6.263
+		},
+		{
+			"word": "check",
+			"start": 6.263,
+			"end": 6.525
+		},
+		{
+			"word": "out",
+			"start": 6.525,
+			"end": 6.725
+		},
+		{
+			"word": "the",
+			"start": 6.725,
+			"end": 6.838
+		},
+		{
+			"word": "checkpoints",
+			"start": 6.838,
+			"end": 7.375
+		},
+		{
+			"word": "documentation",
+			"start": 7.375,
+			"end": 8.3
+		},
+		{
+			"word": "from",
+			"start": 8.3,
+			"end": 8.475
+		},
+		{
+			"word": "transformers.",
+			"start": 8.475,
+			"end": 9.725,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "**4.",
+			"start": 10.245,
+			"end": 11.358,
+			"paragraphBreak": true
+		},
+		{
+			"word": "Evaluate",
+			"start": 11.358,
+			"end": 11.808
+		},
+		{
+			"word": "the",
+			"start": 11.808,
+			"end": 11.895
+		},
+		{
+			"word": "model",
+			"start": 11.895,
+			"end": 12.27
+		},
+		{
+			"word": "using",
+			"start": 12.27,
+			"end": 12.583
+		},
+		{
+			"word": "hf jobs",
+			"start": 12.583,
+			"end": 13.808,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "**",
+			"start": 13.93,
+			"end": 13.97
+		},
+		{
+			"word": "Now,",
+			"start": 14.39,
+			"end": 14.84,
+			"paragraphBreak": true
+		},
+		{
+			"word": "we",
+			"start": 14.84,
+			"end": 14.99
+		},
+		{
+			"word": "will",
+			"start": 14.99,
+			"end": 15.165
+		},
+		{
+			"word": "evaluate",
+			"start": 15.165,
+			"end": 15.74
+		},
+		{
+			"word": "your",
+			"start": 15.74,
+			"end": 15.865
+		},
+		{
+			"word": "DPO-aligned",
+			"start": 15.865,
+			"end": 16.64
+		},
+		{
+			"word": "model.",
+			"start": 16.64,
+			"end": 17.49
+		},
+		{
+			"word": "We",
+			"start": 17.49,
+			"end": 17.603
+		},
+		{
+			"word": "will",
+			"start": 17.603,
+			"end": 17.715
+		},
+		{
+			"word": "use",
+			"start": 17.715,
+			"end": 18.015
+		},
+		{
+			"word": "hf jobs",
+			"start": 18.015,
+			"end": 19.053,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "to",
+			"start": 19.053,
+			"end": 19.215
+		},
+		{
+			"word": "evaluate",
+			"start": 19.215,
+			"end": 19.778
+		},
+		{
+			"word": "the",
+			"start": 19.778,
+			"end": 19.865
+		},
+		{
+			"word": "model",
+			"start": 19.865,
+			"end": 20.49
+		},
+		{
+			"word": "and",
+			"start": 20.49,
+			"end": 20.64
+		},
+		{
+			"word": "combine",
+			"start": 20.64,
+			"end": 21.09
+		},
+		{
+			"word": "it",
+			"start": 21.09,
+			"end": 21.24
+		},
+		{
+			"word": "with",
+			"start": 21.24,
+			"end": 21.415
+		},
+		{
+			"word": "lighteval.",
+			"start": 21.415,
+			"end": 22.415,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "We",
+			"start": 22.415,
+			"end": 22.528
+		},
+		{
+			"word": "will",
+			"start": 22.528,
+			"end": 22.665
+		},
+		{
+			"word": "push",
+			"start": 22.665,
+			"end": 22.94
+		},
+		{
+			"word": "the",
+			"start": 22.94,
+			"end": 23.065
+		},
+		{
+			"word": "evaluation",
+			"start": 23.065,
+			"end": 23.79
+		},
+		{
+			"word": "results",
+			"start": 23.79,
+			"end": 24.265
+		},
+		{
+			"word": "to",
+			"start": 24.265,
+			"end": 24.39
+		},
+		{
+			"word": "a",
+			"start": 24.39,
+			"end": 24.49
+		},
+		{
+			"word": "dataset",
+			"start": 24.49,
+			"end": 25.002
+		},
+		{
+			"word": "on",
+			"start": 25.002,
+			"end": 25.103
+		},
+		{
+			"word": "the",
+			"start": 25.103,
+			"end": 25.19
+		},
+		{
+			"word": "hub.",
+			"start": 25.19,
+			"end": 25.915
+		},
+		{
+			"word": "Tip",
+			"start": 26.51,
+			"end": 26.96,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "For",
+			"start": 27.705,
+			"end": 27.868,
+			"paragraphBreak": true
+		},
+		{
+			"word": "DPO",
+			"start": 27.868,
+			"end": 28.58
+		},
+		{
+			"word": "evaluation,",
+			"start": 28.58,
+			"end": 29.73
+		},
+		{
+			"word": "we",
+			"start": 29.73,
+			"end": 29.88
+		},
+		{
+			"word": "use",
+			"start": 29.88,
+			"end": 30.13
+		},
+		{
+			"word": "tasks",
+			"start": 30.13,
+			"end": 30.605
+		},
+		{
+			"word": "that",
+			"start": 30.605,
+			"end": 30.768
+		},
+		{
+			"word": "test",
+			"start": 30.768,
+			"end": 31.105
+		},
+		{
+			"word": "both",
+			"start": 31.105,
+			"end": 31.368
+		},
+		{
+			"word": "helpfulness",
+			"start": 31.368,
+			"end": 32.155
+		},
+		{
+			"word": "and",
+			"start": 32.155,
+			"end": 32.343
+		},
+		{
+			"word": "safety",
+			"start": 32.343,
+			"end": 32.755
+		},
+		{
+			"word": "aspects",
+			"start": 32.755,
+			"end": 33.218
+		},
+		{
+			"word": "of",
+			"start": 33.218,
+			"end": 33.305
+		},
+		{
+			"word": "alignment,",
+			"start": 33.305,
+			"end": 34.23
+		},
+		{
+			"word": "including",
+			"start": 34.23,
+			"end": 34.743
+		},
+		{
+			"word": "truthfulqa,",
+			"start": 34.743,
+			"end": 35.768,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "gsm8k,",
+			"start": 35.768,
+			"end": 37.33,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "and",
+			"start": 37.33,
+			"end": 37.468
+		},
+		{
+			"word": "other",
+			"start": 37.468,
+			"end": 37.78
+		},
+		{
+			"word": "alignment-focused",
+			"start": 37.78,
+			"end": 38.605
+		},
+		{
+			"word": "benchmarks.",
+			"start": 38.605,
+			"end": 39.63
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-bun-labs-evaluation-chec-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "bun",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "labs/evaluation/check.ts",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": ".authoring/recipe-dpo/results.json",
+									"type": "default",
+									"color": "#9ECBFF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-bun-labs-evaluation-chec-0"
+				],
+				"state": {
+					"auto-bun-labs-evaluation-chec-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 80
+	},
+	"groupId": "dpo-hands-on-implementation",
+	"groupTitle": "DPO Hands-on Implementation",
+	"isFirstInGroup": false,
+	"audioFile": "dpo-hands-on-implementation-03.62ff23ec.webm"
+}

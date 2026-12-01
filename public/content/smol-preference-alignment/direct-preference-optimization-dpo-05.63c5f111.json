@@ -1,0 +1,973 @@
+{
+	"id": "direct-preference-optimization-dpo-05",
+	"title": "Expected dataset type",
+	"text": "Expected dataset type DPO requires a preference dataset. The DPOTrainer supports both conversational and standard dataset formats. When provided with a conversational dataset, the trainer will automatically apply the chat template to the dataset. Although the DPOTrainer supports both explicit and implicit prompts, we recommend using explicit prompts. If provided with an implicit prompt dataset, the trainer will automatically extract the prompt from the \"chosen\" and \"rejected\" columns. For more information, refer to the preference style section. Beta (β). Controls the strength of preference optimization. Range: 0.1 to 0.5 Lower values: More conservative, closer to reference model Higher values: Stronger preference alignment, risk of overfitting Learning Rate. Learning rate for DPO training. Recommendation: Much lower than standard fine-tuning (5e-7 to 5e-6) Rationale: Prevent catastrophic forgetting and maintain stability Adjustment: Reduce further if training becomes unstable Dataset Size and Quality. Requirements for preference dataset. Minimum: ~1,000 high-quality preference pairs for domain-specific tasks Recommended: 10,000+ pairs for robust alignment Quality over quantity: Better to have fewer high-quality pairs than many poor ones",
+	"code": "",
+	"resources": [
+		{
+			"label": "preference dataset",
+			"url": "https://huggingface.co/docs/trl/en/dataset_formats#preference"
+		},
+		{
+			"label": "conversational",
+			"url": "https://huggingface.co/docs/trl/en/dataset_formats#conversational"
+		},
+		{
+			"label": "standard",
+			"url": "https://huggingface.co/docs/trl/en/dataset_formats#standard"
+		}
+	],
+	"contentHash": "335abb6058f24b6a",
+	"wordTimings": [
+		{
+			"word": "Expected",
+			"start": 0.275,
+			"end": 0.8,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "dataset",
+			"start": 0.8,
+			"end": 1.25,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "type",
+			"start": 1.25,
+			"end": 1.775,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "DPO",
+			"start": 2.445,
+			"end": 3.233,
+			"paragraphBreak": true
+		},
+		{
+			"word": "requires",
+			"start": 3.233,
+			"end": 3.77
+		},
+		{
+			"word": "a",
+			"start": 3.77,
+			"end": 3.845
+		},
+		{
+			"word": "preference",
+			"start": 3.845,
+			"end": 4.345
+		},
+		{
+			"word": "dataset.",
+			"start": 4.345,
+			"end": 5.433
+		},
+		{
+			"word": "The",
+			"start": 5.433,
+			"end": 5.583
+		},
+		{
+			"word": "DPOTrainer",
+			"start": 5.583,
+			"end": 6.633,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "supports",
+			"start": 6.633,
+			"end": 7.12
+		},
+		{
+			"word": "both",
+			"start": 7.12,
+			"end": 7.383
+		},
+		{
+			"word": "conversational",
+			"start": 7.383,
+			"end": 8.533
+		},
+		{
+			"word": "and",
+			"start": 8.533,
+			"end": 8.733
+		},
+		{
+			"word": "standard",
+			"start": 8.733,
+			"end": 9.195
+		},
+		{
+			"word": "dataset",
+			"start": 9.195,
+			"end": 9.695
+		},
+		{
+			"word": "formats.",
+			"start": 9.695,
+			"end": 10.77
+		},
+		{
+			"word": "When",
+			"start": 10.77,
+			"end": 10.92
+		},
+		{
+			"word": "provided",
+			"start": 10.92,
+			"end": 11.445
+		},
+		{
+			"word": "with",
+			"start": 11.445,
+			"end": 11.583
+		},
+		{
+			"word": "a",
+			"start": 11.583,
+			"end": 11.67
+		},
+		{
+			"word": "conversational",
+			"start": 11.67,
+			"end": 12.47
+		},
+		{
+			"word": "dataset,",
+			"start": 12.47,
+			"end": 13.345
+		},
+		{
+			"word": "the",
+			"start": 13.345,
+			"end": 13.445
+		},
+		{
+			"word": "trainer",
+			"start": 13.445,
+			"end": 13.87
+		},
+		{
+			"word": "will",
+			"start": 13.87,
+			"end": 14.058
+		},
+		{
+			"word": "automatically",
+			"start": 14.058,
+			"end": 14.958
+		},
+		{
+			"word": "apply",
+			"start": 14.958,
+			"end": 15.295
+		},
+		{
+			"word": "the",
+			"start": 15.295,
+			"end": 15.433
+		},
+		{
+			"word": "chat",
+			"start": 15.433,
+			"end": 15.782
+		},
+		{
+			"word": "template",
+			"start": 15.782,
+			"end": 16.282
+		},
+		{
+			"word": "to",
+			"start": 16.282,
+			"end": 16.383
+		},
+		{
+			"word": "the",
+			"start": 16.383,
+			"end": 16.47
+		},
+		{
+			"word": "dataset.",
+			"start": 16.47,
+			"end": 17.445
+		},
+		{
+			"word": "Although",
+			"start": 17.94,
+			"end": 18.315,
+			"paragraphBreak": true
+		},
+		{
+			"word": "the",
+			"start": 18.315,
+			"end": 18.453
+		},
+		{
+			"word": "DPOTrainer",
+			"start": 18.453,
+			"end": 19.428,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "supports",
+			"start": 19.428,
+			"end": 19.915
+		},
+		{
+			"word": "both",
+			"start": 19.915,
+			"end": 20.165
+		},
+		{
+			"word": "explicit",
+			"start": 20.165,
+			"end": 20.978
+		},
+		{
+			"word": "and",
+			"start": 20.978,
+			"end": 21.165
+		},
+		{
+			"word": "implicit",
+			"start": 21.165,
+			"end": 21.64
+		},
+		{
+			"word": "prompts,",
+			"start": 21.64,
+			"end": 22.49
+		},
+		{
+			"word": "we",
+			"start": 22.49,
+			"end": 22.64
+		},
+		{
+			"word": "recommend",
+			"start": 22.64,
+			"end": 23.252
+		},
+		{
+			"word": "using",
+			"start": 23.252,
+			"end": 23.615
+		},
+		{
+			"word": "explicit",
+			"start": 23.615,
+			"end": 24.165
+		},
+		{
+			"word": "prompts.",
+			"start": 24.165,
+			"end": 25.19
+		},
+		{
+			"word": "If",
+			"start": 25.19,
+			"end": 25.39
+		},
+		{
+			"word": "provided",
+			"start": 25.39,
+			"end": 25.915
+		},
+		{
+			"word": "with",
+			"start": 25.915,
+			"end": 26.053
+		},
+		{
+			"word": "an",
+			"start": 26.053,
+			"end": 26.14
+		},
+		{
+			"word": "implicit",
+			"start": 26.14,
+			"end": 26.665
+		},
+		{
+			"word": "prompt",
+			"start": 26.665,
+			"end": 26.99
+		},
+		{
+			"word": "dataset,",
+			"start": 26.99,
+			"end": 27.865
+		},
+		{
+			"word": "the",
+			"start": 27.865,
+			"end": 27.965
+		},
+		{
+			"word": "trainer",
+			"start": 27.965,
+			"end": 28.39
+		},
+		{
+			"word": "will",
+			"start": 28.39,
+			"end": 28.578
+		},
+		{
+			"word": "automatically",
+			"start": 28.578,
+			"end": 29.34
+		},
+		{
+			"word": "extract",
+			"start": 29.34,
+			"end": 29.828
+		},
+		{
+			"word": "the",
+			"start": 29.828,
+			"end": 29.915
+		},
+		{
+			"word": "prompt",
+			"start": 29.915,
+			"end": 30.29
+		},
+		{
+			"word": "from",
+			"start": 30.29,
+			"end": 30.428
+		},
+		{
+			"word": "the",
+			"start": 30.428,
+			"end": 30.515
+		},
+		{
+			"word": "\"chosen\"",
+			"start": 30.515,
+			"end": 31.49,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "and",
+			"start": 31.49,
+			"end": 31.765
+		},
+		{
+			"word": "\"rejected\"",
+			"start": 31.765,
+			"end": 32.79,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "columns.",
+			"start": 33.285,
+			"end": 34.06
+		},
+		{
+			"word": "For",
+			"start": 34.06,
+			"end": 34.21
+		},
+		{
+			"word": "more",
+			"start": 34.21,
+			"end": 34.398
+		},
+		{
+			"word": "information,",
+			"start": 34.398,
+			"end": 35.31
+		},
+		{
+			"word": "refer",
+			"start": 35.31,
+			"end": 35.71
+		},
+		{
+			"word": "to",
+			"start": 35.71,
+			"end": 35.798
+		},
+		{
+			"word": "the",
+			"start": 35.798,
+			"end": 35.885
+		},
+		{
+			"word": "preference",
+			"start": 35.885,
+			"end": 36.31
+		},
+		{
+			"word": "style",
+			"start": 36.31,
+			"end": 36.635
+		},
+		{
+			"word": "section.",
+			"start": 36.635,
+			"end": 37.535
+		},
+		{
+			"word": "Beta",
+			"start": 38.03,
+			"end": 38.343,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "(β).",
+			"start": 38.343,
+			"end": 39.13,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Controls",
+			"start": 39.13,
+			"end": 39.655
+		},
+		{
+			"word": "the",
+			"start": 39.655,
+			"end": 39.768
+		},
+		{
+			"word": "strength",
+			"start": 39.768,
+			"end": 40.143
+		},
+		{
+			"word": "of",
+			"start": 40.143,
+			"end": 40.23
+		},
+		{
+			"word": "preference",
+			"start": 40.23,
+			"end": 40.655
+		},
+		{
+			"word": "optimization.",
+			"start": 40.655,
+			"end": 42.055
+		},
+		{
+			"word": "Range:",
+			"start": 42.055,
+			"end": 42.955,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "0.1",
+			"start": 42.955,
+			"end": 43.805
+		},
+		{
+			"word": "to",
+			"start": 43.805,
+			"end": 43.93
+		},
+		{
+			"word": "0.5",
+			"start": 43.93,
+			"end": 44.98
+		},
+		{
+			"word": "Lower",
+			"start": 44.98,
+			"end": 45.28,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "values:",
+			"start": 45.28,
+			"end": 46.193,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "More",
+			"start": 46.193,
+			"end": 46.43
+		},
+		{
+			"word": "conservative,",
+			"start": 46.43,
+			"end": 47.305
+		},
+		{
+			"word": "closer",
+			"start": 47.305,
+			"end": 47.655
+		},
+		{
+			"word": "to",
+			"start": 47.655,
+			"end": 47.78
+		},
+		{
+			"word": "reference",
+			"start": 47.78,
+			"end": 48.268
+		},
+		{
+			"word": "model",
+			"start": 48.268,
+			"end": 48.63
+		},
+		{
+			"word": "Higher",
+			"start": 48.63,
+			"end": 48.905,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "values:",
+			"start": 48.905,
+			"end": 49.955,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Stronger",
+			"start": 49.955,
+			"end": 50.48
+		},
+		{
+			"word": "preference",
+			"start": 50.48,
+			"end": 50.905
+		},
+		{
+			"word": "alignment,",
+			"start": 50.905,
+			"end": 51.655
+		},
+		{
+			"word": "risk",
+			"start": 51.655,
+			"end": 52.055
+		},
+		{
+			"word": "of",
+			"start": 52.055,
+			"end": 52.18
+		},
+		{
+			"word": "overfitting",
+			"start": 52.18,
+			"end": 52.955
+		},
+		{
+			"word": "Learning",
+			"start": 53.65,
+			"end": 54,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Rate.",
+			"start": 54,
+			"end": 54.775,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Learning",
+			"start": 54.775,
+			"end": 55.175
+		},
+		{
+			"word": "rate",
+			"start": 55.175,
+			"end": 55.425
+		},
+		{
+			"word": "for",
+			"start": 55.425,
+			"end": 55.588
+		},
+		{
+			"word": "DPO",
+			"start": 55.588,
+			"end": 56.2
+		},
+		{
+			"word": "training.",
+			"start": 56.2,
+			"end": 57.138
+		},
+		{
+			"word": "Recommendation:",
+			"start": 57.138,
+			"end": 58.363,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Much",
+			"start": 58.363,
+			"end": 58.663
+		},
+		{
+			"word": "lower",
+			"start": 58.663,
+			"end": 59.05
+		},
+		{
+			"word": "than",
+			"start": 59.05,
+			"end": 59.225
+		},
+		{
+			"word": "standard",
+			"start": 59.225,
+			"end": 59.7
+		},
+		{
+			"word": "fine-tuning",
+			"start": 59.7,
+			"end": 60.588
+		},
+		{
+			"word": "(5e-7",
+			"start": 60.588,
+			"end": 61.4
+		},
+		{
+			"word": "to",
+			"start": 61.4,
+			"end": 61.525
+		},
+		{
+			"word": "5e-6)",
+			"start": 61.525,
+			"end": 62.638
+		},
+		{
+			"word": "Rationale:",
+			"start": 62.638,
+			"end": 63.65,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Prevent",
+			"start": 63.65,
+			"end": 64.1
+		},
+		{
+			"word": "catastrophic",
+			"start": 64.1,
+			"end": 64.825
+		},
+		{
+			"word": "forgetting",
+			"start": 64.825,
+			"end": 65.363
+		},
+		{
+			"word": "and",
+			"start": 65.363,
+			"end": 65.5
+		},
+		{
+			"word": "maintain",
+			"start": 65.5,
+			"end": 66.075
+		},
+		{
+			"word": "stability",
+			"start": 66.075,
+			"end": 66.65
+		},
+		{
+			"word": "Adjustment:",
+			"start": 66.65,
+			"end": 67.613,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Reduce",
+			"start": 67.613,
+			"end": 68.113
+		},
+		{
+			"word": "further",
+			"start": 68.113,
+			"end": 68.5
+		},
+		{
+			"word": "if",
+			"start": 68.5,
+			"end": 68.663
+		},
+		{
+			"word": "training",
+			"start": 68.663,
+			"end": 69.1
+		},
+		{
+			"word": "becomes",
+			"start": 69.1,
+			"end": 69.563
+		},
+		{
+			"word": "unstable",
+			"start": 69.563,
+			"end": 70.6
+		},
+		{
+			"word": "Dataset",
+			"start": 71.245,
+			"end": 71.783,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Size",
+			"start": 71.783,
+			"end": 72.27,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "and",
+			"start": 72.27,
+			"end": 72.395,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Quality.",
+			"start": 72.395,
+			"end": 73.383,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Requirements",
+			"start": 73.383,
+			"end": 74.045
+		},
+		{
+			"word": "for",
+			"start": 74.045,
+			"end": 74.17
+		},
+		{
+			"word": "preference",
+			"start": 74.17,
+			"end": 74.67
+		},
+		{
+			"word": "dataset.",
+			"start": 74.67,
+			"end": 75.745
+		},
+		{
+			"word": "Minimum:",
+			"start": 75.745,
+			"end": 76.633,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "~1,000",
+			"start": 76.633,
+			"end": 78.933
+		},
+		{
+			"word": "high-quality",
+			"start": 78.933,
+			"end": 79.595
+		},
+		{
+			"word": "preference",
+			"start": 79.595,
+			"end": 80.045
+		},
+		{
+			"word": "pairs",
+			"start": 80.045,
+			"end": 80.47
+		},
+		{
+			"word": "for",
+			"start": 80.47,
+			"end": 80.595
+		},
+		{
+			"word": "domain-specific",
+			"start": 80.595,
+			"end": 81.495
+		},
+		{
+			"word": "tasks",
+			"start": 81.495,
+			"end": 81.97
+		},
+		{
+			"word": "Recommended:",
+			"start": 81.97,
+			"end": 83.058,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "10,000+",
+			"start": 83.058,
+			"end": 84.07
+		},
+		{
+			"word": "pairs",
+			"start": 84.07,
+			"end": 84.545
+		},
+		{
+			"word": "for",
+			"start": 84.545,
+			"end": 84.695
+		},
+		{
+			"word": "robust",
+			"start": 84.695,
+			"end": 85.195
+		},
+		{
+			"word": "alignment",
+			"start": 85.195,
+			"end": 85.67
+		},
+		{
+			"word": "Quality",
+			"start": 85.67,
+			"end": 86.145,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "over",
+			"start": 86.145,
+			"end": 86.37,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "quantity:",
+			"start": 86.37,
+			"end": 87.383,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Better",
+			"start": 87.383,
+			"end": 87.745
+		},
+		{
+			"word": "to",
+			"start": 87.745,
+			"end": 87.87
+		},
+		{
+			"word": "have",
+			"start": 87.87,
+			"end": 88.108
+		},
+		{
+			"word": "fewer",
+			"start": 88.108,
+			"end": 88.445
+		},
+		{
+			"word": "high-quality",
+			"start": 88.445,
+			"end": 89.595
+		},
+		{
+			"word": "pairs",
+			"start": 90.19,
+			"end": 90.553
+		},
+		{
+			"word": "than",
+			"start": 90.553,
+			"end": 90.665
+		},
+		{
+			"word": "many",
+			"start": 90.665,
+			"end": 90.89
+		},
+		{
+			"word": "poor",
+			"start": 90.89,
+			"end": 91.14
+		},
+		{
+			"word": "ones",
+			"start": 91.14,
+			"end": 91.69
+		}
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 170
+	},
+	"groupId": "direct-preference-optimization-dpo",
+	"groupTitle": "Direct Preference Optimization (DPO)",
+	"isFirstInGroup": false,
+	"audioFile": "direct-preference-optimization-dpo-05.9e647b97.webm"
+}

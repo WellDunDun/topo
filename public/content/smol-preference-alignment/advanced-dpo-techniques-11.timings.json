@@ -1,0 +1,571 @@
+{
+	"wordTimings": [
+		{
+			"index": 0,
+			"word": "Submit",
+			"start": 0.3,
+			"end": 0.625
+		},
+		{
+			"index": 1,
+			"word": "to",
+			"start": 0.625,
+			"end": 0.75
+		},
+		{
+			"index": 2,
+			"word": "Course",
+			"start": 0.75,
+			"end": 1.075
+		},
+		{
+			"index": 3,
+			"word": "Leaderboard",
+			"start": 1.075,
+			"end": 1.9
+		},
+		{
+			"index": 4,
+			"word": "Ready",
+			"start": 2.57,
+			"end": 2.845
+		},
+		{
+			"index": 5,
+			"word": "to",
+			"start": 2.845,
+			"end": 2.97
+		},
+		{
+			"index": 6,
+			"word": "submit",
+			"start": 2.97,
+			"end": 3.395
+		},
+		{
+			"index": 7,
+			"word": "your",
+			"start": 3.395,
+			"end": 3.545
+		},
+		{
+			"index": 8,
+			"word": "aligned",
+			"start": 3.545,
+			"end": 4.02
+		},
+		{
+			"index": 9,
+			"word": "model",
+			"start": 4.02,
+			"end": 4.395
+		},
+		{
+			"index": 10,
+			"word": "to",
+			"start": 4.395,
+			"end": 4.483
+		},
+		{
+			"index": 11,
+			"word": "the",
+			"start": 4.483,
+			"end": 4.57
+		},
+		{
+			"index": 12,
+			"word": "leaderboard?",
+			"start": 4.57,
+			"end": 5.595
+		},
+		{
+			"index": 13,
+			"word": "Continue",
+			"start": 5.595,
+			"end": 6.12
+		},
+		{
+			"index": 14,
+			"word": "to",
+			"start": 6.12,
+			"end": 6.208
+		},
+		{
+			"index": 15,
+			"word": "the",
+			"start": 6.208,
+			"end": 6.295
+		},
+		{
+			"index": 16,
+			"word": "submission",
+			"start": 6.295,
+			"end": 6.82
+		},
+		{
+			"index": 17,
+			"word": "page",
+			"start": 6.82,
+			"end": 7.195
+		},
+		{
+			"index": 18,
+			"word": "where",
+			"start": 7.195,
+			"end": 7.383
+		},
+		{
+			"index": 19,
+			"word": "you'll:",
+			"start": 7.383,
+			"end": 8.145
+		},
+		{
+			"index": 20,
+			"word": "Evaluate",
+			"start": 8.665,
+			"end": 9.128
+		},
+		{
+			"index": 21,
+			"word": "your",
+			"start": 9.128,
+			"end": 9.24
+		},
+		{
+			"index": 22,
+			"word": "model",
+			"start": 9.24,
+			"end": 9.653
+		},
+		{
+			"index": 23,
+			"word": "using",
+			"start": 9.653,
+			"end": 9.978
+		},
+		{
+			"index": 24,
+			"word": "HF",
+			"start": 9.978,
+			"end": 10.44
+		},
+		{
+			"index": 25,
+			"word": "Jobs",
+			"start": 10.44,
+			"end": 11.028
+		},
+		{
+			"index": 26,
+			"word": "and",
+			"start": 11.028,
+			"end": 11.165
+		},
+		{
+			"index": 27,
+			"word": "LightEval",
+			"start": 11.165,
+			"end": 12.015
+		},
+		{
+			"index": 28,
+			"word": "Submit",
+			"start": 12.66,
+			"end": 12.96
+		},
+		{
+			"index": 29,
+			"word": "your",
+			"start": 12.96,
+			"end": 13.085
+		},
+		{
+			"index": 30,
+			"word": "results",
+			"start": 13.085,
+			"end": 13.585
+		},
+		{
+			"index": 31,
+			"word": "to",
+			"start": 13.585,
+			"end": 13.673
+		},
+		{
+			"index": 32,
+			"word": "the",
+			"start": 13.673,
+			"end": 13.76
+		},
+		{
+			"index": 33,
+			"word": "course",
+			"start": 13.76,
+			"end": 14.06
+		},
+		{
+			"index": 34,
+			"word": "leaderboard",
+			"start": 14.06,
+			"end": 14.885
+		},
+		{
+			"index": 35,
+			"word": "Compare",
+			"start": 15.53,
+			"end": 15.93
+		},
+		{
+			"index": 36,
+			"word": "your",
+			"start": 15.93,
+			"end": 16.055
+		},
+		{
+			"index": 37,
+			"word": "model's",
+			"start": 16.055,
+			"end": 16.48
+		},
+		{
+			"index": 38,
+			"word": "alignment",
+			"start": 16.48,
+			"end": 16.955
+		},
+		{
+			"index": 39,
+			"word": "quality",
+			"start": 16.955,
+			"end": 17.618
+		},
+		{
+			"index": 40,
+			"word": "with",
+			"start": 17.618,
+			"end": 17.805
+		},
+		{
+			"index": 41,
+			"word": "other",
+			"start": 17.805,
+			"end": 18.08
+		},
+		{
+			"index": 42,
+			"word": "submissions",
+			"start": 18.08,
+			"end": 18.98
+		},
+		{
+			"index": 43,
+			"word": "Resources",
+			"start": 19.625,
+			"end": 20.35
+		},
+		{
+			"index": 44,
+			"word": "and",
+			"start": 20.35,
+			"end": 20.475
+		},
+		{
+			"index": 45,
+			"word": "Further",
+			"start": 20.475,
+			"end": 20.75
+		},
+		{
+			"index": 46,
+			"word": "Reading",
+			"start": 20.75,
+			"end": 21.4
+		},
+		{
+			"index": 47,
+			"word": "DPO",
+			"start": 22.045,
+			"end": 22.595
+		},
+		{
+			"index": 48,
+			"word": "Paper",
+			"start": 22.595,
+			"end": 23.27
+		},
+		{
+			"index": 49,
+			"word": "-",
+			"start": 23.292,
+			"end": 23.336
+		},
+		{
+			"index": 50,
+			"word": "Original",
+			"start": 23.358,
+			"end": 23.82
+		},
+		{
+			"index": 51,
+			"word": "Direct",
+			"start": 23.82,
+			"end": 24.245
+		},
+		{
+			"index": 52,
+			"word": "Preference",
+			"start": 24.245,
+			"end": 24.695
+		},
+		{
+			"index": 53,
+			"word": "Optimization",
+			"start": 24.695,
+			"end": 25.47
+		},
+		{
+			"index": 54,
+			"word": "research",
+			"start": 25.548,
+			"end": 26.323
+		},
+		{
+			"index": 55,
+			"word": "TRL",
+			"start": 26.89,
+			"end": 27.478
+		},
+		{
+			"index": 56,
+			"word": "DPO",
+			"start": 27.478,
+			"end": 28.04
+		},
+		{
+			"index": 57,
+			"word": "Documentation",
+			"start": 28.04,
+			"end": 29.165
+		},
+		{
+			"index": 58,
+			"word": "-",
+			"start": 29.181,
+			"end": 29.212
+		},
+		{
+			"index": 59,
+			"word": "Implementation",
+			"start": 29.228,
+			"end": 30.04
+		},
+		{
+			"index": 60,
+			"word": "details",
+			"start": 30.04,
+			"end": 30.627
+		},
+		{
+			"index": 61,
+			"word": "and",
+			"start": 30.627,
+			"end": 30.74
+		},
+		{
+			"index": 62,
+			"word": "examples",
+			"start": 30.751,
+			"end": 30.864
+		},
+		{
+			"index": 63,
+			"word": "Anthropic",
+			"start": 32.335,
+			"end": 32.948
+		},
+		{
+			"index": 64,
+			"word": "HH-RLHF",
+			"start": 32.948,
+			"end": 33.91
+		},
+		{
+			"index": 65,
+			"word": "Paper",
+			"start": 33.91,
+			"end": 34.548
+		},
+		{
+			"index": 66,
+			"word": "-",
+			"start": 34.563,
+			"end": 34.594
+		},
+		{
+			"index": 67,
+			"word": "Human",
+			"start": 34.61,
+			"end": 34.973
+		},
+		{
+			"index": 68,
+			"word": "feedback",
+			"start": 34.973,
+			"end": 35.448
+		},
+		{
+			"index": 69,
+			"word": "methodology",
+			"start": 35.495,
+			"end": 35.97
+		},
+		{
+			"index": 70,
+			"word": "Alignment",
+			"start": 37.155,
+			"end": 37.58
+		},
+		{
+			"index": 71,
+			"word": "Handbook",
+			"start": 37.58,
+			"end": 38.217
+		},
+		{
+			"index": 72,
+			"word": "-",
+			"start": 38.233,
+			"end": 38.264
+		},
+		{
+			"index": 73,
+			"word": "Advanced",
+			"start": 38.28,
+			"end": 38.755
+		},
+		{
+			"index": 74,
+			"word": "alignment",
+			"start": 38.755,
+			"end": 39.192
+		},
+		{
+			"index": 75,
+			"word": "techniques",
+			"start": 39.236,
+			"end": 39.674
+		},
+		{
+			"index": 76,
+			"word": "Congratulations",
+			"start": 40.575,
+			"end": 41.7
+		},
+		{
+			"index": 77,
+			"word": "on",
+			"start": 41.7,
+			"end": 41.85
+		},
+		{
+			"index": 78,
+			"word": "completing",
+			"start": 41.85,
+			"end": 42.463
+		},
+		{
+			"index": 79,
+			"word": "DPO",
+			"start": 42.463,
+			"end": 43.075
+		},
+		{
+			"index": 80,
+			"word": "training!",
+			"start": 43.075,
+			"end": 44.025
+		},
+		{
+			"index": 81,
+			"word": "Your",
+			"start": 44.025,
+			"end": 44.175
+		},
+		{
+			"index": 82,
+			"word": "preference-aligned",
+			"start": 44.175,
+			"end": 44.925
+		},
+		{
+			"index": 83,
+			"word": "model",
+			"start": 44.925,
+			"end": 45.525
+		},
+		{
+			"index": 84,
+			"word": "is",
+			"start": 45.525,
+			"end": 45.7
+		},
+		{
+			"index": 85,
+			"word": "now",
+			"start": 45.7,
+			"end": 45.95
+		},
+		{
+			"index": 86,
+			"word": "ready",
+			"start": 45.95,
+			"end": 46.275
+		},
+		{
+			"index": 87,
+			"word": "for",
+			"start": 46.275,
+			"end": 46.4
+		},
+		{
+			"index": 88,
+			"word": "evaluation",
+			"start": 46.4,
+			"end": 47.363
+		},
+		{
+			"index": 89,
+			"word": "and",
+			"start": 47.363,
+			"end": 47.5
+		},
+		{
+			"index": 90,
+			"word": "submission",
+			"start": 47.5,
+			"end": 48.075
+		},
+		{
+			"index": 91,
+			"word": "to",
+			"start": 48.075,
+			"end": 48.163
+		},
+		{
+			"index": 92,
+			"word": "the",
+			"start": 48.163,
+			"end": 48.25
+		},
+		{
+			"index": 93,
+			"word": "leaderboard.",
+			"start": 48.25,
+			"end": 49.225
+		}
+	],
+	"textHash": "f79d4ebc7641da4f",
+	"wordCount": 94,
+	"source": "generated"
+}

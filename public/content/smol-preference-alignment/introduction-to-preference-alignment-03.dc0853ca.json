@@ -1,0 +1,468 @@
+{
+	"id": "introduction-to-preference-alignment-03",
+	"title": "What You'll Build",
+	"text": "What You'll Build Throughout this unit, you'll develop practical skills in preference alignment through hands-on implementation. You'll learn to train SmolLM3 using DPO on preference datasets. You'll master DPO hyperparameter configuration and tuning techniques. You'll compare DPO results with baseline instruction-tuned models. You'll evaluate model safety and alignment quality using standard benchmarks. You'll submit your aligned model to the course leaderboard. Finally, you'll explore how to deploy aligned models for practical applications. Ready to make your models more aligned with human preferences using DPO? Let's begin!",
+	"code": "",
+	"contentHash": "85df8e0c3a546b06",
+	"wordTimings": [
+		{
+			"word": "What",
+			"start": 0.325,
+			"end": 0.438,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "You'll",
+			"start": 0.438,
+			"end": 0.575,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Build",
+			"start": 0.575,
+			"end": 1.2,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Throughout",
+			"start": 1.87,
+			"end": 2.195,
+			"paragraphBreak": true
+		},
+		{
+			"word": "this",
+			"start": 2.195,
+			"end": 2.37
+		},
+		{
+			"word": "unit,",
+			"start": 2.37,
+			"end": 2.995
+		},
+		{
+			"word": "you'll",
+			"start": 2.995,
+			"end": 3.17
+		},
+		{
+			"word": "develop",
+			"start": 3.17,
+			"end": 3.595
+		},
+		{
+			"word": "practical",
+			"start": 3.595,
+			"end": 4.158
+		},
+		{
+			"word": "skills",
+			"start": 4.158,
+			"end": 4.595
+		},
+		{
+			"word": "in",
+			"start": 4.595,
+			"end": 4.72
+		},
+		{
+			"word": "preference",
+			"start": 4.72,
+			"end": 5.17
+		},
+		{
+			"word": "alignment",
+			"start": 5.17,
+			"end": 5.945
+		},
+		{
+			"word": "through",
+			"start": 5.945,
+			"end": 6.183
+		},
+		{
+			"word": "hands-on",
+			"start": 6.183,
+			"end": 6.745
+		},
+		{
+			"word": "implementation.",
+			"start": 6.745,
+			"end": 8.283
+		},
+		{
+			"word": "You'll",
+			"start": 8.283,
+			"end": 8.47
+		},
+		{
+			"word": "learn",
+			"start": 8.47,
+			"end": 8.745
+		},
+		{
+			"word": "to",
+			"start": 8.745,
+			"end": 8.87
+		},
+		{
+			"word": "train",
+			"start": 8.87,
+			"end": 9.22
+		},
+		{
+			"word": "SmolLM3",
+			"start": 9.22,
+			"end": 10.77
+		},
+		{
+			"word": "using",
+			"start": 10.77,
+			"end": 11.158
+		},
+		{
+			"word": "DPO",
+			"start": 11.158,
+			"end": 11.92
+		},
+		{
+			"word": "on",
+			"start": 11.92,
+			"end": 12.07
+		},
+		{
+			"word": "preference",
+			"start": 12.07,
+			"end": 12.52
+		},
+		{
+			"word": "datasets.",
+			"start": 12.52,
+			"end": 13.545
+		},
+		{
+			"word": "You'll",
+			"start": 14.065,
+			"end": 14.265,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "master",
+			"start": 14.265,
+			"end": 14.74
+		},
+		{
+			"word": "DPO",
+			"start": 14.74,
+			"end": 15.478
+		},
+		{
+			"word": "hyperparameter",
+			"start": 15.478,
+			"end": 16.315
+		},
+		{
+			"word": "configuration",
+			"start": 16.315,
+			"end": 17.415
+		},
+		{
+			"word": "and",
+			"start": 17.415,
+			"end": 17.578
+		},
+		{
+			"word": "tuning",
+			"start": 17.578,
+			"end": 17.94
+		},
+		{
+			"word": "techniques.",
+			"start": 17.94,
+			"end": 18.94
+		},
+		{
+			"word": "You'll",
+			"start": 19.435,
+			"end": 19.56,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "compare",
+			"start": 19.56,
+			"end": 19.948
+		},
+		{
+			"word": "DPO",
+			"start": 19.948,
+			"end": 20.51
+		},
+		{
+			"word": "results",
+			"start": 20.51,
+			"end": 21.16
+		},
+		{
+			"word": "with",
+			"start": 21.16,
+			"end": 21.348
+		},
+		{
+			"word": "baseline",
+			"start": 21.348,
+			"end": 21.91
+		},
+		{
+			"word": "instruction-tuned",
+			"start": 21.91,
+			"end": 22.685
+		},
+		{
+			"word": "models.",
+			"start": 22.685,
+			"end": 23.56
+		},
+		{
+			"word": "You'll",
+			"start": 24.08,
+			"end": 24.305,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "evaluate",
+			"start": 24.305,
+			"end": 24.893
+		},
+		{
+			"word": "model",
+			"start": 24.893,
+			"end": 25.293
+		},
+		{
+			"word": "safety",
+			"start": 25.293,
+			"end": 25.943
+		},
+		{
+			"word": "and",
+			"start": 25.943,
+			"end": 26.08
+		},
+		{
+			"word": "alignment",
+			"start": 26.08,
+			"end": 26.53
+		},
+		{
+			"word": "quality",
+			"start": 26.53,
+			"end": 27.255
+		},
+		{
+			"word": "using",
+			"start": 27.255,
+			"end": 27.618
+		},
+		{
+			"word": "standard",
+			"start": 27.618,
+			"end": 28.055
+		},
+		{
+			"word": "benchmarks.",
+			"start": 28.055,
+			"end": 29.08
+		},
+		{
+			"word": "You'll",
+			"start": 29.575,
+			"end": 29.738,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "submit",
+			"start": 29.738,
+			"end": 30.063
+		},
+		{
+			"word": "your",
+			"start": 30.063,
+			"end": 30.175
+		},
+		{
+			"word": "aligned",
+			"start": 30.175,
+			"end": 30.625
+		},
+		{
+			"word": "model",
+			"start": 30.625,
+			"end": 31.163
+		},
+		{
+			"word": "to",
+			"start": 31.163,
+			"end": 31.263
+		},
+		{
+			"word": "the",
+			"start": 31.263,
+			"end": 31.35
+		},
+		{
+			"word": "course",
+			"start": 31.35,
+			"end": 31.65
+		},
+		{
+			"word": "leaderboard.",
+			"start": 31.65,
+			"end": 32.65
+		},
+		{
+			"word": "Finally,",
+			"start": 33.17,
+			"end": 33.795,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "you'll",
+			"start": 33.795,
+			"end": 33.957
+		},
+		{
+			"word": "explore",
+			"start": 33.957,
+			"end": 34.42
+		},
+		{
+			"word": "how",
+			"start": 34.42,
+			"end": 34.558
+		},
+		{
+			"word": "to",
+			"start": 34.558,
+			"end": 34.633
+		},
+		{
+			"word": "deploy",
+			"start": 34.633,
+			"end": 35.07
+		},
+		{
+			"word": "aligned",
+			"start": 35.07,
+			"end": 35.47
+		},
+		{
+			"word": "models",
+			"start": 35.47,
+			"end": 36.158
+		},
+		{
+			"word": "for",
+			"start": 36.158,
+			"end": 36.295
+		},
+		{
+			"word": "practical",
+			"start": 36.295,
+			"end": 36.82
+		},
+		{
+			"word": "applications.",
+			"start": 36.82,
+			"end": 38.02
+		},
+		{
+			"word": "Ready",
+			"start": 38.515,
+			"end": 38.765,
+			"paragraphBreak": true
+		},
+		{
+			"word": "to",
+			"start": 38.765,
+			"end": 38.853
+		},
+		{
+			"word": "make",
+			"start": 38.853,
+			"end": 39.028
+		},
+		{
+			"word": "your",
+			"start": 39.028,
+			"end": 39.14
+		},
+		{
+			"word": "models",
+			"start": 39.14,
+			"end": 39.553
+		},
+		{
+			"word": "more",
+			"start": 39.553,
+			"end": 39.765
+		},
+		{
+			"word": "aligned",
+			"start": 39.765,
+			"end": 40.203
+		},
+		{
+			"word": "with",
+			"start": 40.203,
+			"end": 40.34
+		},
+		{
+			"word": "human",
+			"start": 40.34,
+			"end": 40.64
+		},
+		{
+			"word": "preferences",
+			"start": 40.64,
+			"end": 41.353
+		},
+		{
+			"word": "using",
+			"start": 41.353,
+			"end": 41.728
+		},
+		{
+			"word": "DPO?",
+			"start": 41.728,
+			"end": 42.853
+		},
+		{
+			"word": "Let's",
+			"start": 42.853,
+			"end": 43.14
+		},
+		{
+			"word": "begin!",
+			"start": 43.14,
+			"end": 43.99
+		}
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 86
+	},
+	"groupId": "introduction-to-preference-alignment",
+	"groupTitle": "Introduction to Preference Alignment",
+	"isFirstInGroup": false,
+	"audioFile": "introduction-to-preference-alignment-03.d07939f4.webm"
+}

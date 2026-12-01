@@ -1,0 +1,239 @@
+{
+	"id": "training-with-hugging-face-jobs-08",
+	"title": "Resources and Further Reading",
+	"text": "Resources and Further Reading Hugging Face Jobs Documentation - Complete Jobs guide TRL Jobs Training Guide - TRL-specific Jobs examples Jobs Pricing - Current pricing for different hardware flavors Jobs CLI Reference - Command-line interface details",
+	"code": "",
+	"resources": [
+		{
+			"label": "Hugging Face Jobs Documentation",
+			"url": "https://huggingface.co/docs/huggingface_hub/guides/jobs"
+		},
+		{
+			"label": "TRL Jobs Training Guide",
+			"url": "https://huggingface.co/docs/trl/main/en/jobs_training"
+		},
+		{
+			"label": "Jobs Pricing",
+			"url": "https://huggingface.co/pricing"
+		},
+		{
+			"label": "Jobs CLI Reference",
+			"url": "https://huggingface.co/docs/huggingface_hub/guides/cli#hf-jobs"
+		}
+	],
+	"contentHash": "e065ac8a7991e27d",
+	"wordTimings": [
+		{
+			"word": "Resources",
+			"start": 0.3,
+			"end": 1.025,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "and",
+			"start": 1.025,
+			"end": 1.15,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Further",
+			"start": 1.15,
+			"end": 1.425,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Reading",
+			"start": 1.425,
+			"end": 2.075,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Hugging",
+			"start": 2.695,
+			"end": 3.02,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Face",
+			"start": 3.02,
+			"end": 3.32
+		},
+		{
+			"word": "Jobs",
+			"start": 3.32,
+			"end": 3.645
+		},
+		{
+			"word": "Documentation",
+			"start": 3.645,
+			"end": 4.658,
+			"suffix": ""
+		},
+		{
+			"word": "-",
+			"start": 4.658,
+			"end": 4.745
+		},
+		{
+			"word": "Complete",
+			"start": 4.745,
+			"end": 5.158
+		},
+		{
+			"word": "Jobs",
+			"start": 5.158,
+			"end": 5.545
+		},
+		{
+			"word": "guide",
+			"start": 5.545,
+			"end": 6.17
+		},
+		{
+			"word": "TRL",
+			"start": 6.815,
+			"end": 7.315,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Jobs",
+			"start": 7.315,
+			"end": 7.64
+		},
+		{
+			"word": "Training",
+			"start": 7.64,
+			"end": 7.99
+		},
+		{
+			"word": "Guide",
+			"start": 7.99,
+			"end": 8.578,
+			"suffix": ""
+		},
+		{
+			"word": "-",
+			"start": 8.593,
+			"end": 8.624
+		},
+		{
+			"word": "TRL-specific",
+			"start": 8.64,
+			"end": 9.49
+		},
+		{
+			"word": "Jobs",
+			"start": 9.49,
+			"end": 9.915
+		},
+		{
+			"word": "examples",
+			"start": 9.958,
+			"end": 10.382
+		},
+		{
+			"word": "Jobs",
+			"start": 11.485,
+			"end": 11.86,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Pricing",
+			"start": 11.86,
+			"end": 12.41,
+			"suffix": ""
+		},
+		{
+			"word": "-",
+			"start": 12.423,
+			"end": 12.448
+		},
+		{
+			"word": "Current",
+			"start": 12.46,
+			"end": 12.76
+		},
+		{
+			"word": "pricing",
+			"start": 12.76,
+			"end": 13.323
+		},
+		{
+			"word": "for",
+			"start": 13.323,
+			"end": 13.448
+		},
+		{
+			"word": "different",
+			"start": 13.448,
+			"end": 13.748
+		},
+		{
+			"word": "hardware",
+			"start": 13.748,
+			"end": 14.21
+		},
+		{
+			"word": "flavors",
+			"start": 14.256,
+			"end": 14.719
+		},
+		{
+			"word": "Jobs",
+			"start": 15.655,
+			"end": 15.968,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "CLI",
+			"start": 15.968,
+			"end": 16.43
+		},
+		{
+			"word": "Reference",
+			"start": 16.43,
+			"end": 17.118,
+			"suffix": ""
+		},
+		{
+			"word": "-",
+			"start": 17.133,
+			"end": 17.164
+		},
+		{
+			"word": "Command-line",
+			"start": 17.18,
+			"end": 17.768
+		},
+		{
+			"word": "interface",
+			"start": 17.768,
+			"end": 18.28
+		},
+		{
+			"word": "details",
+			"start": 18.331,
+			"end": 18.844
+		}
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 36
+	},
+	"groupId": "training-with-hugging-face-jobs",
+	"groupTitle": "Training with Hugging Face Jobs",
+	"isFirstInGroup": false,
+	"audioFile": "training-with-hugging-face-jobs-08.24560181.webm"
+}

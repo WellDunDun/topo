@@ -1,0 +1,1285 @@
+{
+	"wordTimings": [
+		{
+			"index": 0,
+			"word": "Training",
+			"start": 0.275,
+			"end": 0.613
+		},
+		{
+			"index": 1,
+			"word": "with",
+			"start": 0.613,
+			"end": 0.75
+		},
+		{
+			"index": 2,
+			"word": "Hugging",
+			"start": 0.75,
+			"end": 1.075
+		},
+		{
+			"index": 3,
+			"word": "Face",
+			"start": 1.075,
+			"end": 1.375
+		},
+		{
+			"index": 4,
+			"word": "Jobs",
+			"start": 1.375,
+			"end": 2.025
+		},
+		{
+			"index": 5,
+			"word": "Hugging",
+			"start": 2.645,
+			"end": 2.983
+		},
+		{
+			"index": 6,
+			"word": "Face",
+			"start": 2.983,
+			"end": 3.295
+		},
+		{
+			"index": 7,
+			"word": "Jobs",
+			"start": 3.295,
+			"end": 3.745
+		},
+		{
+			"index": 8,
+			"word": "provides",
+			"start": 3.745,
+			"end": 4.245
+		},
+		{
+			"index": 9,
+			"word": "fully",
+			"start": 4.245,
+			"end": 4.608
+		},
+		{
+			"index": 10,
+			"word": "managed",
+			"start": 4.608,
+			"end": 5.083
+		},
+		{
+			"index": 11,
+			"word": "cloud",
+			"start": 5.083,
+			"end": 5.383
+		},
+		{
+			"index": 12,
+			"word": "infrastructure",
+			"start": 5.383,
+			"end": 6.07
+		},
+		{
+			"index": 13,
+			"word": "for",
+			"start": 6.07,
+			"end": 6.195
+		},
+		{
+			"index": 14,
+			"word": "training",
+			"start": 6.195,
+			"end": 6.57
+		},
+		{
+			"index": 15,
+			"word": "models",
+			"start": 6.57,
+			"end": 7.283
+		},
+		{
+			"index": 16,
+			"word": "without",
+			"start": 7.283,
+			"end": 7.608
+		},
+		{
+			"index": 17,
+			"word": "the",
+			"start": 7.608,
+			"end": 7.708
+		},
+		{
+			"index": 18,
+			"word": "hassle",
+			"start": 7.708,
+			"end": 8.195
+		},
+		{
+			"index": 19,
+			"word": "of",
+			"start": 8.195,
+			"end": 8.333
+		},
+		{
+			"index": 20,
+			"word": "setting",
+			"start": 8.333,
+			"end": 8.657
+		},
+		{
+			"index": 21,
+			"word": "up",
+			"start": 8.657,
+			"end": 8.833
+		},
+		{
+			"index": 22,
+			"word": "GPUs,",
+			"start": 8.833,
+			"end": 9.907
+		},
+		{
+			"index": 23,
+			"word": "managing",
+			"start": 9.907,
+			"end": 10.395
+		},
+		{
+			"index": 24,
+			"word": "dependencies,",
+			"start": 10.395,
+			"end": 11.558
+		},
+		{
+			"index": 25,
+			"word": "or",
+			"start": 11.558,
+			"end": 11.72
+		},
+		{
+			"index": 26,
+			"word": "configuring",
+			"start": 11.72,
+			"end": 12.32
+		},
+		{
+			"index": 27,
+			"word": "environments",
+			"start": 12.32,
+			"end": 12.92
+		},
+		{
+			"index": 28,
+			"word": "locally.",
+			"start": 12.92,
+			"end": 14.07
+		},
+		{
+			"index": 29,
+			"word": "This",
+			"start": 14.07,
+			"end": 14.395
+		},
+		{
+			"index": 30,
+			"word": "is",
+			"start": 14.395,
+			"end": 14.545
+		},
+		{
+			"index": 31,
+			"word": "particularly",
+			"start": 14.545,
+			"end": 15.27
+		},
+		{
+			"index": 32,
+			"word": "valuable",
+			"start": 15.27,
+			"end": 15.82
+		},
+		{
+			"index": 33,
+			"word": "for",
+			"start": 15.82,
+			"end": 15.983
+		},
+		{
+			"index": 34,
+			"word": "SFT",
+			"start": 15.983,
+			"end": 16.545
+		},
+		{
+			"index": 35,
+			"word": "training,",
+			"start": 16.545,
+			"end": 17.295
+		},
+		{
+			"index": 36,
+			"word": "which",
+			"start": 17.295,
+			"end": 17.508
+		},
+		{
+			"index": 37,
+			"word": "can",
+			"start": 17.508,
+			"end": 18.295
+		},
+		{
+			"index": 38,
+			"word": "be",
+			"start": 18.915,
+			"end": 19.04
+		},
+		{
+			"index": 39,
+			"word": "resource-intensive",
+			"start": 19.04,
+			"end": 20.228
+		},
+		{
+			"index": 40,
+			"word": "and",
+			"start": 20.228,
+			"end": 20.365
+		},
+		{
+			"index": 41,
+			"word": "time-consuming.",
+			"start": 20.365,
+			"end": 21.565
+		},
+		{
+			"index": 42,
+			"word": "Why",
+			"start": 22.06,
+			"end": 22.235
+		},
+		{
+			"index": 43,
+			"word": "Use",
+			"start": 22.235,
+			"end": 22.448
+		},
+		{
+			"index": 44,
+			"word": "Jobs",
+			"start": 22.448,
+			"end": 22.835
+		},
+		{
+			"index": 45,
+			"word": "for",
+			"start": 22.835,
+			"end": 22.96
+		},
+		{
+			"index": 46,
+			"word": "SFT",
+			"start": 22.96,
+			"end": 23.485
+		},
+		{
+			"index": 47,
+			"word": "Training?",
+			"start": 23.485,
+			"end": 24.36
+		},
+		{
+			"index": 48,
+			"word": "Scalable",
+			"start": 24.855,
+			"end": 25.355
+		},
+		{
+			"index": 49,
+			"word": "Infrastructure:",
+			"start": 25.355,
+			"end": 26.568
+		},
+		{
+			"index": 50,
+			"word": "Access",
+			"start": 26.568,
+			"end": 27.055
+		},
+		{
+			"index": 51,
+			"word": "to",
+			"start": 27.055,
+			"end": 27.18
+		},
+		{
+			"index": 52,
+			"word": "high-end",
+			"start": 27.18,
+			"end": 27.58
+		},
+		{
+			"index": 53,
+			"word": "GPUs",
+			"start": 27.58,
+			"end": 28.417
+		},
+		{
+			"index": 54,
+			"word": "(A100,",
+			"start": 28.417,
+			"end": 29.355
+		},
+		{
+			"index": 55,
+			"word": "L4,",
+			"start": 29.355,
+			"end": 29.905
+		},
+		{
+			"index": 56,
+			"word": "etc.)",
+			"start": 29.905,
+			"end": 30.755
+		},
+		{
+			"index": 57,
+			"word": "without",
+			"start": 30.755,
+			"end": 31.143
+		},
+		{
+			"index": 58,
+			"word": "hardware",
+			"start": 31.143,
+			"end": 31.592
+		},
+		{
+			"index": 59,
+			"word": "investment",
+			"start": 31.592,
+			"end": 32.455
+		},
+		{
+			"index": 60,
+			"word": "Zero",
+			"start": 33.1,
+			"end": 33.463
+		},
+		{
+			"index": 61,
+			"word": "Setup:",
+			"start": 33.463,
+			"end": 34.313
+		},
+		{
+			"index": 62,
+			"word": "No",
+			"start": 34.313,
+			"end": 34.5
+		},
+		{
+			"index": 63,
+			"word": "need",
+			"start": 34.5,
+			"end": 34.725
+		},
+		{
+			"index": 64,
+			"word": "to",
+			"start": 34.725,
+			"end": 34.85
+		},
+		{
+			"index": 65,
+			"word": "manage",
+			"start": 34.85,
+			"end": 35.288
+		},
+		{
+			"index": 66,
+			"word": "CUDA",
+			"start": 35.288,
+			"end": 35.875
+		},
+		{
+			"index": 67,
+			"word": "drivers,",
+			"start": 35.875,
+			"end": 36.675
+		},
+		{
+			"index": 68,
+			"word": "Docker",
+			"start": 36.675,
+			"end": 37
+		},
+		{
+			"index": 69,
+			"word": "containers,",
+			"start": 37,
+			"end": 37.85
+		},
+		{
+			"index": 70,
+			"word": "or",
+			"start": 37.85,
+			"end": 37.975
+		},
+		{
+			"index": 71,
+			"word": "environment",
+			"start": 37.975,
+			"end": 38.5
+		},
+		{
+			"index": 72,
+			"word": "configurations",
+			"start": 38.5,
+			"end": 39.725
+		},
+		{
+			"index": 73,
+			"word": "Cost",
+			"start": 40.345,
+			"end": 40.633
+		},
+		{
+			"index": 74,
+			"word": "Effective:",
+			"start": 40.633,
+			"end": 41.608
+		},
+		{
+			"index": 75,
+			"word": "Pay",
+			"start": 41.608,
+			"end": 41.958
+		},
+		{
+			"index": 76,
+			"word": "only",
+			"start": 41.958,
+			"end": 42.27
+		},
+		{
+			"index": 77,
+			"word": "for",
+			"start": 42.27,
+			"end": 42.395
+		},
+		{
+			"index": 78,
+			"word": "compute",
+			"start": 42.395,
+			"end": 42.77
+		},
+		{
+			"index": 79,
+			"word": "time",
+			"start": 42.77,
+			"end": 43.095
+		},
+		{
+			"index": 80,
+			"word": "used,",
+			"start": 43.095,
+			"end": 43.72
+		},
+		{
+			"index": 81,
+			"word": "with",
+			"start": 43.72,
+			"end": 43.908
+		},
+		{
+			"index": 82,
+			"word": "automatic",
+			"start": 43.908,
+			"end": 44.558
+		},
+		{
+			"index": 83,
+			"word": "shutdown",
+			"start": 44.558,
+			"end": 45.095
+		},
+		{
+			"index": 84,
+			"word": "after",
+			"start": 45.095,
+			"end": 45.37
+		},
+		{
+			"index": 85,
+			"word": "completion",
+			"start": 45.37,
+			"end": 46.295
+		},
+		{
+			"index": 86,
+			"word": "Integrated",
+			"start": 46.89,
+			"end": 47.49
+		},
+		{
+			"index": 87,
+			"word": "Workflow:",
+			"start": 47.49,
+			"end": 48.49
+		},
+		{
+			"index": 88,
+			"word": "Seamless",
+			"start": 48.49,
+			"end": 48.903
+		},
+		{
+			"index": 89,
+			"word": "integration",
+			"start": 48.903,
+			"end": 49.54
+		},
+		{
+			"index": 90,
+			"word": "with",
+			"start": 49.54,
+			"end": 49.715
+		},
+		{
+			"index": 91,
+			"word": "Hugging",
+			"start": 49.715,
+			"end": 50.065
+		},
+		{
+			"index": 92,
+			"word": "Face",
+			"start": 50.065,
+			"end": 50.365
+		},
+		{
+			"index": 93,
+			"word": "Hub",
+			"start": 50.365,
+			"end": 50.69
+		},
+		{
+			"index": 94,
+			"word": "for",
+			"start": 50.69,
+			"end": 50.84
+		},
+		{
+			"index": 95,
+			"word": "model",
+			"start": 50.84,
+			"end": 51.215
+		},
+		{
+			"index": 96,
+			"word": "storage",
+			"start": 51.215,
+			"end": 51.69
+		},
+		{
+			"index": 97,
+			"word": "and",
+			"start": 51.69,
+			"end": 51.828
+		},
+		{
+			"index": 98,
+			"word": "sharing",
+			"start": 51.828,
+			"end": 52.515
+		},
+		{
+			"index": 99,
+			"word": "Monitoring:",
+			"start": 53.135,
+			"end": 54.073
+		},
+		{
+			"index": 100,
+			"word": "Built-in",
+			"start": 54.073,
+			"end": 54.523
+		},
+		{
+			"index": 101,
+			"word": "logging",
+			"start": 54.523,
+			"end": 55.01
+		},
+		{
+			"index": 102,
+			"word": "and",
+			"start": 55.01,
+			"end": 55.135
+		},
+		{
+			"index": 103,
+			"word": "progress",
+			"start": 55.135,
+			"end": 55.648
+		},
+		{
+			"index": 104,
+			"word": "tracking",
+			"start": 55.648,
+			"end": 56.085
+		},
+		{
+			"index": 105,
+			"word": "through",
+			"start": 56.085,
+			"end": 56.273
+		},
+		{
+			"index": 106,
+			"word": "the",
+			"start": 56.273,
+			"end": 56.36
+		},
+		{
+			"index": 107,
+			"word": "Hub",
+			"start": 56.36,
+			"end": 56.573
+		},
+		{
+			"index": 108,
+			"word": "interface",
+			"start": 56.573,
+			"end": 57.41
+		},
+		{
+			"index": 109,
+			"word": "Requirements",
+			"start": 58.13,
+			"end": 59.105
+		},
+		{
+			"index": 110,
+			"word": "To",
+			"start": 59.75,
+			"end": 59.825
+		},
+		{
+			"index": 111,
+			"word": "use",
+			"start": 59.825,
+			"end": 60.025
+		},
+		{
+			"index": 112,
+			"word": "Hugging",
+			"start": 60.025,
+			"end": 60.35
+		},
+		{
+			"index": 113,
+			"word": "Face",
+			"start": 60.35,
+			"end": 60.65
+		},
+		{
+			"index": 114,
+			"word": "Jobs,",
+			"start": 60.65,
+			"end": 61.075
+		},
+		{
+			"index": 115,
+			"word": "you",
+			"start": 61.075,
+			"end": 61.175
+		},
+		{
+			"index": 116,
+			"word": "need:",
+			"start": 61.175,
+			"end": 61.875
+		},
+		{
+			"index": 117,
+			"word": "A",
+			"start": 62.345,
+			"end": 62.42
+		},
+		{
+			"index": 118,
+			"word": "Pro,",
+			"start": 62.42,
+			"end": 62.908
+		},
+		{
+			"index": 119,
+			"word": "Team,",
+			"start": 62.908,
+			"end": 63.57
+		},
+		{
+			"index": 120,
+			"word": "or",
+			"start": 63.57,
+			"end": 63.72
+		},
+		{
+			"index": 121,
+			"word": "Enterprise",
+			"start": 63.72,
+			"end": 64.22
+		},
+		{
+			"index": 122,
+			"word": "Hugging",
+			"start": 64.22,
+			"end": 64.545
+		},
+		{
+			"index": 123,
+			"word": "Face",
+			"start": 64.545,
+			"end": 64.845
+		},
+		{
+			"index": 124,
+			"word": "plan",
+			"start": 64.845,
+			"end": 65.22
+		},
+		{
+			"index": 125,
+			"word": "which",
+			"start": 65.22,
+			"end": 65.408
+		},
+		{
+			"index": 126,
+			"word": "you",
+			"start": 65.408,
+			"end": 65.495
+		},
+		{
+			"index": 127,
+			"word": "can",
+			"start": 65.495,
+			"end": 65.62
+		},
+		{
+			"index": 128,
+			"word": "get",
+			"start": 65.62,
+			"end": 65.795
+		},
+		{
+			"index": 129,
+			"word": "here",
+			"start": 65.795,
+			"end": 66.32
+		},
+		{
+			"index": 130,
+			"word": "Authentication",
+			"start": 66.99,
+			"end": 67.915
+		},
+		{
+			"index": 131,
+			"word": "via",
+			"start": 67.915,
+			"end": 68.215
+		},
+		{
+			"index": 132,
+			"word": "hf auth login",
+			"start": 68.215,
+			"end": 69.64
+		},
+		{
+			"index": 133,
+			"word": "Running",
+			"start": 70.31,
+			"end": 70.61
+		},
+		{
+			"index": 134,
+			"word": "SFT",
+			"start": 70.61,
+			"end": 71.148
+		},
+		{
+			"index": 135,
+			"word": "with",
+			"start": 71.148,
+			"end": 71.285
+		},
+		{
+			"index": 136,
+			"word": "Jobs:",
+			"start": 71.285,
+			"end": 71.973
+		},
+		{
+			"index": 137,
+			"word": "Two",
+			"start": 71.973,
+			"end": 72.185
+		},
+		{
+			"index": 138,
+			"word": "Approaches",
+			"start": 72.185,
+			"end": 73.085
+		},
+		{
+			"index": 139,
+			"word": "The",
+			"start": 73.655,
+			"end": 73.755
+		},
+		{
+			"index": 140,
+			"word": "best",
+			"start": 73.755,
+			"end": 74.018
+		},
+		{
+			"index": 141,
+			"word": "way",
+			"start": 74.018,
+			"end": 74.18
+		},
+		{
+			"index": 142,
+			"word": "to",
+			"start": 74.18,
+			"end": 74.305
+		},
+		{
+			"index": 143,
+			"word": "run",
+			"start": 74.305,
+			"end": 74.655
+		},
+		{
+			"index": 144,
+			"word": "TRL",
+			"start": 74.655,
+			"end": 75.355
+		},
+		{
+			"index": 145,
+			"word": "with",
+			"start": 75.355,
+			"end": 75.543
+		},
+		{
+			"index": 146,
+			"word": "HF",
+			"start": 75.543,
+			"end": 76.03
+		},
+		{
+			"index": 147,
+			"word": "jobs",
+			"start": 76.03,
+			"end": 76.755
+		},
+		{
+			"index": 148,
+			"word": "is",
+			"start": 76.755,
+			"end": 76.943
+		},
+		{
+			"index": 149,
+			"word": "using",
+			"start": 76.943,
+			"end": 77.305
+		},
+		{
+			"index": 150,
+			"word": "the",
+			"start": 77.305,
+			"end": 77.418
+		},
+		{
+			"index": 151,
+			"word": "built-in",
+			"start": 77.418,
+			"end": 77.93
+		},
+		{
+			"index": 152,
+			"word": "scripts.",
+			"start": 77.93,
+			"end": 78.968
+		},
+		{
+			"index": 153,
+			"word": "They",
+			"start": 78.968,
+			"end": 79.155
+		},
+		{
+			"index": 154,
+			"word": "take",
+			"start": 79.155,
+			"end": 79.343
+		},
+		{
+			"index": 155,
+			"word": "advantage",
+			"start": 79.343,
+			"end": 79.88
+		},
+		{
+			"index": 156,
+			"word": "of",
+			"start": 79.88,
+			"end": 79.98
+		},
+		{
+			"index": 157,
+			"word": "uv",
+			"start": 79.98,
+			"end": 80.605
+		},
+		{
+			"index": 158,
+			"word": "to",
+			"start": 80.605,
+			"end": 80.755
+		},
+		{
+			"index": 159,
+			"word": "manage",
+			"start": 80.755,
+			"end": 81.155
+		},
+		{
+			"index": 160,
+			"word": "dependencies",
+			"start": 81.155,
+			"end": 82.23
+		},
+		{
+			"index": 161,
+			"word": "and",
+			"start": 82.23,
+			"end": 82.418
+		},
+		{
+			"index": 162,
+			"word": "hf jobs",
+			"start": 82.418,
+			"end": 83.468
+		},
+		{
+			"index": 163,
+			"word": "to",
+			"start": 83.468,
+			"end": 83.605
+		},
+		{
+			"index": 164,
+			"word": "run",
+			"start": 83.605,
+			"end": 83.818
+		},
+		{
+			"index": 165,
+			"word": "the",
+			"start": 83.818,
+			"end": 83.905
+		},
+		{
+			"index": 166,
+			"word": "training",
+			"start": 83.905,
+			"end": 84.28
+		},
+		{
+			"index": 167,
+			"word": "job.",
+			"start": 84.28,
+			"end": 85.055
+		},
+		{
+			"index": 168,
+			"word": "This",
+			"start": 85.55,
+			"end": 85.75
+		},
+		{
+			"index": 169,
+			"word": "guide",
+			"start": 85.75,
+			"end": 86.075
+		},
+		{
+			"index": 170,
+			"word": "will",
+			"start": 86.075,
+			"end": 86.225
+		},
+		{
+			"index": 171,
+			"word": "walk",
+			"start": 86.225,
+			"end": 86.5
+		},
+		{
+			"index": 172,
+			"word": "you",
+			"start": 86.5,
+			"end": 86.688
+		},
+		{
+			"index": 173,
+			"word": "through",
+			"start": 86.688,
+			"end": 87.05
+		},
+		{
+			"index": 174,
+			"word": "using",
+			"start": 87.05,
+			"end": 87.475
+		},
+		{
+			"index": 175,
+			"word": "TRL's",
+			"start": 87.475,
+			"end": 88.263
+		},
+		{
+			"index": 176,
+			"word": "built-in",
+			"start": 88.263,
+			"end": 88.775
+		},
+		{
+			"index": 177,
+			"word": "scripts",
+			"start": 88.775,
+			"end": 89.2
+		},
+		{
+			"index": 178,
+			"word": "to",
+			"start": 89.2,
+			"end": 89.325
+		},
+		{
+			"index": 179,
+			"word": "train",
+			"start": 89.325,
+			"end": 89.588
+		},
+		{
+			"index": 180,
+			"word": "a",
+			"start": 89.588,
+			"end": 89.65
+		},
+		{
+			"index": 181,
+			"word": "model",
+			"start": 89.65,
+			"end": 90
+		},
+		{
+			"index": 182,
+			"word": "with",
+			"start": 90,
+			"end": 90.188
+		},
+		{
+			"index": 183,
+			"word": "Hugging",
+			"start": 90.188,
+			"end": 90.55
+		},
+		{
+			"index": 184,
+			"word": "Face",
+			"start": 90.55,
+			"end": 90.863
+		},
+		{
+			"index": 185,
+			"word": "Jobs.",
+			"start": 90.863,
+			"end": 91.875
+		},
+		{
+			"index": 186,
+			"word": "If",
+			"start": 91.875,
+			"end": 92.05
+		},
+		{
+			"index": 187,
+			"word": "you",
+			"start": 92.05,
+			"end": 92.15
+		},
+		{
+			"index": 188,
+			"word": "want",
+			"start": 92.15,
+			"end": 92.338
+		},
+		{
+			"index": 189,
+			"word": "to",
+			"start": 92.338,
+			"end": 92.425
+		},
+		{
+			"index": 190,
+			"word": "use",
+			"start": 92.425,
+			"end": 92.613
+		},
+		{
+			"index": 191,
+			"word": "a",
+			"start": 92.613,
+			"end": 92.675
+		},
+		{
+			"index": 192,
+			"word": "custom",
+			"start": 92.675,
+			"end": 93.075
+		},
+		{
+			"index": 193,
+			"word": "script,",
+			"start": 93.075,
+			"end": 93.8
+		},
+		{
+			"index": 194,
+			"word": "you",
+			"start": 93.8,
+			"end": 93.925
+		},
+		{
+			"index": 195,
+			"word": "can",
+			"start": 93.925,
+			"end": 94.075
+		},
+		{
+			"index": 196,
+			"word": "implement",
+			"start": 94.075,
+			"end": 94.5
+		},
+		{
+			"index": 197,
+			"word": "uv",
+			"start": 94.5,
+			"end": 94.838
+		},
+		{
+			"index": 198,
+			"word": "dependencies",
+			"start": 94.838,
+			"end": 95.875
+		},
+		{
+			"index": 199,
+			"word": "and",
+			"start": 95.875,
+			"end": 96.063
+		},
+		{
+			"index": 200,
+			"word": "run",
+			"start": 96.063,
+			"end": 96.313
+		},
+		{
+			"index": 201,
+			"word": "the",
+			"start": 96.313,
+			"end": 96.4
+		},
+		{
+			"index": 202,
+			"word": "script",
+			"start": 96.4,
+			"end": 96.825
+		},
+		{
+			"index": 203,
+			"word": "with",
+			"start": 96.825,
+			"end": 97.013
+		},
+		{
+			"index": 204,
+			"word": "hf jobs run.",
+			"start": 97.013,
+			"end": 98.675
+		},
+		{
+			"index": 205,
+			"word": "Create",
+			"start": 99.17,
+			"end": 99.458
+		},
+		{
+			"index": 206,
+			"word": "a",
+			"start": 99.458,
+			"end": 99.52
+		},
+		{
+			"index": 207,
+			"word": "custom",
+			"start": 99.52,
+			"end": 99.895
+		},
+		{
+			"index": 208,
+			"word": "training",
+			"start": 99.895,
+			"end": 100.27
+		},
+		{
+			"index": 209,
+			"word": "script",
+			"start": 100.27,
+			"end": 100.807
+		},
+		{
+			"index": 210,
+			"word": "with",
+			"start": 100.807,
+			"end": 101.033
+		},
+		{
+			"index": 211,
+			"word": "inline",
+			"start": 101.033,
+			"end": 101.358
+		},
+		{
+			"index": 212,
+			"word": "dependencies",
+			"start": 101.358,
+			"end": 102.42
+		}
+	],
+	"textHash": "e876bbcd8dc3c340",
+	"wordCount": 213,
+	"source": "generated"
+}

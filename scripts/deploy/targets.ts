@@ -15,19 +15,19 @@ export interface DeployTarget {
 	readonly routePatterns: readonly string[]
 }
 
-export const PRODUCTION_WORKER = "effect-institute"
-export const PRODUCTION_CONFIRMATION = "effect.institute"
+export const PRODUCTION_WORKER = "fine-tune-along"
+export const PRODUCTION_CONFIRMATION = PRODUCTION_WORKER
 
 export const TARGETS: Record<TargetName, DeployTarget> = {
 	dev: {
 		cloudflareEnv: undefined,
-		workerName: "effect-institute-dev",
+		workerName: "fine-tune-along-dev",
 		routePatterns: [],
 	},
 	production: {
 		cloudflareEnv: "production",
 		workerName: PRODUCTION_WORKER,
-		routePatterns: ["www.effect.institute/*", "effect.institute/*"],
+		routePatterns: ["smol.danielpetro.dev"],
 	},
 }
 
@@ -39,11 +39,15 @@ export interface DeployConfig {
 	readonly routes?: readonly unknown[] | undefined
 }
 
-const routePattern = (route: unknown): string =>
-	typeof route === "string" ? route : String((route as { pattern?: unknown }).pattern ?? JSON.stringify(route))
+const routePattern = (route: unknown): string => {
+	if (typeof route === "string") return route
+	if (route && typeof route === "object" && "pattern" in route && typeof route.pattern === "string")
+		return route.pattern
+	return JSON.stringify(route) ?? String(route)
+}
 
 const isCustomDomain = (route: unknown): boolean =>
-	typeof route === "object" && route !== null && (route as { custom_domain?: unknown }).custom_domain === true
+	typeof route === "object" && route !== null && "custom_domain" in route && route.custom_domain === true
 
 /** Every reason `config` must not be deployed as `target`. Empty means safe. */
 export const checkDeployConfig = (targetName: TargetName, config: DeployConfig): string[] => {
@@ -69,9 +73,13 @@ export const checkDeployConfig = (targetName: TargetName, config: DeployConfig):
 	if (JSON.stringify(patterns) !== JSON.stringify(expected)) {
 		problems.push(`routes are ${JSON.stringify(patterns)}, expected ${JSON.stringify(expected)}`)
 	}
-	if (routes.some(isCustomDomain)) problems.push("custom domains are not allowed in this config")
-	if (targetName !== "production" && patterns.some((p) => p.includes("effect.institute"))) {
-		problems.push("a non-production config claims an effect.institute route")
+	if (targetName === "production" && routes.some((route) => !isCustomDomain(route))) {
+		problems.push("production requires a custom domain")
+	}
+	if (targetName === "dev" && routes.some(isCustomDomain))
+		problems.push("custom domains are not allowed in this config")
+	if (patterns.some((p) => p.includes("effect.institute"))) {
+		problems.push("the config claims an upstream effect.institute route")
 	}
 
 	return problems

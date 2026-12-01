@@ -8,7 +8,7 @@ const resolve = (env: string | undefined) =>
 	unstable_readConfig({ config: configPath, ...(env ? { env } : {}) }, { hideWarnings: true })
 
 const incidentBuild = {
-	name: "effect-institute",
+	name: TARGETS.production.workerName,
 	targetEnvironment: null,
 	routes: [
 		{ pattern: "www.effect.institute/*", zone_name: "effect.institute" },
@@ -27,6 +27,8 @@ describe("wrangler.jsonc as Wrangler resolves it", () => {
 	it("keeps production behind env.production", () => {
 		const config = resolve("production")
 		expect(checkDeployConfig("production", { ...config, targetEnvironment: "production" })).toEqual([])
+		expect(config.routes).toEqual([{ pattern: "smol.danielpetro.dev", custom_domain: true }])
+		expect(config.workers_dev).toBe(false)
 	})
 })
 
@@ -44,23 +46,35 @@ describe("checkDeployConfig", () => {
 		})
 		expect(problems).toEqual([
 			expect.stringMatching(/^routes are/),
-			"a non-production config claims an effect.institute route",
+			"the config claims an upstream effect.institute route",
 		])
 	})
 
 	it("refuses a production deploy of a top-level build", () => {
-		expect(checkDeployConfig("production", incidentBuild)).toEqual([
+		expect(checkDeployConfig("production", { ...incidentBuild, routes: resolve("production").routes })).toEqual([
 			'build targets environment null, expected "production"',
 		])
+		expect(checkDeployConfig("production", { ...incidentBuild, targetEnvironment: "production" })).toContain(
+			"the config claims an upstream effect.institute route",
+		)
 	})
 
-	it("refuses custom domains", () => {
+	it("refuses custom domains on dev", () => {
 		const problems = checkDeployConfig("dev", {
 			name: TARGETS.dev.workerName,
 			targetEnvironment: null,
 			routes: [{ pattern: "dev.effect.institute", custom_domain: true }],
 		})
 		expect(problems).toContain("custom domains are not allowed in this config")
+	})
+
+	it("refuses an ordinary route for the production hostname", () => {
+		const problems = checkDeployConfig("production", {
+			name: TARGETS.production.workerName,
+			targetEnvironment: "production",
+			routes: [{ pattern: "smol.danielpetro.dev" }],
+		})
+		expect(problems).toEqual(["production requires a custom domain"])
 	})
 })
 

@@ -1,0 +1,1017 @@
+{
+	"id": "supervised-fine-tuning-20",
+	"title": "Severless Training Options",
+	"text": "Severless Training Options While you can train models locally, cloud infrastructure offers significant advantages for SFT training. For users who want to skip the complexity of GPU setup and environment management, Hugging Face Jobs provides a seamless solution. See Training with Hugging Face Jobs for fully managed cloud infrastructure with high-end GPUs, automatic scaling, and integrated monitoring. Key Takeaways SFT is Essential: It's the bridge between base models and instruction-following assistants Data Quality Matters: High-quality datasets lead to better fine-tuned models - invest time in curation Monitor Carefully: Watch both loss curves and actual outputs to catch issues early TRL Simplifies Everything: From research to production, TRL provides the tools you need SmolLM3 is Perfect for Learning: Powerful enough to be useful, small enough to be accessible Multiple Approaches: Both programmatic and CLI workflows for different use cases Tip 🎓 Continue Learning: This introduction covers the fundamentals, but SFT is a deep topic. For more advanced techniques, evaluation methods, and troubleshooting tips, explore the Hugging Face LLM Course which provides comprehensive coverage of modern LLM training techniques.",
+	"code": "",
+	"resources": [
+		{
+			"label": "Training with Hugging Face Jobs",
+			"url": "https://github.com/huggingface/smol-course/blob/b712705327d1204353a1209e991334d441b4de7e/units/en/unit1/5.md"
+		},
+		{
+			"label": "Hugging Face LLM Course",
+			"url": "https://huggingface.co/learn/llm-course/en/chapter11/3?fw=pt"
+		}
+	],
+	"contentHash": "98cebbffa6a9e79b",
+	"wordTimings": [
+		{
+			"word": "Severless",
+			"start": 0.325,
+			"end": 0.75,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Training",
+			"start": 0.75,
+			"end": 1.1,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Options",
+			"start": 1.1,
+			"end": 1.85,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "While",
+			"start": 2.445,
+			"end": 2.62,
+			"paragraphBreak": true
+		},
+		{
+			"word": "you",
+			"start": 2.62,
+			"end": 2.72
+		},
+		{
+			"word": "can",
+			"start": 2.72,
+			"end": 2.87
+		},
+		{
+			"word": "train",
+			"start": 2.87,
+			"end": 3.195
+		},
+		{
+			"word": "models",
+			"start": 3.195,
+			"end": 3.595
+		},
+		{
+			"word": "locally,",
+			"start": 3.595,
+			"end": 4.458
+		},
+		{
+			"word": "cloud",
+			"start": 4.458,
+			"end": 4.82
+		},
+		{
+			"word": "infrastructure",
+			"start": 4.82,
+			"end": 5.745
+		},
+		{
+			"word": "offers",
+			"start": 5.745,
+			"end": 6.182
+		},
+		{
+			"word": "significant",
+			"start": 6.182,
+			"end": 6.807
+		},
+		{
+			"word": "advantages",
+			"start": 6.807,
+			"end": 7.545
+		},
+		{
+			"word": "for",
+			"start": 7.545,
+			"end": 7.708
+		},
+		{
+			"word": "SFT",
+			"start": 7.708,
+			"end": 8.27
+		},
+		{
+			"word": "training.",
+			"start": 8.27,
+			"end": 9.308
+		},
+		{
+			"word": "For",
+			"start": 9.308,
+			"end": 9.47
+		},
+		{
+			"word": "users",
+			"start": 9.47,
+			"end": 9.895
+		},
+		{
+			"word": "who",
+			"start": 9.895,
+			"end": 10.045
+		},
+		{
+			"word": "want",
+			"start": 10.045,
+			"end": 10.233
+		},
+		{
+			"word": "to",
+			"start": 10.233,
+			"end": 10.333
+		},
+		{
+			"word": "skip",
+			"start": 10.333,
+			"end": 10.645
+		},
+		{
+			"word": "the",
+			"start": 10.645,
+			"end": 10.745
+		},
+		{
+			"word": "complexity",
+			"start": 10.745,
+			"end": 11.395
+		},
+		{
+			"word": "of",
+			"start": 11.395,
+			"end": 11.533
+		},
+		{
+			"word": "GPU",
+			"start": 11.533,
+			"end": 12.108
+		},
+		{
+			"word": "setup",
+			"start": 12.108,
+			"end": 12.745
+		},
+		{
+			"word": "and",
+			"start": 12.745,
+			"end": 12.883
+		},
+		{
+			"word": "environment",
+			"start": 12.883,
+			"end": 13.458
+		},
+		{
+			"word": "management,",
+			"start": 13.458,
+			"end": 14.408
+		},
+		{
+			"word": "Hugging",
+			"start": 14.408,
+			"end": 14.808,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Face",
+			"start": 14.808,
+			"end": 15.133,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Jobs",
+			"start": 15.133,
+			"end": 15.595,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "provides",
+			"start": 15.595,
+			"end": 16.07
+		},
+		{
+			"word": "a",
+			"start": 16.07,
+			"end": 16.208
+		},
+		{
+			"word": "seamless",
+			"start": 16.208,
+			"end": 16.695
+		},
+		{
+			"word": "solution.",
+			"start": 16.695,
+			"end": 17.72
+		},
+		{
+			"word": "See",
+			"start": 18.24,
+			"end": 18.478,
+			"paragraphBreak": true
+		},
+		{
+			"word": "Training",
+			"start": 18.478,
+			"end": 18.903
+		},
+		{
+			"word": "with",
+			"start": 18.903,
+			"end": 19.078
+		},
+		{
+			"word": "Hugging",
+			"start": 19.078,
+			"end": 19.453
+		},
+		{
+			"word": "Face",
+			"start": 19.453,
+			"end": 19.765
+		},
+		{
+			"word": "Jobs",
+			"start": 19.765,
+			"end": 20.29
+		},
+		{
+			"word": "for",
+			"start": 20.29,
+			"end": 20.465
+		},
+		{
+			"word": "fully",
+			"start": 20.465,
+			"end": 20.79
+		},
+		{
+			"word": "managed",
+			"start": 20.79,
+			"end": 21.253
+		},
+		{
+			"word": "cloud",
+			"start": 21.253,
+			"end": 21.553
+		},
+		{
+			"word": "infrastructure",
+			"start": 21.553,
+			"end": 22.265
+		},
+		{
+			"word": "with",
+			"start": 22.265,
+			"end": 22.453
+		},
+		{
+			"word": "high-end",
+			"start": 22.453,
+			"end": 22.978
+		},
+		{
+			"word": "GPUs,",
+			"start": 22.978,
+			"end": 24.078
+		},
+		{
+			"word": "automatic",
+			"start": 24.078,
+			"end": 24.69
+		},
+		{
+			"word": "scaling,",
+			"start": 24.69,
+			"end": 25.553
+		},
+		{
+			"word": "and",
+			"start": 25.553,
+			"end": 25.728
+		},
+		{
+			"word": "integrated",
+			"start": 25.728,
+			"end": 26.315
+		},
+		{
+			"word": "monitoring.",
+			"start": 26.315,
+			"end": 27.34
+		},
+		{
+			"word": "Key",
+			"start": 27.91,
+			"end": 28.085,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "Takeaways",
+			"start": 28.085,
+			"end": 28.91,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "SFT",
+			"start": 29.58,
+			"end": 30.243,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "is",
+			"start": 30.243,
+			"end": 30.368,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Essential:",
+			"start": 30.368,
+			"end": 31.38,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "It's",
+			"start": 31.38,
+			"end": 31.618
+		},
+		{
+			"word": "the",
+			"start": 31.618,
+			"end": 31.718
+		},
+		{
+			"word": "bridge",
+			"start": 31.718,
+			"end": 32.055
+		},
+		{
+			"word": "between",
+			"start": 32.055,
+			"end": 32.405
+		},
+		{
+			"word": "base",
+			"start": 32.405,
+			"end": 32.705
+		},
+		{
+			"word": "models",
+			"start": 32.705,
+			"end": 33.355
+		},
+		{
+			"word": "and",
+			"start": 33.355,
+			"end": 33.505
+		},
+		{
+			"word": "instruction-following",
+			"start": 33.505,
+			"end": 34.505
+		},
+		{
+			"word": "assistants",
+			"start": 34.505,
+			"end": 35.38
+		},
+		{
+			"word": "Data",
+			"start": 36,
+			"end": 36.3,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Quality",
+			"start": 36.3,
+			"end": 36.725,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Matters:",
+			"start": 36.725,
+			"end": 37.563,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "High-quality",
+			"start": 37.563,
+			"end": 38.225
+		},
+		{
+			"word": "datasets",
+			"start": 38.225,
+			"end": 38.863
+		},
+		{
+			"word": "lead",
+			"start": 38.863,
+			"end": 39.1
+		},
+		{
+			"word": "to",
+			"start": 39.1,
+			"end": 39.225
+		},
+		{
+			"word": "better",
+			"start": 39.225,
+			"end": 39.538
+		},
+		{
+			"word": "fine-tuned",
+			"start": 39.538,
+			"end": 40.1
+		},
+		{
+			"word": "models",
+			"start": 40.1,
+			"end": 40.825,
+			"suffix": ""
+		},
+		{
+			"word": "-",
+			"start": 40.825,
+			"end": 40.9
+		},
+		{
+			"word": "invest",
+			"start": 40.9,
+			"end": 41.35
+		},
+		{
+			"word": "time",
+			"start": 41.35,
+			"end": 41.688
+		},
+		{
+			"word": "in",
+			"start": 41.688,
+			"end": 41.775
+		},
+		{
+			"word": "curation",
+			"start": 41.775,
+			"end": 42.7
+		},
+		{
+			"word": "Monitor",
+			"start": 43.32,
+			"end": 43.745,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Carefully:",
+			"start": 43.745,
+			"end": 44.683,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Watch",
+			"start": 44.683,
+			"end": 45.02
+		},
+		{
+			"word": "both",
+			"start": 45.02,
+			"end": 45.27
+		},
+		{
+			"word": "loss",
+			"start": 45.27,
+			"end": 45.57
+		},
+		{
+			"word": "curves",
+			"start": 45.57,
+			"end": 45.995
+		},
+		{
+			"word": "and",
+			"start": 45.995,
+			"end": 46.133
+		},
+		{
+			"word": "actual",
+			"start": 46.133,
+			"end": 46.57
+		},
+		{
+			"word": "outputs",
+			"start": 46.57,
+			"end": 47.07
+		},
+		{
+			"word": "to",
+			"start": 47.07,
+			"end": 47.17
+		},
+		{
+			"word": "catch",
+			"start": 47.17,
+			"end": 47.445
+		},
+		{
+			"word": "issues",
+			"start": 47.445,
+			"end": 47.87
+		},
+		{
+			"word": "early",
+			"start": 47.87,
+			"end": 48.62
+		},
+		{
+			"word": "TRL",
+			"start": 49.19,
+			"end": 49.777,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Simplifies",
+			"start": 49.777,
+			"end": 50.39,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Everything:",
+			"start": 50.39,
+			"end": 51.39,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "From",
+			"start": 51.39,
+			"end": 51.565
+		},
+		{
+			"word": "research",
+			"start": 51.565,
+			"end": 51.965
+		},
+		{
+			"word": "to",
+			"start": 51.965,
+			"end": 52.065
+		},
+		{
+			"word": "production,",
+			"start": 52.065,
+			"end": 52.928
+		},
+		{
+			"word": "TRL",
+			"start": 52.928,
+			"end": 53.54
+		},
+		{
+			"word": "provides",
+			"start": 53.54,
+			"end": 54.027
+		},
+		{
+			"word": "the",
+			"start": 54.027,
+			"end": 54.128
+		},
+		{
+			"word": "tools",
+			"start": 54.128,
+			"end": 54.465
+		},
+		{
+			"word": "you",
+			"start": 54.465,
+			"end": 54.615
+		},
+		{
+			"word": "need",
+			"start": 54.615,
+			"end": 55.19
+		},
+		{
+			"word": "SmolLM3",
+			"start": 55.835,
+			"end": 56.96,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "is",
+			"start": 56.96,
+			"end": 57.11,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Perfect",
+			"start": 57.11,
+			"end": 57.51,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "for",
+			"start": 57.51,
+			"end": 57.635,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Learning:",
+			"start": 57.635,
+			"end": 58.497,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Powerful",
+			"start": 58.497,
+			"end": 58.973
+		},
+		{
+			"word": "enough",
+			"start": 58.973,
+			"end": 59.235
+		},
+		{
+			"word": "to",
+			"start": 59.235,
+			"end": 59.323
+		},
+		{
+			"word": "be",
+			"start": 59.323,
+			"end": 59.473
+		},
+		{
+			"word": "useful,",
+			"start": 59.473,
+			"end": 60.235
+		},
+		{
+			"word": "small",
+			"start": 60.235,
+			"end": 60.598
+		},
+		{
+			"word": "enough",
+			"start": 60.598,
+			"end": 60.86
+		},
+		{
+			"word": "to",
+			"start": 60.86,
+			"end": 60.948
+		},
+		{
+			"word": "be",
+			"start": 60.948,
+			"end": 61.085
+		},
+		{
+			"word": "accessible",
+			"start": 61.085,
+			"end": 61.985
+		},
+		{
+			"word": "Multiple",
+			"start": 62.63,
+			"end": 63.055,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Approaches:",
+			"start": 63.055,
+			"end": 64.08,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Both",
+			"start": 64.08,
+			"end": 64.33
+		},
+		{
+			"word": "programmatic",
+			"start": 64.33,
+			"end": 65.155
+		},
+		{
+			"word": "and",
+			"start": 65.155,
+			"end": 65.343
+		},
+		{
+			"word": "CLI",
+			"start": 65.343,
+			"end": 65.83
+		},
+		{
+			"word": "workflows",
+			"start": 65.83,
+			"end": 66.405
+		},
+		{
+			"word": "for",
+			"start": 66.405,
+			"end": 66.53
+		},
+		{
+			"word": "different",
+			"start": 66.53,
+			"end": 66.83
+		},
+		{
+			"word": "use",
+			"start": 66.83,
+			"end": 67.03
+		},
+		{
+			"word": "cases",
+			"start": 67.03,
+			"end": 67.855
+		},
+		{
+			"word": "Tip",
+			"start": 68.55,
+			"end": 69,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "🎓",
+			"start": 69.72,
+			"end": 69.72,
+			"paragraphBreak": true
+		},
+		{
+			"word": "Continue",
+			"start": 69.72,
+			"end": 70.195,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Learning:",
+			"start": 70.195,
+			"end": 71.033,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "This",
+			"start": 71.033,
+			"end": 71.258
+		},
+		{
+			"word": "introduction",
+			"start": 71.258,
+			"end": 71.92
+		},
+		{
+			"word": "covers",
+			"start": 71.92,
+			"end": 72.308
+		},
+		{
+			"word": "the",
+			"start": 72.308,
+			"end": 72.395
+		},
+		{
+			"word": "fundamentals,",
+			"start": 72.395,
+			"end": 73.37
+		},
+		{
+			"word": "but",
+			"start": 73.37,
+			"end": 73.533
+		},
+		{
+			"word": "SFT",
+			"start": 73.533,
+			"end": 74.283
+		},
+		{
+			"word": "is",
+			"start": 74.283,
+			"end": 74.42
+		},
+		{
+			"word": "a",
+			"start": 74.42,
+			"end": 74.533
+		},
+		{
+			"word": "deep",
+			"start": 74.533,
+			"end": 74.795
+		},
+		{
+			"word": "topic.",
+			"start": 74.795,
+			"end": 75.833
+		},
+		{
+			"word": "For",
+			"start": 75.833,
+			"end": 75.995
+		},
+		{
+			"word": "more",
+			"start": 75.995,
+			"end": 76.22
+		},
+		{
+			"word": "advanced",
+			"start": 76.22,
+			"end": 76.695
+		},
+		{
+			"word": "techniques,",
+			"start": 76.695,
+			"end": 77.595
+		},
+		{
+			"word": "evaluation",
+			"start": 77.595,
+			"end": 78.245
+		},
+		{
+			"word": "methods,",
+			"start": 78.245,
+			"end": 78.795
+		},
+		{
+			"word": "and",
+			"start": 78.795,
+			"end": 78.92
+		},
+		{
+			"word": "troubleshooting",
+			"start": 78.92,
+			"end": 79.495
+		},
+		{
+			"word": "tips,",
+			"start": 79.495,
+			"end": 80.233
+		},
+		{
+			"word": "explore",
+			"start": 80.233,
+			"end": 80.72
+		},
+		{
+			"word": "the",
+			"start": 80.72,
+			"end": 80.858
+		},
+		{
+			"word": "Hugging",
+			"start": 80.858,
+			"end": 81.233
+		},
+		{
+			"word": "Face",
+			"start": 81.233,
+			"end": 81.608
+		},
+		{
+			"word": "LLM",
+			"start": 81.608,
+			"end": 82.145
+		},
+		{
+			"word": "Course",
+			"start": 82.145,
+			"end": 82.57
+		},
+		{
+			"word": "which",
+			"start": 82.57,
+			"end": 82.77
+		},
+		{
+			"word": "provides",
+			"start": 82.77,
+			"end": 83.283
+		},
+		{
+			"word": "comprehensive",
+			"start": 83.283,
+			"end": 83.995
+		},
+		{
+			"word": "coverage",
+			"start": 83.995,
+			"end": 84.845
+		},
+		{
+			"word": "of",
+			"start": 85.515,
+			"end": 85.64
+		},
+		{
+			"word": "modern",
+			"start": 85.64,
+			"end": 86.103
+		},
+		{
+			"word": "LLM",
+			"start": 86.103,
+			"end": 86.615
+		},
+		{
+			"word": "training",
+			"start": 86.615,
+			"end": 86.965
+		},
+		{
+			"word": "techniques.",
+			"start": 86.965,
+			"end": 87.94
+		}
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 177
+	},
+	"groupId": "supervised-fine-tuning",
+	"groupTitle": "Supervised Fine-Tuning",
+	"isFirstInGroup": false,
+	"audioFile": "supervised-fine-tuning-20.6f8febf2.webm"
+}

@@ -1,0 +1,319 @@
+{
+	"wordTimings": [
+		{
+			"index": 0,
+			"word": "The",
+			"start": 0.25,
+			"end": 0.325
+		},
+		{
+			"index": 1,
+			"word": "processor",
+			"start": 0.325,
+			"end": 0.925
+		},
+		{
+			"index": 2,
+			"word": "combines",
+			"start": 0.925,
+			"end": 1.413
+		},
+		{
+			"index": 3,
+			"word": "the",
+			"start": 1.413,
+			"end": 1.513
+		},
+		{
+			"index": 4,
+			"word": "text",
+			"start": 1.513,
+			"end": 2.038
+		},
+		{
+			"index": 5,
+			"word": "and",
+			"start": 2.038,
+			"end": 2.175
+		},
+		{
+			"index": 6,
+			"word": "image",
+			"start": 2.175,
+			"end": 2.5
+		},
+		{
+			"index": 7,
+			"word": "inputs,",
+			"start": 2.5,
+			"end": 3.425
+		},
+		{
+			"index": 8,
+			"word": "so",
+			"start": 3.425,
+			"end": 3.563
+		},
+		{
+			"index": 9,
+			"word": "the",
+			"start": 3.563,
+			"end": 3.65
+		},
+		{
+			"index": 10,
+			"word": "model",
+			"start": 3.65,
+			"end": 4.025
+		},
+		{
+			"index": 11,
+			"word": "can",
+			"start": 4.025,
+			"end": 4.213
+		},
+		{
+			"index": 12,
+			"word": "generate",
+			"start": 4.213,
+			"end": 4.713
+		},
+		{
+			"index": 13,
+			"word": "coherent",
+			"start": 4.713,
+			"end": 5.325
+		},
+		{
+			"index": 14,
+			"word": "multimodal",
+			"start": 5.325,
+			"end": 6.05
+		},
+		{
+			"index": 15,
+			"word": "outputs.",
+			"start": 6.05,
+			"end": 7.05
+		},
+		{
+			"index": 16,
+			"word": "Tip",
+			"start": 7.645,
+			"end": 8.095
+		},
+		{
+			"index": 17,
+			"word": "Similar",
+			"start": 8.865,
+			"end": 9.215
+		},
+		{
+			"index": 18,
+			"word": "templates",
+			"start": 9.215,
+			"end": 9.69
+		},
+		{
+			"index": 19,
+			"word": "can",
+			"start": 9.69,
+			"end": 9.815
+		},
+		{
+			"index": 20,
+			"word": "handle",
+			"start": 9.815,
+			"end": 10.202
+		},
+		{
+			"index": 21,
+			"word": "multiple",
+			"start": 10.202,
+			"end": 10.69
+		},
+		{
+			"index": 22,
+			"word": "images,",
+			"start": 10.69,
+			"end": 11.49
+		},
+		{
+			"index": 23,
+			"word": "OCR",
+			"start": 11.49,
+			"end": 12.015
+		},
+		{
+			"index": 24,
+			"word": "tasks,",
+			"start": 12.015,
+			"end": 12.79
+		},
+		{
+			"index": 25,
+			"word": "or",
+			"start": 12.79,
+			"end": 12.953
+		},
+		{
+			"index": 26,
+			"word": "even",
+			"start": 12.953,
+			"end": 13.265
+		},
+		{
+			"index": 27,
+			"word": "video",
+			"start": 13.265,
+			"end": 13.64
+		},
+		{
+			"index": 28,
+			"word": "frames,",
+			"start": 13.64,
+			"end": 14.515
+		},
+		{
+			"index": 29,
+			"word": "making",
+			"start": 14.515,
+			"end": 14.853
+		},
+		{
+			"index": 30,
+			"word": "VLMs",
+			"start": 14.853,
+			"end": 15.603
+		},
+		{
+			"index": 31,
+			"word": "highly",
+			"start": 15.603,
+			"end": 15.99
+		},
+		{
+			"index": 32,
+			"word": "versatile.",
+			"start": 15.99,
+			"end": 16.94
+		},
+		{
+			"index": 33,
+			"word": "Resources",
+			"start": 17.56,
+			"end": 18.585
+		},
+		{
+			"index": 34,
+			"word": "Vision",
+			"start": 19.28,
+			"end": 19.555
+		},
+		{
+			"index": 35,
+			"word": "Language",
+			"start": 19.555,
+			"end": 19.955
+		},
+		{
+			"index": 36,
+			"word": "Models",
+			"start": 19.955,
+			"end": 20.505
+		},
+		{
+			"index": 37,
+			"word": "(Better,",
+			"start": 20.505,
+			"end": 21.055
+		},
+		{
+			"index": 38,
+			"word": "Faster,",
+			"start": 21.055,
+			"end": 21.605
+		},
+		{
+			"index": 39,
+			"word": "Stronger)",
+			"start": 21.605,
+			"end": 22.555
+		},
+		{
+			"index": 40,
+			"word": "Vision",
+			"start": 23.075,
+			"end": 23.375
+		},
+		{
+			"index": 41,
+			"word": "Language",
+			"start": 23.375,
+			"end": 23.775
+		},
+		{
+			"index": 42,
+			"word": "Models",
+			"start": 23.775,
+			"end": 24.175
+		},
+		{
+			"index": 43,
+			"word": "Explained",
+			"start": 24.175,
+			"end": 25
+		},
+		{
+			"index": 44,
+			"word": "SmolVLM",
+			"start": 25.67,
+			"end": 26.77
+		},
+		{
+			"index": 45,
+			"word": "-",
+			"start": 26.789,
+			"end": 26.826
+		},
+		{
+			"index": 46,
+			"word": "small",
+			"start": 26.845,
+			"end": 27.158
+		},
+		{
+			"index": 47,
+			"word": "yet",
+			"start": 27.158,
+			"end": 27.408
+		},
+		{
+			"index": 48,
+			"word": "mighty",
+			"start": 27.408,
+			"end": 27.683
+		},
+		{
+			"index": 49,
+			"word": "Vision",
+			"start": 27.683,
+			"end": 28.008
+		},
+		{
+			"index": 50,
+			"word": "Language",
+			"start": 28.008,
+			"end": 28.42
+		},
+		{
+			"index": 51,
+			"word": "Model",
+			"start": 28.461,
+			"end": 28.874
+		}
+	],
+	"textHash": "614c8215c44d7a8e",
+	"wordCount": 52,
+	"source": "generated"
+}

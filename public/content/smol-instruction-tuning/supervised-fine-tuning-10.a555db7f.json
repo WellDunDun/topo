@@ -1,0 +1,264 @@
+{
+	"id": "supervised-fine-tuning-10",
+	"title": "Potential Memorization (Part 2)",
+	"text": "The most convenient way to track your training is to use trackio's transformers integration. You can specify your Trackio project name and space ID using environment variables:",
+	"code": "export TRACKIO_PROJECT_NAME=\"my-project\"\nexport TRACKIO_SPACE_ID=\"username/space_id\"",
+	"contentHash": "abb2a2464f2eb661",
+	"wordTimings": [
+		{
+			"word": "The",
+			"start": 0.25,
+			"end": 0.325
+		},
+		{
+			"word": "most",
+			"start": 0.325,
+			"end": 0.625
+		},
+		{
+			"word": "convenient",
+			"start": 0.625,
+			"end": 1.25
+		},
+		{
+			"word": "way",
+			"start": 1.25,
+			"end": 1.475
+		},
+		{
+			"word": "to",
+			"start": 1.475,
+			"end": 1.575
+		},
+		{
+			"word": "track",
+			"start": 1.575,
+			"end": 1.838
+		},
+		{
+			"word": "your",
+			"start": 1.838,
+			"end": 1.95
+		},
+		{
+			"word": "training",
+			"start": 1.95,
+			"end": 2.725
+		},
+		{
+			"word": "is",
+			"start": 2.725,
+			"end": 2.9
+		},
+		{
+			"word": "to",
+			"start": 2.9,
+			"end": 3
+		},
+		{
+			"word": "use",
+			"start": 3,
+			"end": 3.25
+		},
+		{
+			"word": "trackio's",
+			"start": 3.25,
+			"end": 3.875
+		},
+		{
+			"word": "transformers",
+			"start": 3.875,
+			"end": 4.575,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "integration.",
+			"start": 4.575,
+			"end": 5.888
+		},
+		{
+			"word": "You",
+			"start": 5.888,
+			"end": 6.025
+		},
+		{
+			"word": "can",
+			"start": 6.025,
+			"end": 6.2
+		},
+		{
+			"word": "specify",
+			"start": 6.2,
+			"end": 6.75
+		},
+		{
+			"word": "your",
+			"start": 6.75,
+			"end": 6.875
+		},
+		{
+			"word": "Trackio",
+			"start": 6.875,
+			"end": 7.388
+		},
+		{
+			"word": "project",
+			"start": 7.388,
+			"end": 7.9
+		},
+		{
+			"word": "name",
+			"start": 7.9,
+			"end": 8.413
+		},
+		{
+			"word": "and",
+			"start": 8.413,
+			"end": 8.588
+		},
+		{
+			"word": "space",
+			"start": 8.588,
+			"end": 9.2
+		},
+		{
+			"word": "ID",
+			"start": 9.2,
+			"end": 9.938
+		},
+		{
+			"word": "using",
+			"start": 9.938,
+			"end": 10.3
+		},
+		{
+			"word": "environment",
+			"start": 10.3,
+			"end": 10.9
+		},
+		{
+			"word": "variables:",
+			"start": 10.9,
+			"end": 11.925
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-export-trackio-project-n-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "export",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " TRACKIO_PROJECT_NAME",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "\"my-project\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-export-trackio-space-id--1": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "export",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " TRACKIO_SPACE_ID",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "\"username/space_id\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-export-trackio-project-n-0",
+					"auto-export-trackio-space-id--1"
+				],
+				"state": {
+					"auto-export-trackio-project-n-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-export-trackio-space-id--1": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 27
+	},
+	"groupId": "supervised-fine-tuning",
+	"groupTitle": "Supervised Fine-Tuning",
+	"isFirstInGroup": false,
+	"audioFile": "supervised-fine-tuning-10.331965b2.webm"
+}

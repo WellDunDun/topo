@@ -37,10 +37,14 @@ export { type ParsedWord, parseTranscript, type WordStyle } from "./markdown"
 /** Compiled section without timings */
 export interface CompiledSection {
 	readonly id: string
+	readonly title?: string
 	/** Plain text (markdown stripped) */
 	readonly text: string
 	/** Code string (static or from animation) */
 	readonly code: string
+	readonly codeLanguage?: string
+	readonly resources?: SectionDef["resources"]
+	readonly note?: SectionDef["note"]
 	/** Step-driven component flow (new mode - receives state per step) */
 	readonly componentFlow?: CompiledComponentFlow
 	/** Code animation (static code is a one-step animation), compiled to slideshowData by the build */
@@ -206,7 +210,7 @@ export function compileSection(
 	warnings?: FlowWarning[]
 } {
 	const { text, words } = parseTranscript(def.transcript)
-	const code = def.code ? extractCode(def.code) : ""
+	const code = typeof def.code === "string" && def.codeLanguage ? def.code : def.code ? extractCode(def.code) : ""
 
 	// Generate placeholder wordTimings from parsed words (no real timing data)
 	const parsedWords: ParsedWordTiming[] = words.map((w, i) => {
@@ -280,8 +284,12 @@ export function compileSection(
 
 	const compiled = {
 		id: def.id,
+		...(def.title && { title: def.title }),
 		text,
 		code,
+		...(def.codeLanguage && { codeLanguage: def.codeLanguage }),
+		...(def.resources?.length && { resources: def.resources }),
+		...(def.note && { note: def.note }),
 		contentHash: hash(def.transcript + code),
 		parsedWords,
 		// Step-driven component flow

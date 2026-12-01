@@ -3,7 +3,7 @@
   "configVersion": 1,
   "workspaces": {
     "": {
-      "name": "learn-effect",
+      "name": "fine-tune-along",
       "dependencies": {
         "@effect/atom-react": "4.1.7",
         "@effect/platform-browser": "4.1.7",

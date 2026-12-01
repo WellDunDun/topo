@@ -1,0 +1,860 @@
+{
+	"id": "hands-on-fine-tuning-vlms-16",
+	"title": "Configure LoRA",
+	"text": "Configure LoRA Here we define a LoraConfig: r and lora_alpha control the rank and scaling of the adaptation matrices. target_modules specifies which parts of the model to adapt. task_type is set for causal language modeling. We then apply LoRA to the base model using get_peft_model and print out the trainable parameters to verify the adaptation.",
+	"code": "from peft import LoraConfig, get_peft_model\n\n# Configure LoRA\npeft_config = LoraConfig(\n    lora_alpha=16,\n    lora_dropout=0.05,\n    r=8,\n    target_modules=[\"q_proj\", \"v_proj\"],\n    task_type=\"CAUSAL_LM\",\n)\n\n# Apply PEFT model adaptation\npeft_model = get_peft_model(model, peft_config)\n\n# Print trainable parameters\npeft_model.print_trainable_parameters()",
+	"contentHash": "7d9453f6429d1493",
+	"wordTimings": [
+		{
+			"word": "Configure",
+			"start": 0.325,
+			"end": 0.875,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "LoRA",
+			"start": 0.875,
+			"end": 1.525,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Here",
+			"start": 2.27,
+			"end": 2.483,
+			"paragraphBreak": true
+		},
+		{
+			"word": "we",
+			"start": 2.483,
+			"end": 2.57
+		},
+		{
+			"word": "define",
+			"start": 2.57,
+			"end": 2.995
+		},
+		{
+			"word": "a",
+			"start": 2.995,
+			"end": 3.095
+		},
+		{
+			"word": "LoraConfig:",
+			"start": 3.095,
+			"end": 4.32,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "r",
+			"start": 4.865,
+			"end": 5.165,
+			"style": {
+				"code": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "and",
+			"start": 5.165,
+			"end": 5.29
+		},
+		{
+			"word": "lora_alpha",
+			"start": 5.29,
+			"end": 6.165,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "control",
+			"start": 6.165,
+			"end": 6.678
+		},
+		{
+			"word": "the",
+			"start": 6.678,
+			"end": 6.803
+		},
+		{
+			"word": "rank",
+			"start": 6.803,
+			"end": 7.165
+		},
+		{
+			"word": "and",
+			"start": 7.165,
+			"end": 7.303
+		},
+		{
+			"word": "scaling",
+			"start": 7.303,
+			"end": 7.94
+		},
+		{
+			"word": "of",
+			"start": 7.94,
+			"end": 8.028
+		},
+		{
+			"word": "the",
+			"start": 8.028,
+			"end": 8.14
+		},
+		{
+			"word": "adaptation",
+			"start": 8.14,
+			"end": 8.84
+		},
+		{
+			"word": "matrices.",
+			"start": 8.84,
+			"end": 9.84
+		},
+		{
+			"word": "target_modules",
+			"start": 10.335,
+			"end": 11.085,
+			"style": {
+				"code": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "specifies",
+			"start": 11.085,
+			"end": 12.048
+		},
+		{
+			"word": "which",
+			"start": 12.048,
+			"end": 12.26
+		},
+		{
+			"word": "parts",
+			"start": 12.26,
+			"end": 12.573
+		},
+		{
+			"word": "of",
+			"start": 12.573,
+			"end": 12.648
+		},
+		{
+			"word": "the",
+			"start": 12.648,
+			"end": 12.735
+		},
+		{
+			"word": "model",
+			"start": 12.735,
+			"end": 13.11
+		},
+		{
+			"word": "to",
+			"start": 13.11,
+			"end": 13.26
+		},
+		{
+			"word": "adapt.",
+			"start": 13.26,
+			"end": 14.135
+		},
+		{
+			"word": "task_type",
+			"start": 14.63,
+			"end": 15.368,
+			"style": {
+				"code": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "is",
+			"start": 15.368,
+			"end": 15.505
+		},
+		{
+			"word": "set",
+			"start": 15.505,
+			"end": 15.755
+		},
+		{
+			"word": "for",
+			"start": 15.755,
+			"end": 15.88
+		},
+		{
+			"word": "causal",
+			"start": 15.88,
+			"end": 16.255
+		},
+		{
+			"word": "language",
+			"start": 16.255,
+			"end": 16.655
+		},
+		{
+			"word": "modeling.",
+			"start": 16.655,
+			"end": 17.58
+		},
+		{
+			"word": "We",
+			"start": 18.075,
+			"end": 18.175,
+			"paragraphBreak": true
+		},
+		{
+			"word": "then",
+			"start": 18.175,
+			"end": 18.35
+		},
+		{
+			"word": "apply",
+			"start": 18.35,
+			"end": 18.725
+		},
+		{
+			"word": "LoRA",
+			"start": 18.725,
+			"end": 19.15
+		},
+		{
+			"word": "to",
+			"start": 19.15,
+			"end": 19.238
+		},
+		{
+			"word": "the",
+			"start": 19.238,
+			"end": 19.325
+		},
+		{
+			"word": "base",
+			"start": 19.325,
+			"end": 19.65
+		},
+		{
+			"word": "model",
+			"start": 19.65,
+			"end": 20.325
+		},
+		{
+			"word": "using",
+			"start": 20.325,
+			"end": 20.7
+		},
+		{
+			"word": "get_peft_model",
+			"start": 20.7,
+			"end": 21.9,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "and",
+			"start": 21.9,
+			"end": 22.063
+		},
+		{
+			"word": "print",
+			"start": 22.063,
+			"end": 22.35
+		},
+		{
+			"word": "out",
+			"start": 22.35,
+			"end": 22.513
+		},
+		{
+			"word": "the",
+			"start": 22.513,
+			"end": 22.613
+		},
+		{
+			"word": "trainable",
+			"start": 22.613,
+			"end": 23.125
+		},
+		{
+			"word": "parameters",
+			"start": 23.125,
+			"end": 23.963
+		},
+		{
+			"word": "to",
+			"start": 23.963,
+			"end": 24.1
+		},
+		{
+			"word": "verify",
+			"start": 24.1,
+			"end": 24.563
+		},
+		{
+			"word": "the",
+			"start": 24.563,
+			"end": 24.7
+		},
+		{
+			"word": "adaptation.",
+			"start": 24.7,
+			"end": 25.95
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-from-peft-import-loracon-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "from",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " peft ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "import",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " LoraConfig, get_peft_model",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-1": {
+					"parts": {
+						"auto-line-1-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-1-empty"
+					]
+				},
+				"auto-configure-lora-2": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Configure LoRA",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-peft-config-loraconfig-3": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "peft_config ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " LoraConfig(",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-lora-alpha-16-4": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    lora_alpha",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "16",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-lora-dropout-0-05-5": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    lora_dropout",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "0.05",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-r-8-6": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    r",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "8",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-target-modules-q-proj-v--7": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    target_modules",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "[",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"q_proj\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ", ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"v_proj\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "],",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-task-type-causal-lm-8": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    task_type",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "\"CAUSAL_LM\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-9": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-10": {
+					"parts": {
+						"auto-line-10-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-10-empty"
+					]
+				},
+				"auto-apply-peft-model-adaptat-11": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Apply PEFT model adaptation",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-peft-model-get-peft-mode-12": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "peft_model ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " get_peft_model(model, peft_config)",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-13": {
+					"parts": {
+						"auto-line-13-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-13-empty"
+					]
+				},
+				"auto-print-trainable-paramete-14": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Print trainable parameters",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-peft-model-print-trainab-15": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "peft_model.print_trainable_parameters()",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-from-peft-import-loracon-0",
+					"auto-line-1",
+					"auto-configure-lora-2",
+					"auto-peft-config-loraconfig-3",
+					"auto-lora-alpha-16-4",
+					"auto-lora-dropout-0-05-5",
+					"auto-r-8-6",
+					"auto-target-modules-q-proj-v--7",
+					"auto-task-type-causal-lm-8",
+					"auto-line-9",
+					"auto-line-10",
+					"auto-apply-peft-model-adaptat-11",
+					"auto-peft-model-get-peft-mode-12",
+					"auto-line-13",
+					"auto-print-trainable-paramete-14",
+					"auto-peft-model-print-trainab-15"
+				],
+				"state": {
+					"auto-from-peft-import-loracon-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-1": {
+						"parts": {
+							"auto-line-1-empty": true
+						},
+						"entering": true
+					},
+					"auto-configure-lora-2": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-peft-config-loraconfig-3": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-lora-alpha-16-4": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-lora-dropout-0-05-5": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-r-8-6": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-target-modules-q-proj-v--7": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-task-type-causal-lm-8": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-9": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-10": {
+						"parts": {
+							"auto-line-10-empty": true
+						},
+						"entering": true
+					},
+					"auto-apply-peft-model-adaptat-11": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-peft-model-get-peft-mode-12": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-13": {
+						"parts": {
+							"auto-line-13-empty": true
+						},
+						"entering": true
+					},
+					"auto-print-trainable-paramete-14": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-peft-model-print-trainab-15": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 55
+	},
+	"groupId": "hands-on-fine-tuning-vlms",
+	"groupTitle": "Hands-On Fine-Tuning VLMs",
+	"isFirstInGroup": false,
+	"audioFile": "hands-on-fine-tuning-vlms-16.7bf1282f.webm"
+}

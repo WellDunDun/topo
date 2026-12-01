@@ -1,0 +1,277 @@
+{
+	"wordTimings": [
+		{
+			"index": 0,
+			"word": "Example:",
+			"start": 0.275,
+			"end": 0.925
+		},
+		{
+			"index": 1,
+			"word": "Describe",
+			"start": 0.925,
+			"end": 1.413
+		},
+		{
+			"index": 2,
+			"word": "an",
+			"start": 1.413,
+			"end": 1.5
+		},
+		{
+			"index": 3,
+			"word": "Image",
+			"start": 1.5,
+			"end": 2.15
+		},
+		{
+			"index": 4,
+			"word": "We",
+			"start": 2.77,
+			"end": 2.87
+		},
+		{
+			"index": 5,
+			"word": "can",
+			"start": 2.87,
+			"end": 2.995
+		},
+		{
+			"index": 6,
+			"word": "use",
+			"start": 2.995,
+			"end": 3.245
+		},
+		{
+			"index": 7,
+			"word": "the",
+			"start": 3.245,
+			"end": 3.383
+		},
+		{
+			"index": 8,
+			"word": "chat",
+			"start": 3.383,
+			"end": 3.645
+		},
+		{
+			"index": 9,
+			"word": "template",
+			"start": 3.645,
+			"end": 4.02
+		},
+		{
+			"index": 10,
+			"word": "to",
+			"start": 4.02,
+			"end": 4.12
+		},
+		{
+			"index": 11,
+			"word": "describe",
+			"start": 4.12,
+			"end": 4.62
+		},
+		{
+			"index": 12,
+			"word": "images.",
+			"start": 4.62,
+			"end": 5.658
+		},
+		{
+			"index": 13,
+			"word": "Each",
+			"start": 5.658,
+			"end": 5.97
+		},
+		{
+			"index": 14,
+			"word": "image",
+			"start": 5.97,
+			"end": 6.345
+		},
+		{
+			"index": 15,
+			"word": "is",
+			"start": 6.345,
+			"end": 6.495
+		},
+		{
+			"index": 16,
+			"word": "represented",
+			"start": 6.495,
+			"end": 7.108
+		},
+		{
+			"index": 17,
+			"word": "as",
+			"start": 7.108,
+			"end": 7.383
+		},
+		{
+			"index": 18,
+			"word": "{\"type\": \"image\"}",
+			"start": 7.383,
+			"end": 9.045
+		},
+		{
+			"index": 19,
+			"word": "in",
+			"start": 9.045,
+			"end": 9.158
+		},
+		{
+			"index": 20,
+			"word": "the",
+			"start": 9.158,
+			"end": 9.245
+		},
+		{
+			"index": 21,
+			"word": "message,",
+			"start": 9.245,
+			"end": 10.095
+		},
+		{
+			"index": 22,
+			"word": "and",
+			"start": 10.095,
+			"end": 10.208
+		},
+		{
+			"index": 23,
+			"word": "the",
+			"start": 10.208,
+			"end": 10.333
+		},
+		{
+			"index": 24,
+			"word": "actual",
+			"start": 10.333,
+			"end": 10.77
+		},
+		{
+			"index": 25,
+			"word": "image",
+			"start": 10.77,
+			"end": 11.095
+		},
+		{
+			"index": 26,
+			"word": "data",
+			"start": 11.095,
+			"end": 11.433
+		},
+		{
+			"index": 27,
+			"word": "is",
+			"start": 11.433,
+			"end": 11.608
+		},
+		{
+			"index": 28,
+			"word": "passed",
+			"start": 11.608,
+			"end": 11.995
+		},
+		{
+			"index": 29,
+			"word": "to",
+			"start": 11.995,
+			"end": 12.083
+		},
+		{
+			"index": 30,
+			"word": "the",
+			"start": 12.083,
+			"end": 12.17
+		},
+		{
+			"index": 31,
+			"word": "processor",
+			"start": 12.17,
+			"end": 12.983
+		},
+		{
+			"index": 32,
+			"word": "via",
+			"start": 12.983,
+			"end": 13.308
+		},
+		{
+			"index": 33,
+			"word": "the",
+			"start": 13.308,
+			"end": 13.445
+		},
+		{
+			"index": 34,
+			"word": "images",
+			"start": 13.445,
+			"end": 13.895
+		},
+		{
+			"index": 35,
+			"word": "argument.",
+			"start": 13.895,
+			"end": 14.945
+		},
+		{
+			"index": 36,
+			"word": "The",
+			"start": 14.945,
+			"end": 15.045
+		},
+		{
+			"index": 37,
+			"word": "processor",
+			"start": 15.045,
+			"end": 15.645
+		},
+		{
+			"index": 38,
+			"word": "handles",
+			"start": 15.645,
+			"end": 16.12
+		},
+		{
+			"index": 39,
+			"word": "both",
+			"start": 16.12,
+			"end": 16.383
+		},
+		{
+			"index": 40,
+			"word": "text",
+			"start": 16.383,
+			"end": 16.945
+		},
+		{
+			"index": 41,
+			"word": "and",
+			"start": 16.945,
+			"end": 17.133
+		},
+		{
+			"index": 42,
+			"word": "visual",
+			"start": 17.133,
+			"end": 17.52
+		},
+		{
+			"index": 43,
+			"word": "inputs",
+			"start": 17.52,
+			"end": 18.395
+		},
+		{
+			"index": 44,
+			"word": "seamlessly.",
+			"start": 19.115,
+			"end": 20.19
+		}
+	],
+	"textHash": "18044c12acaa71b1",
+	"wordCount": 45,
+	"source": "generated"
+}

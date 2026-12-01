@@ -15,7 +15,7 @@ export function CodePanel({ section, sectionIndex }: CodePanelProps) {
 	// Reset scroll position when section changes
 	useEffect(() => {
 		if (scrollRef.current) {
-			scrollRef.current.scrollLeft = 0
+			scrollRef.current.scrollTo(0, 0)
 		}
 	}, [section.id])
 
@@ -29,7 +29,11 @@ export function CodePanel({ section, sectionIndex }: CodePanelProps) {
 			}}
 		>
 			<CodeActionBar />
-			<div ref={scrollRef} className="w-full h-full overflow-auto hide-scrollbar flex items-center justify-center">
+			<div
+				ref={scrollRef}
+				className="w-full h-full overflow-auto hide-scrollbar flex"
+				style={{ alignItems: "safe center", justifyContent: "safe center" }}
+			>
 				<CodePanelContent section={section} sectionIndex={sectionIndex} />
 			</div>
 

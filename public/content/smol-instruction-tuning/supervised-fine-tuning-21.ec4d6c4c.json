@@ -1,0 +1,575 @@
+{
+	"id": "supervised-fine-tuning-21",
+	"title": "Next Steps",
+	"text": "Next Steps Now that you understand the theory, choose your training approach: Training with Hugging Face Jobs - Use cloud infrastructure for training Hands-On Exercises - Fine-tune your own SmolLM3 model locally or in the cloud Resources and Further Reading Training with Hugging Face Jobs - Cloud-based training with managed infrastructure Trackio Documentation - Free, lightweight experiment tracking TRL Documentation - Comprehensive guide to all TRL features SFTTrainer API Reference - Detailed parameter documentation SmolTalk2 Dataset - The dataset that trained SmolLM3 SmolLM3 Model Card - Official model documentation TRL CLI Documentation - Command-line interface guide",
+	"code": "",
+	"resources": [
+		{
+			"label": "Training with Hugging Face Jobs",
+			"url": "https://github.com/huggingface/smol-course/blob/b712705327d1204353a1209e991334d441b4de7e/units/en/unit1/5.md"
+		},
+		{
+			"label": "Hands-On Exercises",
+			"url": "https://github.com/huggingface/smol-course/blob/b712705327d1204353a1209e991334d441b4de7e/units/en/unit1/4.md"
+		},
+		{
+			"label": "Trackio Documentation",
+			"url": "https://huggingface.co/docs/trackio"
+		},
+		{
+			"label": "TRL Documentation",
+			"url": "https://huggingface.co/docs/trl"
+		},
+		{
+			"label": "SFTTrainer API Reference",
+			"url": "https://huggingface.co/docs/trl/sft_trainer"
+		},
+		{
+			"label": "SmolTalk2 Dataset",
+			"url": "https://huggingface.co/datasets/HuggingFaceTB/smoltalk2"
+		},
+		{
+			"label": "SmolLM3 Model Card",
+			"url": "https://huggingface.co/HuggingFaceTB/SmolLM3-3B"
+		},
+		{
+			"label": "TRL CLI Documentation",
+			"url": "https://huggingface.co/docs/trl/clis"
+		}
+	],
+	"contentHash": "c2caf0f4ba14d2b0",
+	"wordTimings": [
+		{
+			"word": "Next",
+			"start": 0.4,
+			"end": 0.675,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Steps",
+			"start": 0.675,
+			"end": 1.325,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Now",
+			"start": 2.045,
+			"end": 2.258,
+			"paragraphBreak": true
+		},
+		{
+			"word": "that",
+			"start": 2.258,
+			"end": 2.395
+		},
+		{
+			"word": "you",
+			"start": 2.395,
+			"end": 2.532
+		},
+		{
+			"word": "understand",
+			"start": 2.532,
+			"end": 3.008
+		},
+		{
+			"word": "the",
+			"start": 3.008,
+			"end": 3.108
+		},
+		{
+			"word": "theory,",
+			"start": 3.108,
+			"end": 3.758
+		},
+		{
+			"word": "choose",
+			"start": 3.758,
+			"end": 4.008
+		},
+		{
+			"word": "your",
+			"start": 4.008,
+			"end": 4.12
+		},
+		{
+			"word": "training",
+			"start": 4.12,
+			"end": 4.458
+		},
+		{
+			"word": "approach:",
+			"start": 4.458,
+			"end": 5.32
+		},
+		{
+			"word": "Training",
+			"start": 5.815,
+			"end": 6.215,
+			"paragraphBreak": true
+		},
+		{
+			"word": "with",
+			"start": 6.215,
+			"end": 6.39
+		},
+		{
+			"word": "Hugging",
+			"start": 6.39,
+			"end": 6.74
+		},
+		{
+			"word": "Face",
+			"start": 6.74,
+			"end": 7.015
+		},
+		{
+			"word": "Jobs",
+			"start": 7.015,
+			"end": 7.778,
+			"suffix": ""
+		},
+		{
+			"word": "-",
+			"start": 7.79,
+			"end": 7.815
+		},
+		{
+			"word": "Use",
+			"start": 7.828,
+			"end": 8.09
+		},
+		{
+			"word": "cloud",
+			"start": 8.09,
+			"end": 8.428
+		},
+		{
+			"word": "infrastructure",
+			"start": 8.428,
+			"end": 9.128
+		},
+		{
+			"word": "for",
+			"start": 9.128,
+			"end": 9.265
+		},
+		{
+			"word": "training",
+			"start": 9.265,
+			"end": 9.653
+		},
+		{
+			"word": "Hands-On",
+			"start": 9.653,
+			"end": 10.165
+		},
+		{
+			"word": "Exercises",
+			"start": 10.165,
+			"end": 11.403,
+			"suffix": ""
+		},
+		{
+			"word": "-",
+			"start": 11.424,
+			"end": 11.468
+		},
+		{
+			"word": "Fine-tune",
+			"start": 11.49,
+			"end": 12.015
+		},
+		{
+			"word": "your",
+			"start": 12.015,
+			"end": 12.253
+		},
+		{
+			"word": "own",
+			"start": 12.253,
+			"end": 12.515
+		},
+		{
+			"word": "SmolLM3",
+			"start": 12.515,
+			"end": 13.753
+		},
+		{
+			"word": "model",
+			"start": 13.753,
+			"end": 14.065
+		},
+		{
+			"word": "locally",
+			"start": 14.065,
+			"end": 15.052
+		},
+		{
+			"word": "or",
+			"start": 15.052,
+			"end": 15.203
+		},
+		{
+			"word": "in",
+			"start": 15.203,
+			"end": 15.278
+		},
+		{
+			"word": "the",
+			"start": 15.278,
+			"end": 15.403
+		},
+		{
+			"word": "cloud",
+			"start": 15.415,
+			"end": 15.54
+		},
+		{
+			"word": "Resources",
+			"start": 16.81,
+			"end": 17.535,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "and",
+			"start": 17.535,
+			"end": 17.66,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Further",
+			"start": 17.66,
+			"end": 17.935,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Reading",
+			"start": 17.935,
+			"end": 18.585,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Training",
+			"start": 19.205,
+			"end": 19.543,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "with",
+			"start": 19.543,
+			"end": 19.68
+		},
+		{
+			"word": "Hugging",
+			"start": 19.68,
+			"end": 20.03
+		},
+		{
+			"word": "Face",
+			"start": 20.03,
+			"end": 20.33
+		},
+		{
+			"word": "Jobs",
+			"start": 20.33,
+			"end": 21.03,
+			"suffix": ""
+		},
+		{
+			"word": "-",
+			"start": 21.049,
+			"end": 21.086
+		},
+		{
+			"word": "Cloud-based",
+			"start": 21.105,
+			"end": 21.755
+		},
+		{
+			"word": "training",
+			"start": 21.755,
+			"end": 22.193
+		},
+		{
+			"word": "with",
+			"start": 22.193,
+			"end": 22.405
+		},
+		{
+			"word": "managed",
+			"start": 22.405,
+			"end": 22.893
+		},
+		{
+			"word": "infrastructure",
+			"start": 22.941,
+			"end": 23.429
+		},
+		{
+			"word": "Trackio",
+			"start": 24.525,
+			"end": 25.025,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Documentation",
+			"start": 25.025,
+			"end": 26.063,
+			"suffix": ""
+		},
+		{
+			"word": "-",
+			"start": 26.078,
+			"end": 26.109
+		},
+		{
+			"word": "Free,",
+			"start": 26.125,
+			"end": 26.725
+		},
+		{
+			"word": "lightweight",
+			"start": 26.725,
+			"end": 27.125
+		},
+		{
+			"word": "experiment",
+			"start": 27.125,
+			"end": 27.7
+		},
+		{
+			"word": "tracking",
+			"start": 27.758,
+			"end": 28.333
+		},
+		{
+			"word": "TRL",
+			"start": 29.17,
+			"end": 29.72,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Documentation",
+			"start": 29.72,
+			"end": 30.87,
+			"suffix": ""
+		},
+		{
+			"word": "-",
+			"start": 30.889,
+			"end": 30.926
+		},
+		{
+			"word": "Comprehensive",
+			"start": 30.945,
+			"end": 31.645
+		},
+		{
+			"word": "guide",
+			"start": 31.645,
+			"end": 32.17
+		},
+		{
+			"word": "to",
+			"start": 32.17,
+			"end": 32.332
+		},
+		{
+			"word": "all",
+			"start": 32.332,
+			"end": 32.595
+		},
+		{
+			"word": "TRL",
+			"start": 32.595,
+			"end": 33.082
+		},
+		{
+			"word": "features",
+			"start": 33.131,
+			"end": 33.619
+		},
+		{
+			"word": "SFTTrainer",
+			"start": 34.49,
+			"end": 35.403,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "API",
+			"start": 35.403,
+			"end": 35.99
+		},
+		{
+			"word": "Reference",
+			"start": 35.99,
+			"end": 36.778,
+			"suffix": ""
+		},
+		{
+			"word": "-",
+			"start": 36.793,
+			"end": 36.824
+		},
+		{
+			"word": "Detailed",
+			"start": 36.84,
+			"end": 37.34
+		},
+		{
+			"word": "parameter",
+			"start": 37.34,
+			"end": 37.94
+		},
+		{
+			"word": "documentation",
+			"start": 38,
+			"end": 38.6
+		},
+		{
+			"word": "SmolTalk2",
+			"start": 39.71,
+			"end": 40.46,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Dataset",
+			"start": 40.46,
+			"end": 41.21,
+			"suffix": ""
+		},
+		{
+			"word": "-",
+			"start": 41.21,
+			"end": 41.272
+		},
+		{
+			"word": "The",
+			"start": 41.272,
+			"end": 41.36
+		},
+		{
+			"word": "dataset",
+			"start": 41.36,
+			"end": 41.798
+		},
+		{
+			"word": "that",
+			"start": 41.798,
+			"end": 41.91
+		},
+		{
+			"word": "trained",
+			"start": 41.91,
+			"end": 42.21
+		},
+		{
+			"word": "SmolLM3",
+			"start": 42.21,
+			"end": 43.635
+		},
+		{
+			"word": "SmolLM3",
+			"start": 44.28,
+			"end": 45.38,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Model",
+			"start": 45.38,
+			"end": 45.655
+		},
+		{
+			"word": "Card",
+			"start": 45.655,
+			"end": 46.255,
+			"suffix": ""
+		},
+		{
+			"word": "-",
+			"start": 46.28,
+			"end": 46.33
+		},
+		{
+			"word": "Official",
+			"start": 46.355,
+			"end": 46.78
+		},
+		{
+			"word": "model",
+			"start": 46.78,
+			"end": 47.155
+		},
+		{
+			"word": "documentation",
+			"start": 47.192,
+			"end": 47.567
+		},
+		{
+			"word": "TRL",
+			"start": 48.9,
+			"end": 49.488,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "CLI",
+			"start": 49.488,
+			"end": 49.975
+		},
+		{
+			"word": "Documentation",
+			"start": 49.975,
+			"end": 51.013,
+			"suffix": ""
+		},
+		{
+			"word": "-",
+			"start": 51.028,
+			"end": 51.059
+		},
+		{
+			"word": "Command-line",
+			"start": 51.075,
+			"end": 51.688
+		},
+		{
+			"word": "interface",
+			"start": 51.688,
+			"end": 52.225
+		},
+		{
+			"word": "guide",
+			"start": 52.279,
+			"end": 52.816
+		}
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 96
+	},
+	"groupId": "supervised-fine-tuning",
+	"groupTitle": "Supervised Fine-Tuning",
+	"isFirstInGroup": false,
+	"audioFile": "supervised-fine-tuning-21.fac621d5.webm"
+}

@@ -1,0 +1,259 @@
+{
+	"wordTimings": [
+		{
+			"index": 0,
+			"word": "Then,",
+			"start": 0.3,
+			"end": 0.7
+		},
+		{
+			"index": 1,
+			"word": "let's",
+			"start": 0.7,
+			"end": 0.95
+		},
+		{
+			"index": 2,
+			"word": "import",
+			"start": 0.95,
+			"end": 1.35
+		},
+		{
+			"index": 3,
+			"word": "the",
+			"start": 1.35,
+			"end": 1.45
+		},
+		{
+			"index": 4,
+			"word": "necessary",
+			"start": 1.45,
+			"end": 2
+		},
+		{
+			"index": 5,
+			"word": "libraries",
+			"start": 2,
+			"end": 2.838
+		},
+		{
+			"index": 6,
+			"word": "and",
+			"start": 2.838,
+			"end": 3.013
+		},
+		{
+			"index": 7,
+			"word": "set",
+			"start": 3.013,
+			"end": 3.213
+		},
+		{
+			"index": 8,
+			"word": "up",
+			"start": 3.213,
+			"end": 3.363
+		},
+		{
+			"index": 9,
+			"word": "the",
+			"start": 3.363,
+			"end": 3.5
+		},
+		{
+			"index": 10,
+			"word": "accelerator",
+			"start": 3.5,
+			"end": 4.175
+		},
+		{
+			"index": 11,
+			"word": "device.",
+			"start": 4.175,
+			"end": 5.188
+		},
+		{
+			"index": 12,
+			"word": "below",
+			"start": 5.188,
+			"end": 5.55
+		},
+		{
+			"index": 13,
+			"word": "we",
+			"start": 5.55,
+			"end": 5.7
+		},
+		{
+			"index": 14,
+			"word": "validate",
+			"start": 5.7,
+			"end": 6.225
+		},
+		{
+			"index": 15,
+			"word": "whether",
+			"start": 6.225,
+			"end": 6.55
+		},
+		{
+			"index": 16,
+			"word": "we're",
+			"start": 6.55,
+			"end": 6.7
+		},
+		{
+			"index": 17,
+			"word": "using",
+			"start": 6.7,
+			"end": 7.05
+		},
+		{
+			"index": 18,
+			"word": "a",
+			"start": 7.05,
+			"end": 7.125
+		},
+		{
+			"index": 19,
+			"word": "Nvidia",
+			"start": 7.125,
+			"end": 7.688
+		},
+		{
+			"index": 20,
+			"word": "GPU,",
+			"start": 7.688,
+			"end": 8.6
+		},
+		{
+			"index": 21,
+			"word": "an",
+			"start": 8.6,
+			"end": 8.763
+		},
+		{
+			"index": 22,
+			"word": "Apple",
+			"start": 8.763,
+			"end": 9.1
+		},
+		{
+			"index": 23,
+			"word": "Metal",
+			"start": 9.1,
+			"end": 9.425
+		},
+		{
+			"index": 24,
+			"word": "accelerator",
+			"start": 9.425,
+			"end": 10.325
+		},
+		{
+			"index": 25,
+			"word": "or",
+			"start": 10.325,
+			"end": 10.525
+		},
+		{
+			"index": 26,
+			"word": "the",
+			"start": 10.525,
+			"end": 10.663
+		},
+		{
+			"index": 27,
+			"word": "CPU.",
+			"start": 10.663,
+			"end": 11.863
+		},
+		{
+			"index": 28,
+			"word": "In",
+			"start": 11.863,
+			"end": 12
+		},
+		{
+			"index": 29,
+			"word": "reality,",
+			"start": 12,
+			"end": 12.75
+		},
+		{
+			"index": 30,
+			"word": "we",
+			"start": 12.75,
+			"end": 12.913
+		},
+		{
+			"index": 31,
+			"word": "can't",
+			"start": 12.913,
+			"end": 13.213
+		},
+		{
+			"index": 32,
+			"word": "train",
+			"start": 13.213,
+			"end": 13.525
+		},
+		{
+			"index": 33,
+			"word": "models",
+			"start": 13.525,
+			"end": 13.888
+		},
+		{
+			"index": 34,
+			"word": "on",
+			"start": 13.888,
+			"end": 13.988
+		},
+		{
+			"index": 35,
+			"word": "the",
+			"start": 13.988,
+			"end": 14.088
+		},
+		{
+			"index": 36,
+			"word": "CPU,",
+			"start": 14.088,
+			"end": 14.95
+		},
+		{
+			"index": 37,
+			"word": "so",
+			"start": 14.95,
+			"end": 15.125
+		},
+		{
+			"index": 38,
+			"word": "we'll",
+			"start": 15.125,
+			"end": 15.275
+		},
+		{
+			"index": 39,
+			"word": "use",
+			"start": 15.275,
+			"end": 15.538
+		},
+		{
+			"index": 40,
+			"word": "an",
+			"start": 15.538,
+			"end": 16.25
+		},
+		{
+			"index": 41,
+			"word": "accelerator.",
+			"start": 16.895,
+			"end": 18.07
+		}
+	],
+	"textHash": "b5827de6a9450221",
+	"wordCount": 42,
+	"source": "generated"
+}

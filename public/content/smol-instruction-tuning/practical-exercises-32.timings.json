@@ -1,0 +1,649 @@
+{
+	"wordTimings": [
+		{
+			"index": 0,
+			"word": "Exercise",
+			"start": 0.275,
+			"end": 0.925
+		},
+		{
+			"index": 1,
+			"word": "4:",
+			"start": 0.925,
+			"end": 1.475
+		},
+		{
+			"index": 2,
+			"word": "Production",
+			"start": 1.475,
+			"end": 1.925
+		},
+		{
+			"index": 3,
+			"word": "Workflow",
+			"start": 1.925,
+			"end": 2.375
+		},
+		{
+			"index": 4,
+			"word": "with",
+			"start": 2.375,
+			"end": 2.563
+		},
+		{
+			"index": 5,
+			"word": "TRL",
+			"start": 2.563,
+			"end": 3.088
+		},
+		{
+			"index": 6,
+			"word": "CLI",
+			"start": 3.088,
+			"end": 3.825
+		},
+		{
+			"index": 7,
+			"word": "In",
+			"start": 4.52,
+			"end": 4.608
+		},
+		{
+			"index": 8,
+			"word": "the",
+			"start": 4.608,
+			"end": 4.695
+		},
+		{
+			"index": 9,
+			"word": "previous",
+			"start": 4.695,
+			"end": 5.12
+		},
+		{
+			"index": 10,
+			"word": "exercises",
+			"start": 5.12,
+			"end": 6.208
+		},
+		{
+			"index": 11,
+			"word": "we've",
+			"start": 6.208,
+			"end": 6.458
+		},
+		{
+			"index": 12,
+			"word": "dived",
+			"start": 6.458,
+			"end": 6.883
+		},
+		{
+			"index": 13,
+			"word": "deep",
+			"start": 6.883,
+			"end": 7.108
+		},
+		{
+			"index": 14,
+			"word": "into",
+			"start": 7.108,
+			"end": 7.433
+		},
+		{
+			"index": 15,
+			"word": "using",
+			"start": 7.433,
+			"end": 7.808
+		},
+		{
+			"index": 16,
+			"word": "TRL's",
+			"start": 7.808,
+			"end": 8.508
+		},
+		{
+			"index": 17,
+			"word": "Python",
+			"start": 8.508,
+			"end": 9.008
+		},
+		{
+			"index": 18,
+			"word": "API",
+			"start": 9.008,
+			"end": 9.995
+		},
+		{
+			"index": 19,
+			"word": "for",
+			"start": 9.995,
+			"end": 10.183
+		},
+		{
+			"index": 20,
+			"word": "fine-tuning",
+			"start": 10.183,
+			"end": 11.195
+		},
+		{
+			"index": 21,
+			"word": "and",
+			"start": 11.195,
+			"end": 11.333
+		},
+		{
+			"index": 22,
+			"word": "explored",
+			"start": 11.333,
+			"end": 11.808
+		},
+		{
+			"index": 23,
+			"word": "the",
+			"start": 11.808,
+			"end": 11.895
+		},
+		{
+			"index": 24,
+			"word": "data",
+			"start": 11.895,
+			"end": 12.245
+		},
+		{
+			"index": 25,
+			"word": "we're",
+			"start": 12.245,
+			"end": 12.433
+		},
+		{
+			"index": 26,
+			"word": "using",
+			"start": 12.433,
+			"end": 12.983
+		},
+		{
+			"index": 27,
+			"word": "and",
+			"start": 12.983,
+			"end": 13.133
+		},
+		{
+			"index": 28,
+			"word": "generating.",
+			"start": 13.133,
+			"end": 14.333
+		},
+		{
+			"index": 29,
+			"word": "In",
+			"start": 14.333,
+			"end": 14.47
+		},
+		{
+			"index": 30,
+			"word": "this",
+			"start": 14.47,
+			"end": 14.67
+		},
+		{
+			"index": 31,
+			"word": "exercise",
+			"start": 14.67,
+			"end": 15.558
+		},
+		{
+			"index": 32,
+			"word": "we'll",
+			"start": 15.558,
+			"end": 15.72
+		},
+		{
+			"index": 33,
+			"word": "explore",
+			"start": 15.72,
+			"end": 16.208
+		},
+		{
+			"index": 34,
+			"word": "using",
+			"start": 16.208,
+			"end": 16.533
+		},
+		{
+			"index": 35,
+			"word": "the",
+			"start": 16.533,
+			"end": 16.67
+		},
+		{
+			"index": 36,
+			"word": "TRL",
+			"start": 16.67,
+			"end": 17.308
+		},
+		{
+			"index": 37,
+			"word": "CLI",
+			"start": 17.308,
+			"end": 17.983
+		},
+		{
+			"index": 38,
+			"word": "to",
+			"start": 17.983,
+			"end": 18.133
+		},
+		{
+			"index": 39,
+			"word": "fine-tune",
+			"start": 18.133,
+			"end": 18.658
+		},
+		{
+			"index": 40,
+			"word": "a",
+			"start": 18.658,
+			"end": 18.72
+		},
+		{
+			"index": 41,
+			"word": "model.",
+			"start": 18.72,
+			"end": 19.72
+		},
+		{
+			"index": 42,
+			"word": "This",
+			"start": 19.72,
+			"end": 20.02
+		},
+		{
+			"index": 43,
+			"word": "will",
+			"start": 20.02,
+			"end": 20.133
+		},
+		{
+			"index": 44,
+			"word": "be",
+			"start": 20.133,
+			"end": 20.27
+		},
+		{
+			"index": 45,
+			"word": "the",
+			"start": 20.27,
+			"end": 20.37
+		},
+		{
+			"index": 46,
+			"word": "most",
+			"start": 20.37,
+			"end": 20.658
+		},
+		{
+			"index": 47,
+			"word": "common",
+			"start": 20.658,
+			"end": 21.07
+		},
+		{
+			"index": 48,
+			"word": "way",
+			"start": 21.07,
+			"end": 21.82
+		},
+		{
+			"index": 49,
+			"word": "to",
+			"start": 22.415,
+			"end": 22.515
+		},
+		{
+			"index": 50,
+			"word": "fine-tune",
+			"start": 22.515,
+			"end": 23.065
+		},
+		{
+			"index": 51,
+			"word": "a",
+			"start": 23.065,
+			"end": 23.165
+		},
+		{
+			"index": 52,
+			"word": "model",
+			"start": 23.165,
+			"end": 23.528
+		},
+		{
+			"index": 53,
+			"word": "in",
+			"start": 23.528,
+			"end": 23.615
+		},
+		{
+			"index": 54,
+			"word": "production.",
+			"start": 23.615,
+			"end": 24.565
+		},
+		{
+			"index": 55,
+			"word": "We",
+			"start": 25.035,
+			"end": 25.135
+		},
+		{
+			"index": 56,
+			"word": "can",
+			"start": 25.135,
+			"end": 25.26
+		},
+		{
+			"index": 57,
+			"word": "define",
+			"start": 25.26,
+			"end": 25.648
+		},
+		{
+			"index": 58,
+			"word": "a",
+			"start": 25.648,
+			"end": 25.71
+		},
+		{
+			"index": 59,
+			"word": "command",
+			"start": 25.71,
+			"end": 26.223
+		},
+		{
+			"index": 60,
+			"word": "in",
+			"start": 26.223,
+			"end": 26.398
+		},
+		{
+			"index": 61,
+			"word": "TRL",
+			"start": 26.398,
+			"end": 26.998
+		},
+		{
+			"index": 62,
+			"word": "CLI",
+			"start": 26.998,
+			"end": 27.835
+		},
+		{
+			"index": 63,
+			"word": "to",
+			"start": 27.835,
+			"end": 27.998
+		},
+		{
+			"index": 64,
+			"word": "fine-tune",
+			"start": 27.998,
+			"end": 28.498
+		},
+		{
+			"index": 65,
+			"word": "a",
+			"start": 28.498,
+			"end": 28.56
+		},
+		{
+			"index": 66,
+			"word": "model.",
+			"start": 28.56,
+			"end": 29.46
+		},
+		{
+			"index": 67,
+			"word": "We'll",
+			"start": 29.46,
+			"end": 29.598
+		},
+		{
+			"index": 68,
+			"word": "be",
+			"start": 29.598,
+			"end": 29.735
+		},
+		{
+			"index": 69,
+			"word": "able",
+			"start": 29.735,
+			"end": 29.96
+		},
+		{
+			"index": 70,
+			"word": "to",
+			"start": 29.96,
+			"end": 30.085
+		},
+		{
+			"index": 71,
+			"word": "run",
+			"start": 30.085,
+			"end": 30.285
+		},
+		{
+			"index": 72,
+			"word": "it",
+			"start": 30.285,
+			"end": 30.435
+		},
+		{
+			"index": 73,
+			"word": "with",
+			"start": 30.435,
+			"end": 30.623
+		},
+		{
+			"index": 74,
+			"word": "trl sft",
+			"start": 30.623,
+			"end": 31.935
+		},
+		{
+			"index": 75,
+			"word": "command.",
+			"start": 31.935,
+			"end": 32.998
+		},
+		{
+			"index": 76,
+			"word": "The",
+			"start": 32.998,
+			"end": 33.16
+		},
+		{
+			"index": 77,
+			"word": "CLI",
+			"start": 33.16,
+			"end": 33.66
+		},
+		{
+			"index": 78,
+			"word": "command",
+			"start": 33.66,
+			"end": 34.198
+		},
+		{
+			"index": 79,
+			"word": "and",
+			"start": 34.198,
+			"end": 34.348
+		},
+		{
+			"index": 80,
+			"word": "Python",
+			"start": 34.348,
+			"end": 34.873
+		},
+		{
+			"index": 81,
+			"word": "API",
+			"start": 34.873,
+			"end": 35.81
+		},
+		{
+			"index": 82,
+			"word": "share",
+			"start": 35.81,
+			"end": 36.098
+		},
+		{
+			"index": 83,
+			"word": "the",
+			"start": 36.098,
+			"end": 36.235
+		},
+		{
+			"index": 84,
+			"word": "same",
+			"start": 36.235,
+			"end": 36.585
+		},
+		{
+			"index": 85,
+			"word": "configuration",
+			"start": 36.585,
+			"end": 37.285
+		},
+		{
+			"index": 86,
+			"word": "options.",
+			"start": 37.285,
+			"end": 38.26
+		},
+		{
+			"index": 87,
+			"word": "We",
+			"start": 38.73,
+			"end": 38.855
+		},
+		{
+			"index": 88,
+			"word": "preprocessed",
+			"start": 38.855,
+			"end": 39.58
+		},
+		{
+			"index": 89,
+			"word": "the",
+			"start": 39.58,
+			"end": 39.717
+		},
+		{
+			"index": 90,
+			"word": "smoltalk_everyday_convs_reasoning_Qwen3_32B_think",
+			"start": 39.717,
+			"end": 44.03
+		},
+		{
+			"index": 91,
+			"word": "subset",
+			"start": 44.03,
+			"end": 44.455
+		},
+		{
+			"index": 92,
+			"word": "of",
+			"start": 44.455,
+			"end": 44.592
+		},
+		{
+			"index": 93,
+			"word": "SmolTalk2",
+			"start": 44.592,
+			"end": 46.018
+		},
+		{
+			"index": 94,
+			"word": "so",
+			"start": 46.018,
+			"end": 46.305
+		},
+		{
+			"index": 95,
+			"word": "that",
+			"start": 46.305,
+			"end": 46.467
+		},
+		{
+			"index": 96,
+			"word": "is",
+			"start": 46.467,
+			"end": 46.617
+		},
+		{
+			"index": 97,
+			"word": "easier",
+			"start": 46.617,
+			"end": 47.03
+		},
+		{
+			"index": 98,
+			"word": "to",
+			"start": 47.03,
+			"end": 47.155
+		},
+		{
+			"index": 99,
+			"word": "work",
+			"start": 47.155,
+			"end": 47.393
+		},
+		{
+			"index": 100,
+			"word": "with",
+			"start": 47.393,
+			"end": 47.53
+		},
+		{
+			"index": 101,
+			"word": "it",
+			"start": 47.53,
+			"end": 47.855
+		},
+		{
+			"index": 102,
+			"word": "when",
+			"start": 47.855,
+			"end": 48.005
+		},
+		{
+			"index": 103,
+			"word": "using",
+			"start": 48.005,
+			"end": 48.317
+		},
+		{
+			"index": 104,
+			"word": "the",
+			"start": 48.317,
+			"end": 48.418
+		},
+		{
+			"index": 105,
+			"word": "TRL",
+			"start": 48.418,
+			"end": 49.043
+		},
+		{
+			"index": 106,
+			"word": "CLI.",
+			"start": 49.043,
+			"end": 50.005
+		}
+	],
+	"textHash": "80adc893f189567e",
+	"wordCount": 107,
+	"source": "generated"
+}

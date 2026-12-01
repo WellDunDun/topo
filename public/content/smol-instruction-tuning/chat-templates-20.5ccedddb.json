@@ -1,0 +1,848 @@
+{
+	"id": "chat-templates-20",
+	"title": "Training with Thinking Mode",
+	"text": "Training with Thinking Mode When preparing datasets with thinking mode, you can control whether to include the reasoning:",
+	"code": "def create_thinking_example(question, answer, reasoning=None):\n    \"\"\"Create a training example with optional thinking\"\"\"\n    if reasoning:\n        assistant_content = f\"<|thinking|>\\n{reasoning}\\n</|thinking|>\\n\\n{answer}\"\n    else:\n        assistant_content = answer\n    \n    return [\n        {\"role\": \"user\", \"content\": question},\n        {\"role\": \"assistant\", \"content\": assistant_content}\n    ]\n\n# Example usage\nmath_example = create_thinking_example(\n    question=\"What is the derivative of x²?\",\n    answer=\"The derivative of x² is 2x\",\n    reasoning=\"Using the power rule: d/dx(x^n) = n·x^(n-1)\\nFor x²: n=2, so d/dx(x²) = 2·x^(2-1) = 2x\"\n)",
+	"contentHash": "01917774fab078ae",
+	"wordTimings": [
+		{
+			"word": "Training",
+			"start": 0.275,
+			"end": 0.613,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "with",
+			"start": 0.613,
+			"end": 0.775,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Thinking",
+			"start": 0.775,
+			"end": 1.125,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Mode",
+			"start": 1.125,
+			"end": 1.7,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "When",
+			"start": 2.32,
+			"end": 2.445,
+			"paragraphBreak": true
+		},
+		{
+			"word": "preparing",
+			"start": 2.445,
+			"end": 2.995
+		},
+		{
+			"word": "datasets",
+			"start": 2.995,
+			"end": 3.608
+		},
+		{
+			"word": "with",
+			"start": 3.608,
+			"end": 3.77
+		},
+		{
+			"word": "thinking",
+			"start": 3.77,
+			"end": 4.12
+		},
+		{
+			"word": "mode,",
+			"start": 4.12,
+			"end": 4.82
+		},
+		{
+			"word": "you",
+			"start": 4.82,
+			"end": 4.97
+		},
+		{
+			"word": "can",
+			"start": 4.97,
+			"end": 5.17
+		},
+		{
+			"word": "control",
+			"start": 5.17,
+			"end": 5.745
+		},
+		{
+			"word": "whether",
+			"start": 5.745,
+			"end": 6.07
+		},
+		{
+			"word": "to",
+			"start": 6.07,
+			"end": 6.22
+		},
+		{
+			"word": "include",
+			"start": 6.22,
+			"end": 6.608
+		},
+		{
+			"word": "the",
+			"start": 6.608,
+			"end": 6.695
+		},
+		{
+			"word": "reasoning:",
+			"start": 6.695,
+			"end": 7.67
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-def-create-thinking-exam-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "def",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "create_thinking_example",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": "(question, answer, reasoning",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "None",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "):",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-create-a-training-exampl-1": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"\"\"Create a training example with optional thinking\"\"\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-if-reasoning-2": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "if",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " reasoning:",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-assistant-content-f-thin-3": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        assistant_content ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "f",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "\"<|thinking|>",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "\\n{",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "reasoning",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "}\\n",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "</|thinking|>",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "\\n\\n{",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "answer",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "}",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-else-4": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "else",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": ":",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-assistant-content-answer-5": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        assistant_content ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " answer",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-6": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-return-7": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "return",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " [",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-role-user-content-questi-8": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        {",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"role\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"user\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ", ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"content\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": question},",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-role-assistant-content-a-9": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        {",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"role\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"assistant\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ", ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"content\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": assistant_content}",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-10": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ]",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-11": {
+					"parts": {
+						"auto-line-11-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-11-empty"
+					]
+				},
+				"auto-example-usage-12": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Example usage",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-math-example-create-thin-13": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "math_example ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " create_thinking_example(",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-question-what-is-the-der-14": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    question",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "\"What is the derivative of x²?\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-answer-the-derivative-of-15": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    answer",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "\"The derivative of x² is 2x\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-reasoning-using-the-powe-16": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    reasoning",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "\"Using the power rule: d/dx(x^n) = n·x^(n-1)",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "\\n",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "For x²: n=2, so d/dx(x²) = 2·x^(2-1) = 2x\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-17": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-def-create-thinking-exam-0",
+					"auto-create-a-training-exampl-1",
+					"auto-if-reasoning-2",
+					"auto-assistant-content-f-thin-3",
+					"auto-else-4",
+					"auto-assistant-content-answer-5",
+					"auto-line-6",
+					"auto-return-7",
+					"auto-role-user-content-questi-8",
+					"auto-role-assistant-content-a-9",
+					"auto-line-10",
+					"auto-line-11",
+					"auto-example-usage-12",
+					"auto-math-example-create-thin-13",
+					"auto-question-what-is-the-der-14",
+					"auto-answer-the-derivative-of-15",
+					"auto-reasoning-using-the-powe-16",
+					"auto-line-17"
+				],
+				"state": {
+					"auto-def-create-thinking-exam-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-create-a-training-exampl-1": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-if-reasoning-2": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-assistant-content-f-thin-3": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-else-4": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-assistant-content-answer-5": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-6": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-return-7": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-role-user-content-questi-8": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-role-assistant-content-a-9": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-10": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-11": {
+						"parts": {
+							"auto-line-11-empty": true
+						},
+						"entering": true
+					},
+					"auto-example-usage-12": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-math-example-create-thin-13": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-question-what-is-the-der-14": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-answer-the-derivative-of-15": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-reasoning-using-the-powe-16": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-17": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 18
+	},
+	"groupId": "chat-templates",
+	"groupTitle": "Chat Templates",
+	"isFirstInGroup": false,
+	"audioFile": "chat-templates-20.fd7b726f.webm"
+}

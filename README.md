@@ -1,17 +1,27 @@
-# Effect Institute
+# Fine-Tune Along
 
-Voice-narrated, semi-interactive lessons for learning [Effect](https://effect.website). Code on the right changes in step with the narration on the left, word by word. Live at [www.effect.institute](https://www.effect.institute).
+An independent edition of Hugging Face's English v2 smol-course, with narration, synced code, and hands-on labs. Built on Kit Langton's Effect Institute.
 
-No accounts, no database, and no API keys are needed to run, study, test or build it. The site deploys as a Cloudflare Worker that serves static files. An ElevenLabs key is optional and only used by the local authoring tools, if you want automatic word timings or generated narration for your own lessons.
+Open [Fine-Tune Along](https://smol.danielpetro.dev) in a desktop browser. Choose a chapter and press Space or click the transcript to play. Your progress stays in your browser.
 
-Built with Effect v4, `@effect/atom-react`, TanStack Start, Cloudflare Workers, PixiJS, Shiki and Tone.js.
+The player includes 16 original lessons across four units, the [Evaluation Lab](labs/evaluation/README.md), and the [Tool Calling Lab](labs/post-training/README.md#4-tool-calling). Follow the [pinned recipes](labs/post-training/README.md) to run supervised tuning, DPO, and vision fine-tuning. Open the links beneath the transcript for figures and interactive examples. See the [source and narration notes](sources/smol-course/README.md) for the exact revision and regeneration commands.
+
+For setup and playback bugs, use [the player issue tracker](https://github.com/WellDunDun/fine-tune-along/issues). For help with exercises or fine-tuning, join the [Hugging Face Discord](https://discord.gg/hugging-face-879548962464493619) and visit the [smol-course channel](https://discord.com/channels/879548962464493619/1313889336907010110).
+
+## Credits and licenses
+
+- Kit Langton built the original player and authoring tools in [Effect Institute](https://github.com/kitlangton/effect-institute). The player code and its adaptations use the [MIT license](LICENSE).
+- Hugging Face and its [smol-course contributors](https://github.com/huggingface/smol-course) wrote the lesson text and examples. The materials and this narrated adaptation retain the [Apache-2.0 license](sources/smol-course/LICENSE).
+- Narration uses [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M). The interface uses Eigil Nikolajsen's [Commit Mono](https://github.com/eigilnikolajsen/commit-mono) under the [SIL Open Font License](public/licenses/commit-mono.txt).
+
+The app runs without an account, database, or API key. The bundled audio is ready to play. Authoring tools can use an optional ElevenLabs key when you record or generate new lessons.
 
 ## 1. Quickstart
 
 Requires [Bun](https://bun.sh).
 
 ```bash
-bun install
+bun install --frozen-lockfile
 bun dev            # http://localhost:3210
 ```
 
@@ -40,6 +50,8 @@ public/content/             Published build output, served by the Worker
 recordings/                 Raw takes from the recording bar (gitignored)
 backups/                    Audio replaced by a new take (gitignored)
 docs/animation-*.md         DSL reference: primitives, flow steps, patterns
+labs/evaluation/            Ticket-routing data, saved outputs, scorer and locked training script
+labs/post-training/         Locked SFT, DPO, vision and tool-calling recipes with verified outputs
 src/
   authoring/                Dev-only authoring tools (never in the production build)
     core/                   Timing alignment and estimation (pure, unit tested)
@@ -198,19 +210,13 @@ bun narrate doctor
 
 3. Commit the lesson source, its `assets/audio/` files and the regenerated `public/content/`.
 
-To deploy a fork to your own Cloudflare account, change the names and routes that point at effect.institute:
-
-- `wrangler.jsonc`: the top-level `name` (a workers.dev preview) and `env.production.name` and `routes` (your domain and zone, or no routes to stay on workers.dev).
-- `scripts/deploy/targets.ts`: `PRODUCTION_WORKER`, `PRODUCTION_CONFIRMATION` and the worker names and route patterns in `TARGETS`, so the deploy guard accepts your config.
-- `.github/workflows/deploy.yml`: the repository name in the deploy job's `if: github.repository == 'kitlangton/effect-institute'` (otherwise the job is skipped on your fork), and the `CONFIRM_PRODUCTION_DEPLOY` value, to match your `PRODUCTION_CONFIRMATION`.
-
-Check the build and config without uploading anything:
+The default configuration targets Cloudflare Workers under your account's `workers.dev` subdomain. Check the production build and Worker configuration with a dry run.
 
 ```bash
 bun scripts/deploy/cf-deploy.ts production --dry-run
 ```
 
-To deploy from GitHub Actions, add two secrets to the repository's `production` environment, which the deploy job uses: `CLOUDFLARE_API_TOKEN` (an API token with permission to edit Workers) and `CLOUDFLARE_ACCOUNT_ID`. The Deploy workflow runs on every push to `main` and on manual runs; it typechecks, tests, builds and deploys. Until the token is set, a push only does the dry run and a manual run fails. To deploy from your machine, run `bunx wrangler login`, then `bun run cf:deploy` with `CONFIRM_PRODUCTION_DEPLOY` set to your confirmation string. The site needs no runtime secrets: ElevenLabs settings are only read by the local tools and are never deployed.
+See the [release guide](docs/releasing.md) for GitHub, deployment, and social preview setup.
 
 ## 4. Guide for coding agents
 

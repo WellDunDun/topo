@@ -1,0 +1,968 @@
+{
+	"id": "practical-exercises-09",
+	"title": "Compare Base vs Instruct Model Responses (Part 2)",
+	"text": "If we dive into the out put below, we can see the differences between the base model and the instruct model. In short, the base model continues the string, while the instruct model uses the chat template. For example, the base model starts with \" What are the differences between the classical bit and the quantum bit?\", while the instruct model starts by answering the question: \"Quantum computing is a type of computing that uses quantum bits\". Output",
+	"code": "=== Model comparison ===\n\n🤖 BASE MODEL RESPONSE:\n Why is it thought to be superior to our current technology? How is it superior? What is it's limit?\nQuantum computing is based on the fact that in quantum mechanics, a particle can be in multiple states at the same time. This is called superposition. But a single particle can not be in multiple locations at the same time. That is called entanglement. So, how can you have a particle in multiple locations at the same time? Quantum mechanics says that if you measure the location of a particle, it will randomly jump to a particular location. So, if you have 1000 particles, you can have each particle in 1000 different locations at the same time.\nThis is very useful for solving problems. For example\n\n==================================================\nInstruct model response:\nnowledge Cutoff Date: June 2025\nToday Date: 03 September 2025\nReasoning Mode: /no_think\n\n## Custom Instructions\n\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face.\n\nuser\nExplain quantum computing in simple terms.\nassistant\n<think>\n\n</think>\nQuantum computing is a type of computing that uses quantum bits, or qubits, to perform calculations. In traditional computers, we use bits, which can be either 0 or 1. But in quantum computing, we use qubits that can exist in multiple states at once, like both 0 and 1 simultaneously.\n\nThink of it like flipping a coin. A regular coin can land on either heads or tails, but a quantum coin can land on both heads and tails at the same time. This property is called superposition.\n\nAnother unique aspect of quantum computing is entanglement. Imagine two coins that are linked together. If one coin lands on heads, the other coin will always land on tails, no matter how far apart they are",
+	"contentHash": "c4c4c14914031599",
+	"wordTimings": [
+		{
+			"word": "If",
+			"start": 0.25,
+			"end": 0.4
+		},
+		{
+			"word": "we",
+			"start": 0.4,
+			"end": 0.563
+		},
+		{
+			"word": "dive",
+			"start": 0.563,
+			"end": 0.888
+		},
+		{
+			"word": "into",
+			"start": 0.888,
+			"end": 1.063
+		},
+		{
+			"word": "the",
+			"start": 1.063,
+			"end": 1.213
+		},
+		{
+			"word": "out",
+			"start": 1.213,
+			"end": 1.475
+		},
+		{
+			"word": "put",
+			"start": 1.475,
+			"end": 1.65
+		},
+		{
+			"word": "below,",
+			"start": 1.65,
+			"end": 2.45
+		},
+		{
+			"word": "we",
+			"start": 2.45,
+			"end": 2.6
+		},
+		{
+			"word": "can",
+			"start": 2.6,
+			"end": 2.788
+		},
+		{
+			"word": "see",
+			"start": 2.788,
+			"end": 3
+		},
+		{
+			"word": "the",
+			"start": 3,
+			"end": 3.1
+		},
+		{
+			"word": "differences",
+			"start": 3.1,
+			"end": 3.7
+		},
+		{
+			"word": "between",
+			"start": 3.7,
+			"end": 4.013
+		},
+		{
+			"word": "the",
+			"start": 4.013,
+			"end": 4.1
+		},
+		{
+			"word": "base",
+			"start": 4.1,
+			"end": 4.425
+		},
+		{
+			"word": "model",
+			"start": 4.425,
+			"end": 4.888
+		},
+		{
+			"word": "and",
+			"start": 4.888,
+			"end": 5.013
+		},
+		{
+			"word": "the",
+			"start": 5.013,
+			"end": 5.125
+		},
+		{
+			"word": "instruct",
+			"start": 5.125,
+			"end": 5.6
+		},
+		{
+			"word": "model.",
+			"start": 5.6,
+			"end": 6.538
+		},
+		{
+			"word": "In",
+			"start": 6.538,
+			"end": 6.725
+		},
+		{
+			"word": "short,",
+			"start": 6.725,
+			"end": 7.275
+		},
+		{
+			"word": "the",
+			"start": 7.275,
+			"end": 7.413
+		},
+		{
+			"word": "base",
+			"start": 7.413,
+			"end": 7.75
+		},
+		{
+			"word": "model",
+			"start": 7.75,
+			"end": 8.1
+		},
+		{
+			"word": "continues",
+			"start": 8.1,
+			"end": 8.675
+		},
+		{
+			"word": "the",
+			"start": 8.675,
+			"end": 8.788
+		},
+		{
+			"word": "string,",
+			"start": 8.788,
+			"end": 9.525
+		},
+		{
+			"word": "while",
+			"start": 9.525,
+			"end": 9.713
+		},
+		{
+			"word": "the",
+			"start": 9.713,
+			"end": 9.825
+		},
+		{
+			"word": "instruct",
+			"start": 9.825,
+			"end": 10.375
+		},
+		{
+			"word": "model",
+			"start": 10.375,
+			"end": 10.738
+		},
+		{
+			"word": "uses",
+			"start": 10.738,
+			"end": 11.175
+		},
+		{
+			"word": "the",
+			"start": 11.175,
+			"end": 11.288
+		},
+		{
+			"word": "chat",
+			"start": 11.288,
+			"end": 11.55
+		},
+		{
+			"word": "template.",
+			"start": 11.55,
+			"end": 12.538
+		},
+		{
+			"word": "For",
+			"start": 12.538,
+			"end": 12.688
+		},
+		{
+			"word": "example,",
+			"start": 12.688,
+			"end": 13.4
+		},
+		{
+			"word": "the",
+			"start": 13.4,
+			"end": 13.5
+		},
+		{
+			"word": "base",
+			"start": 13.5,
+			"end": 13.825
+		},
+		{
+			"word": "model",
+			"start": 13.825,
+			"end": 14.15
+		},
+		{
+			"word": "starts",
+			"start": 14.15,
+			"end": 14.925
+		},
+		{
+			"word": "with",
+			"start": 15.545,
+			"end": 15.845
+		},
+		{
+			"word": "\" What are the differences between the classical bit and the quantum bit?\",",
+			"start": 15.933,
+			"end": 19.745,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "while",
+			"start": 19.745,
+			"end": 19.932
+		},
+		{
+			"word": "the",
+			"start": 19.932,
+			"end": 20.045
+		},
+		{
+			"word": "instruct",
+			"start": 20.045,
+			"end": 20.595
+		},
+		{
+			"word": "model",
+			"start": 20.595,
+			"end": 21.008
+		},
+		{
+			"word": "starts",
+			"start": 21.008,
+			"end": 21.395
+		},
+		{
+			"word": "by",
+			"start": 21.395,
+			"end": 21.608
+		},
+		{
+			"word": "answering",
+			"start": 21.608,
+			"end": 22.083
+		},
+		{
+			"word": "the",
+			"start": 22.083,
+			"end": 22.17
+		},
+		{
+			"word": "question:",
+			"start": 22.17,
+			"end": 23.22
+		},
+		{
+			"word": "\"Quantum computing is a type of computing that uses quantum bits\".",
+			"start": 23.22,
+			"end": 27.245,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "Output",
+			"start": 27.84,
+			"end": 28.565,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-model-comparison-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "=== Model comparison ===",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-1": {
+					"parts": {
+						"auto-line-1-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-1-empty"
+					]
+				},
+				"auto-base-model-response-2": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "🤖 BASE MODEL RESPONSE:",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-why-is-it-thought-to-be--3": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": " Why is it thought to be superior to our current technology? How is it superior? What is it's limit?",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-quantum-computing-is-bas-4": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Quantum computing is based on the fact that in quantum mechanics, a particle can be in multiple states at the same time. This is called superposition. But a single particle can not be in multiple locations at the same time. That is called entanglement. So, how can you have a particle in multiple locations at the same time? Quantum mechanics says that if you measure the location of a particle, it will randomly jump to a particular location. So, if you have 1000 particles, you can have each particle in 1000 different locations at the same time.",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-this-is-very-useful-for--5": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "This is very useful for solving problems. For example",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-6": {
+					"parts": {
+						"auto-line-6-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-6-empty"
+					]
+				},
+				"auto-line-7": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "==================================================",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-instruct-model-response-8": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Instruct model response:",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-nowledge-cutoff-date-jun-9": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "nowledge Cutoff Date: June 2025",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-today-date-03-september--10": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Today Date: 03 September 2025",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-reasoning-mode-no-think-11": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Reasoning Mode: /no_think",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-12": {
+					"parts": {
+						"auto-line-12-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-12-empty"
+					]
+				},
+				"auto-custom-instructions-13": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "## Custom Instructions",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-14": {
+					"parts": {
+						"auto-line-14-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-14-empty"
+					]
+				},
+				"auto-you-are-a-helpful-ai-ass-15": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "You are a helpful AI assistant named SmolLM, trained by Hugging Face.",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-16": {
+					"parts": {
+						"auto-line-16-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-16-empty"
+					]
+				},
+				"auto-user-17": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "user",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-explain-quantum-computin-18": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Explain quantum computing in simple terms.",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-assistant-19": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "assistant",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-think-20": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "<think>",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-21": {
+					"parts": {
+						"auto-line-21-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-21-empty"
+					]
+				},
+				"auto-think-22": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "</think>",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-quantum-computing-is-a-t-23": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Quantum computing is a type of computing that uses quantum bits, or qubits, to perform calculations. In traditional computers, we use bits, which can be either 0 or 1. But in quantum computing, we use qubits that can exist in multiple states at once, like both 0 and 1 simultaneously.",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-24": {
+					"parts": {
+						"auto-line-24-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-24-empty"
+					]
+				},
+				"auto-think-of-it-like-flippin-25": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Think of it like flipping a coin. A regular coin can land on either heads or tails, but a quantum coin can land on both heads and tails at the same time. This property is called superposition.",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-26": {
+					"parts": {
+						"auto-line-26-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-26-empty"
+					]
+				},
+				"auto-another-unique-aspect-of-27": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Another unique aspect of quantum computing is entanglement. Imagine two coins that are linked together. If one coin lands on heads, the other coin will always land on tails, no matter how far apart they are",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-model-comparison-0",
+					"auto-line-1",
+					"auto-base-model-response-2",
+					"auto-why-is-it-thought-to-be--3",
+					"auto-quantum-computing-is-bas-4",
+					"auto-this-is-very-useful-for--5",
+					"auto-line-6",
+					"auto-line-7",
+					"auto-instruct-model-response-8",
+					"auto-nowledge-cutoff-date-jun-9",
+					"auto-today-date-03-september--10",
+					"auto-reasoning-mode-no-think-11",
+					"auto-line-12",
+					"auto-custom-instructions-13",
+					"auto-line-14",
+					"auto-you-are-a-helpful-ai-ass-15",
+					"auto-line-16",
+					"auto-user-17",
+					"auto-explain-quantum-computin-18",
+					"auto-assistant-19",
+					"auto-think-20",
+					"auto-line-21",
+					"auto-think-22",
+					"auto-quantum-computing-is-a-t-23",
+					"auto-line-24",
+					"auto-think-of-it-like-flippin-25",
+					"auto-line-26",
+					"auto-another-unique-aspect-of-27"
+				],
+				"state": {
+					"auto-model-comparison-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-1": {
+						"parts": {
+							"auto-line-1-empty": true
+						},
+						"entering": true
+					},
+					"auto-base-model-response-2": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-why-is-it-thought-to-be--3": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-quantum-computing-is-bas-4": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-this-is-very-useful-for--5": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-6": {
+						"parts": {
+							"auto-line-6-empty": true
+						},
+						"entering": true
+					},
+					"auto-line-7": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-instruct-model-response-8": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-nowledge-cutoff-date-jun-9": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-today-date-03-september--10": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-reasoning-mode-no-think-11": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-12": {
+						"parts": {
+							"auto-line-12-empty": true
+						},
+						"entering": true
+					},
+					"auto-custom-instructions-13": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-14": {
+						"parts": {
+							"auto-line-14-empty": true
+						},
+						"entering": true
+					},
+					"auto-you-are-a-helpful-ai-ass-15": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-16": {
+						"parts": {
+							"auto-line-16-empty": true
+						},
+						"entering": true
+					},
+					"auto-user-17": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-explain-quantum-computin-18": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-assistant-19": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-think-20": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-21": {
+						"parts": {
+							"auto-line-21-empty": true
+						},
+						"entering": true
+					},
+					"auto-think-22": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-quantum-computing-is-a-t-23": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-24": {
+						"parts": {
+							"auto-line-24-empty": true
+						},
+						"entering": true
+					},
+					"auto-think-of-it-like-flippin-25": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-26": {
+						"parts": {
+							"auto-line-26-empty": true
+						},
+						"entering": true
+					},
+					"auto-another-unique-aspect-of-27": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 56
+	},
+	"groupId": "practical-exercises",
+	"groupTitle": "Practical Exercises",
+	"isFirstInGroup": false,
+	"audioFile": "practical-exercises-09.cfb6bb6d.webm"
+}

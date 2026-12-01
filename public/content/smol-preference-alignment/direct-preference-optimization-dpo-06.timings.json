@@ -1,0 +1,1333 @@
+{
+	"wordTimings": [
+		{
+			"index": 0,
+			"word": "Best",
+			"start": 0.35,
+			"end": 0.6
+		},
+		{
+			"index": 1,
+			"word": "Practices",
+			"start": 0.6,
+			"end": 1.6
+		},
+		{
+			"index": 2,
+			"word": "Data",
+			"start": 2.345,
+			"end": 2.645
+		},
+		{
+			"index": 3,
+			"word": "Quality",
+			"start": 2.645,
+			"end": 3.445
+		},
+		{
+			"index": 4,
+			"word": "Data",
+			"start": 4.14,
+			"end": 4.44
+		},
+		{
+			"index": 5,
+			"word": "quality",
+			"start": 4.44,
+			"end": 4.953
+		},
+		{
+			"index": 6,
+			"word": "is",
+			"start": 4.953,
+			"end": 5.127
+		},
+		{
+			"index": 7,
+			"word": "crucial",
+			"start": 5.127,
+			"end": 5.74
+		},
+		{
+			"index": 8,
+			"word": "for",
+			"start": 5.74,
+			"end": 5.903
+		},
+		{
+			"index": 9,
+			"word": "successful",
+			"start": 5.903,
+			"end": 6.603
+		},
+		{
+			"index": 10,
+			"word": "DPO",
+			"start": 6.603,
+			"end": 7.215
+		},
+		{
+			"index": 11,
+			"word": "training.",
+			"start": 7.215,
+			"end": 8.19
+		},
+		{
+			"index": 12,
+			"word": "The",
+			"start": 8.19,
+			"end": 8.29
+		},
+		{
+			"index": 13,
+			"word": "preference",
+			"start": 8.29,
+			"end": 8.79
+		},
+		{
+			"index": 14,
+			"word": "dataset",
+			"start": 8.79,
+			"end": 9.428
+		},
+		{
+			"index": 15,
+			"word": "should",
+			"start": 9.428,
+			"end": 9.578
+		},
+		{
+			"index": 16,
+			"word": "include",
+			"start": 9.578,
+			"end": 10.015
+		},
+		{
+			"index": 17,
+			"word": "diverse",
+			"start": 10.015,
+			"end": 10.49
+		},
+		{
+			"index": 18,
+			"word": "examples",
+			"start": 10.49,
+			"end": 11.378
+		},
+		{
+			"index": 19,
+			"word": "covering",
+			"start": 11.378,
+			"end": 11.853
+		},
+		{
+			"index": 20,
+			"word": "different",
+			"start": 11.853,
+			"end": 12.178
+		},
+		{
+			"index": 21,
+			"word": "aspects",
+			"start": 12.178,
+			"end": 12.79
+		},
+		{
+			"index": 22,
+			"word": "of",
+			"start": 12.79,
+			"end": 12.89
+		},
+		{
+			"index": 23,
+			"word": "desired",
+			"start": 12.89,
+			"end": 13.39
+		},
+		{
+			"index": 24,
+			"word": "behavior.",
+			"start": 13.39,
+			"end": 14.615
+		},
+		{
+			"index": 25,
+			"word": "Clear",
+			"start": 14.615,
+			"end": 14.99
+		},
+		{
+			"index": 26,
+			"word": "annotation",
+			"start": 14.99,
+			"end": 15.615
+		},
+		{
+			"index": 27,
+			"word": "guidelines",
+			"start": 15.615,
+			"end": 16.44
+		},
+		{
+			"index": 28,
+			"word": "ensure",
+			"start": 16.44,
+			"end": 16.915
+		},
+		{
+			"index": 29,
+			"word": "consistent",
+			"start": 16.915,
+			"end": 17.565
+		},
+		{
+			"index": 30,
+			"word": "labeling",
+			"start": 17.565,
+			"end": 18.115
+		},
+		{
+			"index": 31,
+			"word": "of",
+			"start": 18.115,
+			"end": 18.24
+		},
+		{
+			"index": 32,
+			"word": "preferred",
+			"start": 18.24,
+			"end": 18.928
+		},
+		{
+			"index": 33,
+			"word": "and",
+			"start": 18.928,
+			"end": 19.065
+		},
+		{
+			"index": 34,
+			"word": "rejected",
+			"start": 19.065,
+			"end": 19.965
+		},
+		{
+			"index": 35,
+			"word": "responses.",
+			"start": 20.585,
+			"end": 21.772
+		},
+		{
+			"index": 36,
+			"word": "You",
+			"start": 21.772,
+			"end": 21.91
+		},
+		{
+			"index": 37,
+			"word": "can",
+			"start": 21.91,
+			"end": 22.022
+		},
+		{
+			"index": 38,
+			"word": "improve",
+			"start": 22.022,
+			"end": 22.522
+		},
+		{
+			"index": 39,
+			"word": "model",
+			"start": 22.522,
+			"end": 22.885
+		},
+		{
+			"index": 40,
+			"word": "performance",
+			"start": 22.885,
+			"end": 23.51
+		},
+		{
+			"index": 41,
+			"word": "by",
+			"start": 23.51,
+			"end": 23.685
+		},
+		{
+			"index": 42,
+			"word": "improving",
+			"start": 23.685,
+			"end": 24.21
+		},
+		{
+			"index": 43,
+			"word": "the",
+			"start": 24.21,
+			"end": 24.31
+		},
+		{
+			"index": 44,
+			"word": "quality",
+			"start": 24.31,
+			"end": 24.835
+		},
+		{
+			"index": 45,
+			"word": "of",
+			"start": 24.835,
+			"end": 24.923
+		},
+		{
+			"index": 46,
+			"word": "your",
+			"start": 24.923,
+			"end": 25.035
+		},
+		{
+			"index": 47,
+			"word": "preference",
+			"start": 25.035,
+			"end": 25.51
+		},
+		{
+			"index": 48,
+			"word": "dataset.",
+			"start": 25.51,
+			"end": 26.597
+		},
+		{
+			"index": 49,
+			"word": "For",
+			"start": 26.597,
+			"end": 26.748
+		},
+		{
+			"index": 50,
+			"word": "example,",
+			"start": 26.748,
+			"end": 27.61
+		},
+		{
+			"index": 51,
+			"word": "by",
+			"start": 27.61,
+			"end": 27.798
+		},
+		{
+			"index": 52,
+			"word": "filtering",
+			"start": 27.798,
+			"end": 28.285
+		},
+		{
+			"index": 53,
+			"word": "down",
+			"start": 28.285,
+			"end": 28.61
+		},
+		{
+			"index": 54,
+			"word": "larger",
+			"start": 28.61,
+			"end": 28.985
+		},
+		{
+			"index": 55,
+			"word": "datasets",
+			"start": 28.985,
+			"end": 29.56
+		},
+		{
+			"index": 56,
+			"word": "to",
+			"start": 29.56,
+			"end": 29.71
+		},
+		{
+			"index": 57,
+			"word": "include",
+			"start": 29.71,
+			"end": 30.148
+		},
+		{
+			"index": 58,
+			"word": "only",
+			"start": 30.148,
+			"end": 30.472
+		},
+		{
+			"index": 59,
+			"word": "high",
+			"start": 30.472,
+			"end": 30.773
+		},
+		{
+			"index": 60,
+			"word": "quality",
+			"start": 30.773,
+			"end": 31.21
+		},
+		{
+			"index": 61,
+			"word": "examples,",
+			"start": 31.21,
+			"end": 32.222
+		},
+		{
+			"index": 62,
+			"word": "or",
+			"start": 32.222,
+			"end": 32.36
+		},
+		{
+			"index": 63,
+			"word": "examples",
+			"start": 32.36,
+			"end": 33.035
+		},
+		{
+			"index": 64,
+			"word": "that",
+			"start": 33.035,
+			"end": 33.185
+		},
+		{
+			"index": 65,
+			"word": "relate",
+			"start": 33.185,
+			"end": 33.61
+		},
+		{
+			"index": 66,
+			"word": "to",
+			"start": 33.61,
+			"end": 33.71
+		},
+		{
+			"index": 67,
+			"word": "your",
+			"start": 33.71,
+			"end": 33.835
+		},
+		{
+			"index": 68,
+			"word": "use",
+			"start": 33.835,
+			"end": 34.06
+		},
+		{
+			"index": 69,
+			"word": "case.",
+			"start": 34.06,
+			"end": 34.86
+		},
+		{
+			"index": 70,
+			"word": "During",
+			"start": 35.355,
+			"end": 35.63
+		},
+		{
+			"index": 71,
+			"word": "training,",
+			"start": 35.63,
+			"end": 36.393
+		},
+		{
+			"index": 72,
+			"word": "carefully",
+			"start": 36.393,
+			"end": 36.942
+		},
+		{
+			"index": 73,
+			"word": "monitor",
+			"start": 36.942,
+			"end": 37.405
+		},
+		{
+			"index": 74,
+			"word": "the",
+			"start": 37.405,
+			"end": 37.53
+		},
+		{
+			"index": 75,
+			"word": "loss",
+			"start": 37.53,
+			"end": 37.855
+		},
+		{
+			"index": 76,
+			"word": "convergence",
+			"start": 37.855,
+			"end": 38.618
+		},
+		{
+			"index": 77,
+			"word": "and",
+			"start": 38.618,
+			"end": 38.768
+		},
+		{
+			"index": 78,
+			"word": "validate",
+			"start": 38.768,
+			"end": 39.28
+		},
+		{
+			"index": 79,
+			"word": "performance",
+			"start": 39.28,
+			"end": 39.88
+		},
+		{
+			"index": 80,
+			"word": "on",
+			"start": 39.88,
+			"end": 40.055
+		},
+		{
+			"index": 81,
+			"word": "held-out",
+			"start": 40.055,
+			"end": 40.455
+		},
+		{
+			"index": 82,
+			"word": "data.",
+			"start": 40.455,
+			"end": 41.442
+		},
+		{
+			"index": 83,
+			"word": "The",
+			"start": 41.442,
+			"end": 41.555
+		},
+		{
+			"index": 84,
+			"word": "beta",
+			"start": 41.555,
+			"end": 41.88
+		},
+		{
+			"index": 85,
+			"word": "parameter",
+			"start": 41.88,
+			"end": 42.63
+		},
+		{
+			"index": 86,
+			"word": "may",
+			"start": 42.63,
+			"end": 42.83
+		},
+		{
+			"index": 87,
+			"word": "need",
+			"start": 42.83,
+			"end": 43.03
+		},
+		{
+			"index": 88,
+			"word": "adjustment",
+			"start": 43.03,
+			"end": 43.63
+		},
+		{
+			"index": 89,
+			"word": "to",
+			"start": 43.63,
+			"end": 43.73
+		},
+		{
+			"index": 90,
+			"word": "balance",
+			"start": 43.73,
+			"end": 44.155
+		},
+		{
+			"index": 91,
+			"word": "preference",
+			"start": 44.155,
+			"end": 44.63
+		},
+		{
+			"index": 92,
+			"word": "learning",
+			"start": 44.63,
+			"end": 45.317
+		},
+		{
+			"index": 93,
+			"word": "with",
+			"start": 45.317,
+			"end": 45.53
+		},
+		{
+			"index": 94,
+			"word": "maintaining",
+			"start": 45.53,
+			"end": 46.143
+		},
+		{
+			"index": 95,
+			"word": "the",
+			"start": 46.143,
+			"end": 46.23
+		},
+		{
+			"index": 96,
+			"word": "model's",
+			"start": 46.23,
+			"end": 46.668
+		},
+		{
+			"index": 97,
+			"word": "general",
+			"start": 46.668,
+			"end": 47.13
+		},
+		{
+			"index": 98,
+			"word": "capabilities.",
+			"start": 47.13,
+			"end": 48.53
+		},
+		{
+			"index": 99,
+			"word": "Regular",
+			"start": 48.53,
+			"end": 49.08
+		},
+		{
+			"index": 100,
+			"word": "evaluation",
+			"start": 49.08,
+			"end": 50.255
+		},
+		{
+			"index": 101,
+			"word": "on",
+			"start": 50.85,
+			"end": 51.025
+		},
+		{
+			"index": 102,
+			"word": "diverse",
+			"start": 51.025,
+			"end": 51.638
+		},
+		{
+			"index": 103,
+			"word": "prompts",
+			"start": 51.638,
+			"end": 52.05
+		},
+		{
+			"index": 104,
+			"word": "helps",
+			"start": 52.05,
+			"end": 52.375
+		},
+		{
+			"index": 105,
+			"word": "ensure",
+			"start": 52.375,
+			"end": 52.763
+		},
+		{
+			"index": 106,
+			"word": "the",
+			"start": 52.763,
+			"end": 52.85
+		},
+		{
+			"index": 107,
+			"word": "model",
+			"start": 52.85,
+			"end": 53.288
+		},
+		{
+			"index": 108,
+			"word": "is",
+			"start": 53.288,
+			"end": 53.463
+		},
+		{
+			"index": 109,
+			"word": "learning",
+			"start": 53.463,
+			"end": 53.875
+		},
+		{
+			"index": 110,
+			"word": "the",
+			"start": 53.875,
+			"end": 54.025
+		},
+		{
+			"index": 111,
+			"word": "intended",
+			"start": 54.025,
+			"end": 54.55
+		},
+		{
+			"index": 112,
+			"word": "preferences",
+			"start": 54.55,
+			"end": 55.538
+		},
+		{
+			"index": 113,
+			"word": "without",
+			"start": 55.538,
+			"end": 55.925
+		},
+		{
+			"index": 114,
+			"word": "overfitting.",
+			"start": 55.925,
+			"end": 56.975
+		},
+		{
+			"index": 115,
+			"word": "Compare",
+			"start": 57.445,
+			"end": 57.845
+		},
+		{
+			"index": 116,
+			"word": "the",
+			"start": 57.845,
+			"end": 57.945
+		},
+		{
+			"index": 117,
+			"word": "model's",
+			"start": 57.945,
+			"end": 58.458
+		},
+		{
+			"index": 118,
+			"word": "outputs",
+			"start": 58.458,
+			"end": 58.983
+		},
+		{
+			"index": 119,
+			"word": "with",
+			"start": 58.983,
+			"end": 59.108
+		},
+		{
+			"index": 120,
+			"word": "the",
+			"start": 59.108,
+			"end": 59.22
+		},
+		{
+			"index": 121,
+			"word": "reference",
+			"start": 59.22,
+			"end": 59.67
+		},
+		{
+			"index": 122,
+			"word": "model",
+			"start": 59.67,
+			"end": 60.32
+		},
+		{
+			"index": 123,
+			"word": "to",
+			"start": 60.32,
+			"end": 60.483
+		},
+		{
+			"index": 124,
+			"word": "verify",
+			"start": 60.483,
+			"end": 60.995
+		},
+		{
+			"index": 125,
+			"word": "improvement",
+			"start": 60.995,
+			"end": 61.658
+		},
+		{
+			"index": 126,
+			"word": "in",
+			"start": 61.658,
+			"end": 61.82
+		},
+		{
+			"index": 127,
+			"word": "preference",
+			"start": 61.82,
+			"end": 62.27
+		},
+		{
+			"index": 128,
+			"word": "alignment.",
+			"start": 62.27,
+			"end": 63.42
+		},
+		{
+			"index": 129,
+			"word": "Testing",
+			"start": 63.42,
+			"end": 63.92
+		},
+		{
+			"index": 130,
+			"word": "on",
+			"start": 63.92,
+			"end": 64.033
+		},
+		{
+			"index": 131,
+			"word": "a",
+			"start": 64.033,
+			"end": 64.095
+		},
+		{
+			"index": 132,
+			"word": "variety",
+			"start": 64.095,
+			"end": 64.632
+		},
+		{
+			"index": 133,
+			"word": "of",
+			"start": 64.632,
+			"end": 64.72
+		},
+		{
+			"index": 134,
+			"word": "prompts,",
+			"start": 64.72,
+			"end": 65.395
+		},
+		{
+			"index": 135,
+			"word": "including",
+			"start": 65.395,
+			"end": 65.895
+		},
+		{
+			"index": 136,
+			"word": "edge",
+			"start": 65.895,
+			"end": 66.12
+		},
+		{
+			"index": 137,
+			"word": "cases,",
+			"start": 66.12,
+			"end": 67.02
+		},
+		{
+			"index": 138,
+			"word": "helps",
+			"start": 67.02,
+			"end": 67.345
+		},
+		{
+			"index": 139,
+			"word": "ensure",
+			"start": 67.345,
+			"end": 67.745
+		},
+		{
+			"index": 140,
+			"word": "robust",
+			"start": 67.745,
+			"end": 68.245
+		},
+		{
+			"index": 141,
+			"word": "preference",
+			"start": 68.245,
+			"end": 68.72
+		},
+		{
+			"index": 142,
+			"word": "learning",
+			"start": 68.72,
+			"end": 69.258
+		},
+		{
+			"index": 143,
+			"word": "across",
+			"start": 69.258,
+			"end": 69.645
+		},
+		{
+			"index": 144,
+			"word": "different",
+			"start": 69.645,
+			"end": 69.945
+		},
+		{
+			"index": 145,
+			"word": "scenarios.",
+			"start": 69.945,
+			"end": 71.045
+		},
+		{
+			"index": 146,
+			"word": "Training",
+			"start": 71.59,
+			"end": 71.99
+		},
+		{
+			"index": 147,
+			"word": "Stability",
+			"start": 71.99,
+			"end": 72.865
+		},
+		{
+			"index": 148,
+			"word": "Monitor",
+			"start": 73.535,
+			"end": 73.985
+		},
+		{
+			"index": 149,
+			"word": "loss",
+			"start": 73.985,
+			"end": 74.36
+		},
+		{
+			"index": 150,
+			"word": "convergence",
+			"start": 74.36,
+			"end": 75.048
+		},
+		{
+			"index": 151,
+			"word": "carefully",
+			"start": 75.048,
+			"end": 75.585
+		},
+		{
+			"index": 152,
+			"word": "during",
+			"start": 75.585,
+			"end": 75.835
+		},
+		{
+			"index": 153,
+			"word": "training",
+			"start": 75.835,
+			"end": 76.685
+		},
+		{
+			"index": 154,
+			"word": "-",
+			"start": 76.685,
+			"end": 76.76
+		},
+		{
+			"index": 155,
+			"word": "the",
+			"start": 76.76,
+			"end": 76.898
+		},
+		{
+			"index": 156,
+			"word": "DPO",
+			"start": 76.898,
+			"end": 77.46
+		},
+		{
+			"index": 157,
+			"word": "loss",
+			"start": 77.46,
+			"end": 77.81
+		},
+		{
+			"index": 158,
+			"word": "should",
+			"start": 77.81,
+			"end": 77.96
+		},
+		{
+			"index": 159,
+			"word": "decrease",
+			"start": 77.96,
+			"end": 78.385
+		},
+		{
+			"index": 160,
+			"word": "smoothly",
+			"start": 78.385,
+			"end": 79.085
+		},
+		{
+			"index": 161,
+			"word": "without",
+			"start": 79.085,
+			"end": 79.435
+		},
+		{
+			"index": 162,
+			"word": "oscillations",
+			"start": 79.435,
+			"end": 80.61
+		},
+		{
+			"index": 163,
+			"word": "or",
+			"start": 80.61,
+			"end": 80.86
+		},
+		{
+			"index": 164,
+			"word": "erratic",
+			"start": 80.86,
+			"end": 81.31
+		},
+		{
+			"index": 165,
+			"word": "behavior.",
+			"start": 81.31,
+			"end": 82.535
+		},
+		{
+			"index": 166,
+			"word": "Regularly",
+			"start": 82.535,
+			"end": 83.21
+		},
+		{
+			"index": 167,
+			"word": "compare",
+			"start": 83.21,
+			"end": 83.61
+		},
+		{
+			"index": 168,
+			"word": "your",
+			"start": 83.61,
+			"end": 83.735
+		},
+		{
+			"index": 169,
+			"word": "model's",
+			"start": 83.735,
+			"end": 84.285
+		},
+		{
+			"index": 170,
+			"word": "outputs",
+			"start": 84.285,
+			"end": 84.823
+		},
+		{
+			"index": 171,
+			"word": "with",
+			"start": 84.823,
+			"end": 84.923
+		},
+		{
+			"index": 172,
+			"word": "the",
+			"start": 84.923,
+			"end": 85.01
+		},
+		{
+			"index": 173,
+			"word": "reference",
+			"start": 85.01,
+			"end": 85.41
+		},
+		{
+			"index": 174,
+			"word": "model",
+			"start": 85.41,
+			"end": 86.035
+		},
+		{
+			"index": 175,
+			"word": "to",
+			"start": 86.035,
+			"end": 86.21
+		},
+		{
+			"index": 176,
+			"word": "ensure",
+			"start": 86.21,
+			"end": 86.635
+		},
+		{
+			"index": 177,
+			"word": "you're",
+			"start": 86.635,
+			"end": 86.823
+		},
+		{
+			"index": 178,
+			"word": "seeing",
+			"start": 86.823,
+			"end": 87.185
+		},
+		{
+			"index": 179,
+			"word": "meaningful",
+			"start": 87.185,
+			"end": 88.11
+		},
+		{
+			"index": 180,
+			"word": "improvements",
+			"start": 88.705,
+			"end": 89.38
+		},
+		{
+			"index": 181,
+			"word": "in",
+			"start": 89.38,
+			"end": 89.53
+		},
+		{
+			"index": 182,
+			"word": "preference",
+			"start": 89.53,
+			"end": 89.98
+		},
+		{
+			"index": 183,
+			"word": "alignment.",
+			"start": 89.98,
+			"end": 91.055
+		},
+		{
+			"index": 184,
+			"word": "Use",
+			"start": 91.055,
+			"end": 91.368
+		},
+		{
+			"index": 185,
+			"word": "gradient",
+			"start": 91.368,
+			"end": 91.83
+		},
+		{
+			"index": 186,
+			"word": "clipping",
+			"start": 91.83,
+			"end": 92.368
+		},
+		{
+			"index": 187,
+			"word": "to",
+			"start": 92.368,
+			"end": 92.48
+		},
+		{
+			"index": 188,
+			"word": "prevent",
+			"start": 92.48,
+			"end": 92.918
+		},
+		{
+			"index": 189,
+			"word": "training",
+			"start": 92.918,
+			"end": 93.293
+		},
+		{
+			"index": 190,
+			"word": "instability,",
+			"start": 93.293,
+			"end": 94.293
+		},
+		{
+			"index": 191,
+			"word": "especially",
+			"start": 94.293,
+			"end": 94.93
+		},
+		{
+			"index": 192,
+			"word": "when",
+			"start": 94.93,
+			"end": 95.105
+		},
+		{
+			"index": 193,
+			"word": "working",
+			"start": 95.105,
+			"end": 95.48
+		},
+		{
+			"index": 194,
+			"word": "with",
+			"start": 95.48,
+			"end": 95.668
+		},
+		{
+			"index": 195,
+			"word": "higher",
+			"start": 95.668,
+			"end": 96.055
+		},
+		{
+			"index": 196,
+			"word": "learning",
+			"start": 96.055,
+			"end": 96.405
+		},
+		{
+			"index": 197,
+			"word": "rates",
+			"start": 96.405,
+			"end": 96.918
+		},
+		{
+			"index": 198,
+			"word": "or",
+			"start": 96.918,
+			"end": 97.118
+		},
+		{
+			"index": 199,
+			"word": "challenging",
+			"start": 97.118,
+			"end": 97.655
+		},
+		{
+			"index": 200,
+			"word": "datasets.",
+			"start": 97.655,
+			"end": 98.918
+		},
+		{
+			"index": 201,
+			"word": "Implement",
+			"start": 98.918,
+			"end": 99.518
+		},
+		{
+			"index": 202,
+			"word": "early",
+			"start": 99.518,
+			"end": 99.93
+		},
+		{
+			"index": 203,
+			"word": "stopping",
+			"start": 99.93,
+			"end": 100.355
+		},
+		{
+			"index": 204,
+			"word": "mechanisms",
+			"start": 100.355,
+			"end": 101.268
+		},
+		{
+			"index": 205,
+			"word": "to",
+			"start": 101.268,
+			"end": 101.405
+		},
+		{
+			"index": 206,
+			"word": "halt",
+			"start": 101.405,
+			"end": 101.693
+		},
+		{
+			"index": 207,
+			"word": "training",
+			"start": 101.693,
+			"end": 102.218
+		},
+		{
+			"index": 208,
+			"word": "if",
+			"start": 102.218,
+			"end": 102.38
+		},
+		{
+			"index": 209,
+			"word": "performance",
+			"start": 102.38,
+			"end": 103.38
+		},
+		{
+			"index": 210,
+			"word": "plateaus",
+			"start": 103.975,
+			"end": 104.712
+		},
+		{
+			"index": 211,
+			"word": "or",
+			"start": 104.712,
+			"end": 104.85
+		},
+		{
+			"index": 212,
+			"word": "begins",
+			"start": 104.85,
+			"end": 105.3
+		},
+		{
+			"index": 213,
+			"word": "to",
+			"start": 105.3,
+			"end": 105.4
+		},
+		{
+			"index": 214,
+			"word": "degrade,",
+			"start": 105.4,
+			"end": 106.3
+		},
+		{
+			"index": 215,
+			"word": "preventing",
+			"start": 106.3,
+			"end": 106.825
+		},
+		{
+			"index": 216,
+			"word": "overfitting",
+			"start": 106.825,
+			"end": 107.563
+		},
+		{
+			"index": 217,
+			"word": "and",
+			"start": 107.563,
+			"end": 107.712
+		},
+		{
+			"index": 218,
+			"word": "wasted",
+			"start": 107.712,
+			"end": 108.2
+		},
+		{
+			"index": 219,
+			"word": "computational",
+			"start": 108.2,
+			"end": 108.95
+		},
+		{
+			"index": 220,
+			"word": "resources.",
+			"start": 108.95,
+			"end": 110.05
+		}
+	],
+	"textHash": "c64664cc427062ab",
+	"wordCount": 221,
+	"source": "generated"
+}

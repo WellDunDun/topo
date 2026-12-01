@@ -1,0 +1,668 @@
+{
+	"id": "supervised-fine-tuning-16",
+	"title": "Chat Templates in Training",
+	"text": "Chat Templates in Training We'll return briefly to chat templates in the context of training. Using chat templates correctly during training is crucial for model performance. Here are the key considerations and best practices: Preprocessing and tokenization During training, each example is expected to contain a text field or a (prompt, completion) pair, depending on the dataset format. For more details on the expected formats, see Dataset formats. The SFTTrainer tokenizes each input using the model's tokenizer. If both prompt and completion are provided separately, they are concatenated before tokenization. Computing the loss The loss used in SFT is the token-level cross-entropy loss, defined as:",
+	"code": "\\mathcal{L}_{\\text{SFT}}(\\theta) = - \\sum_{t=1}^{T} \\log p_\\theta(y_t \\mid y_{<t}),",
+	"resources": [
+		{
+			"label": "Dataset formats",
+			"url": "https://huggingface.co/docs/trl/dataset_formats"
+		},
+		{
+			"label": "SFTTrainer",
+			"url": "https://huggingface.co/docs/trl/sft_trainer"
+		},
+		{
+			"label": "sft_figure",
+			"url": "https://huggingface.co/datasets/trl-lib/documentation-images/resolve/main/sft_figure.png"
+		}
+	],
+	"contentHash": "cb14a25f4d54010f",
+	"wordTimings": [
+		{
+			"word": "Chat",
+			"start": 0.275,
+			"end": 0.5,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Templates",
+			"start": 0.5,
+			"end": 0.913,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "in",
+			"start": 0.913,
+			"end": 1,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Training",
+			"start": 1,
+			"end": 1.7,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "We'll",
+			"start": 2.295,
+			"end": 2.42,
+			"paragraphBreak": true
+		},
+		{
+			"word": "return",
+			"start": 2.42,
+			"end": 2.858
+		},
+		{
+			"word": "briefly",
+			"start": 2.858,
+			"end": 3.37
+		},
+		{
+			"word": "to",
+			"start": 3.37,
+			"end": 3.508
+		},
+		{
+			"word": "chat",
+			"start": 3.508,
+			"end": 3.77
+		},
+		{
+			"word": "templates",
+			"start": 3.77,
+			"end": 4.27
+		},
+		{
+			"word": "in",
+			"start": 4.27,
+			"end": 4.358
+		},
+		{
+			"word": "the",
+			"start": 4.358,
+			"end": 4.445
+		},
+		{
+			"word": "context",
+			"start": 4.445,
+			"end": 5.008
+		},
+		{
+			"word": "of",
+			"start": 5.008,
+			"end": 5.095
+		},
+		{
+			"word": "training.",
+			"start": 5.095,
+			"end": 6.058
+		},
+		{
+			"word": "Using",
+			"start": 6.058,
+			"end": 6.445
+		},
+		{
+			"word": "chat",
+			"start": 6.445,
+			"end": 6.72
+		},
+		{
+			"word": "templates",
+			"start": 6.72,
+			"end": 7.17
+		},
+		{
+			"word": "correctly",
+			"start": 7.17,
+			"end": 7.695
+		},
+		{
+			"word": "during",
+			"start": 7.695,
+			"end": 7.945
+		},
+		{
+			"word": "training",
+			"start": 7.945,
+			"end": 8.62
+		},
+		{
+			"word": "is",
+			"start": 8.62,
+			"end": 8.82
+		},
+		{
+			"word": "crucial",
+			"start": 8.82,
+			"end": 9.37
+		},
+		{
+			"word": "for",
+			"start": 9.37,
+			"end": 9.52
+		},
+		{
+			"word": "model",
+			"start": 9.52,
+			"end": 9.845
+		},
+		{
+			"word": "performance.",
+			"start": 9.845,
+			"end": 11.02
+		},
+		{
+			"word": "Here",
+			"start": 11.02,
+			"end": 11.295
+		},
+		{
+			"word": "are",
+			"start": 11.295,
+			"end": 11.383
+		},
+		{
+			"word": "the",
+			"start": 11.383,
+			"end": 11.508
+		},
+		{
+			"word": "key",
+			"start": 11.508,
+			"end": 11.77
+		},
+		{
+			"word": "considerations",
+			"start": 11.77,
+			"end": 12.77
+		},
+		{
+			"word": "and",
+			"start": 12.77,
+			"end": 12.945
+		},
+		{
+			"word": "best",
+			"start": 12.945,
+			"end": 13.22
+		},
+		{
+			"word": "practices:",
+			"start": 13.22,
+			"end": 14.37
+		},
+		{
+			"word": "Preprocessing",
+			"start": 14.84,
+			"end": 15.64,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "and",
+			"start": 15.64,
+			"end": 15.765,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "tokenization",
+			"start": 15.765,
+			"end": 16.89,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "During",
+			"start": 17.485,
+			"end": 17.76,
+			"paragraphBreak": true
+		},
+		{
+			"word": "training,",
+			"start": 17.76,
+			"end": 18.585
+		},
+		{
+			"word": "each",
+			"start": 18.585,
+			"end": 18.81
+		},
+		{
+			"word": "example",
+			"start": 18.81,
+			"end": 19.36
+		},
+		{
+			"word": "is",
+			"start": 19.36,
+			"end": 19.51
+		},
+		{
+			"word": "expected",
+			"start": 19.51,
+			"end": 20.085
+		},
+		{
+			"word": "to",
+			"start": 20.085,
+			"end": 20.185
+		},
+		{
+			"word": "contain",
+			"start": 20.185,
+			"end": 20.585
+		},
+		{
+			"word": "a",
+			"start": 20.585,
+			"end": 20.673
+		},
+		{
+			"word": "text",
+			"start": 20.673,
+			"end": 21.01,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "field",
+			"start": 21.01,
+			"end": 21.423,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "or",
+			"start": 21.423,
+			"end": 21.61
+		},
+		{
+			"word": "a",
+			"start": 21.61,
+			"end": 21.71
+		},
+		{
+			"word": "(prompt,",
+			"start": 21.71,
+			"end": 22.36,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "completion)",
+			"start": 22.36,
+			"end": 22.935,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "pair,",
+			"start": 22.935,
+			"end": 23.585
+		},
+		{
+			"word": "depending",
+			"start": 23.585,
+			"end": 24.048
+		},
+		{
+			"word": "on",
+			"start": 24.048,
+			"end": 24.148
+		},
+		{
+			"word": "the",
+			"start": 24.148,
+			"end": 24.235
+		},
+		{
+			"word": "dataset",
+			"start": 24.235,
+			"end": 24.76
+		},
+		{
+			"word": "format.",
+			"start": 24.76,
+			"end": 25.748
+		},
+		{
+			"word": "For",
+			"start": 25.748,
+			"end": 25.91
+		},
+		{
+			"word": "more",
+			"start": 25.91,
+			"end": 26.135
+		},
+		{
+			"word": "details",
+			"start": 26.135,
+			"end": 26.698
+		},
+		{
+			"word": "on",
+			"start": 26.698,
+			"end": 26.798
+		},
+		{
+			"word": "the",
+			"start": 26.798,
+			"end": 26.885
+		},
+		{
+			"word": "expected",
+			"start": 26.885,
+			"end": 27.435
+		},
+		{
+			"word": "formats,",
+			"start": 27.435,
+			"end": 28.26
+		},
+		{
+			"word": "see",
+			"start": 28.26,
+			"end": 28.485
+		},
+		{
+			"word": "Dataset",
+			"start": 28.485,
+			"end": 28.985
+		},
+		{
+			"word": "formats.",
+			"start": 28.985,
+			"end": 30.098
+		},
+		{
+			"word": "The",
+			"start": 30.098,
+			"end": 30.273
+		},
+		{
+			"word": "SFTTrainer",
+			"start": 30.273,
+			"end": 31.223,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "tokenizes",
+			"start": 31.223,
+			"end": 31.998
+		},
+		{
+			"word": "each",
+			"start": 31.998,
+			"end": 32.285
+		},
+		{
+			"word": "input",
+			"start": 32.285,
+			"end": 32.685
+		},
+		{
+			"word": "using",
+			"start": 32.685,
+			"end": 33.035
+		},
+		{
+			"word": "the",
+			"start": 33.035,
+			"end": 33.435
+		},
+		{
+			"word": "model's",
+			"start": 34.23,
+			"end": 34.693
+		},
+		{
+			"word": "tokenizer.",
+			"start": 34.693,
+			"end": 35.955
+		},
+		{
+			"word": "If",
+			"start": 35.955,
+			"end": 36.155
+		},
+		{
+			"word": "both",
+			"start": 36.155,
+			"end": 36.443
+		},
+		{
+			"word": "prompt",
+			"start": 36.443,
+			"end": 36.868
+		},
+		{
+			"word": "and",
+			"start": 36.868,
+			"end": 37.005
+		},
+		{
+			"word": "completion",
+			"start": 37.005,
+			"end": 37.605
+		},
+		{
+			"word": "are",
+			"start": 37.605,
+			"end": 37.705
+		},
+		{
+			"word": "provided",
+			"start": 37.705,
+			"end": 38.218
+		},
+		{
+			"word": "separately,",
+			"start": 38.218,
+			"end": 39.13
+		},
+		{
+			"word": "they",
+			"start": 39.13,
+			"end": 39.28
+		},
+		{
+			"word": "are",
+			"start": 39.28,
+			"end": 39.405
+		},
+		{
+			"word": "concatenated",
+			"start": 39.405,
+			"end": 40.155
+		},
+		{
+			"word": "before",
+			"start": 40.155,
+			"end": 40.48
+		},
+		{
+			"word": "tokenization.",
+			"start": 40.48,
+			"end": 41.805
+		},
+		{
+			"word": "Computing",
+			"start": 42.325,
+			"end": 42.738,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "the",
+			"start": 42.738,
+			"end": 42.825,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "loss",
+			"start": 42.825,
+			"end": 43.475,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "The",
+			"start": 44.145,
+			"end": 44.245,
+			"paragraphBreak": true
+		},
+		{
+			"word": "loss",
+			"start": 44.245,
+			"end": 44.607
+		},
+		{
+			"word": "used",
+			"start": 44.607,
+			"end": 44.908
+		},
+		{
+			"word": "in",
+			"start": 44.908,
+			"end": 45.02
+		},
+		{
+			"word": "SFT",
+			"start": 45.02,
+			"end": 45.87
+		},
+		{
+			"word": "is",
+			"start": 45.87,
+			"end": 46.033
+		},
+		{
+			"word": "the",
+			"start": 46.033,
+			"end": 46.158
+		},
+		{
+			"word": "token-level",
+			"start": 46.158,
+			"end": 46.87,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "cross-entropy",
+			"start": 46.87,
+			"end": 47.52,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "loss,",
+			"start": 47.52,
+			"end": 48.22,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "defined",
+			"start": 48.22,
+			"end": 48.795
+		},
+		{
+			"word": "as:",
+			"start": 48.795,
+			"end": 49.47
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-mathcal-l-text-sft-theta-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "\\mathcal{L}_{\\text{SFT}}(\\theta) = - \\sum_{t=1}^{T} \\log p_\\theta(y_t \\mid y_{<t}),",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-mathcal-l-text-sft-theta-0"
+				],
+				"state": {
+					"auto-mathcal-l-text-sft-theta-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 105
+	},
+	"groupId": "supervised-fine-tuning",
+	"groupTitle": "Supervised Fine-Tuning",
+	"isFirstInGroup": false,
+	"audioFile": "supervised-fine-tuning-16.ee6e0b35.webm"
+}

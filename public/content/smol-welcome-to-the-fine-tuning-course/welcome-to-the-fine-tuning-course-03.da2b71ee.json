@@ -1,0 +1,1457 @@
+{
+	"id": "welcome-to-the-fine-tuning-course-03",
+	"title": "What are the prerequisites?",
+	"text": "What are the prerequisites? To be able to follow this course, you should have: Basic understanding of AI and LLM concepts Familiarity with Python programming and machine learning fundamentals Experience with PyTorch or similar deep learning frameworks Understanding of transformers architecture basics If you don't have any of these, don't worry. Check out the LLM Course to get started. Tip The above courses are not prerequisites in themselves, so if you understand the concepts of LLMs and transformers, you can start the course now! What tools do I need? You only need 2 things: A computer with an internet connection and preferably GPU access (Hugging Face Pro works great). An account: to access the course resources and create projects. If you don't have an account yet, you can create one here (it's free). The Certification Process You can choose to follow this course in audit mode, or do the activities and get one of the two certificates we'll issue. If you audit the course, you can participate in all the challenges and do assignments if you want, and you don't need to notify us. The certification process is completely free: To get a certification for fundamentals: you need to complete Unit 1 of the course. This is intended for students that want to understand instruction tuning basics without building advanced applications. To get a certificate of completion: you need to complete all course units and submit a final project. This is intended for students that want to demonstrate mastery of fine-tuning techniques.",
+	"code": "",
+	"resources": [
+		{
+			"label": "LLM Course",
+			"url": "https://huggingface.co/learn/llm-course/"
+		},
+		{
+			"label": "Hugging Face Pro",
+			"url": "https://huggingface.co/pro"
+		},
+		{
+			"label": "here",
+			"url": "https://huggingface.co/join"
+		}
+	],
+	"contentHash": "a9d63fa182ee06c7",
+	"wordTimings": [
+		{
+			"word": "What",
+			"start": 0.3,
+			"end": 0.463,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "are",
+			"start": 0.463,
+			"end": 0.538,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "the",
+			"start": 0.538,
+			"end": 0.625,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "prerequisites?",
+			"start": 0.625,
+			"end": 1.8,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "To",
+			"start": 2.295,
+			"end": 2.358,
+			"paragraphBreak": true
+		},
+		{
+			"word": "be",
+			"start": 2.358,
+			"end": 2.495
+		},
+		{
+			"word": "able",
+			"start": 2.495,
+			"end": 2.708
+		},
+		{
+			"word": "to",
+			"start": 2.708,
+			"end": 2.82
+		},
+		{
+			"word": "follow",
+			"start": 2.82,
+			"end": 3.145
+		},
+		{
+			"word": "this",
+			"start": 3.145,
+			"end": 3.345
+		},
+		{
+			"word": "course,",
+			"start": 3.345,
+			"end": 3.895
+		},
+		{
+			"word": "you",
+			"start": 3.895,
+			"end": 4.045
+		},
+		{
+			"word": "should",
+			"start": 4.045,
+			"end": 4.195
+		},
+		{
+			"word": "have:",
+			"start": 4.195,
+			"end": 4.995
+		},
+		{
+			"word": "Basic",
+			"start": 5.49,
+			"end": 5.853,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "understanding",
+			"start": 5.853,
+			"end": 6.44
+		},
+		{
+			"word": "of",
+			"start": 6.44,
+			"end": 6.603
+		},
+		{
+			"word": "AI",
+			"start": 6.603,
+			"end": 7.278
+		},
+		{
+			"word": "and",
+			"start": 7.278,
+			"end": 7.428
+		},
+		{
+			"word": "LLM",
+			"start": 7.428,
+			"end": 7.94
+		},
+		{
+			"word": "concepts",
+			"start": 7.94,
+			"end": 8.84
+		},
+		{
+			"word": "Familiarity",
+			"start": 9.435,
+			"end": 10.185,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "with",
+			"start": 10.185,
+			"end": 10.36
+		},
+		{
+			"word": "Python",
+			"start": 10.36,
+			"end": 10.835
+		},
+		{
+			"word": "programming",
+			"start": 10.835,
+			"end": 11.76
+		},
+		{
+			"word": "and",
+			"start": 11.76,
+			"end": 11.898
+		},
+		{
+			"word": "machine",
+			"start": 11.898,
+			"end": 12.31
+		},
+		{
+			"word": "learning",
+			"start": 12.31,
+			"end": 12.66
+		},
+		{
+			"word": "fundamentals",
+			"start": 12.66,
+			"end": 13.61
+		},
+		{
+			"word": "Experience",
+			"start": 14.23,
+			"end": 14.893,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "with",
+			"start": 14.893,
+			"end": 15.055
+		},
+		{
+			"word": "PyTorch",
+			"start": 15.055,
+			"end": 15.905
+		},
+		{
+			"word": "or",
+			"start": 15.905,
+			"end": 16.093
+		},
+		{
+			"word": "similar",
+			"start": 16.093,
+			"end": 16.518
+		},
+		{
+			"word": "deep",
+			"start": 16.518,
+			"end": 16.78
+		},
+		{
+			"word": "learning",
+			"start": 16.78,
+			"end": 17.105
+		},
+		{
+			"word": "frameworks",
+			"start": 17.105,
+			"end": 17.905
+		},
+		{
+			"word": "Understanding",
+			"start": 18.5,
+			"end": 19.225,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "of",
+			"start": 19.225,
+			"end": 19.325
+		},
+		{
+			"word": "transformers",
+			"start": 19.325,
+			"end": 20.063
+		},
+		{
+			"word": "architecture",
+			"start": 20.063,
+			"end": 20.625
+		},
+		{
+			"word": "basics",
+			"start": 20.625,
+			"end": 21.425
+		},
+		{
+			"word": "If",
+			"start": 21.995,
+			"end": 22.145,
+			"paragraphBreak": true
+		},
+		{
+			"word": "you",
+			"start": 22.145,
+			"end": 22.233
+		},
+		{
+			"word": "don't",
+			"start": 22.233,
+			"end": 22.42
+		},
+		{
+			"word": "have",
+			"start": 22.42,
+			"end": 22.67
+		},
+		{
+			"word": "any",
+			"start": 22.67,
+			"end": 22.858
+		},
+		{
+			"word": "of",
+			"start": 22.858,
+			"end": 22.945
+		},
+		{
+			"word": "these,",
+			"start": 22.945,
+			"end": 23.42
+		},
+		{
+			"word": "don't",
+			"start": 23.42,
+			"end": 23.62
+		},
+		{
+			"word": "worry.",
+			"start": 23.62,
+			"end": 24.358
+		},
+		{
+			"word": "Check",
+			"start": 24.358,
+			"end": 24.583
+		},
+		{
+			"word": "out",
+			"start": 24.583,
+			"end": 24.733
+		},
+		{
+			"word": "the",
+			"start": 24.733,
+			"end": 24.883
+		},
+		{
+			"word": "LLM",
+			"start": 24.883,
+			"end": 25.395
+		},
+		{
+			"word": "Course",
+			"start": 25.395,
+			"end": 25.72
+		},
+		{
+			"word": "to",
+			"start": 25.72,
+			"end": 25.82
+		},
+		{
+			"word": "get",
+			"start": 25.82,
+			"end": 25.995
+		},
+		{
+			"word": "started.",
+			"start": 25.995,
+			"end": 26.87
+		},
+		{
+			"word": "Tip",
+			"start": 27.465,
+			"end": 27.915,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "The",
+			"start": 28.635,
+			"end": 28.76,
+			"paragraphBreak": true
+		},
+		{
+			"word": "above",
+			"start": 28.76,
+			"end": 29.11
+		},
+		{
+			"word": "courses",
+			"start": 29.11,
+			"end": 29.623
+		},
+		{
+			"word": "are",
+			"start": 29.623,
+			"end": 29.785
+		},
+		{
+			"word": "not",
+			"start": 29.785,
+			"end": 30.01
+		},
+		{
+			"word": "prerequisites",
+			"start": 30.01,
+			"end": 30.71
+		},
+		{
+			"word": "in",
+			"start": 30.71,
+			"end": 30.798
+		},
+		{
+			"word": "themselves,",
+			"start": 30.798,
+			"end": 31.848
+		},
+		{
+			"word": "so",
+			"start": 31.848,
+			"end": 32.198
+		},
+		{
+			"word": "if",
+			"start": 32.198,
+			"end": 32.323
+		},
+		{
+			"word": "you",
+			"start": 32.323,
+			"end": 32.435
+		},
+		{
+			"word": "understand",
+			"start": 32.435,
+			"end": 32.998
+		},
+		{
+			"word": "the",
+			"start": 32.998,
+			"end": 33.085
+		},
+		{
+			"word": "concepts",
+			"start": 33.085,
+			"end": 33.685
+		},
+		{
+			"word": "of",
+			"start": 33.685,
+			"end": 33.848
+		},
+		{
+			"word": "LLMs",
+			"start": 33.848,
+			"end": 34.635
+		},
+		{
+			"word": "and",
+			"start": 34.635,
+			"end": 34.76
+		},
+		{
+			"word": "transformers,",
+			"start": 34.76,
+			"end": 35.885
+		},
+		{
+			"word": "you",
+			"start": 35.885,
+			"end": 36.01
+		},
+		{
+			"word": "can",
+			"start": 36.01,
+			"end": 36.185
+		},
+		{
+			"word": "start",
+			"start": 36.185,
+			"end": 36.448
+		},
+		{
+			"word": "the",
+			"start": 36.448,
+			"end": 36.535
+		},
+		{
+			"word": "course",
+			"start": 36.535,
+			"end": 36.86
+		},
+		{
+			"word": "now!",
+			"start": 36.86,
+			"end": 37.585
+		},
+		{
+			"word": "What",
+			"start": 38.08,
+			"end": 38.255,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "tools",
+			"start": 38.255,
+			"end": 38.605,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "do",
+			"start": 38.605,
+			"end": 38.73,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "I",
+			"start": 38.73,
+			"end": 38.88,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "need?",
+			"start": 38.88,
+			"end": 39.63,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "You",
+			"start": 40.125,
+			"end": 40.25,
+			"paragraphBreak": true
+		},
+		{
+			"word": "only",
+			"start": 40.25,
+			"end": 40.55
+		},
+		{
+			"word": "need",
+			"start": 40.55,
+			"end": 40.788
+		},
+		{
+			"word": "2",
+			"start": 40.788,
+			"end": 41
+		},
+		{
+			"word": "things:",
+			"start": 41,
+			"end": 41.775
+		},
+		{
+			"word": "A",
+			"start": 42.245,
+			"end": 42.32,
+			"style": {
+				"italic": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "computer",
+			"start": 42.32,
+			"end": 42.895,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "with",
+			"start": 42.895,
+			"end": 43.033
+		},
+		{
+			"word": "an",
+			"start": 43.033,
+			"end": 43.158
+		},
+		{
+			"word": "internet",
+			"start": 43.158,
+			"end": 43.595
+		},
+		{
+			"word": "connection",
+			"start": 43.595,
+			"end": 44.345
+		},
+		{
+			"word": "and",
+			"start": 44.345,
+			"end": 44.495
+		},
+		{
+			"word": "preferably",
+			"start": 44.495,
+			"end": 45.008
+		},
+		{
+			"word": "GPU",
+			"start": 45.008,
+			"end": 45.582
+		},
+		{
+			"word": "access",
+			"start": 45.582,
+			"end": 46.482
+		},
+		{
+			"word": "(Hugging",
+			"start": 46.482,
+			"end": 46.908
+		},
+		{
+			"word": "Face",
+			"start": 46.908,
+			"end": 47.283
+		},
+		{
+			"word": "Pro",
+			"start": 47.283,
+			"end": 47.545
+		},
+		{
+			"word": "works",
+			"start": 47.545,
+			"end": 47.82
+		},
+		{
+			"word": "great).",
+			"start": 47.82,
+			"end": 48.595
+		},
+		{
+			"word": "An",
+			"start": 49.09,
+			"end": 49.19,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "account:",
+			"start": 49.19,
+			"end": 49.965,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "to",
+			"start": 49.965,
+			"end": 50.103
+		},
+		{
+			"word": "access",
+			"start": 50.103,
+			"end": 50.54
+		},
+		{
+			"word": "the",
+			"start": 50.54,
+			"end": 50.64
+		},
+		{
+			"word": "course",
+			"start": 50.64,
+			"end": 50.94
+		},
+		{
+			"word": "resources",
+			"start": 50.94,
+			"end": 51.64
+		},
+		{
+			"word": "and",
+			"start": 51.64,
+			"end": 51.765
+		},
+		{
+			"word": "create",
+			"start": 51.765,
+			"end": 52.115
+		},
+		{
+			"word": "projects.",
+			"start": 52.115,
+			"end": 53.215
+		},
+		{
+			"word": "If",
+			"start": 53.215,
+			"end": 53.365
+		},
+		{
+			"word": "you",
+			"start": 53.365,
+			"end": 53.465
+		},
+		{
+			"word": "don't",
+			"start": 53.465,
+			"end": 53.665
+		},
+		{
+			"word": "have",
+			"start": 53.665,
+			"end": 53.828
+		},
+		{
+			"word": "an",
+			"start": 53.828,
+			"end": 53.915
+		},
+		{
+			"word": "account",
+			"start": 53.915,
+			"end": 54.315
+		},
+		{
+			"word": "yet,",
+			"start": 54.315,
+			"end": 54.79
+		},
+		{
+			"word": "you",
+			"start": 54.79,
+			"end": 54.89
+		},
+		{
+			"word": "can",
+			"start": 54.89,
+			"end": 55.065
+		},
+		{
+			"word": "create",
+			"start": 55.065,
+			"end": 55.44
+		},
+		{
+			"word": "one",
+			"start": 55.44,
+			"end": 55.665
+		},
+		{
+			"word": "here",
+			"start": 55.665,
+			"end": 55.965
+		},
+		{
+			"word": "(it's",
+			"start": 55.965,
+			"end": 56.215
+		},
+		{
+			"word": "free).",
+			"start": 56.215,
+			"end": 57.015
+		},
+		{
+			"word": "The",
+			"start": 57.51,
+			"end": 57.648,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "Certification",
+			"start": 57.648,
+			"end": 58.41,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Process",
+			"start": 58.41,
+			"end": 59.21,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "You",
+			"start": 59.855,
+			"end": 59.955,
+			"paragraphBreak": true
+		},
+		{
+			"word": "can",
+			"start": 59.955,
+			"end": 60.155
+		},
+		{
+			"word": "choose",
+			"start": 60.155,
+			"end": 60.505
+		},
+		{
+			"word": "to",
+			"start": 60.505,
+			"end": 60.643
+		},
+		{
+			"word": "follow",
+			"start": 60.643,
+			"end": 61.005
+		},
+		{
+			"word": "this",
+			"start": 61.005,
+			"end": 61.205
+		},
+		{
+			"word": "course",
+			"start": 61.205,
+			"end": 61.58
+		},
+		{
+			"word": "in",
+			"start": 61.58,
+			"end": 61.743,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "audit",
+			"start": 61.743,
+			"end": 62.055,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "mode,",
+			"start": 62.055,
+			"end": 62.768,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "or",
+			"start": 62.768,
+			"end": 62.968
+		},
+		{
+			"word": "do",
+			"start": 62.968,
+			"end": 63.143
+		},
+		{
+			"word": "the",
+			"start": 63.143,
+			"end": 63.268
+		},
+		{
+			"word": "activities",
+			"start": 63.268,
+			"end": 64.093
+		},
+		{
+			"word": "and",
+			"start": 64.093,
+			"end": 64.23
+		},
+		{
+			"word": "get",
+			"start": 64.23,
+			"end": 64.405,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "one",
+			"start": 64.405,
+			"end": 64.543,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "of",
+			"start": 64.543,
+			"end": 64.617,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "the",
+			"start": 64.617,
+			"end": 64.742,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "two",
+			"start": 64.742,
+			"end": 64.98,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "certificates",
+			"start": 64.98,
+			"end": 65.63,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "we'll",
+			"start": 65.63,
+			"end": 65.83,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "issue.",
+			"start": 65.83,
+			"end": 66.83,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "If",
+			"start": 66.83,
+			"end": 67.005
+		},
+		{
+			"word": "you",
+			"start": 67.005,
+			"end": 67.143
+		},
+		{
+			"word": "audit",
+			"start": 67.143,
+			"end": 67.443
+		},
+		{
+			"word": "the",
+			"start": 67.443,
+			"end": 67.53
+		},
+		{
+			"word": "course,",
+			"start": 67.53,
+			"end": 68.23
+		},
+		{
+			"word": "you",
+			"start": 68.23,
+			"end": 68.355
+		},
+		{
+			"word": "can",
+			"start": 68.355,
+			"end": 68.48
+		},
+		{
+			"word": "participate",
+			"start": 68.48,
+			"end": 69.23
+		},
+		{
+			"word": "in",
+			"start": 69.23,
+			"end": 69.367
+		},
+		{
+			"word": "all",
+			"start": 69.367,
+			"end": 69.593
+		},
+		{
+			"word": "the",
+			"start": 69.593,
+			"end": 69.693
+		},
+		{
+			"word": "challenges",
+			"start": 69.693,
+			"end": 70.418
+		},
+		{
+			"word": "and",
+			"start": 70.418,
+			"end": 70.593
+		},
+		{
+			"word": "do",
+			"start": 70.593,
+			"end": 70.805
+		},
+		{
+			"word": "assignments",
+			"start": 70.805,
+			"end": 71.38
+		},
+		{
+			"word": "if",
+			"start": 71.38,
+			"end": 71.505
+		},
+		{
+			"word": "you",
+			"start": 71.505,
+			"end": 71.643
+		},
+		{
+			"word": "want,",
+			"start": 71.643,
+			"end": 72.355
+		},
+		{
+			"word": "and",
+			"start": 72.355,
+			"end": 72.48
+		},
+		{
+			"word": "you",
+			"start": 72.48,
+			"end": 72.58,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "don't",
+			"start": 72.58,
+			"end": 72.78,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "need",
+			"start": 72.78,
+			"end": 73.43,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "to",
+			"start": 74.125,
+			"end": 74.25,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "notify",
+			"start": 74.25,
+			"end": 74.75,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "us.",
+			"start": 74.75,
+			"end": 75.45,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "The",
+			"start": 75.92,
+			"end": 76.033,
+			"paragraphBreak": true
+		},
+		{
+			"word": "certification",
+			"start": 76.033,
+			"end": 76.745
+		},
+		{
+			"word": "process",
+			"start": 76.745,
+			"end": 77.495
+		},
+		{
+			"word": "is",
+			"start": 77.495,
+			"end": 77.67
+		},
+		{
+			"word": "completely",
+			"start": 77.67,
+			"end": 78.233,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "free:",
+			"start": 78.233,
+			"end": 78.97,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "To",
+			"start": 79.465,
+			"end": 79.565,
+			"style": {
+				"italic": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "get",
+			"start": 79.565,
+			"end": 79.727,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "a",
+			"start": 79.727,
+			"end": 79.828,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "certification",
+			"start": 79.828,
+			"end": 80.69,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "for",
+			"start": 80.69,
+			"end": 80.815,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "fundamentals:",
+			"start": 80.815,
+			"end": 82.003,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "you",
+			"start": 82.003,
+			"end": 82.165
+		},
+		{
+			"word": "need",
+			"start": 82.165,
+			"end": 82.39
+		},
+		{
+			"word": "to",
+			"start": 82.39,
+			"end": 82.49
+		},
+		{
+			"word": "complete",
+			"start": 82.49,
+			"end": 82.965
+		},
+		{
+			"word": "Unit",
+			"start": 82.965,
+			"end": 83.365
+		},
+		{
+			"word": "1",
+			"start": 83.365,
+			"end": 83.528
+		},
+		{
+			"word": "of",
+			"start": 83.528,
+			"end": 83.602
+		},
+		{
+			"word": "the",
+			"start": 83.602,
+			"end": 83.69
+		},
+		{
+			"word": "course.",
+			"start": 83.69,
+			"end": 84.69
+		},
+		{
+			"word": "This",
+			"start": 84.69,
+			"end": 85.053
+		},
+		{
+			"word": "is",
+			"start": 85.053,
+			"end": 85.215
+		},
+		{
+			"word": "intended",
+			"start": 85.215,
+			"end": 85.74
+		},
+		{
+			"word": "for",
+			"start": 85.74,
+			"end": 85.865
+		},
+		{
+			"word": "students",
+			"start": 85.865,
+			"end": 86.34
+		},
+		{
+			"word": "that",
+			"start": 86.34,
+			"end": 86.49
+		},
+		{
+			"word": "want",
+			"start": 86.49,
+			"end": 86.678
+		},
+		{
+			"word": "to",
+			"start": 86.678,
+			"end": 86.79
+		},
+		{
+			"word": "understand",
+			"start": 86.79,
+			"end": 87.415
+		},
+		{
+			"word": "instruction",
+			"start": 87.415,
+			"end": 88.128
+		},
+		{
+			"word": "tuning",
+			"start": 88.128,
+			"end": 88.465
+		},
+		{
+			"word": "basics",
+			"start": 88.465,
+			"end": 89.278
+		},
+		{
+			"word": "without",
+			"start": 89.278,
+			"end": 89.615
+		},
+		{
+			"word": "building",
+			"start": 89.615,
+			"end": 90.04
+		},
+		{
+			"word": "advanced",
+			"start": 90.04,
+			"end": 90.615
+		},
+		{
+			"word": "applications.",
+			"start": 90.615,
+			"end": 91.865
+		},
+		{
+			"word": "To",
+			"start": 92.36,
+			"end": 92.46,
+			"style": {
+				"italic": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "get",
+			"start": 92.46,
+			"end": 92.598,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "a",
+			"start": 92.598,
+			"end": 92.66,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "certificate",
+			"start": 92.66,
+			"end": 93.285,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "of",
+			"start": 93.285,
+			"end": 93.41,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "completion:",
+			"start": 93.41,
+			"end": 94.548,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "you",
+			"start": 94.548,
+			"end": 94.71
+		},
+		{
+			"word": "need",
+			"start": 94.71,
+			"end": 94.935
+		},
+		{
+			"word": "to",
+			"start": 94.935,
+			"end": 95.035
+		},
+		{
+			"word": "complete",
+			"start": 95.035,
+			"end": 95.497
+		},
+		{
+			"word": "all",
+			"start": 95.497,
+			"end": 95.76
+		},
+		{
+			"word": "course",
+			"start": 95.76,
+			"end": 96.048
+		},
+		{
+			"word": "units",
+			"start": 96.048,
+			"end": 96.66
+		},
+		{
+			"word": "and",
+			"start": 96.66,
+			"end": 96.848
+		},
+		{
+			"word": "submit",
+			"start": 96.848,
+			"end": 97.185
+		},
+		{
+			"word": "a",
+			"start": 97.185,
+			"end": 97.298
+		},
+		{
+			"word": "final",
+			"start": 97.298,
+			"end": 97.66
+		},
+		{
+			"word": "project.",
+			"start": 97.66,
+			"end": 98.785
+		},
+		{
+			"word": "This",
+			"start": 98.785,
+			"end": 99.11
+		},
+		{
+			"word": "is",
+			"start": 99.11,
+			"end": 99.235
+		},
+		{
+			"word": "intended",
+			"start": 99.235,
+			"end": 99.76
+		},
+		{
+			"word": "for",
+			"start": 99.76,
+			"end": 99.885
+		},
+		{
+			"word": "students",
+			"start": 99.885,
+			"end": 100.36
+		},
+		{
+			"word": "that",
+			"start": 100.36,
+			"end": 100.51
+		},
+		{
+			"word": "want",
+			"start": 100.51,
+			"end": 100.697
+		},
+		{
+			"word": "to",
+			"start": 100.697,
+			"end": 100.81
+		},
+		{
+			"word": "demonstrate",
+			"start": 100.81,
+			"end": 101.473
+		},
+		{
+			"word": "mastery",
+			"start": 101.473,
+			"end": 102.11
+		},
+		{
+			"word": "of",
+			"start": 102.11,
+			"end": 102.247
+		},
+		{
+			"word": "fine-tuning",
+			"start": 102.247,
+			"end": 102.885
+		},
+		{
+			"word": "techniques.",
+			"start": 102.885,
+			"end": 103.86
+		}
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 252
+	},
+	"groupId": "welcome-to-the-fine-tuning-course",
+	"groupTitle": "Welcome to the Fine-Tuning Course",
+	"isFirstInGroup": false,
+	"audioFile": "welcome-to-the-fine-tuning-course-03.5e9910ad.webm"
+}

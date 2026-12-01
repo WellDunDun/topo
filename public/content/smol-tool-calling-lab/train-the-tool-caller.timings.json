@@ -1,0 +1,757 @@
+{
+	"wordTimings": [
+		{
+			"index": 0,
+			"word": "Train",
+			"start": 0.275,
+			"end": 0.513
+		},
+		{
+			"index": 1,
+			"word": "a",
+			"start": 0.513,
+			"end": 0.575
+		},
+		{
+			"index": 2,
+			"word": "tool-calling",
+			"start": 0.575,
+			"end": 1.15
+		},
+		{
+			"index": 3,
+			"word": "adapter",
+			"start": 1.15,
+			"end": 1.85
+		},
+		{
+			"index": 4,
+			"word": "The",
+			"start": 2.52,
+			"end": 2.62
+		},
+		{
+			"index": 5,
+			"word": "locked",
+			"start": 2.62,
+			"end": 2.97
+		},
+		{
+			"index": 6,
+			"word": "exercise",
+			"start": 2.97,
+			"end": 3.708
+		},
+		{
+			"index": 7,
+			"word": "trains",
+			"start": 3.708,
+			"end": 4.07
+		},
+		{
+			"index": 8,
+			"word": "a",
+			"start": 4.07,
+			"end": 4.183
+		},
+		{
+			"index": 9,
+			"word": "LoRA",
+			"start": 4.183,
+			"end": 4.595
+		},
+		{
+			"index": 10,
+			"word": "adapter",
+			"start": 4.595,
+			"end": 5.07
+		},
+		{
+			"index": 11,
+			"word": "on",
+			"start": 5.07,
+			"end": 5.183
+		},
+		{
+			"index": 12,
+			"word": "examples",
+			"start": 5.183,
+			"end": 5.783
+		},
+		{
+			"index": 13,
+			"word": "of",
+			"start": 5.783,
+			"end": 5.858
+		},
+		{
+			"index": 14,
+			"word": "the",
+			"start": 5.858,
+			"end": 5.945
+		},
+		{
+			"index": 15,
+			"word": "right",
+			"start": 5.945,
+			"end": 6.22
+		},
+		{
+			"index": 16,
+			"word": "call.",
+			"start": 6.22,
+			"end": 7.108
+		},
+		{
+			"index": 17,
+			"word": "The",
+			"start": 7.108,
+			"end": 7.245
+		},
+		{
+			"index": 18,
+			"word": "script",
+			"start": 7.245,
+			"end": 7.633
+		},
+		{
+			"index": 19,
+			"word": "saves",
+			"start": 7.633,
+			"end": 7.983
+		},
+		{
+			"index": 20,
+			"word": "the",
+			"start": 7.983,
+			"end": 8.07
+		},
+		{
+			"index": 21,
+			"word": "adapter,",
+			"start": 8.07,
+			"end": 8.883
+		},
+		{
+			"index": 22,
+			"word": "loads",
+			"start": 8.883,
+			"end": 9.233
+		},
+		{
+			"index": 23,
+			"word": "it",
+			"start": 9.233,
+			"end": 9.32
+		},
+		{
+			"index": 24,
+			"word": "again,",
+			"start": 9.32,
+			"end": 10.045
+		},
+		{
+			"index": 25,
+			"word": "and",
+			"start": 10.045,
+			"end": 10.183
+		},
+		{
+			"index": 26,
+			"word": "runs",
+			"start": 10.183,
+			"end": 10.57
+		},
+		{
+			"index": 27,
+			"word": "the",
+			"start": 10.57,
+			"end": 10.708
+		},
+		{
+			"index": 28,
+			"word": "same",
+			"start": 10.708,
+			"end": 11.045
+		},
+		{
+			"index": 29,
+			"word": "held-out",
+			"start": 11.045,
+			"end": 11.433
+		},
+		{
+			"index": 30,
+			"word": "requests.",
+			"start": 11.433,
+			"end": 12.52
+		},
+		{
+			"index": 31,
+			"word": "Read",
+			"start": 12.52,
+			"end": 12.845
+		},
+		{
+			"index": 32,
+			"word": "the",
+			"start": 12.845,
+			"end": 12.945
+		},
+		{
+			"index": 33,
+			"word": "raw",
+			"start": 12.945,
+			"end": 13.17
+		},
+		{
+			"index": 34,
+			"word": "outputs",
+			"start": 13.17,
+			"end": 13.907
+		},
+		{
+			"index": 35,
+			"word": "and",
+			"start": 13.907,
+			"end": 14.032
+		},
+		{
+			"index": 36,
+			"word": "evaluate",
+			"start": 14.032,
+			"end": 14.57
+		},
+		{
+			"index": 37,
+			"word": "whether",
+			"start": 14.57,
+			"end": 14.782
+		},
+		{
+			"index": 38,
+			"word": "mistakes",
+			"start": 14.782,
+			"end": 15.32
+		},
+		{
+			"index": 39,
+			"word": "are",
+			"start": 15.32,
+			"end": 15.445
+		},
+		{
+			"index": 40,
+			"word": "in",
+			"start": 15.445,
+			"end": 15.608
+		},
+		{
+			"index": 41,
+			"word": "tool",
+			"start": 15.608,
+			"end": 15.907
+		},
+		{
+			"index": 42,
+			"word": "choice,",
+			"start": 15.907,
+			"end": 16.47
+		},
+		{
+			"index": 43,
+			"word": "argument",
+			"start": 16.47,
+			"end": 17.295
+		},
+		{
+			"index": 44,
+			"word": "extraction,",
+			"start": 17.89,
+			"end": 18.74
+		},
+		{
+			"index": 45,
+			"word": "or",
+			"start": 18.74,
+			"end": 18.865
+		},
+		{
+			"index": 46,
+			"word": "knowing",
+			"start": 18.865,
+			"end": 19.178
+		},
+		{
+			"index": 47,
+			"word": "when",
+			"start": 19.178,
+			"end": 19.315
+		},
+		{
+			"index": 48,
+			"word": "to",
+			"start": 19.315,
+			"end": 19.465
+		},
+		{
+			"index": 49,
+			"word": "abstain.",
+			"start": 19.465,
+			"end": 20.415
+		},
+		{
+			"index": 50,
+			"word": "If",
+			"start": 20.885,
+			"end": 21.035
+		},
+		{
+			"index": 51,
+			"word": "you",
+			"start": 21.035,
+			"end": 21.21
+		},
+		{
+			"index": 52,
+			"word": "change",
+			"start": 21.21,
+			"end": 21.598
+		},
+		{
+			"index": 53,
+			"word": "the",
+			"start": 21.598,
+			"end": 21.71
+		},
+		{
+			"index": 54,
+			"word": "examples",
+			"start": 21.71,
+			"end": 22.335
+		},
+		{
+			"index": 55,
+			"word": "after",
+			"start": 22.335,
+			"end": 22.648
+		},
+		{
+			"index": 56,
+			"word": "seeing",
+			"start": 22.648,
+			"end": 22.985
+		},
+		{
+			"index": 57,
+			"word": "these",
+			"start": 22.985,
+			"end": 23.21
+		},
+		{
+			"index": 58,
+			"word": "results,",
+			"start": 23.21,
+			"end": 24.098
+		},
+		{
+			"index": 59,
+			"word": "set",
+			"start": 24.098,
+			"end": 24.298
+		},
+		{
+			"index": 60,
+			"word": "aside",
+			"start": 24.298,
+			"end": 24.723
+		},
+		{
+			"index": 61,
+			"word": "new",
+			"start": 24.723,
+			"end": 24.91
+		},
+		{
+			"index": 62,
+			"word": "requests",
+			"start": 24.91,
+			"end": 25.535
+		},
+		{
+			"index": 63,
+			"word": "for",
+			"start": 25.535,
+			"end": 25.66
+		},
+		{
+			"index": 64,
+			"word": "your",
+			"start": 25.66,
+			"end": 25.823
+		},
+		{
+			"index": 65,
+			"word": "final",
+			"start": 25.823,
+			"end": 26.223
+		},
+		{
+			"index": 66,
+			"word": "check.",
+			"start": 26.223,
+			"end": 27.173
+		},
+		{
+			"index": 67,
+			"word": "Include",
+			"start": 27.173,
+			"end": 27.585
+		},
+		{
+			"index": 68,
+			"word": "both",
+			"start": 27.585,
+			"end": 27.898
+		},
+		{
+			"index": 69,
+			"word": "easy",
+			"start": 27.898,
+			"end": 28.235
+		},
+		{
+			"index": 70,
+			"word": "cases",
+			"start": 28.235,
+			"end": 29.073
+		},
+		{
+			"index": 71,
+			"word": "and",
+			"start": 29.073,
+			"end": 29.248
+		},
+		{
+			"index": 72,
+			"word": "the",
+			"start": 29.248,
+			"end": 29.348
+		},
+		{
+			"index": 73,
+			"word": "kinds",
+			"start": 29.348,
+			"end": 29.673
+		},
+		{
+			"index": 74,
+			"word": "of",
+			"start": 29.673,
+			"end": 29.76
+		},
+		{
+			"index": 75,
+			"word": "ambiguity",
+			"start": 29.76,
+			"end": 30.448
+		},
+		{
+			"index": 76,
+			"word": "you",
+			"start": 30.448,
+			"end": 30.61
+		},
+		{
+			"index": 77,
+			"word": "expect",
+			"start": 30.61,
+			"end": 31.085
+		},
+		{
+			"index": 78,
+			"word": "to",
+			"start": 31.085,
+			"end": 31.21
+		},
+		{
+			"index": 79,
+			"word": "see",
+			"start": 31.21,
+			"end": 31.435
+		},
+		{
+			"index": 80,
+			"word": "in",
+			"start": 31.435,
+			"end": 31.56
+		},
+		{
+			"index": 81,
+			"word": "practice.",
+			"start": 31.56,
+			"end": 32.585
+		},
+		{
+			"index": 82,
+			"word": "Supervised",
+			"start": 33.105,
+			"end": 33.73
+		},
+		{
+			"index": 83,
+			"word": "tuning",
+			"start": 33.73,
+			"end": 34.168
+		},
+		{
+			"index": 84,
+			"word": "needs",
+			"start": 34.168,
+			"end": 34.455
+		},
+		{
+			"index": 85,
+			"word": "example",
+			"start": 34.455,
+			"end": 34.98
+		},
+		{
+			"index": 86,
+			"word": "calls.",
+			"start": 34.98,
+			"end": 35.918
+		},
+		{
+			"index": 87,
+			"word": "Preference",
+			"start": 35.918,
+			"end": 36.443
+		},
+		{
+			"index": 88,
+			"word": "tuning",
+			"start": 36.443,
+			"end": 37.105
+		},
+		{
+			"index": 89,
+			"word": "needs",
+			"start": 37.105,
+			"end": 37.368
+		},
+		{
+			"index": 90,
+			"word": "a",
+			"start": 37.368,
+			"end": 37.43
+		},
+		{
+			"index": 91,
+			"word": "preferred",
+			"start": 37.43,
+			"end": 38.055
+		},
+		{
+			"index": 92,
+			"word": "and",
+			"start": 38.055,
+			"end": 38.18
+		},
+		{
+			"index": 93,
+			"word": "rejected",
+			"start": 38.18,
+			"end": 38.73
+		},
+		{
+			"index": 94,
+			"word": "answer",
+			"start": 38.73,
+			"end": 39.318
+		},
+		{
+			"index": 95,
+			"word": "for",
+			"start": 39.318,
+			"end": 39.443
+		},
+		{
+			"index": 96,
+			"word": "the",
+			"start": 39.443,
+			"end": 39.568
+		},
+		{
+			"index": 97,
+			"word": "same",
+			"start": 39.568,
+			"end": 39.83
+		},
+		{
+			"index": 98,
+			"word": "request.",
+			"start": 39.83,
+			"end": 40.993
+		},
+		{
+			"index": 99,
+			"word": "A",
+			"start": 40.993,
+			"end": 41.118
+		},
+		{
+			"index": 100,
+			"word": "stronger",
+			"start": 41.118,
+			"end": 41.63
+		},
+		{
+			"index": 101,
+			"word": "model",
+			"start": 41.63,
+			"end": 42.055
+		},
+		{
+			"index": 102,
+			"word": "can",
+			"start": 42.055,
+			"end": 42.205
+		},
+		{
+			"index": 103,
+			"word": "provide",
+			"start": 42.205,
+			"end": 42.63
+		},
+		{
+			"index": 104,
+			"word": "targets",
+			"start": 42.63,
+			"end": 43.13
+		},
+		{
+			"index": 105,
+			"word": "for",
+			"start": 43.13,
+			"end": 43.255
+		},
+		{
+			"index": 106,
+			"word": "distillation.",
+			"start": 43.255,
+			"end": 44.518
+		},
+		{
+			"index": 107,
+			"word": "A",
+			"start": 44.518,
+			"end": 44.63
+		},
+		{
+			"index": 108,
+			"word": "reliable",
+			"start": 44.63,
+			"end": 45.23
+		},
+		{
+			"index": 109,
+			"word": "reward",
+			"start": 45.23,
+			"end": 45.793
+		},
+		{
+			"index": 110,
+			"word": "or",
+			"start": 45.793,
+			"end": 45.968
+		},
+		{
+			"index": 111,
+			"word": "task",
+			"start": 45.968,
+			"end": 46.38
+		},
+		{
+			"index": 112,
+			"word": "verifier",
+			"start": 46.38,
+			"end": 47.143
+		},
+		{
+			"index": 113,
+			"word": "can",
+			"start": 47.143,
+			"end": 47.355
+		},
+		{
+			"index": 114,
+			"word": "support",
+			"start": 47.355,
+			"end": 47.78
+		},
+		{
+			"index": 115,
+			"word": "reinforcement",
+			"start": 47.78,
+			"end": 48.905
+		},
+		{
+			"index": 116,
+			"word": "learning.",
+			"start": 49.55,
+			"end": 50.175
+		},
+		{
+			"index": 117,
+			"word": "The",
+			"start": 50.175,
+			"end": 50.3
+		},
+		{
+			"index": 118,
+			"word": "linked",
+			"start": 50.3,
+			"end": 50.525
+		},
+		{
+			"index": 119,
+			"word": "lessons",
+			"start": 50.525,
+			"end": 50.938
+		},
+		{
+			"index": 120,
+			"word": "walk",
+			"start": 50.938,
+			"end": 51.225
+		},
+		{
+			"index": 121,
+			"word": "through",
+			"start": 51.225,
+			"end": 51.4
+		},
+		{
+			"index": 122,
+			"word": "those",
+			"start": 51.4,
+			"end": 51.625
+		},
+		{
+			"index": 123,
+			"word": "next",
+			"start": 51.625,
+			"end": 51.888
+		},
+		{
+			"index": 124,
+			"word": "steps.",
+			"start": 51.888,
+			"end": 52.7
+		}
+	],
+	"textHash": "3d623ec2f7d12dc4",
+	"wordCount": 125,
+	"source": "generated"
+}

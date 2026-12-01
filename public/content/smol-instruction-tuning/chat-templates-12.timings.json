@@ -1,0 +1,319 @@
+{
+	"wordTimings": [
+		{
+			"index": 0,
+			"word": "Generation",
+			"start": 0.3,
+			"end": 0.925
+		},
+		{
+			"index": 1,
+			"word": "Prompts:",
+			"start": 0.925,
+			"end": 1.6
+		},
+		{
+			"index": 2,
+			"word": "Controlling",
+			"start": 1.6,
+			"end": 2.275
+		},
+		{
+			"index": 3,
+			"word": "Model",
+			"start": 2.275,
+			"end": 2.613
+		},
+		{
+			"index": 4,
+			"word": "Behavior",
+			"start": 2.613,
+			"end": 3.4
+		},
+		{
+			"index": 5,
+			"word": "One",
+			"start": 4.07,
+			"end": 4.208
+		},
+		{
+			"index": 6,
+			"word": "of",
+			"start": 4.208,
+			"end": 4.283
+		},
+		{
+			"index": 7,
+			"word": "the",
+			"start": 4.283,
+			"end": 4.37
+		},
+		{
+			"index": 8,
+			"word": "most",
+			"start": 4.37,
+			"end": 4.645
+		},
+		{
+			"index": 9,
+			"word": "important",
+			"start": 4.645,
+			"end": 5.145
+		},
+		{
+			"index": 10,
+			"word": "concepts",
+			"start": 5.145,
+			"end": 5.77
+		},
+		{
+			"index": 11,
+			"word": "in",
+			"start": 5.77,
+			"end": 5.933
+		},
+		{
+			"index": 12,
+			"word": "chat",
+			"start": 5.933,
+			"end": 6.195
+		},
+		{
+			"index": 13,
+			"word": "templates",
+			"start": 6.195,
+			"end": 7.02
+		},
+		{
+			"index": 14,
+			"word": "is",
+			"start": 7.02,
+			"end": 7.195
+		},
+		{
+			"index": 15,
+			"word": "the",
+			"start": 7.195,
+			"end": 7.308
+		},
+		{
+			"index": 16,
+			"word": "generation",
+			"start": 7.308,
+			"end": 7.97
+		},
+		{
+			"index": 17,
+			"word": "prompt.",
+			"start": 7.97,
+			"end": 8.97
+		},
+		{
+			"index": 18,
+			"word": "This",
+			"start": 8.97,
+			"end": 9.22
+		},
+		{
+			"index": 19,
+			"word": "tells",
+			"start": 9.22,
+			"end": 9.52
+		},
+		{
+			"index": 20,
+			"word": "the",
+			"start": 9.52,
+			"end": 9.62
+		},
+		{
+			"index": 21,
+			"word": "model",
+			"start": 9.62,
+			"end": 10.07
+		},
+		{
+			"index": 22,
+			"word": "when",
+			"start": 10.07,
+			"end": 10.208
+		},
+		{
+			"index": 23,
+			"word": "it",
+			"start": 10.208,
+			"end": 10.295
+		},
+		{
+			"index": 24,
+			"word": "should",
+			"start": 10.295,
+			"end": 10.495
+		},
+		{
+			"index": 25,
+			"word": "start",
+			"start": 10.495,
+			"end": 10.833
+		},
+		{
+			"index": 26,
+			"word": "generating",
+			"start": 10.833,
+			"end": 11.47
+		},
+		{
+			"index": 27,
+			"word": "a",
+			"start": 11.47,
+			"end": 11.57
+		},
+		{
+			"index": 28,
+			"word": "response",
+			"start": 11.57,
+			"end": 12.27
+		},
+		{
+			"index": 29,
+			"word": "versus",
+			"start": 12.27,
+			"end": 12.77
+		},
+		{
+			"index": 30,
+			"word": "continuing",
+			"start": 12.77,
+			"end": 13.47
+		},
+		{
+			"index": 31,
+			"word": "existing",
+			"start": 13.47,
+			"end": 13.995
+		},
+		{
+			"index": 32,
+			"word": "text.",
+			"start": 13.995,
+			"end": 14.845
+		},
+		{
+			"index": 33,
+			"word": "Understanding",
+			"start": 15.34,
+			"end": 16.052
+		},
+		{
+			"index": 34,
+			"word": "add_generation_prompt",
+			"start": 16.052,
+			"end": 17.44
+		},
+		{
+			"index": 35,
+			"word": "The",
+			"start": 18.035,
+			"end": 18.173
+		},
+		{
+			"index": 36,
+			"word": "add_generation_prompt",
+			"start": 18.173,
+			"end": 19.41
+		},
+		{
+			"index": 37,
+			"word": "parameter",
+			"start": 19.41,
+			"end": 19.96
+		},
+		{
+			"index": 38,
+			"word": "controls",
+			"start": 19.96,
+			"end": 20.898
+		},
+		{
+			"index": 39,
+			"word": "whether",
+			"start": 20.898,
+			"end": 21.148
+		},
+		{
+			"index": 40,
+			"word": "the",
+			"start": 21.148,
+			"end": 21.248
+		},
+		{
+			"index": 41,
+			"word": "template",
+			"start": 21.248,
+			"end": 21.698
+		},
+		{
+			"index": 42,
+			"word": "adds",
+			"start": 21.698,
+			"end": 22.01
+		},
+		{
+			"index": 43,
+			"word": "tokens",
+			"start": 22.01,
+			"end": 22.873
+		},
+		{
+			"index": 44,
+			"word": "that",
+			"start": 22.873,
+			"end": 23.035
+		},
+		{
+			"index": 45,
+			"word": "indicate",
+			"start": 23.035,
+			"end": 23.473
+		},
+		{
+			"index": 46,
+			"word": "the",
+			"start": 23.473,
+			"end": 23.572
+		},
+		{
+			"index": 47,
+			"word": "start",
+			"start": 23.572,
+			"end": 23.96
+		},
+		{
+			"index": 48,
+			"word": "of",
+			"start": 23.96,
+			"end": 24.048
+		},
+		{
+			"index": 49,
+			"word": "a",
+			"start": 24.048,
+			"end": 24.11
+		},
+		{
+			"index": 50,
+			"word": "bot",
+			"start": 24.11,
+			"end": 24.348
+		},
+		{
+			"index": 51,
+			"word": "response:",
+			"start": 24.348,
+			"end": 25.31
+		}
+	],
+	"textHash": "447274093692d267",
+	"wordCount": 52,
+	"source": "generated"
+}

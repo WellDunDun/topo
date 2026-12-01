@@ -1,0 +1,547 @@
+{
+	"wordTimings": [
+		{
+			"index": 0,
+			"word": "Key",
+			"start": 0.325,
+			"end": 0.5
+		},
+		{
+			"index": 1,
+			"word": "Components:",
+			"start": 0.5,
+			"end": 1.575
+		},
+		{
+			"index": 2,
+			"word": "<|im_start|>",
+			"start": 2.095,
+			"end": 2.708
+		},
+		{
+			"index": 3,
+			"word": "and",
+			"start": 2.708,
+			"end": 2.883
+		},
+		{
+			"index": 4,
+			"word": "<|im_end|>:",
+			"start": 2.883,
+			"end": 3.895
+		},
+		{
+			"index": 5,
+			"word": "Special",
+			"start": 3.895,
+			"end": 4.32
+		},
+		{
+			"index": 6,
+			"word": "tokens",
+			"start": 4.32,
+			"end": 4.87
+		},
+		{
+			"index": 7,
+			"word": "that",
+			"start": 4.87,
+			"end": 5.02
+		},
+		{
+			"index": 8,
+			"word": "mark",
+			"start": 5.02,
+			"end": 5.258
+		},
+		{
+			"index": 9,
+			"word": "the",
+			"start": 5.258,
+			"end": 5.345
+		},
+		{
+			"index": 10,
+			"word": "beginning",
+			"start": 5.345,
+			"end": 5.895
+		},
+		{
+			"index": 11,
+			"word": "and",
+			"start": 5.895,
+			"end": 6.033
+		},
+		{
+			"index": 12,
+			"word": "end",
+			"start": 6.033,
+			"end": 6.283
+		},
+		{
+			"index": 13,
+			"word": "of",
+			"start": 6.283,
+			"end": 6.37
+		},
+		{
+			"index": 14,
+			"word": "each",
+			"start": 6.37,
+			"end": 6.595
+		},
+		{
+			"index": 15,
+			"word": "message",
+			"start": 6.595,
+			"end": 7.37
+		},
+		{
+			"index": 16,
+			"word": "Roles:",
+			"start": 8.015,
+			"end": 8.678
+		},
+		{
+			"index": 17,
+			"word": "system,",
+			"start": 8.678,
+			"end": 9.215
+		},
+		{
+			"index": 18,
+			"word": "user,",
+			"start": 9.215,
+			"end": 9.665
+		},
+		{
+			"index": 19,
+			"word": "assistant",
+			"start": 9.665,
+			"end": 10.24
+		},
+		{
+			"index": 20,
+			"word": "(and",
+			"start": 10.24,
+			"end": 10.403
+		},
+		{
+			"index": 21,
+			"word": "tool",
+			"start": 10.403,
+			"end": 10.74
+		},
+		{
+			"index": 22,
+			"word": "for",
+			"start": 10.74,
+			"end": 10.865
+		},
+		{
+			"index": 23,
+			"word": "function",
+			"start": 10.865,
+			"end": 11.265
+		},
+		{
+			"index": 24,
+			"word": "calling)",
+			"start": 11.265,
+			"end": 12.14
+		},
+		{
+			"index": 25,
+			"word": "Content:",
+			"start": 12.635,
+			"end": 13.46
+		},
+		{
+			"index": 26,
+			"word": "The",
+			"start": 13.46,
+			"end": 13.622
+		},
+		{
+			"index": 27,
+			"word": "actual",
+			"start": 13.622,
+			"end": 14.01
+		},
+		{
+			"index": 28,
+			"word": "message",
+			"start": 14.01,
+			"end": 14.385
+		},
+		{
+			"index": 29,
+			"word": "text",
+			"start": 14.385,
+			"end": 14.76
+		},
+		{
+			"index": 30,
+			"word": "between",
+			"start": 14.76,
+			"end": 15.048
+		},
+		{
+			"index": 31,
+			"word": "the",
+			"start": 15.048,
+			"end": 15.135
+		},
+		{
+			"index": 32,
+			"word": "role",
+			"start": 15.135,
+			"end": 15.435
+		},
+		{
+			"index": 33,
+			"word": "declaration",
+			"start": 15.435,
+			"end": 16.273
+		},
+		{
+			"index": 34,
+			"word": "and",
+			"start": 16.273,
+			"end": 16.447
+		},
+		{
+			"index": 35,
+			"word": "<|im_end|>",
+			"start": 16.447,
+			"end": 17.285
+		},
+		{
+			"index": 36,
+			"word": "Dual-Mode",
+			"start": 17.98,
+			"end": 18.53
+		},
+		{
+			"index": 37,
+			"word": "Reasoning",
+			"start": 18.53,
+			"end": 18.955
+		},
+		{
+			"index": 38,
+			"word": "Support",
+			"start": 18.955,
+			"end": 19.655
+		},
+		{
+			"index": 39,
+			"word": "SmolLM3's",
+			"start": 20.3,
+			"end": 21.688
+		},
+		{
+			"index": 40,
+			"word": "is",
+			"start": 21.688,
+			"end": 21.825
+		},
+		{
+			"index": 41,
+			"word": "a",
+			"start": 21.825,
+			"end": 21.938
+		},
+		{
+			"index": 42,
+			"word": "new",
+			"start": 21.938,
+			"end": 22.138
+		},
+		{
+			"index": 43,
+			"word": "category",
+			"start": 22.138,
+			"end": 22.725
+		},
+		{
+			"index": 44,
+			"word": "of",
+			"start": 22.725,
+			"end": 22.85
+		},
+		{
+			"index": 45,
+			"word": "models",
+			"start": 22.85,
+			"end": 23.325
+		},
+		{
+			"index": 46,
+			"word": "that",
+			"start": 23.325,
+			"end": 23.475
+		},
+		{
+			"index": 47,
+			"word": "can",
+			"start": 23.475,
+			"end": 23.65
+		},
+		{
+			"index": 48,
+			"word": "reason,",
+			"start": 23.65,
+			"end": 24.275
+		},
+		{
+			"index": 49,
+			"word": "or",
+			"start": 24.275,
+			"end": 24.425
+		},
+		{
+			"index": 50,
+			"word": "not.",
+			"start": 24.425,
+			"end": 25.2
+		},
+		{
+			"index": 51,
+			"word": "It",
+			"start": 25.2,
+			"end": 25.338
+		},
+		{
+			"index": 52,
+			"word": "enables",
+			"start": 25.338,
+			"end": 25.8
+		},
+		{
+			"index": 53,
+			"word": "this",
+			"start": 25.8,
+			"end": 26.025
+		},
+		{
+			"index": 54,
+			"word": "feature",
+			"start": 26.025,
+			"end": 26.45
+		},
+		{
+			"index": 55,
+			"word": "through",
+			"start": 26.45,
+			"end": 26.663
+		},
+		{
+			"index": 56,
+			"word": "special",
+			"start": 26.663,
+			"end": 27.138
+		},
+		{
+			"index": 57,
+			"word": "formatting",
+			"start": 27.138,
+			"end": 27.825
+		},
+		{
+			"index": 58,
+			"word": "and",
+			"start": 27.825,
+			"end": 27.963
+		},
+		{
+			"index": 59,
+			"word": "a",
+			"start": 27.963,
+			"end": 28.025
+		},
+		{
+			"index": 60,
+			"word": "parameter.",
+			"start": 28.025,
+			"end": 29.175
+		},
+		{
+			"index": 61,
+			"word": "If",
+			"start": 29.175,
+			"end": 29.338
+		},
+		{
+			"index": 62,
+			"word": "the",
+			"start": 29.338,
+			"end": 29.425
+		},
+		{
+			"index": 63,
+			"word": "parameter",
+			"start": 29.425,
+			"end": 30.025
+		},
+		{
+			"index": 64,
+			"word": "is",
+			"start": 30.025,
+			"end": 30.15
+		},
+		{
+			"index": 65,
+			"word": "set",
+			"start": 30.15,
+			"end": 30.375
+		},
+		{
+			"index": 66,
+			"word": "to",
+			"start": 30.375,
+			"end": 30.513
+		},
+		{
+			"index": 67,
+			"word": "think,",
+			"start": 30.513,
+			"end": 31.125
+		},
+		{
+			"index": 68,
+			"word": "the",
+			"start": 31.125,
+			"end": 31.25
+		},
+		{
+			"index": 69,
+			"word": "model",
+			"start": 31.25,
+			"end": 31.6
+		},
+		{
+			"index": 70,
+			"word": "will",
+			"start": 31.6,
+			"end": 31.8
+		},
+		{
+			"index": 71,
+			"word": "show",
+			"start": 31.8,
+			"end": 32.1
+		},
+		{
+			"index": 72,
+			"word": "its",
+			"start": 32.1,
+			"end": 32.313
+		},
+		{
+			"index": 73,
+			"word": "reasoning",
+			"start": 32.313,
+			"end": 32.775
+		},
+		{
+			"index": 74,
+			"word": "process.",
+			"start": 32.775,
+			"end": 33.85
+		},
+		{
+			"index": 75,
+			"word": "This",
+			"start": 33.85,
+			"end": 34.188
+		},
+		{
+			"index": 76,
+			"word": "is",
+			"start": 34.188,
+			"end": 34.35
+		},
+		{
+			"index": 77,
+			"word": "communicated",
+			"start": 34.35,
+			"end": 35.025
+		},
+		{
+			"index": 78,
+			"word": "to",
+			"start": 35.025,
+			"end": 35.15
+		},
+		{
+			"index": 79,
+			"word": "the",
+			"start": 35.15,
+			"end": 35.625
+		},
+		{
+			"index": 80,
+			"word": "model",
+			"start": 36.445,
+			"end": 36.808
+		},
+		{
+			"index": 81,
+			"word": "through",
+			"start": 36.808,
+			"end": 37.008
+		},
+		{
+			"index": 82,
+			"word": "the",
+			"start": 37.008,
+			"end": 37.133
+		},
+		{
+			"index": 83,
+			"word": "thinking",
+			"start": 37.133,
+			"end": 37.495
+		},
+		{
+			"index": 84,
+			"word": "token.",
+			"start": 37.495,
+			"end": 38.345
+		},
+		{
+			"index": 85,
+			"word": "**Standard",
+			"start": 38.84,
+			"end": 39.24
+		},
+		{
+			"index": 86,
+			"word": "Mode",
+			"start": 39.24,
+			"end": 39.527
+		},
+		{
+			"index": 87,
+			"word": "(",
+			"start": 39.527,
+			"end": 39.578
+		},
+		{
+			"index": 88,
+			"word": "no_think",
+			"start": 39.578,
+			"end": 40.152
+		},
+		{
+			"index": 89,
+			"word": "):**",
+			"start": 40.152,
+			"end": 40.965
+		}
+	],
+	"textHash": "4e234f310c646732",
+	"wordCount": 90,
+	"source": "generated"
+}

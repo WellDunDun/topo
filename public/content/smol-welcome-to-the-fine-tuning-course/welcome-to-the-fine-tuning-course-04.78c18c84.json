@@ -1,0 +1,1132 @@
+{
+	"id": "welcome-to-the-fine-tuning-course-04",
+	"title": "What is the recommended pace?",
+	"text": "What is the recommended pace? Each chapter in this course is designed to be completed in 1 week, with approximately 3-4 hours of work per week. Since there's a deadline, we provide you a recommended pace: How to get the most out of the course? To get the most out of the course, we have some advice: Join study groups in Discord: Studying in groups is always easier. To do that, you need to join our discord server and verify your account. Do the quizzes and assignments: The best way to learn is through hands-on practice and self-assessment. Define a schedule to stay in sync: You can use our recommended pace schedule below or create yours. Who are we About the authors: Ben Burtenshaw Ben is a Machine Learning Engineer at Hugging Face who focuses on building LLM applications, with post training and agentic approaches. Follow Ben on the Hub to see his latest projects. Acknowledgments We would like to extend our gratitude to the following individuals and partners for their invaluable contributions and support: Hugging Face Transformers TRL (Transformer Reinforcement Learning) PEFT (Parameter-Efficient Fine-Tuning)",
+	"code": "",
+	"resources": [
+		{
+			"label": "Fine-Tuning Course thumbnail",
+			"url": "https://github.com/huggingface/smol-course/blob/rerelease-chapter-1/schedule.png?raw=true"
+		},
+		{
+			"label": "Join study groups in Discord",
+			"url": "https://discord.gg/UrrTSsSyjb"
+		},
+		{
+			"label": "Course advice",
+			"url": "https://huggingface.co/datasets/mcp-course/images/resolve/main/unit0/3.png"
+		},
+		{
+			"label": "Follow Ben on the Hub",
+			"url": "https://huggingface.co/burtenshaw"
+		},
+		{
+			"label": "Hugging Face Transformers",
+			"url": "https://huggingface.co/docs/transformers"
+		},
+		{
+			"label": "TRL (Transformer Reinforcement Learning)",
+			"url": "https://huggingface.co/docs/trl"
+		},
+		{
+			"label": "PEFT (Parameter-Efficient Fine-Tuning)",
+			"url": "https://huggingface.co/docs/peft"
+		}
+	],
+	"contentHash": "5731e74a8fe872e4",
+	"wordTimings": [
+		{
+			"word": "What",
+			"start": 0.3,
+			"end": 0.475,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "is",
+			"start": 0.475,
+			"end": 0.613,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "the",
+			"start": 0.613,
+			"end": 0.725,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "recommended",
+			"start": 0.725,
+			"end": 1.3,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "pace?",
+			"start": 1.3,
+			"end": 2.05,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Each",
+			"start": 2.545,
+			"end": 2.833,
+			"paragraphBreak": true
+		},
+		{
+			"word": "chapter",
+			"start": 2.833,
+			"end": 3.27
+		},
+		{
+			"word": "in",
+			"start": 3.27,
+			"end": 3.358
+		},
+		{
+			"word": "this",
+			"start": 3.358,
+			"end": 3.52
+		},
+		{
+			"word": "course",
+			"start": 3.52,
+			"end": 4.082
+		},
+		{
+			"word": "is",
+			"start": 4.082,
+			"end": 4.245
+		},
+		{
+			"word": "designed",
+			"start": 4.245,
+			"end": 4.683
+		},
+		{
+			"word": "to",
+			"start": 4.683,
+			"end": 4.758,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "be",
+			"start": 4.758,
+			"end": 4.87,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "completed",
+			"start": 4.87,
+			"end": 5.445,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "in",
+			"start": 5.445,
+			"end": 5.595,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "1",
+			"start": 5.595,
+			"end": 5.82,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "week,",
+			"start": 5.82,
+			"end": 6.495,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "with",
+			"start": 6.495,
+			"end": 6.633,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "approximately",
+			"start": 6.633,
+			"end": 7.408,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "3-4",
+			"start": 7.408,
+			"end": 7.908,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "hours",
+			"start": 7.908,
+			"end": 8.308,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "of",
+			"start": 8.308,
+			"end": 8.395,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "work",
+			"start": 8.395,
+			"end": 8.645,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "per",
+			"start": 8.645,
+			"end": 8.845,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "week.",
+			"start": 8.845,
+			"end": 9.545,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Since",
+			"start": 10.065,
+			"end": 10.29,
+			"paragraphBreak": true
+		},
+		{
+			"word": "there's",
+			"start": 10.29,
+			"end": 10.478
+		},
+		{
+			"word": "a",
+			"start": 10.478,
+			"end": 10.578
+		},
+		{
+			"word": "deadline,",
+			"start": 10.578,
+			"end": 11.415
+		},
+		{
+			"word": "we",
+			"start": 11.415,
+			"end": 11.565
+		},
+		{
+			"word": "provide",
+			"start": 11.565,
+			"end": 11.94
+		},
+		{
+			"word": "you",
+			"start": 11.94,
+			"end": 12.09
+		},
+		{
+			"word": "a",
+			"start": 12.09,
+			"end": 12.19
+		},
+		{
+			"word": "recommended",
+			"start": 12.19,
+			"end": 12.765
+		},
+		{
+			"word": "pace:",
+			"start": 12.765,
+			"end": 13.54
+		},
+		{
+			"word": "How",
+			"start": 14.035,
+			"end": 14.223,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "to",
+			"start": 14.223,
+			"end": 14.31,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "get",
+			"start": 14.31,
+			"end": 14.473,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "the",
+			"start": 14.473,
+			"end": 14.56,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "most",
+			"start": 14.56,
+			"end": 14.873,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "out",
+			"start": 14.873,
+			"end": 14.998,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "of",
+			"start": 14.998,
+			"end": 15.073,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "the",
+			"start": 15.073,
+			"end": 15.16,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "course?",
+			"start": 15.16,
+			"end": 15.935,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "To",
+			"start": 16.43,
+			"end": 16.53,
+			"paragraphBreak": true
+		},
+		{
+			"word": "get",
+			"start": 16.53,
+			"end": 16.693
+		},
+		{
+			"word": "the",
+			"start": 16.693,
+			"end": 16.78
+		},
+		{
+			"word": "most",
+			"start": 16.78,
+			"end": 17.018
+		},
+		{
+			"word": "out",
+			"start": 17.018,
+			"end": 17.143
+		},
+		{
+			"word": "of",
+			"start": 17.143,
+			"end": 17.218
+		},
+		{
+			"word": "the",
+			"start": 17.218,
+			"end": 17.305
+		},
+		{
+			"word": "course,",
+			"start": 17.305,
+			"end": 17.88
+		},
+		{
+			"word": "we",
+			"start": 17.88,
+			"end": 18.005
+		},
+		{
+			"word": "have",
+			"start": 18.005,
+			"end": 18.23
+		},
+		{
+			"word": "some",
+			"start": 18.23,
+			"end": 18.368
+		},
+		{
+			"word": "advice:",
+			"start": 18.368,
+			"end": 19.28
+		},
+		{
+			"word": "Join",
+			"start": 19.825,
+			"end": 20.125,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "study",
+			"start": 20.125,
+			"end": 20.438
+		},
+		{
+			"word": "groups",
+			"start": 20.438,
+			"end": 20.825
+		},
+		{
+			"word": "in",
+			"start": 20.825,
+			"end": 20.975
+		},
+		{
+			"word": "Discord:",
+			"start": 20.975,
+			"end": 21.863
+		},
+		{
+			"word": "Studying",
+			"start": 21.863,
+			"end": 22.325
+		},
+		{
+			"word": "in",
+			"start": 22.325,
+			"end": 22.475
+		},
+		{
+			"word": "groups",
+			"start": 22.475,
+			"end": 22.913
+		},
+		{
+			"word": "is",
+			"start": 22.913,
+			"end": 23.088
+		},
+		{
+			"word": "always",
+			"start": 23.088,
+			"end": 23.513
+		},
+		{
+			"word": "easier.",
+			"start": 23.513,
+			"end": 24.488
+		},
+		{
+			"word": "To",
+			"start": 24.488,
+			"end": 24.625
+		},
+		{
+			"word": "do",
+			"start": 24.625,
+			"end": 24.8
+		},
+		{
+			"word": "that,",
+			"start": 24.8,
+			"end": 25.4
+		},
+		{
+			"word": "you",
+			"start": 25.4,
+			"end": 25.5
+		},
+		{
+			"word": "need",
+			"start": 25.5,
+			"end": 25.7
+		},
+		{
+			"word": "to",
+			"start": 25.7,
+			"end": 25.838
+		},
+		{
+			"word": "join",
+			"start": 25.838,
+			"end": 26.088
+		},
+		{
+			"word": "our",
+			"start": 26.088,
+			"end": 26.225
+		},
+		{
+			"word": "discord",
+			"start": 26.225,
+			"end": 26.7
+		},
+		{
+			"word": "server",
+			"start": 26.7,
+			"end": 27.113
+		},
+		{
+			"word": "and",
+			"start": 27.113,
+			"end": 27.25
+		},
+		{
+			"word": "verify",
+			"start": 27.25,
+			"end": 27.75
+		},
+		{
+			"word": "your",
+			"start": 27.75,
+			"end": 27.9
+		},
+		{
+			"word": "account.",
+			"start": 27.9,
+			"end": 28.775
+		},
+		{
+			"word": "Do",
+			"start": 29.27,
+			"end": 29.358,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "the",
+			"start": 29.358,
+			"end": 29.445,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "quizzes",
+			"start": 29.445,
+			"end": 29.945,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "and",
+			"start": 29.945,
+			"end": 30.058,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "assignments:",
+			"start": 30.058,
+			"end": 31.17,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "The",
+			"start": 31.17,
+			"end": 31.27
+		},
+		{
+			"word": "best",
+			"start": 31.27,
+			"end": 31.533
+		},
+		{
+			"word": "way",
+			"start": 31.533,
+			"end": 31.695
+		},
+		{
+			"word": "to",
+			"start": 31.695,
+			"end": 31.82
+		},
+		{
+			"word": "learn",
+			"start": 31.82,
+			"end": 32.308
+		},
+		{
+			"word": "is",
+			"start": 32.308,
+			"end": 32.47
+		},
+		{
+			"word": "through",
+			"start": 32.47,
+			"end": 32.683
+		},
+		{
+			"word": "hands-on",
+			"start": 32.683,
+			"end": 33.258
+		},
+		{
+			"word": "practice",
+			"start": 33.258,
+			"end": 33.883
+		},
+		{
+			"word": "and",
+			"start": 33.883,
+			"end": 34.02
+		},
+		{
+			"word": "self-assessment.",
+			"start": 34.02,
+			"end": 35.195
+		},
+		{
+			"word": "Define",
+			"start": 35.69,
+			"end": 36.115,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "a",
+			"start": 36.115,
+			"end": 36.19,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "schedule",
+			"start": 36.19,
+			"end": 36.64,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "to",
+			"start": 36.64,
+			"end": 36.765,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "stay",
+			"start": 36.765,
+			"end": 37.04,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "in",
+			"start": 37.04,
+			"end": 37.203,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "sync:",
+			"start": 37.203,
+			"end": 37.94,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "You",
+			"start": 37.94,
+			"end": 38.065
+		},
+		{
+			"word": "can",
+			"start": 38.065,
+			"end": 38.19
+		},
+		{
+			"word": "use",
+			"start": 38.19,
+			"end": 38.402
+		},
+		{
+			"word": "our",
+			"start": 38.402,
+			"end": 38.54
+		},
+		{
+			"word": "recommended",
+			"start": 38.54,
+			"end": 39.115
+		},
+		{
+			"word": "pace",
+			"start": 39.115,
+			"end": 39.39
+		},
+		{
+			"word": "schedule",
+			"start": 39.39,
+			"end": 39.815
+		},
+		{
+			"word": "below",
+			"start": 39.815,
+			"end": 40.39
+		},
+		{
+			"word": "or",
+			"start": 40.39,
+			"end": 40.578
+		},
+		{
+			"word": "create",
+			"start": 40.578,
+			"end": 40.94
+		},
+		{
+			"word": "yours.",
+			"start": 40.94,
+			"end": 41.765
+		},
+		{
+			"word": "Who",
+			"start": 42.36,
+			"end": 42.535,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "are",
+			"start": 42.535,
+			"end": 42.685,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "we",
+			"start": 42.685,
+			"end": 43.11,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "About",
+			"start": 44.005,
+			"end": 44.218,
+			"paragraphBreak": true
+		},
+		{
+			"word": "the",
+			"start": 44.218,
+			"end": 44.368
+		},
+		{
+			"word": "authors:",
+			"start": 44.368,
+			"end": 45.33
+		},
+		{
+			"word": "Ben",
+			"start": 45.9,
+			"end": 46.125,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "Burtenshaw",
+			"start": 46.125,
+			"end": 46.95,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Ben",
+			"start": 47.745,
+			"end": 48.108,
+			"paragraphBreak": true
+		},
+		{
+			"word": "is",
+			"start": 48.108,
+			"end": 48.233
+		},
+		{
+			"word": "a",
+			"start": 48.233,
+			"end": 48.295
+		},
+		{
+			"word": "Machine",
+			"start": 48.295,
+			"end": 48.795
+		},
+		{
+			"word": "Learning",
+			"start": 48.795,
+			"end": 49.17
+		},
+		{
+			"word": "Engineer",
+			"start": 49.17,
+			"end": 49.733
+		},
+		{
+			"word": "at",
+			"start": 49.733,
+			"end": 49.858
+		},
+		{
+			"word": "Hugging",
+			"start": 49.858,
+			"end": 50.233
+		},
+		{
+			"word": "Face",
+			"start": 50.233,
+			"end": 50.845
+		},
+		{
+			"word": "who",
+			"start": 50.845,
+			"end": 51.008
+		},
+		{
+			"word": "focuses",
+			"start": 51.008,
+			"end": 51.545
+		},
+		{
+			"word": "on",
+			"start": 51.545,
+			"end": 51.745
+		},
+		{
+			"word": "building",
+			"start": 51.745,
+			"end": 52.158
+		},
+		{
+			"word": "LLM",
+			"start": 52.158,
+			"end": 52.77
+		},
+		{
+			"word": "applications,",
+			"start": 52.77,
+			"end": 53.97
+		},
+		{
+			"word": "with",
+			"start": 53.97,
+			"end": 54.158
+		},
+		{
+			"word": "post",
+			"start": 54.158,
+			"end": 54.533
+		},
+		{
+			"word": "training",
+			"start": 54.533,
+			"end": 55.158
+		},
+		{
+			"word": "and",
+			"start": 55.158,
+			"end": 55.32
+		},
+		{
+			"word": "agentic",
+			"start": 55.32,
+			"end": 55.832
+		},
+		{
+			"word": "approaches.",
+			"start": 55.832,
+			"end": 57.02
+		},
+		{
+			"word": "Follow",
+			"start": 57.02,
+			"end": 57.395
+		},
+		{
+			"word": "Ben",
+			"start": 57.395,
+			"end": 57.67
+		},
+		{
+			"word": "on",
+			"start": 57.67,
+			"end": 57.808
+		},
+		{
+			"word": "the",
+			"start": 57.808,
+			"end": 57.895
+		},
+		{
+			"word": "Hub",
+			"start": 57.895,
+			"end": 58.207
+		},
+		{
+			"word": "to",
+			"start": 58.207,
+			"end": 58.345
+		},
+		{
+			"word": "see",
+			"start": 58.345,
+			"end": 58.545
+		},
+		{
+			"word": "his",
+			"start": 58.545,
+			"end": 58.72
+		},
+		{
+			"word": "latest",
+			"start": 58.72,
+			"end": 59.095
+		},
+		{
+			"word": "projects.",
+			"start": 59.095,
+			"end": 60.12
+		},
+		{
+			"word": "Acknowledgments",
+			"start": 60.715,
+			"end": 61.715,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "We",
+			"start": 62.335,
+			"end": 62.423,
+			"paragraphBreak": true
+		},
+		{
+			"word": "would",
+			"start": 62.423,
+			"end": 62.56
+		},
+		{
+			"word": "like",
+			"start": 62.56,
+			"end": 62.785
+		},
+		{
+			"word": "to",
+			"start": 62.785,
+			"end": 62.935
+		},
+		{
+			"word": "extend",
+			"start": 62.935,
+			"end": 63.448
+		},
+		{
+			"word": "our",
+			"start": 63.448,
+			"end": 63.585
+		},
+		{
+			"word": "gratitude",
+			"start": 63.585,
+			"end": 64.535
+		},
+		{
+			"word": "to",
+			"start": 64.535,
+			"end": 64.648
+		},
+		{
+			"word": "the",
+			"start": 64.648,
+			"end": 64.773
+		},
+		{
+			"word": "following",
+			"start": 64.773,
+			"end": 65.26
+		},
+		{
+			"word": "individuals",
+			"start": 65.26,
+			"end": 65.91
+		},
+		{
+			"word": "and",
+			"start": 65.91,
+			"end": 66.035
+		},
+		{
+			"word": "partners",
+			"start": 66.035,
+			"end": 66.948
+		},
+		{
+			"word": "for",
+			"start": 66.948,
+			"end": 67.073
+		},
+		{
+			"word": "their",
+			"start": 67.073,
+			"end": 67.26
+		},
+		{
+			"word": "invaluable",
+			"start": 67.26,
+			"end": 67.96
+		},
+		{
+			"word": "contributions",
+			"start": 67.96,
+			"end": 68.81
+		},
+		{
+			"word": "and",
+			"start": 68.81,
+			"end": 68.935
+		},
+		{
+			"word": "support:",
+			"start": 68.935,
+			"end": 69.81
+		},
+		{
+			"word": "Hugging",
+			"start": 70.305,
+			"end": 70.605,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Face",
+			"start": 70.605,
+			"end": 70.905
+		},
+		{
+			"word": "Transformers",
+			"start": 70.905,
+			"end": 71.905
+		},
+		{
+			"word": "TRL",
+			"start": 72.55,
+			"end": 73.275,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "(Transformer",
+			"start": 73.275,
+			"end": 73.925
+		},
+		{
+			"word": "Reinforcement",
+			"start": 73.925,
+			"end": 74.625
+		},
+		{
+			"word": "Learning)",
+			"start": 74.625,
+			"end": 75.45
+		},
+		{
+			"word": "PEFT",
+			"start": 75.945,
+			"end": 76.908,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "(Parameter-Efficient",
+			"start": 76.908,
+			"end": 77.82
+		},
+		{
+			"word": "Fine-Tuning)",
+			"start": 77.82,
+			"end": 78.87
+		}
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 185
+	},
+	"groupId": "welcome-to-the-fine-tuning-course",
+	"groupTitle": "Welcome to the Fine-Tuning Course",
+	"isFirstInGroup": false,
+	"audioFile": "welcome-to-the-fine-tuning-course-04.20d2a6f6.webm"
+}

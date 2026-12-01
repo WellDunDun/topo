@@ -1,0 +1,1219 @@
+{
+	"id": "practical-exercises-33",
+	"title": "Exercise 4: Production Workflow with TRL CLI (Part 2)",
+	"text": "For convenience and reproducibility, we can also create a configuration file to fine-tune a model. For example, we could create a file called sft_config.yaml and put the following content in it:",
+	"code": "# Model and dataset\nmodel_name_or_path: HuggingFaceTB/SmolLM3-3B-Base\ndataset_name: HuggingFaceTB/smoltalk2_everyday_convs_think\noutput_dir: ./smollm3-advanced-sft\n\n# Training hyperparameters\nper_device_train_batch_size: 2\ngradient_accumulation_steps: 4\nlearning_rate: 3e-5\nnum_train_epochs: 2\nmax_length: 4096\n\n# Optimization\nwarmup_steps: 200\nweight_decay: 0.01\noptim: adamw_torch\nlr_scheduler_type: cosine\n\n# Memory and performance\nbf16: true\ndataloader_num_workers: 4\ntrain_sampling_strategy: group_by_length\nremove_unused_columns: false\n\n# Logging and evaluation\nlogging_steps: 25\nsave_steps: 500\neval_strategy: 'no'\n\n# Hub integration\npush_to_hub: true\nhub_model_id: your-username/smollm3-advanced\nhub_strategy: every_save",
+	"contentHash": "0101bbacb347933b",
+	"wordTimings": [
+		{
+			"word": "For",
+			"start": 0.25,
+			"end": 0.375
+		},
+		{
+			"word": "convenience",
+			"start": 0.375,
+			"end": 1.138
+		},
+		{
+			"word": "and",
+			"start": 1.138,
+			"end": 1.275
+		},
+		{
+			"word": "reproducibility,",
+			"start": 1.275,
+			"end": 2.525
+		},
+		{
+			"word": "we",
+			"start": 2.525,
+			"end": 2.65
+		},
+		{
+			"word": "can",
+			"start": 2.65,
+			"end": 2.775
+		},
+		{
+			"word": "also",
+			"start": 2.775,
+			"end": 3.163
+		},
+		{
+			"word": "create",
+			"start": 3.163,
+			"end": 3.513
+		},
+		{
+			"word": "a",
+			"start": 3.513,
+			"end": 3.575
+		},
+		{
+			"word": "configuration",
+			"start": 3.575,
+			"end": 4.438
+		},
+		{
+			"word": "file",
+			"start": 4.438,
+			"end": 4.775
+		},
+		{
+			"word": "to",
+			"start": 4.775,
+			"end": 4.913
+		},
+		{
+			"word": "fine-tune",
+			"start": 4.913,
+			"end": 5.438
+		},
+		{
+			"word": "a",
+			"start": 5.438,
+			"end": 5.5
+		},
+		{
+			"word": "model.",
+			"start": 5.5,
+			"end": 6.438
+		},
+		{
+			"word": "For",
+			"start": 6.438,
+			"end": 6.588
+		},
+		{
+			"word": "example,",
+			"start": 6.588,
+			"end": 7.425
+		},
+		{
+			"word": "we",
+			"start": 7.425,
+			"end": 7.575
+		},
+		{
+			"word": "could",
+			"start": 7.575,
+			"end": 7.725
+		},
+		{
+			"word": "create",
+			"start": 7.725,
+			"end": 8.038
+		},
+		{
+			"word": "a",
+			"start": 8.038,
+			"end": 8.15
+		},
+		{
+			"word": "file",
+			"start": 8.15,
+			"end": 8.6
+		},
+		{
+			"word": "called",
+			"start": 8.6,
+			"end": 8.938
+		},
+		{
+			"word": "sft_config.yaml",
+			"start": 8.938,
+			"end": 11.113,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "and",
+			"start": 11.113,
+			"end": 11.25
+		},
+		{
+			"word": "put",
+			"start": 11.25,
+			"end": 11.413
+		},
+		{
+			"word": "the",
+			"start": 11.413,
+			"end": 11.513
+		},
+		{
+			"word": "following",
+			"start": 11.513,
+			"end": 12
+		},
+		{
+			"word": "content",
+			"start": 12,
+			"end": 12.475
+		},
+		{
+			"word": "in",
+			"start": 12.475,
+			"end": 12.6
+		},
+		{
+			"word": "it:",
+			"start": 12.6,
+			"end": 13.2
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-model-and-dataset-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Model and dataset",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-model-name-or-path-huggi-1": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "model_name_or_path",
+									"type": "default",
+									"color": "#85E89D"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "HuggingFaceTB/SmolLM3-3B-Base",
+									"type": "default",
+									"color": "#9ECBFF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-dataset-name-huggingface-2": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "dataset_name",
+									"type": "default",
+									"color": "#85E89D"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "HuggingFaceTB/smoltalk2_everyday_convs_think",
+									"type": "default",
+									"color": "#9ECBFF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-output-dir-smollm3-advan-3": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "output_dir",
+									"type": "default",
+									"color": "#85E89D"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "./smollm3-advanced-sft",
+									"type": "default",
+									"color": "#9ECBFF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-4": {
+					"parts": {
+						"auto-line-4-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-4-empty"
+					]
+				},
+				"auto-training-hyperparameters-5": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Training hyperparameters",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-per-device-train-batch-s-6": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "per_device_train_batch_size",
+									"type": "default",
+									"color": "#85E89D"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "2",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-gradient-accumulation-st-7": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "gradient_accumulation_steps",
+									"type": "default",
+									"color": "#85E89D"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "4",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-learning-rate-3e-5-8": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "learning_rate",
+									"type": "default",
+									"color": "#85E89D"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "3e-5",
+									"type": "default",
+									"color": "#9ECBFF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-num-train-epochs-2-9": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "num_train_epochs",
+									"type": "default",
+									"color": "#85E89D"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "2",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-max-length-4096-10": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "max_length",
+									"type": "default",
+									"color": "#85E89D"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "4096",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-11": {
+					"parts": {
+						"auto-line-11-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-11-empty"
+					]
+				},
+				"auto-optimization-12": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Optimization",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-warmup-steps-200-13": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "warmup_steps",
+									"type": "default",
+									"color": "#85E89D"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "200",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-weight-decay-0-01-14": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "weight_decay",
+									"type": "default",
+									"color": "#85E89D"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "0.01",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-optim-adamw-torch-15": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "optim",
+									"type": "default",
+									"color": "#85E89D"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "adamw_torch",
+									"type": "default",
+									"color": "#9ECBFF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-lr-scheduler-type-cosine-16": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "lr_scheduler_type",
+									"type": "default",
+									"color": "#85E89D"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "cosine",
+									"type": "default",
+									"color": "#9ECBFF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-17": {
+					"parts": {
+						"auto-line-17-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-17-empty"
+					]
+				},
+				"auto-memory-and-performance-18": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Memory and performance",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-bf16-true-19": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "bf16",
+									"type": "default",
+									"color": "#85E89D"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "true",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-dataloader-num-workers-4-20": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "dataloader_num_workers",
+									"type": "default",
+									"color": "#85E89D"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "4",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-train-sampling-strategy--21": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "train_sampling_strategy",
+									"type": "default",
+									"color": "#85E89D"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "group_by_length",
+									"type": "default",
+									"color": "#9ECBFF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-remove-unused-columns-fa-22": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "remove_unused_columns",
+									"type": "default",
+									"color": "#85E89D"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "false",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-23": {
+					"parts": {
+						"auto-line-23-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-23-empty"
+					]
+				},
+				"auto-logging-and-evaluation-24": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Logging and evaluation",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-logging-steps-25-25": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "logging_steps",
+									"type": "default",
+									"color": "#85E89D"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "25",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-save-steps-500-26": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "save_steps",
+									"type": "default",
+									"color": "#85E89D"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "500",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-eval-strategy-no-27": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "eval_strategy",
+									"type": "default",
+									"color": "#85E89D"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "'no'",
+									"type": "default",
+									"color": "#9ECBFF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-28": {
+					"parts": {
+						"auto-line-28-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-28-empty"
+					]
+				},
+				"auto-hub-integration-29": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Hub integration",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-push-to-hub-true-30": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "push_to_hub",
+									"type": "default",
+									"color": "#85E89D"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "true",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-hub-model-id-your-userna-31": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "hub_model_id",
+									"type": "default",
+									"color": "#85E89D"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "your-username/smollm3-advanced",
+									"type": "default",
+									"color": "#9ECBFF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-hub-strategy-every-save-32": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "hub_strategy",
+									"type": "default",
+									"color": "#85E89D"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "every_save",
+									"type": "default",
+									"color": "#9ECBFF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-model-and-dataset-0",
+					"auto-model-name-or-path-huggi-1",
+					"auto-dataset-name-huggingface-2",
+					"auto-output-dir-smollm3-advan-3",
+					"auto-line-4",
+					"auto-training-hyperparameters-5",
+					"auto-per-device-train-batch-s-6",
+					"auto-gradient-accumulation-st-7",
+					"auto-learning-rate-3e-5-8",
+					"auto-num-train-epochs-2-9",
+					"auto-max-length-4096-10",
+					"auto-line-11",
+					"auto-optimization-12",
+					"auto-warmup-steps-200-13",
+					"auto-weight-decay-0-01-14",
+					"auto-optim-adamw-torch-15",
+					"auto-lr-scheduler-type-cosine-16",
+					"auto-line-17",
+					"auto-memory-and-performance-18",
+					"auto-bf16-true-19",
+					"auto-dataloader-num-workers-4-20",
+					"auto-train-sampling-strategy--21",
+					"auto-remove-unused-columns-fa-22",
+					"auto-line-23",
+					"auto-logging-and-evaluation-24",
+					"auto-logging-steps-25-25",
+					"auto-save-steps-500-26",
+					"auto-eval-strategy-no-27",
+					"auto-line-28",
+					"auto-hub-integration-29",
+					"auto-push-to-hub-true-30",
+					"auto-hub-model-id-your-userna-31",
+					"auto-hub-strategy-every-save-32"
+				],
+				"state": {
+					"auto-model-and-dataset-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-model-name-or-path-huggi-1": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-dataset-name-huggingface-2": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-output-dir-smollm3-advan-3": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-4": {
+						"parts": {
+							"auto-line-4-empty": true
+						},
+						"entering": true
+					},
+					"auto-training-hyperparameters-5": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-per-device-train-batch-s-6": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-gradient-accumulation-st-7": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-learning-rate-3e-5-8": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-num-train-epochs-2-9": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-max-length-4096-10": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-11": {
+						"parts": {
+							"auto-line-11-empty": true
+						},
+						"entering": true
+					},
+					"auto-optimization-12": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-warmup-steps-200-13": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-weight-decay-0-01-14": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-optim-adamw-torch-15": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-lr-scheduler-type-cosine-16": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-17": {
+						"parts": {
+							"auto-line-17-empty": true
+						},
+						"entering": true
+					},
+					"auto-memory-and-performance-18": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-bf16-true-19": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-dataloader-num-workers-4-20": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-train-sampling-strategy--21": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-remove-unused-columns-fa-22": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-23": {
+						"parts": {
+							"auto-line-23-empty": true
+						},
+						"entering": true
+					},
+					"auto-logging-and-evaluation-24": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-logging-steps-25-25": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-save-steps-500-26": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-eval-strategy-no-27": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-28": {
+						"parts": {
+							"auto-line-28-empty": true
+						},
+						"entering": true
+					},
+					"auto-hub-integration-29": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-push-to-hub-true-30": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-hub-model-id-your-userna-31": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-hub-strategy-every-save-32": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 31
+	},
+	"groupId": "practical-exercises",
+	"groupTitle": "Practical Exercises",
+	"isFirstInGroup": false,
+	"audioFile": "practical-exercises-33.90dcd5f9.webm"
+}

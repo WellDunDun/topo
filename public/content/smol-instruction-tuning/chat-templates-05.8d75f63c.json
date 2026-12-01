@@ -1,0 +1,734 @@
+{
+	"id": "chat-templates-05",
+	"title": "Understanding SmolLM3's Chat Template",
+	"text": "Understanding SmolLM3's Chat Template Now that we understand basic inference with a chat model, let's dive into the chat template format. SmolLM3 uses a common chat template that handles multiple conversation types. Let's examine how it works: If you want to explore chat templates hand-on, you can try out the chat template playground: Interactive example ChatML Format Structure SmolLM3 uses the ChatML format with special tokens that clearly delineate different parts of the conversation. For example, the system message is marked with <|im_start|>system and <|im_end|>.",
+	"code": "<|im_start|>system\nYou are a helpful assistant focused on technical topics.<|im_end|>\n<|im_start|>user\nHi there!<|im_end|>\n<|im_start|>assistant\nNice to meet you!<|im_end|>\n<|im_start|>user\nCan I ask a question?<|im_end|>\n<|im_start|>assistant",
+	"resources": [
+		{
+			"label": "Interactive example",
+			"url": "https://huggingfacejs-chat-template-playground.hf.space"
+		}
+	],
+	"contentHash": "51488cc72be91b89",
+	"wordTimings": [
+		{
+			"word": "Understanding",
+			"start": 0.275,
+			"end": 0.875,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "SmolLM3's",
+			"start": 0.875,
+			"end": 2.063,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Chat",
+			"start": 2.063,
+			"end": 2.35,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Template",
+			"start": 2.35,
+			"end": 3.05,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Now",
+			"start": 3.695,
+			"end": 3.92,
+			"paragraphBreak": true
+		},
+		{
+			"word": "that",
+			"start": 3.92,
+			"end": 4.058
+		},
+		{
+			"word": "we",
+			"start": 4.058,
+			"end": 4.195
+		},
+		{
+			"word": "understand",
+			"start": 4.195,
+			"end": 4.808
+		},
+		{
+			"word": "basic",
+			"start": 4.808,
+			"end": 5.245
+		},
+		{
+			"word": "inference",
+			"start": 5.245,
+			"end": 5.658
+		},
+		{
+			"word": "with",
+			"start": 5.658,
+			"end": 5.783
+		},
+		{
+			"word": "a",
+			"start": 5.783,
+			"end": 5.858
+		},
+		{
+			"word": "chat",
+			"start": 5.858,
+			"end": 6.12
+		},
+		{
+			"word": "model,",
+			"start": 6.12,
+			"end": 6.833
+		},
+		{
+			"word": "let's",
+			"start": 6.833,
+			"end": 7.12
+		},
+		{
+			"word": "dive",
+			"start": 7.12,
+			"end": 7.483
+		},
+		{
+			"word": "into",
+			"start": 7.483,
+			"end": 7.658
+		},
+		{
+			"word": "the",
+			"start": 7.658,
+			"end": 7.758
+		},
+		{
+			"word": "chat",
+			"start": 7.758,
+			"end": 8.02
+		},
+		{
+			"word": "template",
+			"start": 8.02,
+			"end": 8.395
+		},
+		{
+			"word": "format.",
+			"start": 8.395,
+			"end": 9.433
+		},
+		{
+			"word": "SmolLM3",
+			"start": 9.433,
+			"end": 11.108
+		},
+		{
+			"word": "uses",
+			"start": 11.108,
+			"end": 11.52
+		},
+		{
+			"word": "a",
+			"start": 11.52,
+			"end": 11.633
+		},
+		{
+			"word": "common",
+			"start": 11.633,
+			"end": 12.058
+		},
+		{
+			"word": "chat",
+			"start": 12.058,
+			"end": 12.32
+		},
+		{
+			"word": "template",
+			"start": 12.32,
+			"end": 12.958
+		},
+		{
+			"word": "that",
+			"start": 12.958,
+			"end": 13.12
+		},
+		{
+			"word": "handles",
+			"start": 13.12,
+			"end": 13.62
+		},
+		{
+			"word": "multiple",
+			"start": 13.62,
+			"end": 14.12
+		},
+		{
+			"word": "conversation",
+			"start": 14.12,
+			"end": 14.795
+		},
+		{
+			"word": "types.",
+			"start": 14.795,
+			"end": 15.758
+		},
+		{
+			"word": "Let's",
+			"start": 15.758,
+			"end": 16.008
+		},
+		{
+			"word": "examine",
+			"start": 16.008,
+			"end": 16.52
+		},
+		{
+			"word": "how",
+			"start": 16.52,
+			"end": 16.708
+		},
+		{
+			"word": "it",
+			"start": 16.708,
+			"end": 16.795
+		},
+		{
+			"word": "works:",
+			"start": 16.795,
+			"end": 17.595
+		},
+		{
+			"word": "If",
+			"start": 18.065,
+			"end": 18.215,
+			"paragraphBreak": true
+		},
+		{
+			"word": "you",
+			"start": 18.215,
+			"end": 18.315
+		},
+		{
+			"word": "want",
+			"start": 18.315,
+			"end": 18.503
+		},
+		{
+			"word": "to",
+			"start": 18.503,
+			"end": 18.59
+		},
+		{
+			"word": "explore",
+			"start": 18.59,
+			"end": 19.078
+		},
+		{
+			"word": "chat",
+			"start": 19.078,
+			"end": 19.34
+		},
+		{
+			"word": "templates",
+			"start": 19.34,
+			"end": 19.74
+		},
+		{
+			"word": "hand-on,",
+			"start": 19.74,
+			"end": 20.59
+		},
+		{
+			"word": "you",
+			"start": 20.59,
+			"end": 20.74
+		},
+		{
+			"word": "can",
+			"start": 20.74,
+			"end": 20.865
+		},
+		{
+			"word": "try",
+			"start": 20.865,
+			"end": 21.14
+		},
+		{
+			"word": "out",
+			"start": 21.14,
+			"end": 21.328
+		},
+		{
+			"word": "the",
+			"start": 21.328,
+			"end": 21.428
+		},
+		{
+			"word": "chat",
+			"start": 21.428,
+			"end": 21.765
+		},
+		{
+			"word": "template",
+			"start": 21.765,
+			"end": 22.165
+		},
+		{
+			"word": "playground:",
+			"start": 22.165,
+			"end": 23.14
+		},
+		{
+			"word": "Interactive",
+			"start": 23.66,
+			"end": 24.248,
+			"paragraphBreak": true
+		},
+		{
+			"word": "example",
+			"start": 24.248,
+			"end": 24.985
+		},
+		{
+			"word": "ChatML",
+			"start": 25.63,
+			"end": 26.18,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "Format",
+			"start": 26.18,
+			"end": 26.53,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Structure",
+			"start": 26.53,
+			"end": 27.28,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "SmolLM3",
+			"start": 27.95,
+			"end": 29.438,
+			"paragraphBreak": true
+		},
+		{
+			"word": "uses",
+			"start": 29.438,
+			"end": 29.9
+		},
+		{
+			"word": "the",
+			"start": 29.9,
+			"end": 30.013
+		},
+		{
+			"word": "ChatML",
+			"start": 30.013,
+			"end": 30.662
+		},
+		{
+			"word": "format",
+			"start": 30.662,
+			"end": 31.175
+		},
+		{
+			"word": "with",
+			"start": 31.175,
+			"end": 31.35
+		},
+		{
+			"word": "special",
+			"start": 31.35,
+			"end": 31.725
+		},
+		{
+			"word": "tokens",
+			"start": 31.725,
+			"end": 32.438
+		},
+		{
+			"word": "that",
+			"start": 32.438,
+			"end": 32.663
+		},
+		{
+			"word": "clearly",
+			"start": 32.663,
+			"end": 33.125
+		},
+		{
+			"word": "delineate",
+			"start": 33.125,
+			"end": 33.7
+		},
+		{
+			"word": "different",
+			"start": 33.7,
+			"end": 34
+		},
+		{
+			"word": "parts",
+			"start": 34,
+			"end": 34.313
+		},
+		{
+			"word": "of",
+			"start": 34.313,
+			"end": 34.387
+		},
+		{
+			"word": "the",
+			"start": 34.387,
+			"end": 34.475
+		},
+		{
+			"word": "conversation.",
+			"start": 34.475,
+			"end": 35.838
+		},
+		{
+			"word": "For",
+			"start": 35.838,
+			"end": 35.988
+		},
+		{
+			"word": "example,",
+			"start": 35.988,
+			"end": 36.875
+		},
+		{
+			"word": "the",
+			"start": 36.875,
+			"end": 37.013
+		},
+		{
+			"word": "system",
+			"start": 37.013,
+			"end": 37.35
+		},
+		{
+			"word": "message",
+			"start": 37.35,
+			"end": 37.775
+		},
+		{
+			"word": "is",
+			"start": 37.775,
+			"end": 37.938
+		},
+		{
+			"word": "marked",
+			"start": 37.938,
+			"end": 38.275
+		},
+		{
+			"word": "with",
+			"start": 38.275,
+			"end": 38.463
+		},
+		{
+			"word": "<|im_start|>system",
+			"start": 38.463,
+			"end": 39.813,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "and",
+			"start": 39.813,
+			"end": 40.037
+		},
+		{
+			"word": "<|im_end|>.",
+			"start": 40.037,
+			"end": 41,
+			"style": {
+				"code": true
+			}
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-im-start-system-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "<|im_start|>system",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-you-are-a-helpful-assist-1": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "You are a helpful assistant focused on technical topics.<|im_end|>",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-im-start-user-2": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "<|im_start|>user",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-hi-there-im-end-3": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Hi there!<|im_end|>",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-im-start-assistant-4": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "<|im_start|>assistant",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-nice-to-meet-you-im-end-5": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Nice to meet you!<|im_end|>",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-im-start-user-6": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "<|im_start|>user",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-can-i-ask-a-question-im--7": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Can I ask a question?<|im_end|>",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-im-start-assistant-8": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "<|im_start|>assistant",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-im-start-system-0",
+					"auto-you-are-a-helpful-assist-1",
+					"auto-im-start-user-2",
+					"auto-hi-there-im-end-3",
+					"auto-im-start-assistant-4",
+					"auto-nice-to-meet-you-im-end-5",
+					"auto-im-start-user-6",
+					"auto-can-i-ask-a-question-im--7",
+					"auto-im-start-assistant-8"
+				],
+				"state": {
+					"auto-im-start-system-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-you-are-a-helpful-assist-1": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-im-start-user-2": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-hi-there-im-end-3": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-im-start-assistant-4": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-nice-to-meet-you-im-end-5": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-im-start-user-6": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-can-i-ask-a-question-im--7": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-im-start-assistant-8": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 85
+	},
+	"groupId": "chat-templates",
+	"groupTitle": "Chat Templates",
+	"isFirstInGroup": false,
+	"audioFile": "chat-templates-05.3142f255.webm"
+}

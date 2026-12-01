@@ -1,0 +1,85 @@
+{
+	"wordTimings": [
+		{
+			"index": 0,
+			"word": "Batch",
+			"start": 0.375,
+			"end": 0.638
+		},
+		{
+			"index": 1,
+			"word": "Size:",
+			"start": 0.638,
+			"end": 1.55
+		},
+		{
+			"index": 2,
+			"word": "We",
+			"start": 2.02,
+			"end": 2.12
+		},
+		{
+			"index": 3,
+			"word": "can",
+			"start": 2.12,
+			"end": 2.295
+		},
+		{
+			"index": 4,
+			"word": "reduce",
+			"start": 2.295,
+			"end": 2.795
+		},
+		{
+			"index": 5,
+			"word": "GPU",
+			"start": 2.795,
+			"end": 3.395
+		},
+		{
+			"index": 6,
+			"word": "device",
+			"start": 3.395,
+			"end": 3.795
+		},
+		{
+			"index": 7,
+			"word": "batch",
+			"start": 3.795,
+			"end": 4.095
+		},
+		{
+			"index": 8,
+			"word": "size",
+			"start": 4.095,
+			"end": 4.82
+		},
+		{
+			"index": 9,
+			"word": "by",
+			"start": 4.82,
+			"end": 5.02
+		},
+		{
+			"index": 10,
+			"word": "using",
+			"start": 5.02,
+			"end": 5.358
+		},
+		{
+			"index": 11,
+			"word": "gradient",
+			"start": 5.358,
+			"end": 5.833
+		},
+		{
+			"index": 12,
+			"word": "accumulation.",
+			"start": 5.833,
+			"end": 7.095
+		}
+	],
+	"textHash": "c1b72ffa641f24f9",
+	"wordCount": 13,
+	"source": "generated"
+}

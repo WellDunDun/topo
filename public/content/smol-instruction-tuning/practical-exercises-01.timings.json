@@ -1,0 +1,1315 @@
+{
+	"wordTimings": [
+		{
+			"index": 0,
+			"word": "Hands-On",
+			"start": 0.275,
+			"end": 0.8
+		},
+		{
+			"index": 1,
+			"word": "Exercises:",
+			"start": 0.8,
+			"end": 1.888
+		},
+		{
+			"index": 2,
+			"word": "Fine-Tuning",
+			"start": 1.888,
+			"end": 2.5
+		},
+		{
+			"index": 3,
+			"word": "SmolLM3",
+			"start": 2.5,
+			"end": 3.8
+		},
+		{
+			"index": 4,
+			"word": "Google",
+			"start": 4.57,
+			"end": 4.895
+		},
+		{
+			"index": 5,
+			"word": "Colab",
+			"start": 4.895,
+			"end": 5.495
+		},
+		{
+			"index": 6,
+			"word": "Welcome",
+			"start": 6.315,
+			"end": 6.715
+		},
+		{
+			"index": 7,
+			"word": "to",
+			"start": 6.715,
+			"end": 6.803
+		},
+		{
+			"index": 8,
+			"word": "the",
+			"start": 6.803,
+			"end": 6.89
+		},
+		{
+			"index": 9,
+			"word": "practical",
+			"start": 6.89,
+			"end": 7.44
+		},
+		{
+			"index": 10,
+			"word": "section!",
+			"start": 7.44,
+			"end": 8.378
+		},
+		{
+			"index": 11,
+			"word": "Here",
+			"start": 8.378,
+			"end": 8.615
+		},
+		{
+			"index": 12,
+			"word": "you'll",
+			"start": 8.615,
+			"end": 8.765
+		},
+		{
+			"index": 13,
+			"word": "apply",
+			"start": 8.765,
+			"end": 9.128
+		},
+		{
+			"index": 14,
+			"word": "everything",
+			"start": 9.128,
+			"end": 9.59
+		},
+		{
+			"index": 15,
+			"word": "you've",
+			"start": 9.59,
+			"end": 9.79
+		},
+		{
+			"index": 16,
+			"word": "learned",
+			"start": 9.79,
+			"end": 10.078
+		},
+		{
+			"index": 17,
+			"word": "about",
+			"start": 10.078,
+			"end": 10.353
+		},
+		{
+			"index": 18,
+			"word": "chat",
+			"start": 10.353,
+			"end": 10.615
+		},
+		{
+			"index": 19,
+			"word": "templates",
+			"start": 10.615,
+			"end": 11.353
+		},
+		{
+			"index": 20,
+			"word": "and",
+			"start": 11.353,
+			"end": 11.54
+		},
+		{
+			"index": 21,
+			"word": "supervised",
+			"start": 11.54,
+			"end": 12.215
+		},
+		{
+			"index": 22,
+			"word": "fine-tuning",
+			"start": 12.215,
+			"end": 13.04
+		},
+		{
+			"index": 23,
+			"word": "using",
+			"start": 13.04,
+			"end": 13.44
+		},
+		{
+			"index": 24,
+			"word": "SmolLM3.",
+			"start": 13.44,
+			"end": 15.453
+		},
+		{
+			"index": 25,
+			"word": "These",
+			"start": 15.453,
+			"end": 15.715
+		},
+		{
+			"index": 26,
+			"word": "exercises",
+			"start": 15.715,
+			"end": 16.515
+		},
+		{
+			"index": 27,
+			"word": "progress",
+			"start": 16.515,
+			"end": 16.965
+		},
+		{
+			"index": 28,
+			"word": "from",
+			"start": 16.965,
+			"end": 17.165
+		},
+		{
+			"index": 29,
+			"word": "basic",
+			"start": 17.165,
+			"end": 17.59
+		},
+		{
+			"index": 30,
+			"word": "concepts",
+			"start": 17.59,
+			"end": 18.228
+		},
+		{
+			"index": 31,
+			"word": "to",
+			"start": 18.228,
+			"end": 18.39
+		},
+		{
+			"index": 32,
+			"word": "advanced",
+			"start": 18.39,
+			"end": 18.865
+		},
+		{
+			"index": 33,
+			"word": "techniques,",
+			"start": 18.865,
+			"end": 19.715
+		},
+		{
+			"index": 34,
+			"word": "giving",
+			"start": 19.715,
+			"end": 19.99
+		},
+		{
+			"index": 35,
+			"word": "you",
+			"start": 19.99,
+			"end": 20.153
+		},
+		{
+			"index": 36,
+			"word": "real-world",
+			"start": 20.153,
+			"end": 21.09
+		},
+		{
+			"index": 37,
+			"word": "experience",
+			"start": 21.735,
+			"end": 22.398
+		},
+		{
+			"index": 38,
+			"word": "with",
+			"start": 22.398,
+			"end": 22.523
+		},
+		{
+			"index": 39,
+			"word": "instruction",
+			"start": 22.523,
+			"end": 23.148
+		},
+		{
+			"index": 40,
+			"word": "tuning.",
+			"start": 23.148,
+			"end": 23.985
+		},
+		{
+			"index": 41,
+			"word": "Learning",
+			"start": 24.58,
+			"end": 24.93
+		},
+		{
+			"index": 42,
+			"word": "Objectives",
+			"start": 24.93,
+			"end": 25.855
+		},
+		{
+			"index": 43,
+			"word": "By",
+			"start": 26.475,
+			"end": 26.65
+		},
+		{
+			"index": 44,
+			"word": "completing",
+			"start": 26.65,
+			"end": 27.138
+		},
+		{
+			"index": 45,
+			"word": "these",
+			"start": 27.138,
+			"end": 27.35
+		},
+		{
+			"index": 46,
+			"word": "exercises,",
+			"start": 27.35,
+			"end": 28.275
+		},
+		{
+			"index": 47,
+			"word": "you",
+			"start": 28.275,
+			"end": 28.425
+		},
+		{
+			"index": 48,
+			"word": "will:",
+			"start": 28.425,
+			"end": 29.1
+		},
+		{
+			"index": 49,
+			"word": "Master",
+			"start": 29.62,
+			"end": 30.02
+		},
+		{
+			"index": 50,
+			"word": "SmolLM3's",
+			"start": 30.02,
+			"end": 31.208
+		},
+		{
+			"index": 51,
+			"word": "chat",
+			"start": 31.208,
+			"end": 31.52
+		},
+		{
+			"index": 52,
+			"word": "template",
+			"start": 31.52,
+			"end": 31.895
+		},
+		{
+			"index": 53,
+			"word": "system",
+			"start": 31.895,
+			"end": 32.57
+		},
+		{
+			"index": 54,
+			"word": "Fine-tune",
+			"start": 33.165,
+			"end": 33.665
+		},
+		{
+			"index": 55,
+			"word": "SmolLM3",
+			"start": 33.665,
+			"end": 34.978
+		},
+		{
+			"index": 56,
+			"word": "on",
+			"start": 34.978,
+			"end": 35.165
+		},
+		{
+			"index": 57,
+			"word": "real",
+			"start": 35.165,
+			"end": 35.415
+		},
+		{
+			"index": 58,
+			"word": "datasets",
+			"start": 35.415,
+			"end": 36.09
+		},
+		{
+			"index": 59,
+			"word": "using",
+			"start": 36.09,
+			"end": 36.365
+		},
+		{
+			"index": 60,
+			"word": "both",
+			"start": 36.365,
+			"end": 36.59
+		},
+		{
+			"index": 61,
+			"word": "Python",
+			"start": 36.59,
+			"end": 37.065
+		},
+		{
+			"index": 62,
+			"word": "APIs",
+			"start": 37.065,
+			"end": 38.053
+		},
+		{
+			"index": 63,
+			"word": "and",
+			"start": 38.053,
+			"end": 38.265
+		},
+		{
+			"index": 64,
+			"word": "CLI",
+			"start": 38.265,
+			"end": 38.79
+		},
+		{
+			"index": 65,
+			"word": "tools",
+			"start": 38.79,
+			"end": 39.54
+		},
+		{
+			"index": 66,
+			"word": "Work",
+			"start": 40.135,
+			"end": 40.41
+		},
+		{
+			"index": 67,
+			"word": "with",
+			"start": 40.41,
+			"end": 40.548
+		},
+		{
+			"index": 68,
+			"word": "the",
+			"start": 40.548,
+			"end": 40.673
+		},
+		{
+			"index": 69,
+			"word": "SmolTalk2",
+			"start": 40.673,
+			"end": 41.61
+		},
+		{
+			"index": 70,
+			"word": "dataset",
+			"start": 41.61,
+			"end": 42.46
+		},
+		{
+			"index": 71,
+			"word": "that",
+			"start": 42.46,
+			"end": 42.623
+		},
+		{
+			"index": 72,
+			"word": "was",
+			"start": 42.623,
+			"end": 42.76
+		},
+		{
+			"index": 73,
+			"word": "used",
+			"start": 42.76,
+			"end": 42.998
+		},
+		{
+			"index": 74,
+			"word": "to",
+			"start": 42.998,
+			"end": 43.11
+		},
+		{
+			"index": 75,
+			"word": "train",
+			"start": 43.11,
+			"end": 43.473
+		},
+		{
+			"index": 76,
+			"word": "the",
+			"start": 43.473,
+			"end": 43.585
+		},
+		{
+			"index": 77,
+			"word": "original",
+			"start": 43.585,
+			"end": 44.01
+		},
+		{
+			"index": 78,
+			"word": "model",
+			"start": 44.01,
+			"end": 44.685
+		},
+		{
+			"index": 79,
+			"word": "Compare",
+			"start": 45.28,
+			"end": 45.655
+		},
+		{
+			"index": 80,
+			"word": "base",
+			"start": 45.655,
+			"end": 45.955
+		},
+		{
+			"index": 81,
+			"word": "model",
+			"start": 45.955,
+			"end": 46.205
+		},
+		{
+			"index": 82,
+			"word": "vs",
+			"start": 46.205,
+			"end": 46.943
+		},
+		{
+			"index": 83,
+			"word": "fine-tuned",
+			"start": 46.943,
+			"end": 47.63
+		},
+		{
+			"index": 84,
+			"word": "model",
+			"start": 47.63,
+			"end": 47.955
+		},
+		{
+			"index": 85,
+			"word": "performance",
+			"start": 47.955,
+			"end": 48.805
+		},
+		{
+			"index": 86,
+			"word": "Deploy",
+			"start": 49.425,
+			"end": 49.8
+		},
+		{
+			"index": 87,
+			"word": "your",
+			"start": 49.8,
+			"end": 49.925
+		},
+		{
+			"index": 88,
+			"word": "models",
+			"start": 49.925,
+			"end": 50.425
+		},
+		{
+			"index": 89,
+			"word": "to",
+			"start": 50.425,
+			"end": 50.55
+		},
+		{
+			"index": 90,
+			"word": "Hugging",
+			"start": 50.55,
+			"end": 50.875
+		},
+		{
+			"index": 91,
+			"word": "Face",
+			"start": 50.875,
+			"end": 51.175
+		},
+		{
+			"index": 92,
+			"word": "Hub",
+			"start": 51.175,
+			"end": 51.7
+		},
+		{
+			"index": 93,
+			"word": "Understand",
+			"start": 52.395,
+			"end": 52.97
+		},
+		{
+			"index": 94,
+			"word": "production",
+			"start": 52.97,
+			"end": 53.357
+		},
+		{
+			"index": 95,
+			"word": "workflows",
+			"start": 53.357,
+			"end": 54.095
+		},
+		{
+			"index": 96,
+			"word": "for",
+			"start": 54.095,
+			"end": 54.22
+		},
+		{
+			"index": 97,
+			"word": "scaling",
+			"start": 54.22,
+			"end": 54.707
+		},
+		{
+			"index": 98,
+			"word": "fine-tuning",
+			"start": 54.707,
+			"end": 55.62
+		},
+		{
+			"index": 99,
+			"word": "Exercise",
+			"start": 56.215,
+			"end": 56.815
+		},
+		{
+			"index": 100,
+			"word": "1:",
+			"start": 56.815,
+			"end": 57.465
+		},
+		{
+			"index": 101,
+			"word": "Exploring",
+			"start": 57.465,
+			"end": 58.015
+		},
+		{
+			"index": 102,
+			"word": "SmolLM3's",
+			"start": 58.015,
+			"end": 59.003
+		},
+		{
+			"index": 103,
+			"word": "Chat",
+			"start": 59.003,
+			"end": 59.265
+		},
+		{
+			"index": 104,
+			"word": "Templates",
+			"start": 59.265,
+			"end": 60.015
+		},
+		{
+			"index": 105,
+			"word": "Objective:",
+			"start": 60.61,
+			"end": 61.535
+		},
+		{
+			"index": 106,
+			"word": "Understand",
+			"start": 61.535,
+			"end": 62.135
+		},
+		{
+			"index": 107,
+			"word": "how",
+			"start": 62.135,
+			"end": 62.335
+		},
+		{
+			"index": 108,
+			"word": "SmolLM3",
+			"start": 62.335,
+			"end": 63.773
+		},
+		{
+			"index": 109,
+			"word": "handles",
+			"start": 63.773,
+			"end": 64.223
+		},
+		{
+			"index": 110,
+			"word": "different",
+			"start": 64.223,
+			"end": 64.535
+		},
+		{
+			"index": 111,
+			"word": "conversation",
+			"start": 64.535,
+			"end": 65.235
+		},
+		{
+			"index": 112,
+			"word": "formats",
+			"start": 65.235,
+			"end": 65.935
+		},
+		{
+			"index": 113,
+			"word": "and",
+			"start": 65.935,
+			"end": 66.085
+		},
+		{
+			"index": 114,
+			"word": "reasoning",
+			"start": 66.085,
+			"end": 66.51
+		},
+		{
+			"index": 115,
+			"word": "modes.",
+			"start": 66.51,
+			"end": 67.36
+		},
+		{
+			"index": 116,
+			"word": "SmolLM3",
+			"start": 67.88,
+			"end": 69.38
+		},
+		{
+			"index": 117,
+			"word": "is",
+			"start": 69.38,
+			"end": 69.53
+		},
+		{
+			"index": 118,
+			"word": "a",
+			"start": 69.53,
+			"end": 69.643
+		},
+		{
+			"index": 119,
+			"word": "hybrid",
+			"start": 69.643,
+			"end": 70.155
+		},
+		{
+			"index": 120,
+			"word": "reasoning",
+			"start": 70.155,
+			"end": 70.58
+		},
+		{
+			"index": 121,
+			"word": "model",
+			"start": 70.58,
+			"end": 71.242
+		},
+		{
+			"index": 122,
+			"word": "which",
+			"start": 71.242,
+			"end": 71.455
+		},
+		{
+			"index": 123,
+			"word": "can",
+			"start": 71.455,
+			"end": 71.643
+		},
+		{
+			"index": 124,
+			"word": "follow",
+			"start": 71.643,
+			"end": 72.03
+		},
+		{
+			"index": 125,
+			"word": "instructions",
+			"start": 72.03,
+			"end": 72.893
+		},
+		{
+			"index": 126,
+			"word": "or",
+			"start": 72.893,
+			"end": 73.08
+		},
+		{
+			"index": 127,
+			"word": "generated",
+			"start": 73.08,
+			"end": 73.655
+		},
+		{
+			"index": 128,
+			"word": "tokens",
+			"start": 73.655,
+			"end": 74.255
+		},
+		{
+			"index": 129,
+			"word": "that",
+			"start": 74.255,
+			"end": 74.468
+		},
+		{
+			"index": 130,
+			"word": "'reason'",
+			"start": 74.468,
+			"end": 75.155
+		},
+		{
+			"index": 131,
+			"word": "on",
+			"start": 75.155,
+			"end": 75.293
+		},
+		{
+			"index": 132,
+			"word": "a",
+			"start": 75.293,
+			"end": 75.355
+		},
+		{
+			"index": 133,
+			"word": "complex",
+			"start": 75.355,
+			"end": 75.905
+		},
+		{
+			"index": 134,
+			"word": "problem.",
+			"start": 75.905,
+			"end": 76.98
+		},
+		{
+			"index": 135,
+			"word": "When",
+			"start": 76.98,
+			"end": 77.13
+		},
+		{
+			"index": 136,
+			"word": "post-trained",
+			"start": 77.13,
+			"end": 77.718
+		},
+		{
+			"index": 137,
+			"word": "effectively,",
+			"start": 77.718,
+			"end": 78.73
+		},
+		{
+			"index": 138,
+			"word": "the",
+			"start": 78.73,
+			"end": 78.855
+		},
+		{
+			"index": 139,
+			"word": "model",
+			"start": 78.855,
+			"end": 79.23
+		},
+		{
+			"index": 140,
+			"word": "will",
+			"start": 79.23,
+			"end": 79.418
+		},
+		{
+			"index": 141,
+			"word": "reason",
+			"start": 79.418,
+			"end": 79.855
+		},
+		{
+			"index": 142,
+			"word": "on",
+			"start": 79.855,
+			"end": 80.03
+		},
+		{
+			"index": 143,
+			"word": "hard",
+			"start": 80.03,
+			"end": 80.305
+		},
+		{
+			"index": 144,
+			"word": "problems",
+			"start": 80.305,
+			"end": 81.155
+		},
+		{
+			"index": 145,
+			"word": "and",
+			"start": 81.155,
+			"end": 81.318
+		},
+		{
+			"index": 146,
+			"word": "generate",
+			"start": 81.318,
+			"end": 81.78
+		},
+		{
+			"index": 147,
+			"word": "direct",
+			"start": 81.78,
+			"end": 82.218
+		},
+		{
+			"index": 148,
+			"word": "responses",
+			"start": 82.218,
+			"end": 82.88
+		},
+		{
+			"index": 149,
+			"word": "on",
+			"start": 82.88,
+			"end": 83.093
+		},
+		{
+			"index": 150,
+			"word": "easy",
+			"start": 83.093,
+			"end": 83.43
+		},
+		{
+			"index": 151,
+			"word": "problems.",
+			"start": 83.43,
+			"end": 84.43
+		},
+		{
+			"index": 152,
+			"word": "Environment",
+			"start": 84.975,
+			"end": 85.613
+		},
+		{
+			"index": 153,
+			"word": "Setup",
+			"start": 85.613,
+			"end": 86.225
+		},
+		{
+			"index": 154,
+			"word": "Warning",
+			"start": 86.995,
+			"end": 87.67
+		},
+		{
+			"index": 155,
+			"word": "You",
+			"start": 88.39,
+			"end": 88.49
+		},
+		{
+			"index": 156,
+			"word": "need",
+			"start": 88.49,
+			"end": 88.678
+		},
+		{
+			"index": 157,
+			"word": "a",
+			"start": 88.678,
+			"end": 88.777
+		},
+		{
+			"index": 158,
+			"word": "GPU",
+			"start": 88.777,
+			"end": 89.565
+		},
+		{
+			"index": 159,
+			"word": "with",
+			"start": 89.565,
+			"end": 89.715
+		},
+		{
+			"index": 160,
+			"word": "at",
+			"start": 89.715,
+			"end": 89.815
+		},
+		{
+			"index": 161,
+			"word": "least",
+			"start": 89.815,
+			"end": 90.102
+		},
+		{
+			"index": 162,
+			"word": "8GB",
+			"start": 90.102,
+			"end": 90.84
+		},
+		{
+			"index": 163,
+			"word": "VRAM",
+			"start": 90.84,
+			"end": 91.265
+		},
+		{
+			"index": 164,
+			"word": "for",
+			"start": 91.265,
+			"end": 91.39
+		},
+		{
+			"index": 165,
+			"word": "training.",
+			"start": 91.39,
+			"end": 92.453
+		},
+		{
+			"index": 166,
+			"word": "CPU/MPS",
+			"start": 92.453,
+			"end": 93.815
+		},
+		{
+			"index": 167,
+			"word": "can",
+			"start": 93.815,
+			"end": 93.99
+		},
+		{
+			"index": 168,
+			"word": "run",
+			"start": 93.99,
+			"end": 94.24
+		},
+		{
+			"index": 169,
+			"word": "formatting",
+			"start": 94.24,
+			"end": 94.852
+		},
+		{
+			"index": 170,
+			"word": "and",
+			"start": 94.852,
+			"end": 94.99
+		},
+		{
+			"index": 171,
+			"word": "dataset",
+			"start": 94.99,
+			"end": 95.453
+		},
+		{
+			"index": 172,
+			"word": "exploration,",
+			"start": 95.453,
+			"end": 96.59
+		},
+		{
+			"index": 173,
+			"word": "but",
+			"start": 96.59,
+			"end": 96.753
+		},
+		{
+			"index": 174,
+			"word": "training",
+			"start": 96.753,
+			"end": 97.19
+		},
+		{
+			"index": 175,
+			"word": "larger",
+			"start": 97.19,
+			"end": 97.515
+		},
+		{
+			"index": 176,
+			"word": "models",
+			"start": 97.515,
+			"end": 97.965
+		},
+		{
+			"index": 177,
+			"word": "will",
+			"start": 97.965,
+			"end": 98.14
+		},
+		{
+			"index": 178,
+			"word": "likely",
+			"start": 98.14,
+			"end": 98.503
+		},
+		{
+			"index": 179,
+			"word": "fail.",
+			"start": 98.503,
+			"end": 99.29
+		},
+		{
+			"index": 180,
+			"word": "First",
+			"start": 99.785,
+			"end": 100.11
+		},
+		{
+			"index": 181,
+			"word": "run",
+			"start": 100.11,
+			"end": 100.385
+		},
+		{
+			"index": 182,
+			"word": "will",
+			"start": 100.385,
+			"end": 100.56
+		},
+		{
+			"index": 183,
+			"word": "download",
+			"start": 100.56,
+			"end": 101.098
+		},
+		{
+			"index": 184,
+			"word": "several",
+			"start": 101.098,
+			"end": 101.523
+		},
+		{
+			"index": 185,
+			"word": "GB",
+			"start": 101.523,
+			"end": 101.935
+		},
+		{
+			"index": 186,
+			"word": "of",
+			"start": 101.935,
+			"end": 102.06
+		},
+		{
+			"index": 187,
+			"word": "model",
+			"start": 102.06,
+			"end": 102.385
+		},
+		{
+			"index": 188,
+			"word": "weights;",
+			"start": 102.385,
+			"end": 103.223
+		},
+		{
+			"index": 189,
+			"word": "ensure",
+			"start": 103.223,
+			"end": 103.648
+		},
+		{
+			"index": 190,
+			"word": "15GB+",
+			"start": 103.648,
+			"end": 104.873
+		},
+		{
+			"index": 191,
+			"word": "free",
+			"start": 104.873,
+			"end": 105.11
+		},
+		{
+			"index": 192,
+			"word": "disk",
+			"start": 105.11,
+			"end": 105.71
+		},
+		{
+			"index": 193,
+			"word": "and",
+			"start": 105.71,
+			"end": 105.848
+		},
+		{
+			"index": 194,
+			"word": "a",
+			"start": 105.848,
+			"end": 105.91
+		},
+		{
+			"index": 195,
+			"word": "stable",
+			"start": 105.91,
+			"end": 106.31
+		},
+		{
+			"index": 196,
+			"word": "connection.",
+			"start": 106.31,
+			"end": 107.31
+		},
+		{
+			"index": 197,
+			"word": "If",
+			"start": 107.78,
+			"end": 107.93
+		},
+		{
+			"index": 198,
+			"word": "you",
+			"start": 107.93,
+			"end": 108.03
+		},
+		{
+			"index": 199,
+			"word": "need",
+			"start": 108.03,
+			"end": 108.268
+		},
+		{
+			"index": 200,
+			"word": "access",
+			"start": 108.268,
+			"end": 108.73
+		},
+		{
+			"index": 201,
+			"word": "to",
+			"start": 108.73,
+			"end": 108.83
+		},
+		{
+			"index": 202,
+			"word": "private",
+			"start": 108.83,
+			"end": 109.205
+		},
+		{
+			"index": 203,
+			"word": "repos,",
+			"start": 109.205,
+			"end": 110.168
+		},
+		{
+			"index": 204,
+			"word": "authenticate",
+			"start": 110.168,
+			"end": 110.818
+		},
+		{
+			"index": 205,
+			"word": "with",
+			"start": 110.818,
+			"end": 110.993
+		},
+		{
+			"index": 206,
+			"word": "Hugging",
+			"start": 110.993,
+			"end": 111.368
+		},
+		{
+			"index": 207,
+			"word": "Face",
+			"start": 111.368,
+			"end": 111.705
+		},
+		{
+			"index": 208,
+			"word": "Hub",
+			"start": 111.705,
+			"end": 111.943
+		},
+		{
+			"index": 209,
+			"word": "via",
+			"start": 111.943,
+			"end": 112.23
+		},
+		{
+			"index": 210,
+			"word": "login().",
+			"start": 112.23,
+			"end": 113.155
+		},
+		{
+			"index": 211,
+			"word": "Let's",
+			"start": 113.675,
+			"end": 113.925
+		},
+		{
+			"index": 212,
+			"word": "start",
+			"start": 113.925,
+			"end": 114.25
+		},
+		{
+			"index": 213,
+			"word": "by",
+			"start": 114.25,
+			"end": 114.438
+		},
+		{
+			"index": 214,
+			"word": "setting",
+			"start": 114.438,
+			"end": 114.738
+		},
+		{
+			"index": 215,
+			"word": "up",
+			"start": 114.738,
+			"end": 114.863
+		},
+		{
+			"index": 216,
+			"word": "our",
+			"start": 114.863,
+			"end": 114.988
+		},
+		{
+			"index": 217,
+			"word": "environment.",
+			"start": 114.988,
+			"end": 116.025
+		}
+	],
+	"textHash": "2df0af243eb302d0",
+	"wordCount": 218,
+	"source": "generated"
+}

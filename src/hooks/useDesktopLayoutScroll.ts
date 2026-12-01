@@ -3,6 +3,9 @@ import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } fr
 import type { SectionData } from "@/atoms/narration"
 import { GROUP_HEADER_HEIGHT, NAV_BAR_HEIGHT } from "@/components/chapters/constants"
 
+const TRANSCRIPT_TOP = NAV_BAR_HEIGHT + GROUP_HEADER_HEIGHT
+const TRANSCRIPT_BOTTOM_INSET = 32
+
 type GroupBoundary = {
 	groupId: string
 	groupTitle: string
@@ -33,6 +36,7 @@ interface UseDesktopLayoutScrollResult {
 	contentRef: React.RefObject<HTMLDivElement | null>
 	sectionRefs: React.MutableRefObject<(HTMLDivElement | null)[]>
 	groupHeaderRefs: React.MutableRefObject<(HTMLDivElement | null)[]>
+	onCurrentWord: (word: HTMLSpanElement | null) => void
 	// Computed values
 	offset: MotionValue<number>
 	stickyGroup: StickyGroup | null
@@ -56,6 +60,7 @@ export function useDesktopLayoutScroll({
 	const groupHeaderRefs = useRef<(HTMLDivElement | null)[]>([])
 	const containerRef = useRef<HTMLDivElement | null>(null)
 	const contentRef = useRef<HTMLDivElement | null>(null)
+	const currentWordRef = useRef<HTMLSpanElement | null>(null)
 
 	const [stickyGroup, setStickyGroup] = useState<StickyGroup | null>(null)
 	const [nextGroupApproaching, setNextGroupApproaching] = useState(false)
@@ -66,15 +71,6 @@ export function useDesktopLayoutScroll({
 	const groupHeaderPositions = useRef<number[]>([])
 	const layoutReadyRef = useRef(false)
 	const remeasureRafRef = useRef<number | null>(null)
-
-	// Compute the vertical center of the actually visible area (exclude top UI + bottom fade)
-	const computeContainerCenter = useCallback((container: HTMLDivElement) => {
-		const TOP_UI = NAV_BAR_HEIGHT + GROUP_HEADER_HEIGHT
-		const BOTTOM_UI = 32 // bottom fade overlay height
-		const available = container.clientHeight - TOP_UI - BOTTOM_UI
-		if (available <= 0) return container.clientHeight / 2
-		return TOP_UI + available / 2
-	}, [])
 
 	// Compute group boundaries for sticky header calculation
 	const groupBoundaries = useMemo(() => {
@@ -156,9 +152,26 @@ export function useDesktopLayoutScroll({
 				return
 			}
 
-			const containerCenter = computeContainerCenter(container)
+			const viewportBottom = container.clientHeight - TRANSCRIPT_BOTTOM_INSET
+			const viewportHeight = viewportBottom - TRANSCRIPT_TOP
+			const containerCenter = viewportHeight > 0 ? TRANSCRIPT_TOP + viewportHeight / 2 : container.clientHeight / 2
 			const activeCenter = naturalCenters.current[activeIndex] || 0
-			const newOffset = containerCenter - activeCenter
+			let newOffset = containerCenter - activeCenter
+			const sectionHeight = activeEl.offsetHeight
+			if (viewportHeight > 0 && sectionHeight > viewportHeight) {
+				const sectionTop = activeCenter - sectionHeight / 2
+				const startOffset = TRANSCRIPT_TOP - sectionTop
+				const endOffset = viewportBottom - sectionTop - sectionHeight
+				const word = currentWordRef.current
+				newOffset = startOffset
+				if (word && activeEl.contains(word)) {
+					const rect = word.getBoundingClientRect()
+					// Subtract the row's transformed top to get the word's position within the section.
+					const wordCenter = sectionTop + rect.top - activeEl.getBoundingClientRect().top + rect.height / 2
+					newOffset = Math.max(endOffset, Math.min(startOffset, containerCenter - wordCenter))
+				}
+			}
+			if (!forceMeasure && lastOffsetRef.current === newOffset) return
 			if (lastOffsetRef.current === null) {
 				lastOffsetRef.current = newOffset
 				offset.set(newOffset)
@@ -238,7 +251,15 @@ export function useDesktopLayoutScroll({
 			setNextGroupApproaching(approaching)
 			setPushProgress(progress)
 		},
-		[activeIndex, computeContainerCenter, groupBoundaries, measureLayout],
+		[activeIndex, groupBoundaries, measureLayout],
+	)
+
+	const onCurrentWord = useCallback(
+		(word: HTMLSpanElement | null) => {
+			currentWordRef.current = word
+			if (word) updateDerivedLayout()
+		},
+		[updateDerivedLayout],
 	)
 
 	// Re-run measurements whenever layout-affecting inputs change
@@ -307,6 +328,7 @@ export function useDesktopLayoutScroll({
 		contentRef,
 		sectionRefs,
 		groupHeaderRefs,
+		onCurrentWord,
 		offset,
 		stickyGroup,
 		nextGroupApproaching,

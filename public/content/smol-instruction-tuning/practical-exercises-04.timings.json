@@ -1,0 +1,85 @@
+{
+	"wordTimings": [
+		{
+			"index": 0,
+			"word": "Load",
+			"start": 0.3,
+			"end": 0.55
+		},
+		{
+			"index": 1,
+			"word": "SmolLM3",
+			"start": 0.55,
+			"end": 1.45
+		},
+		{
+			"index": 2,
+			"word": "Models",
+			"start": 1.45,
+			"end": 2.175
+		},
+		{
+			"index": 3,
+			"word": "Now",
+			"start": 2.845,
+			"end": 3.108
+		},
+		{
+			"index": 4,
+			"word": "let's",
+			"start": 3.108,
+			"end": 3.395
+		},
+		{
+			"index": 5,
+			"word": "load",
+			"start": 3.395,
+			"end": 3.608
+		},
+		{
+			"index": 6,
+			"word": "the",
+			"start": 3.608,
+			"end": 3.695
+		},
+		{
+			"index": 7,
+			"word": "base",
+			"start": 3.695,
+			"end": 4.308
+		},
+		{
+			"index": 8,
+			"word": "and",
+			"start": 4.308,
+			"end": 4.433
+		},
+		{
+			"index": 9,
+			"word": "instruct",
+			"start": 4.433,
+			"end": 4.92
+		},
+		{
+			"index": 10,
+			"word": "models",
+			"start": 4.92,
+			"end": 5.345
+		},
+		{
+			"index": 11,
+			"word": "for",
+			"start": 5.345,
+			"end": 5.47
+		},
+		{
+			"index": 12,
+			"word": "comparison.",
+			"start": 5.47,
+			"end": 6.57
+		}
+	],
+	"textHash": "2e835cd08ddaa6e4",
+	"wordCount": 13,
+	"source": "generated"
+}

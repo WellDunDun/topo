@@ -1,0 +1,1323 @@
+{
+	"id": "practical-exercises-05",
+	"title": "Load SmolLM3 Models (Part 2)",
+	"text": "This will download the models and tokenizers to your local machine from the Hugging Face Hub. This includes the model's parameter weights, tokenizer, and other model configuration defined by the model authors. Output You should see green bars loading the model weights. This may take a few minutes.",
+	"code": "tokenizer_config.json: \n 50.4k/? [00:00<00:00, 5.09MB/s]\ntokenizer.json: 100%\n 17.2M/17.2M [00:02<00:00, 10.7MB/s]\nspecial_tokens_map.json: 100%\n 151/151 [00:00<00:00, 21.5kB/s]\ntokenizer_config.json: \n 50.4k/? [00:00<00:00, 5.45MB/s]\ntokenizer.json: 100%\n 17.2M/17.2M [00:00<00:00, 472kB/s]\nspecial_tokens_map.json: 100%\n 289/289 [00:00<00:00, 35.0kB/s]\nchat_template.jinja: \n 5.60k/? [00:00<00:00, 577kB/s]\nconfig.json: 100%\n 943/943 [00:00<00:00, 121kB/s]\nmodel.safetensors.index.json: \n 26.9k/? [00:00<00:00, 2.81MB/s]\nFetching 2 files: 100%\n 2/2 [00:32<00:00, 32.11s/it]\nmodel-00001-of-00002.safetensors: 100%\n 4.97G/4.97G [00:31<00:00, 247MB/s]\nmodel-00002-of-00002.safetensors: 100%\n 1.18G/1.18G [00:17<00:00, 57.2MB/s]\nLoading checkpoint shards: 100%\n 2/2 [00:01<00:00,  1.18it/s]\ngeneration_config.json: 100%\n 126/126 [00:00<00:00, 17.1kB/s]\nconfig.json: \n 1.92k/? [00:00<00:00, 229kB/s]\nmodel.safetensors.index.json: \n 26.9k/? [00:00<00:00, 3.14MB/s]\nFetching 2 files: 100%\n 2/2 [00:32<00:00, 32.38s/it]\nmodel-00002-of-00002.safetensors: 100%\n 1.18G/1.18G [00:17<00:00, 92.1MB/s]\nmodel-00001-of-00002.safetensors: 100%\n 4.97G/4.97G [00:31<00:00, 182MB/s]\nLoading checkpoint shards: 100%\n 2/2 [00:01<00:00,  1.14it/s]\ngeneration_config.json: 100%\n 182/182 [00:00<00:00, 21.0kB/s]\nModels loaded successfully!",
+	"contentHash": "72efef73e86774d6",
+	"wordTimings": [
+		{
+			"word": "This",
+			"start": 0.275,
+			"end": 0.5
+		},
+		{
+			"word": "will",
+			"start": 0.5,
+			"end": 0.688
+		},
+		{
+			"word": "download",
+			"start": 0.688,
+			"end": 1.213
+		},
+		{
+			"word": "the",
+			"start": 1.213,
+			"end": 1.313
+		},
+		{
+			"word": "models",
+			"start": 1.313,
+			"end": 1.8
+		},
+		{
+			"word": "and",
+			"start": 1.8,
+			"end": 1.925
+		},
+		{
+			"word": "tokenizers",
+			"start": 1.925,
+			"end": 2.913
+		},
+		{
+			"word": "to",
+			"start": 2.913,
+			"end": 3.025
+		},
+		{
+			"word": "your",
+			"start": 3.025,
+			"end": 3.2
+		},
+		{
+			"word": "local",
+			"start": 3.2,
+			"end": 3.513
+		},
+		{
+			"word": "machine",
+			"start": 3.513,
+			"end": 4.238
+		},
+		{
+			"word": "from",
+			"start": 4.238,
+			"end": 4.388
+		},
+		{
+			"word": "the",
+			"start": 4.388,
+			"end": 4.488
+		},
+		{
+			"word": "Hugging",
+			"start": 4.488,
+			"end": 4.863
+		},
+		{
+			"word": "Face",
+			"start": 4.863,
+			"end": 5.175
+		},
+		{
+			"word": "Hub.",
+			"start": 5.175,
+			"end": 6.15
+		},
+		{
+			"word": "This",
+			"start": 6.15,
+			"end": 6.4
+		},
+		{
+			"word": "includes",
+			"start": 6.4,
+			"end": 6.9
+		},
+		{
+			"word": "the",
+			"start": 6.9,
+			"end": 7
+		},
+		{
+			"word": "model's",
+			"start": 7,
+			"end": 7.438
+		},
+		{
+			"word": "parameter",
+			"start": 7.438,
+			"end": 8.05
+		},
+		{
+			"word": "weights,",
+			"start": 8.05,
+			"end": 8.788
+		},
+		{
+			"word": "tokenizer,",
+			"start": 8.788,
+			"end": 9.9
+		},
+		{
+			"word": "and",
+			"start": 9.9,
+			"end": 10.025
+		},
+		{
+			"word": "other",
+			"start": 10.025,
+			"end": 10.325
+		},
+		{
+			"word": "model",
+			"start": 10.325,
+			"end": 10.675
+		},
+		{
+			"word": "configuration",
+			"start": 10.675,
+			"end": 11.6
+		},
+		{
+			"word": "defined",
+			"start": 11.6,
+			"end": 12.15
+		},
+		{
+			"word": "by",
+			"start": 12.15,
+			"end": 12.325
+		},
+		{
+			"word": "the",
+			"start": 12.325,
+			"end": 12.425
+		},
+		{
+			"word": "model",
+			"start": 12.425,
+			"end": 12.775
+		},
+		{
+			"word": "authors.",
+			"start": 12.775,
+			"end": 13.7
+		},
+		{
+			"word": "Output",
+			"start": 14.295,
+			"end": 15.02,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "You",
+			"start": 15.69,
+			"end": 15.79,
+			"paragraphBreak": true
+		},
+		{
+			"word": "should",
+			"start": 15.79,
+			"end": 15.99
+		},
+		{
+			"word": "see",
+			"start": 15.99,
+			"end": 16.19
+		},
+		{
+			"word": "green",
+			"start": 16.19,
+			"end": 16.565
+		},
+		{
+			"word": "bars",
+			"start": 16.565,
+			"end": 16.99
+		},
+		{
+			"word": "loading",
+			"start": 16.99,
+			"end": 17.278
+		},
+		{
+			"word": "the",
+			"start": 17.278,
+			"end": 17.365
+		},
+		{
+			"word": "model",
+			"start": 17.365,
+			"end": 17.69
+		},
+		{
+			"word": "weights.",
+			"start": 17.69,
+			"end": 18.478
+		},
+		{
+			"word": "This",
+			"start": 18.478,
+			"end": 18.715
+		},
+		{
+			"word": "may",
+			"start": 18.715,
+			"end": 18.89
+		},
+		{
+			"word": "take",
+			"start": 18.89,
+			"end": 19.103
+		},
+		{
+			"word": "a",
+			"start": 19.103,
+			"end": 19.165
+		},
+		{
+			"word": "few",
+			"start": 19.165,
+			"end": 19.34
+		},
+		{
+			"word": "minutes.",
+			"start": 19.34,
+			"end": 20.14
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-tokenizer-config-json-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "tokenizer_config.json: ",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-50-4k-00-00-00-00-5-09mb-1": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": " 50.4k/? [00:00<00:00, 5.09MB/s]",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-tokenizer-json-100-2": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "tokenizer.json: 100%",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-17-2m-17-2m-00-02-00-00--3": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": " 17.2M/17.2M [00:02<00:00, 10.7MB/s]",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-special-tokens-map-json--4": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "special_tokens_map.json: 100%",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-151-151-00-00-00-00-21-5-5": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": " 151/151 [00:00<00:00, 21.5kB/s]",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-tokenizer-config-json-6": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "tokenizer_config.json: ",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-50-4k-00-00-00-00-5-45mb-7": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": " 50.4k/? [00:00<00:00, 5.45MB/s]",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-tokenizer-json-100-8": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "tokenizer.json: 100%",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-17-2m-17-2m-00-00-00-00--9": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": " 17.2M/17.2M [00:00<00:00, 472kB/s]",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-special-tokens-map-json--10": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "special_tokens_map.json: 100%",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-289-289-00-00-00-00-35-0-11": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": " 289/289 [00:00<00:00, 35.0kB/s]",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-chat-template-jinja-12": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "chat_template.jinja: ",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-5-60k-00-00-00-00-577kb--13": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": " 5.60k/? [00:00<00:00, 577kB/s]",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-config-json-100-14": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "config.json: 100%",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-943-943-00-00-00-00-121k-15": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": " 943/943 [00:00<00:00, 121kB/s]",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-model-safetensors-index--16": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "model.safetensors.index.json: ",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-26-9k-00-00-00-00-2-81mb-17": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": " 26.9k/? [00:00<00:00, 2.81MB/s]",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-fetching-2-files-100-18": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Fetching 2 files: 100%",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-2-2-00-32-00-00-32-11s-i-19": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": " 2/2 [00:32<00:00, 32.11s/it]",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-model-00001-of-00002-saf-20": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "model-00001-of-00002.safetensors: 100%",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-4-97g-4-97g-00-31-00-00--21": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": " 4.97G/4.97G [00:31<00:00, 247MB/s]",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-model-00002-of-00002-saf-22": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "model-00002-of-00002.safetensors: 100%",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-1-18g-1-18g-00-17-00-00--23": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": " 1.18G/1.18G [00:17<00:00, 57.2MB/s]",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-loading-checkpoint-shard-24": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Loading checkpoint shards: 100%",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-2-2-00-01-00-00-1-18it-s-25": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": " 2/2 [00:01<00:00,  1.18it/s]",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-generation-config-json-1-26": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "generation_config.json: 100%",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-126-126-00-00-00-00-17-1-27": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": " 126/126 [00:00<00:00, 17.1kB/s]",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-config-json-28": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "config.json: ",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-1-92k-00-00-00-00-229kb--29": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": " 1.92k/? [00:00<00:00, 229kB/s]",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-model-safetensors-index--30": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "model.safetensors.index.json: ",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-26-9k-00-00-00-00-3-14mb-31": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": " 26.9k/? [00:00<00:00, 3.14MB/s]",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-fetching-2-files-100-32": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Fetching 2 files: 100%",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-2-2-00-32-00-00-32-38s-i-33": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": " 2/2 [00:32<00:00, 32.38s/it]",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-model-00002-of-00002-saf-34": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "model-00002-of-00002.safetensors: 100%",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-1-18g-1-18g-00-17-00-00--35": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": " 1.18G/1.18G [00:17<00:00, 92.1MB/s]",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-model-00001-of-00002-saf-36": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "model-00001-of-00002.safetensors: 100%",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-4-97g-4-97g-00-31-00-00--37": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": " 4.97G/4.97G [00:31<00:00, 182MB/s]",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-loading-checkpoint-shard-38": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Loading checkpoint shards: 100%",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-2-2-00-01-00-00-1-14it-s-39": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": " 2/2 [00:01<00:00,  1.14it/s]",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-generation-config-json-1-40": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "generation_config.json: 100%",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-182-182-00-00-00-00-21-0-41": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": " 182/182 [00:00<00:00, 21.0kB/s]",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-models-loaded-successful-42": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Models loaded successfully!",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-tokenizer-config-json-0",
+					"auto-50-4k-00-00-00-00-5-09mb-1",
+					"auto-tokenizer-json-100-2",
+					"auto-17-2m-17-2m-00-02-00-00--3",
+					"auto-special-tokens-map-json--4",
+					"auto-151-151-00-00-00-00-21-5-5",
+					"auto-tokenizer-config-json-6",
+					"auto-50-4k-00-00-00-00-5-45mb-7",
+					"auto-tokenizer-json-100-8",
+					"auto-17-2m-17-2m-00-00-00-00--9",
+					"auto-special-tokens-map-json--10",
+					"auto-289-289-00-00-00-00-35-0-11",
+					"auto-chat-template-jinja-12",
+					"auto-5-60k-00-00-00-00-577kb--13",
+					"auto-config-json-100-14",
+					"auto-943-943-00-00-00-00-121k-15",
+					"auto-model-safetensors-index--16",
+					"auto-26-9k-00-00-00-00-2-81mb-17",
+					"auto-fetching-2-files-100-18",
+					"auto-2-2-00-32-00-00-32-11s-i-19",
+					"auto-model-00001-of-00002-saf-20",
+					"auto-4-97g-4-97g-00-31-00-00--21",
+					"auto-model-00002-of-00002-saf-22",
+					"auto-1-18g-1-18g-00-17-00-00--23",
+					"auto-loading-checkpoint-shard-24",
+					"auto-2-2-00-01-00-00-1-18it-s-25",
+					"auto-generation-config-json-1-26",
+					"auto-126-126-00-00-00-00-17-1-27",
+					"auto-config-json-28",
+					"auto-1-92k-00-00-00-00-229kb--29",
+					"auto-model-safetensors-index--30",
+					"auto-26-9k-00-00-00-00-3-14mb-31",
+					"auto-fetching-2-files-100-32",
+					"auto-2-2-00-32-00-00-32-38s-i-33",
+					"auto-model-00002-of-00002-saf-34",
+					"auto-1-18g-1-18g-00-17-00-00--35",
+					"auto-model-00001-of-00002-saf-36",
+					"auto-4-97g-4-97g-00-31-00-00--37",
+					"auto-loading-checkpoint-shard-38",
+					"auto-2-2-00-01-00-00-1-14it-s-39",
+					"auto-generation-config-json-1-40",
+					"auto-182-182-00-00-00-00-21-0-41",
+					"auto-models-loaded-successful-42"
+				],
+				"state": {
+					"auto-tokenizer-config-json-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-50-4k-00-00-00-00-5-09mb-1": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-tokenizer-json-100-2": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-17-2m-17-2m-00-02-00-00--3": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-special-tokens-map-json--4": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-151-151-00-00-00-00-21-5-5": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-tokenizer-config-json-6": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-50-4k-00-00-00-00-5-45mb-7": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-tokenizer-json-100-8": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-17-2m-17-2m-00-00-00-00--9": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-special-tokens-map-json--10": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-289-289-00-00-00-00-35-0-11": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-chat-template-jinja-12": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-5-60k-00-00-00-00-577kb--13": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-config-json-100-14": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-943-943-00-00-00-00-121k-15": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-model-safetensors-index--16": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-26-9k-00-00-00-00-2-81mb-17": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-fetching-2-files-100-18": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-2-2-00-32-00-00-32-11s-i-19": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-model-00001-of-00002-saf-20": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-4-97g-4-97g-00-31-00-00--21": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-model-00002-of-00002-saf-22": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-1-18g-1-18g-00-17-00-00--23": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-loading-checkpoint-shard-24": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-2-2-00-01-00-00-1-18it-s-25": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-generation-config-json-1-26": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-126-126-00-00-00-00-17-1-27": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-config-json-28": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-1-92k-00-00-00-00-229kb--29": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-model-safetensors-index--30": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-26-9k-00-00-00-00-3-14mb-31": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-fetching-2-files-100-32": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-2-2-00-32-00-00-32-38s-i-33": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-model-00002-of-00002-saf-34": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-1-18g-1-18g-00-17-00-00--35": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-model-00001-of-00002-saf-36": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-4-97g-4-97g-00-31-00-00--37": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-loading-checkpoint-shard-38": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-2-2-00-01-00-00-1-14it-s-39": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-generation-config-json-1-40": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-182-182-00-00-00-00-21-0-41": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-models-loaded-successful-42": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 48
+	},
+	"groupId": "practical-exercises",
+	"groupTitle": "Practical Exercises",
+	"isFirstInGroup": false,
+	"audioFile": "practical-exercises-05.87787371.webm"
+}

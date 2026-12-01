@@ -1,0 +1,854 @@
+{
+	"id": "direct-preference-optimization-dpo-07",
+	"title": "Evaluation",
+	"text": "Evaluation Evaluate your model's performance on a variety of prompts, including edge cases, to ensure robust preference learning across different scenarios. Compare your model's outputs with the reference model to verify improvement in preference alignment. Avoiding Common Pitfalls While implementing DPO, watch for overfitting to preferences, which can cause the model to become repetitive or lose general capabilities. If this occurs, lower the beta parameter, reduce training time, or increase dataset diversity to maintain broader capabilities. Conversely, if you notice little to no improvement in alignment despite training, the preference signal may be insufficient - try increasing the beta parameter, improving dataset quality, or extending training duration. Another common issue is distribution shift, where the model performs well on the training domain but poorly generalizes to new scenarios. To avoid this, ensure your preference dataset covers target use cases comprehensively and includes diverse examples that represent real-world applications. The goal is to achieve robust preference learning that maintains the model's utility across different contexts.",
+	"code": "",
+	"contentHash": "1b9e48b08c0564d0",
+	"wordTimings": [
+		{
+			"word": "Evaluation",
+			"start": 0.375,
+			"end": 1.4,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Evaluate",
+			"start": 2.095,
+			"end": 2.645,
+			"paragraphBreak": true
+		},
+		{
+			"word": "your",
+			"start": 2.645,
+			"end": 2.77
+		},
+		{
+			"word": "model's",
+			"start": 2.77,
+			"end": 3.17
+		},
+		{
+			"word": "performance",
+			"start": 3.17,
+			"end": 3.795
+		},
+		{
+			"word": "on",
+			"start": 3.795,
+			"end": 3.907
+		},
+		{
+			"word": "a",
+			"start": 3.907,
+			"end": 3.97
+		},
+		{
+			"word": "variety",
+			"start": 3.97,
+			"end": 4.508
+		},
+		{
+			"word": "of",
+			"start": 4.508,
+			"end": 4.595
+		},
+		{
+			"word": "prompts,",
+			"start": 4.595,
+			"end": 5.37
+		},
+		{
+			"word": "including",
+			"start": 5.37,
+			"end": 5.883
+		},
+		{
+			"word": "edge",
+			"start": 5.883,
+			"end": 6.145
+		},
+		{
+			"word": "cases,",
+			"start": 6.145,
+			"end": 7.07
+		},
+		{
+			"word": "to",
+			"start": 7.07,
+			"end": 7.22
+		},
+		{
+			"word": "ensure",
+			"start": 7.22,
+			"end": 7.708
+		},
+		{
+			"word": "robust",
+			"start": 7.708,
+			"end": 8.245
+		},
+		{
+			"word": "preference",
+			"start": 8.245,
+			"end": 8.758
+		},
+		{
+			"word": "learning",
+			"start": 8.758,
+			"end": 9.17
+		},
+		{
+			"word": "across",
+			"start": 9.17,
+			"end": 9.545
+		},
+		{
+			"word": "different",
+			"start": 9.545,
+			"end": 9.845
+		},
+		{
+			"word": "scenarios.",
+			"start": 9.845,
+			"end": 11.158
+		},
+		{
+			"word": "Compare",
+			"start": 11.158,
+			"end": 11.595
+		},
+		{
+			"word": "your",
+			"start": 11.595,
+			"end": 11.745
+		},
+		{
+			"word": "model's",
+			"start": 11.745,
+			"end": 12.208
+		},
+		{
+			"word": "outputs",
+			"start": 12.208,
+			"end": 12.745
+		},
+		{
+			"word": "with",
+			"start": 12.745,
+			"end": 12.883
+		},
+		{
+			"word": "the",
+			"start": 12.883,
+			"end": 12.995
+		},
+		{
+			"word": "reference",
+			"start": 12.995,
+			"end": 13.42
+		},
+		{
+			"word": "model",
+			"start": 13.42,
+			"end": 14.07
+		},
+		{
+			"word": "to",
+			"start": 14.07,
+			"end": 14.233
+		},
+		{
+			"word": "verify",
+			"start": 14.233,
+			"end": 14.72
+		},
+		{
+			"word": "improvement",
+			"start": 14.72,
+			"end": 15.333
+		},
+		{
+			"word": "in",
+			"start": 15.333,
+			"end": 15.47
+		},
+		{
+			"word": "preference",
+			"start": 15.47,
+			"end": 16.395
+		},
+		{
+			"word": "alignment.",
+			"start": 17.115,
+			"end": 18.14
+		},
+		{
+			"word": "Avoiding",
+			"start": 18.66,
+			"end": 19.085,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "Common",
+			"start": 19.085,
+			"end": 19.46,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Pitfalls",
+			"start": 19.46,
+			"end": 20.31,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "While",
+			"start": 20.905,
+			"end": 21.105,
+			"paragraphBreak": true
+		},
+		{
+			"word": "implementing",
+			"start": 21.105,
+			"end": 21.718
+		},
+		{
+			"word": "DPO,",
+			"start": 21.718,
+			"end": 22.768
+		},
+		{
+			"word": "watch",
+			"start": 22.768,
+			"end": 23.08
+		},
+		{
+			"word": "for",
+			"start": 23.08,
+			"end": 23.23
+		},
+		{
+			"word": "overfitting",
+			"start": 23.23,
+			"end": 23.805
+		},
+		{
+			"word": "to",
+			"start": 23.805,
+			"end": 23.905
+		},
+		{
+			"word": "preferences,",
+			"start": 23.905,
+			"end": 24.93
+		},
+		{
+			"word": "which",
+			"start": 24.93,
+			"end": 25.13
+		},
+		{
+			"word": "can",
+			"start": 25.13,
+			"end": 25.318
+		},
+		{
+			"word": "cause",
+			"start": 25.318,
+			"end": 25.63
+		},
+		{
+			"word": "the",
+			"start": 25.63,
+			"end": 25.73
+		},
+		{
+			"word": "model",
+			"start": 25.73,
+			"end": 26.08
+		},
+		{
+			"word": "to",
+			"start": 26.08,
+			"end": 26.168
+		},
+		{
+			"word": "become",
+			"start": 26.168,
+			"end": 26.53
+		},
+		{
+			"word": "repetitive",
+			"start": 26.53,
+			"end": 27.218
+		},
+		{
+			"word": "or",
+			"start": 27.218,
+			"end": 27.418
+		},
+		{
+			"word": "lose",
+			"start": 27.418,
+			"end": 27.793
+		},
+		{
+			"word": "general",
+			"start": 27.793,
+			"end": 28.23
+		},
+		{
+			"word": "capabilities.",
+			"start": 28.23,
+			"end": 29.58
+		},
+		{
+			"word": "If",
+			"start": 29.58,
+			"end": 29.78
+		},
+		{
+			"word": "this",
+			"start": 29.78,
+			"end": 29.98
+		},
+		{
+			"word": "occurs,",
+			"start": 29.98,
+			"end": 30.868
+		},
+		{
+			"word": "lower",
+			"start": 30.868,
+			"end": 31.255
+		},
+		{
+			"word": "the",
+			"start": 31.255,
+			"end": 31.355
+		},
+		{
+			"word": "beta",
+			"start": 31.355,
+			"end": 31.68
+		},
+		{
+			"word": "parameter,",
+			"start": 31.68,
+			"end": 32.53
+		},
+		{
+			"word": "reduce",
+			"start": 32.53,
+			"end": 32.93
+		},
+		{
+			"word": "training",
+			"start": 32.93,
+			"end": 33.33
+		},
+		{
+			"word": "time,",
+			"start": 33.33,
+			"end": 33.905
+		},
+		{
+			"word": "or",
+			"start": 33.905,
+			"end": 34.055
+		},
+		{
+			"word": "increase",
+			"start": 34.055,
+			"end": 34.593
+		},
+		{
+			"word": "dataset",
+			"start": 34.593,
+			"end": 35.105
+		},
+		{
+			"word": "diversity",
+			"start": 35.105,
+			"end": 35.73
+		},
+		{
+			"word": "to",
+			"start": 35.73,
+			"end": 36.23
+		},
+		{
+			"word": "maintain",
+			"start": 37.175,
+			"end": 37.738
+		},
+		{
+			"word": "broader",
+			"start": 37.738,
+			"end": 38.15
+		},
+		{
+			"word": "capabilities.",
+			"start": 38.15,
+			"end": 39.438
+		},
+		{
+			"word": "Conversely,",
+			"start": 39.438,
+			"end": 40.375
+		},
+		{
+			"word": "if",
+			"start": 40.375,
+			"end": 40.488
+		},
+		{
+			"word": "you",
+			"start": 40.488,
+			"end": 40.575
+		},
+		{
+			"word": "notice",
+			"start": 40.575,
+			"end": 40.9
+		},
+		{
+			"word": "little",
+			"start": 40.9,
+			"end": 41.175
+		},
+		{
+			"word": "to",
+			"start": 41.175,
+			"end": 41.313
+		},
+		{
+			"word": "no",
+			"start": 41.313,
+			"end": 41.575
+		},
+		{
+			"word": "improvement",
+			"start": 41.575,
+			"end": 42.225
+		},
+		{
+			"word": "in",
+			"start": 42.225,
+			"end": 42.325
+		},
+		{
+			"word": "alignment",
+			"start": 42.325,
+			"end": 42.825
+		},
+		{
+			"word": "despite",
+			"start": 42.825,
+			"end": 43.25
+		},
+		{
+			"word": "training,",
+			"start": 43.25,
+			"end": 44.05
+		},
+		{
+			"word": "the",
+			"start": 44.05,
+			"end": 44.15
+		},
+		{
+			"word": "preference",
+			"start": 44.15,
+			"end": 44.6
+		},
+		{
+			"word": "signal",
+			"start": 44.6,
+			"end": 45
+		},
+		{
+			"word": "may",
+			"start": 45,
+			"end": 45.175
+		},
+		{
+			"word": "be",
+			"start": 45.175,
+			"end": 45.363
+		},
+		{
+			"word": "insufficient",
+			"start": 45.363,
+			"end": 46.588,
+			"suffix": ""
+		},
+		{
+			"word": "-",
+			"start": 46.588,
+			"end": 46.688
+		},
+		{
+			"word": "try",
+			"start": 46.688,
+			"end": 47.075
+		},
+		{
+			"word": "increasing",
+			"start": 47.075,
+			"end": 47.625
+		},
+		{
+			"word": "the",
+			"start": 47.625,
+			"end": 47.725
+		},
+		{
+			"word": "beta",
+			"start": 47.725,
+			"end": 48.05
+		},
+		{
+			"word": "parameter,",
+			"start": 48.05,
+			"end": 48.925
+		},
+		{
+			"word": "improving",
+			"start": 48.925,
+			"end": 49.475
+		},
+		{
+			"word": "dataset",
+			"start": 49.475,
+			"end": 49.95
+		},
+		{
+			"word": "quality,",
+			"start": 49.95,
+			"end": 50.713
+		},
+		{
+			"word": "or",
+			"start": 50.713,
+			"end": 50.9
+		},
+		{
+			"word": "extending",
+			"start": 50.9,
+			"end": 51.45
+		},
+		{
+			"word": "training",
+			"start": 51.45,
+			"end": 52.3
+		},
+		{
+			"word": "duration.",
+			"start": 52.995,
+			"end": 54.045
+		},
+		{
+			"word": "Another",
+			"start": 54.54,
+			"end": 54.915,
+			"paragraphBreak": true
+		},
+		{
+			"word": "common",
+			"start": 54.915,
+			"end": 55.29
+		},
+		{
+			"word": "issue",
+			"start": 55.29,
+			"end": 55.778
+		},
+		{
+			"word": "is",
+			"start": 55.778,
+			"end": 55.94
+		},
+		{
+			"word": "distribution",
+			"start": 55.94,
+			"end": 56.653
+		},
+		{
+			"word": "shift,",
+			"start": 56.653,
+			"end": 57.39
+		},
+		{
+			"word": "where",
+			"start": 57.39,
+			"end": 57.528
+		},
+		{
+			"word": "the",
+			"start": 57.528,
+			"end": 57.615
+		},
+		{
+			"word": "model",
+			"start": 57.615,
+			"end": 57.99
+		},
+		{
+			"word": "performs",
+			"start": 57.99,
+			"end": 58.528
+		},
+		{
+			"word": "well",
+			"start": 58.528,
+			"end": 58.828
+		},
+		{
+			"word": "on",
+			"start": 58.828,
+			"end": 58.928
+		},
+		{
+			"word": "the",
+			"start": 58.928,
+			"end": 59.028
+		},
+		{
+			"word": "training",
+			"start": 59.028,
+			"end": 59.44
+		},
+		{
+			"word": "domain",
+			"start": 59.44,
+			"end": 60.203
+		},
+		{
+			"word": "but",
+			"start": 60.203,
+			"end": 60.378
+		},
+		{
+			"word": "poorly",
+			"start": 60.378,
+			"end": 60.778
+		},
+		{
+			"word": "generalizes",
+			"start": 60.778,
+			"end": 61.565
+		},
+		{
+			"word": "to",
+			"start": 61.565,
+			"end": 61.69
+		},
+		{
+			"word": "new",
+			"start": 61.69,
+			"end": 61.865
+		},
+		{
+			"word": "scenarios.",
+			"start": 61.865,
+			"end": 63.178
+		},
+		{
+			"word": "To",
+			"start": 63.178,
+			"end": 63.34
+		},
+		{
+			"word": "avoid",
+			"start": 63.34,
+			"end": 63.74
+		},
+		{
+			"word": "this,",
+			"start": 63.74,
+			"end": 64.353
+		},
+		{
+			"word": "ensure",
+			"start": 64.353,
+			"end": 64.79
+		},
+		{
+			"word": "your",
+			"start": 64.79,
+			"end": 64.915
+		},
+		{
+			"word": "preference",
+			"start": 64.915,
+			"end": 65.39
+		},
+		{
+			"word": "dataset",
+			"start": 65.39,
+			"end": 66.015
+		},
+		{
+			"word": "covers",
+			"start": 66.015,
+			"end": 66.428
+		},
+		{
+			"word": "target",
+			"start": 66.428,
+			"end": 66.84
+		},
+		{
+			"word": "use",
+			"start": 66.84,
+			"end": 67.065
+		},
+		{
+			"word": "cases",
+			"start": 67.065,
+			"end": 67.54
+		},
+		{
+			"word": "comprehensively",
+			"start": 67.54,
+			"end": 68.69
+		},
+		{
+			"word": "and",
+			"start": 68.69,
+			"end": 68.828
+		},
+		{
+			"word": "includes",
+			"start": 68.828,
+			"end": 69.79
+		},
+		{
+			"word": "diverse",
+			"start": 70.41,
+			"end": 70.835
+		},
+		{
+			"word": "examples",
+			"start": 70.835,
+			"end": 71.51
+		},
+		{
+			"word": "that",
+			"start": 71.51,
+			"end": 71.66
+		},
+		{
+			"word": "represent",
+			"start": 71.66,
+			"end": 72.285
+		},
+		{
+			"word": "real-world",
+			"start": 72.285,
+			"end": 72.91
+		},
+		{
+			"word": "applications.",
+			"start": 72.91,
+			"end": 74.323
+		},
+		{
+			"word": "The",
+			"start": 74.323,
+			"end": 74.473
+		},
+		{
+			"word": "goal",
+			"start": 74.473,
+			"end": 75.01
+		},
+		{
+			"word": "is",
+			"start": 75.01,
+			"end": 75.185
+		},
+		{
+			"word": "to",
+			"start": 75.185,
+			"end": 75.335
+		},
+		{
+			"word": "achieve",
+			"start": 75.335,
+			"end": 75.848
+		},
+		{
+			"word": "robust",
+			"start": 75.848,
+			"end": 76.46
+		},
+		{
+			"word": "preference",
+			"start": 76.46,
+			"end": 76.935
+		},
+		{
+			"word": "learning",
+			"start": 76.935,
+			"end": 77.66
+		},
+		{
+			"word": "that",
+			"start": 77.66,
+			"end": 77.835
+		},
+		{
+			"word": "maintains",
+			"start": 77.835,
+			"end": 78.485
+		},
+		{
+			"word": "the",
+			"start": 78.485,
+			"end": 78.585
+		},
+		{
+			"word": "model's",
+			"start": 78.585,
+			"end": 78.96
+		},
+		{
+			"word": "utility",
+			"start": 78.96,
+			"end": 79.648
+		},
+		{
+			"word": "across",
+			"start": 79.648,
+			"end": 80.035
+		},
+		{
+			"word": "different",
+			"start": 80.035,
+			"end": 80.335
+		},
+		{
+			"word": "contexts.",
+			"start": 80.335,
+			"end": 81.435
+		}
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 164
+	},
+	"groupId": "direct-preference-optimization-dpo",
+	"groupTitle": "Direct Preference Optimization (DPO)",
+	"isFirstInGroup": false,
+	"audioFile": "direct-preference-optimization-dpo-07.8f356329.webm"
+}

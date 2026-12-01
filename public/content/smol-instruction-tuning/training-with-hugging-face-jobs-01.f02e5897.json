@@ -1,0 +1,2569 @@
+{
+	"id": "training-with-hugging-face-jobs-01",
+	"title": "Training with Hugging Face Jobs",
+	"text": "Training with Hugging Face Jobs Hugging Face Jobs provides fully managed cloud infrastructure for training models without the hassle of setting up GPUs, managing dependencies, or configuring environments locally. This is particularly valuable for SFT training, which can be resource-intensive and time-consuming. Why Use Jobs for SFT Training? Scalable Infrastructure: Access to high-end GPUs (A100, L4, etc.) without hardware investment Zero Setup: No need to manage CUDA drivers, Docker containers, or environment configurations Cost Effective: Pay only for compute time used, with automatic shutdown after completion Integrated Workflow: Seamless integration with Hugging Face Hub for model storage and sharing Monitoring: Built-in logging and progress tracking through the Hub interface Requirements To use Hugging Face Jobs, you need: A Pro, Team, or Enterprise Hugging Face plan which you can get here Authentication via hf auth login Running SFT with Jobs: Two Approaches The best way to run TRL with HF jobs is using the built-in scripts. They take advantage of uv to manage dependencies and hf jobs to run the training job. This guide will walk you through using TRL's built-in scripts to train a model with Hugging Face Jobs. If you want to use a custom script, you can implement uv dependencies and run the script with hf jobs run. Create a custom training script with inline dependencies",
+	"code": "# sft_training.py\n# /// script\n# dependencies = [\n#     \"trl[sft]>=0.7.0\",\n#     \"transformers>=4.36.0\", \n#     \"datasets>=2.14.0\",\n#     \"accelerate>=0.24.0\",\n#     \"peft>=0.7.0\"\n# ]\n# ///\n\nfrom trl import SFTTrainer, SFTConfig\nfrom transformers import AutoModelForCausalLM, AutoTokenizer\nfrom datasets import load_dataset\n\n# Load model and tokenizer\nmodel = AutoModelForCausalLM.from_pretrained(\"HuggingFaceTB/SmolLM3-3B-Base\")\ntokenizer = AutoTokenizer.from_pretrained(\"HuggingFaceTB/SmolLM3-3B-Base\")\n\n# Load dataset\ndataset = load_dataset(\"HuggingFaceTB/smoltalk2\", \"SFT\")\n\n# Configure training\nconfig = SFTConfig(\n    output_dir=\"./smollm3-jobs-sft\",\n    per_device_train_batch_size=4,\n    learning_rate=5e-5,\n    max_steps=1000,\n    logging_steps=50,\n    save_steps=200,\n    push_to_hub=True,\n    hub_model_id=\"your-username/smollm3-jobs-sft\"\n)\n\n# Train\ntrainer = SFTTrainer(\n    model=model,\n    train_dataset=dataset[\"smoltalk_everyday_convs_reasoning_Qwen3_32B_think\"],\n    args=config,\n)\ntrainer.train()",
+	"resources": [
+		{
+			"label": "Original lesson",
+			"url": "https://github.com/huggingface/smol-course/blob/b712705327d1204353a1209e991334d441b4de7e/units/en/unit1/5.md"
+		},
+		{
+			"label": "here",
+			"url": "https://huggingface.co/pricing"
+		}
+	],
+	"contentHash": "93f6e1b489446fa7",
+	"wordTimings": [
+		{
+			"word": "Training",
+			"start": 0.275,
+			"end": 0.613,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "with",
+			"start": 0.613,
+			"end": 0.75,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Hugging",
+			"start": 0.75,
+			"end": 1.075,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Face",
+			"start": 1.075,
+			"end": 1.375,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Jobs",
+			"start": 1.375,
+			"end": 2.025,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Hugging",
+			"start": 2.645,
+			"end": 2.983,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "Face",
+			"start": 2.983,
+			"end": 3.295,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Jobs",
+			"start": 3.295,
+			"end": 3.745,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "provides",
+			"start": 3.745,
+			"end": 4.245
+		},
+		{
+			"word": "fully",
+			"start": 4.245,
+			"end": 4.608
+		},
+		{
+			"word": "managed",
+			"start": 4.608,
+			"end": 5.083
+		},
+		{
+			"word": "cloud",
+			"start": 5.083,
+			"end": 5.383
+		},
+		{
+			"word": "infrastructure",
+			"start": 5.383,
+			"end": 6.07
+		},
+		{
+			"word": "for",
+			"start": 6.07,
+			"end": 6.195
+		},
+		{
+			"word": "training",
+			"start": 6.195,
+			"end": 6.57
+		},
+		{
+			"word": "models",
+			"start": 6.57,
+			"end": 7.283
+		},
+		{
+			"word": "without",
+			"start": 7.283,
+			"end": 7.608
+		},
+		{
+			"word": "the",
+			"start": 7.608,
+			"end": 7.708
+		},
+		{
+			"word": "hassle",
+			"start": 7.708,
+			"end": 8.195
+		},
+		{
+			"word": "of",
+			"start": 8.195,
+			"end": 8.333
+		},
+		{
+			"word": "setting",
+			"start": 8.333,
+			"end": 8.657
+		},
+		{
+			"word": "up",
+			"start": 8.657,
+			"end": 8.833
+		},
+		{
+			"word": "GPUs,",
+			"start": 8.833,
+			"end": 9.907
+		},
+		{
+			"word": "managing",
+			"start": 9.907,
+			"end": 10.395
+		},
+		{
+			"word": "dependencies,",
+			"start": 10.395,
+			"end": 11.558
+		},
+		{
+			"word": "or",
+			"start": 11.558,
+			"end": 11.72
+		},
+		{
+			"word": "configuring",
+			"start": 11.72,
+			"end": 12.32
+		},
+		{
+			"word": "environments",
+			"start": 12.32,
+			"end": 12.92
+		},
+		{
+			"word": "locally.",
+			"start": 12.92,
+			"end": 14.07
+		},
+		{
+			"word": "This",
+			"start": 14.07,
+			"end": 14.395
+		},
+		{
+			"word": "is",
+			"start": 14.395,
+			"end": 14.545
+		},
+		{
+			"word": "particularly",
+			"start": 14.545,
+			"end": 15.27
+		},
+		{
+			"word": "valuable",
+			"start": 15.27,
+			"end": 15.82
+		},
+		{
+			"word": "for",
+			"start": 15.82,
+			"end": 15.983
+		},
+		{
+			"word": "SFT",
+			"start": 15.983,
+			"end": 16.545
+		},
+		{
+			"word": "training,",
+			"start": 16.545,
+			"end": 17.295
+		},
+		{
+			"word": "which",
+			"start": 17.295,
+			"end": 17.508
+		},
+		{
+			"word": "can",
+			"start": 17.508,
+			"end": 18.295
+		},
+		{
+			"word": "be",
+			"start": 18.915,
+			"end": 19.04
+		},
+		{
+			"word": "resource-intensive",
+			"start": 19.04,
+			"end": 20.228
+		},
+		{
+			"word": "and",
+			"start": 20.228,
+			"end": 20.365
+		},
+		{
+			"word": "time-consuming.",
+			"start": 20.365,
+			"end": 21.565
+		},
+		{
+			"word": "Why",
+			"start": 22.06,
+			"end": 22.235,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "Use",
+			"start": 22.235,
+			"end": 22.448,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Jobs",
+			"start": 22.448,
+			"end": 22.835,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "for",
+			"start": 22.835,
+			"end": 22.96,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "SFT",
+			"start": 22.96,
+			"end": 23.485,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Training?",
+			"start": 23.485,
+			"end": 24.36,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Scalable",
+			"start": 24.855,
+			"end": 25.355,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Infrastructure:",
+			"start": 25.355,
+			"end": 26.568,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Access",
+			"start": 26.568,
+			"end": 27.055
+		},
+		{
+			"word": "to",
+			"start": 27.055,
+			"end": 27.18
+		},
+		{
+			"word": "high-end",
+			"start": 27.18,
+			"end": 27.58
+		},
+		{
+			"word": "GPUs",
+			"start": 27.58,
+			"end": 28.417
+		},
+		{
+			"word": "(A100,",
+			"start": 28.417,
+			"end": 29.355
+		},
+		{
+			"word": "L4,",
+			"start": 29.355,
+			"end": 29.905
+		},
+		{
+			"word": "etc.)",
+			"start": 29.905,
+			"end": 30.755
+		},
+		{
+			"word": "without",
+			"start": 30.755,
+			"end": 31.143
+		},
+		{
+			"word": "hardware",
+			"start": 31.143,
+			"end": 31.592
+		},
+		{
+			"word": "investment",
+			"start": 31.592,
+			"end": 32.455
+		},
+		{
+			"word": "Zero",
+			"start": 33.1,
+			"end": 33.463,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Setup:",
+			"start": 33.463,
+			"end": 34.313,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "No",
+			"start": 34.313,
+			"end": 34.5
+		},
+		{
+			"word": "need",
+			"start": 34.5,
+			"end": 34.725
+		},
+		{
+			"word": "to",
+			"start": 34.725,
+			"end": 34.85
+		},
+		{
+			"word": "manage",
+			"start": 34.85,
+			"end": 35.288
+		},
+		{
+			"word": "CUDA",
+			"start": 35.288,
+			"end": 35.875
+		},
+		{
+			"word": "drivers,",
+			"start": 35.875,
+			"end": 36.675
+		},
+		{
+			"word": "Docker",
+			"start": 36.675,
+			"end": 37
+		},
+		{
+			"word": "containers,",
+			"start": 37,
+			"end": 37.85
+		},
+		{
+			"word": "or",
+			"start": 37.85,
+			"end": 37.975
+		},
+		{
+			"word": "environment",
+			"start": 37.975,
+			"end": 38.5
+		},
+		{
+			"word": "configurations",
+			"start": 38.5,
+			"end": 39.725
+		},
+		{
+			"word": "Cost",
+			"start": 40.345,
+			"end": 40.633,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Effective:",
+			"start": 40.633,
+			"end": 41.608,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Pay",
+			"start": 41.608,
+			"end": 41.958
+		},
+		{
+			"word": "only",
+			"start": 41.958,
+			"end": 42.27
+		},
+		{
+			"word": "for",
+			"start": 42.27,
+			"end": 42.395
+		},
+		{
+			"word": "compute",
+			"start": 42.395,
+			"end": 42.77
+		},
+		{
+			"word": "time",
+			"start": 42.77,
+			"end": 43.095
+		},
+		{
+			"word": "used,",
+			"start": 43.095,
+			"end": 43.72
+		},
+		{
+			"word": "with",
+			"start": 43.72,
+			"end": 43.908
+		},
+		{
+			"word": "automatic",
+			"start": 43.908,
+			"end": 44.558
+		},
+		{
+			"word": "shutdown",
+			"start": 44.558,
+			"end": 45.095
+		},
+		{
+			"word": "after",
+			"start": 45.095,
+			"end": 45.37
+		},
+		{
+			"word": "completion",
+			"start": 45.37,
+			"end": 46.295
+		},
+		{
+			"word": "Integrated",
+			"start": 46.89,
+			"end": 47.49,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Workflow:",
+			"start": 47.49,
+			"end": 48.49,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Seamless",
+			"start": 48.49,
+			"end": 48.903
+		},
+		{
+			"word": "integration",
+			"start": 48.903,
+			"end": 49.54
+		},
+		{
+			"word": "with",
+			"start": 49.54,
+			"end": 49.715
+		},
+		{
+			"word": "Hugging",
+			"start": 49.715,
+			"end": 50.065
+		},
+		{
+			"word": "Face",
+			"start": 50.065,
+			"end": 50.365
+		},
+		{
+			"word": "Hub",
+			"start": 50.365,
+			"end": 50.69
+		},
+		{
+			"word": "for",
+			"start": 50.69,
+			"end": 50.84
+		},
+		{
+			"word": "model",
+			"start": 50.84,
+			"end": 51.215
+		},
+		{
+			"word": "storage",
+			"start": 51.215,
+			"end": 51.69
+		},
+		{
+			"word": "and",
+			"start": 51.69,
+			"end": 51.828
+		},
+		{
+			"word": "sharing",
+			"start": 51.828,
+			"end": 52.515
+		},
+		{
+			"word": "Monitoring:",
+			"start": 53.135,
+			"end": 54.073,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Built-in",
+			"start": 54.073,
+			"end": 54.523
+		},
+		{
+			"word": "logging",
+			"start": 54.523,
+			"end": 55.01
+		},
+		{
+			"word": "and",
+			"start": 55.01,
+			"end": 55.135
+		},
+		{
+			"word": "progress",
+			"start": 55.135,
+			"end": 55.648
+		},
+		{
+			"word": "tracking",
+			"start": 55.648,
+			"end": 56.085
+		},
+		{
+			"word": "through",
+			"start": 56.085,
+			"end": 56.273
+		},
+		{
+			"word": "the",
+			"start": 56.273,
+			"end": 56.36
+		},
+		{
+			"word": "Hub",
+			"start": 56.36,
+			"end": 56.573
+		},
+		{
+			"word": "interface",
+			"start": 56.573,
+			"end": 57.41
+		},
+		{
+			"word": "Requirements",
+			"start": 58.13,
+			"end": 59.105,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "To",
+			"start": 59.75,
+			"end": 59.825,
+			"paragraphBreak": true
+		},
+		{
+			"word": "use",
+			"start": 59.825,
+			"end": 60.025
+		},
+		{
+			"word": "Hugging",
+			"start": 60.025,
+			"end": 60.35
+		},
+		{
+			"word": "Face",
+			"start": 60.35,
+			"end": 60.65
+		},
+		{
+			"word": "Jobs,",
+			"start": 60.65,
+			"end": 61.075
+		},
+		{
+			"word": "you",
+			"start": 61.075,
+			"end": 61.175
+		},
+		{
+			"word": "need:",
+			"start": 61.175,
+			"end": 61.875
+		},
+		{
+			"word": "A",
+			"start": 62.345,
+			"end": 62.42,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Pro,",
+			"start": 62.42,
+			"end": 62.908,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Team,",
+			"start": 62.908,
+			"end": 63.57,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "or",
+			"start": 63.57,
+			"end": 63.72,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Enterprise",
+			"start": 63.72,
+			"end": 64.22,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Hugging",
+			"start": 64.22,
+			"end": 64.545
+		},
+		{
+			"word": "Face",
+			"start": 64.545,
+			"end": 64.845
+		},
+		{
+			"word": "plan",
+			"start": 64.845,
+			"end": 65.22
+		},
+		{
+			"word": "which",
+			"start": 65.22,
+			"end": 65.408
+		},
+		{
+			"word": "you",
+			"start": 65.408,
+			"end": 65.495
+		},
+		{
+			"word": "can",
+			"start": 65.495,
+			"end": 65.62
+		},
+		{
+			"word": "get",
+			"start": 65.62,
+			"end": 65.795
+		},
+		{
+			"word": "here",
+			"start": 65.795,
+			"end": 66.32
+		},
+		{
+			"word": "Authentication",
+			"start": 66.99,
+			"end": 67.915,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "via",
+			"start": 67.915,
+			"end": 68.215
+		},
+		{
+			"word": "hf auth login",
+			"start": 68.215,
+			"end": 69.64,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "Running",
+			"start": 70.31,
+			"end": 70.61,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "SFT",
+			"start": 70.61,
+			"end": 71.148,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "with",
+			"start": 71.148,
+			"end": 71.285,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Jobs:",
+			"start": 71.285,
+			"end": 71.973,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Two",
+			"start": 71.973,
+			"end": 72.185,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Approaches",
+			"start": 72.185,
+			"end": 73.085,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "The",
+			"start": 73.655,
+			"end": 73.755,
+			"paragraphBreak": true
+		},
+		{
+			"word": "best",
+			"start": 73.755,
+			"end": 74.018
+		},
+		{
+			"word": "way",
+			"start": 74.018,
+			"end": 74.18
+		},
+		{
+			"word": "to",
+			"start": 74.18,
+			"end": 74.305
+		},
+		{
+			"word": "run",
+			"start": 74.305,
+			"end": 74.655
+		},
+		{
+			"word": "TRL",
+			"start": 74.655,
+			"end": 75.355
+		},
+		{
+			"word": "with",
+			"start": 75.355,
+			"end": 75.543
+		},
+		{
+			"word": "HF",
+			"start": 75.543,
+			"end": 76.03
+		},
+		{
+			"word": "jobs",
+			"start": 76.03,
+			"end": 76.755
+		},
+		{
+			"word": "is",
+			"start": 76.755,
+			"end": 76.943
+		},
+		{
+			"word": "using",
+			"start": 76.943,
+			"end": 77.305
+		},
+		{
+			"word": "the",
+			"start": 77.305,
+			"end": 77.418
+		},
+		{
+			"word": "built-in",
+			"start": 77.418,
+			"end": 77.93
+		},
+		{
+			"word": "scripts.",
+			"start": 77.93,
+			"end": 78.968
+		},
+		{
+			"word": "They",
+			"start": 78.968,
+			"end": 79.155
+		},
+		{
+			"word": "take",
+			"start": 79.155,
+			"end": 79.343
+		},
+		{
+			"word": "advantage",
+			"start": 79.343,
+			"end": 79.88
+		},
+		{
+			"word": "of",
+			"start": 79.88,
+			"end": 79.98
+		},
+		{
+			"word": "uv",
+			"start": 79.98,
+			"end": 80.605,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "to",
+			"start": 80.605,
+			"end": 80.755
+		},
+		{
+			"word": "manage",
+			"start": 80.755,
+			"end": 81.155
+		},
+		{
+			"word": "dependencies",
+			"start": 81.155,
+			"end": 82.23
+		},
+		{
+			"word": "and",
+			"start": 82.23,
+			"end": 82.418
+		},
+		{
+			"word": "hf jobs",
+			"start": 82.418,
+			"end": 83.468,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "to",
+			"start": 83.468,
+			"end": 83.605
+		},
+		{
+			"word": "run",
+			"start": 83.605,
+			"end": 83.818
+		},
+		{
+			"word": "the",
+			"start": 83.818,
+			"end": 83.905
+		},
+		{
+			"word": "training",
+			"start": 83.905,
+			"end": 84.28
+		},
+		{
+			"word": "job.",
+			"start": 84.28,
+			"end": 85.055
+		},
+		{
+			"word": "This",
+			"start": 85.55,
+			"end": 85.75,
+			"paragraphBreak": true
+		},
+		{
+			"word": "guide",
+			"start": 85.75,
+			"end": 86.075
+		},
+		{
+			"word": "will",
+			"start": 86.075,
+			"end": 86.225
+		},
+		{
+			"word": "walk",
+			"start": 86.225,
+			"end": 86.5
+		},
+		{
+			"word": "you",
+			"start": 86.5,
+			"end": 86.688
+		},
+		{
+			"word": "through",
+			"start": 86.688,
+			"end": 87.05
+		},
+		{
+			"word": "using",
+			"start": 87.05,
+			"end": 87.475
+		},
+		{
+			"word": "TRL's",
+			"start": 87.475,
+			"end": 88.263
+		},
+		{
+			"word": "built-in",
+			"start": 88.263,
+			"end": 88.775
+		},
+		{
+			"word": "scripts",
+			"start": 88.775,
+			"end": 89.2
+		},
+		{
+			"word": "to",
+			"start": 89.2,
+			"end": 89.325
+		},
+		{
+			"word": "train",
+			"start": 89.325,
+			"end": 89.588
+		},
+		{
+			"word": "a",
+			"start": 89.588,
+			"end": 89.65
+		},
+		{
+			"word": "model",
+			"start": 89.65,
+			"end": 90
+		},
+		{
+			"word": "with",
+			"start": 90,
+			"end": 90.188
+		},
+		{
+			"word": "Hugging",
+			"start": 90.188,
+			"end": 90.55
+		},
+		{
+			"word": "Face",
+			"start": 90.55,
+			"end": 90.863
+		},
+		{
+			"word": "Jobs.",
+			"start": 90.863,
+			"end": 91.875
+		},
+		{
+			"word": "If",
+			"start": 91.875,
+			"end": 92.05
+		},
+		{
+			"word": "you",
+			"start": 92.05,
+			"end": 92.15
+		},
+		{
+			"word": "want",
+			"start": 92.15,
+			"end": 92.338
+		},
+		{
+			"word": "to",
+			"start": 92.338,
+			"end": 92.425
+		},
+		{
+			"word": "use",
+			"start": 92.425,
+			"end": 92.613
+		},
+		{
+			"word": "a",
+			"start": 92.613,
+			"end": 92.675
+		},
+		{
+			"word": "custom",
+			"start": 92.675,
+			"end": 93.075
+		},
+		{
+			"word": "script,",
+			"start": 93.075,
+			"end": 93.8
+		},
+		{
+			"word": "you",
+			"start": 93.8,
+			"end": 93.925
+		},
+		{
+			"word": "can",
+			"start": 93.925,
+			"end": 94.075
+		},
+		{
+			"word": "implement",
+			"start": 94.075,
+			"end": 94.5
+		},
+		{
+			"word": "uv",
+			"start": 94.5,
+			"end": 94.838,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "dependencies",
+			"start": 94.838,
+			"end": 95.875
+		},
+		{
+			"word": "and",
+			"start": 95.875,
+			"end": 96.063
+		},
+		{
+			"word": "run",
+			"start": 96.063,
+			"end": 96.313
+		},
+		{
+			"word": "the",
+			"start": 96.313,
+			"end": 96.4
+		},
+		{
+			"word": "script",
+			"start": 96.4,
+			"end": 96.825
+		},
+		{
+			"word": "with",
+			"start": 96.825,
+			"end": 97.013
+		},
+		{
+			"word": "hf jobs run.",
+			"start": 97.013,
+			"end": 98.675,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "Create",
+			"start": 99.17,
+			"end": 99.458,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "a",
+			"start": 99.458,
+			"end": 99.52,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "custom",
+			"start": 99.52,
+			"end": 99.895,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "training",
+			"start": 99.895,
+			"end": 100.27,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "script",
+			"start": 100.27,
+			"end": 100.807,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "with",
+			"start": 100.807,
+			"end": 101.033,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "inline",
+			"start": 101.033,
+			"end": 101.358,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "dependencies",
+			"start": 101.358,
+			"end": 102.42,
+			"style": {
+				"bold": true
+			}
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-sft-training-py-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# sft_training.py",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-script-1": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# /// script",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-dependencies-2": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# dependencies = [",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-trl-sft-0-7-0-3": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "#     \"trl[sft]>=0.7.0\",",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-transformers-4-36-0-4": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "#     \"transformers>=4.36.0\", ",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-datasets-2-14-0-5": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "#     \"datasets>=2.14.0\",",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-accelerate-0-24-0-6": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "#     \"accelerate>=0.24.0\",",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-peft-0-7-0-7": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "#     \"peft>=0.7.0\"",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-8": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# ]",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-9": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# ///",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-10": {
+					"parts": {
+						"auto-line-10-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-10-empty"
+					]
+				},
+				"auto-from-trl-import-sfttrain-11": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "from",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " trl ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "import",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " SFTTrainer, SFTConfig",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-from-transformers-import-12": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "from",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " transformers ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "import",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " AutoModelForCausalLM, AutoTokenizer",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-from-datasets-import-loa-13": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "from",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " datasets ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "import",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " load_dataset",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-14": {
+					"parts": {
+						"auto-line-14-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-14-empty"
+					]
+				},
+				"auto-load-model-and-tokenizer-15": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Load model and tokenizer",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-model-automodelforcausal-16": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "model ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " AutoModelForCausalLM.from_pretrained(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"HuggingFaceTB/SmolLM3-3B-Base\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-tokenizer-autotokenizer--17": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "tokenizer ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " AutoTokenizer.from_pretrained(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"HuggingFaceTB/SmolLM3-3B-Base\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-18": {
+					"parts": {
+						"auto-line-18-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-18-empty"
+					]
+				},
+				"auto-load-dataset-19": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Load dataset",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-dataset-load-dataset-hug-20": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "dataset ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " load_dataset(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"HuggingFaceTB/smoltalk2\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ", ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"SFT\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-21": {
+					"parts": {
+						"auto-line-21-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-21-empty"
+					]
+				},
+				"auto-configure-training-22": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Configure training",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-config-sftconfig-23": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "config ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " SFTConfig(",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-output-dir-smollm3-jobs--24": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    output_dir",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "\"./smollm3-jobs-sft\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-per-device-train-batch-s-25": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    per_device_train_batch_size",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "4",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-learning-rate-5e-5-26": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    learning_rate",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "5e-5",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-max-steps-1000-27": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    max_steps",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "1000",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-logging-steps-50-28": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    logging_steps",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "50",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-save-steps-200-29": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    save_steps",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "200",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-push-to-hub-true-30": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    push_to_hub",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "True",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-hub-model-id-your-userna-31": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    hub_model_id",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "\"your-username/smollm3-jobs-sft\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-32": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-33": {
+					"parts": {
+						"auto-line-33-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-33-empty"
+					]
+				},
+				"auto-train-34": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Train",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-trainer-sfttrainer-35": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "trainer ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " SFTTrainer(",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-model-model-36": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    model",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "model,",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-train-dataset-dataset-sm-37": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    train_dataset",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "dataset[",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"smoltalk_everyday_convs_reasoning_Qwen3_32B_think\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "],",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-args-config-38": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    args",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "config,",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-39": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-trainer-train-40": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "trainer.train()",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-sft-training-py-0",
+					"auto-script-1",
+					"auto-dependencies-2",
+					"auto-trl-sft-0-7-0-3",
+					"auto-transformers-4-36-0-4",
+					"auto-datasets-2-14-0-5",
+					"auto-accelerate-0-24-0-6",
+					"auto-peft-0-7-0-7",
+					"auto-line-8",
+					"auto-line-9",
+					"auto-line-10",
+					"auto-from-trl-import-sfttrain-11",
+					"auto-from-transformers-import-12",
+					"auto-from-datasets-import-loa-13",
+					"auto-line-14",
+					"auto-load-model-and-tokenizer-15",
+					"auto-model-automodelforcausal-16",
+					"auto-tokenizer-autotokenizer--17",
+					"auto-line-18",
+					"auto-load-dataset-19",
+					"auto-dataset-load-dataset-hug-20",
+					"auto-line-21",
+					"auto-configure-training-22",
+					"auto-config-sftconfig-23",
+					"auto-output-dir-smollm3-jobs--24",
+					"auto-per-device-train-batch-s-25",
+					"auto-learning-rate-5e-5-26",
+					"auto-max-steps-1000-27",
+					"auto-logging-steps-50-28",
+					"auto-save-steps-200-29",
+					"auto-push-to-hub-true-30",
+					"auto-hub-model-id-your-userna-31",
+					"auto-line-32",
+					"auto-line-33",
+					"auto-train-34",
+					"auto-trainer-sfttrainer-35",
+					"auto-model-model-36",
+					"auto-train-dataset-dataset-sm-37",
+					"auto-args-config-38",
+					"auto-line-39",
+					"auto-trainer-train-40"
+				],
+				"state": {
+					"auto-sft-training-py-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-script-1": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-dependencies-2": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-trl-sft-0-7-0-3": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-transformers-4-36-0-4": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-datasets-2-14-0-5": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-accelerate-0-24-0-6": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-peft-0-7-0-7": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-8": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-9": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-10": {
+						"parts": {
+							"auto-line-10-empty": true
+						},
+						"entering": true
+					},
+					"auto-from-trl-import-sfttrain-11": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-from-transformers-import-12": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-from-datasets-import-loa-13": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-14": {
+						"parts": {
+							"auto-line-14-empty": true
+						},
+						"entering": true
+					},
+					"auto-load-model-and-tokenizer-15": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-model-automodelforcausal-16": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-tokenizer-autotokenizer--17": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-18": {
+						"parts": {
+							"auto-line-18-empty": true
+						},
+						"entering": true
+					},
+					"auto-load-dataset-19": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-dataset-load-dataset-hug-20": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-21": {
+						"parts": {
+							"auto-line-21-empty": true
+						},
+						"entering": true
+					},
+					"auto-configure-training-22": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-config-sftconfig-23": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-output-dir-smollm3-jobs--24": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-per-device-train-batch-s-25": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-learning-rate-5e-5-26": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-max-steps-1000-27": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-logging-steps-50-28": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-save-steps-200-29": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-push-to-hub-true-30": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-hub-model-id-your-userna-31": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-32": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-33": {
+						"parts": {
+							"auto-line-33-empty": true
+						},
+						"entering": true
+					},
+					"auto-train-34": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-trainer-sfttrainer-35": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-model-model-36": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-train-dataset-dataset-sm-37": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-args-config-38": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-39": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-trainer-train-40": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 213
+	},
+	"groupId": "training-with-hugging-face-jobs",
+	"groupTitle": "Training with Hugging Face Jobs",
+	"isFirstInGroup": true,
+	"audioFile": "training-with-hugging-face-jobs-01.e56cb9e0.webm"
+}

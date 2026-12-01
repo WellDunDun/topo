@@ -1,26 +1,20 @@
 import { createFileRoute, useNavigate } from "@tanstack/react-router"
 import { useCallback, useRef, useState } from "react"
 import { NAV_BAR_HEIGHT } from "@/components/chapters/constants"
-import { FeedbackTicker } from "@/components/chapters/FeedbackTicker"
-import { FooterEffectLink } from "@/components/chapters/FooterEffectLink"
 import { IndexNavBar } from "@/components/chapters/header/IndexNavBar"
+import { PlayerCredit } from "@/components/chapters/PlayerCredit"
 import { FooterLinks } from "@/components/FooterLinks"
 import { ChapterList, findSelectableChapterIndex } from "@/components/home/ChapterList"
 import { HeroBadge } from "@/components/home/HeroBadge"
 import { useHomeChapters } from "@/components/home/useHomeChapters"
-import { WelcomeBanner } from "@/components/home/WelcomeBanner"
 import { useClickSound } from "@/hooks/useClickSound"
 import { useHotkeys } from "@/hooks/useHotkeys"
 
 export const Route = createFileRoute("/")({
-	loader: () => ({
-		feedbackSeed: Math.floor(Math.random() * 2 ** 32),
-	}),
 	component: ChaptersIndexPage,
 })
 
 function ChaptersIndexPage() {
-	const { feedbackSeed } = Route.useLoaderData()
 	const navigate = useNavigate()
 	const [selectedIndex, setSelectedIndex] = useState(-1)
 	const itemRefs = useRef<Map<number, HTMLElement>>(new Map())
@@ -93,15 +87,7 @@ function ChaptersIndexPage() {
 			<div className="max-w-2xl w-full sm:border-x border-[var(--border-subtle)] sm:mx-8 flex flex-col min-h-dvh">
 				<IndexNavBar />
 
-				<div className="border-b border-[var(--border-subtle)] bg-white/[0.02]">
-					<div className="py-3">
-						<FeedbackTicker seed={feedbackSeed} />
-					</div>
-				</div>
-
 				<HeroBadge />
-
-				<WelcomeBanner />
 
 				<ChapterList
 					chapters={chapters}
@@ -127,7 +113,7 @@ function ChaptersIndexPage() {
 					className="flex-none bg-black border-t border-[var(--border-subtle)] flex items-center justify-between"
 					style={{ height: NAV_BAR_HEIGHT }}
 				>
-					<FooterEffectLink />
+					<PlayerCredit />
 					<div className="flex items-center h-full">
 						<FooterLinks />
 					</div>

@@ -1,0 +1,655 @@
+{
+	"wordTimings": [
+		{
+			"index": 0,
+			"word": "Understanding",
+			"start": 0.275,
+			"end": 0.913
+		},
+		{
+			"index": 1,
+			"word": "the",
+			"start": 0.913,
+			"end": 1
+		},
+		{
+			"index": 2,
+			"word": "Message",
+			"start": 1,
+			"end": 1.4
+		},
+		{
+			"index": 3,
+			"word": "Structure",
+			"start": 1.4,
+			"end": 2.15
+		},
+		{
+			"index": 4,
+			"word": "Each",
+			"start": 2.82,
+			"end": 3.108
+		},
+		{
+			"index": 5,
+			"word": "message",
+			"start": 3.108,
+			"end": 3.583
+		},
+		{
+			"index": 6,
+			"word": "in",
+			"start": 3.583,
+			"end": 3.657
+		},
+		{
+			"index": 7,
+			"word": "the",
+			"start": 3.657,
+			"end": 3.745
+		},
+		{
+			"index": 8,
+			"word": "conversation",
+			"start": 3.745,
+			"end": 4.858
+		},
+		{
+			"index": 9,
+			"word": "follows",
+			"start": 4.858,
+			"end": 5.295
+		},
+		{
+			"index": 10,
+			"word": "a",
+			"start": 5.295,
+			"end": 5.42
+		},
+		{
+			"index": 11,
+			"word": "simple",
+			"start": 5.42,
+			"end": 5.795
+		},
+		{
+			"index": 12,
+			"word": "dictionary",
+			"start": 5.795,
+			"end": 6.27
+		},
+		{
+			"index": 13,
+			"word": "format:",
+			"start": 6.27,
+			"end": 7.12
+		},
+		{
+			"index": 14,
+			"word": "role:",
+			"start": 7.665,
+			"end": 8.102
+		},
+		{
+			"index": 15,
+			"word": "Identifies",
+			"start": 8.102,
+			"end": 8.703
+		},
+		{
+			"index": 16,
+			"word": "who",
+			"start": 8.703,
+			"end": 8.803
+		},
+		{
+			"index": 17,
+			"word": "is",
+			"start": 8.803,
+			"end": 8.89
+		},
+		{
+			"index": 18,
+			"word": "speaking",
+			"start": 8.89,
+			"end": 9.365
+		},
+		{
+			"index": 19,
+			"word": "(",
+			"start": 9.365,
+			"end": 9.44
+		},
+		{
+			"index": 20,
+			"word": "system,",
+			"start": 9.44,
+			"end": 10.128
+		},
+		{
+			"index": 21,
+			"word": "user,",
+			"start": 10.128,
+			"end": 10.665
+		},
+		{
+			"index": 22,
+			"word": "assistant,",
+			"start": 10.665,
+			"end": 11.253
+		},
+		{
+			"index": 23,
+			"word": "or",
+			"start": 11.253,
+			"end": 11.403
+		},
+		{
+			"index": 24,
+			"word": "tool",
+			"start": 11.403,
+			"end": 12.065
+		},
+		{
+			"index": 25,
+			"word": ").",
+			"start": 12.065,
+			"end": 12.165
+		},
+		{
+			"index": 26,
+			"word": "content:",
+			"start": 12.66,
+			"end": 13.335
+		},
+		{
+			"index": 27,
+			"word": "The",
+			"start": 13.335,
+			"end": 13.498
+		},
+		{
+			"index": 28,
+			"word": "actual",
+			"start": 13.498,
+			"end": 13.885
+		},
+		{
+			"index": 29,
+			"word": "message",
+			"start": 13.885,
+			"end": 14.26
+		},
+		{
+			"index": 30,
+			"word": "content.",
+			"start": 14.26,
+			"end": 15.235
+		},
+		{
+			"index": 31,
+			"word": "Message",
+			"start": 15.855,
+			"end": 16.23
+		},
+		{
+			"index": 32,
+			"word": "Types:",
+			"start": 16.23,
+			"end": 17.08
+		},
+		{
+			"index": 33,
+			"word": "System",
+			"start": 17.6,
+			"end": 17.925
+		},
+		{
+			"index": 34,
+			"word": "Messages:",
+			"start": 17.925,
+			"end": 18.913
+		},
+		{
+			"index": 35,
+			"word": "Set",
+			"start": 18.913,
+			"end": 19.113
+		},
+		{
+			"index": 36,
+			"word": "behavior",
+			"start": 19.113,
+			"end": 19.675
+		},
+		{
+			"index": 37,
+			"word": "and",
+			"start": 19.675,
+			"end": 19.8
+		},
+		{
+			"index": 38,
+			"word": "context",
+			"start": 19.8,
+			"end": 20.45
+		},
+		{
+			"index": 39,
+			"word": "for",
+			"start": 20.45,
+			"end": 20.563
+		},
+		{
+			"index": 40,
+			"word": "the",
+			"start": 20.563,
+			"end": 20.7
+		},
+		{
+			"index": 41,
+			"word": "entire",
+			"start": 20.7,
+			"end": 21.225
+		},
+		{
+			"index": 42,
+			"word": "conversation",
+			"start": 21.225,
+			"end": 22.275
+		},
+		{
+			"index": 43,
+			"word": "User",
+			"start": 22.945,
+			"end": 23.245
+		},
+		{
+			"index": 44,
+			"word": "Messages:",
+			"start": 23.245,
+			"end": 24.17
+		},
+		{
+			"index": 45,
+			"word": "Questions,",
+			"start": 24.17,
+			"end": 24.733
+		},
+		{
+			"index": 46,
+			"word": "requests,",
+			"start": 24.733,
+			"end": 25.37
+		},
+		{
+			"index": 47,
+			"word": "or",
+			"start": 25.37,
+			"end": 25.533
+		},
+		{
+			"index": 48,
+			"word": "statements",
+			"start": 25.533,
+			"end": 26.02
+		},
+		{
+			"index": 49,
+			"word": "from",
+			"start": 26.02,
+			"end": 26.158
+		},
+		{
+			"index": 50,
+			"word": "the",
+			"start": 26.158,
+			"end": 26.245
+		},
+		{
+			"index": 51,
+			"word": "human",
+			"start": 26.245,
+			"end": 26.57
+		},
+		{
+			"index": 52,
+			"word": "user",
+			"start": 26.57,
+			"end": 27.17
+		},
+		{
+			"index": 53,
+			"word": "Assistant",
+			"start": 27.815,
+			"end": 28.252
+		},
+		{
+			"index": 54,
+			"word": "Messages:",
+			"start": 28.252,
+			"end": 29.115
+		},
+		{
+			"index": 55,
+			"word": "Responses",
+			"start": 29.115,
+			"end": 29.765
+		},
+		{
+			"index": 56,
+			"word": "from",
+			"start": 29.765,
+			"end": 29.903
+		},
+		{
+			"index": 57,
+			"word": "the",
+			"start": 29.903,
+			"end": 30.053
+		},
+		{
+			"index": 58,
+			"word": "AI",
+			"start": 30.053,
+			"end": 30.415
+		},
+		{
+			"index": 59,
+			"word": "model",
+			"start": 30.415,
+			"end": 31.04
+		},
+		{
+			"index": 60,
+			"word": "Tool",
+			"start": 31.66,
+			"end": 31.91
+		},
+		{
+			"index": 61,
+			"word": "Messages:",
+			"start": 31.91,
+			"end": 32.848
+		},
+		{
+			"index": 62,
+			"word": "Results",
+			"start": 32.848,
+			"end": 33.31
+		},
+		{
+			"index": 63,
+			"word": "from",
+			"start": 33.31,
+			"end": 33.485
+		},
+		{
+			"index": 64,
+			"word": "function",
+			"start": 33.485,
+			"end": 33.885
+		},
+		{
+			"index": 65,
+			"word": "calls",
+			"start": 33.885,
+			"end": 34.36
+		},
+		{
+			"index": 66,
+			"word": "(for",
+			"start": 34.36,
+			"end": 34.535
+		},
+		{
+			"index": 67,
+			"word": "advanced",
+			"start": 34.535,
+			"end": 35.01
+		},
+		{
+			"index": 68,
+			"word": "use",
+			"start": 35.01,
+			"end": 35.21
+		},
+		{
+			"index": 69,
+			"word": "cases)",
+			"start": 35.21,
+			"end": 36.16
+		},
+		{
+			"index": 70,
+			"word": "System",
+			"start": 36.68,
+			"end": 37.03
+		},
+		{
+			"index": 71,
+			"word": "Messages:",
+			"start": 37.03,
+			"end": 37.868
+		},
+		{
+			"index": 72,
+			"word": "Setting",
+			"start": 37.868,
+			"end": 38.168
+		},
+		{
+			"index": 73,
+			"word": "the",
+			"start": 38.168,
+			"end": 38.255
+		},
+		{
+			"index": 74,
+			"word": "Context",
+			"start": 38.255,
+			"end": 39.08
+		},
+		{
+			"index": 75,
+			"word": "System",
+			"start": 39.75,
+			"end": 40.05
+		},
+		{
+			"index": 76,
+			"word": "messages",
+			"start": 40.05,
+			"end": 40.613
+		},
+		{
+			"index": 77,
+			"word": "are",
+			"start": 40.613,
+			"end": 40.788
+		},
+		{
+			"index": 78,
+			"word": "crucial",
+			"start": 40.788,
+			"end": 41.275
+		},
+		{
+			"index": 79,
+			"word": "for",
+			"start": 41.275,
+			"end": 41.4
+		},
+		{
+			"index": 80,
+			"word": "controlling",
+			"start": 41.4,
+			"end": 42.063
+		},
+		{
+			"index": 81,
+			"word": "SmolLM3's",
+			"start": 42.063,
+			"end": 43.325
+		},
+		{
+			"index": 82,
+			"word": "behavior.",
+			"start": 43.325,
+			"end": 44.438
+		},
+		{
+			"index": 83,
+			"word": "They",
+			"start": 44.438,
+			"end": 44.638
+		},
+		{
+			"index": 84,
+			"word": "act",
+			"start": 44.638,
+			"end": 44.95
+		},
+		{
+			"index": 85,
+			"word": "as",
+			"start": 44.95,
+			"end": 45.1
+		},
+		{
+			"index": 86,
+			"word": "persistent",
+			"start": 45.1,
+			"end": 45.65
+		},
+		{
+			"index": 87,
+			"word": "instructions",
+			"start": 45.65,
+			"end": 46.563
+		},
+		{
+			"index": 88,
+			"word": "that",
+			"start": 46.563,
+			"end": 46.725
+		},
+		{
+			"index": 89,
+			"word": "influence",
+			"start": 46.725,
+			"end": 47.325
+		},
+		{
+			"index": 90,
+			"word": "all",
+			"start": 47.325,
+			"end": 47.688
+		},
+		{
+			"index": 91,
+			"word": "subsequent",
+			"start": 47.688,
+			"end": 48.213
+		},
+		{
+			"index": 92,
+			"word": "interactions.",
+			"start": 48.213,
+			"end": 49.513
+		},
+		{
+			"index": 93,
+			"word": "To",
+			"start": 49.513,
+			"end": 49.65
+		},
+		{
+			"index": 94,
+			"word": "create",
+			"start": 49.65,
+			"end": 49.988
+		},
+		{
+			"index": 95,
+			"word": "a",
+			"start": 49.988,
+			"end": 50.063
+		},
+		{
+			"index": 96,
+			"word": "system",
+			"start": 50.063,
+			"end": 50.4
+		},
+		{
+			"index": 97,
+			"word": "message,",
+			"start": 50.4,
+			"end": 51.2
+		},
+		{
+			"index": 98,
+			"word": "you",
+			"start": 51.2,
+			"end": 51.3
+		},
+		{
+			"index": 99,
+			"word": "can",
+			"start": 51.3,
+			"end": 51.425
+		},
+		{
+			"index": 100,
+			"word": "use",
+			"start": 51.425,
+			"end": 51.675
+		},
+		{
+			"index": 101,
+			"word": "the",
+			"start": 51.675,
+			"end": 51.788
+		},
+		{
+			"index": 102,
+			"word": "system",
+			"start": 51.788,
+			"end": 52.15
+		},
+		{
+			"index": 103,
+			"word": "role",
+			"start": 52.15,
+			"end": 52.75
+		},
+		{
+			"index": 104,
+			"word": "and",
+			"start": 52.75,
+			"end": 52.888
+		},
+		{
+			"index": 105,
+			"word": "the",
+			"start": 52.888,
+			"end": 52.975
+		},
+		{
+			"index": 106,
+			"word": "content",
+			"start": 52.975,
+			"end": 53.488
+		},
+		{
+			"index": 107,
+			"word": "key:",
+			"start": 53.488,
+			"end": 54.225
+		}
+	],
+	"textHash": "0f5dac2a130cbae6",
+	"wordCount": 108,
+	"source": "generated"
+}

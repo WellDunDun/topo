@@ -1,0 +1,838 @@
+{
+	"id": "introduction-to-preference-alignment-02",
+	"title": "Direct Preference Optimization (DPO)",
+	"text": "Direct Preference Optimization (DPO) DPO revolutionizes preference alignment by eliminating the need for separate reward models and complex reinforcement learning. In this unit, we'll explore this leading technique for aligning language models with human preferences. The DPO alignment pipeline is much simpler than the Reinforcement Learning from Human Feedback (RLHF) alignment pipeline. The process involves two main stages: Adapt the base model to follow instructions through supervised fine-tuning. Directly optimize the model using preference data through Direct Preference Optimization. This streamlined approach allows training on preference data without a separate reward model or complex reinforcement learning, while achieving comparable or better results. Don't worry if this is your first time seeing RLHF, we'll review it in more detail later in the course and see how it compares to DPO. For exercises in this unit, we will use SmolLM3 for preference alignment once again. We could use either the instruction tuned model or the result of the unit 1 exercise.",
+	"code": "",
+	"resources": [
+		{
+			"label": "SmolLM3",
+			"url": "https://hf.co/blog/smollm3"
+		}
+	],
+	"contentHash": "e6e8f63cd30abf24",
+	"wordTimings": [
+		{
+			"word": "Direct",
+			"start": 0.275,
+			"end": 0.625,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Preference",
+			"start": 0.625,
+			"end": 1.025,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Optimization",
+			"start": 1.025,
+			"end": 1.988,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "(DPO)",
+			"start": 1.988,
+			"end": 3.05,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "DPO",
+			"start": 3.57,
+			"end": 4.333,
+			"paragraphBreak": true
+		},
+		{
+			"word": "revolutionizes",
+			"start": 4.333,
+			"end": 5.308
+		},
+		{
+			"word": "preference",
+			"start": 5.308,
+			"end": 5.77
+		},
+		{
+			"word": "alignment",
+			"start": 5.77,
+			"end": 6.595
+		},
+		{
+			"word": "by",
+			"start": 6.595,
+			"end": 6.795
+		},
+		{
+			"word": "eliminating",
+			"start": 6.795,
+			"end": 7.395
+		},
+		{
+			"word": "the",
+			"start": 7.395,
+			"end": 7.495
+		},
+		{
+			"word": "need",
+			"start": 7.495,
+			"end": 7.82
+		},
+		{
+			"word": "for",
+			"start": 7.82,
+			"end": 7.995
+		},
+		{
+			"word": "separate",
+			"start": 7.995,
+			"end": 8.42
+		},
+		{
+			"word": "reward",
+			"start": 8.42,
+			"end": 8.82
+		},
+		{
+			"word": "models",
+			"start": 8.82,
+			"end": 9.545
+		},
+		{
+			"word": "and",
+			"start": 9.545,
+			"end": 9.708
+		},
+		{
+			"word": "complex",
+			"start": 9.708,
+			"end": 10.295
+		},
+		{
+			"word": "reinforcement",
+			"start": 10.295,
+			"end": 10.983
+		},
+		{
+			"word": "learning.",
+			"start": 10.983,
+			"end": 12.02
+		},
+		{
+			"word": "In",
+			"start": 12.02,
+			"end": 12.17
+		},
+		{
+			"word": "this",
+			"start": 12.17,
+			"end": 12.37
+		},
+		{
+			"word": "unit,",
+			"start": 12.37,
+			"end": 13.07
+		},
+		{
+			"word": "we'll",
+			"start": 13.07,
+			"end": 13.22
+		},
+		{
+			"word": "explore",
+			"start": 13.22,
+			"end": 13.695
+		},
+		{
+			"word": "this",
+			"start": 13.695,
+			"end": 13.933
+		},
+		{
+			"word": "leading",
+			"start": 13.933,
+			"end": 14.27
+		},
+		{
+			"word": "technique",
+			"start": 14.27,
+			"end": 14.883
+		},
+		{
+			"word": "for",
+			"start": 14.883,
+			"end": 15.02
+		},
+		{
+			"word": "aligning",
+			"start": 15.02,
+			"end": 15.47
+		},
+		{
+			"word": "language",
+			"start": 15.47,
+			"end": 15.845
+		},
+		{
+			"word": "models",
+			"start": 15.845,
+			"end": 16.345
+		},
+		{
+			"word": "with",
+			"start": 16.345,
+			"end": 16.52
+		},
+		{
+			"word": "human",
+			"start": 16.52,
+			"end": 16.845
+		},
+		{
+			"word": "preferences.",
+			"start": 16.845,
+			"end": 17.995
+		},
+		{
+			"word": "The",
+			"start": 18.49,
+			"end": 18.603,
+			"paragraphBreak": true
+		},
+		{
+			"word": "DPO",
+			"start": 18.603,
+			"end": 19.265
+		},
+		{
+			"word": "alignment",
+			"start": 19.265,
+			"end": 19.74
+		},
+		{
+			"word": "pipeline",
+			"start": 19.74,
+			"end": 20.515
+		},
+		{
+			"word": "is",
+			"start": 20.515,
+			"end": 20.703
+		},
+		{
+			"word": "much",
+			"start": 20.703,
+			"end": 20.978
+		},
+		{
+			"word": "simpler",
+			"start": 20.978,
+			"end": 21.44
+		},
+		{
+			"word": "than",
+			"start": 21.44,
+			"end": 21.553
+		},
+		{
+			"word": "the",
+			"start": 21.553,
+			"end": 21.64
+		},
+		{
+			"word": "Reinforcement",
+			"start": 21.64,
+			"end": 22.39
+		},
+		{
+			"word": "Learning",
+			"start": 22.39,
+			"end": 22.815
+		},
+		{
+			"word": "from",
+			"start": 22.815,
+			"end": 23.028
+		},
+		{
+			"word": "Human",
+			"start": 23.028,
+			"end": 23.428
+		},
+		{
+			"word": "Feedback",
+			"start": 23.428,
+			"end": 24.24
+		},
+		{
+			"word": "(RLHF)",
+			"start": 24.24,
+			"end": 25.24
+		},
+		{
+			"word": "alignment",
+			"start": 25.24,
+			"end": 25.715
+		},
+		{
+			"word": "pipeline.",
+			"start": 25.715,
+			"end": 26.765
+		},
+		{
+			"word": "The",
+			"start": 26.765,
+			"end": 26.865
+		},
+		{
+			"word": "process",
+			"start": 26.865,
+			"end": 27.415
+		},
+		{
+			"word": "involves",
+			"start": 27.415,
+			"end": 27.865
+		},
+		{
+			"word": "two",
+			"start": 27.865,
+			"end": 28.09
+		},
+		{
+			"word": "main",
+			"start": 28.09,
+			"end": 28.365
+		},
+		{
+			"word": "stages:",
+			"start": 28.365,
+			"end": 29.34
+		},
+		{
+			"word": "Adapt",
+			"start": 29.835,
+			"end": 30.173,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "the",
+			"start": 30.173,
+			"end": 30.26
+		},
+		{
+			"word": "base",
+			"start": 30.26,
+			"end": 30.56
+		},
+		{
+			"word": "model",
+			"start": 30.56,
+			"end": 30.897
+		},
+		{
+			"word": "to",
+			"start": 30.897,
+			"end": 31.035
+		},
+		{
+			"word": "follow",
+			"start": 31.035,
+			"end": 31.348
+		},
+		{
+			"word": "instructions",
+			"start": 31.348,
+			"end": 32.248
+		},
+		{
+			"word": "through",
+			"start": 32.248,
+			"end": 32.485
+		},
+		{
+			"word": "supervised",
+			"start": 32.485,
+			"end": 33.16
+		},
+		{
+			"word": "fine-tuning.",
+			"start": 33.16,
+			"end": 34.235
+		},
+		{
+			"word": "Directly",
+			"start": 34.73,
+			"end": 35.268,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "optimize",
+			"start": 35.268,
+			"end": 35.855
+		},
+		{
+			"word": "the",
+			"start": 35.855,
+			"end": 35.955
+		},
+		{
+			"word": "model",
+			"start": 35.955,
+			"end": 36.368
+		},
+		{
+			"word": "using",
+			"start": 36.368,
+			"end": 36.73
+		},
+		{
+			"word": "preference",
+			"start": 36.73,
+			"end": 37.18
+		},
+		{
+			"word": "data",
+			"start": 37.18,
+			"end": 37.817
+		},
+		{
+			"word": "through",
+			"start": 37.817,
+			"end": 38.055
+		},
+		{
+			"word": "Direct",
+			"start": 38.055,
+			"end": 38.505
+		},
+		{
+			"word": "Preference",
+			"start": 38.505,
+			"end": 38.955
+		},
+		{
+			"word": "Optimization.",
+			"start": 38.955,
+			"end": 40.205
+		},
+		{
+			"word": "This",
+			"start": 40.7,
+			"end": 40.912,
+			"paragraphBreak": true
+		},
+		{
+			"word": "streamlined",
+			"start": 40.912,
+			"end": 41.512
+		},
+		{
+			"word": "approach",
+			"start": 41.512,
+			"end": 41.988
+		},
+		{
+			"word": "allows",
+			"start": 41.988,
+			"end": 42.412
+		},
+		{
+			"word": "training",
+			"start": 42.412,
+			"end": 42.813
+		},
+		{
+			"word": "on",
+			"start": 42.813,
+			"end": 42.925
+		},
+		{
+			"word": "preference",
+			"start": 42.925,
+			"end": 43.4
+		},
+		{
+			"word": "data",
+			"start": 43.4,
+			"end": 43.975
+		},
+		{
+			"word": "without",
+			"start": 43.975,
+			"end": 44.338
+		},
+		{
+			"word": "a",
+			"start": 44.338,
+			"end": 44.45
+		},
+		{
+			"word": "separate",
+			"start": 44.45,
+			"end": 44.875
+		},
+		{
+			"word": "reward",
+			"start": 44.875,
+			"end": 45.275
+		},
+		{
+			"word": "model",
+			"start": 45.275,
+			"end": 45.875
+		},
+		{
+			"word": "or",
+			"start": 45.875,
+			"end": 46.088
+		},
+		{
+			"word": "complex",
+			"start": 46.088,
+			"end": 46.65
+		},
+		{
+			"word": "reinforcement",
+			"start": 46.65,
+			"end": 47.313
+		},
+		{
+			"word": "learning,",
+			"start": 47.313,
+			"end": 48.075
+		},
+		{
+			"word": "while",
+			"start": 48.075,
+			"end": 48.262
+		},
+		{
+			"word": "achieving",
+			"start": 48.262,
+			"end": 48.713
+		},
+		{
+			"word": "comparable",
+			"start": 48.713,
+			"end": 49.338
+		},
+		{
+			"word": "or",
+			"start": 49.338,
+			"end": 49.5
+		},
+		{
+			"word": "better",
+			"start": 49.5,
+			"end": 49.825
+		},
+		{
+			"word": "results.",
+			"start": 49.825,
+			"end": 51.025
+		},
+		{
+			"word": "Don't",
+			"start": 51.025,
+			"end": 51.3
+		},
+		{
+			"word": "worry",
+			"start": 51.3,
+			"end": 51.65
+		},
+		{
+			"word": "if",
+			"start": 51.65,
+			"end": 51.775
+		},
+		{
+			"word": "this",
+			"start": 51.775,
+			"end": 51.95
+		},
+		{
+			"word": "is",
+			"start": 51.95,
+			"end": 52.063
+		},
+		{
+			"word": "your",
+			"start": 52.063,
+			"end": 52.238
+		},
+		{
+			"word": "first",
+			"start": 52.238,
+			"end": 52.525
+		},
+		{
+			"word": "time",
+			"start": 52.525,
+			"end": 52.813
+		},
+		{
+			"word": "seeing",
+			"start": 52.813,
+			"end": 53.188
+		},
+		{
+			"word": "RLHF,",
+			"start": 53.188,
+			"end": 54.275
+		},
+		{
+			"word": "we'll",
+			"start": 54.275,
+			"end": 54.475
+		},
+		{
+			"word": "review",
+			"start": 54.475,
+			"end": 55.175
+		},
+		{
+			"word": "it",
+			"start": 55.92,
+			"end": 56.02
+		},
+		{
+			"word": "in",
+			"start": 56.02,
+			"end": 56.17
+		},
+		{
+			"word": "more",
+			"start": 56.17,
+			"end": 56.395
+		},
+		{
+			"word": "detail",
+			"start": 56.395,
+			"end": 56.87
+		},
+		{
+			"word": "later",
+			"start": 56.87,
+			"end": 57.183
+		},
+		{
+			"word": "in",
+			"start": 57.183,
+			"end": 57.258
+		},
+		{
+			"word": "the",
+			"start": 57.258,
+			"end": 57.345
+		},
+		{
+			"word": "course",
+			"start": 57.345,
+			"end": 58.07
+		},
+		{
+			"word": "and",
+			"start": 58.07,
+			"end": 58.22
+		},
+		{
+			"word": "see",
+			"start": 58.22,
+			"end": 58.42
+		},
+		{
+			"word": "how",
+			"start": 58.42,
+			"end": 58.583
+		},
+		{
+			"word": "it",
+			"start": 58.583,
+			"end": 58.67
+		},
+		{
+			"word": "compares",
+			"start": 58.67,
+			"end": 59.12
+		},
+		{
+			"word": "to",
+			"start": 59.12,
+			"end": 59.245
+		},
+		{
+			"word": "DPO.",
+			"start": 59.245,
+			"end": 60.32
+		},
+		{
+			"word": "For",
+			"start": 60.79,
+			"end": 60.94,
+			"paragraphBreak": true
+		},
+		{
+			"word": "exercises",
+			"start": 60.94,
+			"end": 61.74
+		},
+		{
+			"word": "in",
+			"start": 61.74,
+			"end": 61.853
+		},
+		{
+			"word": "this",
+			"start": 61.853,
+			"end": 62.015
+		},
+		{
+			"word": "unit,",
+			"start": 62.015,
+			"end": 62.69
+		},
+		{
+			"word": "we",
+			"start": 62.69,
+			"end": 62.84
+		},
+		{
+			"word": "will",
+			"start": 62.84,
+			"end": 63.015
+		},
+		{
+			"word": "use",
+			"start": 63.015,
+			"end": 63.315
+		},
+		{
+			"word": "SmolLM3",
+			"start": 63.315,
+			"end": 64.74
+		},
+		{
+			"word": "for",
+			"start": 64.74,
+			"end": 64.865
+		},
+		{
+			"word": "preference",
+			"start": 64.865,
+			"end": 65.315
+		},
+		{
+			"word": "alignment",
+			"start": 65.315,
+			"end": 65.84
+		},
+		{
+			"word": "once",
+			"start": 65.84,
+			"end": 66.09
+		},
+		{
+			"word": "again.",
+			"start": 66.09,
+			"end": 67.065
+		},
+		{
+			"word": "We",
+			"start": 67.065,
+			"end": 67.19
+		},
+		{
+			"word": "could",
+			"start": 67.19,
+			"end": 67.34
+		},
+		{
+			"word": "use",
+			"start": 67.34,
+			"end": 67.602
+		},
+		{
+			"word": "either",
+			"start": 67.602,
+			"end": 67.903
+		},
+		{
+			"word": "the",
+			"start": 67.903,
+			"end": 68.04
+		},
+		{
+			"word": "instruction",
+			"start": 68.04,
+			"end": 68.703
+		},
+		{
+			"word": "tuned",
+			"start": 68.703,
+			"end": 69.065
+		},
+		{
+			"word": "model",
+			"start": 69.065,
+			"end": 69.753
+		},
+		{
+			"word": "or",
+			"start": 69.753,
+			"end": 69.965
+		},
+		{
+			"word": "the",
+			"start": 69.965,
+			"end": 70.065
+		},
+		{
+			"word": "result",
+			"start": 70.065,
+			"end": 70.515
+		},
+		{
+			"word": "of",
+			"start": 70.515,
+			"end": 70.602
+		},
+		{
+			"word": "the",
+			"start": 70.602,
+			"end": 70.703
+		},
+		{
+			"word": "unit",
+			"start": 70.703,
+			"end": 71.04
+		},
+		{
+			"word": "1",
+			"start": 71.04,
+			"end": 71.265
+		},
+		{
+			"word": "exercise.",
+			"start": 71.265,
+			"end": 72.44
+		}
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 159
+	},
+	"groupId": "introduction-to-preference-alignment",
+	"groupTitle": "Introduction to Preference Alignment",
+	"isFirstInGroup": false,
+	"audioFile": "introduction-to-preference-alignment-02.15088b5d.webm"
+}

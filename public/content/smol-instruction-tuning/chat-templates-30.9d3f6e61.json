@@ -1,0 +1,987 @@
+{
+	"id": "chat-templates-30",
+	"title": "Next Steps",
+	"text": "Next Steps Now that you have a comprehensive understanding of chat templates, you're ready to learn about supervised fine-tuning, where we'll use these templates to train SmolLM3 on custom datasets. Next: Supervised Fine-Tuning Comprehensive Resources and Further Reading Official Documentation Getting Started with Chat Templates - Basic concepts and usage patterns Multimodal Chat Templates - Vision and audio integration Tools and Documents - Function calling and document integration Advanced Usage - Custom templates and optimization Model and Dataset Resources SmolLM3 Model Card - Official model documentation and usage examples SmolTalk2 Dataset - Training dataset used for SmolLM3 with template examples TRL Documentation - Training framework with chat template integration Technical References Transformers Chat Templating API - Complete API reference Jinja2 Template Engine - Template syntax and advanced features OpenAI Chat Completions API - Industry standard message format Community Resources Hugging Face Forum - Community discussions and troubleshooting Discord Server - Real-time help and community interaction GitHub Issues - Bug reports and feature requests",
+	"code": "",
+	"resources": [
+		{
+			"label": "Next: Supervised Fine-Tuning",
+			"url": "https://github.com/huggingface/smol-course/blob/b712705327d1204353a1209e991334d441b4de7e/units/en/unit1/3.md"
+		},
+		{
+			"label": "Getting Started with Chat Templates",
+			"url": "https://huggingface.co/docs/transformers/v4.49.0/chat_template_basics"
+		},
+		{
+			"label": "Multimodal Chat Templates",
+			"url": "https://huggingface.co/docs/transformers/v4.49.0/chat_template_multimodal"
+		},
+		{
+			"label": "Tools and Documents",
+			"url": "https://huggingface.co/docs/transformers/v4.49.0/chat_template_tools_and_documents"
+		},
+		{
+			"label": "Advanced Usage",
+			"url": "https://huggingface.co/docs/transformers/v4.49.0/chat_template_advanced"
+		},
+		{
+			"label": "SmolLM3 Model Card",
+			"url": "https://huggingface.co/HuggingFaceTB/SmolLM3-3B"
+		},
+		{
+			"label": "SmolTalk2 Dataset",
+			"url": "https://huggingface.co/datasets/HuggingFaceTB/smoltalk2"
+		},
+		{
+			"label": "TRL Documentation",
+			"url": "https://huggingface.co/docs/trl"
+		},
+		{
+			"label": "Transformers Chat Templating API",
+			"url": "https://huggingface.co/docs/transformers/main/en/internal/tokenization_utils#transformers.PreTrainedTokenizerBase.apply_chat_template"
+		},
+		{
+			"label": "Jinja2 Template Engine",
+			"url": "https://jinja.palletsprojects.com/"
+		},
+		{
+			"label": "OpenAI Chat Completions API",
+			"url": "https://platform.openai.com/docs/guides/text-generation/chat-completions-api"
+		},
+		{
+			"label": "Hugging Face Forum",
+			"url": "https://discuss.huggingface.co/"
+		},
+		{
+			"label": "Discord Server",
+			"url": "https://discord.gg/UrrTSsSyjb"
+		},
+		{
+			"label": "GitHub Issues",
+			"url": "https://github.com/huggingface/transformers/issues"
+		}
+	],
+	"contentHash": "5f6b3a30a5b57c43",
+	"wordTimings": [
+		{
+			"word": "Next",
+			"start": 0.4,
+			"end": 0.675,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Steps",
+			"start": 0.675,
+			"end": 1.325,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Now",
+			"start": 2.02,
+			"end": 2.22,
+			"paragraphBreak": true
+		},
+		{
+			"word": "that",
+			"start": 2.22,
+			"end": 2.345
+		},
+		{
+			"word": "you",
+			"start": 2.345,
+			"end": 2.495
+		},
+		{
+			"word": "have",
+			"start": 2.495,
+			"end": 2.683
+		},
+		{
+			"word": "a",
+			"start": 2.683,
+			"end": 2.782
+		},
+		{
+			"word": "comprehensive",
+			"start": 2.782,
+			"end": 3.508
+		},
+		{
+			"word": "understanding",
+			"start": 3.508,
+			"end": 4.22
+		},
+		{
+			"word": "of",
+			"start": 4.22,
+			"end": 4.358
+		},
+		{
+			"word": "chat",
+			"start": 4.358,
+			"end": 4.62
+		},
+		{
+			"word": "templates,",
+			"start": 4.62,
+			"end": 5.595
+		},
+		{
+			"word": "you're",
+			"start": 5.595,
+			"end": 5.77
+		},
+		{
+			"word": "ready",
+			"start": 5.77,
+			"end": 6.02
+		},
+		{
+			"word": "to",
+			"start": 6.02,
+			"end": 6.145
+		},
+		{
+			"word": "learn",
+			"start": 6.145,
+			"end": 6.445
+		},
+		{
+			"word": "about",
+			"start": 6.445,
+			"end": 6.77
+		},
+		{
+			"word": "supervised",
+			"start": 6.77,
+			"end": 7.495
+		},
+		{
+			"word": "fine-tuning,",
+			"start": 7.495,
+			"end": 8.545
+		},
+		{
+			"word": "where",
+			"start": 8.545,
+			"end": 8.683
+		},
+		{
+			"word": "we'll",
+			"start": 8.683,
+			"end": 8.845
+		},
+		{
+			"word": "use",
+			"start": 8.845,
+			"end": 9.095
+		},
+		{
+			"word": "these",
+			"start": 9.095,
+			"end": 9.32
+		},
+		{
+			"word": "templates",
+			"start": 9.32,
+			"end": 9.795
+		},
+		{
+			"word": "to",
+			"start": 9.795,
+			"end": 9.895
+		},
+		{
+			"word": "train",
+			"start": 9.895,
+			"end": 10.258
+		},
+		{
+			"word": "SmolLM3",
+			"start": 10.258,
+			"end": 11.883
+		},
+		{
+			"word": "on",
+			"start": 11.883,
+			"end": 12.108
+		},
+		{
+			"word": "custom",
+			"start": 12.108,
+			"end": 12.495
+		},
+		{
+			"word": "datasets.",
+			"start": 12.495,
+			"end": 13.545
+		},
+		{
+			"word": "Next:",
+			"start": 14.09,
+			"end": 14.615,
+			"paragraphBreak": true
+		},
+		{
+			"word": "Supervised",
+			"start": 14.615,
+			"end": 15.14
+		},
+		{
+			"word": "Fine-Tuning",
+			"start": 15.14,
+			"end": 16.015
+		},
+		{
+			"word": "Comprehensive",
+			"start": 16.61,
+			"end": 17.26,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "Resources",
+			"start": 17.26,
+			"end": 18.11,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "and",
+			"start": 18.11,
+			"end": 18.273,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Further",
+			"start": 18.273,
+			"end": 18.56,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Reading",
+			"start": 18.56,
+			"end": 19.21,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Official",
+			"start": 19.805,
+			"end": 20.23,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "Documentation",
+			"start": 20.23,
+			"end": 21.355,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Getting",
+			"start": 22,
+			"end": 22.325,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Started",
+			"start": 22.325,
+			"end": 22.688
+		},
+		{
+			"word": "with",
+			"start": 22.688,
+			"end": 22.863
+		},
+		{
+			"word": "Chat",
+			"start": 22.863,
+			"end": 23.125
+		},
+		{
+			"word": "Templates",
+			"start": 23.125,
+			"end": 23.662,
+			"suffix": ""
+		},
+		{
+			"word": "-",
+			"start": 23.678,
+			"end": 23.709
+		},
+		{
+			"word": "Basic",
+			"start": 23.725,
+			"end": 24.125
+		},
+		{
+			"word": "concepts",
+			"start": 24.125,
+			"end": 24.988
+		},
+		{
+			"word": "and",
+			"start": 24.988,
+			"end": 25.113
+		},
+		{
+			"word": "usage",
+			"start": 25.113,
+			"end": 25.525
+		},
+		{
+			"word": "patterns",
+			"start": 25.566,
+			"end": 25.979
+		},
+		{
+			"word": "Multimodal",
+			"start": 26.995,
+			"end": 27.683,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Chat",
+			"start": 27.683,
+			"end": 28.133
+		},
+		{
+			"word": "Templates",
+			"start": 28.133,
+			"end": 28.558,
+			"suffix": ""
+		},
+		{
+			"word": "-",
+			"start": 28.564,
+			"end": 28.576
+		},
+		{
+			"word": "Vision",
+			"start": 28.583,
+			"end": 29.083
+		},
+		{
+			"word": "and",
+			"start": 29.083,
+			"end": 29.283
+		},
+		{
+			"word": "audio",
+			"start": 29.283,
+			"end": 29.608
+		},
+		{
+			"word": "integration",
+			"start": 29.64,
+			"end": 29.965
+		},
+		{
+			"word": "Tools",
+			"start": 31.115,
+			"end": 31.515,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "and",
+			"start": 31.515,
+			"end": 31.64
+		},
+		{
+			"word": "Documents",
+			"start": 31.64,
+			"end": 32.59,
+			"suffix": ""
+		},
+		{
+			"word": "-",
+			"start": 32.606,
+			"end": 32.637
+		},
+		{
+			"word": "Function",
+			"start": 32.653,
+			"end": 33.09
+		},
+		{
+			"word": "calling",
+			"start": 33.09,
+			"end": 33.603
+		},
+		{
+			"word": "and",
+			"start": 33.603,
+			"end": 33.74
+		},
+		{
+			"word": "document",
+			"start": 33.74,
+			"end": 34.153
+		},
+		{
+			"word": "integration",
+			"start": 34.194,
+			"end": 34.606
+		},
+		{
+			"word": "Advanced",
+			"start": 35.71,
+			"end": 36.16,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Usage",
+			"start": 36.16,
+			"end": 36.748,
+			"suffix": ""
+		},
+		{
+			"word": "-",
+			"start": 36.763,
+			"end": 36.794
+		},
+		{
+			"word": "Custom",
+			"start": 36.81,
+			"end": 37.21
+		},
+		{
+			"word": "templates",
+			"start": 37.21,
+			"end": 37.723
+		},
+		{
+			"word": "and",
+			"start": 37.723,
+			"end": 37.86
+		},
+		{
+			"word": "optimization",
+			"start": 37.874,
+			"end": 38.011
+		},
+		{
+			"word": "Model",
+			"start": 39.605,
+			"end": 40.005,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "and",
+			"start": 40.005,
+			"end": 40.13,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Dataset",
+			"start": 40.13,
+			"end": 40.543,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Resources",
+			"start": 40.543,
+			"end": 41.455,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "SmolLM3",
+			"start": 42.1,
+			"end": 43.25,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Model",
+			"start": 43.25,
+			"end": 43.55
+		},
+		{
+			"word": "Card",
+			"start": 43.55,
+			"end": 44.2,
+			"suffix": ""
+		},
+		{
+			"word": "-",
+			"start": 44.225,
+			"end": 44.275
+		},
+		{
+			"word": "Official",
+			"start": 44.3,
+			"end": 44.713
+		},
+		{
+			"word": "model",
+			"start": 44.713,
+			"end": 45.063
+		},
+		{
+			"word": "documentation",
+			"start": 45.063,
+			"end": 46.137
+		},
+		{
+			"word": "and",
+			"start": 46.137,
+			"end": 46.262
+		},
+		{
+			"word": "usage",
+			"start": 46.262,
+			"end": 46.675
+		},
+		{
+			"word": "examples",
+			"start": 46.716,
+			"end": 47.129
+		},
+		{
+			"word": "SmolTalk2",
+			"start": 48.22,
+			"end": 49.02,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Dataset",
+			"start": 49.02,
+			"end": 49.458,
+			"suffix": ""
+		},
+		{
+			"word": "-",
+			"start": 49.467,
+			"end": 49.486
+		},
+		{
+			"word": "Training",
+			"start": 49.495,
+			"end": 49.833
+		},
+		{
+			"word": "dataset",
+			"start": 49.833,
+			"end": 50.57
+		},
+		{
+			"word": "used",
+			"start": 50.57,
+			"end": 50.883
+		},
+		{
+			"word": "for",
+			"start": 50.883,
+			"end": 51.083
+		},
+		{
+			"word": "SmolLM3",
+			"start": 51.083,
+			"end": 52.495
+		},
+		{
+			"word": "with",
+			"start": 52.495,
+			"end": 52.72
+		},
+		{
+			"word": "template",
+			"start": 52.72,
+			"end": 53.07
+		},
+		{
+			"word": "examples",
+			"start": 53.105,
+			"end": 53.455
+		},
+		{
+			"word": "TRL",
+			"start": 54.615,
+			"end": 55.19,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Documentation",
+			"start": 55.19,
+			"end": 56.253,
+			"suffix": ""
+		},
+		{
+			"word": "-",
+			"start": 56.268,
+			"end": 56.299
+		},
+		{
+			"word": "Training",
+			"start": 56.315,
+			"end": 56.69
+		},
+		{
+			"word": "framework",
+			"start": 56.69,
+			"end": 57.253
+		},
+		{
+			"word": "with",
+			"start": 57.253,
+			"end": 57.465
+		},
+		{
+			"word": "chat",
+			"start": 57.465,
+			"end": 57.815
+		},
+		{
+			"word": "template",
+			"start": 57.815,
+			"end": 58.203
+		},
+		{
+			"word": "integration",
+			"start": 58.241,
+			"end": 58.629
+		},
+		{
+			"word": "Technical",
+			"start": 59.76,
+			"end": 60.235,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "References",
+			"start": 60.235,
+			"end": 61.16,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Transformers",
+			"start": 61.755,
+			"end": 62.468,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Chat",
+			"start": 62.468,
+			"end": 62.73
+		},
+		{
+			"word": "Templating",
+			"start": 62.73,
+			"end": 63.205
+		},
+		{
+			"word": "API",
+			"start": 63.205,
+			"end": 64.03,
+			"suffix": ""
+		},
+		{
+			"word": "-",
+			"start": 64.046,
+			"end": 64.077
+		},
+		{
+			"word": "Complete",
+			"start": 64.093,
+			"end": 64.543
+		},
+		{
+			"word": "API",
+			"start": 64.543,
+			"end": 65.08
+		},
+		{
+			"word": "reference",
+			"start": 65.134,
+			"end": 65.671
+		},
+		{
+			"word": "Jinja2",
+			"start": 66.55,
+			"end": 67.288,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Template",
+			"start": 67.288,
+			"end": 67.725
+		},
+		{
+			"word": "Engine",
+			"start": 67.725,
+			"end": 68.087,
+			"suffix": ""
+		},
+		{
+			"word": "-",
+			"start": 68.097,
+			"end": 68.116
+		},
+		{
+			"word": "Template",
+			"start": 68.125,
+			"end": 68.488
+		},
+		{
+			"word": "syntax",
+			"start": 68.488,
+			"end": 69.313
+		},
+		{
+			"word": "and",
+			"start": 69.313,
+			"end": 69.425
+		},
+		{
+			"word": "advanced",
+			"start": 69.425,
+			"end": 69.913
+		},
+		{
+			"word": "features",
+			"start": 69.961,
+			"end": 70.449
+		},
+		{
+			"word": "OpenAI",
+			"start": 71.37,
+			"end": 72.033,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Chat",
+			"start": 72.033,
+			"end": 72.295
+		},
+		{
+			"word": "Completions",
+			"start": 72.295,
+			"end": 72.945
+		},
+		{
+			"word": "API",
+			"start": 72.945,
+			"end": 73.545,
+			"suffix": ""
+		},
+		{
+			"word": "-",
+			"start": 73.554,
+			"end": 73.573
+		},
+		{
+			"word": "Industry",
+			"start": 73.583,
+			"end": 74.395
+		},
+		{
+			"word": "standard",
+			"start": 74.395,
+			"end": 74.808
+		},
+		{
+			"word": "message",
+			"start": 74.808,
+			"end": 75.183
+		},
+		{
+			"word": "format",
+			"start": 75.22,
+			"end": 75.595
+		},
+		{
+			"word": "Community",
+			"start": 76.515,
+			"end": 76.99,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "Resources",
+			"start": 76.99,
+			"end": 77.965,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Hugging",
+			"start": 78.585,
+			"end": 78.91,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Face",
+			"start": 78.91,
+			"end": 79.235
+		},
+		{
+			"word": "Forum",
+			"start": 79.235,
+			"end": 79.773,
+			"suffix": ""
+		},
+		{
+			"word": "-",
+			"start": 79.788,
+			"end": 79.819
+		},
+		{
+			"word": "Community",
+			"start": 79.835,
+			"end": 80.298
+		},
+		{
+			"word": "discussions",
+			"start": 80.298,
+			"end": 81.073
+		},
+		{
+			"word": "and",
+			"start": 81.073,
+			"end": 81.21
+		},
+		{
+			"word": "troubleshooting",
+			"start": 81.224,
+			"end": 81.361
+		},
+		{
+			"word": "Discord",
+			"start": 82.805,
+			"end": 83.255,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Server",
+			"start": 83.255,
+			"end": 83.718,
+			"suffix": ""
+		},
+		{
+			"word": "-",
+			"start": 83.73,
+			"end": 83.755
+		},
+		{
+			"word": "Real-time",
+			"start": 83.768,
+			"end": 84.318
+		},
+		{
+			"word": "help",
+			"start": 84.318,
+			"end": 84.793
+		},
+		{
+			"word": "and",
+			"start": 84.793,
+			"end": 84.93
+		},
+		{
+			"word": "community",
+			"start": 84.93,
+			"end": 85.393
+		},
+		{
+			"word": "interaction",
+			"start": 85.439,
+			"end": 85.901
+		},
+		{
+			"word": "GitHub",
+			"start": 86.95,
+			"end": 87.3,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Issues",
+			"start": 87.3,
+			"end": 88,
+			"suffix": ""
+		},
+		{
+			"word": "-",
+			"start": 88,
+			"end": 88.075
+		},
+		{
+			"word": "Bug",
+			"start": 88.075,
+			"end": 88.325
+		},
+		{
+			"word": "reports",
+			"start": 88.325,
+			"end": 88.738
+		},
+		{
+			"word": "and",
+			"start": 88.738,
+			"end": 88.85
+		},
+		{
+			"word": "feature",
+			"start": 88.85,
+			"end": 89.2
+		},
+		{
+			"word": "requests",
+			"start": 89.2,
+			"end": 90
+		}
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 163
+	},
+	"groupId": "chat-templates",
+	"groupTitle": "Chat Templates",
+	"isFirstInGroup": false,
+	"audioFile": "chat-templates-30.e1f568de.webm"
+}

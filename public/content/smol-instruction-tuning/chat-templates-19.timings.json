@@ -1,0 +1,283 @@
+{
+	"wordTimings": [
+		{
+			"index": 0,
+			"word": "Important",
+			"start": 0.35,
+			"end": 0.8
+		},
+		{
+			"index": 1,
+			"word": "Notes",
+			"start": 0.8,
+			"end": 1.45
+		},
+		{
+			"index": 2,
+			"word": "You",
+			"start": 2.095,
+			"end": 2.195
+		},
+		{
+			"index": 3,
+			"word": "cannot",
+			"start": 2.195,
+			"end": 2.545
+		},
+		{
+			"index": 4,
+			"word": "use",
+			"start": 2.545,
+			"end": 2.808
+		},
+		{
+			"index": 5,
+			"word": "add_generation_prompt=True",
+			"start": 2.808,
+			"end": 5.383
+		},
+		{
+			"index": 6,
+			"word": "and",
+			"start": 5.383,
+			"end": 5.545
+		},
+		{
+			"index": 7,
+			"word": "continue_final_message=True",
+			"start": 5.545,
+			"end": 7.495
+		},
+		{
+			"index": 8,
+			"word": "together",
+			"start": 7.495,
+			"end": 8.22
+		},
+		{
+			"index": 9,
+			"word": "The",
+			"start": 8.84,
+			"end": 8.94
+		},
+		{
+			"index": 10,
+			"word": "final",
+			"start": 8.94,
+			"end": 9.29
+		},
+		{
+			"index": 11,
+			"word": "message",
+			"start": 9.29,
+			"end": 9.803
+		},
+		{
+			"index": 12,
+			"word": "must",
+			"start": 9.803,
+			"end": 10.015
+		},
+		{
+			"index": 13,
+			"word": "have",
+			"start": 10.015,
+			"end": 10.203
+		},
+		{
+			"index": 14,
+			"word": "the",
+			"start": 10.203,
+			"end": 10.315
+		},
+		{
+			"index": 15,
+			"word": "\"assistant\"",
+			"start": 10.315,
+			"end": 10.815
+		},
+		{
+			"index": 16,
+			"word": "role",
+			"start": 10.815,
+			"end": 11.415
+		},
+		{
+			"index": 17,
+			"word": "when",
+			"start": 11.415,
+			"end": 11.565
+		},
+		{
+			"index": 18,
+			"word": "using",
+			"start": 11.565,
+			"end": 11.89
+		},
+		{
+			"index": 19,
+			"word": "continue_final_message=True",
+			"start": 11.89,
+			"end": 14.015
+		},
+		{
+			"index": 20,
+			"word": "This",
+			"start": 14.785,
+			"end": 14.985
+		},
+		{
+			"index": 21,
+			"word": "feature",
+			"start": 14.985,
+			"end": 15.36
+		},
+		{
+			"index": 22,
+			"word": "removes",
+			"start": 15.36,
+			"end": 15.848
+		},
+		{
+			"index": 23,
+			"word": "end-of-sequence",
+			"start": 15.848,
+			"end": 16.86
+		},
+		{
+			"index": 24,
+			"word": "tokens",
+			"start": 16.86,
+			"end": 17.335
+		},
+		{
+			"index": 25,
+			"word": "from",
+			"start": 17.335,
+			"end": 17.473
+		},
+		{
+			"index": 26,
+			"word": "the",
+			"start": 17.473,
+			"end": 17.572
+		},
+		{
+			"index": 27,
+			"word": "final",
+			"start": 17.572,
+			"end": 17.935
+		},
+		{
+			"index": 28,
+			"word": "message",
+			"start": 17.935,
+			"end": 18.685
+		},
+		{
+			"index": 29,
+			"word": "Working",
+			"start": 19.33,
+			"end": 19.668
+		},
+		{
+			"index": 30,
+			"word": "with",
+			"start": 19.668,
+			"end": 19.83
+		},
+		{
+			"index": 31,
+			"word": "Reasoning",
+			"start": 19.83,
+			"end": 20.28
+		},
+		{
+			"index": 32,
+			"word": "Mode",
+			"start": 20.28,
+			"end": 20.855
+		},
+		{
+			"index": 33,
+			"word": "SmolLM3's",
+			"start": 21.525,
+			"end": 22.663
+		},
+		{
+			"index": 34,
+			"word": "dual-mode",
+			"start": 22.663,
+			"end": 23.125
+		},
+		{
+			"index": 35,
+			"word": "reasoning",
+			"start": 23.125,
+			"end": 23.925
+		},
+		{
+			"index": 36,
+			"word": "can",
+			"start": 23.925,
+			"end": 24.088
+		},
+		{
+			"index": 37,
+			"word": "be",
+			"start": 24.088,
+			"end": 24.225
+		},
+		{
+			"index": 38,
+			"word": "controlled",
+			"start": 24.225,
+			"end": 24.8
+		},
+		{
+			"index": 39,
+			"word": "through",
+			"start": 24.8,
+			"end": 24.975
+		},
+		{
+			"index": 40,
+			"word": "special",
+			"start": 24.975,
+			"end": 25.375
+		},
+		{
+			"index": 41,
+			"word": "formatting:",
+			"start": 25.375,
+			"end": 26.35
+		},
+		{
+			"index": 42,
+			"word": "Standard",
+			"start": 26.845,
+			"end": 27.245
+		},
+		{
+			"index": 43,
+			"word": "vs",
+			"start": 27.245,
+			"end": 27.62
+		},
+		{
+			"index": 44,
+			"word": "Thinking",
+			"start": 27.62,
+			"end": 27.97
+		},
+		{
+			"index": 45,
+			"word": "Mode",
+			"start": 27.97,
+			"end": 28.545
+		}
+	],
+	"textHash": "770ebc44c7ef0d96",
+	"wordCount": 46,
+	"source": "generated"
+}

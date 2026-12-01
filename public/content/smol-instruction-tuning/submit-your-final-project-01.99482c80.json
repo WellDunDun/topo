@@ -1,0 +1,1504 @@
+{
+	"id": "submit-your-final-project-01",
+	"title": "Submit your final project!",
+	"text": "Submit your final project! It's time to submit your project! This year the smol course will use a leaderboard based submission. Here's the plan: Read the written guide for the chapter ✅ Train a model using what you learned in the chapter. Push the model to the Hugging Face Hub. Evaluate the model using hf jobs. Open a pull request on the leaderboard. On this page we will go through each step. 1. Read the written guide for the chapter and 2. Train a model using what you learned in the chapter. For chapter 1's submission, you should read all the materials in the chapter and train a model using what you learned. Most of the training code is in the page on Supervised Fine-Tuning, but you'll need to combine this with the code on Chat Templates and the code on Training with Hugging Face Jobs. 3. Push the model to the Hugging Face Hub Once you've trained a model, you'll need to push it to a repo on the Hugging Face Hub. In fact, TRL will take care of this for you if you add the --push_to_hub flag to your training command. So let's say you trained a model using hf jobs, then this parameter will look like this:",
+	"code": "hf jobs uv run \\\n    --flavor a100-large \\\n    --secrets HF_TOKEN \\\n    \"trl/scripts/sft.py\" \\\n    ...\n    --push_to_hub # this will push the model to the Hugging Face Hub",
+	"resources": [
+		{
+			"label": "Original lesson",
+			"url": "https://github.com/huggingface/smol-course/blob/b712705327d1204353a1209e991334d441b4de7e/units/en/unit1/6.md"
+		},
+		{
+			"label": "Supervised Fine-Tuning",
+			"url": "https://github.com/huggingface/smol-course/blob/b712705327d1204353a1209e991334d441b4de7e/units/en/unit1/3.md"
+		},
+		{
+			"label": "Chat Templates",
+			"url": "https://github.com/huggingface/smol-course/blob/b712705327d1204353a1209e991334d441b4de7e/units/en/unit1/2.md"
+		},
+		{
+			"label": "Training with Hugging Face Jobs",
+			"url": "https://github.com/huggingface/smol-course/blob/b712705327d1204353a1209e991334d441b4de7e/units/en/unit1/5.md"
+		}
+	],
+	"contentHash": "9cb0e798145664fe",
+	"wordTimings": [
+		{
+			"word": "Submit",
+			"start": 0.3,
+			"end": 0.588,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "your",
+			"start": 0.588,
+			"end": 0.738,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "final",
+			"start": 0.738,
+			"end": 1.125,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "project!",
+			"start": 1.125,
+			"end": 2.075,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "It's",
+			"start": 2.545,
+			"end": 2.77,
+			"paragraphBreak": true
+		},
+		{
+			"word": "time",
+			"start": 2.77,
+			"end": 3.095
+		},
+		{
+			"word": "to",
+			"start": 3.095,
+			"end": 3.22
+		},
+		{
+			"word": "submit",
+			"start": 3.22,
+			"end": 3.532
+		},
+		{
+			"word": "your",
+			"start": 3.532,
+			"end": 3.645
+		},
+		{
+			"word": "project!",
+			"start": 3.645,
+			"end": 4.658
+		},
+		{
+			"word": "This",
+			"start": 4.658,
+			"end": 4.87
+		},
+		{
+			"word": "year",
+			"start": 4.87,
+			"end": 5.095
+		},
+		{
+			"word": "the",
+			"start": 5.095,
+			"end": 5.233
+		},
+		{
+			"word": "smol",
+			"start": 5.233,
+			"end": 5.62
+		},
+		{
+			"word": "course",
+			"start": 5.62,
+			"end": 5.945
+		},
+		{
+			"word": "will",
+			"start": 5.945,
+			"end": 6.095
+		},
+		{
+			"word": "use",
+			"start": 6.095,
+			"end": 6.295
+		},
+		{
+			"word": "a",
+			"start": 6.295,
+			"end": 6.408
+		},
+		{
+			"word": "leaderboard",
+			"start": 6.408,
+			"end": 7.02
+		},
+		{
+			"word": "based",
+			"start": 7.02,
+			"end": 7.345
+		},
+		{
+			"word": "submission.",
+			"start": 7.345,
+			"end": 8.308
+		},
+		{
+			"word": "Here's",
+			"start": 8.308,
+			"end": 8.62
+		},
+		{
+			"word": "the",
+			"start": 8.62,
+			"end": 8.72
+		},
+		{
+			"word": "plan:",
+			"start": 8.72,
+			"end": 9.545
+		},
+		{
+			"word": "Read",
+			"start": 10.04,
+			"end": 10.228,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "the",
+			"start": 10.228,
+			"end": 10.353
+		},
+		{
+			"word": "written",
+			"start": 10.353,
+			"end": 10.64
+		},
+		{
+			"word": "guide",
+			"start": 10.64,
+			"end": 10.99
+		},
+		{
+			"word": "for",
+			"start": 10.99,
+			"end": 11.103
+		},
+		{
+			"word": "the",
+			"start": 11.103,
+			"end": 11.19
+		},
+		{
+			"word": "chapter",
+			"start": 11.19,
+			"end": 11.89
+		},
+		{
+			"word": "✅",
+			"start": 12.165,
+			"end": 12.165
+		},
+		{
+			"word": "Train",
+			"start": 12.56,
+			"end": 12.798,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "a",
+			"start": 12.798,
+			"end": 12.86
+		},
+		{
+			"word": "model",
+			"start": 12.86,
+			"end": 13.46
+		},
+		{
+			"word": "using",
+			"start": 13.46,
+			"end": 13.823
+		},
+		{
+			"word": "what",
+			"start": 13.823,
+			"end": 13.96
+		},
+		{
+			"word": "you",
+			"start": 13.96,
+			"end": 14.11
+		},
+		{
+			"word": "learned",
+			"start": 14.11,
+			"end": 14.423
+		},
+		{
+			"word": "in",
+			"start": 14.423,
+			"end": 14.498
+		},
+		{
+			"word": "the",
+			"start": 14.498,
+			"end": 14.585
+		},
+		{
+			"word": "chapter.",
+			"start": 14.585,
+			"end": 15.46
+		},
+		{
+			"word": "Push",
+			"start": 15.955,
+			"end": 16.23,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "the",
+			"start": 16.23,
+			"end": 16.33
+		},
+		{
+			"word": "model",
+			"start": 16.33,
+			"end": 16.78
+		},
+		{
+			"word": "to",
+			"start": 16.78,
+			"end": 16.868
+		},
+		{
+			"word": "the",
+			"start": 16.868,
+			"end": 16.955
+		},
+		{
+			"word": "Hugging",
+			"start": 16.955,
+			"end": 17.305
+		},
+		{
+			"word": "Face",
+			"start": 17.305,
+			"end": 17.605
+		},
+		{
+			"word": "Hub.",
+			"start": 17.605,
+			"end": 18.305
+		},
+		{
+			"word": "Evaluate",
+			"start": 18.825,
+			"end": 19.338,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "the",
+			"start": 19.338,
+			"end": 19.425
+		},
+		{
+			"word": "model",
+			"start": 19.425,
+			"end": 19.912
+		},
+		{
+			"word": "using",
+			"start": 19.912,
+			"end": 20.237
+		},
+		{
+			"word": "hf jobs.",
+			"start": 20.237,
+			"end": 21.525,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "Open",
+			"start": 22.02,
+			"end": 22.37,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "a",
+			"start": 22.37,
+			"end": 22.483
+		},
+		{
+			"word": "pull",
+			"start": 22.483,
+			"end": 22.745
+		},
+		{
+			"word": "request",
+			"start": 22.745,
+			"end": 23.22
+		},
+		{
+			"word": "on",
+			"start": 23.22,
+			"end": 23.333
+		},
+		{
+			"word": "the",
+			"start": 23.333,
+			"end": 23.42
+		},
+		{
+			"word": "leaderboard.",
+			"start": 23.42,
+			"end": 24.445
+		},
+		{
+			"word": "On",
+			"start": 24.94,
+			"end": 25.053,
+			"paragraphBreak": true
+		},
+		{
+			"word": "this",
+			"start": 25.053,
+			"end": 25.24
+		},
+		{
+			"word": "page",
+			"start": 25.24,
+			"end": 25.59
+		},
+		{
+			"word": "we",
+			"start": 25.59,
+			"end": 25.678
+		},
+		{
+			"word": "will",
+			"start": 25.678,
+			"end": 25.778
+		},
+		{
+			"word": "go",
+			"start": 25.778,
+			"end": 25.94
+		},
+		{
+			"word": "through",
+			"start": 25.94,
+			"end": 26.14
+		},
+		{
+			"word": "each",
+			"start": 26.14,
+			"end": 26.365
+		},
+		{
+			"word": "step.",
+			"start": 26.365,
+			"end": 27.065
+		},
+		{
+			"word": "1.",
+			"start": 27.585,
+			"end": 28.098,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "Read",
+			"start": 28.098,
+			"end": 28.385,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "the",
+			"start": 28.385,
+			"end": 28.523,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "written",
+			"start": 28.523,
+			"end": 28.81,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "guide",
+			"start": 28.81,
+			"end": 29.16,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "for",
+			"start": 29.16,
+			"end": 29.273,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "the",
+			"start": 29.273,
+			"end": 29.36,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "chapter",
+			"start": 29.36,
+			"end": 29.785,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "and",
+			"start": 29.785,
+			"end": 29.948,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "2.",
+			"start": 29.948,
+			"end": 30.748,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Train",
+			"start": 30.748,
+			"end": 31.023,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "a",
+			"start": 31.023,
+			"end": 31.085,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "model",
+			"start": 31.085,
+			"end": 31.523,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "using",
+			"start": 31.523,
+			"end": 31.848,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "what",
+			"start": 31.848,
+			"end": 31.985,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "you",
+			"start": 31.985,
+			"end": 32.148,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "learned",
+			"start": 32.148,
+			"end": 32.472,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "in",
+			"start": 32.472,
+			"end": 32.548,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "the",
+			"start": 32.548,
+			"end": 32.635,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "chapter.",
+			"start": 32.635,
+			"end": 33.51,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "For",
+			"start": 33.98,
+			"end": 34.105,
+			"paragraphBreak": true
+		},
+		{
+			"word": "chapter",
+			"start": 34.105,
+			"end": 34.505
+		},
+		{
+			"word": "1's",
+			"start": 34.505,
+			"end": 34.755
+		},
+		{
+			"word": "submission,",
+			"start": 34.755,
+			"end": 35.705
+		},
+		{
+			"word": "you",
+			"start": 35.705,
+			"end": 35.855
+		},
+		{
+			"word": "should",
+			"start": 35.855,
+			"end": 36.055
+		},
+		{
+			"word": "read",
+			"start": 36.055,
+			"end": 36.342
+		},
+		{
+			"word": "all",
+			"start": 36.342,
+			"end": 36.592
+		},
+		{
+			"word": "the",
+			"start": 36.592,
+			"end": 36.68
+		},
+		{
+			"word": "materials",
+			"start": 36.68,
+			"end": 37.255
+		},
+		{
+			"word": "in",
+			"start": 37.255,
+			"end": 37.342
+		},
+		{
+			"word": "the",
+			"start": 37.342,
+			"end": 37.442
+		},
+		{
+			"word": "chapter",
+			"start": 37.442,
+			"end": 38.118
+		},
+		{
+			"word": "and",
+			"start": 38.118,
+			"end": 38.268
+		},
+		{
+			"word": "train",
+			"start": 38.268,
+			"end": 38.567
+		},
+		{
+			"word": "a",
+			"start": 38.567,
+			"end": 38.63
+		},
+		{
+			"word": "model",
+			"start": 38.63,
+			"end": 39.155
+		},
+		{
+			"word": "using",
+			"start": 39.155,
+			"end": 39.53
+		},
+		{
+			"word": "what",
+			"start": 39.53,
+			"end": 39.68
+		},
+		{
+			"word": "you",
+			"start": 39.68,
+			"end": 39.83
+		},
+		{
+			"word": "learned.",
+			"start": 39.83,
+			"end": 40.855
+		},
+		{
+			"word": "Most",
+			"start": 40.855,
+			"end": 41.143
+		},
+		{
+			"word": "of",
+			"start": 41.143,
+			"end": 41.217
+		},
+		{
+			"word": "the",
+			"start": 41.217,
+			"end": 41.305
+		},
+		{
+			"word": "training",
+			"start": 41.305,
+			"end": 41.705
+		},
+		{
+			"word": "code",
+			"start": 41.705,
+			"end": 42.117
+		},
+		{
+			"word": "is",
+			"start": 42.117,
+			"end": 42.28
+		},
+		{
+			"word": "in",
+			"start": 42.28,
+			"end": 42.393
+		},
+		{
+			"word": "the",
+			"start": 42.393,
+			"end": 42.492
+		},
+		{
+			"word": "page",
+			"start": 42.492,
+			"end": 42.93
+		},
+		{
+			"word": "on",
+			"start": 42.93,
+			"end": 43.168
+		},
+		{
+			"word": "Supervised",
+			"start": 43.168,
+			"end": 43.905
+		},
+		{
+			"word": "Fine-Tuning,",
+			"start": 43.905,
+			"end": 44.955
+		},
+		{
+			"word": "but",
+			"start": 44.955,
+			"end": 45.105
+		},
+		{
+			"word": "you'll",
+			"start": 45.105,
+			"end": 45.23
+		},
+		{
+			"word": "need",
+			"start": 45.23,
+			"end": 45.43
+		},
+		{
+			"word": "to",
+			"start": 45.43,
+			"end": 45.53
+		},
+		{
+			"word": "combine",
+			"start": 45.53,
+			"end": 45.98
+		},
+		{
+			"word": "this",
+			"start": 45.98,
+			"end": 46.23
+		},
+		{
+			"word": "with",
+			"start": 46.23,
+			"end": 46.367
+		},
+		{
+			"word": "the",
+			"start": 46.367,
+			"end": 46.468
+		},
+		{
+			"word": "code",
+			"start": 46.468,
+			"end": 46.855
+		},
+		{
+			"word": "on",
+			"start": 46.855,
+			"end": 47.067
+		},
+		{
+			"word": "Chat",
+			"start": 47.067,
+			"end": 47.755
+		},
+		{
+			"word": "Templates",
+			"start": 48.375,
+			"end": 48.963
+		},
+		{
+			"word": "and",
+			"start": 48.963,
+			"end": 49.088
+		},
+		{
+			"word": "the",
+			"start": 49.088,
+			"end": 49.188
+		},
+		{
+			"word": "code",
+			"start": 49.188,
+			"end": 49.55
+		},
+		{
+			"word": "on",
+			"start": 49.55,
+			"end": 49.7
+		},
+		{
+			"word": "Training",
+			"start": 49.7,
+			"end": 50.113
+		},
+		{
+			"word": "with",
+			"start": 50.113,
+			"end": 50.275
+		},
+		{
+			"word": "Hugging",
+			"start": 50.275,
+			"end": 50.625
+		},
+		{
+			"word": "Face",
+			"start": 50.625,
+			"end": 50.925
+		},
+		{
+			"word": "Jobs.",
+			"start": 50.925,
+			"end": 51.775
+		},
+		{
+			"word": "3.",
+			"start": 52.295,
+			"end": 52.795,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "Push",
+			"start": 52.795,
+			"end": 53.045,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "the",
+			"start": 53.045,
+			"end": 53.145,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "model",
+			"start": 53.145,
+			"end": 53.52,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "to",
+			"start": 53.52,
+			"end": 53.607,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "the",
+			"start": 53.607,
+			"end": 53.695,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Hugging",
+			"start": 53.695,
+			"end": 54.02,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Face",
+			"start": 54.02,
+			"end": 54.32,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Hub",
+			"start": 54.32,
+			"end": 54.845,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Once",
+			"start": 55.54,
+			"end": 55.815,
+			"paragraphBreak": true
+		},
+		{
+			"word": "you've",
+			"start": 55.815,
+			"end": 55.99
+		},
+		{
+			"word": "trained",
+			"start": 55.99,
+			"end": 56.278
+		},
+		{
+			"word": "a",
+			"start": 56.278,
+			"end": 56.34
+		},
+		{
+			"word": "model,",
+			"start": 56.34,
+			"end": 57.04
+		},
+		{
+			"word": "you'll",
+			"start": 57.04,
+			"end": 57.19
+		},
+		{
+			"word": "need",
+			"start": 57.19,
+			"end": 57.39
+		},
+		{
+			"word": "to",
+			"start": 57.39,
+			"end": 57.49
+		},
+		{
+			"word": "push",
+			"start": 57.49,
+			"end": 57.728
+		},
+		{
+			"word": "it",
+			"start": 57.728,
+			"end": 57.815
+		},
+		{
+			"word": "to",
+			"start": 57.815,
+			"end": 57.915
+		},
+		{
+			"word": "a",
+			"start": 57.915,
+			"end": 58.015
+		},
+		{
+			"word": "repo",
+			"start": 58.015,
+			"end": 58.54
+		},
+		{
+			"word": "on",
+			"start": 58.54,
+			"end": 58.678
+		},
+		{
+			"word": "the",
+			"start": 58.678,
+			"end": 58.778
+		},
+		{
+			"word": "Hugging",
+			"start": 58.778,
+			"end": 59.14
+		},
+		{
+			"word": "Face",
+			"start": 59.14,
+			"end": 59.415
+		},
+		{
+			"word": "Hub.",
+			"start": 59.415,
+			"end": 60.203
+		},
+		{
+			"word": "In",
+			"start": 60.203,
+			"end": 60.378
+		},
+		{
+			"word": "fact,",
+			"start": 60.378,
+			"end": 61.053
+		},
+		{
+			"word": "TRL",
+			"start": 61.053,
+			"end": 61.69
+		},
+		{
+			"word": "will",
+			"start": 61.69,
+			"end": 61.815
+		},
+		{
+			"word": "take",
+			"start": 61.815,
+			"end": 62.065
+		},
+		{
+			"word": "care",
+			"start": 62.065,
+			"end": 62.315
+		},
+		{
+			"word": "of",
+			"start": 62.315,
+			"end": 62.415
+		},
+		{
+			"word": "this",
+			"start": 62.415,
+			"end": 62.615
+		},
+		{
+			"word": "for",
+			"start": 62.615,
+			"end": 62.74
+		},
+		{
+			"word": "you",
+			"start": 62.74,
+			"end": 62.89
+		},
+		{
+			"word": "if",
+			"start": 62.89,
+			"end": 63.015
+		},
+		{
+			"word": "you",
+			"start": 63.015,
+			"end": 63.178
+		},
+		{
+			"word": "add",
+			"start": 63.178,
+			"end": 63.403
+		},
+		{
+			"word": "the",
+			"start": 63.403,
+			"end": 63.49,
+			"suffix": ""
+		},
+		{
+			"word": "--push_to_hub",
+			"start": 63.49,
+			"end": 64.015,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "flag",
+			"start": 64.015,
+			"end": 64.415
+		},
+		{
+			"word": "to",
+			"start": 64.415,
+			"end": 64.503
+		},
+		{
+			"word": "your",
+			"start": 64.503,
+			"end": 64.615
+		},
+		{
+			"word": "training",
+			"start": 64.615,
+			"end": 64.99
+		},
+		{
+			"word": "command.",
+			"start": 64.99,
+			"end": 66.028
+		},
+		{
+			"word": "So",
+			"start": 66.028,
+			"end": 66.165
+		},
+		{
+			"word": "let's",
+			"start": 66.165,
+			"end": 66.415
+		},
+		{
+			"word": "say",
+			"start": 66.415,
+			"end": 66.64
+		},
+		{
+			"word": "you",
+			"start": 66.64,
+			"end": 66.79
+		},
+		{
+			"word": "trained",
+			"start": 66.79,
+			"end": 67.078
+		},
+		{
+			"word": "a",
+			"start": 67.078,
+			"end": 67.14
+		},
+		{
+			"word": "model",
+			"start": 67.14,
+			"end": 67.553
+		},
+		{
+			"word": "using",
+			"start": 67.553,
+			"end": 67.94
+		},
+		{
+			"word": "hf jobs,",
+			"start": 67.94,
+			"end": 69.365,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "then",
+			"start": 69.86,
+			"end": 70.085
+		},
+		{
+			"word": "this",
+			"start": 70.085,
+			"end": 70.285
+		},
+		{
+			"word": "parameter",
+			"start": 70.285,
+			"end": 70.86
+		},
+		{
+			"word": "will",
+			"start": 70.86,
+			"end": 71.01
+		},
+		{
+			"word": "look",
+			"start": 71.01,
+			"end": 71.197
+		},
+		{
+			"word": "like",
+			"start": 71.197,
+			"end": 71.41
+		},
+		{
+			"word": "this:",
+			"start": 71.41,
+			"end": 72.06
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-hf-jobs-uv-run-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "hf",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "jobs",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "uv",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "run",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\\",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-flavor-a100-large-1": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--flavor",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "a100-large",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\\",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-secrets-hf-token-2": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--secrets",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "HF_TOKEN",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\\",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-trl-scripts-sft-py-3": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"trl/scripts/sft.py\"",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\\",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-4": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "...",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-push-to-hub-this-will-pu-5": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--push_to_hub",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "# this will push the model to the Hugging Face Hub",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-hf-jobs-uv-run-0",
+					"auto-flavor-a100-large-1",
+					"auto-secrets-hf-token-2",
+					"auto-trl-scripts-sft-py-3",
+					"auto-line-4",
+					"auto-push-to-hub-this-will-pu-5"
+				],
+				"state": {
+					"auto-hf-jobs-uv-run-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-flavor-a100-large-1": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-secrets-hf-token-2": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-trl-scripts-sft-py-3": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-4": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-push-to-hub-this-will-pu-5": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 208
+	},
+	"groupId": "submit-your-final-project",
+	"groupTitle": "Submit your final project!",
+	"isFirstInGroup": true,
+	"audioFile": "submit-your-final-project-01.58e1d2f9.webm"
+}

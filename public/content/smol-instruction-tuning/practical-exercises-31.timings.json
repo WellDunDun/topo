@@ -1,0 +1,175 @@
+{
+	"wordTimings": [
+		{
+			"index": 0,
+			"word": "Test",
+			"start": 0.275,
+			"end": 0.538
+		},
+		{
+			"index": 1,
+			"word": "the",
+			"start": 0.538,
+			"end": 0.625
+		},
+		{
+			"index": 2,
+			"word": "Fine-Tuned",
+			"start": 0.625,
+			"end": 1.15
+		},
+		{
+			"index": 3,
+			"word": "Model",
+			"start": 1.15,
+			"end": 1.775
+		},
+		{
+			"index": 4,
+			"word": "Finally,",
+			"start": 2.395,
+			"end": 3.045
+		},
+		{
+			"index": 5,
+			"word": "we",
+			"start": 3.045,
+			"end": 3.195
+		},
+		{
+			"index": 6,
+			"word": "regenerate",
+			"start": 3.195,
+			"end": 3.783
+		},
+		{
+			"index": 7,
+			"word": "the",
+			"start": 3.783,
+			"end": 3.883
+		},
+		{
+			"index": 8,
+			"word": "same",
+			"start": 3.883,
+			"end": 4.233
+		},
+		{
+			"index": 9,
+			"word": "prompt",
+			"start": 4.233,
+			"end": 4.695
+		},
+		{
+			"index": 10,
+			"word": "to",
+			"start": 4.695,
+			"end": 4.82
+		},
+		{
+			"index": 11,
+			"word": "qualitatively",
+			"start": 4.82,
+			"end": 5.595
+		},
+		{
+			"index": 12,
+			"word": "compare",
+			"start": 5.595,
+			"end": 5.97
+		},
+		{
+			"index": 13,
+			"word": "outputs",
+			"start": 5.97,
+			"end": 6.52
+		},
+		{
+			"index": 14,
+			"word": "before",
+			"start": 6.52,
+			"end": 6.895
+		},
+		{
+			"index": 15,
+			"word": "vs",
+			"start": 6.895,
+			"end": 7.458
+		},
+		{
+			"index": 16,
+			"word": "after",
+			"start": 7.458,
+			"end": 7.745
+		},
+		{
+			"index": 17,
+			"word": "training,",
+			"start": 7.745,
+			"end": 8.62
+		},
+		{
+			"index": 18,
+			"word": "and",
+			"start": 8.62,
+			"end": 8.758
+		},
+		{
+			"index": 19,
+			"word": "optionally",
+			"start": 8.758,
+			"end": 9.308
+		},
+		{
+			"index": 20,
+			"word": "push",
+			"start": 9.308,
+			"end": 9.57
+		},
+		{
+			"index": 21,
+			"word": "the",
+			"start": 9.57,
+			"end": 9.67
+		},
+		{
+			"index": 22,
+			"word": "model",
+			"start": 9.67,
+			"end": 10.02
+		},
+		{
+			"index": 23,
+			"word": "to",
+			"start": 10.02,
+			"end": 10.108
+		},
+		{
+			"index": 24,
+			"word": "the",
+			"start": 10.108,
+			"end": 10.195
+		},
+		{
+			"index": 25,
+			"word": "Hub",
+			"start": 10.195,
+			"end": 10.47
+		},
+		{
+			"index": 26,
+			"word": "for",
+			"start": 10.47,
+			"end": 10.633
+		},
+		{
+			"index": 27,
+			"word": "sharing.",
+			"start": 10.633,
+			"end": 11.47
+		}
+	],
+	"textHash": "66672ae758a6cdcf",
+	"wordCount": 28,
+	"source": "generated"
+}

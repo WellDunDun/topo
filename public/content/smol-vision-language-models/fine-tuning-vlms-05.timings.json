@@ -1,0 +1,1063 @@
+{
+	"wordTimings": [
+		{
+			"index": 0,
+			"word": "Model",
+			"start": 0.3,
+			"end": 0.663
+		},
+		{
+			"index": 1,
+			"word": "Setup:",
+			"start": 0.663,
+			"end": 1.488
+		},
+		{
+			"index": 2,
+			"word": "Load",
+			"start": 1.488,
+			"end": 1.738
+		},
+		{
+			"index": 3,
+			"word": "the",
+			"start": 1.738,
+			"end": 1.825
+		},
+		{
+			"index": 4,
+			"word": "pre-trained",
+			"start": 1.825,
+			"end": 2.438
+		},
+		{
+			"index": 5,
+			"word": "VLM,",
+			"start": 2.438,
+			"end": 3.4
+		},
+		{
+			"index": 6,
+			"word": "integrate",
+			"start": 3.4,
+			"end": 3.813
+		},
+		{
+			"index": 7,
+			"word": "with",
+			"start": 3.813,
+			"end": 3.988
+		},
+		{
+			"index": 8,
+			"word": "TRL",
+			"start": 3.988,
+			"end": 4.6
+		},
+		{
+			"index": 9,
+			"word": "DPO,",
+			"start": 4.6,
+			"end": 5.375
+		},
+		{
+			"index": 10,
+			"word": "and",
+			"start": 5.375,
+			"end": 5.5
+		},
+		{
+			"index": 11,
+			"word": "prepare",
+			"start": 5.5,
+			"end": 5.888
+		},
+		{
+			"index": 12,
+			"word": "the",
+			"start": 5.888,
+			"end": 5.975
+		},
+		{
+			"index": 13,
+			"word": "processor.",
+			"start": 5.975,
+			"end": 7.025
+		},
+		{
+			"index": 14,
+			"word": "Training",
+			"start": 7.57,
+			"end": 7.945
+		},
+		{
+			"index": 15,
+			"word": "Pipeline:",
+			"start": 7.945,
+			"end": 8.945
+		},
+		{
+			"index": 16,
+			"word": "Format",
+			"start": 9.465,
+			"end": 9.865
+		},
+		{
+			"index": 17,
+			"word": "dataset",
+			"start": 9.865,
+			"end": 10.465
+		},
+		{
+			"index": 18,
+			"word": "into",
+			"start": 10.465,
+			"end": 10.728
+		},
+		{
+			"index": 19,
+			"word": "chat-like",
+			"start": 10.728,
+			"end": 11.19
+		},
+		{
+			"index": 20,
+			"word": "messages.",
+			"start": 11.19,
+			"end": 12.215
+		},
+		{
+			"index": 21,
+			"word": "Apply",
+			"start": 12.71,
+			"end": 13.035
+		},
+		{
+			"index": 22,
+			"word": "a",
+			"start": 13.035,
+			"end": 13.11
+		},
+		{
+			"index": 23,
+			"word": "preference-based",
+			"start": 13.11,
+			"end": 13.86
+		},
+		{
+			"index": 24,
+			"word": "loss",
+			"start": 13.86,
+			"end": 14.135
+		},
+		{
+			"index": 25,
+			"word": "function.",
+			"start": 14.135,
+			"end": 15.01
+		},
+		{
+			"index": 26,
+			"word": "Use",
+			"start": 15.53,
+			"end": 15.78
+		},
+		{
+			"index": 27,
+			"word": "gradient",
+			"start": 15.78,
+			"end": 16.192
+		},
+		{
+			"index": 28,
+			"word": "accumulation,",
+			"start": 16.192,
+			"end": 17.368
+		},
+		{
+			"index": 29,
+			"word": "checkpointing,",
+			"start": 17.368,
+			"end": 18.243
+		},
+		{
+			"index": 30,
+			"word": "LoRA,",
+			"start": 18.243,
+			"end": 18.88
+		},
+		{
+			"index": 31,
+			"word": "and",
+			"start": 18.88,
+			"end": 19.005
+		},
+		{
+			"index": 32,
+			"word": "quantization",
+			"start": 19.005,
+			"end": 19.755
+		},
+		{
+			"index": 33,
+			"word": "for",
+			"start": 19.755,
+			"end": 19.88
+		},
+		{
+			"index": 34,
+			"word": "efficiency.",
+			"start": 19.88,
+			"end": 20.93
+		},
+		{
+			"index": 35,
+			"word": "SFT",
+			"start": 21.425,
+			"end": 21.925
+		},
+		{
+			"index": 36,
+			"word": "vs",
+			"start": 21.925,
+			"end": 22.3
+		},
+		{
+			"index": 37,
+			"word": "DPO",
+			"start": 22.3,
+			"end": 22.825
+		},
+		{
+			"index": 38,
+			"word": "Comparison",
+			"start": 22.825,
+			"end": 23.75
+		},
+		{
+			"index": 39,
+			"word": "Input.",
+			"start": 24.395,
+			"end": 25.008
+		},
+		{
+			"index": 40,
+			"word": "Labeled",
+			"start": 25.008,
+			"end": 25.383
+		},
+		{
+			"index": 41,
+			"word": "image-text.",
+			"start": 25.383,
+			"end": 26.495
+		},
+		{
+			"index": 42,
+			"word": "Image-text",
+			"start": 26.495,
+			"end": 27.17
+		},
+		{
+			"index": 43,
+			"word": "+",
+			"start": 27.17,
+			"end": 27.445
+		},
+		{
+			"index": 44,
+			"word": "preference-ranked",
+			"start": 27.445,
+			"end": 28.133
+		},
+		{
+			"index": 45,
+			"word": "outputs",
+			"start": 28.133,
+			"end": 28.945
+		},
+		{
+			"index": 46,
+			"word": "Loss.",
+			"start": 29.615,
+			"end": 30.065
+		},
+		{
+			"index": 47,
+			"word": "Standard",
+			"start": 30.065,
+			"end": 30.49
+		},
+		{
+			"index": 48,
+			"word": "supervised.",
+			"start": 30.49,
+			"end": 31.315
+		},
+		{
+			"index": 49,
+			"word": "Preference-based",
+			"start": 31.315,
+			"end": 32.39
+		},
+		{
+			"index": 50,
+			"word": "Goal.",
+			"start": 33.06,
+			"end": 33.435
+		},
+		{
+			"index": 51,
+			"word": "Task-specific",
+			"start": 33.435,
+			"end": 34.16
+		},
+		{
+			"index": 52,
+			"word": "adaptation.",
+			"start": 34.16,
+			"end": 35.173
+		},
+		{
+			"index": 53,
+			"word": "Human-aligned",
+			"start": 35.173,
+			"end": 35.923
+		},
+		{
+			"index": 54,
+			"word": "output",
+			"start": 35.923,
+			"end": 36.635
+		},
+		{
+			"index": 55,
+			"word": "Use",
+			"start": 37.305,
+			"end": 37.555
+		},
+		{
+			"index": 56,
+			"word": "Case.",
+			"start": 37.555,
+			"end": 37.98
+		},
+		{
+			"index": 57,
+			"word": "Domain",
+			"start": 37.98,
+			"end": 38.405
+		},
+		{
+			"index": 58,
+			"word": "specialization.",
+			"start": 38.405,
+			"end": 39.643
+		},
+		{
+			"index": 59,
+			"word": "Creative,",
+			"start": 39.643,
+			"end": 40.28
+		},
+		{
+			"index": 60,
+			"word": "subjective,",
+			"start": 40.28,
+			"end": 40.955
+		},
+		{
+			"index": 61,
+			"word": "or",
+			"start": 40.955,
+			"end": 41.08
+		},
+		{
+			"index": 62,
+			"word": "multi-choice",
+			"start": 41.08,
+			"end": 41.705
+		},
+		{
+			"index": 63,
+			"word": "tasks",
+			"start": 41.705,
+			"end": 42.455
+		},
+		{
+			"index": 64,
+			"word": "Practical",
+			"start": 43.075,
+			"end": 43.6
+		},
+		{
+			"index": 65,
+			"word": "Tips",
+			"start": 43.6,
+			"end": 44.225
+		},
+		{
+			"index": 66,
+			"word": "Start",
+			"start": 44.87,
+			"end": 45.17
+		},
+		{
+			"index": 67,
+			"word": "small:",
+			"start": 45.17,
+			"end": 45.908
+		},
+		{
+			"index": 68,
+			"word": "test",
+			"start": 45.908,
+			"end": 46.233
+		},
+		{
+			"index": 69,
+			"word": "with",
+			"start": 46.233,
+			"end": 46.358
+		},
+		{
+			"index": 70,
+			"word": "a",
+			"start": 46.358,
+			"end": 46.457
+		},
+		{
+			"index": 71,
+			"word": "subset",
+			"start": 46.457,
+			"end": 46.883
+		},
+		{
+			"index": 72,
+			"word": "of",
+			"start": 46.883,
+			"end": 46.957
+		},
+		{
+			"index": 73,
+			"word": "the",
+			"start": 46.957,
+			"end": 47.045
+		},
+		{
+			"index": 74,
+			"word": "dataset",
+			"start": 47.045,
+			"end": 47.62
+		},
+		{
+			"index": 75,
+			"word": "before",
+			"start": 47.62,
+			"end": 48.008
+		},
+		{
+			"index": 76,
+			"word": "full",
+			"start": 48.008,
+			"end": 48.245
+		},
+		{
+			"index": 77,
+			"word": "training.",
+			"start": 48.245,
+			"end": 49.095
+		},
+		{
+			"index": 78,
+			"word": "Use",
+			"start": 49.615,
+			"end": 49.865
+		},
+		{
+			"index": 79,
+			"word": "gradient",
+			"start": 49.865,
+			"end": 50.277
+		},
+		{
+			"index": 80,
+			"word": "checkpointing",
+			"start": 50.277,
+			"end": 51.165
+		},
+		{
+			"index": 81,
+			"word": "+",
+			"start": 51.165,
+			"end": 51.465
+		},
+		{
+			"index": 82,
+			"word": "LoRA",
+			"start": 51.465,
+			"end": 51.79
+		},
+		{
+			"index": 83,
+			"word": "+",
+			"start": 51.79,
+			"end": 52.065
+		},
+		{
+			"index": 84,
+			"word": "quantization",
+			"start": 52.065,
+			"end": 53.103
+		},
+		{
+			"index": 85,
+			"word": "to",
+			"start": 53.103,
+			"end": 53.24
+		},
+		{
+			"index": 86,
+			"word": "reduce",
+			"start": 53.24,
+			"end": 53.728
+		},
+		{
+			"index": 87,
+			"word": "memory",
+			"start": 53.728,
+			"end": 54.115
+		},
+		{
+			"index": 88,
+			"word": "usage.",
+			"start": 54.115,
+			"end": 54.99
+		},
+		{
+			"index": 89,
+			"word": "Monitor",
+			"start": 55.51,
+			"end": 55.973
+		},
+		{
+			"index": 90,
+			"word": "checkpoint",
+			"start": 55.973,
+			"end": 56.41
+		},
+		{
+			"index": 91,
+			"word": "frequency",
+			"start": 56.41,
+			"end": 57.21
+		},
+		{
+			"index": 92,
+			"word": "to",
+			"start": 57.21,
+			"end": 57.335
+		},
+		{
+			"index": 93,
+			"word": "balance",
+			"start": 57.335,
+			"end": 57.735
+		},
+		{
+			"index": 94,
+			"word": "storage",
+			"start": 57.735,
+			"end": 58.185
+		},
+		{
+			"index": 95,
+			"word": "and",
+			"start": 58.185,
+			"end": 58.323
+		},
+		{
+			"index": 96,
+			"word": "safety.",
+			"start": 58.323,
+			"end": 59.26
+		},
+		{
+			"index": 97,
+			"word": "Validate",
+			"start": 59.78,
+			"end": 60.243
+		},
+		{
+			"index": 98,
+			"word": "on",
+			"start": 60.243,
+			"end": 60.342
+		},
+		{
+			"index": 99,
+			"word": "a",
+			"start": 60.342,
+			"end": 60.418
+		},
+		{
+			"index": 100,
+			"word": "small",
+			"start": 60.418,
+			"end": 60.817
+		},
+		{
+			"index": 101,
+			"word": "set",
+			"start": 60.817,
+			"end": 61.268
+		},
+		{
+			"index": 102,
+			"word": "to",
+			"start": 61.268,
+			"end": 61.43
+		},
+		{
+			"index": 103,
+			"word": "avoid",
+			"start": 61.43,
+			"end": 61.755
+		},
+		{
+			"index": 104,
+			"word": "overfitting.",
+			"start": 61.755,
+			"end": 62.78
+		},
+		{
+			"index": 105,
+			"word": "Next",
+			"start": 63.4,
+			"end": 63.675
+		},
+		{
+			"index": 106,
+			"word": "Steps",
+			"start": 63.675,
+			"end": 64.325
+		},
+		{
+			"index": 107,
+			"word": "After",
+			"start": 64.995,
+			"end": 65.295
+		},
+		{
+			"index": 108,
+			"word": "fine-tuning,",
+			"start": 65.295,
+			"end": 66.433
+		},
+		{
+			"index": 109,
+			"word": "evaluate",
+			"start": 66.433,
+			"end": 67.008
+		},
+		{
+			"index": 110,
+			"word": "your",
+			"start": 67.008,
+			"end": 67.145
+		},
+		{
+			"index": 111,
+			"word": "VLM’s",
+			"start": 67.145,
+			"end": 67.795
+		},
+		{
+			"index": 112,
+			"word": "performance",
+			"start": 67.795,
+			"end": 68.395
+		},
+		{
+			"index": 113,
+			"word": "on",
+			"start": 68.395,
+			"end": 68.608
+		},
+		{
+			"index": 114,
+			"word": "multimodal",
+			"start": 68.608,
+			"end": 69.32
+		},
+		{
+			"index": 115,
+			"word": "tasks",
+			"start": 69.32,
+			"end": 70.033
+		},
+		{
+			"index": 116,
+			"word": "using",
+			"start": 70.033,
+			"end": 70.37
+		},
+		{
+			"index": 117,
+			"word": "benchmarks",
+			"start": 70.37,
+			"end": 71.033
+		},
+		{
+			"index": 118,
+			"word": "and",
+			"start": 71.033,
+			"end": 71.17
+		},
+		{
+			"index": 119,
+			"word": "custom",
+			"start": 71.17,
+			"end": 71.57
+		},
+		{
+			"index": 120,
+			"word": "test",
+			"start": 71.57,
+			"end": 71.845
+		},
+		{
+			"index": 121,
+			"word": "sets,",
+			"start": 71.845,
+			"end": 72.658
+		},
+		{
+			"index": 122,
+			"word": "applying",
+			"start": 72.658,
+			"end": 73.133
+		},
+		{
+			"index": 123,
+			"word": "techniques",
+			"start": 73.133,
+			"end": 73.695
+		},
+		{
+			"index": 124,
+			"word": "from",
+			"start": 73.695,
+			"end": 73.87
+		},
+		{
+			"index": 125,
+			"word": "Unit",
+			"start": 73.87,
+			"end": 74.158
+		},
+		{
+			"index": 126,
+			"word": "2.",
+			"start": 74.158,
+			"end": 74.895
+		},
+		{
+			"index": 127,
+			"word": "**Fine-Tuning",
+			"start": 75.39,
+			"end": 76.027
+		},
+		{
+			"index": 128,
+			"word": "a",
+			"start": 76.027,
+			"end": 76.152
+		},
+		{
+			"index": 129,
+			"word": "VLM",
+			"start": 76.152,
+			"end": 76.765
+		},
+		{
+			"index": 130,
+			"word": "in",
+			"start": 76.765,
+			"end": 76.89
+		},
+		{
+			"index": 131,
+			"word": "hf jobs",
+			"start": 76.89,
+			"end": 77.902
+		},
+		{
+			"index": 132,
+			"word": "using",
+			"start": 77.902,
+			"end": 78.227
+		},
+		{
+			"index": 133,
+			"word": "TRL**",
+			"start": 78.227,
+			"end": 79.715
+		},
+		{
+			"index": 134,
+			"word": "As",
+			"start": 80.385,
+			"end": 80.585
+		},
+		{
+			"index": 135,
+			"word": "introduced",
+			"start": 80.585,
+			"end": 81.185
+		},
+		{
+			"index": 136,
+			"word": "in",
+			"start": 81.185,
+			"end": 81.335
+		},
+		{
+			"index": 137,
+			"word": "earlier",
+			"start": 81.335,
+			"end": 81.785
+		},
+		{
+			"index": 138,
+			"word": "units,",
+			"start": 81.785,
+			"end": 82.548
+		},
+		{
+			"index": 139,
+			"word": "Hugging",
+			"start": 82.548,
+			"end": 82.923
+		},
+		{
+			"index": 140,
+			"word": "Face",
+			"start": 82.923,
+			"end": 83.21
+		},
+		{
+			"index": 141,
+			"word": "Jobs",
+			"start": 83.21,
+			"end": 83.635
+		},
+		{
+			"index": 142,
+			"word": "make",
+			"start": 83.635,
+			"end": 83.885
+		},
+		{
+			"index": 143,
+			"word": "fine-tuning",
+			"start": 83.885,
+			"end": 84.61
+		},
+		{
+			"index": 144,
+			"word": "Vision",
+			"start": 84.61,
+			"end": 84.91
+		},
+		{
+			"index": 145,
+			"word": "Language",
+			"start": 84.91,
+			"end": 85.26
+		},
+		{
+			"index": 146,
+			"word": "Models",
+			"start": 85.26,
+			"end": 86.073
+		},
+		{
+			"index": 147,
+			"word": "(VLMs)",
+			"start": 86.073,
+			"end": 87.123
+		},
+		{
+			"index": 148,
+			"word": "straightforward.",
+			"start": 87.123,
+			"end": 88.498
+		},
+		{
+			"index": 149,
+			"word": "You",
+			"start": 88.498,
+			"end": 88.635
+		},
+		{
+			"index": 150,
+			"word": "can",
+			"start": 88.635,
+			"end": 88.81
+		},
+		{
+			"index": 151,
+			"word": "run",
+			"start": 88.81,
+			"end": 89.06
+		},
+		{
+			"index": 152,
+			"word": "Supervised",
+			"start": 89.06,
+			"end": 89.798
+		},
+		{
+			"index": 153,
+			"word": "Fine-Tuning",
+			"start": 89.798,
+			"end": 90.723
+		},
+		{
+			"index": 154,
+			"word": "(SFT)",
+			"start": 90.723,
+			"end": 91.698
+		},
+		{
+			"index": 155,
+			"word": "or",
+			"start": 91.698,
+			"end": 91.86
+		},
+		{
+			"index": 156,
+			"word": "Direct",
+			"start": 91.86,
+			"end": 92.285
+		},
+		{
+			"index": 157,
+			"word": "Preference",
+			"start": 92.285,
+			"end": 92.71
+		},
+		{
+			"index": 158,
+			"word": "Optimization",
+			"start": 92.71,
+			"end": 93.923
+		},
+		{
+			"index": 159,
+			"word": "(DPO)",
+			"start": 93.923,
+			"end": 94.81
+		},
+		{
+			"index": 160,
+			"word": "directly",
+			"start": 94.81,
+			"end": 95.36
+		},
+		{
+			"index": 161,
+			"word": "on",
+			"start": 95.36,
+			"end": 95.473
+		},
+		{
+			"index": 162,
+			"word": "the",
+			"start": 95.473,
+			"end": 95.573
+		},
+		{
+			"index": 163,
+			"word": "Hugging",
+			"start": 95.573,
+			"end": 95.948
+		},
+		{
+			"index": 164,
+			"word": "Face",
+			"start": 95.948,
+			"end": 96.26
+		},
+		{
+			"index": 165,
+			"word": "infrastructure",
+			"start": 96.26,
+			"end": 97.31
+		},
+		{
+			"index": 166,
+			"word": "with",
+			"start": 97.905,
+			"end": 98.093
+		},
+		{
+			"index": 167,
+			"word": "minimal",
+			"start": 98.093,
+			"end": 98.493
+		},
+		{
+			"index": 168,
+			"word": "setup,",
+			"start": 98.493,
+			"end": 99.243
+		},
+		{
+			"index": 169,
+			"word": "adjusting",
+			"start": 99.243,
+			"end": 99.718
+		},
+		{
+			"index": 170,
+			"word": "the",
+			"start": 99.718,
+			"end": 99.805
+		},
+		{
+			"index": 171,
+			"word": "training",
+			"start": 99.805,
+			"end": 100.18
+		},
+		{
+			"index": 172,
+			"word": "parameters",
+			"start": 100.18,
+			"end": 100.83
+		},
+		{
+			"index": 173,
+			"word": "we",
+			"start": 100.83,
+			"end": 100.98
+		},
+		{
+			"index": 174,
+			"word": "discussed",
+			"start": 100.98,
+			"end": 101.48
+		},
+		{
+			"index": 175,
+			"word": "previously.",
+			"start": 101.48,
+			"end": 102.605
+		}
+	],
+	"textHash": "9aae6d82e71fe5c0",
+	"wordCount": 176,
+	"source": "generated"
+}

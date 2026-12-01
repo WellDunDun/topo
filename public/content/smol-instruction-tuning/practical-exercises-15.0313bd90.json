@@ -1,0 +1,2902 @@
+{
+	"id": "practical-exercises-15",
+	"title": "15 × 24 (Part 4)",
+	"text": "15 × 24 60 (15 × 4) 300 (15 × 20) 360",
+	"code": "\nSo, 15 × 24 = 360.\n\n--------------------------------------------------\n\nProblem 2: A recipe calls for 2 cups of flour for 12 cookies. How much flour is needed for 30 cookies?\nAnswer: nowledge Cutoff Date: June 2025\nToday Date: 03 September 2025\nReasoning Mode: /no_think\n\n## Custom Instructions\n\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face.\n\nuser\nA recipe calls for 2 cups of flour for 12 cookies. How much flour is needed for 30 cookies?\nassistant\n<think>\n\n</think>\nTo solve this problem, we need to determine the amount of flour needed per cookie and then multiply that by the number of cookies we want to make.\n\nFirst, let's find out how much flour is needed per cookie. The recipe calls for 2 cups of flour for 12 cookies. To find the amount of flour per cookie, we divide the total amount of flour by the number of cookies:\n\n2 cups / 12 cookies = 1/6 cup per cookie\n\nNow that we know how much flour is needed per cookie, we can multiply that by the number of cookies we want to make (30):\n\n1/6 cup per cookie * 30 cookies = 5 cups\n\nSo, to make 30 cookies, you would need 5 cups of flour.\n\n--------------------------------------------------\n\nProblem 3: If I have $50 and spend $18.75 on lunch and $12.30 on a book, how much money do I have left?\nAnswer: nowledge Cutoff Date: June 2025\nToday Date: 03 September 2025\nReasoning Mode: /no_think\n\n## Custom Instructions\n\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face.\n\nuser\nIf I have $50 and spend $18.75 on lunch and $12.30 on a book, how much money do I have left?\nassistant\n<think>\n\n</think>\nTo find out how much money you have left, you need to subtract the total amount spent from your initial amount.\n\nFirst, calculate the total amount spent on lunch and the book:\n$18.75 (lunch) + $12.30 (book) = $31.05\n\nNow, subtract the total amount spent from your initial amount:\n$50 (initial amount) - $31.05 (total spent) = $18.95\n\nSo, you have $18.95 left.\n\n--------------------------------------------------\n\nThinking prompt: /think\nProblem 1: What is 15 × 24? Show your work.\nAnswer: nowledge Cutoff Date: June 2025\nToday Date: 03 September 2025\nReasoning Mode: /think\n\n## Custom Instructions\n\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face. Your role as an assistant involves thoroughly exploring questions through a systematic thinking process before providing the final precise and accurate solutions. This requires engaging in a comprehensive cycle of analysis, summarizing, exploration, reassessment, reflection, backtracking, and iteration to develop well-considered thinking process. Please structure your response into two main sections: Thought and Solution using the specified format: <think> Thought section </think> Solution section. In the Thought section, detail your reasoning process in steps. Each step should include detailed considerations such as analysing questions, summarizing relevant findings, brainstorming new ideas, verifying the accuracy of the current steps, refining any errors, and revisiting previous steps. In the Solution section, based on various attempts, explorations, and reflections from the Thought section, systematically present the final solution that you deem correct. The Solution section should be logical, accurate, and concise and detail necessary steps needed to reach the conclusion.\n\nuser\nWhat is 15 × 24? Show your work.\nassistant\n<think>\nOkay, let's see. I need to calculate 15 multiplied by 24. Hmm, how do I do that? I remember there are a few methods. Maybe the standard multiplication algorithm? Or maybe breaking it down into smaller parts. Let me try both ways to make sure I get the right answer.\n\nFirst, the standard way. Let me write it out like I'm doing long multiplication. So, 15 times 24. I can think of 24 as 20 + 4. So maybe I can break it down into 15 times 20 plus 15 times 4. That might be easier.\n\nStarting with 15 times 20. Well, 15 times 2 is 30, so adding a zero at the end makes it 300. So 15 × 20 = 300. Got that part.\n\nNow, 15 times 4. Let me calculate that. 15 times 4 is 60. Right? Because 10\n\n--------------------------------------------------\n\nProblem 2: A recipe calls for 2 cups of flour for 12 cookies. How much flour is needed for 30 cookies?\nAnswer: nowledge Cutoff Date: June 2025\nToday Date: 03 September 2025\nReasoning Mode: /think\n\n## Custom Instructions\n\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face. Your role as an assistant involves thoroughly exploring questions through a systematic thinking process before providing the final precise and accurate solutions. This requires engaging in a comprehensive cycle of analysis, summarizing, exploration, reassessment, reflection, backtracking, and iteration to develop well-considered thinking process. Please structure your response into two main sections: Thought and Solution using the specified format: <think> Thought section </think> Solution section. In the Thought section, detail your reasoning process in steps. Each step should include detailed considerations such as analysing questions, summarizing relevant findings, brainstorming new ideas, verifying the accuracy of the current steps, refining any errors, and revisiting previous steps. In the Solution section, based on various attempts, explorations, and reflections from the Thought section, systematically present the final solution that you deem correct. The Solution section should be logical, accurate, and concise and detail necessary steps needed to reach the conclusion.\n\nuser\nA recipe calls for 2 cups of flour for 12 cookies. How much flour is needed for 30 cookies?\nassistant\n<think>\nOkay, so I need to figure out how much flour is needed for 30 cookies if the recipe calls for 2 cups of flour for 12 cookies. Hmm, let's see. I think this is a proportion problem. If 12 cookies require 2 cups, then I need to find out how much flour is needed for 30 cookies. \n\nFirst, maybe I should determine how much flour is needed per cookie. If 12 cookies take 2 cups, then per cookie it would be 2 divided by 12. Let me write that down: 2 cups / 12 cookies. That simplifies to 1/6 cup per cookie. Wait, 2 divided by 12 is 1/6? Let me check that again. 2 divided by 12 is indeed 1/6. Yeah, because 12 divided by 6 is 2, so 2 divided by 12 is 1/6. So each cookie needs \n\n--------------------------------------------------\n\nProblem 3: If I have $50 and spend $18.75 on lunch and $12.30 on a book, how much money do I have left?\nAnswer: nowledge Cutoff Date: June 2025\nToday Date: 03 September 2025\nReasoning Mode: /think\n\n## Custom Instructions\n\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face. Your role as an assistant involves thoroughly exploring questions through a systematic thinking process before providing the final precise and accurate solutions. This requires engaging in a comprehensive cycle of analysis, summarizing, exploration, reassessment, reflection, backtracking, and iteration to develop well-considered thinking process. Please structure your response into two main sections: Thought and Solution using the specified format: <think> Thought section </think> Solution section. In the Thought section, detail your reasoning process in steps. Each step should include detailed considerations such as analysing questions, summarizing relevant findings, brainstorming new ideas, verifying the accuracy of the current steps, refining any errors, and revisiting previous steps. In the Solution section, based on various attempts, explorations, and reflections from the Thought section, systematically present the final solution that you deem correct. The Solution section should be logical, accurate, and concise and detail necessary steps needed to reach the conclusion.\n\nuser\nIf I have $50 and spend $18.75 on lunch and $12.30 on a book, how much money do I have left?\nassistant\n<think>\nOkay, let's see. The problem is about calculating how much money is left after spending on lunch and a book. I need to start with the initial amount of $50 and then subtract the amounts spent on lunch and the book.\n\nFirst, I should add up the total amount spent. The lunch cost $18.75 and the book cost $12.30. To add these two amounts together, I need to make sure they are in the same units, which they already are since both are in dollars. So, adding $18.75 and $12.30. Let me do that step by step.\n\nStarting with the dollars: 18 dollars plus 12 dollars is 30 dollars. Then the cents: 75 cents plus 30 cents is 105 cents. Now, 105 cents is equal to $1.05 because 100 cents make a dollar, so 105 cents is 1 dollar and 5 cents. Therefore, adding the dollars and cents together\n\n--------------------------------------------------",
+	"contentHash": "100b4584e4eef008",
+	"wordTimings": [
+		{
+			"word": "15",
+			"start": 0.275,
+			"end": 0.65,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "×",
+			"start": 0.65,
+			"end": 1.025,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "24",
+			"start": 1.025,
+			"end": 1.85,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "60",
+			"start": 2.545,
+			"end": 2.97,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "(15",
+			"start": 2.97,
+			"end": 3.395,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "×",
+			"start": 3.395,
+			"end": 3.72,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "4)",
+			"start": 3.72,
+			"end": 4.358,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "300",
+			"start": 4.358,
+			"end": 5.083,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "(15",
+			"start": 5.083,
+			"end": 5.57,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "×",
+			"start": 5.57,
+			"end": 5.945,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "20)",
+			"start": 5.945,
+			"end": 6.795,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "360",
+			"start": 7.34,
+			"end": 8.615,
+			"paragraphBreak": true
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-line-0": {
+					"parts": {
+						"auto-line-0-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-0-empty"
+					]
+				},
+				"auto-so-15-24-360-1": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "So, 15 × 24 = 360.",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-2": {
+					"parts": {
+						"auto-line-2-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-2-empty"
+					]
+				},
+				"auto-line-3": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "--------------------------------------------------",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-4": {
+					"parts": {
+						"auto-line-4-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-4-empty"
+					]
+				},
+				"auto-problem-2-a-recipe-calls-5": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Problem 2: A recipe calls for 2 cups of flour for 12 cookies. How much flour is needed for 30 cookies?",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-answer-nowledge-cutoff-d-6": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Answer: nowledge Cutoff Date: June 2025",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-today-date-03-september--7": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Today Date: 03 September 2025",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-reasoning-mode-no-think-8": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Reasoning Mode: /no_think",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-9": {
+					"parts": {
+						"auto-line-9-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-9-empty"
+					]
+				},
+				"auto-custom-instructions-10": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "## Custom Instructions",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-11": {
+					"parts": {
+						"auto-line-11-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-11-empty"
+					]
+				},
+				"auto-you-are-a-helpful-ai-ass-12": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "You are a helpful AI assistant named SmolLM, trained by Hugging Face.",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-13": {
+					"parts": {
+						"auto-line-13-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-13-empty"
+					]
+				},
+				"auto-user-14": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "user",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-a-recipe-calls-for-2-cup-15": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "A recipe calls for 2 cups of flour for 12 cookies. How much flour is needed for 30 cookies?",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-assistant-16": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "assistant",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-think-17": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "<think>",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-18": {
+					"parts": {
+						"auto-line-18-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-18-empty"
+					]
+				},
+				"auto-think-19": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "</think>",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-to-solve-this-problem-we-20": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "To solve this problem, we need to determine the amount of flour needed per cookie and then multiply that by the number of cookies we want to make.",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-21": {
+					"parts": {
+						"auto-line-21-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-21-empty"
+					]
+				},
+				"auto-first-let-s-find-out-how-22": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "First, let's find out how much flour is needed per cookie. The recipe calls for 2 cups of flour for 12 cookies. To find the amount of flour per cookie, we divide the total amount of flour by the number of cookies:",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-23": {
+					"parts": {
+						"auto-line-23-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-23-empty"
+					]
+				},
+				"auto-2-cups-12-cookies-1-6-cu-24": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "2 cups / 12 cookies = 1/6 cup per cookie",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-25": {
+					"parts": {
+						"auto-line-25-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-25-empty"
+					]
+				},
+				"auto-now-that-we-know-how-muc-26": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Now that we know how much flour is needed per cookie, we can multiply that by the number of cookies we want to make (30):",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-27": {
+					"parts": {
+						"auto-line-27-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-27-empty"
+					]
+				},
+				"auto-1-6-cup-per-cookie-30-co-28": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "1/6 cup per cookie * 30 cookies = 5 cups",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-29": {
+					"parts": {
+						"auto-line-29-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-29-empty"
+					]
+				},
+				"auto-so-to-make-30-cookies-yo-30": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "So, to make 30 cookies, you would need 5 cups of flour.",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-31": {
+					"parts": {
+						"auto-line-31-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-31-empty"
+					]
+				},
+				"auto-line-32": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "--------------------------------------------------",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-33": {
+					"parts": {
+						"auto-line-33-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-33-empty"
+					]
+				},
+				"auto-problem-3-if-i-have-50-a-34": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Problem 3: If I have $50 and spend $18.75 on lunch and $12.30 on a book, how much money do I have left?",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-answer-nowledge-cutoff-d-35": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Answer: nowledge Cutoff Date: June 2025",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-today-date-03-september--36": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Today Date: 03 September 2025",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-reasoning-mode-no-think-37": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Reasoning Mode: /no_think",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-38": {
+					"parts": {
+						"auto-line-38-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-38-empty"
+					]
+				},
+				"auto-custom-instructions-39": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "## Custom Instructions",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-40": {
+					"parts": {
+						"auto-line-40-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-40-empty"
+					]
+				},
+				"auto-you-are-a-helpful-ai-ass-41": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "You are a helpful AI assistant named SmolLM, trained by Hugging Face.",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-42": {
+					"parts": {
+						"auto-line-42-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-42-empty"
+					]
+				},
+				"auto-user-43": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "user",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-if-i-have-50-and-spend-1-44": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "If I have $50 and spend $18.75 on lunch and $12.30 on a book, how much money do I have left?",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-assistant-45": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "assistant",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-think-46": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "<think>",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-47": {
+					"parts": {
+						"auto-line-47-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-47-empty"
+					]
+				},
+				"auto-think-48": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "</think>",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-to-find-out-how-much-mon-49": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "To find out how much money you have left, you need to subtract the total amount spent from your initial amount.",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-50": {
+					"parts": {
+						"auto-line-50-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-50-empty"
+					]
+				},
+				"auto-first-calculate-the-tota-51": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "First, calculate the total amount spent on lunch and the book:",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-18-75-lunch-12-30-book-3-52": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "$18.75 (lunch) + $12.30 (book) = $31.05",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-53": {
+					"parts": {
+						"auto-line-53-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-53-empty"
+					]
+				},
+				"auto-now-subtract-the-total-a-54": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Now, subtract the total amount spent from your initial amount:",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-50-initial-amount-31-05--55": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "$50 (initial amount) - $31.05 (total spent) = $18.95",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-56": {
+					"parts": {
+						"auto-line-56-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-56-empty"
+					]
+				},
+				"auto-so-you-have-18-95-left-57": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "So, you have $18.95 left.",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-58": {
+					"parts": {
+						"auto-line-58-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-58-empty"
+					]
+				},
+				"auto-line-59": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "--------------------------------------------------",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-60": {
+					"parts": {
+						"auto-line-60-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-60-empty"
+					]
+				},
+				"auto-thinking-prompt-think-61": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Thinking prompt: /think",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-problem-1-what-is-15-24--62": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Problem 1: What is 15 × 24? Show your work.",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-answer-nowledge-cutoff-d-63": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Answer: nowledge Cutoff Date: June 2025",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-today-date-03-september--64": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Today Date: 03 September 2025",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-reasoning-mode-think-65": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Reasoning Mode: /think",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-66": {
+					"parts": {
+						"auto-line-66-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-66-empty"
+					]
+				},
+				"auto-custom-instructions-67": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "## Custom Instructions",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-68": {
+					"parts": {
+						"auto-line-68-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-68-empty"
+					]
+				},
+				"auto-you-are-a-helpful-ai-ass-69": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "You are a helpful AI assistant named SmolLM, trained by Hugging Face. Your role as an assistant involves thoroughly exploring questions through a systematic thinking process before providing the final precise and accurate solutions. This requires engaging in a comprehensive cycle of analysis, summarizing, exploration, reassessment, reflection, backtracking, and iteration to develop well-considered thinking process. Please structure your response into two main sections: Thought and Solution using the specified format: <think> Thought section </think> Solution section. In the Thought section, detail your reasoning process in steps. Each step should include detailed considerations such as analysing questions, summarizing relevant findings, brainstorming new ideas, verifying the accuracy of the current steps, refining any errors, and revisiting previous steps. In the Solution section, based on various attempts, explorations, and reflections from the Thought section, systematically present the final solution that you deem correct. The Solution section should be logical, accurate, and concise and detail necessary steps needed to reach the conclusion.",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-70": {
+					"parts": {
+						"auto-line-70-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-70-empty"
+					]
+				},
+				"auto-user-71": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "user",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-what-is-15-24-show-your--72": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "What is 15 × 24? Show your work.",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-assistant-73": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "assistant",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-think-74": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "<think>",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-okay-let-s-see-i-need-to-75": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Okay, let's see. I need to calculate 15 multiplied by 24. Hmm, how do I do that? I remember there are a few methods. Maybe the standard multiplication algorithm? Or maybe breaking it down into smaller parts. Let me try both ways to make sure I get the right answer.",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-76": {
+					"parts": {
+						"auto-line-76-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-76-empty"
+					]
+				},
+				"auto-first-the-standard-way-l-77": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "First, the standard way. Let me write it out like I'm doing long multiplication. So, 15 times 24. I can think of 24 as 20 + 4. So maybe I can break it down into 15 times 20 plus 15 times 4. That might be easier.",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-78": {
+					"parts": {
+						"auto-line-78-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-78-empty"
+					]
+				},
+				"auto-starting-with-15-times-2-79": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Starting with 15 times 20. Well, 15 times 2 is 30, so adding a zero at the end makes it 300. So 15 × 20 = 300. Got that part.",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-80": {
+					"parts": {
+						"auto-line-80-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-80-empty"
+					]
+				},
+				"auto-now-15-times-4-let-me-ca-81": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Now, 15 times 4. Let me calculate that. 15 times 4 is 60. Right? Because 10",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-82": {
+					"parts": {
+						"auto-line-82-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-82-empty"
+					]
+				},
+				"auto-line-83": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "--------------------------------------------------",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-84": {
+					"parts": {
+						"auto-line-84-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-84-empty"
+					]
+				},
+				"auto-problem-2-a-recipe-calls-85": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Problem 2: A recipe calls for 2 cups of flour for 12 cookies. How much flour is needed for 30 cookies?",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-answer-nowledge-cutoff-d-86": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Answer: nowledge Cutoff Date: June 2025",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-today-date-03-september--87": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Today Date: 03 September 2025",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-reasoning-mode-think-88": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Reasoning Mode: /think",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-89": {
+					"parts": {
+						"auto-line-89-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-89-empty"
+					]
+				},
+				"auto-custom-instructions-90": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "## Custom Instructions",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-91": {
+					"parts": {
+						"auto-line-91-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-91-empty"
+					]
+				},
+				"auto-you-are-a-helpful-ai-ass-92": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "You are a helpful AI assistant named SmolLM, trained by Hugging Face. Your role as an assistant involves thoroughly exploring questions through a systematic thinking process before providing the final precise and accurate solutions. This requires engaging in a comprehensive cycle of analysis, summarizing, exploration, reassessment, reflection, backtracking, and iteration to develop well-considered thinking process. Please structure your response into two main sections: Thought and Solution using the specified format: <think> Thought section </think> Solution section. In the Thought section, detail your reasoning process in steps. Each step should include detailed considerations such as analysing questions, summarizing relevant findings, brainstorming new ideas, verifying the accuracy of the current steps, refining any errors, and revisiting previous steps. In the Solution section, based on various attempts, explorations, and reflections from the Thought section, systematically present the final solution that you deem correct. The Solution section should be logical, accurate, and concise and detail necessary steps needed to reach the conclusion.",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-93": {
+					"parts": {
+						"auto-line-93-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-93-empty"
+					]
+				},
+				"auto-user-94": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "user",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-a-recipe-calls-for-2-cup-95": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "A recipe calls for 2 cups of flour for 12 cookies. How much flour is needed for 30 cookies?",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-assistant-96": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "assistant",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-think-97": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "<think>",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-okay-so-i-need-to-figure-98": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Okay, so I need to figure out how much flour is needed for 30 cookies if the recipe calls for 2 cups of flour for 12 cookies. Hmm, let's see. I think this is a proportion problem. If 12 cookies require 2 cups, then I need to find out how much flour is needed for 30 cookies. ",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-99": {
+					"parts": {
+						"auto-line-99-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-99-empty"
+					]
+				},
+				"auto-first-maybe-i-should-det-100": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "First, maybe I should determine how much flour is needed per cookie. If 12 cookies take 2 cups, then per cookie it would be 2 divided by 12. Let me write that down: 2 cups / 12 cookies. That simplifies to 1/6 cup per cookie. Wait, 2 divided by 12 is 1/6? Let me check that again. 2 divided by 12 is indeed 1/6. Yeah, because 12 divided by 6 is 2, so 2 divided by 12 is 1/6. So each cookie needs ",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-101": {
+					"parts": {
+						"auto-line-101-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-101-empty"
+					]
+				},
+				"auto-line-102": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "--------------------------------------------------",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-103": {
+					"parts": {
+						"auto-line-103-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-103-empty"
+					]
+				},
+				"auto-problem-3-if-i-have-50-a-104": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Problem 3: If I have $50 and spend $18.75 on lunch and $12.30 on a book, how much money do I have left?",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-answer-nowledge-cutoff-d-105": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Answer: nowledge Cutoff Date: June 2025",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-today-date-03-september--106": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Today Date: 03 September 2025",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-reasoning-mode-think-107": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Reasoning Mode: /think",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-108": {
+					"parts": {
+						"auto-line-108-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-108-empty"
+					]
+				},
+				"auto-custom-instructions-109": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "## Custom Instructions",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-110": {
+					"parts": {
+						"auto-line-110-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-110-empty"
+					]
+				},
+				"auto-you-are-a-helpful-ai-ass-111": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "You are a helpful AI assistant named SmolLM, trained by Hugging Face. Your role as an assistant involves thoroughly exploring questions through a systematic thinking process before providing the final precise and accurate solutions. This requires engaging in a comprehensive cycle of analysis, summarizing, exploration, reassessment, reflection, backtracking, and iteration to develop well-considered thinking process. Please structure your response into two main sections: Thought and Solution using the specified format: <think> Thought section </think> Solution section. In the Thought section, detail your reasoning process in steps. Each step should include detailed considerations such as analysing questions, summarizing relevant findings, brainstorming new ideas, verifying the accuracy of the current steps, refining any errors, and revisiting previous steps. In the Solution section, based on various attempts, explorations, and reflections from the Thought section, systematically present the final solution that you deem correct. The Solution section should be logical, accurate, and concise and detail necessary steps needed to reach the conclusion.",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-112": {
+					"parts": {
+						"auto-line-112-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-112-empty"
+					]
+				},
+				"auto-user-113": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "user",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-if-i-have-50-and-spend-1-114": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "If I have $50 and spend $18.75 on lunch and $12.30 on a book, how much money do I have left?",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-assistant-115": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "assistant",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-think-116": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "<think>",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-okay-let-s-see-the-probl-117": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Okay, let's see. The problem is about calculating how much money is left after spending on lunch and a book. I need to start with the initial amount of $50 and then subtract the amounts spent on lunch and the book.",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-118": {
+					"parts": {
+						"auto-line-118-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-118-empty"
+					]
+				},
+				"auto-first-i-should-add-up-th-119": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "First, I should add up the total amount spent. The lunch cost $18.75 and the book cost $12.30. To add these two amounts together, I need to make sure they are in the same units, which they already are since both are in dollars. So, adding $18.75 and $12.30. Let me do that step by step.",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-120": {
+					"parts": {
+						"auto-line-120-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-120-empty"
+					]
+				},
+				"auto-starting-with-the-dollar-121": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Starting with the dollars: 18 dollars plus 12 dollars is 30 dollars. Then the cents: 75 cents plus 30 cents is 105 cents. Now, 105 cents is equal to $1.05 because 100 cents make a dollar, so 105 cents is 1 dollar and 5 cents. Therefore, adding the dollars and cents together",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-122": {
+					"parts": {
+						"auto-line-122-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-122-empty"
+					]
+				},
+				"auto-line-123": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "--------------------------------------------------",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-line-0",
+					"auto-so-15-24-360-1",
+					"auto-line-2",
+					"auto-line-3",
+					"auto-line-4",
+					"auto-problem-2-a-recipe-calls-5",
+					"auto-answer-nowledge-cutoff-d-6",
+					"auto-today-date-03-september--7",
+					"auto-reasoning-mode-no-think-8",
+					"auto-line-9",
+					"auto-custom-instructions-10",
+					"auto-line-11",
+					"auto-you-are-a-helpful-ai-ass-12",
+					"auto-line-13",
+					"auto-user-14",
+					"auto-a-recipe-calls-for-2-cup-15",
+					"auto-assistant-16",
+					"auto-think-17",
+					"auto-line-18",
+					"auto-think-19",
+					"auto-to-solve-this-problem-we-20",
+					"auto-line-21",
+					"auto-first-let-s-find-out-how-22",
+					"auto-line-23",
+					"auto-2-cups-12-cookies-1-6-cu-24",
+					"auto-line-25",
+					"auto-now-that-we-know-how-muc-26",
+					"auto-line-27",
+					"auto-1-6-cup-per-cookie-30-co-28",
+					"auto-line-29",
+					"auto-so-to-make-30-cookies-yo-30",
+					"auto-line-31",
+					"auto-line-32",
+					"auto-line-33",
+					"auto-problem-3-if-i-have-50-a-34",
+					"auto-answer-nowledge-cutoff-d-35",
+					"auto-today-date-03-september--36",
+					"auto-reasoning-mode-no-think-37",
+					"auto-line-38",
+					"auto-custom-instructions-39",
+					"auto-line-40",
+					"auto-you-are-a-helpful-ai-ass-41",
+					"auto-line-42",
+					"auto-user-43",
+					"auto-if-i-have-50-and-spend-1-44",
+					"auto-assistant-45",
+					"auto-think-46",
+					"auto-line-47",
+					"auto-think-48",
+					"auto-to-find-out-how-much-mon-49",
+					"auto-line-50",
+					"auto-first-calculate-the-tota-51",
+					"auto-18-75-lunch-12-30-book-3-52",
+					"auto-line-53",
+					"auto-now-subtract-the-total-a-54",
+					"auto-50-initial-amount-31-05--55",
+					"auto-line-56",
+					"auto-so-you-have-18-95-left-57",
+					"auto-line-58",
+					"auto-line-59",
+					"auto-line-60",
+					"auto-thinking-prompt-think-61",
+					"auto-problem-1-what-is-15-24--62",
+					"auto-answer-nowledge-cutoff-d-63",
+					"auto-today-date-03-september--64",
+					"auto-reasoning-mode-think-65",
+					"auto-line-66",
+					"auto-custom-instructions-67",
+					"auto-line-68",
+					"auto-you-are-a-helpful-ai-ass-69",
+					"auto-line-70",
+					"auto-user-71",
+					"auto-what-is-15-24-show-your--72",
+					"auto-assistant-73",
+					"auto-think-74",
+					"auto-okay-let-s-see-i-need-to-75",
+					"auto-line-76",
+					"auto-first-the-standard-way-l-77",
+					"auto-line-78",
+					"auto-starting-with-15-times-2-79",
+					"auto-line-80",
+					"auto-now-15-times-4-let-me-ca-81",
+					"auto-line-82",
+					"auto-line-83",
+					"auto-line-84",
+					"auto-problem-2-a-recipe-calls-85",
+					"auto-answer-nowledge-cutoff-d-86",
+					"auto-today-date-03-september--87",
+					"auto-reasoning-mode-think-88",
+					"auto-line-89",
+					"auto-custom-instructions-90",
+					"auto-line-91",
+					"auto-you-are-a-helpful-ai-ass-92",
+					"auto-line-93",
+					"auto-user-94",
+					"auto-a-recipe-calls-for-2-cup-95",
+					"auto-assistant-96",
+					"auto-think-97",
+					"auto-okay-so-i-need-to-figure-98",
+					"auto-line-99",
+					"auto-first-maybe-i-should-det-100",
+					"auto-line-101",
+					"auto-line-102",
+					"auto-line-103",
+					"auto-problem-3-if-i-have-50-a-104",
+					"auto-answer-nowledge-cutoff-d-105",
+					"auto-today-date-03-september--106",
+					"auto-reasoning-mode-think-107",
+					"auto-line-108",
+					"auto-custom-instructions-109",
+					"auto-line-110",
+					"auto-you-are-a-helpful-ai-ass-111",
+					"auto-line-112",
+					"auto-user-113",
+					"auto-if-i-have-50-and-spend-1-114",
+					"auto-assistant-115",
+					"auto-think-116",
+					"auto-okay-let-s-see-the-probl-117",
+					"auto-line-118",
+					"auto-first-i-should-add-up-th-119",
+					"auto-line-120",
+					"auto-starting-with-the-dollar-121",
+					"auto-line-122",
+					"auto-line-123"
+				],
+				"state": {
+					"auto-line-0": {
+						"parts": {
+							"auto-line-0-empty": true
+						},
+						"entering": true
+					},
+					"auto-so-15-24-360-1": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-2": {
+						"parts": {
+							"auto-line-2-empty": true
+						},
+						"entering": true
+					},
+					"auto-line-3": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-4": {
+						"parts": {
+							"auto-line-4-empty": true
+						},
+						"entering": true
+					},
+					"auto-problem-2-a-recipe-calls-5": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-answer-nowledge-cutoff-d-6": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-today-date-03-september--7": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-reasoning-mode-no-think-8": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-9": {
+						"parts": {
+							"auto-line-9-empty": true
+						},
+						"entering": true
+					},
+					"auto-custom-instructions-10": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-11": {
+						"parts": {
+							"auto-line-11-empty": true
+						},
+						"entering": true
+					},
+					"auto-you-are-a-helpful-ai-ass-12": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-13": {
+						"parts": {
+							"auto-line-13-empty": true
+						},
+						"entering": true
+					},
+					"auto-user-14": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-a-recipe-calls-for-2-cup-15": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-assistant-16": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-think-17": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-18": {
+						"parts": {
+							"auto-line-18-empty": true
+						},
+						"entering": true
+					},
+					"auto-think-19": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-to-solve-this-problem-we-20": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-21": {
+						"parts": {
+							"auto-line-21-empty": true
+						},
+						"entering": true
+					},
+					"auto-first-let-s-find-out-how-22": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-23": {
+						"parts": {
+							"auto-line-23-empty": true
+						},
+						"entering": true
+					},
+					"auto-2-cups-12-cookies-1-6-cu-24": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-25": {
+						"parts": {
+							"auto-line-25-empty": true
+						},
+						"entering": true
+					},
+					"auto-now-that-we-know-how-muc-26": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-27": {
+						"parts": {
+							"auto-line-27-empty": true
+						},
+						"entering": true
+					},
+					"auto-1-6-cup-per-cookie-30-co-28": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-29": {
+						"parts": {
+							"auto-line-29-empty": true
+						},
+						"entering": true
+					},
+					"auto-so-to-make-30-cookies-yo-30": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-31": {
+						"parts": {
+							"auto-line-31-empty": true
+						},
+						"entering": true
+					},
+					"auto-line-32": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-33": {
+						"parts": {
+							"auto-line-33-empty": true
+						},
+						"entering": true
+					},
+					"auto-problem-3-if-i-have-50-a-34": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-answer-nowledge-cutoff-d-35": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-today-date-03-september--36": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-reasoning-mode-no-think-37": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-38": {
+						"parts": {
+							"auto-line-38-empty": true
+						},
+						"entering": true
+					},
+					"auto-custom-instructions-39": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-40": {
+						"parts": {
+							"auto-line-40-empty": true
+						},
+						"entering": true
+					},
+					"auto-you-are-a-helpful-ai-ass-41": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-42": {
+						"parts": {
+							"auto-line-42-empty": true
+						},
+						"entering": true
+					},
+					"auto-user-43": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-if-i-have-50-and-spend-1-44": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-assistant-45": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-think-46": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-47": {
+						"parts": {
+							"auto-line-47-empty": true
+						},
+						"entering": true
+					},
+					"auto-think-48": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-to-find-out-how-much-mon-49": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-50": {
+						"parts": {
+							"auto-line-50-empty": true
+						},
+						"entering": true
+					},
+					"auto-first-calculate-the-tota-51": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-18-75-lunch-12-30-book-3-52": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-53": {
+						"parts": {
+							"auto-line-53-empty": true
+						},
+						"entering": true
+					},
+					"auto-now-subtract-the-total-a-54": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-50-initial-amount-31-05--55": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-56": {
+						"parts": {
+							"auto-line-56-empty": true
+						},
+						"entering": true
+					},
+					"auto-so-you-have-18-95-left-57": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-58": {
+						"parts": {
+							"auto-line-58-empty": true
+						},
+						"entering": true
+					},
+					"auto-line-59": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-60": {
+						"parts": {
+							"auto-line-60-empty": true
+						},
+						"entering": true
+					},
+					"auto-thinking-prompt-think-61": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-problem-1-what-is-15-24--62": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-answer-nowledge-cutoff-d-63": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-today-date-03-september--64": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-reasoning-mode-think-65": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-66": {
+						"parts": {
+							"auto-line-66-empty": true
+						},
+						"entering": true
+					},
+					"auto-custom-instructions-67": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-68": {
+						"parts": {
+							"auto-line-68-empty": true
+						},
+						"entering": true
+					},
+					"auto-you-are-a-helpful-ai-ass-69": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-70": {
+						"parts": {
+							"auto-line-70-empty": true
+						},
+						"entering": true
+					},
+					"auto-user-71": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-what-is-15-24-show-your--72": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-assistant-73": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-think-74": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-okay-let-s-see-i-need-to-75": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-76": {
+						"parts": {
+							"auto-line-76-empty": true
+						},
+						"entering": true
+					},
+					"auto-first-the-standard-way-l-77": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-78": {
+						"parts": {
+							"auto-line-78-empty": true
+						},
+						"entering": true
+					},
+					"auto-starting-with-15-times-2-79": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-80": {
+						"parts": {
+							"auto-line-80-empty": true
+						},
+						"entering": true
+					},
+					"auto-now-15-times-4-let-me-ca-81": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-82": {
+						"parts": {
+							"auto-line-82-empty": true
+						},
+						"entering": true
+					},
+					"auto-line-83": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-84": {
+						"parts": {
+							"auto-line-84-empty": true
+						},
+						"entering": true
+					},
+					"auto-problem-2-a-recipe-calls-85": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-answer-nowledge-cutoff-d-86": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-today-date-03-september--87": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-reasoning-mode-think-88": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-89": {
+						"parts": {
+							"auto-line-89-empty": true
+						},
+						"entering": true
+					},
+					"auto-custom-instructions-90": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-91": {
+						"parts": {
+							"auto-line-91-empty": true
+						},
+						"entering": true
+					},
+					"auto-you-are-a-helpful-ai-ass-92": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-93": {
+						"parts": {
+							"auto-line-93-empty": true
+						},
+						"entering": true
+					},
+					"auto-user-94": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-a-recipe-calls-for-2-cup-95": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-assistant-96": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-think-97": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-okay-so-i-need-to-figure-98": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-99": {
+						"parts": {
+							"auto-line-99-empty": true
+						},
+						"entering": true
+					},
+					"auto-first-maybe-i-should-det-100": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-101": {
+						"parts": {
+							"auto-line-101-empty": true
+						},
+						"entering": true
+					},
+					"auto-line-102": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-103": {
+						"parts": {
+							"auto-line-103-empty": true
+						},
+						"entering": true
+					},
+					"auto-problem-3-if-i-have-50-a-104": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-answer-nowledge-cutoff-d-105": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-today-date-03-september--106": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-reasoning-mode-think-107": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-108": {
+						"parts": {
+							"auto-line-108-empty": true
+						},
+						"entering": true
+					},
+					"auto-custom-instructions-109": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-110": {
+						"parts": {
+							"auto-line-110-empty": true
+						},
+						"entering": true
+					},
+					"auto-you-are-a-helpful-ai-ass-111": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-112": {
+						"parts": {
+							"auto-line-112-empty": true
+						},
+						"entering": true
+					},
+					"auto-user-113": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-if-i-have-50-and-spend-1-114": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-assistant-115": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-think-116": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-okay-let-s-see-the-probl-117": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-118": {
+						"parts": {
+							"auto-line-118-empty": true
+						},
+						"entering": true
+					},
+					"auto-first-i-should-add-up-th-119": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-120": {
+						"parts": {
+							"auto-line-120-empty": true
+						},
+						"entering": true
+					},
+					"auto-starting-with-the-dollar-121": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-122": {
+						"parts": {
+							"auto-line-122-empty": true
+						},
+						"entering": true
+					},
+					"auto-line-123": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 12
+	},
+	"groupId": "practical-exercises",
+	"groupTitle": "Practical Exercises",
+	"isFirstInGroup": false,
+	"audioFile": "practical-exercises-15.6703425e.webm"
+}

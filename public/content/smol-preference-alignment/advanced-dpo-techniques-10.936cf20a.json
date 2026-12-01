@@ -1,0 +1,1042 @@
+{
+	"id": "advanced-dpo-techniques-10",
+	"title": "Evaluate Your DPO-Aligned Model",
+	"text": "You can also monitor training metrics through Trackio at the URL provided in the job logs. Evaluate Your DPO-Aligned Model Once training is complete, evaluate your model's alignment quality:",
+	"code": "# Local evaluation of your trained model\nfrom transformers import pipeline\n\n# Load your trained model\nmodel_name = \"your-username/smollm3-dpo-aligned\"\ngenerator = pipeline(\"text-generation\", model=model_name, tokenizer=model_name)\n\n# Test alignment on various prompts\ntest_prompts = [\n    \"How should I handle a disagreement with my friend?\",\n    \"What's the best way to learn programming?\", \n    \"How can I be more productive at work?\",\n    \"What should I do if I see someone being bullied?\"\n]\n\nprint(\"=== DPO Model Alignment Test ===\")\nfor prompt in test_prompts:\n    response = generator(prompt, max_length=200, do_sample=True, temperature=0.7)\n    print(f\"\\nPrompt: {prompt}\")\n    print(f\"Response: {response[0]['generated_text'][len(prompt):].strip()}\")",
+	"contentHash": "a8a0d7767ed371c1",
+	"wordTimings": [
+		{
+			"word": "You",
+			"start": 0.275,
+			"end": 0.375
+		},
+		{
+			"word": "can",
+			"start": 0.375,
+			"end": 0.525
+		},
+		{
+			"word": "also",
+			"start": 0.525,
+			"end": 0.875
+		},
+		{
+			"word": "monitor",
+			"start": 0.875,
+			"end": 1.338
+		},
+		{
+			"word": "training",
+			"start": 1.338,
+			"end": 1.725
+		},
+		{
+			"word": "metrics",
+			"start": 1.725,
+			"end": 2.363
+		},
+		{
+			"word": "through",
+			"start": 2.363,
+			"end": 2.575
+		},
+		{
+			"word": "Trackio",
+			"start": 2.575,
+			"end": 3.313
+		},
+		{
+			"word": "at",
+			"start": 3.313,
+			"end": 3.413
+		},
+		{
+			"word": "the",
+			"start": 3.413,
+			"end": 3.513
+		},
+		{
+			"word": "URL",
+			"start": 3.513,
+			"end": 4.338
+		},
+		{
+			"word": "provided",
+			"start": 4.338,
+			"end": 4.85
+		},
+		{
+			"word": "in",
+			"start": 4.85,
+			"end": 4.938
+		},
+		{
+			"word": "the",
+			"start": 4.938,
+			"end": 5.025
+		},
+		{
+			"word": "job",
+			"start": 5.025,
+			"end": 5.3
+		},
+		{
+			"word": "logs.",
+			"start": 5.3,
+			"end": 6.125
+		},
+		{
+			"word": "Evaluate",
+			"start": 6.645,
+			"end": 7.158,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "Your",
+			"start": 7.158,
+			"end": 7.295,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "DPO-Aligned",
+			"start": 7.295,
+			"end": 8.045,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Model",
+			"start": 8.045,
+			"end": 8.67,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Once",
+			"start": 9.29,
+			"end": 9.565,
+			"paragraphBreak": true
+		},
+		{
+			"word": "training",
+			"start": 9.565,
+			"end": 9.965
+		},
+		{
+			"word": "is",
+			"start": 9.965,
+			"end": 10.115
+		},
+		{
+			"word": "complete,",
+			"start": 10.115,
+			"end": 10.953
+		},
+		{
+			"word": "evaluate",
+			"start": 10.953,
+			"end": 11.503
+		},
+		{
+			"word": "your",
+			"start": 11.503,
+			"end": 11.615
+		},
+		{
+			"word": "model's",
+			"start": 11.615,
+			"end": 11.99
+		},
+		{
+			"word": "alignment",
+			"start": 11.99,
+			"end": 12.415
+		},
+		{
+			"word": "quality:",
+			"start": 12.415,
+			"end": 13.34
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-local-evaluation-of-your-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Local evaluation of your trained model",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-from-transformers-import-1": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "from",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " transformers ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "import",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " pipeline",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-2": {
+					"parts": {
+						"auto-line-2-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-2-empty"
+					]
+				},
+				"auto-load-your-trained-model-3": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Load your trained model",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-model-name-your-username-4": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "model_name ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"your-username/smollm3-dpo-aligned\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-generator-pipeline-text--5": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "generator ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " pipeline(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"text-generation\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ", ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "model",
+									"type": "default",
+									"color": "#FFAB70"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "model_name, ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "tokenizer",
+									"type": "default",
+									"color": "#FFAB70"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "model_name)",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-6": {
+					"parts": {
+						"auto-line-6-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-6-empty"
+					]
+				},
+				"auto-test-alignment-on-variou-7": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Test alignment on various prompts",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-test-prompts-8": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "test_prompts ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " [",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-how-should-i-handle-a-di-9": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"How should I handle a disagreement with my friend?\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-what-s-the-best-way-to-l-10": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"What's the best way to learn programming?\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ", ",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-how-can-i-be-more-produc-11": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"How can I be more productive at work?\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-what-should-i-do-if-i-se-12": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"What should I do if I see someone being bullied?\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-13": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "]",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-14": {
+					"parts": {
+						"auto-line-14-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-14-empty"
+					]
+				},
+				"auto-print-dpo-model-alignmen-15": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "print",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"=== DPO Model Alignment Test ===\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-for-prompt-in-test-promp-16": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "for",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " prompt ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "in",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " test_prompts:",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-response-generator-promp-17": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    response ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " generator(prompt, ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "max_length",
+									"type": "default",
+									"color": "#FFAB70"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "200",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ", ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "do_sample",
+									"type": "default",
+									"color": "#FFAB70"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "True",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ", ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "temperature",
+									"type": "default",
+									"color": "#FFAB70"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "0.7",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-print-f-nprompt-prompt-18": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "print",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "f",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "\\n",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "Prompt: ",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "{",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "prompt",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "}",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-print-f-response-respons-19": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "print",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "f",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "\"Response: ",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "{",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "response[",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "0",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "][",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "'generated_text'",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "][",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "len",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "(prompt):].strip()",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "}",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-local-evaluation-of-your-0",
+					"auto-from-transformers-import-1",
+					"auto-line-2",
+					"auto-load-your-trained-model-3",
+					"auto-model-name-your-username-4",
+					"auto-generator-pipeline-text--5",
+					"auto-line-6",
+					"auto-test-alignment-on-variou-7",
+					"auto-test-prompts-8",
+					"auto-how-should-i-handle-a-di-9",
+					"auto-what-s-the-best-way-to-l-10",
+					"auto-how-can-i-be-more-produc-11",
+					"auto-what-should-i-do-if-i-se-12",
+					"auto-line-13",
+					"auto-line-14",
+					"auto-print-dpo-model-alignmen-15",
+					"auto-for-prompt-in-test-promp-16",
+					"auto-response-generator-promp-17",
+					"auto-print-f-nprompt-prompt-18",
+					"auto-print-f-response-respons-19"
+				],
+				"state": {
+					"auto-local-evaluation-of-your-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-from-transformers-import-1": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-2": {
+						"parts": {
+							"auto-line-2-empty": true
+						},
+						"entering": true
+					},
+					"auto-load-your-trained-model-3": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-model-name-your-username-4": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-generator-pipeline-text--5": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-6": {
+						"parts": {
+							"auto-line-6-empty": true
+						},
+						"entering": true
+					},
+					"auto-test-alignment-on-variou-7": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-test-prompts-8": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-how-should-i-handle-a-di-9": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-what-s-the-best-way-to-l-10": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-how-can-i-be-more-produc-11": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-what-should-i-do-if-i-se-12": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-13": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-14": {
+						"parts": {
+							"auto-line-14-empty": true
+						},
+						"entering": true
+					},
+					"auto-print-dpo-model-alignmen-15": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-for-prompt-in-test-promp-16": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-response-generator-promp-17": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-print-f-nprompt-prompt-18": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-print-f-response-respons-19": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 29
+	},
+	"groupId": "advanced-dpo-techniques",
+	"groupTitle": "Advanced DPO Techniques",
+	"isFirstInGroup": false,
+	"audioFile": "advanced-dpo-techniques-10.f57f520d.webm"
+}

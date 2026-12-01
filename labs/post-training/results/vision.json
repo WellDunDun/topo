@@ -1,0 +1,61 @@
+{
+  "track": "vision",
+  "model": "HuggingFaceTB/SmolVLM2-256M-Video-Instruct",
+  "revision": "9cda5c165b28c68a52e9bb542d2b89f0f6963709",
+  "seed": 42,
+  "steps": 24,
+  "backend": "mps",
+  "python": "3.12.11",
+  "seconds": 5.5,
+  "trainingLoss": 0.2485904892285665,
+  "predictions": [
+    {
+      "id": "chart-01",
+      "expected": "orange",
+      "baseline": " Blue",
+      "tuned": " orange"
+    },
+    {
+      "id": "chart-02",
+      "expected": "blue",
+      "baseline": " Blue",
+      "tuned": " blue"
+    },
+    {
+      "id": "chart-03",
+      "expected": "orange",
+      "baseline": " Blue",
+      "tuned": " orange"
+    },
+    {
+      "id": "chart-04",
+      "expected": "blue",
+      "baseline": " Blue",
+      "tuned": " orange"
+    },
+    {
+      "id": "chart-05",
+      "expected": "blue",
+      "baseline": " Blue",
+      "tuned": " blue"
+    },
+    {
+      "id": "chart-06",
+      "expected": "orange",
+      "baseline": " Blue",
+      "tuned": " orange"
+    },
+    {
+      "id": "chart-07",
+      "expected": "orange",
+      "baseline": " Blue",
+      "tuned": " orange"
+    },
+    {
+      "id": "chart-08",
+      "expected": "blue",
+      "baseline": " Blue",
+      "tuned": " orange"
+    }
+  ]
+}

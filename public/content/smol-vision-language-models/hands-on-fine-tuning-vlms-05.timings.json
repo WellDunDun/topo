@@ -1,0 +1,217 @@
+{
+	"wordTimings": [
+		{
+			"index": 0,
+			"word": "3.",
+			"start": 0.3,
+			"end": 0.813
+		},
+		{
+			"index": 1,
+			"word": "Load",
+			"start": 0.813,
+			"end": 1.063
+		},
+		{
+			"index": 2,
+			"word": "the",
+			"start": 1.063,
+			"end": 1.15
+		},
+		{
+			"index": 3,
+			"word": "model",
+			"start": 1.15,
+			"end": 1.525
+		},
+		{
+			"index": 4,
+			"word": "and",
+			"start": 1.525,
+			"end": 1.65
+		},
+		{
+			"index": 5,
+			"word": "processor",
+			"start": 1.65,
+			"end": 2.5
+		},
+		{
+			"index": 6,
+			"word": "Finally,",
+			"start": 3.17,
+			"end": 3.77
+		},
+		{
+			"index": 7,
+			"word": "we",
+			"start": 3.77,
+			"end": 3.92
+		},
+		{
+			"index": 8,
+			"word": "load",
+			"start": 3.92,
+			"end": 4.133
+		},
+		{
+			"index": 9,
+			"word": "the",
+			"start": 4.133,
+			"end": 4.22
+		},
+		{
+			"index": 10,
+			"word": "HuggingFaceTB/SmolVLM2-2.2B-Instruct",
+			"start": 4.22,
+			"end": 9.545
+		},
+		{
+			"index": 11,
+			"word": "model.",
+			"start": 9.545,
+			"end": 10.558
+		},
+		{
+			"index": 12,
+			"word": "The",
+			"start": 10.558,
+			"end": 10.72
+		},
+		{
+			"index": 13,
+			"word": "AutoProcessor",
+			"start": 10.72,
+			"end": 11.57
+		},
+		{
+			"index": 14,
+			"word": "is",
+			"start": 11.57,
+			"end": 11.72
+		},
+		{
+			"index": 15,
+			"word": "also",
+			"start": 11.72,
+			"end": 12.12
+		},
+		{
+			"index": 16,
+			"word": "initialized",
+			"start": 12.12,
+			"end": 12.745
+		},
+		{
+			"index": 17,
+			"word": "here",
+			"start": 12.745,
+			"end": 13.308
+		},
+		{
+			"index": 18,
+			"word": "—",
+			"start": 13.308,
+			"end": 13.395
+		},
+		{
+			"index": 19,
+			"word": "it",
+			"start": 13.395,
+			"end": 13.483
+		},
+		{
+			"index": 20,
+			"word": "ensures",
+			"start": 13.483,
+			"end": 14.02
+		},
+		{
+			"index": 21,
+			"word": "that",
+			"start": 14.02,
+			"end": 14.17
+		},
+		{
+			"index": 22,
+			"word": "both",
+			"start": 14.17,
+			"end": 14.433
+		},
+		{
+			"index": 23,
+			"word": "text",
+			"start": 14.433,
+			"end": 14.945
+		},
+		{
+			"index": 24,
+			"word": "and",
+			"start": 14.945,
+			"end": 15.12
+		},
+		{
+			"index": 25,
+			"word": "images",
+			"start": 15.12,
+			"end": 15.57
+		},
+		{
+			"index": 26,
+			"word": "are",
+			"start": 15.57,
+			"end": 15.67
+		},
+		{
+			"index": 27,
+			"word": "preprocessed",
+			"start": 15.67,
+			"end": 16.37
+		},
+		{
+			"index": 28,
+			"word": "correctly",
+			"start": 16.37,
+			"end": 17.133
+		},
+		{
+			"index": 29,
+			"word": "before",
+			"start": 17.133,
+			"end": 17.47
+		},
+		{
+			"index": 30,
+			"word": "being",
+			"start": 17.47,
+			"end": 17.758
+		},
+		{
+			"index": 31,
+			"word": "passed",
+			"start": 17.758,
+			"end": 18.145
+		},
+		{
+			"index": 32,
+			"word": "to",
+			"start": 18.145,
+			"end": 18.233
+		},
+		{
+			"index": 33,
+			"word": "the",
+			"start": 18.233,
+			"end": 18.32
+		},
+		{
+			"index": 34,
+			"word": "model.",
+			"start": 18.32,
+			"end": 19.145
+		}
+	],
+	"textHash": "316fbbfba9992e61",
+	"wordCount": 35,
+	"source": "generated"
+}

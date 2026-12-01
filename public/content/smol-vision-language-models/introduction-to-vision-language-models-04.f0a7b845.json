@@ -1,0 +1,972 @@
+{
+	"id": "introduction-to-vision-language-models-04",
+	"title": "What You'll Build",
+	"text": "What You'll Build By the end of this module, you will: Learn how to use VLMs with the 🤗 transformers library Understand chat templates and conversation formatting for VLMs Fine-tune SmolVLM on your own dataset Run both programmatic and CLI-based training workflows Let's dive into the fascinating world of Vision Language Models! References Vision Language Models (Better, Faster, Stronger) Fine-Tuning a Vision Language Model (Qwen2-VL-7B) with the Hugging Face Ecosystem (TRL) Fine-tuning SmolVLM with TRL on a consumer GPU Fine-tuning SmolVLM using direct preference optimization (DPO) with TRL on a consumer GPU Fine tuning a VLM for Object Detection Grounding using TRL Fine-Tuning a Vision Language Model with TRL using MPO Post training a VLM for reasoning with GRPO using TRL Preference Optimization for Vision Language Models with TRL Vision Language Models Explained SmolVLM - small yet mighty Vision Language Model SmolVLM2-2.2B-Instruct CLIP: Learning Transferable Visual Models from Natural Language Supervision Align Before Fuse: Vision and Language Representation Learning with Momentum Distillation Object Understanding with Vision Language Models Space",
+	"code": "",
+	"resources": [
+		{
+			"label": "Vision Language Models (Better, Faster, Stronger)",
+			"url": "https://huggingface.co/blog/vlms-2025"
+		},
+		{
+			"label": "Fine-Tuning a Vision Language Model (Qwen2-VL-7B) with the Hugging Face Ecosystem (TRL)",
+			"url": "https://huggingface.co/learn/cookbook/fine_tuning_vlm_trl"
+		},
+		{
+			"label": "Fine-tuning SmolVLM with TRL on a consumer GPU",
+			"url": "https://huggingface.co/learn/cookbook/fine_tuning_smol_vlm_sft_trl"
+		},
+		{
+			"label": "Fine-tuning SmolVLM using direct preference optimization (DPO) with TRL on a consumer GPU",
+			"url": "https://huggingface.co/learn/cookbook/fine_tuning_vlm_dpo_smolvlm_instruct"
+		},
+		{
+			"label": "Fine tuning a VLM for Object Detection Grounding using TRL",
+			"url": "https://huggingface.co/learn/cookbook/fine_tuning_vlm_object_detection_grounding"
+		},
+		{
+			"label": "Fine-Tuning a Vision Language Model with TRL using MPO",
+			"url": "https://huggingface.co/learn/cookbook/fine_tuning_vlm_mpo"
+		},
+		{
+			"label": "Post training a VLM for reasoning with GRPO using TRL",
+			"url": "https://huggingface.co/learn/cookbook/fine_tuning_vlm_grpo_trl"
+		},
+		{
+			"label": "Preference Optimization for Vision Language Models with TRL",
+			"url": "https://huggingface.co/blog/dpo_vlm"
+		},
+		{
+			"label": "Vision Language Models Explained",
+			"url": "https://huggingface.co/blog/vlms"
+		},
+		{
+			"label": "SmolVLM - small yet mighty Vision Language Model",
+			"url": "https://huggingface.co/blog/smolvlm"
+		},
+		{
+			"label": "SmolVLM2-2.2B-Instruct",
+			"url": "https://huggingface.co/HuggingFaceTB/SmolVLM2-2.2B-Instruct"
+		},
+		{
+			"label": "CLIP: Learning Transferable Visual Models from Natural Language Supervision",
+			"url": "https://huggingface.co/papers/2103.00020"
+		},
+		{
+			"label": "Align Before Fuse: Vision and Language Representation Learning with Momentum Distillation",
+			"url": "https://huggingface.co/papers/2107.07651"
+		},
+		{
+			"label": "Object Understanding with Vision Language Models Space",
+			"url": "https://huggingface.co/spaces/sergiopaniego/vlm_object_understanding"
+		}
+	],
+	"contentHash": "3d8ff8036de2963b",
+	"wordTimings": [
+		{
+			"word": "What",
+			"start": 0.325,
+			"end": 0.438,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "You'll",
+			"start": 0.438,
+			"end": 0.575,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Build",
+			"start": 0.575,
+			"end": 1.2,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "By",
+			"start": 1.845,
+			"end": 2.007,
+			"paragraphBreak": true
+		},
+		{
+			"word": "the",
+			"start": 2.007,
+			"end": 2.145
+		},
+		{
+			"word": "end",
+			"start": 2.145,
+			"end": 2.308
+		},
+		{
+			"word": "of",
+			"start": 2.308,
+			"end": 2.383
+		},
+		{
+			"word": "this",
+			"start": 2.383,
+			"end": 2.545
+		},
+		{
+			"word": "module,",
+			"start": 2.545,
+			"end": 3.095
+		},
+		{
+			"word": "you",
+			"start": 3.095,
+			"end": 3.245
+		},
+		{
+			"word": "will:",
+			"start": 3.245,
+			"end": 3.945
+		},
+		{
+			"word": "Learn",
+			"start": 4.465,
+			"end": 4.765,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "how",
+			"start": 4.765,
+			"end": 4.903
+		},
+		{
+			"word": "to",
+			"start": 4.903,
+			"end": 4.99
+		},
+		{
+			"word": "use",
+			"start": 4.99,
+			"end": 5.252
+		},
+		{
+			"word": "VLMs",
+			"start": 5.252,
+			"end": 6.252
+		},
+		{
+			"word": "with",
+			"start": 6.252,
+			"end": 6.377
+		},
+		{
+			"word": "the",
+			"start": 6.377,
+			"end": 6.465
+		},
+		{
+			"word": "🤗",
+			"start": 6.465,
+			"end": 6.465
+		},
+		{
+			"word": "transformers",
+			"start": 6.465,
+			"end": 7.165
+		},
+		{
+			"word": "library",
+			"start": 7.165,
+			"end": 8.015
+		},
+		{
+			"word": "Understand",
+			"start": 8.61,
+			"end": 9.223,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "chat",
+			"start": 9.223,
+			"end": 9.485
+		},
+		{
+			"word": "templates",
+			"start": 9.485,
+			"end": 9.985
+		},
+		{
+			"word": "and",
+			"start": 9.985,
+			"end": 10.11
+		},
+		{
+			"word": "conversation",
+			"start": 10.11,
+			"end": 11.173
+		},
+		{
+			"word": "formatting",
+			"start": 11.173,
+			"end": 11.735
+		},
+		{
+			"word": "for",
+			"start": 11.735,
+			"end": 11.86
+		},
+		{
+			"word": "VLMs",
+			"start": 11.86,
+			"end": 12.76
+		},
+		{
+			"word": "Fine-tune",
+			"start": 13.405,
+			"end": 13.88,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "SmolVLM",
+			"start": 13.88,
+			"end": 14.718
+		},
+		{
+			"word": "on",
+			"start": 14.718,
+			"end": 14.818
+		},
+		{
+			"word": "your",
+			"start": 14.818,
+			"end": 14.955
+		},
+		{
+			"word": "own",
+			"start": 14.955,
+			"end": 15.205
+		},
+		{
+			"word": "dataset",
+			"start": 15.205,
+			"end": 16.005
+		},
+		{
+			"word": "Run",
+			"start": 16.65,
+			"end": 16.875,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "both",
+			"start": 16.875,
+			"end": 17.125
+		},
+		{
+			"word": "programmatic",
+			"start": 17.125,
+			"end": 18.05
+		},
+		{
+			"word": "and",
+			"start": 18.05,
+			"end": 18.238
+		},
+		{
+			"word": "CLI-based",
+			"start": 18.238,
+			"end": 18.9
+		},
+		{
+			"word": "training",
+			"start": 18.9,
+			"end": 19.25
+		},
+		{
+			"word": "workflows",
+			"start": 19.25,
+			"end": 20.1
+		},
+		{
+			"word": "Let's",
+			"start": 20.745,
+			"end": 21.02,
+			"paragraphBreak": true
+		},
+		{
+			"word": "dive",
+			"start": 21.02,
+			"end": 21.383
+		},
+		{
+			"word": "into",
+			"start": 21.383,
+			"end": 21.558
+		},
+		{
+			"word": "the",
+			"start": 21.558,
+			"end": 21.695
+		},
+		{
+			"word": "fascinating",
+			"start": 21.695,
+			"end": 22.42
+		},
+		{
+			"word": "world",
+			"start": 22.42,
+			"end": 22.708
+		},
+		{
+			"word": "of",
+			"start": 22.708,
+			"end": 22.795
+		},
+		{
+			"word": "Vision",
+			"start": 22.795,
+			"end": 23.145
+		},
+		{
+			"word": "Language",
+			"start": 23.145,
+			"end": 23.52
+		},
+		{
+			"word": "Models!",
+			"start": 23.52,
+			"end": 24.42
+		},
+		{
+			"word": "References",
+			"start": 25.04,
+			"end": 26.09,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "Vision",
+			"start": 26.76,
+			"end": 27.035,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Language",
+			"start": 27.035,
+			"end": 27.435
+		},
+		{
+			"word": "Models",
+			"start": 27.435,
+			"end": 27.985
+		},
+		{
+			"word": "(Better,",
+			"start": 27.985,
+			"end": 28.535
+		},
+		{
+			"word": "Faster,",
+			"start": 28.535,
+			"end": 29.085
+		},
+		{
+			"word": "Stronger)",
+			"start": 29.085,
+			"end": 30.035
+		},
+		{
+			"word": "Fine-Tuning",
+			"start": 30.555,
+			"end": 31.18,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "a",
+			"start": 31.18,
+			"end": 31.28
+		},
+		{
+			"word": "Vision",
+			"start": 31.28,
+			"end": 31.58
+		},
+		{
+			"word": "Language",
+			"start": 31.58,
+			"end": 31.955
+		},
+		{
+			"word": "Model",
+			"start": 31.955,
+			"end": 32.493
+		},
+		{
+			"word": "(Qwen2-VL-7B)",
+			"start": 32.493,
+			"end": 34.58
+		},
+		{
+			"word": "with",
+			"start": 34.58,
+			"end": 34.692
+		},
+		{
+			"word": "the",
+			"start": 34.692,
+			"end": 34.78
+		},
+		{
+			"word": "Hugging",
+			"start": 34.78,
+			"end": 35.13
+		},
+		{
+			"word": "Face",
+			"start": 35.13,
+			"end": 35.455
+		},
+		{
+			"word": "Ecosystem",
+			"start": 35.455,
+			"end": 36.317
+		},
+		{
+			"word": "(TRL)",
+			"start": 36.317,
+			"end": 37.405
+		},
+		{
+			"word": "Fine-tuning",
+			"start": 37.9,
+			"end": 38.475,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "SmolVLM",
+			"start": 38.475,
+			"end": 39.3
+		},
+		{
+			"word": "with",
+			"start": 39.3,
+			"end": 39.488
+		},
+		{
+			"word": "TRL",
+			"start": 39.488,
+			"end": 40.2
+		},
+		{
+			"word": "on",
+			"start": 40.2,
+			"end": 40.313
+		},
+		{
+			"word": "a",
+			"start": 40.313,
+			"end": 40.375
+		},
+		{
+			"word": "consumer",
+			"start": 40.375,
+			"end": 40.938
+		},
+		{
+			"word": "GPU",
+			"start": 40.938,
+			"end": 41.8
+		},
+		{
+			"word": "Fine-tuning",
+			"start": 42.545,
+			"end": 43.133,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "SmolVLM",
+			"start": 43.133,
+			"end": 44.158
+		},
+		{
+			"word": "using",
+			"start": 44.158,
+			"end": 44.47
+		},
+		{
+			"word": "direct",
+			"start": 44.47,
+			"end": 44.87
+		},
+		{
+			"word": "preference",
+			"start": 44.87,
+			"end": 45.27
+		},
+		{
+			"word": "optimization",
+			"start": 45.27,
+			"end": 46.37
+		},
+		{
+			"word": "(DPO)",
+			"start": 46.37,
+			"end": 47.495
+		},
+		{
+			"word": "with",
+			"start": 47.495,
+			"end": 47.708
+		},
+		{
+			"word": "TRL",
+			"start": 47.708,
+			"end": 48.395
+		},
+		{
+			"word": "on",
+			"start": 48.395,
+			"end": 48.508
+		},
+		{
+			"word": "a",
+			"start": 48.508,
+			"end": 48.57
+		},
+		{
+			"word": "consumer",
+			"start": 48.57,
+			"end": 49.158
+		},
+		{
+			"word": "GPU",
+			"start": 49.158,
+			"end": 50.045
+		},
+		{
+			"word": "Fine",
+			"start": 50.765,
+			"end": 51.065,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "tuning",
+			"start": 51.065,
+			"end": 51.39
+		},
+		{
+			"word": "a",
+			"start": 51.39,
+			"end": 51.503
+		},
+		{
+			"word": "VLM",
+			"start": 51.503,
+			"end": 52.09
+		},
+		{
+			"word": "for",
+			"start": 52.09,
+			"end": 52.253
+		},
+		{
+			"word": "Object",
+			"start": 52.253,
+			"end": 52.578
+		},
+		{
+			"word": "Detection",
+			"start": 52.578,
+			"end": 53.015
+		},
+		{
+			"word": "Grounding",
+			"start": 53.015,
+			"end": 53.79
+		},
+		{
+			"word": "using",
+			"start": 53.79,
+			"end": 54.128
+		},
+		{
+			"word": "TRL",
+			"start": 54.128,
+			"end": 54.99
+		},
+		{
+			"word": "Fine-Tuning",
+			"start": 55.585,
+			"end": 56.135,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "a",
+			"start": 56.135,
+			"end": 56.21
+		},
+		{
+			"word": "Vision",
+			"start": 56.21,
+			"end": 56.485
+		},
+		{
+			"word": "Language",
+			"start": 56.485,
+			"end": 56.835
+		},
+		{
+			"word": "Model",
+			"start": 56.835,
+			"end": 57.135
+		},
+		{
+			"word": "with",
+			"start": 57.135,
+			"end": 57.323
+		},
+		{
+			"word": "TRL",
+			"start": 57.323,
+			"end": 58.21
+		},
+		{
+			"word": "using",
+			"start": 58.21,
+			"end": 58.573
+		},
+		{
+			"word": "MPO",
+			"start": 58.573,
+			"end": 59.26
+		},
+		{
+			"word": "Post",
+			"start": 60.03,
+			"end": 60.33,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "training",
+			"start": 60.33,
+			"end": 60.68
+		},
+		{
+			"word": "a",
+			"start": 60.68,
+			"end": 60.755
+		},
+		{
+			"word": "VLM",
+			"start": 60.755,
+			"end": 61.28
+		},
+		{
+			"word": "for",
+			"start": 61.28,
+			"end": 61.405
+		},
+		{
+			"word": "reasoning",
+			"start": 61.405,
+			"end": 61.793
+		},
+		{
+			"word": "with",
+			"start": 61.793,
+			"end": 61.968
+		},
+		{
+			"word": "GRPO",
+			"start": 61.968,
+			"end": 63.03
+		},
+		{
+			"word": "using",
+			"start": 63.03,
+			"end": 63.368
+		},
+		{
+			"word": "TRL",
+			"start": 63.368,
+			"end": 64.205
+		},
+		{
+			"word": "Preference",
+			"start": 64.775,
+			"end": 65.225,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Optimization",
+			"start": 65.225,
+			"end": 66.325
+		},
+		{
+			"word": "for",
+			"start": 66.325,
+			"end": 66.475
+		},
+		{
+			"word": "Vision",
+			"start": 66.475,
+			"end": 66.775
+		},
+		{
+			"word": "Language",
+			"start": 66.775,
+			"end": 67.15
+		},
+		{
+			"word": "Models",
+			"start": 67.15,
+			"end": 67.625
+		},
+		{
+			"word": "with",
+			"start": 67.625,
+			"end": 67.813
+		},
+		{
+			"word": "TRL",
+			"start": 67.813,
+			"end": 68.65
+		},
+		{
+			"word": "Vision",
+			"start": 69.27,
+			"end": 69.57,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Language",
+			"start": 69.57,
+			"end": 69.97
+		},
+		{
+			"word": "Models",
+			"start": 69.97,
+			"end": 70.37
+		},
+		{
+			"word": "Explained",
+			"start": 70.37,
+			"end": 71.195
+		},
+		{
+			"word": "SmolVLM",
+			"start": 71.865,
+			"end": 72.965,
+			"paragraphBreak": true,
+			"listItem": true,
+			"suffix": ""
+		},
+		{
+			"word": "-",
+			"start": 72.984,
+			"end": 73.021
+		},
+		{
+			"word": "small",
+			"start": 73.04,
+			"end": 73.352
+		},
+		{
+			"word": "yet",
+			"start": 73.352,
+			"end": 73.602
+		},
+		{
+			"word": "mighty",
+			"start": 73.602,
+			"end": 73.878
+		},
+		{
+			"word": "Vision",
+			"start": 73.878,
+			"end": 74.203
+		},
+		{
+			"word": "Language",
+			"start": 74.203,
+			"end": 74.615
+		},
+		{
+			"word": "Model",
+			"start": 74.656,
+			"end": 75.069
+		},
+		{
+			"word": "SmolVLM2-2.2B-Instruct",
+			"start": 75.91,
+			"end": 78.785,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "CLIP:",
+			"start": 79.405,
+			"end": 79.917,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Learning",
+			"start": 79.917,
+			"end": 80.305
+		},
+		{
+			"word": "Transferable",
+			"start": 80.305,
+			"end": 81.03
+		},
+		{
+			"word": "Visual",
+			"start": 81.03,
+			"end": 81.38
+		},
+		{
+			"word": "Models",
+			"start": 81.38,
+			"end": 82.093
+		},
+		{
+			"word": "from",
+			"start": 82.093,
+			"end": 82.305
+		},
+		{
+			"word": "Natural",
+			"start": 82.305,
+			"end": 82.805
+		},
+		{
+			"word": "Language",
+			"start": 82.805,
+			"end": 83.268
+		},
+		{
+			"word": "Supervision",
+			"start": 83.268,
+			"end": 84.305
+		},
+		{
+			"word": "Align",
+			"start": 84.925,
+			"end": 85.325,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Before",
+			"start": 85.325,
+			"end": 85.713
+		},
+		{
+			"word": "Fuse:",
+			"start": 85.713,
+			"end": 86.675
+		},
+		{
+			"word": "Vision",
+			"start": 86.675,
+			"end": 87.163
+		},
+		{
+			"word": "and",
+			"start": 87.163,
+			"end": 87.3
+		},
+		{
+			"word": "Language",
+			"start": 87.3,
+			"end": 87.75
+		},
+		{
+			"word": "Representation",
+			"start": 87.75,
+			"end": 88.9
+		},
+		{
+			"word": "Learning",
+			"start": 88.9,
+			"end": 89.288
+		},
+		{
+			"word": "with",
+			"start": 89.288,
+			"end": 89.45
+		},
+		{
+			"word": "Momentum",
+			"start": 89.45,
+			"end": 90
+		},
+		{
+			"word": "Distillation",
+			"start": 90,
+			"end": 91
+		},
+		{
+			"word": "Object",
+			"start": 91.595,
+			"end": 91.958,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Understanding",
+			"start": 91.958,
+			"end": 92.67
+		},
+		{
+			"word": "with",
+			"start": 92.67,
+			"end": 92.845
+		},
+		{
+			"word": "Vision",
+			"start": 92.845,
+			"end": 93.12
+		},
+		{
+			"word": "Language",
+			"start": 93.12,
+			"end": 93.52
+		},
+		{
+			"word": "Models",
+			"start": 93.52,
+			"end": 93.908
+		},
+		{
+			"word": "Space",
+			"start": 93.908,
+			"end": 94.645
+		}
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 169
+	},
+	"groupId": "introduction-to-vision-language-models",
+	"groupTitle": "Introduction to Vision Language Models",
+	"isFirstInGroup": false,
+	"audioFile": "introduction-to-vision-language-models-04.8d1962c1.webm"
+}

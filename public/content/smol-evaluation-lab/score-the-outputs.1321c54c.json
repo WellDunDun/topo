@@ -1,0 +1,756 @@
+{
+	"id": "score-the-outputs",
+	"text": "Score the outputs Start with ticket one. Both answers choose billing, but the baseline wraps its answer in a Markdown code block. A service expecting raw JSON would reject it. Select Score all tickets. Check the strict score first. Then compare the row that removes one surrounding code fence. This second pass isolates some formatting errors so you can see how often each model picked the right route. Now open ticket eighteen. It asks about account access and a delivery. The baseline chose review inside its code block. The tuned model produces valid JSON and chooses access, which drops the delivery request. A higher aggregate score can still hide a regression. Find another mistake and decide whether you would ship the adapter. Pick a minimum review recall before deciding how many ambiguous tickets you can afford to send to the wrong team.",
+	"code": "",
+	"contentHash": "c0b4dbe19f5069ad",
+	"wordTimings": [
+		{
+			"word": "Score",
+			"start": 0.325,
+			"end": 0.563,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "the",
+			"start": 0.563,
+			"end": 0.675,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "outputs",
+			"start": 0.675,
+			"end": 1.4,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Start",
+			"start": 2.045,
+			"end": 2.308,
+			"paragraphBreak": true
+		},
+		{
+			"word": "with",
+			"start": 2.308,
+			"end": 2.445
+		},
+		{
+			"word": "ticket",
+			"start": 2.445,
+			"end": 2.72
+		},
+		{
+			"word": "one.",
+			"start": 2.72,
+			"end": 3.545
+		},
+		{
+			"word": "Both",
+			"start": 3.545,
+			"end": 3.833
+		},
+		{
+			"word": "answers",
+			"start": 3.833,
+			"end": 4.333
+		},
+		{
+			"word": "choose",
+			"start": 4.333,
+			"end": 4.645
+		},
+		{
+			"word": "billing,",
+			"start": 4.645,
+			"end": 5.32
+		},
+		{
+			"word": "but",
+			"start": 5.32,
+			"end": 5.458
+		},
+		{
+			"word": "the",
+			"start": 5.458,
+			"end": 5.545
+		},
+		{
+			"word": "baseline",
+			"start": 5.545,
+			"end": 6.133
+		},
+		{
+			"word": "wraps",
+			"start": 6.133,
+			"end": 6.458
+		},
+		{
+			"word": "its",
+			"start": 6.458,
+			"end": 6.595
+		},
+		{
+			"word": "answer",
+			"start": 6.595,
+			"end": 7.02
+		},
+		{
+			"word": "in",
+			"start": 7.02,
+			"end": 7.108
+		},
+		{
+			"word": "a",
+			"start": 7.108,
+			"end": 7.195
+		},
+		{
+			"word": "Markdown",
+			"start": 7.195,
+			"end": 7.745
+		},
+		{
+			"word": "code",
+			"start": 7.745,
+			"end": 8.045
+		},
+		{
+			"word": "block.",
+			"start": 8.045,
+			"end": 8.908
+		},
+		{
+			"word": "A",
+			"start": 8.908,
+			"end": 9.033
+		},
+		{
+			"word": "service",
+			"start": 9.033,
+			"end": 9.47
+		},
+		{
+			"word": "expecting",
+			"start": 9.47,
+			"end": 10.108
+		},
+		{
+			"word": "raw",
+			"start": 10.108,
+			"end": 10.407
+		},
+		{
+			"word": "JSON",
+			"start": 10.407,
+			"end": 11.22
+		},
+		{
+			"word": "would",
+			"start": 11.22,
+			"end": 11.37
+		},
+		{
+			"word": "reject",
+			"start": 11.37,
+			"end": 11.77
+		},
+		{
+			"word": "it.",
+			"start": 11.77,
+			"end": 12.345
+		},
+		{
+			"word": "Select",
+			"start": 12.865,
+			"end": 13.215,
+			"paragraphBreak": true
+		},
+		{
+			"word": "Score",
+			"start": 13.215,
+			"end": 13.565
+		},
+		{
+			"word": "all",
+			"start": 13.565,
+			"end": 13.765
+		},
+		{
+			"word": "tickets.",
+			"start": 13.765,
+			"end": 14.715
+		},
+		{
+			"word": "Check",
+			"start": 14.715,
+			"end": 14.99
+		},
+		{
+			"word": "the",
+			"start": 14.99,
+			"end": 15.09
+		},
+		{
+			"word": "strict",
+			"start": 15.09,
+			"end": 15.465
+		},
+		{
+			"word": "score",
+			"start": 15.465,
+			"end": 15.802
+		},
+		{
+			"word": "first.",
+			"start": 15.802,
+			"end": 16.653
+		},
+		{
+			"word": "Then",
+			"start": 16.653,
+			"end": 16.89
+		},
+		{
+			"word": "compare",
+			"start": 16.89,
+			"end": 17.265
+		},
+		{
+			"word": "the",
+			"start": 17.265,
+			"end": 17.365
+		},
+		{
+			"word": "row",
+			"start": 17.365,
+			"end": 17.665
+		},
+		{
+			"word": "that",
+			"start": 17.665,
+			"end": 17.815
+		},
+		{
+			"word": "removes",
+			"start": 17.815,
+			"end": 18.315
+		},
+		{
+			"word": "one",
+			"start": 18.315,
+			"end": 18.653
+		},
+		{
+			"word": "surrounding",
+			"start": 18.653,
+			"end": 19.228
+		},
+		{
+			"word": "code",
+			"start": 19.228,
+			"end": 19.565
+		},
+		{
+			"word": "fence.",
+			"start": 19.565,
+			"end": 20.478
+		},
+		{
+			"word": "This",
+			"start": 20.478,
+			"end": 20.728
+		},
+		{
+			"word": "second",
+			"start": 20.728,
+			"end": 21.09
+		},
+		{
+			"word": "pass",
+			"start": 21.09,
+			"end": 21.478
+		},
+		{
+			"word": "isolates",
+			"start": 21.478,
+			"end": 22.04
+		},
+		{
+			"word": "some",
+			"start": 22.04,
+			"end": 22.265
+		},
+		{
+			"word": "formatting",
+			"start": 22.265,
+			"end": 22.815
+		},
+		{
+			"word": "errors",
+			"start": 22.815,
+			"end": 23.54
+		},
+		{
+			"word": "so",
+			"start": 23.54,
+			"end": 23.69
+		},
+		{
+			"word": "you",
+			"start": 23.69,
+			"end": 23.79
+		},
+		{
+			"word": "can",
+			"start": 23.79,
+			"end": 23.965
+		},
+		{
+			"word": "see",
+			"start": 23.965,
+			"end": 24.165
+		},
+		{
+			"word": "how",
+			"start": 24.165,
+			"end": 24.377
+		},
+		{
+			"word": "often",
+			"start": 24.377,
+			"end": 24.828
+		},
+		{
+			"word": "each",
+			"start": 24.828,
+			"end": 25.115
+		},
+		{
+			"word": "model",
+			"start": 25.115,
+			"end": 25.502
+		},
+		{
+			"word": "picked",
+			"start": 25.502,
+			"end": 25.79
+		},
+		{
+			"word": "the",
+			"start": 25.79,
+			"end": 25.89
+		},
+		{
+			"word": "right",
+			"start": 25.89,
+			"end": 26.165
+		},
+		{
+			"word": "route.",
+			"start": 26.165,
+			"end": 26.865
+		},
+		{
+			"word": "Now",
+			"start": 27.41,
+			"end": 27.698,
+			"paragraphBreak": true
+		},
+		{
+			"word": "open",
+			"start": 27.698,
+			"end": 28.048
+		},
+		{
+			"word": "ticket",
+			"start": 28.048,
+			"end": 28.385
+		},
+		{
+			"word": "eighteen.",
+			"start": 28.385,
+			"end": 29.335
+		},
+		{
+			"word": "It",
+			"start": 29.335,
+			"end": 29.485
+		},
+		{
+			"word": "asks",
+			"start": 29.485,
+			"end": 29.86
+		},
+		{
+			"word": "about",
+			"start": 29.86,
+			"end": 30.16
+		},
+		{
+			"word": "account",
+			"start": 30.16,
+			"end": 30.598
+		},
+		{
+			"word": "access",
+			"start": 30.598,
+			"end": 31.173
+		},
+		{
+			"word": "and",
+			"start": 31.173,
+			"end": 31.298
+		},
+		{
+			"word": "a",
+			"start": 31.298,
+			"end": 31.36
+		},
+		{
+			"word": "delivery.",
+			"start": 31.36,
+			"end": 32.322
+		},
+		{
+			"word": "The",
+			"start": 32.322,
+			"end": 32.435
+		},
+		{
+			"word": "baseline",
+			"start": 32.435,
+			"end": 33.023
+		},
+		{
+			"word": "chose",
+			"start": 33.023,
+			"end": 33.36
+		},
+		{
+			"word": "review",
+			"start": 33.36,
+			"end": 33.798
+		},
+		{
+			"word": "inside",
+			"start": 33.798,
+			"end": 34.223
+		},
+		{
+			"word": "its",
+			"start": 34.223,
+			"end": 34.385
+		},
+		{
+			"word": "code",
+			"start": 34.385,
+			"end": 34.685
+		},
+		{
+			"word": "block.",
+			"start": 34.685,
+			"end": 35.46
+		},
+		{
+			"word": "The",
+			"start": 35.46,
+			"end": 35.598
+		},
+		{
+			"word": "tuned",
+			"start": 35.598,
+			"end": 35.96
+		},
+		{
+			"word": "model",
+			"start": 35.96,
+			"end": 36.31
+		},
+		{
+			"word": "produces",
+			"start": 36.31,
+			"end": 36.848
+		},
+		{
+			"word": "valid",
+			"start": 36.848,
+			"end": 37.273
+		},
+		{
+			"word": "JSON",
+			"start": 37.273,
+			"end": 38.173
+		},
+		{
+			"word": "and",
+			"start": 38.173,
+			"end": 38.323
+		},
+		{
+			"word": "chooses",
+			"start": 38.323,
+			"end": 38.773
+		},
+		{
+			"word": "access,",
+			"start": 38.773,
+			"end": 39.56
+		},
+		{
+			"word": "which",
+			"start": 39.56,
+			"end": 39.773
+		},
+		{
+			"word": "drops",
+			"start": 39.773,
+			"end": 40.135
+		},
+		{
+			"word": "the",
+			"start": 40.135,
+			"end": 40.235
+		},
+		{
+			"word": "delivery",
+			"start": 40.235,
+			"end": 40.635
+		},
+		{
+			"word": "request.",
+			"start": 40.635,
+			"end": 41.76
+		},
+		{
+			"word": "A",
+			"start": 41.76,
+			"end": 41.898
+		},
+		{
+			"word": "higher",
+			"start": 41.898,
+			"end": 42.348
+		},
+		{
+			"word": "aggregate",
+			"start": 42.348,
+			"end": 42.81
+		},
+		{
+			"word": "score",
+			"start": 42.81,
+			"end": 43.173
+		},
+		{
+			"word": "can",
+			"start": 43.173,
+			"end": 43.885
+		},
+		{
+			"word": "still",
+			"start": 44.48,
+			"end": 44.755
+		},
+		{
+			"word": "hide",
+			"start": 44.755,
+			"end": 44.993
+		},
+		{
+			"word": "a",
+			"start": 44.993,
+			"end": 45.043
+		},
+		{
+			"word": "regression.",
+			"start": 45.043,
+			"end": 46.055
+		},
+		{
+			"word": "Find",
+			"start": 46.55,
+			"end": 46.788,
+			"paragraphBreak": true
+		},
+		{
+			"word": "another",
+			"start": 46.788,
+			"end": 47.15
+		},
+		{
+			"word": "mistake",
+			"start": 47.15,
+			"end": 47.925
+		},
+		{
+			"word": "and",
+			"start": 47.925,
+			"end": 48.063
+		},
+		{
+			"word": "decide",
+			"start": 48.063,
+			"end": 48.6
+		},
+		{
+			"word": "whether",
+			"start": 48.6,
+			"end": 48.875
+		},
+		{
+			"word": "you",
+			"start": 48.875,
+			"end": 49
+		},
+		{
+			"word": "would",
+			"start": 49,
+			"end": 49.2
+		},
+		{
+			"word": "ship",
+			"start": 49.2,
+			"end": 49.475
+		},
+		{
+			"word": "the",
+			"start": 49.475,
+			"end": 49.625
+		},
+		{
+			"word": "adapter.",
+			"start": 49.625,
+			"end": 50.738
+		},
+		{
+			"word": "Pick",
+			"start": 50.738,
+			"end": 50.938
+		},
+		{
+			"word": "a",
+			"start": 50.938,
+			"end": 51.05
+		},
+		{
+			"word": "minimum",
+			"start": 51.05,
+			"end": 51.475
+		},
+		{
+			"word": "review",
+			"start": 51.475,
+			"end": 51.825
+		},
+		{
+			"word": "recall",
+			"start": 51.825,
+			"end": 52.55
+		},
+		{
+			"word": "before",
+			"start": 52.55,
+			"end": 52.9
+		},
+		{
+			"word": "deciding",
+			"start": 52.9,
+			"end": 53.375
+		},
+		{
+			"word": "how",
+			"start": 53.375,
+			"end": 53.575
+		},
+		{
+			"word": "many",
+			"start": 53.575,
+			"end": 53.863
+		},
+		{
+			"word": "ambiguous",
+			"start": 53.863,
+			"end": 54.5
+		},
+		{
+			"word": "tickets",
+			"start": 54.5,
+			"end": 54.925
+		},
+		{
+			"word": "you",
+			"start": 54.925,
+			"end": 55.075
+		},
+		{
+			"word": "can",
+			"start": 55.075,
+			"end": 55.2
+		},
+		{
+			"word": "afford",
+			"start": 55.2,
+			"end": 55.575
+		},
+		{
+			"word": "to",
+			"start": 55.575,
+			"end": 55.713
+		},
+		{
+			"word": "send",
+			"start": 55.713,
+			"end": 56
+		},
+		{
+			"word": "to",
+			"start": 56,
+			"end": 56.088
+		},
+		{
+			"word": "the",
+			"start": 56.088,
+			"end": 56.175
+		},
+		{
+			"word": "wrong",
+			"start": 56.175,
+			"end": 56.5
+		},
+		{
+			"word": "team.",
+			"start": 56.5,
+			"end": 57.325
+		}
+	],
+	"componentFlow": {
+		"name": "EvaluationLab",
+		"steps": [
+			{
+				"name": "start",
+				"at": "start"
+			}
+		],
+		"snapshots": [
+			{
+				"state": {}
+			}
+		]
+	},
+	"componentStepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 142
+	},
+	"groupId": "output-scoring",
+	"groupTitle": "Score the outputs",
+	"isFirstInGroup": true,
+	"audioFile": "score-the-outputs.c20ec517.webm"
+}

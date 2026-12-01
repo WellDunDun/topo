@@ -1,0 +1,43 @@
+{
+	"wordTimings": [
+		{
+			"index": 0,
+			"word": "Then",
+			"start": 0.275,
+			"end": 0.45
+		},
+		{
+			"index": 1,
+			"word": "run",
+			"start": 0.45,
+			"end": 0.688
+		},
+		{
+			"index": 2,
+			"word": "with",
+			"start": 0.688,
+			"end": 0.788
+		},
+		{
+			"index": 3,
+			"word": "the",
+			"start": 0.788,
+			"end": 0.875
+		},
+		{
+			"index": 4,
+			"word": "Jobs",
+			"start": 0.875,
+			"end": 1.225
+		},
+		{
+			"index": 5,
+			"word": "CLI:",
+			"start": 1.225,
+			"end": 2.175
+		}
+	],
+	"textHash": "8ee460a302537054",
+	"wordCount": 6,
+	"source": "generated"
+}

@@ -1,0 +1,493 @@
+{
+	"wordTimings": [
+		{
+			"index": 0,
+			"word": "Explore",
+			"start": 0.3,
+			"end": 0.738
+		},
+		{
+			"index": 1,
+			"word": "the",
+			"start": 0.738,
+			"end": 0.825
+		},
+		{
+			"index": 2,
+			"word": "dataset",
+			"start": 0.825,
+			"end": 1.65
+		},
+		{
+			"index": 3,
+			"word": "In",
+			"start": 2.32,
+			"end": 2.42
+		},
+		{
+			"index": 4,
+			"word": "this",
+			"start": 2.42,
+			"end": 2.595
+		},
+		{
+			"index": 5,
+			"word": "step,",
+			"start": 2.595,
+			"end": 3.12
+		},
+		{
+			"index": 6,
+			"word": "we",
+			"start": 3.12,
+			"end": 3.27
+		},
+		{
+			"index": 7,
+			"word": "load",
+			"start": 3.27,
+			"end": 3.483
+		},
+		{
+			"index": 8,
+			"word": "a",
+			"start": 3.483,
+			"end": 3.595
+		},
+		{
+			"index": 9,
+			"word": "small",
+			"start": 3.595,
+			"end": 4.008
+		},
+		{
+			"index": 10,
+			"word": "subset",
+			"start": 4.008,
+			"end": 4.495
+		},
+		{
+			"index": 11,
+			"word": "of",
+			"start": 4.495,
+			"end": 4.583
+		},
+		{
+			"index": 12,
+			"word": "the",
+			"start": 4.583,
+			"end": 4.683
+		},
+		{
+			"index": 13,
+			"word": "ChartQA",
+			"start": 4.683,
+			"end": 5.32
+		},
+		{
+			"index": 14,
+			"word": "dataset",
+			"start": 5.32,
+			"end": 6.258
+		},
+		{
+			"index": 15,
+			"word": "—",
+			"start": 6.258,
+			"end": 6.345
+		},
+		{
+			"index": 16,
+			"word": "just",
+			"start": 6.345,
+			"end": 6.608
+		},
+		{
+			"index": 17,
+			"word": "10%",
+			"start": 6.608,
+			"end": 7.258
+		},
+		{
+			"index": 18,
+			"word": "of",
+			"start": 7.258,
+			"end": 7.333
+		},
+		{
+			"index": 19,
+			"word": "the",
+			"start": 7.333,
+			"end": 7.433
+		},
+		{
+			"index": 20,
+			"word": "training",
+			"start": 7.433,
+			"end": 7.97
+		},
+		{
+			"index": 21,
+			"word": "and",
+			"start": 7.97,
+			"end": 8.095
+		},
+		{
+			"index": 22,
+			"word": "validation",
+			"start": 8.095,
+			"end": 8.745
+		},
+		{
+			"index": 23,
+			"word": "splits",
+			"start": 8.745,
+			"end": 9.657
+		},
+		{
+			"index": 24,
+			"word": "—",
+			"start": 9.657,
+			"end": 9.745
+		},
+		{
+			"index": 25,
+			"word": "to",
+			"start": 9.745,
+			"end": 9.87
+		},
+		{
+			"index": 26,
+			"word": "keep",
+			"start": 9.87,
+			"end": 10.083
+		},
+		{
+			"index": 27,
+			"word": "the",
+			"start": 10.083,
+			"end": 10.195
+		},
+		{
+			"index": 28,
+			"word": "exercises",
+			"start": 10.195,
+			"end": 11.07
+		},
+		{
+			"index": 29,
+			"word": "fast",
+			"start": 11.07,
+			"end": 11.608
+		},
+		{
+			"index": 30,
+			"word": "and",
+			"start": 11.608,
+			"end": 11.745
+		},
+		{
+			"index": 31,
+			"word": "manageable",
+			"start": 11.745,
+			"end": 12.458
+		},
+		{
+			"index": 32,
+			"word": "for",
+			"start": 12.458,
+			"end": 12.62
+		},
+		{
+			"index": 33,
+			"word": "learning",
+			"start": 12.62,
+			"end": 12.97
+		},
+		{
+			"index": 34,
+			"word": "purposes.",
+			"start": 12.97,
+			"end": 13.945
+		},
+		{
+			"index": 35,
+			"word": "We",
+			"start": 14.44,
+			"end": 14.54
+		},
+		{
+			"index": 36,
+			"word": "then",
+			"start": 14.54,
+			"end": 14.765
+		},
+		{
+			"index": 37,
+			"word": "display",
+			"start": 14.765,
+			"end": 15.24
+		},
+		{
+			"index": 38,
+			"word": "one",
+			"start": 15.24,
+			"end": 15.378
+		},
+		{
+			"index": 39,
+			"word": "of",
+			"start": 15.378,
+			"end": 15.452
+		},
+		{
+			"index": 40,
+			"word": "the",
+			"start": 15.452,
+			"end": 15.552
+		},
+		{
+			"index": 41,
+			"word": "chart",
+			"start": 15.552,
+			"end": 15.827
+		},
+		{
+			"index": 42,
+			"word": "images",
+			"start": 15.827,
+			"end": 16.353
+		},
+		{
+			"index": 43,
+			"word": "using",
+			"start": 16.353,
+			"end": 16.728
+		},
+		{
+			"index": 44,
+			"word": "matplotlib",
+			"start": 16.728,
+			"end": 17.665
+		},
+		{
+			"index": 45,
+			"word": "to",
+			"start": 17.665,
+			"end": 17.79
+		},
+		{
+			"index": 46,
+			"word": "get",
+			"start": 17.79,
+			"end": 17.928
+		},
+		{
+			"index": 47,
+			"word": "a",
+			"start": 17.928,
+			"end": 18.028
+		},
+		{
+			"index": 48,
+			"word": "visual",
+			"start": 18.028,
+			"end": 18.428
+		},
+		{
+			"index": 49,
+			"word": "sense",
+			"start": 18.428,
+			"end": 18.815
+		},
+		{
+			"index": 50,
+			"word": "of",
+			"start": 18.815,
+			"end": 18.903
+		},
+		{
+			"index": 51,
+			"word": "the",
+			"start": 18.903,
+			"end": 18.99
+		},
+		{
+			"index": 52,
+			"word": "model's",
+			"start": 18.99,
+			"end": 19.39
+		},
+		{
+			"index": 53,
+			"word": "input.",
+			"start": 19.39,
+			"end": 20.453
+		},
+		{
+			"index": 54,
+			"word": "Additionally,",
+			"start": 20.453,
+			"end": 21.415
+		},
+		{
+			"index": 55,
+			"word": "we",
+			"start": 21.415,
+			"end": 21.565
+		},
+		{
+			"index": 56,
+			"word": "print",
+			"start": 21.565,
+			"end": 21.778
+		},
+		{
+			"index": 57,
+			"word": "the",
+			"start": 21.778,
+			"end": 21.865
+		},
+		{
+			"index": 58,
+			"word": "corresponding",
+			"start": 21.865,
+			"end": 22.653
+		},
+		{
+			"index": 59,
+			"word": "query",
+			"start": 22.653,
+			"end": 23.153
+		},
+		{
+			"index": 60,
+			"word": "and",
+			"start": 23.153,
+			"end": 23.29
+		},
+		{
+			"index": 61,
+			"word": "label",
+			"start": 23.29,
+			"end": 23.99
+		},
+		{
+			"index": 62,
+			"word": "so",
+			"start": 23.99,
+			"end": 24.165
+		},
+		{
+			"index": 63,
+			"word": "you",
+			"start": 24.165,
+			"end": 24.265
+		},
+		{
+			"index": 64,
+			"word": "can",
+			"start": 24.265,
+			"end": 24.49
+		},
+		{
+			"index": 65,
+			"word": "fully",
+			"start": 24.49,
+			"end": 24.84
+		},
+		{
+			"index": 66,
+			"word": "understand",
+			"start": 24.84,
+			"end": 25.403
+		},
+		{
+			"index": 67,
+			"word": "the",
+			"start": 25.403,
+			"end": 25.49
+		},
+		{
+			"index": 68,
+			"word": "dataset",
+			"start": 25.49,
+			"end": 25.99
+		},
+		{
+			"index": 69,
+			"word": "structure",
+			"start": 25.99,
+			"end": 26.89
+		},
+		{
+			"index": 70,
+			"word": "and",
+			"start": 26.89,
+			"end": 27.028
+		},
+		{
+			"index": 71,
+			"word": "the",
+			"start": 27.028,
+			"end": 27.127
+		},
+		{
+			"index": 72,
+			"word": "type",
+			"start": 27.127,
+			"end": 27.44
+		},
+		{
+			"index": 73,
+			"word": "of",
+			"start": 27.44,
+			"end": 27.603
+		},
+		{
+			"index": 74,
+			"word": "tasks",
+			"start": 27.603,
+			"end": 28.115
+		},
+		{
+			"index": 75,
+			"word": "the",
+			"start": 28.115,
+			"end": 28.215
+		},
+		{
+			"index": 76,
+			"word": "model",
+			"start": 28.215,
+			"end": 28.99
+		},
+		{
+			"index": 77,
+			"word": "will",
+			"start": 29.66,
+			"end": 29.835
+		},
+		{
+			"index": 78,
+			"word": "handle.",
+			"start": 29.835,
+			"end": 30.735
+		},
+		{
+			"index": 79,
+			"word": "Interactive",
+			"start": 31.255,
+			"end": 31.842
+		},
+		{
+			"index": 80,
+			"word": "example",
+			"start": 31.842,
+			"end": 32.58
+		}
+	],
+	"textHash": "271ad85165b2b56c",
+	"wordCount": 81,
+	"source": "generated"
+}

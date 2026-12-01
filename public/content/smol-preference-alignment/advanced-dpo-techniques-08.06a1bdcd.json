@@ -1,0 +1,514 @@
+{
+	"id": "advanced-dpo-techniques-08",
+	"title": "Alternative: Using TRL's Built-in DPO Script",
+	"text": "Tip Hardware Recommendations for DPO: a100-large: Best performance, 40GB GPU memory (recommended) a10g-large: Good balance, 24GB GPU memory l4x1: Budget option, 24GB GPU memory DPO training typically takes 1-2 hours for 1000 steps on an A100. Alternative: Using TRL's Built-in DPO Script You can also use TRL's maintained DPO script directly:",
+	"code": "uv run --locked --script labs/post-training/run.py dpo \\\n  --sft-adapter .authoring/recipe-sft/adapter --output .authoring/recipe-dpo",
+	"resources": [
+		{
+			"label": "Run the pinned DPO recipe",
+			"url": "https://github.com/WellDunDun/fine-tune-along/tree/main/labs/post-training#2-preference-tuning"
+		}
+	],
+	"note": {
+		"title": "Updated preference-tuning exercise",
+		"body": "The pinned recipe uses TRL 1.19 and starts from the adapter you saved in the text SFT exercise. It compares outputs on the same held-out tickets after DPO. The original lesson records the course-era cloud setup.",
+		"links": [
+			{
+				"label": "TRL 1.19 DPO configuration",
+				"url": "https://huggingface.co/docs/trl/v1.19.0/dpo_trainer#trl.DPOConfig"
+			}
+		]
+	},
+	"contentHash": "e96b89f965d7fb48",
+	"wordTimings": [
+		{
+			"word": "Tip",
+			"start": 0.375,
+			"end": 0.825,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Hardware",
+			"start": 1.57,
+			"end": 1.945,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "Recommendations",
+			"start": 1.945,
+			"end": 2.933,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "for",
+			"start": 2.933,
+			"end": 3.108,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "DPO:",
+			"start": 3.108,
+			"end": 4.195,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "a100-large:",
+			"start": 4.715,
+			"end": 6.228,
+			"style": {
+				"code": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Best",
+			"start": 6.228,
+			"end": 6.515
+		},
+		{
+			"word": "performance,",
+			"start": 6.515,
+			"end": 7.252
+		},
+		{
+			"word": "40GB",
+			"start": 7.252,
+			"end": 8.028
+		},
+		{
+			"word": "GPU",
+			"start": 8.028,
+			"end": 8.615
+		},
+		{
+			"word": "memory",
+			"start": 8.615,
+			"end": 9.203
+		},
+		{
+			"word": "(recommended)",
+			"start": 9.203,
+			"end": 10.29
+		},
+		{
+			"word": "a10g-large:",
+			"start": 10.81,
+			"end": 11.76,
+			"style": {
+				"code": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Good",
+			"start": 11.76,
+			"end": 11.935
+		},
+		{
+			"word": "balance,",
+			"start": 11.935,
+			"end": 12.585
+		},
+		{
+			"word": "24GB",
+			"start": 12.585,
+			"end": 13.497
+		},
+		{
+			"word": "GPU",
+			"start": 13.497,
+			"end": 14.035
+		},
+		{
+			"word": "memory",
+			"start": 14.035,
+			"end": 14.86
+		},
+		{
+			"word": "l4x1:",
+			"start": 15.43,
+			"end": 16.743,
+			"style": {
+				"code": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Budget",
+			"start": 16.743,
+			"end": 17.03
+		},
+		{
+			"word": "option,",
+			"start": 17.03,
+			"end": 17.63
+		},
+		{
+			"word": "24GB",
+			"start": 17.63,
+			"end": 18.568
+		},
+		{
+			"word": "GPU",
+			"start": 18.568,
+			"end": 19.105
+		},
+		{
+			"word": "memory",
+			"start": 19.105,
+			"end": 19.88
+		},
+		{
+			"word": "DPO",
+			"start": 20.475,
+			"end": 21.113,
+			"paragraphBreak": true
+		},
+		{
+			"word": "training",
+			"start": 21.113,
+			"end": 21.875
+		},
+		{
+			"word": "typically",
+			"start": 21.875,
+			"end": 22.325
+		},
+		{
+			"word": "takes",
+			"start": 22.325,
+			"end": 22.613
+		},
+		{
+			"word": "1-2",
+			"start": 22.613,
+			"end": 22.988
+		},
+		{
+			"word": "hours",
+			"start": 22.988,
+			"end": 23.45
+		},
+		{
+			"word": "for",
+			"start": 23.45,
+			"end": 23.6
+		},
+		{
+			"word": "1000",
+			"start": 23.6,
+			"end": 24.25
+		},
+		{
+			"word": "steps",
+			"start": 24.25,
+			"end": 24.825
+		},
+		{
+			"word": "on",
+			"start": 24.825,
+			"end": 24.938
+		},
+		{
+			"word": "an",
+			"start": 24.938,
+			"end": 25.063
+		},
+		{
+			"word": "A100.",
+			"start": 25.063,
+			"end": 26.275
+		},
+		{
+			"word": "Alternative:",
+			"start": 26.77,
+			"end": 27.645,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "Using",
+			"start": 27.645,
+			"end": 27.97,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "TRL's",
+			"start": 27.97,
+			"end": 28.52,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Built-in",
+			"start": 28.52,
+			"end": 28.945,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "DPO",
+			"start": 28.945,
+			"end": 29.508,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Script",
+			"start": 29.508,
+			"end": 30.12,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "You",
+			"start": 30.715,
+			"end": 30.803,
+			"paragraphBreak": true
+		},
+		{
+			"word": "can",
+			"start": 30.803,
+			"end": 30.915
+		},
+		{
+			"word": "also",
+			"start": 30.915,
+			"end": 31.265
+		},
+		{
+			"word": "use",
+			"start": 31.265,
+			"end": 31.503
+		},
+		{
+			"word": "TRL's",
+			"start": 31.503,
+			"end": 32.065
+		},
+		{
+			"word": "maintained",
+			"start": 32.065,
+			"end": 32.653
+		},
+		{
+			"word": "DPO",
+			"start": 32.653,
+			"end": 33.19
+		},
+		{
+			"word": "script",
+			"start": 33.19,
+			"end": 33.54
+		},
+		{
+			"word": "directly:",
+			"start": 33.54,
+			"end": 34.49
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-uv-run-locked-script-lab-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "uv",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "run",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--locked",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--script",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "labs/post-training/run.py",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "dpo",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\\",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-sft-adapter-authoring-re-1": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "  ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--sft-adapter",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": ".authoring/recipe-sft/adapter",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--output",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": ".authoring/recipe-dpo",
+									"type": "default",
+									"color": "#9ECBFF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-uv-run-locked-script-lab-0",
+					"auto-sft-adapter-authoring-re-1"
+				],
+				"state": {
+					"auto-uv-run-locked-script-lab-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-sft-adapter-authoring-re-1": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 51
+	},
+	"groupId": "advanced-dpo-techniques",
+	"groupTitle": "Advanced DPO Techniques",
+	"isFirstInGroup": false,
+	"audioFile": "advanced-dpo-techniques-08.b641c8ed.webm"
+}

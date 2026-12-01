@@ -1,0 +1,343 @@
+{
+	"wordTimings": [
+		{
+			"index": 0,
+			"word": "If",
+			"start": 0.25,
+			"end": 0.4
+		},
+		{
+			"index": 1,
+			"word": "we",
+			"start": 0.4,
+			"end": 0.563
+		},
+		{
+			"index": 2,
+			"word": "dive",
+			"start": 0.563,
+			"end": 0.888
+		},
+		{
+			"index": 3,
+			"word": "into",
+			"start": 0.888,
+			"end": 1.063
+		},
+		{
+			"index": 4,
+			"word": "the",
+			"start": 1.063,
+			"end": 1.213
+		},
+		{
+			"index": 5,
+			"word": "out",
+			"start": 1.213,
+			"end": 1.475
+		},
+		{
+			"index": 6,
+			"word": "put",
+			"start": 1.475,
+			"end": 1.65
+		},
+		{
+			"index": 7,
+			"word": "below,",
+			"start": 1.65,
+			"end": 2.45
+		},
+		{
+			"index": 8,
+			"word": "we",
+			"start": 2.45,
+			"end": 2.6
+		},
+		{
+			"index": 9,
+			"word": "can",
+			"start": 2.6,
+			"end": 2.788
+		},
+		{
+			"index": 10,
+			"word": "see",
+			"start": 2.788,
+			"end": 3
+		},
+		{
+			"index": 11,
+			"word": "the",
+			"start": 3,
+			"end": 3.1
+		},
+		{
+			"index": 12,
+			"word": "differences",
+			"start": 3.1,
+			"end": 3.7
+		},
+		{
+			"index": 13,
+			"word": "between",
+			"start": 3.7,
+			"end": 4.013
+		},
+		{
+			"index": 14,
+			"word": "the",
+			"start": 4.013,
+			"end": 4.1
+		},
+		{
+			"index": 15,
+			"word": "base",
+			"start": 4.1,
+			"end": 4.425
+		},
+		{
+			"index": 16,
+			"word": "model",
+			"start": 4.425,
+			"end": 4.888
+		},
+		{
+			"index": 17,
+			"word": "and",
+			"start": 4.888,
+			"end": 5.013
+		},
+		{
+			"index": 18,
+			"word": "the",
+			"start": 5.013,
+			"end": 5.125
+		},
+		{
+			"index": 19,
+			"word": "instruct",
+			"start": 5.125,
+			"end": 5.6
+		},
+		{
+			"index": 20,
+			"word": "model.",
+			"start": 5.6,
+			"end": 6.538
+		},
+		{
+			"index": 21,
+			"word": "In",
+			"start": 6.538,
+			"end": 6.725
+		},
+		{
+			"index": 22,
+			"word": "short,",
+			"start": 6.725,
+			"end": 7.275
+		},
+		{
+			"index": 23,
+			"word": "the",
+			"start": 7.275,
+			"end": 7.413
+		},
+		{
+			"index": 24,
+			"word": "base",
+			"start": 7.413,
+			"end": 7.75
+		},
+		{
+			"index": 25,
+			"word": "model",
+			"start": 7.75,
+			"end": 8.1
+		},
+		{
+			"index": 26,
+			"word": "continues",
+			"start": 8.1,
+			"end": 8.675
+		},
+		{
+			"index": 27,
+			"word": "the",
+			"start": 8.675,
+			"end": 8.788
+		},
+		{
+			"index": 28,
+			"word": "string,",
+			"start": 8.788,
+			"end": 9.525
+		},
+		{
+			"index": 29,
+			"word": "while",
+			"start": 9.525,
+			"end": 9.713
+		},
+		{
+			"index": 30,
+			"word": "the",
+			"start": 9.713,
+			"end": 9.825
+		},
+		{
+			"index": 31,
+			"word": "instruct",
+			"start": 9.825,
+			"end": 10.375
+		},
+		{
+			"index": 32,
+			"word": "model",
+			"start": 10.375,
+			"end": 10.738
+		},
+		{
+			"index": 33,
+			"word": "uses",
+			"start": 10.738,
+			"end": 11.175
+		},
+		{
+			"index": 34,
+			"word": "the",
+			"start": 11.175,
+			"end": 11.288
+		},
+		{
+			"index": 35,
+			"word": "chat",
+			"start": 11.288,
+			"end": 11.55
+		},
+		{
+			"index": 36,
+			"word": "template.",
+			"start": 11.55,
+			"end": 12.538
+		},
+		{
+			"index": 37,
+			"word": "For",
+			"start": 12.538,
+			"end": 12.688
+		},
+		{
+			"index": 38,
+			"word": "example,",
+			"start": 12.688,
+			"end": 13.4
+		},
+		{
+			"index": 39,
+			"word": "the",
+			"start": 13.4,
+			"end": 13.5
+		},
+		{
+			"index": 40,
+			"word": "base",
+			"start": 13.5,
+			"end": 13.825
+		},
+		{
+			"index": 41,
+			"word": "model",
+			"start": 13.825,
+			"end": 14.15
+		},
+		{
+			"index": 42,
+			"word": "starts",
+			"start": 14.15,
+			"end": 14.925
+		},
+		{
+			"index": 43,
+			"word": "with",
+			"start": 15.545,
+			"end": 15.845
+		},
+		{
+			"index": 44,
+			"word": "\" What are the differences between the classical bit and the quantum bit?\",",
+			"start": 15.933,
+			"end": 19.745
+		},
+		{
+			"index": 45,
+			"word": "while",
+			"start": 19.745,
+			"end": 19.932
+		},
+		{
+			"index": 46,
+			"word": "the",
+			"start": 19.932,
+			"end": 20.045
+		},
+		{
+			"index": 47,
+			"word": "instruct",
+			"start": 20.045,
+			"end": 20.595
+		},
+		{
+			"index": 48,
+			"word": "model",
+			"start": 20.595,
+			"end": 21.008
+		},
+		{
+			"index": 49,
+			"word": "starts",
+			"start": 21.008,
+			"end": 21.395
+		},
+		{
+			"index": 50,
+			"word": "by",
+			"start": 21.395,
+			"end": 21.608
+		},
+		{
+			"index": 51,
+			"word": "answering",
+			"start": 21.608,
+			"end": 22.083
+		},
+		{
+			"index": 52,
+			"word": "the",
+			"start": 22.083,
+			"end": 22.17
+		},
+		{
+			"index": 53,
+			"word": "question:",
+			"start": 22.17,
+			"end": 23.22
+		},
+		{
+			"index": 54,
+			"word": "\"Quantum computing is a type of computing that uses quantum bits\".",
+			"start": 23.22,
+			"end": 27.245
+		},
+		{
+			"index": 55,
+			"word": "Output",
+			"start": 27.84,
+			"end": 28.565
+		}
+	],
+	"textHash": "7b3ff4ea6010fd12",
+	"wordCount": 56,
+	"source": "generated"
+}

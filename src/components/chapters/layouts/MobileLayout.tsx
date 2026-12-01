@@ -5,11 +5,11 @@ import { AnimatePresence, motion } from "motion/react"
 import { useEffect, useRef, useState } from "react"
 import { lastChapterAtom } from "@/atoms/narration"
 import { PulsingDotGrid } from "@/components/chapters/backgrounds/PulsingDotGrid"
-import { FooterEffectLink } from "@/components/chapters/FooterEffectLink"
 import { NavBarLink } from "@/components/chapters/NavBarLink"
 import { NavBarRow } from "@/components/chapters/NavBarRow"
+import { PlayerCredit } from "@/components/chapters/PlayerCredit"
 import { FooterLinks } from "@/components/FooterLinks"
-import { RotatingBadge } from "@/components/narrated/RotatingBadge"
+import { COURSE_START_URL, PROJECT_NAME } from "@/lib/project"
 
 const APOLOGY_MESSAGES = [
 	"I'm so sorry",
@@ -301,27 +301,23 @@ export function MobileLayout() {
 					{/* Tappable dot grid */}
 					<PulsingDotGrid className="opacity-70" baseOpacity={0.1} />
 
-					{/* Logo with radial gradient to hide dots behind it */}
-					<div className="relative w-[200px] h-[200px] flex items-center justify-center mb-8 flex-shrink-0 z-20 overflow-visible">
-						{/* Radial gradient to fade out dots behind logo */}
-						<div className="pointer-events-none absolute inset-0 flex items-center justify-center overflow-visible">
-							<div className="w-[320px] h-[320px] rounded-full bg-[radial-gradient(circle,rgba(0,0,0,1)_0%,rgba(0,0,0,1)_30%,rgba(0,0,0,0.8)_50%,rgba(0,0,0,0.4)_65%,rgba(0,0,0,0)_100%)]" />
-						</div>
-
-						<RotatingBadge activeWord={-1} flowingGlow />
-					</div>
+					<h1 className="relative z-10 mb-6 text-3xl leading-none font-bold tracking-[-0.06em] text-[#f4eee1]">
+						{PROJECT_NAME}
+					</h1>
 
 					<p className="text-[var(--color-text)]/60 text-sm leading-relaxed max-w-[280px] relative z-10">
-						This interactive course is designed for desktop.
+						Open this lesson on a desktop browser for audio and synchronized code.
 					</p>
 
-					<p className="text-[var(--color-text)]/40 text-xs mt-4 relative z-10">Please visit on a larger screen.</p>
+					<a href={COURSE_START_URL} className="relative z-10 mt-5 text-sm text-[#ffbd5f] underline underline-offset-4">
+						Read the original course on mobile
+					</a>
 				</div>
 			</div>
 
 			{/* Sticky footer */}
 			<NavBarRow className="border-t border-[var(--border-subtle)] z-20">
-				<FooterEffectLink />
+				<PlayerCredit />
 				<div className="flex items-center h-full">
 					<FooterLinks />
 				</div>

@@ -1,0 +1,943 @@
+{
+	"wordTimings": [
+		{
+			"index": 0,
+			"word": "Evaluating",
+			"start": 0.3,
+			"end": 0.95
+		},
+		{
+			"index": 1,
+			"word": "Vision",
+			"start": 0.95,
+			"end": 1.25
+		},
+		{
+			"index": 2,
+			"word": "Language",
+			"start": 1.25,
+			"end": 1.65
+		},
+		{
+			"index": 3,
+			"word": "Models",
+			"start": 1.65,
+			"end": 2.4
+		},
+		{
+			"index": 4,
+			"word": "As",
+			"start": 2.995,
+			"end": 3.17
+		},
+		{
+			"index": 5,
+			"word": "we",
+			"start": 3.17,
+			"end": 3.345
+		},
+		{
+			"index": 6,
+			"word": "saw",
+			"start": 3.345,
+			"end": 3.695
+		},
+		{
+			"index": 7,
+			"word": "in",
+			"start": 3.695,
+			"end": 3.82
+		},
+		{
+			"index": 8,
+			"word": "Unit",
+			"start": 3.82,
+			"end": 4.108
+		},
+		{
+			"index": 9,
+			"word": "2,",
+			"start": 4.108,
+			"end": 4.758
+		},
+		{
+			"index": 10,
+			"word": "evaluation",
+			"start": 4.758,
+			"end": 5.545
+		},
+		{
+			"index": 11,
+			"word": "is",
+			"start": 5.545,
+			"end": 5.67
+		},
+		{
+			"index": 12,
+			"word": "a",
+			"start": 5.67,
+			"end": 5.783
+		},
+		{
+			"index": 13,
+			"word": "crucial",
+			"start": 5.783,
+			"end": 6.22
+		},
+		{
+			"index": 14,
+			"word": "step",
+			"start": 6.22,
+			"end": 6.558
+		},
+		{
+			"index": 15,
+			"word": "both",
+			"start": 6.558,
+			"end": 6.895
+		},
+		{
+			"index": 16,
+			"word": "during",
+			"start": 6.895,
+			"end": 7.17
+		},
+		{
+			"index": 17,
+			"word": "development",
+			"start": 7.17,
+			"end": 7.983
+		},
+		{
+			"index": 18,
+			"word": "and",
+			"start": 7.983,
+			"end": 8.22
+		},
+		{
+			"index": 19,
+			"word": "at",
+			"start": 8.22,
+			"end": 8.32
+		},
+		{
+			"index": 20,
+			"word": "production",
+			"start": 8.32,
+			"end": 8.82
+		},
+		{
+			"index": 21,
+			"word": "stage.",
+			"start": 8.82,
+			"end": 9.883
+		},
+		{
+			"index": 22,
+			"word": "For",
+			"start": 9.883,
+			"end": 10.045
+		},
+		{
+			"index": 23,
+			"word": "Vision",
+			"start": 10.045,
+			"end": 10.395
+		},
+		{
+			"index": 24,
+			"word": "Language",
+			"start": 10.395,
+			"end": 10.77
+		},
+		{
+			"index": 25,
+			"word": "Models",
+			"start": 10.77,
+			"end": 11.483
+		},
+		{
+			"index": 26,
+			"word": "(VLMs),",
+			"start": 11.483,
+			"end": 12.67
+		},
+		{
+			"index": 27,
+			"word": "the",
+			"start": 12.67,
+			"end": 12.808
+		},
+		{
+			"index": 28,
+			"word": "same",
+			"start": 12.808,
+			"end": 13.145
+		},
+		{
+			"index": 29,
+			"word": "principle",
+			"start": 13.145,
+			"end": 13.645
+		},
+		{
+			"index": 30,
+			"word": "applies:",
+			"start": 13.645,
+			"end": 14.62
+		},
+		{
+			"index": 31,
+			"word": "we",
+			"start": 14.62,
+			"end": 14.77
+		},
+		{
+			"index": 32,
+			"word": "need",
+			"start": 14.77,
+			"end": 14.995
+		},
+		{
+			"index": 33,
+			"word": "benchmarks",
+			"start": 14.995,
+			"end": 15.645
+		},
+		{
+			"index": 34,
+			"word": "to",
+			"start": 15.645,
+			"end": 15.77
+		},
+		{
+			"index": 35,
+			"word": "assess",
+			"start": 15.77,
+			"end": 16.12
+		},
+		{
+			"index": 36,
+			"word": "their",
+			"start": 16.12,
+			"end": 16.295
+		},
+		{
+			"index": 37,
+			"word": "capabilities",
+			"start": 16.295,
+			"end": 17.045
+		},
+		{
+			"index": 38,
+			"word": "and",
+			"start": 17.045,
+			"end": 17.158
+		},
+		{
+			"index": 39,
+			"word": "limitations",
+			"start": 17.158,
+			"end": 17.87
+		},
+		{
+			"index": 40,
+			"word": "during",
+			"start": 17.87,
+			"end": 18.645
+		},
+		{
+			"index": 41,
+			"word": "development,",
+			"start": 19.24,
+			"end": 20.053
+		},
+		{
+			"index": 42,
+			"word": "and",
+			"start": 20.053,
+			"end": 20.253
+		},
+		{
+			"index": 43,
+			"word": "real-world",
+			"start": 20.253,
+			"end": 20.84
+		},
+		{
+			"index": 44,
+			"word": "testing",
+			"start": 20.84,
+			"end": 21.665
+		},
+		{
+			"index": 45,
+			"word": "to",
+			"start": 21.665,
+			"end": 21.84
+		},
+		{
+			"index": 46,
+			"word": "ensure",
+			"start": 21.84,
+			"end": 22.24
+		},
+		{
+			"index": 47,
+			"word": "reliability",
+			"start": 22.24,
+			"end": 23.09
+		},
+		{
+			"index": 48,
+			"word": "and",
+			"start": 23.09,
+			"end": 23.215
+		},
+		{
+			"index": 49,
+			"word": "practical",
+			"start": 23.215,
+			"end": 23.765
+		},
+		{
+			"index": 50,
+			"word": "usefulness",
+			"start": 23.765,
+			"end": 24.49
+		},
+		{
+			"index": 51,
+			"word": "once",
+			"start": 24.49,
+			"end": 24.815
+		},
+		{
+			"index": 52,
+			"word": "deployed.",
+			"start": 24.815,
+			"end": 25.79
+		},
+		{
+			"index": 53,
+			"word": "Some",
+			"start": 26.31,
+			"end": 26.548
+		},
+		{
+			"index": 54,
+			"word": "widely",
+			"start": 26.548,
+			"end": 26.96
+		},
+		{
+			"index": 55,
+			"word": "used",
+			"start": 26.96,
+			"end": 27.323
+		},
+		{
+			"index": 56,
+			"word": "general-purpose",
+			"start": 27.323,
+			"end": 28.035
+		},
+		{
+			"index": 57,
+			"word": "benchmarks",
+			"start": 28.035,
+			"end": 28.585
+		},
+		{
+			"index": 58,
+			"word": "include:",
+			"start": 28.585,
+			"end": 29.51
+		},
+		{
+			"index": 59,
+			"word": "MMMU",
+			"start": 30.03,
+			"end": 30.905
+		},
+		{
+			"index": 60,
+			"word": "&",
+			"start": 30.905,
+			"end": 31.055
+		},
+		{
+			"index": 61,
+			"word": "MMMU-Pro:",
+			"start": 31.055,
+			"end": 32.455
+		},
+		{
+			"index": 62,
+			"word": "large",
+			"start": 32.455,
+			"end": 32.855
+		},
+		{
+			"index": 63,
+			"word": "multi-discipline",
+			"start": 32.855,
+			"end": 33.605
+		},
+		{
+			"index": 64,
+			"word": "benchmarks",
+			"start": 33.605,
+			"end": 34.18
+		},
+		{
+			"index": 65,
+			"word": "requiring",
+			"start": 34.18,
+			"end": 34.768
+		},
+		{
+			"index": 66,
+			"word": "reasoning",
+			"start": 34.768,
+			"end": 35.23
+		},
+		{
+			"index": 67,
+			"word": "across",
+			"start": 35.23,
+			"end": 35.58
+		},
+		{
+			"index": 68,
+			"word": "domains",
+			"start": 35.58,
+			"end": 36.155
+		},
+		{
+			"index": 69,
+			"word": "like",
+			"start": 36.155,
+			"end": 36.393
+		},
+		{
+			"index": 70,
+			"word": "arts,",
+			"start": 36.393,
+			"end": 37.13
+		},
+		{
+			"index": 71,
+			"word": "science,",
+			"start": 37.13,
+			"end": 37.755
+		},
+		{
+			"index": 72,
+			"word": "and",
+			"start": 37.755,
+			"end": 37.88
+		},
+		{
+			"index": 73,
+			"word": "engineering.",
+			"start": 37.88,
+			"end": 38.93
+		},
+		{
+			"index": 74,
+			"word": "MMBench:",
+			"start": 39.45,
+			"end": 40.6
+		},
+		{
+			"index": 75,
+			"word": "over",
+			"start": 40.6,
+			"end": 40.875
+		},
+		{
+			"index": 76,
+			"word": "3,000",
+			"start": 40.875,
+			"end": 41.625
+		},
+		{
+			"index": 77,
+			"word": "single-choice",
+			"start": 41.625,
+			"end": 42.125
+		},
+		{
+			"index": 78,
+			"word": "questions",
+			"start": 42.125,
+			"end": 42.65
+		},
+		{
+			"index": 79,
+			"word": "testing",
+			"start": 42.65,
+			"end": 43.05
+		},
+		{
+			"index": 80,
+			"word": "skills",
+			"start": 43.05,
+			"end": 43.725
+		},
+		{
+			"index": 81,
+			"word": "such",
+			"start": 43.725,
+			"end": 43.975
+		},
+		{
+			"index": 82,
+			"word": "as",
+			"start": 43.975,
+			"end": 44.137
+		},
+		{
+			"index": 83,
+			"word": "OCR,",
+			"start": 44.137,
+			"end": 45.1
+		},
+		{
+			"index": 84,
+			"word": "localization,",
+			"start": 45.1,
+			"end": 45.975
+		},
+		{
+			"index": 85,
+			"word": "and",
+			"start": 45.975,
+			"end": 46.1
+		},
+		{
+			"index": 86,
+			"word": "reasoning.",
+			"start": 46.1,
+			"end": 47.025
+		},
+		{
+			"index": 87,
+			"word": "MMT-Bench:",
+			"start": 47.545,
+			"end": 48.832
+		},
+		{
+			"index": 88,
+			"word": "focuses",
+			"start": 48.832,
+			"end": 49.37
+		},
+		{
+			"index": 89,
+			"word": "on",
+			"start": 49.37,
+			"end": 49.558
+		},
+		{
+			"index": 90,
+			"word": "expert-level",
+			"start": 49.558,
+			"end": 50.295
+		},
+		{
+			"index": 91,
+			"word": "multimodal",
+			"start": 50.295,
+			"end": 50.97
+		},
+		{
+			"index": 92,
+			"word": "tasks,",
+			"start": 50.97,
+			"end": 51.82
+		},
+		{
+			"index": 93,
+			"word": "including",
+			"start": 51.82,
+			"end": 52.32
+		},
+		{
+			"index": 94,
+			"word": "recognition,",
+			"start": 52.32,
+			"end": 53.283
+		},
+		{
+			"index": 95,
+			"word": "localization,",
+			"start": 53.283,
+			"end": 54.383
+		},
+		{
+			"index": 96,
+			"word": "reasoning,",
+			"start": 54.383,
+			"end": 54.995
+		},
+		{
+			"index": 97,
+			"word": "and",
+			"start": 54.995,
+			"end": 55.12
+		},
+		{
+			"index": 98,
+			"word": "planning.",
+			"start": 55.12,
+			"end": 55.995
+		},
+		{
+			"index": 99,
+			"word": "There",
+			"start": 56.49,
+			"end": 56.615
+		},
+		{
+			"index": 100,
+			"word": "are",
+			"start": 56.615,
+			"end": 56.74
+		},
+		{
+			"index": 101,
+			"word": "also",
+			"start": 56.74,
+			"end": 57.14
+		},
+		{
+			"index": 102,
+			"word": "domain-specific",
+			"start": 57.14,
+			"end": 58.015
+		},
+		{
+			"index": 103,
+			"word": "benchmarks",
+			"start": 58.015,
+			"end": 58.828
+		},
+		{
+			"index": 104,
+			"word": "designed",
+			"start": 58.828,
+			"end": 59.253
+		},
+		{
+			"index": 105,
+			"word": "to",
+			"start": 59.253,
+			"end": 59.34
+		},
+		{
+			"index": 106,
+			"word": "test",
+			"start": 59.34,
+			"end": 59.665
+		},
+		{
+			"index": 107,
+			"word": "specialized",
+			"start": 59.665,
+			"end": 60.29
+		},
+		{
+			"index": 108,
+			"word": "skills:",
+			"start": 60.29,
+			"end": 61.19
+		},
+		{
+			"index": 109,
+			"word": "MathVista:",
+			"start": 61.71,
+			"end": 62.823
+		},
+		{
+			"index": 110,
+			"word": "evaluates",
+			"start": 62.823,
+			"end": 63.497
+		},
+		{
+			"index": 111,
+			"word": "mathematical",
+			"start": 63.497,
+			"end": 64.31
+		},
+		{
+			"index": 112,
+			"word": "reasoning",
+			"start": 64.31,
+			"end": 64.86
+		},
+		{
+			"index": 113,
+			"word": "in",
+			"start": 64.86,
+			"end": 64.947
+		},
+		{
+			"index": 114,
+			"word": "the",
+			"start": 64.947,
+			"end": 65.035
+		},
+		{
+			"index": 115,
+			"word": "context",
+			"start": 65.035,
+			"end": 65.598
+		},
+		{
+			"index": 116,
+			"word": "of",
+			"start": 65.598,
+			"end": 65.685
+		},
+		{
+			"index": 117,
+			"word": "images.",
+			"start": 65.685,
+			"end": 66.66
+		},
+		{
+			"index": 118,
+			"word": "AI2D:",
+			"start": 67.18,
+			"end": 68.167
+		},
+		{
+			"index": 119,
+			"word": "focuses",
+			"start": 68.167,
+			"end": 68.693
+		},
+		{
+			"index": 120,
+			"word": "on",
+			"start": 68.693,
+			"end": 68.83
+		},
+		{
+			"index": 121,
+			"word": "diagram",
+			"start": 68.83,
+			"end": 69.393
+		},
+		{
+			"index": 122,
+			"word": "understanding.",
+			"start": 69.393,
+			"end": 70.505
+		},
+		{
+			"index": 123,
+			"word": "ScienceQA:",
+			"start": 71.025,
+			"end": 71.938
+		},
+		{
+			"index": 124,
+			"word": "science",
+			"start": 71.938,
+			"end": 72.325
+		},
+		{
+			"index": 125,
+			"word": "question",
+			"start": 72.325,
+			"end": 72.775
+		},
+		{
+			"index": 126,
+			"word": "answering.",
+			"start": 72.775,
+			"end": 73.725
+		},
+		{
+			"index": 127,
+			"word": "OCRBench:",
+			"start": 74.22,
+			"end": 75.633
+		},
+		{
+			"index": 128,
+			"word": "assesses",
+			"start": 75.633,
+			"end": 76.158
+		},
+		{
+			"index": 129,
+			"word": "document",
+			"start": 76.158,
+			"end": 76.645
+		},
+		{
+			"index": 130,
+			"word": "understanding",
+			"start": 76.645,
+			"end": 77.432
+		},
+		{
+			"index": 131,
+			"word": "and",
+			"start": 77.432,
+			"end": 77.607
+		},
+		{
+			"index": 132,
+			"word": "OCR",
+			"start": 77.607,
+			"end": 78.17
+		},
+		{
+			"index": 133,
+			"word": "capabilities.",
+			"start": 78.17,
+			"end": 79.32
+		},
+		{
+			"index": 134,
+			"word": "Finally,",
+			"start": 79.815,
+			"end": 80.415
+		},
+		{
+			"index": 135,
+			"word": "for",
+			"start": 80.415,
+			"end": 80.54
+		},
+		{
+			"index": 136,
+			"word": "a",
+			"start": 80.54,
+			"end": 80.653
+		},
+		{
+			"index": 137,
+			"word": "streamlined",
+			"start": 80.653,
+			"end": 81.315
+		},
+		{
+			"index": 138,
+			"word": "evaluation",
+			"start": 81.315,
+			"end": 81.965
+		},
+		{
+			"index": 139,
+			"word": "workflow,",
+			"start": 81.965,
+			"end": 82.865
+		},
+		{
+			"index": 140,
+			"word": "the",
+			"start": 82.865,
+			"end": 83.028
+		},
+		{
+			"index": 141,
+			"word": "OpenVLM",
+			"start": 83.028,
+			"end": 84.015
+		},
+		{
+			"index": 142,
+			"word": "Leaderboard",
+			"start": 84.015,
+			"end": 84.59
+		},
+		{
+			"index": 143,
+			"word": "provides",
+			"start": 84.59,
+			"end": 85.003
+		},
+		{
+			"index": 144,
+			"word": "a",
+			"start": 85.003,
+			"end": 85.103
+		},
+		{
+			"index": 145,
+			"word": "toolkit",
+			"start": 85.103,
+			"end": 85.678
+		},
+		{
+			"index": 146,
+			"word": "to",
+			"start": 85.678,
+			"end": 85.84
+		},
+		{
+			"index": 147,
+			"word": "evaluate",
+			"start": 85.84,
+			"end": 86.453
+		},
+		{
+			"index": 148,
+			"word": "VLMs",
+			"start": 86.453,
+			"end": 87.415
+		},
+		{
+			"index": 149,
+			"word": "across",
+			"start": 87.415,
+			"end": 87.853
+		},
+		{
+			"index": 150,
+			"word": "multiple",
+			"start": 87.853,
+			"end": 88.34
+		},
+		{
+			"index": 151,
+			"word": "benchmarks",
+			"start": 88.34,
+			"end": 89.203
+		},
+		{
+			"index": 152,
+			"word": "with",
+			"start": 89.203,
+			"end": 89.353
+		},
+		{
+			"index": 153,
+			"word": "a",
+			"start": 89.353,
+			"end": 89.453
+		},
+		{
+			"index": 154,
+			"word": "single",
+			"start": 89.453,
+			"end": 89.79
+		},
+		{
+			"index": 155,
+			"word": "command.",
+			"start": 89.79,
+			"end": 90.74
+		}
+	],
+	"textHash": "ee3bb066559030d2",
+	"wordCount": 156,
+	"source": "generated"
+}

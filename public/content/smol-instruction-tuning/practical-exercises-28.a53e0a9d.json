@@ -1,0 +1,1023 @@
+{
+	"id": "practical-exercises-28",
+	"title": "Optional: Train with LoRA/PEFT (memory-efficient)",
+	"text": "Optional: Train with LoRA/PEFT (memory-efficient) If you have limited GPU memory or want faster iterations, use LoRA via PEFT. This trains only small adapter weights while keeping the base model frozen, then you can either keep using adapters or merge them later for deployment.",
+	"code": "# LoRA configuration with PEFT\nfrom peft import LoraConfig\n\npeft_config = LoraConfig(\n    r=8,\n    lora_alpha=16,\n    lora_dropout=0.05,\n    bias=\"none\",\n    task_type=\"CAUSAL_LM\",\n)\n\n# Create SFTTrainer with LoRA enabled\nfrom trl import SFTTrainer\n\nlora_trainer = SFTTrainer(\n    model=model,\n    train_dataset=formatted_dataset,  # dataset with a \"text\" field or messages + dataset_text_field in config\n    args=training_config,\n    peft_config=peft_config,  # << enable LoRA\n)\n\nprint(\"Starting LoRA training…\")\nlora_trainer.train()",
+	"contentHash": "c1bc84fa98992f41",
+	"wordTimings": [
+		{
+			"word": "Optional:",
+			"start": 0.275,
+			"end": 0.913,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Train",
+			"start": 0.913,
+			"end": 1.188,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "with",
+			"start": 1.188,
+			"end": 1.35,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "LoRA/PEFT",
+			"start": 1.35,
+			"end": 2.75,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "(memory-efficient)",
+			"start": 2.75,
+			"end": 4.05,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "If",
+			"start": 4.52,
+			"end": 4.67,
+			"paragraphBreak": true
+		},
+		{
+			"word": "you",
+			"start": 4.67,
+			"end": 4.77
+		},
+		{
+			"word": "have",
+			"start": 4.77,
+			"end": 4.97
+		},
+		{
+			"word": "limited",
+			"start": 4.97,
+			"end": 5.382
+		},
+		{
+			"word": "GPU",
+			"start": 5.382,
+			"end": 5.945
+		},
+		{
+			"word": "memory",
+			"start": 5.945,
+			"end": 6.645
+		},
+		{
+			"word": "or",
+			"start": 6.645,
+			"end": 6.82
+		},
+		{
+			"word": "want",
+			"start": 6.82,
+			"end": 7.108
+		},
+		{
+			"word": "faster",
+			"start": 7.108,
+			"end": 7.483
+		},
+		{
+			"word": "iterations,",
+			"start": 7.483,
+			"end": 8.558
+		},
+		{
+			"word": "use",
+			"start": 8.558,
+			"end": 8.883
+		},
+		{
+			"word": "LoRA",
+			"start": 8.883,
+			"end": 9.308
+		},
+		{
+			"word": "via",
+			"start": 9.308,
+			"end": 9.657
+		},
+		{
+			"word": "PEFT.",
+			"start": 9.657,
+			"end": 11.133
+		},
+		{
+			"word": "This",
+			"start": 11.133,
+			"end": 11.37
+		},
+		{
+			"word": "trains",
+			"start": 11.37,
+			"end": 11.808
+		},
+		{
+			"word": "only",
+			"start": 11.808,
+			"end": 12.17
+		},
+		{
+			"word": "small",
+			"start": 12.17,
+			"end": 12.57
+		},
+		{
+			"word": "adapter",
+			"start": 12.57,
+			"end": 13.07
+		},
+		{
+			"word": "weights",
+			"start": 13.07,
+			"end": 13.42
+		},
+		{
+			"word": "while",
+			"start": 13.42,
+			"end": 13.645
+		},
+		{
+			"word": "keeping",
+			"start": 13.645,
+			"end": 13.958
+		},
+		{
+			"word": "the",
+			"start": 13.958,
+			"end": 14.045
+		},
+		{
+			"word": "base",
+			"start": 14.045,
+			"end": 14.383
+		},
+		{
+			"word": "model",
+			"start": 14.383,
+			"end": 14.745
+		},
+		{
+			"word": "frozen,",
+			"start": 14.745,
+			"end": 15.62
+		},
+		{
+			"word": "then",
+			"start": 15.62,
+			"end": 15.795
+		},
+		{
+			"word": "you",
+			"start": 15.795,
+			"end": 15.895
+		},
+		{
+			"word": "can",
+			"start": 15.895,
+			"end": 16.057
+		},
+		{
+			"word": "either",
+			"start": 16.057,
+			"end": 16.37
+		},
+		{
+			"word": "keep",
+			"start": 16.37,
+			"end": 16.645
+		},
+		{
+			"word": "using",
+			"start": 16.645,
+			"end": 16.945
+		},
+		{
+			"word": "adapters",
+			"start": 16.945,
+			"end": 17.795
+		},
+		{
+			"word": "or",
+			"start": 17.795,
+			"end": 18.008
+		},
+		{
+			"word": "merge",
+			"start": 18.008,
+			"end": 18.307
+		},
+		{
+			"word": "them",
+			"start": 18.307,
+			"end": 18.495
+		},
+		{
+			"word": "later",
+			"start": 18.495,
+			"end": 18.845
+		},
+		{
+			"word": "for",
+			"start": 18.845,
+			"end": 18.97
+		},
+		{
+			"word": "deployment.",
+			"start": 18.97,
+			"end": 19.97
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-lora-configuration-with--0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# LoRA configuration with PEFT",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-from-peft-import-loracon-1": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "from",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " peft ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "import",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " LoraConfig",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-2": {
+					"parts": {
+						"auto-line-2-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-2-empty"
+					]
+				},
+				"auto-peft-config-loraconfig-3": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "peft_config ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " LoraConfig(",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-r-8-4": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    r",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "8",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-lora-alpha-16-5": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    lora_alpha",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "16",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-lora-dropout-0-05-6": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    lora_dropout",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "0.05",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-bias-none-7": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    bias",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "\"none\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-task-type-causal-lm-8": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    task_type",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "\"CAUSAL_LM\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-9": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-10": {
+					"parts": {
+						"auto-line-10-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-10-empty"
+					]
+				},
+				"auto-create-sfttrainer-with-l-11": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Create SFTTrainer with LoRA enabled",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-from-trl-import-sfttrain-12": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "from",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " trl ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "import",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " SFTTrainer",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-13": {
+					"parts": {
+						"auto-line-13-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-13-empty"
+					]
+				},
+				"auto-lora-trainer-sfttrainer-14": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "lora_trainer ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " SFTTrainer(",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-model-model-15": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    model",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "model,",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-train-dataset-formatted--16": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    train_dataset",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "formatted_dataset,  ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "# dataset with a \"text\" field or messages + dataset_text_field in config",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-args-training-config-17": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    args",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "training_config,",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-peft-config-peft-config--18": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    peft_config",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "peft_config,  ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "# << enable LoRA",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-19": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-20": {
+					"parts": {
+						"auto-line-20-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-20-empty"
+					]
+				},
+				"auto-print-starting-lora-trai-21": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "print",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"Starting LoRA training…\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-lora-trainer-train-22": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "lora_trainer.train()",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-lora-configuration-with--0",
+					"auto-from-peft-import-loracon-1",
+					"auto-line-2",
+					"auto-peft-config-loraconfig-3",
+					"auto-r-8-4",
+					"auto-lora-alpha-16-5",
+					"auto-lora-dropout-0-05-6",
+					"auto-bias-none-7",
+					"auto-task-type-causal-lm-8",
+					"auto-line-9",
+					"auto-line-10",
+					"auto-create-sfttrainer-with-l-11",
+					"auto-from-trl-import-sfttrain-12",
+					"auto-line-13",
+					"auto-lora-trainer-sfttrainer-14",
+					"auto-model-model-15",
+					"auto-train-dataset-formatted--16",
+					"auto-args-training-config-17",
+					"auto-peft-config-peft-config--18",
+					"auto-line-19",
+					"auto-line-20",
+					"auto-print-starting-lora-trai-21",
+					"auto-lora-trainer-train-22"
+				],
+				"state": {
+					"auto-lora-configuration-with--0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-from-peft-import-loracon-1": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-2": {
+						"parts": {
+							"auto-line-2-empty": true
+						},
+						"entering": true
+					},
+					"auto-peft-config-loraconfig-3": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-r-8-4": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-lora-alpha-16-5": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-lora-dropout-0-05-6": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-bias-none-7": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-task-type-causal-lm-8": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-9": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-10": {
+						"parts": {
+							"auto-line-10-empty": true
+						},
+						"entering": true
+					},
+					"auto-create-sfttrainer-with-l-11": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-from-trl-import-sfttrain-12": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-13": {
+						"parts": {
+							"auto-line-13-empty": true
+						},
+						"entering": true
+					},
+					"auto-lora-trainer-sfttrainer-14": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-model-model-15": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-train-dataset-formatted--16": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-args-training-config-17": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-peft-config-peft-config--18": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-19": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-20": {
+						"parts": {
+							"auto-line-20-empty": true
+						},
+						"entering": true
+					},
+					"auto-print-starting-lora-trai-21": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-lora-trainer-train-22": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 44
+	},
+	"groupId": "practical-exercises",
+	"groupTitle": "Practical Exercises",
+	"isFirstInGroup": false,
+	"audioFile": "practical-exercises-28.4dfaa34d.webm"
+}

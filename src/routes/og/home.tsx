@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router"
-import { OGFrame } from "./-frame"
+import { PROJECT_DESCRIPTION, PROJECT_NAME } from "@/lib/project"
 
 export const Route = createFileRoute("/og/home")({
 	component: HomeOGTemplate,
@@ -7,38 +7,13 @@ export const Route = createFileRoute("/og/home")({
 
 function HomeOGTemplate() {
 	return (
-		<OGFrame>
-			<div>
-				<div className="flex items-center justify-between">
-					<span className="text-[80px] font-bold leading-[1] tracking-[0.02em] text-white uppercase">EFFECT</span>
-					<span className="text-[80px] font-bold leading-[1] tracking-[0.02em] text-white uppercase">INSTITUTE</span>
-				</div>
-				<div className="mt-6 flex flex-col gap-2 text-[26px] tracking-[0.15em] text-white/50 uppercase">
-					<div className="flex justify-between">
-						<span>ERRORS</span>
-						<span>SERVICES</span>
-						<span>LAYERS</span>
-						<span>CONTEXT</span>
-					</div>
-					<div className="flex justify-between">
-						<span>STREAMS</span>
-						<span>FIBERS</span>
-						<span>CONCURRENCY</span>
-						<span>RETRIES</span>
-					</div>
-					<div className="flex justify-between">
-						<span>RESOURCES</span>
-						<span>SCHEDULING</span>
-						<span>TESTING</span>
-						<span>TRACING</span>
-					</div>
-				</div>
+		<section className="flex h-[630px] w-[1200px] bg-[#090909] p-10 text-[#f4eee1]">
+			<div className="relative isolate flex w-full flex-col justify-center overflow-hidden border border-white/20 px-[72px]">
+				<div className="absolute inset-0 -z-10 bg-[radial-gradient(circle,white_1px,transparent_1.2px)] bg-size-[16px_16px] opacity-[0.12] [mask-image:linear-gradient(to_left,black,transparent_72%)]" />
+				<div aria-hidden="true" className="mb-10 h-1 w-16 bg-[#cfaa72]" />
+				<h1 className="text-[94px] leading-[1.12] font-bold tracking-[-0.06em]">{PROJECT_NAME}</h1>
+				<p className="mt-8 max-w-[760px] text-[27px] leading-snug text-pretty text-white/70">{PROJECT_DESCRIPTION}</p>
 			</div>
-			<div className="flex items-center gap-6 text-[18px] tracking-[0.2em] text-white/40">
-				<span className="flex-1 border-t border-white/20" />
-				<span>TAKE THE EFFECT PILL</span>
-				<span className="flex-1 border-t border-white/20" />
-			</div>
-		</OGFrame>
+		</section>
 	)
 }

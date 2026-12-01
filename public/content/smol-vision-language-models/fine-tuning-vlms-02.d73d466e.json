@@ -1,0 +1,1125 @@
+{
+	"id": "fine-tuning-vlms-02",
+	"title": "Supervised Fine-Tuning (SFT)",
+	"text": "Supervised Fine-Tuning (SFT) SFT adapts a pre-trained VLM to a specific task using labeled datasets (image-text pairs). Examples include: Visual question answering (VQA) Image captioning Chart or diagram interpretation When to Use SFT Specialize a VLM in a domain where the base model struggles. Learn domain-specific vocabulary or visual patterns. Limitations Requires high-quality, labeled datasets. Can be computationally intensive. Risk of overfitting if fine-tuning is too narrow. Usage Example The SFTTrainer supports training VLMs directly. Your dataset should include an additional images column containing the visual inputs. See the dataset format docs for details.",
+	"code": "from trl import SFTConfig\n\ntraining_args = SFTConfig(\n   max_length=None,\n   output_dir=\"./fine_tuned_model\",\n   per_device_train_batch_size=4,\n   num_train_epochs=3,\n   learning_rate=5e-5,\n   save_steps=1000,\n   bf16=True,\n   gradient_checkpointing=True,\n   gradient_accumulation_steps=16,\n   logging_steps=50\n)",
+	"resources": [
+		{
+			"label": "Run the pinned vision recipe",
+			"url": "https://github.com/WellDunDun/fine-tune-along/tree/main/labs/post-training#3-vision-fine-tuning"
+		},
+		{
+			"label": "SFTTrainer",
+			"url": "https://huggingface.co/docs/trl/en/sft_trainer"
+		},
+		{
+			"label": "dataset format docs",
+			"url": "https://huggingface.co/docs/trl/dataset_formats#vision-dataset"
+		}
+	],
+	"contentHash": "2fab4f3d3957c27a",
+	"wordTimings": [
+		{
+			"word": "Supervised",
+			"start": 0.3,
+			"end": 0.85,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Fine-Tuning",
+			"start": 0.85,
+			"end": 1.588,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "(SFT)",
+			"start": 1.588,
+			"end": 2.7,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "SFT",
+			"start": 3.195,
+			"end": 3.933,
+			"paragraphBreak": true
+		},
+		{
+			"word": "adapts",
+			"start": 3.933,
+			"end": 4.333
+		},
+		{
+			"word": "a",
+			"start": 4.333,
+			"end": 4.395
+		},
+		{
+			"word": "pre-trained",
+			"start": 4.395,
+			"end": 5.008
+		},
+		{
+			"word": "VLM",
+			"start": 5.008,
+			"end": 5.733
+		},
+		{
+			"word": "to",
+			"start": 5.733,
+			"end": 5.833
+		},
+		{
+			"word": "a",
+			"start": 5.833,
+			"end": 5.895
+		},
+		{
+			"word": "specific",
+			"start": 5.895,
+			"end": 6.395,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "task",
+			"start": 6.395,
+			"end": 7.045,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "using",
+			"start": 7.045,
+			"end": 7.408
+		},
+		{
+			"word": "labeled",
+			"start": 7.408,
+			"end": 7.845
+		},
+		{
+			"word": "datasets",
+			"start": 7.845,
+			"end": 8.42
+		},
+		{
+			"word": "(image-text",
+			"start": 8.42,
+			"end": 9.045
+		},
+		{
+			"word": "pairs).",
+			"start": 9.045,
+			"end": 10.108
+		},
+		{
+			"word": "Examples",
+			"start": 10.108,
+			"end": 10.72
+		},
+		{
+			"word": "include:",
+			"start": 10.72,
+			"end": 11.62
+		},
+		{
+			"word": "Visual",
+			"start": 12.14,
+			"end": 12.465,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "question",
+			"start": 12.465,
+			"end": 12.89
+		},
+		{
+			"word": "answering",
+			"start": 12.89,
+			"end": 13.553
+		},
+		{
+			"word": "(VQA)",
+			"start": 13.553,
+			"end": 14.665
+		},
+		{
+			"word": "Image",
+			"start": 15.235,
+			"end": 15.535,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "captioning",
+			"start": 15.535,
+			"end": 16.385
+		},
+		{
+			"word": "Chart",
+			"start": 17.055,
+			"end": 17.405,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "or",
+			"start": 17.405,
+			"end": 17.53
+		},
+		{
+			"word": "diagram",
+			"start": 17.53,
+			"end": 18.018
+		},
+		{
+			"word": "interpretation",
+			"start": 18.018,
+			"end": 19.08
+		},
+		{
+			"word": "When",
+			"start": 19.7,
+			"end": 19.825,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "to",
+			"start": 19.825,
+			"end": 19.925,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Use",
+			"start": 19.925,
+			"end": 20.213,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "SFT",
+			"start": 20.213,
+			"end": 21.1,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Specialize",
+			"start": 21.745,
+			"end": 22.32,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "a",
+			"start": 22.32,
+			"end": 22.432
+		},
+		{
+			"word": "VLM",
+			"start": 22.432,
+			"end": 23.395
+		},
+		{
+			"word": "in",
+			"start": 23.395,
+			"end": 23.508
+		},
+		{
+			"word": "a",
+			"start": 23.508,
+			"end": 23.57
+		},
+		{
+			"word": "domain",
+			"start": 23.57,
+			"end": 24.033
+		},
+		{
+			"word": "where",
+			"start": 24.033,
+			"end": 24.158
+		},
+		{
+			"word": "the",
+			"start": 24.158,
+			"end": 24.245
+		},
+		{
+			"word": "base",
+			"start": 24.245,
+			"end": 24.57
+		},
+		{
+			"word": "model",
+			"start": 24.57,
+			"end": 24.945
+		},
+		{
+			"word": "struggles.",
+			"start": 24.945,
+			"end": 25.895
+		},
+		{
+			"word": "Learn",
+			"start": 26.415,
+			"end": 26.69,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "domain-specific",
+			"start": 26.69,
+			"end": 27.565
+		},
+		{
+			"word": "vocabulary",
+			"start": 27.565,
+			"end": 28.54
+		},
+		{
+			"word": "or",
+			"start": 28.54,
+			"end": 28.715
+		},
+		{
+			"word": "visual",
+			"start": 28.715,
+			"end": 29.04
+		},
+		{
+			"word": "patterns.",
+			"start": 29.04,
+			"end": 29.965
+		},
+		{
+			"word": "Limitations",
+			"start": 30.585,
+			"end": 31.685,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "Requires",
+			"start": 32.355,
+			"end": 32.83,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "high-quality,",
+			"start": 32.83,
+			"end": 33.743,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "labeled",
+			"start": 33.743,
+			"end": 34.13,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "datasets.",
+			"start": 34.13,
+			"end": 35.155,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Can",
+			"start": 35.65,
+			"end": 35.788,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "be",
+			"start": 35.788,
+			"end": 35.938
+		},
+		{
+			"word": "computationally",
+			"start": 35.938,
+			"end": 36.8,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "intensive.",
+			"start": 36.8,
+			"end": 37.875,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Risk",
+			"start": 38.395,
+			"end": 38.633,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "of",
+			"start": 38.633,
+			"end": 38.72
+		},
+		{
+			"word": "overfitting",
+			"start": 38.72,
+			"end": 39.457,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "if",
+			"start": 39.457,
+			"end": 39.62
+		},
+		{
+			"word": "fine-tuning",
+			"start": 39.62,
+			"end": 40.245
+		},
+		{
+			"word": "is",
+			"start": 40.245,
+			"end": 40.408
+		},
+		{
+			"word": "too",
+			"start": 40.408,
+			"end": 40.62
+		},
+		{
+			"word": "narrow.",
+			"start": 40.62,
+			"end": 41.42
+		},
+		{
+			"word": "Usage",
+			"start": 42.015,
+			"end": 42.415,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "Example",
+			"start": 42.415,
+			"end": 43.19,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "The",
+			"start": 43.835,
+			"end": 43.973,
+			"paragraphBreak": true
+		},
+		{
+			"word": "SFTTrainer",
+			"start": 43.973,
+			"end": 45.048,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "supports",
+			"start": 45.048,
+			"end": 45.548
+		},
+		{
+			"word": "training",
+			"start": 45.548,
+			"end": 46.023
+		},
+		{
+			"word": "VLMs",
+			"start": 46.023,
+			"end": 46.735
+		},
+		{
+			"word": "directly.",
+			"start": 46.735,
+			"end": 47.823
+		},
+		{
+			"word": "Your",
+			"start": 47.823,
+			"end": 48.035
+		},
+		{
+			"word": "dataset",
+			"start": 48.035,
+			"end": 48.535
+		},
+		{
+			"word": "should",
+			"start": 48.535,
+			"end": 48.673
+		},
+		{
+			"word": "include",
+			"start": 48.673,
+			"end": 49.16
+		},
+		{
+			"word": "an",
+			"start": 49.16,
+			"end": 49.26
+		},
+		{
+			"word": "additional",
+			"start": 49.26,
+			"end": 49.835
+		},
+		{
+			"word": "images",
+			"start": 49.835,
+			"end": 50.285,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "column",
+			"start": 50.285,
+			"end": 50.935
+		},
+		{
+			"word": "containing",
+			"start": 50.935,
+			"end": 51.473
+		},
+		{
+			"word": "the",
+			"start": 51.473,
+			"end": 51.56
+		},
+		{
+			"word": "visual",
+			"start": 51.56,
+			"end": 51.96
+		},
+		{
+			"word": "inputs.",
+			"start": 51.96,
+			"end": 53.048
+		},
+		{
+			"word": "See",
+			"start": 53.048,
+			"end": 53.335
+		},
+		{
+			"word": "the",
+			"start": 53.335,
+			"end": 53.435
+		},
+		{
+			"word": "dataset",
+			"start": 53.435,
+			"end": 53.973
+		},
+		{
+			"word": "format",
+			"start": 53.973,
+			"end": 54.41
+		},
+		{
+			"word": "docs",
+			"start": 54.41,
+			"end": 54.785
+		},
+		{
+			"word": "for",
+			"start": 54.785,
+			"end": 54.91
+		},
+		{
+			"word": "details.",
+			"start": 54.91,
+			"end": 55.885
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-from-trl-import-sftconfi-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "from",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " trl ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "import",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " SFTConfig",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-1": {
+					"parts": {
+						"auto-line-1-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-1-empty"
+					]
+				},
+				"auto-training-args-sftconfig-2": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "training_args ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " SFTConfig(",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-max-length-none-3": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "   max_length",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "None",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-output-dir-fine-tuned-mo-4": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "   output_dir",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "\"./fine_tuned_model\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-per-device-train-batch-s-5": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "   per_device_train_batch_size",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "4",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-num-train-epochs-3-6": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "   num_train_epochs",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "3",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-learning-rate-5e-5-7": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "   learning_rate",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "5e-5",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-save-steps-1000-8": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "   save_steps",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "1000",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-bf16-true-9": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "   bf16",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "True",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-gradient-checkpointing-t-10": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "   gradient_checkpointing",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "True",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-gradient-accumulation-st-11": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "   gradient_accumulation_steps",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "16",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-logging-steps-50-12": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "   logging_steps",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "50",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-13": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-from-trl-import-sftconfi-0",
+					"auto-line-1",
+					"auto-training-args-sftconfig-2",
+					"auto-max-length-none-3",
+					"auto-output-dir-fine-tuned-mo-4",
+					"auto-per-device-train-batch-s-5",
+					"auto-num-train-epochs-3-6",
+					"auto-learning-rate-5e-5-7",
+					"auto-save-steps-1000-8",
+					"auto-bf16-true-9",
+					"auto-gradient-checkpointing-t-10",
+					"auto-gradient-accumulation-st-11",
+					"auto-logging-steps-50-12",
+					"auto-line-13"
+				],
+				"state": {
+					"auto-from-trl-import-sftconfi-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-1": {
+						"parts": {
+							"auto-line-1-empty": true
+						},
+						"entering": true
+					},
+					"auto-training-args-sftconfig-2": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-max-length-none-3": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-output-dir-fine-tuned-mo-4": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-per-device-train-batch-s-5": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-num-train-epochs-3-6": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-learning-rate-5e-5-7": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-save-steps-1000-8": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-bf16-true-9": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-gradient-checkpointing-t-10": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-gradient-accumulation-st-11": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-logging-steps-50-12": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-13": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 94
+	},
+	"groupId": "fine-tuning-vlms",
+	"groupTitle": "Fine-Tuning VLMs",
+	"isFirstInGroup": false,
+	"audioFile": "fine-tuning-vlms-02.1b07b87d.webm"
+}

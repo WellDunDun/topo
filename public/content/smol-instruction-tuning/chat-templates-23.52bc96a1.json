@@ -1,0 +1,864 @@
+{
+	"id": "chat-templates-23",
+	"title": "Chat Templates with Tools (Part 2)",
+	"text": "The output of the chat template with tools is:",
+	"code": "Chat template with tools:\n<|im_start|>system\n## Metadata\n\nKnowledge Cutoff Date: June 2025\nToday Date: 01 September 2025\nReasoning Mode: /think\n\n## Custom Instructions\n\nYou are a helpful assistant with access to tools.\n\n### Tools\n\nYou may call one or more functions to assist with the user query.\nYou are provided with function signatures within <tools></tools> XML tags:\n\n<tools>\n{'type': 'function', 'function': {'name': 'get_weather', 'description': 'Get the current weather for a location', 'parameters': {'type': 'object', 'properties': {'location': {'type': 'string', 'description': 'The city and state, e.g. San Francisco, CA'}, 'unit': {'type': 'string', 'enum': ['celsius', 'fahrenheit'], 'description': 'The temperature unit'}}, 'required': ['location']}}}\n{'type': 'function', 'function': {'name': 'calculate', 'description': 'Perform mathematical calculations', 'parameters': {'type': 'object', 'properties': {'expression': {'type': 'string', 'description': 'Mathematical expression to evaluate'}}, 'required': ['expression']}}}\n</tools>\n\nFor each function call, return a json object with function name and arguments within <tool_call></tool_call> XML tags:\n<tool_call>\n{\"name\": <function-name>, \"arguments\": <args-json-object>}\n...\n{\"temperature\": 22, \"condition\": \"sunny\", \"humidity\": 60}<|im_end|>\n<|im_start|>assistant\nThe weather in Paris is currently sunny with a temperature of 22°C and 60% humidity. It's a beautiful day!<|im_end|>",
+	"contentHash": "40bc5781e12d3491",
+	"wordTimings": [
+		{
+			"word": "The",
+			"start": 0.275,
+			"end": 0.413
+		},
+		{
+			"word": "output",
+			"start": 0.413,
+			"end": 0.738
+		},
+		{
+			"word": "of",
+			"start": 0.738,
+			"end": 0.813
+		},
+		{
+			"word": "the",
+			"start": 0.813,
+			"end": 0.9
+		},
+		{
+			"word": "chat",
+			"start": 0.9,
+			"end": 1.15
+		},
+		{
+			"word": "template",
+			"start": 1.15,
+			"end": 1.513
+		},
+		{
+			"word": "with",
+			"start": 1.513,
+			"end": 1.675
+		},
+		{
+			"word": "tools",
+			"start": 1.675,
+			"end": 2.15
+		},
+		{
+			"word": "is:",
+			"start": 2.15,
+			"end": 2.85
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-chat-template-with-tools-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Chat template with tools:",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-im-start-system-1": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "<|im_start|>system",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-metadata-2": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "## Metadata",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-3": {
+					"parts": {
+						"auto-line-3-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-3-empty"
+					]
+				},
+				"auto-knowledge-cutoff-date-ju-4": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Knowledge Cutoff Date: June 2025",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-today-date-01-september--5": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Today Date: 01 September 2025",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-reasoning-mode-think-6": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Reasoning Mode: /think",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-7": {
+					"parts": {
+						"auto-line-7-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-7-empty"
+					]
+				},
+				"auto-custom-instructions-8": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "## Custom Instructions",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-9": {
+					"parts": {
+						"auto-line-9-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-9-empty"
+					]
+				},
+				"auto-you-are-a-helpful-assist-10": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "You are a helpful assistant with access to tools.",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-11": {
+					"parts": {
+						"auto-line-11-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-11-empty"
+					]
+				},
+				"auto-tools-12": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "### Tools",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-13": {
+					"parts": {
+						"auto-line-13-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-13-empty"
+					]
+				},
+				"auto-you-may-call-one-or-more-14": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "You may call one or more functions to assist with the user query.",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-you-are-provided-with-fu-15": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "You are provided with function signatures within <",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "tools",
+									"type": "default",
+									"color": "#85E89D"
+								},
+								{
+									"text": "></",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "tools",
+									"type": "default",
+									"color": "#85E89D"
+								},
+								{
+									"text": "> XML tags:",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-16": {
+					"parts": {
+						"auto-line-16-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-16-empty"
+					]
+				},
+				"auto-tools-17": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "<",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "tools",
+									"type": "default",
+									"color": "#85E89D"
+								},
+								{
+									"text": ">",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-type-function-function-n-18": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "{'type': 'function', 'function': {'name': 'get_weather', 'description': 'Get the current weather for a location', 'parameters': {'type': 'object', 'properties': {'location': {'type': 'string', 'description': 'The city and state, e.g. San Francisco, CA'}, 'unit': {'type': 'string', 'enum': ['celsius', 'fahrenheit'], 'description': 'The temperature unit'}}, 'required': ['location']}}}",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-type-function-function-n-19": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "{'type': 'function', 'function': {'name': 'calculate', 'description': 'Perform mathematical calculations', 'parameters': {'type': 'object', 'properties': {'expression': {'type': 'string', 'description': 'Mathematical expression to evaluate'}}, 'required': ['expression']}}}",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-tools-20": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "</",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "tools",
+									"type": "default",
+									"color": "#85E89D"
+								},
+								{
+									"text": ">",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-21": {
+					"parts": {
+						"auto-line-21-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-21-empty"
+					]
+				},
+				"auto-for-each-function-call-r-22": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "For each function call, return a json object with function name and arguments within <",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "tool_call",
+									"type": "default",
+									"color": "#85E89D"
+								},
+								{
+									"text": "></",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "tool_call",
+									"type": "default",
+									"color": "#85E89D"
+								},
+								{
+									"text": "> XML tags:",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-tool-call-23": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "<",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "tool_call",
+									"type": "default",
+									"color": "#85E89D"
+								},
+								{
+									"text": ">",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-name-function-name-argum-24": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "{\"name\": <",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "function-name",
+									"type": "default",
+									"color": "#85E89D"
+								},
+								{
+									"text": ">, \"arguments\": <",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "args-json-object",
+									"type": "default",
+									"color": "#85E89D"
+								},
+								{
+									"text": ">}",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-25": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "...",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-temperature-22-condition-26": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "{\"temperature\": 22, \"condition\": \"sunny\", \"humidity\": 60}<|im_end|>",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-im-start-assistant-27": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "<|im_start|>assistant",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-the-weather-in-paris-is--28": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "The weather in Paris is currently sunny with a temperature of 22°C and 60% humidity. It's a beautiful day!<|im_end|>",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-chat-template-with-tools-0",
+					"auto-im-start-system-1",
+					"auto-metadata-2",
+					"auto-line-3",
+					"auto-knowledge-cutoff-date-ju-4",
+					"auto-today-date-01-september--5",
+					"auto-reasoning-mode-think-6",
+					"auto-line-7",
+					"auto-custom-instructions-8",
+					"auto-line-9",
+					"auto-you-are-a-helpful-assist-10",
+					"auto-line-11",
+					"auto-tools-12",
+					"auto-line-13",
+					"auto-you-may-call-one-or-more-14",
+					"auto-you-are-provided-with-fu-15",
+					"auto-line-16",
+					"auto-tools-17",
+					"auto-type-function-function-n-18",
+					"auto-type-function-function-n-19",
+					"auto-tools-20",
+					"auto-line-21",
+					"auto-for-each-function-call-r-22",
+					"auto-tool-call-23",
+					"auto-name-function-name-argum-24",
+					"auto-line-25",
+					"auto-temperature-22-condition-26",
+					"auto-im-start-assistant-27",
+					"auto-the-weather-in-paris-is--28"
+				],
+				"state": {
+					"auto-chat-template-with-tools-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-im-start-system-1": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-metadata-2": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-3": {
+						"parts": {
+							"auto-line-3-empty": true
+						},
+						"entering": true
+					},
+					"auto-knowledge-cutoff-date-ju-4": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-today-date-01-september--5": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-reasoning-mode-think-6": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-7": {
+						"parts": {
+							"auto-line-7-empty": true
+						},
+						"entering": true
+					},
+					"auto-custom-instructions-8": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-9": {
+						"parts": {
+							"auto-line-9-empty": true
+						},
+						"entering": true
+					},
+					"auto-you-are-a-helpful-assist-10": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-11": {
+						"parts": {
+							"auto-line-11-empty": true
+						},
+						"entering": true
+					},
+					"auto-tools-12": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-13": {
+						"parts": {
+							"auto-line-13-empty": true
+						},
+						"entering": true
+					},
+					"auto-you-may-call-one-or-more-14": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-you-are-provided-with-fu-15": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-16": {
+						"parts": {
+							"auto-line-16-empty": true
+						},
+						"entering": true
+					},
+					"auto-tools-17": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-type-function-function-n-18": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-type-function-function-n-19": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-tools-20": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-21": {
+						"parts": {
+							"auto-line-21-empty": true
+						},
+						"entering": true
+					},
+					"auto-for-each-function-call-r-22": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-tool-call-23": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-name-function-name-argum-24": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-25": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-temperature-22-condition-26": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-im-start-assistant-27": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-the-weather-in-paris-is--28": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 9
+	},
+	"groupId": "chat-templates",
+	"groupTitle": "Chat Templates",
+	"isFirstInGroup": false,
+	"audioFile": "chat-templates-23.daf7ecc2.webm"
+}

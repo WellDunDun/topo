@@ -1,0 +1,908 @@
+{
+	"id": "hands-on-fine-tuning-vlms-13",
+	"title": "Exercise 2: Fine-Tune the Model Using LoRA",
+	"text": "The model generates a reponse, but it's not exactly correct. It could be improved with some fine-tuning. Now that we've seen how to build prompts and generate responses with SmolVLM2-2.2B-Instruct, it's time to learn how to adapt and fine-tune the model efficiently using LoRA (Low-Rank Adaptation). This approach allows training large models with fewer resources and prepares the model for specific downstream tasks. Exercise 2: Fine-Tune the Model Using LoRA In this exercise, we'll apply LoRA (Low-Rank Adaptation) to fine-tune our Vision-Language Model efficiently. LoRA works by injecting trainable low-rank matrices into existing model layers, enabling large models to be fine-tuned with significantly fewer trainable parameters. This approach reduces memory usage and speeds up training while maintaining high performance.",
+	"code": "system_message = \"\"\"You are a Vision Language Model specialized in interpreting visual data from chart images.\nYour task is to analyze the provided chart image and respond to queries with concise answers, usually a single word, number, or short phrase.\nThe charts include a variety of types (e.g., line charts, bar charts) and contain colors, labels, and text.\nFocus on delivering accurate, succinct answers based on the visual information. Avoid additional explanation unless absolutely necessary.\"\"\"",
+	"contentHash": "6a43078c4da868f9",
+	"wordTimings": [
+		{
+			"word": "The",
+			"start": 0.25,
+			"end": 0.35
+		},
+		{
+			"word": "model",
+			"start": 0.35,
+			"end": 0.713
+		},
+		{
+			"word": "generates",
+			"start": 0.713,
+			"end": 1.213
+		},
+		{
+			"word": "a",
+			"start": 1.213,
+			"end": 1.275
+		},
+		{
+			"word": "reponse,",
+			"start": 1.275,
+			"end": 2.1
+		},
+		{
+			"word": "but",
+			"start": 2.1,
+			"end": 2.238
+		},
+		{
+			"word": "it's",
+			"start": 2.238,
+			"end": 2.4
+		},
+		{
+			"word": "not",
+			"start": 2.4,
+			"end": 2.625
+		},
+		{
+			"word": "exactly",
+			"start": 2.625,
+			"end": 3.175
+		},
+		{
+			"word": "correct.",
+			"start": 3.175,
+			"end": 4.15
+		},
+		{
+			"word": "It",
+			"start": 4.15,
+			"end": 4.288
+		},
+		{
+			"word": "could",
+			"start": 4.288,
+			"end": 4.388
+		},
+		{
+			"word": "be",
+			"start": 4.388,
+			"end": 4.525
+		},
+		{
+			"word": "improved",
+			"start": 4.525,
+			"end": 5.125
+		},
+		{
+			"word": "with",
+			"start": 5.125,
+			"end": 5.275
+		},
+		{
+			"word": "some",
+			"start": 5.275,
+			"end": 5.513
+		},
+		{
+			"word": "fine-tuning.",
+			"start": 5.513,
+			"end": 6.8
+		},
+		{
+			"word": "Now",
+			"start": 6.8,
+			"end": 7.05
+		},
+		{
+			"word": "that",
+			"start": 7.05,
+			"end": 7.163
+		},
+		{
+			"word": "we've",
+			"start": 7.163,
+			"end": 7.325
+		},
+		{
+			"word": "seen",
+			"start": 7.325,
+			"end": 7.55
+		},
+		{
+			"word": "how",
+			"start": 7.55,
+			"end": 7.688
+		},
+		{
+			"word": "to",
+			"start": 7.688,
+			"end": 7.775
+		},
+		{
+			"word": "build",
+			"start": 7.775,
+			"end": 8.063
+		},
+		{
+			"word": "prompts",
+			"start": 8.063,
+			"end": 8.563
+		},
+		{
+			"word": "and",
+			"start": 8.563,
+			"end": 8.713
+		},
+		{
+			"word": "generate",
+			"start": 8.713,
+			"end": 9.163
+		},
+		{
+			"word": "responses",
+			"start": 9.163,
+			"end": 9.9
+		},
+		{
+			"word": "with",
+			"start": 9.9,
+			"end": 10.088
+		},
+		{
+			"word": "SmolVLM2-2.2B-Instruct,",
+			"start": 10.088,
+			"end": 13.925,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "it's",
+			"start": 13.925,
+			"end": 14.1
+		},
+		{
+			"word": "time",
+			"start": 14.1,
+			"end": 14.45
+		},
+		{
+			"word": "to",
+			"start": 14.45,
+			"end": 14.575
+		},
+		{
+			"word": "learn",
+			"start": 14.575,
+			"end": 14.85
+		},
+		{
+			"word": "how",
+			"start": 14.85,
+			"end": 15.025
+		},
+		{
+			"word": "to",
+			"start": 15.025,
+			"end": 15.15
+		},
+		{
+			"word": "adapt",
+			"start": 15.15,
+			"end": 15.625
+		},
+		{
+			"word": "and",
+			"start": 15.625,
+			"end": 16.2
+		},
+		{
+			"word": "fine-tune",
+			"start": 16.82,
+			"end": 17.283,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "the",
+			"start": 17.283,
+			"end": 17.37
+		},
+		{
+			"word": "model",
+			"start": 17.37,
+			"end": 17.858
+		},
+		{
+			"word": "efficiently",
+			"start": 17.858,
+			"end": 18.445
+		},
+		{
+			"word": "using",
+			"start": 18.445,
+			"end": 18.808
+		},
+		{
+			"word": "LoRA",
+			"start": 18.808,
+			"end": 19.458,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "(Low-Rank",
+			"start": 19.458,
+			"end": 20.02,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Adaptation).",
+			"start": 20.02,
+			"end": 21.433,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "This",
+			"start": 21.433,
+			"end": 21.645
+		},
+		{
+			"word": "approach",
+			"start": 21.645,
+			"end": 22.27
+		},
+		{
+			"word": "allows",
+			"start": 22.27,
+			"end": 22.733
+		},
+		{
+			"word": "training",
+			"start": 22.733,
+			"end": 23.158
+		},
+		{
+			"word": "large",
+			"start": 23.158,
+			"end": 23.52
+		},
+		{
+			"word": "models",
+			"start": 23.52,
+			"end": 23.97
+		},
+		{
+			"word": "with",
+			"start": 23.97,
+			"end": 24.158
+		},
+		{
+			"word": "fewer",
+			"start": 24.158,
+			"end": 24.495
+		},
+		{
+			"word": "resources",
+			"start": 24.495,
+			"end": 25.52
+		},
+		{
+			"word": "and",
+			"start": 25.52,
+			"end": 25.67
+		},
+		{
+			"word": "prepares",
+			"start": 25.67,
+			"end": 26.108
+		},
+		{
+			"word": "the",
+			"start": 26.108,
+			"end": 26.195
+		},
+		{
+			"word": "model",
+			"start": 26.195,
+			"end": 26.57
+		},
+		{
+			"word": "for",
+			"start": 26.57,
+			"end": 26.72
+		},
+		{
+			"word": "specific",
+			"start": 26.72,
+			"end": 27.22
+		},
+		{
+			"word": "downstream",
+			"start": 27.22,
+			"end": 27.82
+		},
+		{
+			"word": "tasks.",
+			"start": 27.82,
+			"end": 28.77
+		},
+		{
+			"word": "Exercise",
+			"start": 29.265,
+			"end": 29.903,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "2:",
+			"start": 29.903,
+			"end": 30.452,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Fine-Tune",
+			"start": 30.452,
+			"end": 30.928,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "the",
+			"start": 30.928,
+			"end": 31.015,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Model",
+			"start": 31.015,
+			"end": 31.39,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Using",
+			"start": 31.39,
+			"end": 31.74,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "LoRA",
+			"start": 31.74,
+			"end": 32.365,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "In",
+			"start": 33.11,
+			"end": 33.198,
+			"paragraphBreak": true
+		},
+		{
+			"word": "this",
+			"start": 33.198,
+			"end": 33.385
+		},
+		{
+			"word": "exercise,",
+			"start": 33.385,
+			"end": 34.41
+		},
+		{
+			"word": "we'll",
+			"start": 34.41,
+			"end": 34.56
+		},
+		{
+			"word": "apply",
+			"start": 34.56,
+			"end": 34.923
+		},
+		{
+			"word": "LoRA",
+			"start": 34.923,
+			"end": 35.473,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "(Low-Rank",
+			"start": 35.473,
+			"end": 36.01,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Adaptation)",
+			"start": 36.01,
+			"end": 37.135,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "to",
+			"start": 37.135,
+			"end": 37.273
+		},
+		{
+			"word": "fine-tune",
+			"start": 37.273,
+			"end": 37.873
+		},
+		{
+			"word": "our",
+			"start": 37.873,
+			"end": 38.01
+		},
+		{
+			"word": "Vision-Language",
+			"start": 38.01,
+			"end": 38.71
+		},
+		{
+			"word": "Model",
+			"start": 38.71,
+			"end": 39.06
+		},
+		{
+			"word": "efficiently.",
+			"start": 39.06,
+			"end": 40.16
+		},
+		{
+			"word": "LoRA",
+			"start": 40.705,
+			"end": 41.08,
+			"paragraphBreak": true
+		},
+		{
+			"word": "works",
+			"start": 41.08,
+			"end": 41.38
+		},
+		{
+			"word": "by",
+			"start": 41.38,
+			"end": 41.555
+		},
+		{
+			"word": "injecting",
+			"start": 41.555,
+			"end": 42.118
+		},
+		{
+			"word": "trainable",
+			"start": 42.118,
+			"end": 42.655,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "low-rank",
+			"start": 42.655,
+			"end": 43.105,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "matrices",
+			"start": 43.105,
+			"end": 43.73,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "into",
+			"start": 43.73,
+			"end": 43.98
+		},
+		{
+			"word": "existing",
+			"start": 43.98,
+			"end": 44.505
+		},
+		{
+			"word": "model",
+			"start": 44.505,
+			"end": 44.805
+		},
+		{
+			"word": "layers,",
+			"start": 44.805,
+			"end": 45.743
+		},
+		{
+			"word": "enabling",
+			"start": 45.743,
+			"end": 46.268
+		},
+		{
+			"word": "large",
+			"start": 46.268,
+			"end": 46.605,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "models",
+			"start": 46.605,
+			"end": 47.08,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "to",
+			"start": 47.08,
+			"end": 47.168,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "be",
+			"start": 47.168,
+			"end": 47.318,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "fine-tuned",
+			"start": 47.318,
+			"end": 48.18,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "with",
+			"start": 48.18,
+			"end": 48.355,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "significantly",
+			"start": 48.355,
+			"end": 49.105,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "fewer",
+			"start": 49.105,
+			"end": 49.468,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "trainable",
+			"start": 49.468,
+			"end": 49.955,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "parameters.",
+			"start": 49.955,
+			"end": 51.243,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "This",
+			"start": 51.243,
+			"end": 51.455
+		},
+		{
+			"word": "approach",
+			"start": 51.455,
+			"end": 51.93
+		},
+		{
+			"word": "reduces",
+			"start": 51.93,
+			"end": 52.493
+		},
+		{
+			"word": "memory",
+			"start": 52.493,
+			"end": 52.88
+		},
+		{
+			"word": "usage",
+			"start": 52.88,
+			"end": 53.38
+		},
+		{
+			"word": "and",
+			"start": 53.38,
+			"end": 53.518
+		},
+		{
+			"word": "speeds",
+			"start": 53.518,
+			"end": 53.968
+		},
+		{
+			"word": "up",
+			"start": 53.968,
+			"end": 54.13
+		},
+		{
+			"word": "training",
+			"start": 54.13,
+			"end": 54.53
+		},
+		{
+			"word": "while",
+			"start": 54.53,
+			"end": 54.805
+		},
+		{
+			"word": "maintaining",
+			"start": 55.625,
+			"end": 56.225
+		},
+		{
+			"word": "high",
+			"start": 56.225,
+			"end": 56.45
+		},
+		{
+			"word": "performance.",
+			"start": 56.45,
+			"end": 57.45
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-system-message-you-are-a-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "system_message ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"\"\"You are a Vision Language Model specialized in interpreting visual data from chart images.",
+									"type": "default",
+									"color": "#9ECBFF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-your-task-is-to-analyze--1": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Your task ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "is",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " to analyze the provided chart image ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "and",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " respond to queries ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "with",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " concise answers, usually a single word, number, ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "or",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " short phrase.",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-the-charts-include-a-var-2": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "The charts include a variety of types (e.g., line charts, bar charts) ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "and",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " contain colors, labels, ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "and",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " text.",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-focus-on-delivering-accu-3": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Focus on delivering accurate, succinct answers based on the visual information. Avoid additional explanation unless absolutely necessary.",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"\"\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-system-message-you-are-a-0",
+					"auto-your-task-is-to-analyze--1",
+					"auto-the-charts-include-a-var-2",
+					"auto-focus-on-delivering-accu-3"
+				],
+				"state": {
+					"auto-system-message-you-are-a-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-your-task-is-to-analyze--1": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-the-charts-include-a-var-2": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-focus-on-delivering-accu-3": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 119
+	},
+	"groupId": "hands-on-fine-tuning-vlms",
+	"groupTitle": "Hands-On Fine-Tuning VLMs",
+	"isFirstInGroup": false,
+	"audioFile": "hands-on-fine-tuning-vlms-13.3405ac70.webm"
+}

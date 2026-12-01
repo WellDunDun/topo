@@ -1,0 +1,650 @@
+{
+	"id": "chat-templates-06",
+	"title": "Dual-Mode Reasoning Support",
+	"text": "Key Components: <|im_start|> and <|im_end|>: Special tokens that mark the beginning and end of each message Roles: system, user, assistant (and tool for function calling) Content: The actual message text between the role declaration and <|im_end|> Dual-Mode Reasoning Support SmolLM3's is a new category of models that can reason, or not. It enables this feature through special formatting and a parameter. If the parameter is set to think, the model will show its reasoning process. This is communicated to the model through the thinking token. **Standard Mode ( no_think ):**",
+	"code": "<|im_start|>user\nWhat is 15 × 24?<|im_end|>\n<|im_start|>assistant\n15 × 24 = 360<|im_end|>",
+	"contentHash": "a280355cfe224879",
+	"wordTimings": [
+		{
+			"word": "Key",
+			"start": 0.325,
+			"end": 0.5,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Components:",
+			"start": 0.5,
+			"end": 1.575,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "<|im_start|>",
+			"start": 2.095,
+			"end": 2.708,
+			"style": {
+				"code": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "and",
+			"start": 2.708,
+			"end": 2.883
+		},
+		{
+			"word": "<|im_end|>:",
+			"start": 2.883,
+			"end": 3.895,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "Special",
+			"start": 3.895,
+			"end": 4.32
+		},
+		{
+			"word": "tokens",
+			"start": 4.32,
+			"end": 4.87
+		},
+		{
+			"word": "that",
+			"start": 4.87,
+			"end": 5.02
+		},
+		{
+			"word": "mark",
+			"start": 5.02,
+			"end": 5.258
+		},
+		{
+			"word": "the",
+			"start": 5.258,
+			"end": 5.345
+		},
+		{
+			"word": "beginning",
+			"start": 5.345,
+			"end": 5.895
+		},
+		{
+			"word": "and",
+			"start": 5.895,
+			"end": 6.033
+		},
+		{
+			"word": "end",
+			"start": 6.033,
+			"end": 6.283
+		},
+		{
+			"word": "of",
+			"start": 6.283,
+			"end": 6.37
+		},
+		{
+			"word": "each",
+			"start": 6.37,
+			"end": 6.595
+		},
+		{
+			"word": "message",
+			"start": 6.595,
+			"end": 7.37
+		},
+		{
+			"word": "Roles:",
+			"start": 8.015,
+			"end": 8.678,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "system,",
+			"start": 8.678,
+			"end": 9.215,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "user,",
+			"start": 9.215,
+			"end": 9.665,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "assistant",
+			"start": 9.665,
+			"end": 10.24,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "(and",
+			"start": 10.24,
+			"end": 10.403
+		},
+		{
+			"word": "tool",
+			"start": 10.403,
+			"end": 10.74,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "for",
+			"start": 10.74,
+			"end": 10.865
+		},
+		{
+			"word": "function",
+			"start": 10.865,
+			"end": 11.265
+		},
+		{
+			"word": "calling)",
+			"start": 11.265,
+			"end": 12.14
+		},
+		{
+			"word": "Content:",
+			"start": 12.635,
+			"end": 13.46,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "The",
+			"start": 13.46,
+			"end": 13.622
+		},
+		{
+			"word": "actual",
+			"start": 13.622,
+			"end": 14.01
+		},
+		{
+			"word": "message",
+			"start": 14.01,
+			"end": 14.385
+		},
+		{
+			"word": "text",
+			"start": 14.385,
+			"end": 14.76
+		},
+		{
+			"word": "between",
+			"start": 14.76,
+			"end": 15.048
+		},
+		{
+			"word": "the",
+			"start": 15.048,
+			"end": 15.135
+		},
+		{
+			"word": "role",
+			"start": 15.135,
+			"end": 15.435
+		},
+		{
+			"word": "declaration",
+			"start": 15.435,
+			"end": 16.273
+		},
+		{
+			"word": "and",
+			"start": 16.273,
+			"end": 16.447
+		},
+		{
+			"word": "<|im_end|>",
+			"start": 16.447,
+			"end": 17.285,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "Dual-Mode",
+			"start": 17.98,
+			"end": 18.53,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "Reasoning",
+			"start": 18.53,
+			"end": 18.955,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Support",
+			"start": 18.955,
+			"end": 19.655,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "SmolLM3's",
+			"start": 20.3,
+			"end": 21.688,
+			"paragraphBreak": true
+		},
+		{
+			"word": "is",
+			"start": 21.688,
+			"end": 21.825
+		},
+		{
+			"word": "a",
+			"start": 21.825,
+			"end": 21.938
+		},
+		{
+			"word": "new",
+			"start": 21.938,
+			"end": 22.138
+		},
+		{
+			"word": "category",
+			"start": 22.138,
+			"end": 22.725
+		},
+		{
+			"word": "of",
+			"start": 22.725,
+			"end": 22.85
+		},
+		{
+			"word": "models",
+			"start": 22.85,
+			"end": 23.325
+		},
+		{
+			"word": "that",
+			"start": 23.325,
+			"end": 23.475
+		},
+		{
+			"word": "can",
+			"start": 23.475,
+			"end": 23.65
+		},
+		{
+			"word": "reason,",
+			"start": 23.65,
+			"end": 24.275
+		},
+		{
+			"word": "or",
+			"start": 24.275,
+			"end": 24.425
+		},
+		{
+			"word": "not.",
+			"start": 24.425,
+			"end": 25.2
+		},
+		{
+			"word": "It",
+			"start": 25.2,
+			"end": 25.338
+		},
+		{
+			"word": "enables",
+			"start": 25.338,
+			"end": 25.8
+		},
+		{
+			"word": "this",
+			"start": 25.8,
+			"end": 26.025
+		},
+		{
+			"word": "feature",
+			"start": 26.025,
+			"end": 26.45
+		},
+		{
+			"word": "through",
+			"start": 26.45,
+			"end": 26.663
+		},
+		{
+			"word": "special",
+			"start": 26.663,
+			"end": 27.138
+		},
+		{
+			"word": "formatting",
+			"start": 27.138,
+			"end": 27.825
+		},
+		{
+			"word": "and",
+			"start": 27.825,
+			"end": 27.963
+		},
+		{
+			"word": "a",
+			"start": 27.963,
+			"end": 28.025
+		},
+		{
+			"word": "parameter.",
+			"start": 28.025,
+			"end": 29.175
+		},
+		{
+			"word": "If",
+			"start": 29.175,
+			"end": 29.338
+		},
+		{
+			"word": "the",
+			"start": 29.338,
+			"end": 29.425
+		},
+		{
+			"word": "parameter",
+			"start": 29.425,
+			"end": 30.025
+		},
+		{
+			"word": "is",
+			"start": 30.025,
+			"end": 30.15
+		},
+		{
+			"word": "set",
+			"start": 30.15,
+			"end": 30.375
+		},
+		{
+			"word": "to",
+			"start": 30.375,
+			"end": 30.513
+		},
+		{
+			"word": "think,",
+			"start": 30.513,
+			"end": 31.125,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "the",
+			"start": 31.125,
+			"end": 31.25
+		},
+		{
+			"word": "model",
+			"start": 31.25,
+			"end": 31.6
+		},
+		{
+			"word": "will",
+			"start": 31.6,
+			"end": 31.8
+		},
+		{
+			"word": "show",
+			"start": 31.8,
+			"end": 32.1
+		},
+		{
+			"word": "its",
+			"start": 32.1,
+			"end": 32.313
+		},
+		{
+			"word": "reasoning",
+			"start": 32.313,
+			"end": 32.775
+		},
+		{
+			"word": "process.",
+			"start": 32.775,
+			"end": 33.85
+		},
+		{
+			"word": "This",
+			"start": 33.85,
+			"end": 34.188
+		},
+		{
+			"word": "is",
+			"start": 34.188,
+			"end": 34.35
+		},
+		{
+			"word": "communicated",
+			"start": 34.35,
+			"end": 35.025
+		},
+		{
+			"word": "to",
+			"start": 35.025,
+			"end": 35.15
+		},
+		{
+			"word": "the",
+			"start": 35.15,
+			"end": 35.625
+		},
+		{
+			"word": "model",
+			"start": 36.445,
+			"end": 36.808
+		},
+		{
+			"word": "through",
+			"start": 36.808,
+			"end": 37.008
+		},
+		{
+			"word": "the",
+			"start": 37.008,
+			"end": 37.133
+		},
+		{
+			"word": "thinking",
+			"start": 37.133,
+			"end": 37.495,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "token.",
+			"start": 37.495,
+			"end": 38.345
+		},
+		{
+			"word": "**Standard",
+			"start": 38.84,
+			"end": 39.24,
+			"paragraphBreak": true
+		},
+		{
+			"word": "Mode",
+			"start": 39.24,
+			"end": 39.527
+		},
+		{
+			"word": "(",
+			"start": 39.527,
+			"end": 39.578
+		},
+		{
+			"word": "no_think",
+			"start": 39.578,
+			"end": 40.152,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "):**",
+			"start": 40.152,
+			"end": 40.965
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-im-start-user-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "<|im_start|>user",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-what-is-15-24-im-end-1": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "What is 15 × 24?<|im_end|>",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-im-start-assistant-2": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "<|im_start|>assistant",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-15-24-360-im-end-3": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "15 × 24 = 360<|im_end|>",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-im-start-user-0",
+					"auto-what-is-15-24-im-end-1",
+					"auto-im-start-assistant-2",
+					"auto-15-24-360-im-end-3"
+				],
+				"state": {
+					"auto-im-start-user-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-what-is-15-24-im-end-1": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-im-start-assistant-2": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-15-24-360-im-end-3": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 90
+	},
+	"groupId": "chat-templates",
+	"groupTitle": "Chat Templates",
+	"isFirstInGroup": false,
+	"audioFile": "chat-templates-06.62de698f.webm"
+}

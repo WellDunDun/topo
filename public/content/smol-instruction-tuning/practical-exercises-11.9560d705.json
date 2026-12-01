@@ -1,0 +1,871 @@
+{
+	"id": "practical-exercises-11",
+	"title": "Test Dual-Mode Reasoning (Part 2)",
+	"text": "If we dive into the out put below, we can see that the instruct model's hybrid reasoning being applied with the /no_think mode. When the mode is activated, the model will enclose thinking process in <think> tags. It uses these tokens to explore possible solutions and answer the question. After the thinking process, the model will provide the final answer, which we can extract with the chat template, or string manipulation here. Output",
+	"code": "\n=== TESTING REASONING CAPABILITIES ===\n\nThinking prompt: /no_think\nProblem 1: What is 15 × 24? Show your work.\nAnswer: nowledge Cutoff Date: June 2025\nToday Date: 03 September 2025\nReasoning Mode: /no_think\n\n## Custom Instructions\n\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face.\n\nuser\nWhat is 15 × 24? Show your work.\nassistant\n<think>\n\n</think>\nTo find the product of 15 and 24, we can use the standard multiplication algorithm. Here's how we can do it step by step:",
+	"contentHash": "c4837a1f4de40064",
+	"wordTimings": [
+		{
+			"word": "If",
+			"start": 0.25,
+			"end": 0.388
+		},
+		{
+			"word": "we",
+			"start": 0.388,
+			"end": 0.538
+		},
+		{
+			"word": "dive",
+			"start": 0.538,
+			"end": 0.863
+		},
+		{
+			"word": "into",
+			"start": 0.863,
+			"end": 1.038
+		},
+		{
+			"word": "the",
+			"start": 1.038,
+			"end": 1.188
+		},
+		{
+			"word": "out",
+			"start": 1.188,
+			"end": 1.45
+		},
+		{
+			"word": "put",
+			"start": 1.45,
+			"end": 1.6
+		},
+		{
+			"word": "below,",
+			"start": 1.6,
+			"end": 2.4
+		},
+		{
+			"word": "we",
+			"start": 2.4,
+			"end": 2.55
+		},
+		{
+			"word": "can",
+			"start": 2.55,
+			"end": 2.738
+		},
+		{
+			"word": "see",
+			"start": 2.738,
+			"end": 2.95
+		},
+		{
+			"word": "that",
+			"start": 2.95,
+			"end": 3.088
+		},
+		{
+			"word": "the",
+			"start": 3.088,
+			"end": 3.225
+		},
+		{
+			"word": "instruct",
+			"start": 3.225,
+			"end": 3.775
+		},
+		{
+			"word": "model's",
+			"start": 3.775,
+			"end": 4.238
+		},
+		{
+			"word": "hybrid",
+			"start": 4.238,
+			"end": 4.725
+		},
+		{
+			"word": "reasoning",
+			"start": 4.725,
+			"end": 5.225
+		},
+		{
+			"word": "being",
+			"start": 5.225,
+			"end": 5.475
+		},
+		{
+			"word": "applied",
+			"start": 5.475,
+			"end": 5.988
+		},
+		{
+			"word": "with",
+			"start": 5.988,
+			"end": 6.113
+		},
+		{
+			"word": "the",
+			"start": 6.113,
+			"end": 6.238
+		},
+		{
+			"word": "/no_think",
+			"start": 6.238,
+			"end": 6.775,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "mode.",
+			"start": 6.775,
+			"end": 7.675
+		},
+		{
+			"word": "When",
+			"start": 7.675,
+			"end": 7.813
+		},
+		{
+			"word": "the",
+			"start": 7.813,
+			"end": 7.9
+		},
+		{
+			"word": "mode",
+			"start": 7.9,
+			"end": 8.213
+		},
+		{
+			"word": "is",
+			"start": 8.213,
+			"end": 8.363
+		},
+		{
+			"word": "activated,",
+			"start": 8.363,
+			"end": 9.325
+		},
+		{
+			"word": "the",
+			"start": 9.325,
+			"end": 9.45
+		},
+		{
+			"word": "model",
+			"start": 9.45,
+			"end": 9.788
+		},
+		{
+			"word": "will",
+			"start": 9.788,
+			"end": 9.925
+		},
+		{
+			"word": "enclose",
+			"start": 9.925,
+			"end": 10.45
+		},
+		{
+			"word": "thinking",
+			"start": 10.45,
+			"end": 10.775
+		},
+		{
+			"word": "process",
+			"start": 10.775,
+			"end": 11.325
+		},
+		{
+			"word": "in",
+			"start": 11.325,
+			"end": 11.488
+		},
+		{
+			"word": "<think>",
+			"start": 11.488,
+			"end": 11.763,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "tags.",
+			"start": 11.763,
+			"end": 12.775
+		},
+		{
+			"word": "It",
+			"start": 12.775,
+			"end": 12.95
+		},
+		{
+			"word": "uses",
+			"start": 12.95,
+			"end": 13.3
+		},
+		{
+			"word": "these",
+			"start": 13.3,
+			"end": 13.55
+		},
+		{
+			"word": "tokens",
+			"start": 13.55,
+			"end": 14.038
+		},
+		{
+			"word": "to",
+			"start": 14.038,
+			"end": 14.5
+		},
+		{
+			"word": "explore",
+			"start": 15.37,
+			"end": 15.833
+		},
+		{
+			"word": "possible",
+			"start": 15.833,
+			"end": 16.345
+		},
+		{
+			"word": "solutions",
+			"start": 16.345,
+			"end": 17.12
+		},
+		{
+			"word": "and",
+			"start": 17.12,
+			"end": 17.308
+		},
+		{
+			"word": "answer",
+			"start": 17.308,
+			"end": 17.633
+		},
+		{
+			"word": "the",
+			"start": 17.633,
+			"end": 17.72
+		},
+		{
+			"word": "question.",
+			"start": 17.72,
+			"end": 18.883
+		},
+		{
+			"word": "After",
+			"start": 18.883,
+			"end": 19.183
+		},
+		{
+			"word": "the",
+			"start": 19.183,
+			"end": 19.283
+		},
+		{
+			"word": "thinking",
+			"start": 19.283,
+			"end": 19.595
+		},
+		{
+			"word": "process,",
+			"start": 19.595,
+			"end": 20.42
+		},
+		{
+			"word": "the",
+			"start": 20.42,
+			"end": 20.545
+		},
+		{
+			"word": "model",
+			"start": 20.545,
+			"end": 20.92
+		},
+		{
+			"word": "will",
+			"start": 20.92,
+			"end": 21.095
+		},
+		{
+			"word": "provide",
+			"start": 21.095,
+			"end": 21.533
+		},
+		{
+			"word": "the",
+			"start": 21.533,
+			"end": 21.633
+		},
+		{
+			"word": "final",
+			"start": 21.633,
+			"end": 22.02
+		},
+		{
+			"word": "answer,",
+			"start": 22.02,
+			"end": 22.845
+		},
+		{
+			"word": "which",
+			"start": 22.845,
+			"end": 23.045
+		},
+		{
+			"word": "we",
+			"start": 23.045,
+			"end": 23.17
+		},
+		{
+			"word": "can",
+			"start": 23.17,
+			"end": 23.32
+		},
+		{
+			"word": "extract",
+			"start": 23.32,
+			"end": 23.908
+		},
+		{
+			"word": "with",
+			"start": 23.908,
+			"end": 24.033
+		},
+		{
+			"word": "the",
+			"start": 24.033,
+			"end": 24.133
+		},
+		{
+			"word": "chat",
+			"start": 24.133,
+			"end": 24.395
+		},
+		{
+			"word": "template,",
+			"start": 24.395,
+			"end": 25.17
+		},
+		{
+			"word": "or",
+			"start": 25.17,
+			"end": 25.383
+		},
+		{
+			"word": "string",
+			"start": 25.383,
+			"end": 25.77
+		},
+		{
+			"word": "manipulation",
+			"start": 25.77,
+			"end": 26.495
+		},
+		{
+			"word": "here.",
+			"start": 26.495,
+			"end": 27.17
+		},
+		{
+			"word": "Output",
+			"start": 27.765,
+			"end": 28.49,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-line-0": {
+					"parts": {
+						"auto-line-0-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-0-empty"
+					]
+				},
+				"auto-testing-reasoning-capabi-1": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "=== TESTING REASONING CAPABILITIES ===",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-2": {
+					"parts": {
+						"auto-line-2-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-2-empty"
+					]
+				},
+				"auto-thinking-prompt-no-think-3": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Thinking prompt: /no_think",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-problem-1-what-is-15-24--4": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Problem 1: What is 15 × 24? Show your work.",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-answer-nowledge-cutoff-d-5": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Answer: nowledge Cutoff Date: June 2025",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-today-date-03-september--6": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Today Date: 03 September 2025",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-reasoning-mode-no-think-7": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Reasoning Mode: /no_think",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-8": {
+					"parts": {
+						"auto-line-8-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-8-empty"
+					]
+				},
+				"auto-custom-instructions-9": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "## Custom Instructions",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-10": {
+					"parts": {
+						"auto-line-10-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-10-empty"
+					]
+				},
+				"auto-you-are-a-helpful-ai-ass-11": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "You are a helpful AI assistant named SmolLM, trained by Hugging Face.",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-12": {
+					"parts": {
+						"auto-line-12-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-12-empty"
+					]
+				},
+				"auto-user-13": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "user",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-what-is-15-24-show-your--14": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "What is 15 × 24? Show your work.",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-assistant-15": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "assistant",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-think-16": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "<think>",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-17": {
+					"parts": {
+						"auto-line-17-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-17-empty"
+					]
+				},
+				"auto-think-18": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "</think>",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-to-find-the-product-of-1-19": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "To find the product of 15 and 24, we can use the standard multiplication algorithm. Here's how we can do it step by step:",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-line-0",
+					"auto-testing-reasoning-capabi-1",
+					"auto-line-2",
+					"auto-thinking-prompt-no-think-3",
+					"auto-problem-1-what-is-15-24--4",
+					"auto-answer-nowledge-cutoff-d-5",
+					"auto-today-date-03-september--6",
+					"auto-reasoning-mode-no-think-7",
+					"auto-line-8",
+					"auto-custom-instructions-9",
+					"auto-line-10",
+					"auto-you-are-a-helpful-ai-ass-11",
+					"auto-line-12",
+					"auto-user-13",
+					"auto-what-is-15-24-show-your--14",
+					"auto-assistant-15",
+					"auto-think-16",
+					"auto-line-17",
+					"auto-think-18",
+					"auto-to-find-the-product-of-1-19"
+				],
+				"state": {
+					"auto-line-0": {
+						"parts": {
+							"auto-line-0-empty": true
+						},
+						"entering": true
+					},
+					"auto-testing-reasoning-capabi-1": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-2": {
+						"parts": {
+							"auto-line-2-empty": true
+						},
+						"entering": true
+					},
+					"auto-thinking-prompt-no-think-3": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-problem-1-what-is-15-24--4": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-answer-nowledge-cutoff-d-5": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-today-date-03-september--6": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-reasoning-mode-no-think-7": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-8": {
+						"parts": {
+							"auto-line-8-empty": true
+						},
+						"entering": true
+					},
+					"auto-custom-instructions-9": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-10": {
+						"parts": {
+							"auto-line-10-empty": true
+						},
+						"entering": true
+					},
+					"auto-you-are-a-helpful-ai-ass-11": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-12": {
+						"parts": {
+							"auto-line-12-empty": true
+						},
+						"entering": true
+					},
+					"auto-user-13": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-what-is-15-24-show-your--14": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-assistant-15": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-think-16": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-17": {
+						"parts": {
+							"auto-line-17-empty": true
+						},
+						"entering": true
+					},
+					"auto-think-18": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-to-find-the-product-of-1-19": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 73
+	},
+	"groupId": "practical-exercises",
+	"groupTitle": "Practical Exercises",
+	"isFirstInGroup": false,
+	"audioFile": "practical-exercises-11.07138a01.webm"
+}

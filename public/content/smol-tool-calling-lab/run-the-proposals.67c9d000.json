@@ -1,0 +1,706 @@
+{
+	"id": "run-the-proposals",
+	"text": "Run and score the calls Choose any held-out request. Read the raw proposals from the prompted model and the fine-tuned model. Then run both in the simulator to see which record each returns. The simulator only reads local fixture records. Start with a prompt that mentions two identifiers. A model can name the right tool and still read the wrong record. Next try a request that should go to review. A lookup can return a real row and still fail the task if the customer asked for an action outside the tool contract. The scorecard checks the choice of tool, the arguments, and the result across all twelve requests. Pick a failure and turn it into a training example using a different request. Keep the original failed case out of training.",
+	"code": "",
+	"contentHash": "a501338bc09d09fa",
+	"wordTimings": [
+		{
+			"word": "Run",
+			"start": 0.325,
+			"end": 0.563,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "and",
+			"start": 0.563,
+			"end": 0.675,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "score",
+			"start": 0.675,
+			"end": 0.913,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "the",
+			"start": 0.913,
+			"end": 1,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "calls",
+			"start": 1,
+			"end": 1.625,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Choose",
+			"start": 2.27,
+			"end": 2.633,
+			"paragraphBreak": true
+		},
+		{
+			"word": "any",
+			"start": 2.633,
+			"end": 2.895
+		},
+		{
+			"word": "held-out",
+			"start": 2.895,
+			"end": 3.283
+		},
+		{
+			"word": "request.",
+			"start": 3.283,
+			"end": 4.245
+		},
+		{
+			"word": "Read",
+			"start": 4.245,
+			"end": 4.57
+		},
+		{
+			"word": "the",
+			"start": 4.57,
+			"end": 4.708
+		},
+		{
+			"word": "raw",
+			"start": 4.708,
+			"end": 4.945
+		},
+		{
+			"word": "proposals",
+			"start": 4.945,
+			"end": 5.595
+		},
+		{
+			"word": "from",
+			"start": 5.595,
+			"end": 5.733
+		},
+		{
+			"word": "the",
+			"start": 5.733,
+			"end": 5.82
+		},
+		{
+			"word": "prompted",
+			"start": 5.82,
+			"end": 6.295
+		},
+		{
+			"word": "model",
+			"start": 6.295,
+			"end": 6.92
+		},
+		{
+			"word": "and",
+			"start": 6.92,
+			"end": 7.058
+		},
+		{
+			"word": "the",
+			"start": 7.058,
+			"end": 7.158
+		},
+		{
+			"word": "fine-tuned",
+			"start": 7.158,
+			"end": 7.795
+		},
+		{
+			"word": "model.",
+			"start": 7.795,
+			"end": 8.695
+		},
+		{
+			"word": "Then",
+			"start": 8.695,
+			"end": 9.008
+		},
+		{
+			"word": "run",
+			"start": 9.008,
+			"end": 9.27
+		},
+		{
+			"word": "both",
+			"start": 9.27,
+			"end": 9.608
+		},
+		{
+			"word": "in",
+			"start": 9.608,
+			"end": 9.683
+		},
+		{
+			"word": "the",
+			"start": 9.683,
+			"end": 9.782
+		},
+		{
+			"word": "simulator",
+			"start": 9.782,
+			"end": 10.37
+		},
+		{
+			"word": "to",
+			"start": 10.37,
+			"end": 10.508
+		},
+		{
+			"word": "see",
+			"start": 10.508,
+			"end": 10.795
+		},
+		{
+			"word": "which",
+			"start": 10.795,
+			"end": 10.995
+		},
+		{
+			"word": "record",
+			"start": 10.995,
+			"end": 11.445
+		},
+		{
+			"word": "each",
+			"start": 11.445,
+			"end": 11.67
+		},
+		{
+			"word": "returns.",
+			"start": 11.67,
+			"end": 12.808
+		},
+		{
+			"word": "The",
+			"start": 12.808,
+			"end": 12.958
+		},
+		{
+			"word": "simulator",
+			"start": 12.958,
+			"end": 13.583
+		},
+		{
+			"word": "only",
+			"start": 13.583,
+			"end": 13.983
+		},
+		{
+			"word": "reads",
+			"start": 13.983,
+			"end": 14.32
+		},
+		{
+			"word": "local",
+			"start": 14.32,
+			"end": 14.657
+		},
+		{
+			"word": "fixture",
+			"start": 14.657,
+			"end": 15.07
+		},
+		{
+			"word": "records.",
+			"start": 15.07,
+			"end": 15.995
+		},
+		{
+			"word": "Start",
+			"start": 16.49,
+			"end": 16.753,
+			"paragraphBreak": true
+		},
+		{
+			"word": "with",
+			"start": 16.753,
+			"end": 16.853
+		},
+		{
+			"word": "a",
+			"start": 16.853,
+			"end": 16.915
+		},
+		{
+			"word": "prompt",
+			"start": 16.915,
+			"end": 17.29
+		},
+		{
+			"word": "that",
+			"start": 17.29,
+			"end": 17.44
+		},
+		{
+			"word": "mentions",
+			"start": 17.44,
+			"end": 17.978
+		},
+		{
+			"word": "two",
+			"start": 17.978,
+			"end": 18.228
+		},
+		{
+			"word": "identifiers.",
+			"start": 18.228,
+			"end": 19.553
+		},
+		{
+			"word": "A",
+			"start": 19.553,
+			"end": 19.665
+		},
+		{
+			"word": "model",
+			"start": 19.665,
+			"end": 20.04
+		},
+		{
+			"word": "can",
+			"start": 20.04,
+			"end": 20.165
+		},
+		{
+			"word": "name",
+			"start": 20.165,
+			"end": 20.353
+		},
+		{
+			"word": "the",
+			"start": 20.353,
+			"end": 20.44
+		},
+		{
+			"word": "right",
+			"start": 20.44,
+			"end": 20.728
+		},
+		{
+			"word": "tool",
+			"start": 20.728,
+			"end": 21.203
+		},
+		{
+			"word": "and",
+			"start": 21.203,
+			"end": 21.377
+		},
+		{
+			"word": "still",
+			"start": 21.377,
+			"end": 21.69
+		},
+		{
+			"word": "read",
+			"start": 21.69,
+			"end": 21.965
+		},
+		{
+			"word": "the",
+			"start": 21.965,
+			"end": 22.065
+		},
+		{
+			"word": "wrong",
+			"start": 22.065,
+			"end": 22.39
+		},
+		{
+			"word": "record.",
+			"start": 22.39,
+			"end": 23.315
+		},
+		{
+			"word": "Next",
+			"start": 23.315,
+			"end": 23.615
+		},
+		{
+			"word": "try",
+			"start": 23.615,
+			"end": 24.053
+		},
+		{
+			"word": "a",
+			"start": 24.053,
+			"end": 24.14
+		},
+		{
+			"word": "request",
+			"start": 24.14,
+			"end": 24.69
+		},
+		{
+			"word": "that",
+			"start": 24.69,
+			"end": 24.84
+		},
+		{
+			"word": "should",
+			"start": 24.84,
+			"end": 24.99
+		},
+		{
+			"word": "go",
+			"start": 24.99,
+			"end": 25.165
+		},
+		{
+			"word": "to",
+			"start": 25.165,
+			"end": 25.265
+		},
+		{
+			"word": "review.",
+			"start": 25.265,
+			"end": 26.228
+		},
+		{
+			"word": "A",
+			"start": 26.228,
+			"end": 26.34
+		},
+		{
+			"word": "lookup",
+			"start": 26.34,
+			"end": 26.715
+		},
+		{
+			"word": "can",
+			"start": 26.715,
+			"end": 26.84
+		},
+		{
+			"word": "return",
+			"start": 26.84,
+			"end": 27.24
+		},
+		{
+			"word": "a",
+			"start": 27.24,
+			"end": 27.34
+		},
+		{
+			"word": "real",
+			"start": 27.34,
+			"end": 27.615
+		},
+		{
+			"word": "row",
+			"start": 27.615,
+			"end": 28.165
+		},
+		{
+			"word": "and",
+			"start": 28.165,
+			"end": 28.353
+		},
+		{
+			"word": "still",
+			"start": 28.353,
+			"end": 28.653
+		},
+		{
+			"word": "fail",
+			"start": 28.653,
+			"end": 28.953
+		},
+		{
+			"word": "the",
+			"start": 28.953,
+			"end": 29.053
+		},
+		{
+			"word": "task",
+			"start": 29.053,
+			"end": 29.515
+		},
+		{
+			"word": "if",
+			"start": 29.515,
+			"end": 29.627
+		},
+		{
+			"word": "the",
+			"start": 29.627,
+			"end": 29.715
+		},
+		{
+			"word": "customer",
+			"start": 29.715,
+			"end": 30.228
+		},
+		{
+			"word": "asked",
+			"start": 30.228,
+			"end": 31.04
+		},
+		{
+			"word": "for",
+			"start": 31.685,
+			"end": 31.773
+		},
+		{
+			"word": "an",
+			"start": 31.773,
+			"end": 31.873
+		},
+		{
+			"word": "action",
+			"start": 31.873,
+			"end": 32.347
+		},
+		{
+			"word": "outside",
+			"start": 32.347,
+			"end": 32.823
+		},
+		{
+			"word": "the",
+			"start": 32.823,
+			"end": 32.91
+		},
+		{
+			"word": "tool",
+			"start": 32.91,
+			"end": 33.16
+		},
+		{
+			"word": "contract.",
+			"start": 33.16,
+			"end": 34.185
+		},
+		{
+			"word": "The",
+			"start": 34.655,
+			"end": 34.755,
+			"paragraphBreak": true
+		},
+		{
+			"word": "scorecard",
+			"start": 34.755,
+			"end": 35.318
+		},
+		{
+			"word": "checks",
+			"start": 35.318,
+			"end": 35.63
+		},
+		{
+			"word": "the",
+			"start": 35.63,
+			"end": 35.743
+		},
+		{
+			"word": "choice",
+			"start": 35.743,
+			"end": 36.043
+		},
+		{
+			"word": "of",
+			"start": 36.043,
+			"end": 36.193
+		},
+		{
+			"word": "tool,",
+			"start": 36.193,
+			"end": 36.83
+		},
+		{
+			"word": "the",
+			"start": 36.83,
+			"end": 36.98
+		},
+		{
+			"word": "arguments,",
+			"start": 36.98,
+			"end": 37.905
+		},
+		{
+			"word": "and",
+			"start": 37.905,
+			"end": 38.018
+		},
+		{
+			"word": "the",
+			"start": 38.018,
+			"end": 38.105
+		},
+		{
+			"word": "result",
+			"start": 38.105,
+			"end": 38.605
+		},
+		{
+			"word": "across",
+			"start": 38.605,
+			"end": 39.043
+		},
+		{
+			"word": "all",
+			"start": 39.043,
+			"end": 39.305
+		},
+		{
+			"word": "twelve",
+			"start": 39.305,
+			"end": 39.593
+		},
+		{
+			"word": "requests.",
+			"start": 39.593,
+			"end": 40.693
+		},
+		{
+			"word": "Pick",
+			"start": 40.693,
+			"end": 40.868
+		},
+		{
+			"word": "a",
+			"start": 40.868,
+			"end": 40.943
+		},
+		{
+			"word": "failure",
+			"start": 40.943,
+			"end": 41.543
+		},
+		{
+			"word": "and",
+			"start": 41.543,
+			"end": 41.68
+		},
+		{
+			"word": "turn",
+			"start": 41.68,
+			"end": 41.893
+		},
+		{
+			"word": "it",
+			"start": 41.893,
+			"end": 41.968
+		},
+		{
+			"word": "into",
+			"start": 41.968,
+			"end": 42.205
+		},
+		{
+			"word": "a",
+			"start": 42.205,
+			"end": 42.28
+		},
+		{
+			"word": "training",
+			"start": 42.28,
+			"end": 42.655
+		},
+		{
+			"word": "example",
+			"start": 42.655,
+			"end": 43.355
+		},
+		{
+			"word": "using",
+			"start": 43.355,
+			"end": 43.705
+		},
+		{
+			"word": "a",
+			"start": 43.705,
+			"end": 43.78
+		},
+		{
+			"word": "different",
+			"start": 43.78,
+			"end": 44.068
+		},
+		{
+			"word": "request.",
+			"start": 44.068,
+			"end": 45.143
+		},
+		{
+			"word": "Keep",
+			"start": 45.143,
+			"end": 45.393
+		},
+		{
+			"word": "the",
+			"start": 45.393,
+			"end": 45.505
+		},
+		{
+			"word": "original",
+			"start": 45.505,
+			"end": 45.968
+		},
+		{
+			"word": "failed",
+			"start": 45.968,
+			"end": 46.368
+		},
+		{
+			"word": "case",
+			"start": 46.368,
+			"end": 46.78
+		},
+		{
+			"word": "out",
+			"start": 46.78,
+			"end": 46.918
+		},
+		{
+			"word": "of",
+			"start": 46.918,
+			"end": 47.005
+		},
+		{
+			"word": "training.",
+			"start": 47.005,
+			"end": 47.88
+		}
+	],
+	"componentFlow": {
+		"name": "ToolCallingLab",
+		"steps": [
+			{
+				"name": "start",
+				"at": "start"
+			}
+		],
+		"snapshots": [
+			{
+				"state": {}
+			}
+		]
+	},
+	"componentStepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 131
+	},
+	"groupId": "dispatch-and-score",
+	"groupTitle": "Run and score the calls",
+	"isFirstInGroup": true,
+	"audioFile": "run-the-proposals.740488d3.webm"
+}

@@ -1,0 +1,37 @@
+{
+	"wordTimings": [
+		{
+			"index": 0,
+			"word": "**Thinking",
+			"start": 0.3,
+			"end": 0.65
+		},
+		{
+			"index": 1,
+			"word": "Mode",
+			"start": 0.65,
+			"end": 0.938
+		},
+		{
+			"index": 2,
+			"word": "(",
+			"start": 0.938,
+			"end": 1
+		},
+		{
+			"index": 3,
+			"word": "think",
+			"start": 1,
+			"end": 1.538
+		},
+		{
+			"index": 4,
+			"word": "):**",
+			"start": 1.538,
+			"end": 1.65
+		}
+	],
+	"textHash": "408115766a375ed2",
+	"wordCount": 5,
+	"source": "generated"
+}

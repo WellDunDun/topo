@@ -1,0 +1,143 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "seed": 42,
+  "device": "mps",
+  "python": "3.12.11",
+  "torch": "2.15.0",
+  "transformers": "5.24.1",
+  "peft": "0.22.0",
+  "trainingExamples": 128,
+  "developmentExamples": 8,
+  "epochs": 2,
+  "batchSize": 4,
+  "learningRate": 0.0003,
+  "maxNewTokens": 24,
+  "trainingSeconds": 16.0,
+  "developmentLoss": [
+    1.0065,
+    0.1147
+  ],
+  "predictions": [
+    {
+      "id": "ticket-01",
+      "baseline": "```json\n{\n  \"route\": \"billing\"\n}\n```",
+      "tuned": "{\"route\": \"billing\"}"
+    },
+    {
+      "id": "ticket-02",
+      "baseline": "```json\n{\n  \"route\": \"needs_review\"\n}\n```",
+      "tuned": "{\"route\": \"access\"}"
+    },
+    {
+      "id": "ticket-03",
+      "baseline": "```json\n{\n  \"route\": \"delivery\"\n}\n```",
+      "tuned": "{\"route\": \"delivery\"}"
+    },
+    {
+      "id": "ticket-04",
+      "baseline": "```json\n{\n  \"route\": \"access\"\n}\n```",
+      "tuned": "{\"route\": \"access\"}"
+    },
+    {
+      "id": "ticket-05",
+      "baseline": "```json\n{\n  \"route\": \"billing\"\n}\n```",
+      "tuned": "{\"route\": \"billing\"}"
+    },
+    {
+      "id": "ticket-06",
+      "baseline": "```json\n{\n  \"route\": \"access\"\n}\n```",
+      "tuned": "{\"route\": \"access\"}"
+    },
+    {
+      "id": "ticket-07",
+      "baseline": "```json\n{\n  \"route\": \"pickup_code\"\n}\n```",
+      "tuned": "{\"route\": \"delivery\"}"
+    },
+    {
+      "id": "ticket-08",
+      "baseline": "```json\n{\n  \"route\": \"access\"\n}\n```",
+      "tuned": "{\"route\": \"access\"}"
+    },
+    {
+      "id": "ticket-09",
+      "baseline": "```json\n{\n  \"route\": \"needs_review\"\n}\n```",
+      "tuned": "{\"route\": \"billing\"}"
+    },
+    {
+      "id": "ticket-10",
+      "baseline": "```json\n{\n  \"route\": \"access\"\n}\n```",
+      "tuned": "{\"route\": \"access\"}"
+    },
+    {
+      "id": "ticket-11",
+      "baseline": "```json\n{\n  \"route\": \"delivery\"\n}\n```",
+      "tuned": "{\"route\": \"delivery\"}"
+    },
+    {
+      "id": "ticket-12",
+      "baseline": "```json\n{\n  \"route\": \"delivery\"\n}\n```",
+      "tuned": "{\"route\": \"delivery\"}"
+    },
+    {
+      "id": "ticket-13",
+      "baseline": "```json\n{\n  \"route\": \"needs_review\"\n}\n```",
+      "tuned": "{\"route\": \"needs_review\"}"
+    },
+    {
+      "id": "ticket-14",
+      "baseline": "```json\n{\n  \"route\": \"delivery\"\n}\n```",
+      "tuned": "{\"route\": \"billing\"}"
+    },
+    {
+      "id": "ticket-15",
+      "baseline": "```json\n{\n  \"route\": \"needs_review\"\n}\n```",
+      "tuned": "{\"route\": \"needs_review\"}"
+    },
+    {
+      "id": "ticket-16",
+      "baseline": "```json\n{\n  \"route\": \"access\"\n}\n```",
+      "tuned": "{\"route\": \"access\"}"
+    },
+    {
+      "id": "ticket-17",
+      "baseline": "```json\n{\n  \"route\": \"delivery\"\n}\n```",
+      "tuned": "{\"route\": \"delivery\"}"
+    },
+    {
+      "id": "ticket-18",
+      "baseline": "```json\n{\n  \"route\": \"needs_review\"\n}\n```",
+      "tuned": "{\"route\": \"access\"}"
+    },
+    {
+      "id": "ticket-19",
+      "baseline": "```json\n{\n  \"route\": \"access\"\n}\n```",
+      "tuned": "{\"route\": \"access\"}"
+    },
+    {
+      "id": "ticket-20",
+      "baseline": "```json\n{\n  \"route\": \"needs_review\"\n}\n```",
+      "tuned": "{\"route\": \"needs_review\"}"
+    },
+    {
+      "id": "ticket-21",
+      "baseline": "```json\n{\n  \"route\": \"billing\"\n}\n```",
+      "tuned": "{\"route\": \"access\"}"
+    },
+    {
+      "id": "ticket-22",
+      "baseline": "```json\n{\n  \"route\": \"billing\"\n}\n```",
+      "tuned": "{\"route\": \"needs_review\"}"
+    },
+    {
+      "id": "ticket-23",
+      "baseline": "```json\n{\n  \"route\": \"delivery\"\n}\n```",
+      "tuned": "{\"route\": \"delivery\"}"
+    },
+    {
+      "id": "ticket-24",
+      "baseline": "```json\n{\n  \"route\": \"billing\"\n}\n```",
+      "tuned": "{\"route\": \"needs_review\"}"
+    }
+  ]
+}

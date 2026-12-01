@@ -1,0 +1,985 @@
+{
+	"wordTimings": [
+		{
+			"index": 0,
+			"word": "Next",
+			"start": 0.4,
+			"end": 0.675
+		},
+		{
+			"index": 1,
+			"word": "Steps",
+			"start": 0.675,
+			"end": 1.325
+		},
+		{
+			"index": 2,
+			"word": "Now",
+			"start": 2.02,
+			"end": 2.22
+		},
+		{
+			"index": 3,
+			"word": "that",
+			"start": 2.22,
+			"end": 2.345
+		},
+		{
+			"index": 4,
+			"word": "you",
+			"start": 2.345,
+			"end": 2.495
+		},
+		{
+			"index": 5,
+			"word": "have",
+			"start": 2.495,
+			"end": 2.683
+		},
+		{
+			"index": 6,
+			"word": "a",
+			"start": 2.683,
+			"end": 2.782
+		},
+		{
+			"index": 7,
+			"word": "comprehensive",
+			"start": 2.782,
+			"end": 3.508
+		},
+		{
+			"index": 8,
+			"word": "understanding",
+			"start": 3.508,
+			"end": 4.22
+		},
+		{
+			"index": 9,
+			"word": "of",
+			"start": 4.22,
+			"end": 4.358
+		},
+		{
+			"index": 10,
+			"word": "chat",
+			"start": 4.358,
+			"end": 4.62
+		},
+		{
+			"index": 11,
+			"word": "templates,",
+			"start": 4.62,
+			"end": 5.595
+		},
+		{
+			"index": 12,
+			"word": "you're",
+			"start": 5.595,
+			"end": 5.77
+		},
+		{
+			"index": 13,
+			"word": "ready",
+			"start": 5.77,
+			"end": 6.02
+		},
+		{
+			"index": 14,
+			"word": "to",
+			"start": 6.02,
+			"end": 6.145
+		},
+		{
+			"index": 15,
+			"word": "learn",
+			"start": 6.145,
+			"end": 6.445
+		},
+		{
+			"index": 16,
+			"word": "about",
+			"start": 6.445,
+			"end": 6.77
+		},
+		{
+			"index": 17,
+			"word": "supervised",
+			"start": 6.77,
+			"end": 7.495
+		},
+		{
+			"index": 18,
+			"word": "fine-tuning,",
+			"start": 7.495,
+			"end": 8.545
+		},
+		{
+			"index": 19,
+			"word": "where",
+			"start": 8.545,
+			"end": 8.683
+		},
+		{
+			"index": 20,
+			"word": "we'll",
+			"start": 8.683,
+			"end": 8.845
+		},
+		{
+			"index": 21,
+			"word": "use",
+			"start": 8.845,
+			"end": 9.095
+		},
+		{
+			"index": 22,
+			"word": "these",
+			"start": 9.095,
+			"end": 9.32
+		},
+		{
+			"index": 23,
+			"word": "templates",
+			"start": 9.32,
+			"end": 9.795
+		},
+		{
+			"index": 24,
+			"word": "to",
+			"start": 9.795,
+			"end": 9.895
+		},
+		{
+			"index": 25,
+			"word": "train",
+			"start": 9.895,
+			"end": 10.258
+		},
+		{
+			"index": 26,
+			"word": "SmolLM3",
+			"start": 10.258,
+			"end": 11.883
+		},
+		{
+			"index": 27,
+			"word": "on",
+			"start": 11.883,
+			"end": 12.108
+		},
+		{
+			"index": 28,
+			"word": "custom",
+			"start": 12.108,
+			"end": 12.495
+		},
+		{
+			"index": 29,
+			"word": "datasets.",
+			"start": 12.495,
+			"end": 13.545
+		},
+		{
+			"index": 30,
+			"word": "Next:",
+			"start": 14.09,
+			"end": 14.615
+		},
+		{
+			"index": 31,
+			"word": "Supervised",
+			"start": 14.615,
+			"end": 15.14
+		},
+		{
+			"index": 32,
+			"word": "Fine-Tuning",
+			"start": 15.14,
+			"end": 16.015
+		},
+		{
+			"index": 33,
+			"word": "Comprehensive",
+			"start": 16.61,
+			"end": 17.26
+		},
+		{
+			"index": 34,
+			"word": "Resources",
+			"start": 17.26,
+			"end": 18.11
+		},
+		{
+			"index": 35,
+			"word": "and",
+			"start": 18.11,
+			"end": 18.273
+		},
+		{
+			"index": 36,
+			"word": "Further",
+			"start": 18.273,
+			"end": 18.56
+		},
+		{
+			"index": 37,
+			"word": "Reading",
+			"start": 18.56,
+			"end": 19.21
+		},
+		{
+			"index": 38,
+			"word": "Official",
+			"start": 19.805,
+			"end": 20.23
+		},
+		{
+			"index": 39,
+			"word": "Documentation",
+			"start": 20.23,
+			"end": 21.355
+		},
+		{
+			"index": 40,
+			"word": "Getting",
+			"start": 22,
+			"end": 22.325
+		},
+		{
+			"index": 41,
+			"word": "Started",
+			"start": 22.325,
+			"end": 22.688
+		},
+		{
+			"index": 42,
+			"word": "with",
+			"start": 22.688,
+			"end": 22.863
+		},
+		{
+			"index": 43,
+			"word": "Chat",
+			"start": 22.863,
+			"end": 23.125
+		},
+		{
+			"index": 44,
+			"word": "Templates",
+			"start": 23.125,
+			"end": 23.662
+		},
+		{
+			"index": 45,
+			"word": "-",
+			"start": 23.678,
+			"end": 23.709
+		},
+		{
+			"index": 46,
+			"word": "Basic",
+			"start": 23.725,
+			"end": 24.125
+		},
+		{
+			"index": 47,
+			"word": "concepts",
+			"start": 24.125,
+			"end": 24.988
+		},
+		{
+			"index": 48,
+			"word": "and",
+			"start": 24.988,
+			"end": 25.113
+		},
+		{
+			"index": 49,
+			"word": "usage",
+			"start": 25.113,
+			"end": 25.525
+		},
+		{
+			"index": 50,
+			"word": "patterns",
+			"start": 25.566,
+			"end": 25.979
+		},
+		{
+			"index": 51,
+			"word": "Multimodal",
+			"start": 26.995,
+			"end": 27.683
+		},
+		{
+			"index": 52,
+			"word": "Chat",
+			"start": 27.683,
+			"end": 28.133
+		},
+		{
+			"index": 53,
+			"word": "Templates",
+			"start": 28.133,
+			"end": 28.558
+		},
+		{
+			"index": 54,
+			"word": "-",
+			"start": 28.564,
+			"end": 28.576
+		},
+		{
+			"index": 55,
+			"word": "Vision",
+			"start": 28.583,
+			"end": 29.083
+		},
+		{
+			"index": 56,
+			"word": "and",
+			"start": 29.083,
+			"end": 29.283
+		},
+		{
+			"index": 57,
+			"word": "audio",
+			"start": 29.283,
+			"end": 29.608
+		},
+		{
+			"index": 58,
+			"word": "integration",
+			"start": 29.64,
+			"end": 29.965
+		},
+		{
+			"index": 59,
+			"word": "Tools",
+			"start": 31.115,
+			"end": 31.515
+		},
+		{
+			"index": 60,
+			"word": "and",
+			"start": 31.515,
+			"end": 31.64
+		},
+		{
+			"index": 61,
+			"word": "Documents",
+			"start": 31.64,
+			"end": 32.59
+		},
+		{
+			"index": 62,
+			"word": "-",
+			"start": 32.606,
+			"end": 32.637
+		},
+		{
+			"index": 63,
+			"word": "Function",
+			"start": 32.653,
+			"end": 33.09
+		},
+		{
+			"index": 64,
+			"word": "calling",
+			"start": 33.09,
+			"end": 33.603
+		},
+		{
+			"index": 65,
+			"word": "and",
+			"start": 33.603,
+			"end": 33.74
+		},
+		{
+			"index": 66,
+			"word": "document",
+			"start": 33.74,
+			"end": 34.153
+		},
+		{
+			"index": 67,
+			"word": "integration",
+			"start": 34.194,
+			"end": 34.606
+		},
+		{
+			"index": 68,
+			"word": "Advanced",
+			"start": 35.71,
+			"end": 36.16
+		},
+		{
+			"index": 69,
+			"word": "Usage",
+			"start": 36.16,
+			"end": 36.748
+		},
+		{
+			"index": 70,
+			"word": "-",
+			"start": 36.763,
+			"end": 36.794
+		},
+		{
+			"index": 71,
+			"word": "Custom",
+			"start": 36.81,
+			"end": 37.21
+		},
+		{
+			"index": 72,
+			"word": "templates",
+			"start": 37.21,
+			"end": 37.723
+		},
+		{
+			"index": 73,
+			"word": "and",
+			"start": 37.723,
+			"end": 37.86
+		},
+		{
+			"index": 74,
+			"word": "optimization",
+			"start": 37.874,
+			"end": 38.011
+		},
+		{
+			"index": 75,
+			"word": "Model",
+			"start": 39.605,
+			"end": 40.005
+		},
+		{
+			"index": 76,
+			"word": "and",
+			"start": 40.005,
+			"end": 40.13
+		},
+		{
+			"index": 77,
+			"word": "Dataset",
+			"start": 40.13,
+			"end": 40.543
+		},
+		{
+			"index": 78,
+			"word": "Resources",
+			"start": 40.543,
+			"end": 41.455
+		},
+		{
+			"index": 79,
+			"word": "SmolLM3",
+			"start": 42.1,
+			"end": 43.25
+		},
+		{
+			"index": 80,
+			"word": "Model",
+			"start": 43.25,
+			"end": 43.55
+		},
+		{
+			"index": 81,
+			"word": "Card",
+			"start": 43.55,
+			"end": 44.2
+		},
+		{
+			"index": 82,
+			"word": "-",
+			"start": 44.225,
+			"end": 44.275
+		},
+		{
+			"index": 83,
+			"word": "Official",
+			"start": 44.3,
+			"end": 44.713
+		},
+		{
+			"index": 84,
+			"word": "model",
+			"start": 44.713,
+			"end": 45.063
+		},
+		{
+			"index": 85,
+			"word": "documentation",
+			"start": 45.063,
+			"end": 46.137
+		},
+		{
+			"index": 86,
+			"word": "and",
+			"start": 46.137,
+			"end": 46.262
+		},
+		{
+			"index": 87,
+			"word": "usage",
+			"start": 46.262,
+			"end": 46.675
+		},
+		{
+			"index": 88,
+			"word": "examples",
+			"start": 46.716,
+			"end": 47.129
+		},
+		{
+			"index": 89,
+			"word": "SmolTalk2",
+			"start": 48.22,
+			"end": 49.02
+		},
+		{
+			"index": 90,
+			"word": "Dataset",
+			"start": 49.02,
+			"end": 49.458
+		},
+		{
+			"index": 91,
+			"word": "-",
+			"start": 49.467,
+			"end": 49.486
+		},
+		{
+			"index": 92,
+			"word": "Training",
+			"start": 49.495,
+			"end": 49.833
+		},
+		{
+			"index": 93,
+			"word": "dataset",
+			"start": 49.833,
+			"end": 50.57
+		},
+		{
+			"index": 94,
+			"word": "used",
+			"start": 50.57,
+			"end": 50.883
+		},
+		{
+			"index": 95,
+			"word": "for",
+			"start": 50.883,
+			"end": 51.083
+		},
+		{
+			"index": 96,
+			"word": "SmolLM3",
+			"start": 51.083,
+			"end": 52.495
+		},
+		{
+			"index": 97,
+			"word": "with",
+			"start": 52.495,
+			"end": 52.72
+		},
+		{
+			"index": 98,
+			"word": "template",
+			"start": 52.72,
+			"end": 53.07
+		},
+		{
+			"index": 99,
+			"word": "examples",
+			"start": 53.105,
+			"end": 53.455
+		},
+		{
+			"index": 100,
+			"word": "TRL",
+			"start": 54.615,
+			"end": 55.19
+		},
+		{
+			"index": 101,
+			"word": "Documentation",
+			"start": 55.19,
+			"end": 56.253
+		},
+		{
+			"index": 102,
+			"word": "-",
+			"start": 56.268,
+			"end": 56.299
+		},
+		{
+			"index": 103,
+			"word": "Training",
+			"start": 56.315,
+			"end": 56.69
+		},
+		{
+			"index": 104,
+			"word": "framework",
+			"start": 56.69,
+			"end": 57.253
+		},
+		{
+			"index": 105,
+			"word": "with",
+			"start": 57.253,
+			"end": 57.465
+		},
+		{
+			"index": 106,
+			"word": "chat",
+			"start": 57.465,
+			"end": 57.815
+		},
+		{
+			"index": 107,
+			"word": "template",
+			"start": 57.815,
+			"end": 58.203
+		},
+		{
+			"index": 108,
+			"word": "integration",
+			"start": 58.241,
+			"end": 58.629
+		},
+		{
+			"index": 109,
+			"word": "Technical",
+			"start": 59.76,
+			"end": 60.235
+		},
+		{
+			"index": 110,
+			"word": "References",
+			"start": 60.235,
+			"end": 61.16
+		},
+		{
+			"index": 111,
+			"word": "Transformers",
+			"start": 61.755,
+			"end": 62.468
+		},
+		{
+			"index": 112,
+			"word": "Chat",
+			"start": 62.468,
+			"end": 62.73
+		},
+		{
+			"index": 113,
+			"word": "Templating",
+			"start": 62.73,
+			"end": 63.205
+		},
+		{
+			"index": 114,
+			"word": "API",
+			"start": 63.205,
+			"end": 64.03
+		},
+		{
+			"index": 115,
+			"word": "-",
+			"start": 64.046,
+			"end": 64.077
+		},
+		{
+			"index": 116,
+			"word": "Complete",
+			"start": 64.093,
+			"end": 64.543
+		},
+		{
+			"index": 117,
+			"word": "API",
+			"start": 64.543,
+			"end": 65.08
+		},
+		{
+			"index": 118,
+			"word": "reference",
+			"start": 65.134,
+			"end": 65.671
+		},
+		{
+			"index": 119,
+			"word": "Jinja2",
+			"start": 66.55,
+			"end": 67.288
+		},
+		{
+			"index": 120,
+			"word": "Template",
+			"start": 67.288,
+			"end": 67.725
+		},
+		{
+			"index": 121,
+			"word": "Engine",
+			"start": 67.725,
+			"end": 68.087
+		},
+		{
+			"index": 122,
+			"word": "-",
+			"start": 68.097,
+			"end": 68.116
+		},
+		{
+			"index": 123,
+			"word": "Template",
+			"start": 68.125,
+			"end": 68.488
+		},
+		{
+			"index": 124,
+			"word": "syntax",
+			"start": 68.488,
+			"end": 69.313
+		},
+		{
+			"index": 125,
+			"word": "and",
+			"start": 69.313,
+			"end": 69.425
+		},
+		{
+			"index": 126,
+			"word": "advanced",
+			"start": 69.425,
+			"end": 69.913
+		},
+		{
+			"index": 127,
+			"word": "features",
+			"start": 69.961,
+			"end": 70.449
+		},
+		{
+			"index": 128,
+			"word": "OpenAI",
+			"start": 71.37,
+			"end": 72.033
+		},
+		{
+			"index": 129,
+			"word": "Chat",
+			"start": 72.033,
+			"end": 72.295
+		},
+		{
+			"index": 130,
+			"word": "Completions",
+			"start": 72.295,
+			"end": 72.945
+		},
+		{
+			"index": 131,
+			"word": "API",
+			"start": 72.945,
+			"end": 73.545
+		},
+		{
+			"index": 132,
+			"word": "-",
+			"start": 73.554,
+			"end": 73.573
+		},
+		{
+			"index": 133,
+			"word": "Industry",
+			"start": 73.583,
+			"end": 74.395
+		},
+		{
+			"index": 134,
+			"word": "standard",
+			"start": 74.395,
+			"end": 74.808
+		},
+		{
+			"index": 135,
+			"word": "message",
+			"start": 74.808,
+			"end": 75.183
+		},
+		{
+			"index": 136,
+			"word": "format",
+			"start": 75.22,
+			"end": 75.595
+		},
+		{
+			"index": 137,
+			"word": "Community",
+			"start": 76.515,
+			"end": 76.99
+		},
+		{
+			"index": 138,
+			"word": "Resources",
+			"start": 76.99,
+			"end": 77.965
+		},
+		{
+			"index": 139,
+			"word": "Hugging",
+			"start": 78.585,
+			"end": 78.91
+		},
+		{
+			"index": 140,
+			"word": "Face",
+			"start": 78.91,
+			"end": 79.235
+		},
+		{
+			"index": 141,
+			"word": "Forum",
+			"start": 79.235,
+			"end": 79.773
+		},
+		{
+			"index": 142,
+			"word": "-",
+			"start": 79.788,
+			"end": 79.819
+		},
+		{
+			"index": 143,
+			"word": "Community",
+			"start": 79.835,
+			"end": 80.298
+		},
+		{
+			"index": 144,
+			"word": "discussions",
+			"start": 80.298,
+			"end": 81.073
+		},
+		{
+			"index": 145,
+			"word": "and",
+			"start": 81.073,
+			"end": 81.21
+		},
+		{
+			"index": 146,
+			"word": "troubleshooting",
+			"start": 81.224,
+			"end": 81.361
+		},
+		{
+			"index": 147,
+			"word": "Discord",
+			"start": 82.805,
+			"end": 83.255
+		},
+		{
+			"index": 148,
+			"word": "Server",
+			"start": 83.255,
+			"end": 83.718
+		},
+		{
+			"index": 149,
+			"word": "-",
+			"start": 83.73,
+			"end": 83.755
+		},
+		{
+			"index": 150,
+			"word": "Real-time",
+			"start": 83.768,
+			"end": 84.318
+		},
+		{
+			"index": 151,
+			"word": "help",
+			"start": 84.318,
+			"end": 84.793
+		},
+		{
+			"index": 152,
+			"word": "and",
+			"start": 84.793,
+			"end": 84.93
+		},
+		{
+			"index": 153,
+			"word": "community",
+			"start": 84.93,
+			"end": 85.393
+		},
+		{
+			"index": 154,
+			"word": "interaction",
+			"start": 85.439,
+			"end": 85.901
+		},
+		{
+			"index": 155,
+			"word": "GitHub",
+			"start": 86.95,
+			"end": 87.3
+		},
+		{
+			"index": 156,
+			"word": "Issues",
+			"start": 87.3,
+			"end": 88
+		},
+		{
+			"index": 157,
+			"word": "-",
+			"start": 88,
+			"end": 88.075
+		},
+		{
+			"index": 158,
+			"word": "Bug",
+			"start": 88.075,
+			"end": 88.325
+		},
+		{
+			"index": 159,
+			"word": "reports",
+			"start": 88.325,
+			"end": 88.738
+		},
+		{
+			"index": 160,
+			"word": "and",
+			"start": 88.738,
+			"end": 88.85
+		},
+		{
+			"index": 161,
+			"word": "feature",
+			"start": 88.85,
+			"end": 89.2
+		},
+		{
+			"index": 162,
+			"word": "requests",
+			"start": 89.2,
+			"end": 90
+		}
+	],
+	"textHash": "3fb4565ebf412b93",
+	"wordCount": 163,
+	"source": "generated"
+}

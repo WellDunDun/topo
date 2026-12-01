@@ -1,0 +1,1049 @@
+{
+	"id": "chat-templates-29",
+	"title": "Common Pitfalls to Avoid",
+	"text": "Common Pitfalls to Avoid Template mismatch: Using a different template than the model was trained on. Double special tokens: Adding special tokens when the template already includes them. Missing system messages: Not providing enough context for consistent model behavior. Inconsistent formatting: Mixing different conversation formats in the same dataset. Wrong generation prompts: Using incorrect add_generation_prompt settings for your use case. Ignoring tool syntax: Not properly formatting tool calls and responses. Context overflow: Not managing long conversations within token limits. Production Considerations Pipeline usage: Use automated pipelines for consistent template application in production. Error handling: Implement validation for message formats and role sequences. Performance optimization: Cache formatted templates when possible for repeated use. Monitoring: Track template application success rates and formatting consistency. Version control: Maintain template versions alongside model versions for reproducibility. Beyond Basic Templates: Advanced Topics This guide covered the fundamentals, but chat templates support many advanced features: Multimodal templates: Handling images, audio, and video in conversations. Document integration: Including external documents and knowledge bases. Custom template creation: Building specialized templates for domain-specific applications. Template optimization: Performance tuning for high-throughput applications. For these advanced topics, refer to the specialized documentation linked below.",
+	"code": "",
+	"contentHash": "b9c7cbc2a9ec68b7",
+	"wordTimings": [
+		{
+			"word": "Common",
+			"start": 0.275,
+			"end": 0.625,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Pitfalls",
+			"start": 0.625,
+			"end": 1.125,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "to",
+			"start": 1.125,
+			"end": 1.275,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Avoid",
+			"start": 1.275,
+			"end": 1.925,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Template",
+			"start": 2.57,
+			"end": 2.945,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "mismatch:",
+			"start": 2.945,
+			"end": 3.883
+		},
+		{
+			"word": "Using",
+			"start": 3.883,
+			"end": 4.258
+		},
+		{
+			"word": "a",
+			"start": 4.258,
+			"end": 4.32
+		},
+		{
+			"word": "different",
+			"start": 4.32,
+			"end": 4.62
+		},
+		{
+			"word": "template",
+			"start": 4.62,
+			"end": 5.145
+		},
+		{
+			"word": "than",
+			"start": 5.145,
+			"end": 5.258
+		},
+		{
+			"word": "the",
+			"start": 5.258,
+			"end": 5.345
+		},
+		{
+			"word": "model",
+			"start": 5.345,
+			"end": 5.708
+		},
+		{
+			"word": "was",
+			"start": 5.708,
+			"end": 5.87
+		},
+		{
+			"word": "trained",
+			"start": 5.87,
+			"end": 6.195
+		},
+		{
+			"word": "on.",
+			"start": 6.195,
+			"end": 6.87
+		},
+		{
+			"word": "Double",
+			"start": 7.39,
+			"end": 7.715,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "special",
+			"start": 7.715,
+			"end": 8.115
+		},
+		{
+			"word": "tokens:",
+			"start": 8.115,
+			"end": 9.078
+		},
+		{
+			"word": "Adding",
+			"start": 9.078,
+			"end": 9.415
+		},
+		{
+			"word": "special",
+			"start": 9.415,
+			"end": 9.79
+		},
+		{
+			"word": "tokens",
+			"start": 9.79,
+			"end": 10.303
+		},
+		{
+			"word": "when",
+			"start": 10.303,
+			"end": 10.428
+		},
+		{
+			"word": "the",
+			"start": 10.428,
+			"end": 10.515
+		},
+		{
+			"word": "template",
+			"start": 10.515,
+			"end": 10.94
+		},
+		{
+			"word": "already",
+			"start": 10.94,
+			"end": 11.34
+		},
+		{
+			"word": "includes",
+			"start": 11.34,
+			"end": 11.79
+		},
+		{
+			"word": "them.",
+			"start": 11.79,
+			"end": 12.465
+		},
+		{
+			"word": "Missing",
+			"start": 12.985,
+			"end": 13.348,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "system",
+			"start": 13.348,
+			"end": 13.735
+		},
+		{
+			"word": "messages:",
+			"start": 13.735,
+			"end": 14.748
+		},
+		{
+			"word": "Not",
+			"start": 14.748,
+			"end": 14.985
+		},
+		{
+			"word": "providing",
+			"start": 14.985,
+			"end": 15.435
+		},
+		{
+			"word": "enough",
+			"start": 15.435,
+			"end": 15.735
+		},
+		{
+			"word": "context",
+			"start": 15.735,
+			"end": 16.41
+		},
+		{
+			"word": "for",
+			"start": 16.41,
+			"end": 16.535
+		},
+		{
+			"word": "consistent",
+			"start": 16.535,
+			"end": 17.135
+		},
+		{
+			"word": "model",
+			"start": 17.135,
+			"end": 17.423
+		},
+		{
+			"word": "behavior.",
+			"start": 17.423,
+			"end": 18.435
+		},
+		{
+			"word": "Inconsistent",
+			"start": 18.93,
+			"end": 19.705,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "formatting:",
+			"start": 19.705,
+			"end": 20.718
+		},
+		{
+			"word": "Mixing",
+			"start": 20.718,
+			"end": 21.13
+		},
+		{
+			"word": "different",
+			"start": 21.13,
+			"end": 21.43
+		},
+		{
+			"word": "conversation",
+			"start": 21.43,
+			"end": 22.33
+		},
+		{
+			"word": "formats",
+			"start": 22.33,
+			"end": 22.855
+		},
+		{
+			"word": "in",
+			"start": 22.855,
+			"end": 22.943
+		},
+		{
+			"word": "the",
+			"start": 22.943,
+			"end": 23.043
+		},
+		{
+			"word": "same",
+			"start": 23.043,
+			"end": 23.355
+		},
+		{
+			"word": "dataset.",
+			"start": 23.355,
+			"end": 24.305
+		},
+		{
+			"word": "Wrong",
+			"start": 24.85,
+			"end": 25.15,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "generation",
+			"start": 25.15,
+			"end": 25.725
+		},
+		{
+			"word": "prompts:",
+			"start": 25.725,
+			"end": 26.612
+		},
+		{
+			"word": "Using",
+			"start": 26.612,
+			"end": 27.013
+		},
+		{
+			"word": "incorrect",
+			"start": 27.013,
+			"end": 27.588
+		},
+		{
+			"word": "add_generation_prompt",
+			"start": 27.588,
+			"end": 28.65,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "settings",
+			"start": 28.65,
+			"end": 29.15
+		},
+		{
+			"word": "for",
+			"start": 29.15,
+			"end": 29.275
+		},
+		{
+			"word": "your",
+			"start": 29.275,
+			"end": 29.4
+		},
+		{
+			"word": "use",
+			"start": 29.4,
+			"end": 29.625
+		},
+		{
+			"word": "case.",
+			"start": 29.625,
+			"end": 30.4
+		},
+		{
+			"word": "Ignoring",
+			"start": 30.895,
+			"end": 31.408,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "tool",
+			"start": 31.408,
+			"end": 31.695
+		},
+		{
+			"word": "syntax:",
+			"start": 31.695,
+			"end": 32.67
+		},
+		{
+			"word": "Not",
+			"start": 32.67,
+			"end": 32.895
+		},
+		{
+			"word": "properly",
+			"start": 32.895,
+			"end": 33.333
+		},
+		{
+			"word": "formatting",
+			"start": 33.333,
+			"end": 33.858
+		},
+		{
+			"word": "tool",
+			"start": 33.858,
+			"end": 34.145
+		},
+		{
+			"word": "calls",
+			"start": 34.145,
+			"end": 34.545
+		},
+		{
+			"word": "and",
+			"start": 34.545,
+			"end": 34.658
+		},
+		{
+			"word": "responses.",
+			"start": 34.658,
+			"end": 35.77
+		},
+		{
+			"word": "Context",
+			"start": 36.265,
+			"end": 36.865,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "overflow:",
+			"start": 36.865,
+			"end": 37.803
+		},
+		{
+			"word": "Not",
+			"start": 37.803,
+			"end": 38.04
+		},
+		{
+			"word": "managing",
+			"start": 38.04,
+			"end": 38.528
+		},
+		{
+			"word": "long",
+			"start": 38.528,
+			"end": 38.865
+		},
+		{
+			"word": "conversations",
+			"start": 38.865,
+			"end": 39.69
+		},
+		{
+			"word": "within",
+			"start": 39.69,
+			"end": 39.99
+		},
+		{
+			"word": "token",
+			"start": 39.99,
+			"end": 40.34
+		},
+		{
+			"word": "limits.",
+			"start": 40.34,
+			"end": 41.165
+		},
+		{
+			"word": "Production",
+			"start": 41.635,
+			"end": 42.185,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "Considerations",
+			"start": 42.185,
+			"end": 43.335,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Pipeline",
+			"start": 43.93,
+			"end": 44.455,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "usage:",
+			"start": 44.455,
+			"end": 45.43
+		},
+		{
+			"word": "Use",
+			"start": 45.43,
+			"end": 45.793
+		},
+		{
+			"word": "automated",
+			"start": 45.793,
+			"end": 46.355
+		},
+		{
+			"word": "pipelines",
+			"start": 46.355,
+			"end": 47.005
+		},
+		{
+			"word": "for",
+			"start": 47.005,
+			"end": 47.13
+		},
+		{
+			"word": "consistent",
+			"start": 47.13,
+			"end": 47.818
+		},
+		{
+			"word": "template",
+			"start": 47.818,
+			"end": 48.23
+		},
+		{
+			"word": "application",
+			"start": 48.23,
+			"end": 48.93
+		},
+		{
+			"word": "in",
+			"start": 48.93,
+			"end": 49.03
+		},
+		{
+			"word": "production.",
+			"start": 49.03,
+			"end": 50.055
+		},
+		{
+			"word": "Error",
+			"start": 50.575,
+			"end": 50.925,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "handling:",
+			"start": 50.925,
+			"end": 51.913
+		},
+		{
+			"word": "Implement",
+			"start": 51.913,
+			"end": 52.35
+		},
+		{
+			"word": "validation",
+			"start": 52.35,
+			"end": 53.05
+		},
+		{
+			"word": "for",
+			"start": 53.05,
+			"end": 53.175
+		},
+		{
+			"word": "message",
+			"start": 53.175,
+			"end": 53.55
+		},
+		{
+			"word": "formats",
+			"start": 53.55,
+			"end": 54.113
+		},
+		{
+			"word": "and",
+			"start": 54.113,
+			"end": 54.25
+		},
+		{
+			"word": "role",
+			"start": 54.25,
+			"end": 54.55
+		},
+		{
+			"word": "sequences.",
+			"start": 54.55,
+			"end": 55.625
+		},
+		{
+			"word": "Performance",
+			"start": 56.095,
+			"end": 56.745,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "optimization:",
+			"start": 56.745,
+			"end": 58.033
+		},
+		{
+			"word": "Cache",
+			"start": 58.033,
+			"end": 58.395
+		},
+		{
+			"word": "formatted",
+			"start": 58.395,
+			"end": 58.895
+		},
+		{
+			"word": "templates",
+			"start": 58.895,
+			"end": 59.383
+		},
+		{
+			"word": "when",
+			"start": 59.383,
+			"end": 59.545
+		},
+		{
+			"word": "possible",
+			"start": 59.545,
+			"end": 60.095
+		},
+		{
+			"word": "for",
+			"start": 60.095,
+			"end": 60.22
+		},
+		{
+			"word": "repeated",
+			"start": 60.22,
+			"end": 60.67
+		},
+		{
+			"word": "use.",
+			"start": 60.67,
+			"end": 61.42
+		},
+		{
+			"word": "Monitoring:",
+			"start": 61.94,
+			"end": 62.878,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Track",
+			"start": 62.878,
+			"end": 63.19
+		},
+		{
+			"word": "template",
+			"start": 63.19,
+			"end": 63.59
+		},
+		{
+			"word": "application",
+			"start": 63.59,
+			"end": 64.265
+		},
+		{
+			"word": "success",
+			"start": 64.265,
+			"end": 64.715
+		},
+		{
+			"word": "rates",
+			"start": 64.715,
+			"end": 65.315
+		},
+		{
+			"word": "and",
+			"start": 65.315,
+			"end": 65.478
+		},
+		{
+			"word": "formatting",
+			"start": 65.478,
+			"end": 66.015
+		},
+		{
+			"word": "consistency.",
+			"start": 66.015,
+			"end": 67.19
+		},
+		{
+			"word": "Version",
+			"start": 67.71,
+			"end": 68.11,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "control:",
+			"start": 68.11,
+			"end": 69.123
+		},
+		{
+			"word": "Maintain",
+			"start": 69.123,
+			"end": 69.71
+		},
+		{
+			"word": "template",
+			"start": 69.71,
+			"end": 70.11
+		},
+		{
+			"word": "versions",
+			"start": 70.11,
+			"end": 70.835
+		},
+		{
+			"word": "alongside",
+			"start": 70.835,
+			"end": 71.523
+		},
+		{
+			"word": "model",
+			"start": 71.523,
+			"end": 71.91
+		},
+		{
+			"word": "versions",
+			"start": 71.91,
+			"end": 72.435
+		},
+		{
+			"word": "for",
+			"start": 72.435,
+			"end": 72.585
+		},
+		{
+			"word": "reproducibility.",
+			"start": 72.585,
+			"end": 73.985
+		},
+		{
+			"word": "Beyond",
+			"start": 74.48,
+			"end": 74.855,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "Basic",
+			"start": 74.855,
+			"end": 75.23,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Templates:",
+			"start": 75.23,
+			"end": 75.98,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Advanced",
+			"start": 75.98,
+			"end": 76.455,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Topics",
+			"start": 76.455,
+			"end": 77.205,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "This",
+			"start": 77.8,
+			"end": 78,
+			"paragraphBreak": true
+		},
+		{
+			"word": "guide",
+			"start": 78,
+			"end": 78.325
+		},
+		{
+			"word": "covered",
+			"start": 78.325,
+			"end": 78.613
+		},
+		{
+			"word": "the",
+			"start": 78.613,
+			"end": 78.7
+		},
+		{
+			"word": "fundamentals,",
+			"start": 78.7,
+			"end": 79.675
+		},
+		{
+			"word": "but",
+			"start": 79.675,
+			"end": 79.85
+		},
+		{
+			"word": "chat",
+			"start": 79.85,
+			"end": 80.125
+		},
+		{
+			"word": "templates",
+			"start": 80.125,
+			"end": 80.575
+		},
+		{
+			"word": "support",
+			"start": 80.575,
+			"end": 81
+		},
+		{
+			"word": "many",
+			"start": 81,
+			"end": 81.275
+		},
+		{
+			"word": "advanced",
+			"start": 81.275,
+			"end": 81.775
+		},
+		{
+			"word": "features:",
+			"start": 81.775,
+			"end": 82.7
+		},
+		{
+			"word": "Multimodal",
+			"start": 83.245,
+			"end": 83.92,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "templates:",
+			"start": 83.92,
+			"end": 84.858
+		},
+		{
+			"word": "Handling",
+			"start": 84.858,
+			"end": 85.345
+		},
+		{
+			"word": "images,",
+			"start": 85.345,
+			"end": 86.033
+		},
+		{
+			"word": "audio,",
+			"start": 86.033,
+			"end": 86.57
+		},
+		{
+			"word": "and",
+			"start": 86.57,
+			"end": 86.695
+		},
+		{
+			"word": "video",
+			"start": 86.695,
+			"end": 87.12
+		},
+		{
+			"word": "in",
+			"start": 87.12,
+			"end": 87.245
+		},
+		{
+			"word": "conversations.",
+			"start": 87.245,
+			"end": 88.495
+		},
+		{
+			"word": "Document",
+			"start": 89.015,
+			"end": 89.54,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "integration:",
+			"start": 89.54,
+			"end": 90.665
+		},
+		{
+			"word": "Including",
+			"start": 90.665,
+			"end": 91.165
+		},
+		{
+			"word": "external",
+			"start": 91.165,
+			"end": 91.615
+		},
+		{
+			"word": "documents",
+			"start": 91.615,
+			"end": 92.278
+		},
+		{
+			"word": "and",
+			"start": 92.278,
+			"end": 92.415
+		},
+		{
+			"word": "knowledge",
+			"start": 92.415,
+			"end": 92.84
+		},
+		{
+			"word": "bases.",
+			"start": 92.84,
+			"end": 93.79
+		},
+		{
+			"word": "Custom",
+			"start": 94.26,
+			"end": 94.748,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "template",
+			"start": 94.748,
+			"end": 95.16
+		},
+		{
+			"word": "creation:",
+			"start": 95.16,
+			"end": 96.198
+		},
+		{
+			"word": "Building",
+			"start": 96.198,
+			"end": 96.598
+		},
+		{
+			"word": "specialized",
+			"start": 96.598,
+			"end": 97.26
+		},
+		{
+			"word": "templates",
+			"start": 97.26,
+			"end": 97.785
+		},
+		{
+			"word": "for",
+			"start": 97.785,
+			"end": 97.91
+		},
+		{
+			"word": "domain-specific",
+			"start": 97.91,
+			"end": 98.785
+		},
+		{
+			"word": "applications.",
+			"start": 98.785,
+			"end": 99.985
+		},
+		{
+			"word": "Template",
+			"start": 100.48,
+			"end": 100.855,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "optimization:",
+			"start": 100.855,
+			"end": 102.08
+		},
+		{
+			"word": "Performance",
+			"start": 102.08,
+			"end": 102.668
+		},
+		{
+			"word": "tuning",
+			"start": 102.668,
+			"end": 103.055
+		},
+		{
+			"word": "for",
+			"start": 103.055,
+			"end": 103.18
+		},
+		{
+			"word": "high-throughput",
+			"start": 103.18,
+			"end": 103.843
+		},
+		{
+			"word": "applications.",
+			"start": 103.843,
+			"end": 105.005
+		},
+		{
+			"word": "For",
+			"start": 105.5,
+			"end": 105.625,
+			"paragraphBreak": true
+		},
+		{
+			"word": "these",
+			"start": 105.625,
+			"end": 105.925
+		},
+		{
+			"word": "advanced",
+			"start": 105.925,
+			"end": 106.4
+		},
+		{
+			"word": "topics,",
+			"start": 106.4,
+			"end": 107.25
+		},
+		{
+			"word": "refer",
+			"start": 107.25,
+			"end": 107.65
+		},
+		{
+			"word": "to",
+			"start": 107.65,
+			"end": 107.738
+		},
+		{
+			"word": "the",
+			"start": 107.738,
+			"end": 107.825
+		},
+		{
+			"word": "specialized",
+			"start": 107.825,
+			"end": 108.45
+		},
+		{
+			"word": "documentation",
+			"start": 108.45,
+			"end": 109.313
+		},
+		{
+			"word": "linked",
+			"start": 109.313,
+			"end": 109.6
+		},
+		{
+			"word": "below.",
+			"start": 109.6,
+			"end": 110.45
+		}
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 192
+	},
+	"groupId": "chat-templates",
+	"groupTitle": "Chat Templates",
+	"isFirstInGroup": false,
+	"audioFile": "chat-templates-29.db41c6b9.webm"
+}

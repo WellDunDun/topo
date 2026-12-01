@@ -1,0 +1,181 @@
+{
+	"wordTimings": [
+		{
+			"index": 0,
+			"word": "Test",
+			"start": 0.275,
+			"end": 0.575
+		},
+		{
+			"index": 1,
+			"word": "Dual-Mode",
+			"start": 0.575,
+			"end": 1.025
+		},
+		{
+			"index": 2,
+			"word": "Reasoning",
+			"start": 1.025,
+			"end": 1.8
+		},
+		{
+			"index": 3,
+			"word": "Here",
+			"start": 2.42,
+			"end": 2.645
+		},
+		{
+			"index": 4,
+			"word": "we",
+			"start": 2.645,
+			"end": 2.808
+		},
+		{
+			"index": 5,
+			"word": "probe",
+			"start": 2.808,
+			"end": 3.157
+		},
+		{
+			"index": 6,
+			"word": "SmolLM3's",
+			"start": 3.157,
+			"end": 4.42
+		},
+		{
+			"index": 7,
+			"word": "reasoning",
+			"start": 4.42,
+			"end": 5.145
+		},
+		{
+			"index": 8,
+			"word": "mode",
+			"start": 5.145,
+			"end": 5.508
+		},
+		{
+			"index": 9,
+			"word": "with",
+			"start": 5.508,
+			"end": 5.683
+		},
+		{
+			"index": 10,
+			"word": "math",
+			"start": 5.683,
+			"end": 6.158
+		},
+		{
+			"index": 11,
+			"word": "and",
+			"start": 6.158,
+			"end": 6.295
+		},
+		{
+			"index": 12,
+			"word": "proportionality",
+			"start": 6.295,
+			"end": 7.195
+		},
+		{
+			"index": 13,
+			"word": "problems,",
+			"start": 7.195,
+			"end": 8.245
+		},
+		{
+			"index": 14,
+			"word": "keeping",
+			"start": 8.245,
+			"end": 8.62
+		},
+		{
+			"index": 15,
+			"word": "temperature",
+			"start": 8.62,
+			"end": 9.12
+		},
+		{
+			"index": 16,
+			"word": "low",
+			"start": 9.12,
+			"end": 9.495
+		},
+		{
+			"index": 17,
+			"word": "for",
+			"start": 9.495,
+			"end": 9.62
+		},
+		{
+			"index": 18,
+			"word": "consistency",
+			"start": 9.62,
+			"end": 10.808
+		},
+		{
+			"index": 19,
+			"word": "and",
+			"start": 10.808,
+			"end": 10.958
+		},
+		{
+			"index": 20,
+			"word": "extracting",
+			"start": 10.958,
+			"end": 11.633
+		},
+		{
+			"index": 21,
+			"word": "only",
+			"start": 11.633,
+			"end": 11.945
+		},
+		{
+			"index": 22,
+			"word": "the",
+			"start": 11.945,
+			"end": 12.095
+		},
+		{
+			"index": 23,
+			"word": "assistant's",
+			"start": 12.095,
+			"end": 12.695
+		},
+		{
+			"index": 24,
+			"word": "response",
+			"start": 12.695,
+			"end": 13.345
+		},
+		{
+			"index": 25,
+			"word": "from",
+			"start": 13.345,
+			"end": 13.483
+		},
+		{
+			"index": 26,
+			"word": "the",
+			"start": 13.483,
+			"end": 13.583
+		},
+		{
+			"index": 27,
+			"word": "chat-formatted",
+			"start": 13.583,
+			"end": 14.37
+		},
+		{
+			"index": 28,
+			"word": "output.",
+			"start": 14.37,
+			"end": 15.295
+		}
+	],
+	"textHash": "6e20bcbccbc7167d",
+	"wordCount": 29,
+	"source": "generated"
+}

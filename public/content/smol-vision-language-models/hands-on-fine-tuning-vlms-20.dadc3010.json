@@ -1,0 +1,792 @@
+{
+	"id": "hands-on-fine-tuning-vlms-20",
+	"title": "Exercise 4: Training with Hugging Face Jobs",
+	"text": "Exercise 4: Training with Hugging Face Jobs In Unit 1, we introduced Hugging Face Jobs (HF Jobs) and demonstrated how to fine-tune a model using this managed cloud service. HF Jobs provides a fully managed infrastructure for training models, eliminating the need to set up GPUs, manage dependencies, or configure environments locally. This is especially useful for SFT training, which can be both resource-intensive and time-consuming. Following the same approach, we can use HF Jobs to fine-tune our Vision-Language Model (VLM). If needed, refer back to Unit 1 to refresh your understanding of HF Jobs and their workflow. Here’s an example of how to launch a training job using TRL’s maintained SFT script:",
+	"code": "uv run --locked --script labs/post-training/run.py vision --output .authoring/recipe-vision",
+	"resources": [
+		{
+			"label": "Run the pinned vision recipe",
+			"url": "https://github.com/WellDunDun/fine-tune-along/tree/main/labs/post-training#3-vision-fine-tuning"
+		},
+		{
+			"label": "Unit 1",
+			"url": "https://github.com/huggingface/smol-course/blob/b712705327d1204353a1209e991334d441b4de7e/units/en/unit1/5.md"
+		}
+	],
+	"note": {
+		"title": "Updated vision exercise",
+		"body": "The pinned recipe uses the 256 million parameter SmolVLM2 and synthetic bar charts. Its SFT configuration keeps max_length set to None so the processor can keep the image tokens. It saves each held-out chart and paired outputs from the original model and the reloaded adapter.",
+		"links": [
+			{
+				"label": "Current vision trainer",
+				"url": "https://huggingface.co/docs/trl/v1.19.0/sft_trainer#training-vision-language-models"
+			}
+		]
+	},
+	"contentHash": "2968b904b11f3d09",
+	"wordTimings": [
+		{
+			"word": "Exercise",
+			"start": 0.275,
+			"end": 0.875,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "4:",
+			"start": 0.875,
+			"end": 1.438,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Training",
+			"start": 1.438,
+			"end": 1.788,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "with",
+			"start": 1.788,
+			"end": 1.9,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Hugging",
+			"start": 1.9,
+			"end": 2.225,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Face",
+			"start": 2.225,
+			"end": 2.525,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Jobs",
+			"start": 2.525,
+			"end": 3.2,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "In",
+			"start": 3.845,
+			"end": 3.945,
+			"paragraphBreak": true
+		},
+		{
+			"word": "Unit",
+			"start": 3.945,
+			"end": 4.195
+		},
+		{
+			"word": "1,",
+			"start": 4.195,
+			"end": 4.82
+		},
+		{
+			"word": "we",
+			"start": 4.82,
+			"end": 4.958
+		},
+		{
+			"word": "introduced",
+			"start": 4.958,
+			"end": 5.533
+		},
+		{
+			"word": "Hugging",
+			"start": 5.533,
+			"end": 5.908,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Face",
+			"start": 5.908,
+			"end": 6.233,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Jobs",
+			"start": 6.233,
+			"end": 6.958,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "(HF",
+			"start": 6.958,
+			"end": 7.483,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Jobs)",
+			"start": 7.483,
+			"end": 8.333,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "and",
+			"start": 8.333,
+			"end": 8.47
+		},
+		{
+			"word": "demonstrated",
+			"start": 8.47,
+			"end": 9.17
+		},
+		{
+			"word": "how",
+			"start": 9.17,
+			"end": 9.308
+		},
+		{
+			"word": "to",
+			"start": 9.308,
+			"end": 9.433
+		},
+		{
+			"word": "fine-tune",
+			"start": 9.433,
+			"end": 9.958
+		},
+		{
+			"word": "a",
+			"start": 9.958,
+			"end": 10.02
+		},
+		{
+			"word": "model",
+			"start": 10.02,
+			"end": 10.558
+		},
+		{
+			"word": "using",
+			"start": 10.558,
+			"end": 10.895
+		},
+		{
+			"word": "this",
+			"start": 10.895,
+			"end": 11.133
+		},
+		{
+			"word": "managed",
+			"start": 11.133,
+			"end": 11.633
+		},
+		{
+			"word": "cloud",
+			"start": 11.633,
+			"end": 11.97
+		},
+		{
+			"word": "service.",
+			"start": 11.97,
+			"end": 13.108
+		},
+		{
+			"word": "HF",
+			"start": 13.108,
+			"end": 13.608
+		},
+		{
+			"word": "Jobs",
+			"start": 13.608,
+			"end": 14.07
+		},
+		{
+			"word": "provides",
+			"start": 14.07,
+			"end": 14.483
+		},
+		{
+			"word": "a",
+			"start": 14.483,
+			"end": 14.608
+		},
+		{
+			"word": "fully",
+			"start": 14.608,
+			"end": 14.995,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "managed",
+			"start": 14.995,
+			"end": 15.445,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "infrastructure",
+			"start": 15.445,
+			"end": 16.17,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "for",
+			"start": 16.17,
+			"end": 16.295
+		},
+		{
+			"word": "training",
+			"start": 16.295,
+			"end": 16.67
+		},
+		{
+			"word": "models,",
+			"start": 16.67,
+			"end": 17.483
+		},
+		{
+			"word": "eliminating",
+			"start": 17.483,
+			"end": 18.095
+		},
+		{
+			"word": "the",
+			"start": 18.095,
+			"end": 18.195
+		},
+		{
+			"word": "need",
+			"start": 18.195,
+			"end": 18.47
+		},
+		{
+			"word": "to",
+			"start": 18.47,
+			"end": 18.595
+		},
+		{
+			"word": "set",
+			"start": 18.595,
+			"end": 18.783
+		},
+		{
+			"word": "up",
+			"start": 18.783,
+			"end": 18.983
+		},
+		{
+			"word": "GPUs,",
+			"start": 18.983,
+			"end": 20.17
+		},
+		{
+			"word": "manage",
+			"start": 20.69,
+			"end": 21.09
+		},
+		{
+			"word": "dependencies,",
+			"start": 21.09,
+			"end": 22.19
+		},
+		{
+			"word": "or",
+			"start": 22.19,
+			"end": 22.34
+		},
+		{
+			"word": "configure",
+			"start": 22.34,
+			"end": 22.915
+		},
+		{
+			"word": "environments",
+			"start": 22.915,
+			"end": 23.54
+		},
+		{
+			"word": "locally.",
+			"start": 23.54,
+			"end": 24.615
+		},
+		{
+			"word": "This",
+			"start": 24.615,
+			"end": 24.915
+		},
+		{
+			"word": "is",
+			"start": 24.915,
+			"end": 25.04
+		},
+		{
+			"word": "especially",
+			"start": 25.04,
+			"end": 25.678
+		},
+		{
+			"word": "useful",
+			"start": 25.678,
+			"end": 26.09
+		},
+		{
+			"word": "for",
+			"start": 26.09,
+			"end": 26.24
+		},
+		{
+			"word": "SFT",
+			"start": 26.24,
+			"end": 26.765,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "training,",
+			"start": 26.765,
+			"end": 27.565,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "which",
+			"start": 27.565,
+			"end": 27.765
+		},
+		{
+			"word": "can",
+			"start": 27.765,
+			"end": 27.928
+		},
+		{
+			"word": "be",
+			"start": 27.928,
+			"end": 28.065
+		},
+		{
+			"word": "both",
+			"start": 28.065,
+			"end": 28.353
+		},
+		{
+			"word": "resource-intensive",
+			"start": 28.353,
+			"end": 29.69
+		},
+		{
+			"word": "and",
+			"start": 29.69,
+			"end": 29.928
+		},
+		{
+			"word": "time-consuming.",
+			"start": 29.928,
+			"end": 31.165
+		},
+		{
+			"word": "Following",
+			"start": 31.66,
+			"end": 32.048,
+			"paragraphBreak": true
+		},
+		{
+			"word": "the",
+			"start": 32.048,
+			"end": 32.135
+		},
+		{
+			"word": "same",
+			"start": 32.135,
+			"end": 32.373
+		},
+		{
+			"word": "approach,",
+			"start": 32.373,
+			"end": 33.16
+		},
+		{
+			"word": "we",
+			"start": 33.16,
+			"end": 33.31
+		},
+		{
+			"word": "can",
+			"start": 33.31,
+			"end": 33.435
+		},
+		{
+			"word": "use",
+			"start": 33.435,
+			"end": 33.673
+		},
+		{
+			"word": "HF",
+			"start": 33.673,
+			"end": 34.223
+		},
+		{
+			"word": "Jobs",
+			"start": 34.223,
+			"end": 34.66
+		},
+		{
+			"word": "to",
+			"start": 34.66,
+			"end": 34.798
+		},
+		{
+			"word": "fine-tune",
+			"start": 34.798,
+			"end": 35.41
+		},
+		{
+			"word": "our",
+			"start": 35.41,
+			"end": 35.56
+		},
+		{
+			"word": "Vision-Language",
+			"start": 35.56,
+			"end": 36.285
+		},
+		{
+			"word": "Model",
+			"start": 36.285,
+			"end": 36.898
+		},
+		{
+			"word": "(VLM).",
+			"start": 36.898,
+			"end": 38.135
+		},
+		{
+			"word": "If",
+			"start": 38.135,
+			"end": 38.335
+		},
+		{
+			"word": "needed,",
+			"start": 38.335,
+			"end": 38.96
+		},
+		{
+			"word": "refer",
+			"start": 38.96,
+			"end": 39.335
+		},
+		{
+			"word": "back",
+			"start": 39.335,
+			"end": 39.61
+		},
+		{
+			"word": "to",
+			"start": 39.61,
+			"end": 39.735
+		},
+		{
+			"word": "Unit",
+			"start": 39.735,
+			"end": 40.01
+		},
+		{
+			"word": "1",
+			"start": 40.01,
+			"end": 40.398
+		},
+		{
+			"word": "to",
+			"start": 40.398,
+			"end": 40.535
+		},
+		{
+			"word": "refresh",
+			"start": 40.535,
+			"end": 40.948
+		},
+		{
+			"word": "your",
+			"start": 40.948,
+			"end": 41.06
+		},
+		{
+			"word": "understanding",
+			"start": 41.06,
+			"end": 41.785
+		},
+		{
+			"word": "of",
+			"start": 41.785,
+			"end": 41.923
+		},
+		{
+			"word": "HF",
+			"start": 41.923,
+			"end": 42.448
+		},
+		{
+			"word": "Jobs",
+			"start": 42.448,
+			"end": 43.085
+		},
+		{
+			"word": "and",
+			"start": 43.085,
+			"end": 43.223
+		},
+		{
+			"word": "their",
+			"start": 43.223,
+			"end": 43.385
+		},
+		{
+			"word": "workflow.",
+			"start": 43.385,
+			"end": 44.36
+		},
+		{
+			"word": "Here’s",
+			"start": 44.855,
+			"end": 45.118,
+			"paragraphBreak": true
+		},
+		{
+			"word": "an",
+			"start": 45.118,
+			"end": 45.192
+		},
+		{
+			"word": "example",
+			"start": 45.192,
+			"end": 45.705
+		},
+		{
+			"word": "of",
+			"start": 45.705,
+			"end": 45.805
+		},
+		{
+			"word": "how",
+			"start": 45.805,
+			"end": 45.98
+		},
+		{
+			"word": "to",
+			"start": 45.98,
+			"end": 46.105
+		},
+		{
+			"word": "launch",
+			"start": 46.105,
+			"end": 46.418
+		},
+		{
+			"word": "a",
+			"start": 46.418,
+			"end": 46.48
+		},
+		{
+			"word": "training",
+			"start": 46.48,
+			"end": 46.83
+		},
+		{
+			"word": "job",
+			"start": 46.83,
+			"end": 47.518
+		},
+		{
+			"word": "using",
+			"start": 47.518,
+			"end": 47.893
+		},
+		{
+			"word": "TRL’s",
+			"start": 47.893,
+			"end": 48.505,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "maintained",
+			"start": 48.505,
+			"end": 49.155,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "SFT",
+			"start": 49.155,
+			"end": 49.705,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "script:",
+			"start": 49.705,
+			"end": 50.555,
+			"style": {
+				"bold": true
+			}
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-uv-run-locked-script-lab-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "uv",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "run",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--locked",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--script",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "labs/post-training/run.py",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "vision",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--output",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": ".authoring/recipe-vision",
+									"type": "default",
+									"color": "#9ECBFF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-uv-run-locked-script-lab-0"
+				],
+				"state": {
+					"auto-uv-run-locked-script-lab-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 113
+	},
+	"groupId": "hands-on-fine-tuning-vlms",
+	"groupTitle": "Hands-On Fine-Tuning VLMs",
+	"isFirstInGroup": false,
+	"audioFile": "hands-on-fine-tuning-vlms-20.866a1c29.webm"
+}

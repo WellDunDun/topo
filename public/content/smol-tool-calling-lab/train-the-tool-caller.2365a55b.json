@@ -1,0 +1,888 @@
+{
+	"id": "train-the-tool-caller",
+	"text": "Train a tool-calling adapter The locked exercise trains a LoRA adapter on examples of the right call. The script saves the adapter, loads it again, and runs the same held-out requests. Read the raw outputs and evaluate whether mistakes are in tool choice, argument extraction, or knowing when to abstain. If you change the examples after seeing these results, set aside new requests for your final check. Include both easy cases and the kinds of ambiguity you expect to see in practice. Supervised tuning needs example calls. Preference tuning needs a preferred and rejected answer for the same request. A stronger model can provide targets for distillation. A reliable reward or task verifier can support reinforcement learning. The linked lessons walk through those next steps.",
+	"code": "uv run --locked --script labs/post-training/run.py tools \\\n  --output .authoring/recipe-tools\n\nbun labs/post-training/check.ts .authoring/recipe-tools/results.json",
+	"resources": [
+		{
+			"label": "Tool training recipe",
+			"url": "https://github.com/WellDunDun/fine-tune-along/tree/main/labs/post-training#4-tool-calling"
+		},
+		{
+			"label": "Curate a training dataset",
+			"url": "https://huggingface.co/learn/llm-course/en/chapter10/1"
+		},
+		{
+			"label": "Hugging Face post-training electives",
+			"url": "https://huggingface.co/blog/huggingface/train-agents"
+		}
+	],
+	"contentHash": "2ee34db21c9345c4",
+	"wordTimings": [
+		{
+			"word": "Train",
+			"start": 0.275,
+			"end": 0.513,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "a",
+			"start": 0.513,
+			"end": 0.575,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "tool-calling",
+			"start": 0.575,
+			"end": 1.15,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "adapter",
+			"start": 1.15,
+			"end": 1.85,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "The",
+			"start": 2.52,
+			"end": 2.62,
+			"paragraphBreak": true
+		},
+		{
+			"word": "locked",
+			"start": 2.62,
+			"end": 2.97
+		},
+		{
+			"word": "exercise",
+			"start": 2.97,
+			"end": 3.708
+		},
+		{
+			"word": "trains",
+			"start": 3.708,
+			"end": 4.07
+		},
+		{
+			"word": "a",
+			"start": 4.07,
+			"end": 4.183
+		},
+		{
+			"word": "LoRA",
+			"start": 4.183,
+			"end": 4.595
+		},
+		{
+			"word": "adapter",
+			"start": 4.595,
+			"end": 5.07
+		},
+		{
+			"word": "on",
+			"start": 5.07,
+			"end": 5.183
+		},
+		{
+			"word": "examples",
+			"start": 5.183,
+			"end": 5.783
+		},
+		{
+			"word": "of",
+			"start": 5.783,
+			"end": 5.858
+		},
+		{
+			"word": "the",
+			"start": 5.858,
+			"end": 5.945
+		},
+		{
+			"word": "right",
+			"start": 5.945,
+			"end": 6.22
+		},
+		{
+			"word": "call.",
+			"start": 6.22,
+			"end": 7.108
+		},
+		{
+			"word": "The",
+			"start": 7.108,
+			"end": 7.245
+		},
+		{
+			"word": "script",
+			"start": 7.245,
+			"end": 7.633
+		},
+		{
+			"word": "saves",
+			"start": 7.633,
+			"end": 7.983
+		},
+		{
+			"word": "the",
+			"start": 7.983,
+			"end": 8.07
+		},
+		{
+			"word": "adapter,",
+			"start": 8.07,
+			"end": 8.883
+		},
+		{
+			"word": "loads",
+			"start": 8.883,
+			"end": 9.233
+		},
+		{
+			"word": "it",
+			"start": 9.233,
+			"end": 9.32
+		},
+		{
+			"word": "again,",
+			"start": 9.32,
+			"end": 10.045
+		},
+		{
+			"word": "and",
+			"start": 10.045,
+			"end": 10.183
+		},
+		{
+			"word": "runs",
+			"start": 10.183,
+			"end": 10.57
+		},
+		{
+			"word": "the",
+			"start": 10.57,
+			"end": 10.708
+		},
+		{
+			"word": "same",
+			"start": 10.708,
+			"end": 11.045
+		},
+		{
+			"word": "held-out",
+			"start": 11.045,
+			"end": 11.433
+		},
+		{
+			"word": "requests.",
+			"start": 11.433,
+			"end": 12.52
+		},
+		{
+			"word": "Read",
+			"start": 12.52,
+			"end": 12.845
+		},
+		{
+			"word": "the",
+			"start": 12.845,
+			"end": 12.945
+		},
+		{
+			"word": "raw",
+			"start": 12.945,
+			"end": 13.17
+		},
+		{
+			"word": "outputs",
+			"start": 13.17,
+			"end": 13.907
+		},
+		{
+			"word": "and",
+			"start": 13.907,
+			"end": 14.032
+		},
+		{
+			"word": "evaluate",
+			"start": 14.032,
+			"end": 14.57
+		},
+		{
+			"word": "whether",
+			"start": 14.57,
+			"end": 14.782
+		},
+		{
+			"word": "mistakes",
+			"start": 14.782,
+			"end": 15.32
+		},
+		{
+			"word": "are",
+			"start": 15.32,
+			"end": 15.445
+		},
+		{
+			"word": "in",
+			"start": 15.445,
+			"end": 15.608
+		},
+		{
+			"word": "tool",
+			"start": 15.608,
+			"end": 15.907
+		},
+		{
+			"word": "choice,",
+			"start": 15.907,
+			"end": 16.47
+		},
+		{
+			"word": "argument",
+			"start": 16.47,
+			"end": 17.295
+		},
+		{
+			"word": "extraction,",
+			"start": 17.89,
+			"end": 18.74
+		},
+		{
+			"word": "or",
+			"start": 18.74,
+			"end": 18.865
+		},
+		{
+			"word": "knowing",
+			"start": 18.865,
+			"end": 19.178
+		},
+		{
+			"word": "when",
+			"start": 19.178,
+			"end": 19.315
+		},
+		{
+			"word": "to",
+			"start": 19.315,
+			"end": 19.465
+		},
+		{
+			"word": "abstain.",
+			"start": 19.465,
+			"end": 20.415
+		},
+		{
+			"word": "If",
+			"start": 20.885,
+			"end": 21.035,
+			"paragraphBreak": true
+		},
+		{
+			"word": "you",
+			"start": 21.035,
+			"end": 21.21
+		},
+		{
+			"word": "change",
+			"start": 21.21,
+			"end": 21.598
+		},
+		{
+			"word": "the",
+			"start": 21.598,
+			"end": 21.71
+		},
+		{
+			"word": "examples",
+			"start": 21.71,
+			"end": 22.335
+		},
+		{
+			"word": "after",
+			"start": 22.335,
+			"end": 22.648
+		},
+		{
+			"word": "seeing",
+			"start": 22.648,
+			"end": 22.985
+		},
+		{
+			"word": "these",
+			"start": 22.985,
+			"end": 23.21
+		},
+		{
+			"word": "results,",
+			"start": 23.21,
+			"end": 24.098
+		},
+		{
+			"word": "set",
+			"start": 24.098,
+			"end": 24.298
+		},
+		{
+			"word": "aside",
+			"start": 24.298,
+			"end": 24.723
+		},
+		{
+			"word": "new",
+			"start": 24.723,
+			"end": 24.91
+		},
+		{
+			"word": "requests",
+			"start": 24.91,
+			"end": 25.535
+		},
+		{
+			"word": "for",
+			"start": 25.535,
+			"end": 25.66
+		},
+		{
+			"word": "your",
+			"start": 25.66,
+			"end": 25.823
+		},
+		{
+			"word": "final",
+			"start": 25.823,
+			"end": 26.223
+		},
+		{
+			"word": "check.",
+			"start": 26.223,
+			"end": 27.173
+		},
+		{
+			"word": "Include",
+			"start": 27.173,
+			"end": 27.585
+		},
+		{
+			"word": "both",
+			"start": 27.585,
+			"end": 27.898
+		},
+		{
+			"word": "easy",
+			"start": 27.898,
+			"end": 28.235
+		},
+		{
+			"word": "cases",
+			"start": 28.235,
+			"end": 29.073
+		},
+		{
+			"word": "and",
+			"start": 29.073,
+			"end": 29.248
+		},
+		{
+			"word": "the",
+			"start": 29.248,
+			"end": 29.348
+		},
+		{
+			"word": "kinds",
+			"start": 29.348,
+			"end": 29.673
+		},
+		{
+			"word": "of",
+			"start": 29.673,
+			"end": 29.76
+		},
+		{
+			"word": "ambiguity",
+			"start": 29.76,
+			"end": 30.448
+		},
+		{
+			"word": "you",
+			"start": 30.448,
+			"end": 30.61
+		},
+		{
+			"word": "expect",
+			"start": 30.61,
+			"end": 31.085
+		},
+		{
+			"word": "to",
+			"start": 31.085,
+			"end": 31.21
+		},
+		{
+			"word": "see",
+			"start": 31.21,
+			"end": 31.435
+		},
+		{
+			"word": "in",
+			"start": 31.435,
+			"end": 31.56
+		},
+		{
+			"word": "practice.",
+			"start": 31.56,
+			"end": 32.585
+		},
+		{
+			"word": "Supervised",
+			"start": 33.105,
+			"end": 33.73,
+			"paragraphBreak": true
+		},
+		{
+			"word": "tuning",
+			"start": 33.73,
+			"end": 34.168
+		},
+		{
+			"word": "needs",
+			"start": 34.168,
+			"end": 34.455
+		},
+		{
+			"word": "example",
+			"start": 34.455,
+			"end": 34.98
+		},
+		{
+			"word": "calls.",
+			"start": 34.98,
+			"end": 35.918
+		},
+		{
+			"word": "Preference",
+			"start": 35.918,
+			"end": 36.443
+		},
+		{
+			"word": "tuning",
+			"start": 36.443,
+			"end": 37.105
+		},
+		{
+			"word": "needs",
+			"start": 37.105,
+			"end": 37.368
+		},
+		{
+			"word": "a",
+			"start": 37.368,
+			"end": 37.43
+		},
+		{
+			"word": "preferred",
+			"start": 37.43,
+			"end": 38.055
+		},
+		{
+			"word": "and",
+			"start": 38.055,
+			"end": 38.18
+		},
+		{
+			"word": "rejected",
+			"start": 38.18,
+			"end": 38.73
+		},
+		{
+			"word": "answer",
+			"start": 38.73,
+			"end": 39.318
+		},
+		{
+			"word": "for",
+			"start": 39.318,
+			"end": 39.443
+		},
+		{
+			"word": "the",
+			"start": 39.443,
+			"end": 39.568
+		},
+		{
+			"word": "same",
+			"start": 39.568,
+			"end": 39.83
+		},
+		{
+			"word": "request.",
+			"start": 39.83,
+			"end": 40.993
+		},
+		{
+			"word": "A",
+			"start": 40.993,
+			"end": 41.118
+		},
+		{
+			"word": "stronger",
+			"start": 41.118,
+			"end": 41.63
+		},
+		{
+			"word": "model",
+			"start": 41.63,
+			"end": 42.055
+		},
+		{
+			"word": "can",
+			"start": 42.055,
+			"end": 42.205
+		},
+		{
+			"word": "provide",
+			"start": 42.205,
+			"end": 42.63
+		},
+		{
+			"word": "targets",
+			"start": 42.63,
+			"end": 43.13
+		},
+		{
+			"word": "for",
+			"start": 43.13,
+			"end": 43.255
+		},
+		{
+			"word": "distillation.",
+			"start": 43.255,
+			"end": 44.518
+		},
+		{
+			"word": "A",
+			"start": 44.518,
+			"end": 44.63
+		},
+		{
+			"word": "reliable",
+			"start": 44.63,
+			"end": 45.23
+		},
+		{
+			"word": "reward",
+			"start": 45.23,
+			"end": 45.793
+		},
+		{
+			"word": "or",
+			"start": 45.793,
+			"end": 45.968
+		},
+		{
+			"word": "task",
+			"start": 45.968,
+			"end": 46.38
+		},
+		{
+			"word": "verifier",
+			"start": 46.38,
+			"end": 47.143
+		},
+		{
+			"word": "can",
+			"start": 47.143,
+			"end": 47.355
+		},
+		{
+			"word": "support",
+			"start": 47.355,
+			"end": 47.78
+		},
+		{
+			"word": "reinforcement",
+			"start": 47.78,
+			"end": 48.905
+		},
+		{
+			"word": "learning.",
+			"start": 49.55,
+			"end": 50.175
+		},
+		{
+			"word": "The",
+			"start": 50.175,
+			"end": 50.3
+		},
+		{
+			"word": "linked",
+			"start": 50.3,
+			"end": 50.525
+		},
+		{
+			"word": "lessons",
+			"start": 50.525,
+			"end": 50.938
+		},
+		{
+			"word": "walk",
+			"start": 50.938,
+			"end": 51.225
+		},
+		{
+			"word": "through",
+			"start": 51.225,
+			"end": 51.4
+		},
+		{
+			"word": "those",
+			"start": 51.4,
+			"end": 51.625
+		},
+		{
+			"word": "next",
+			"start": 51.625,
+			"end": 51.888
+		},
+		{
+			"word": "steps.",
+			"start": 51.888,
+			"end": 52.7
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-uv-run-locked-script-lab-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "uv",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "run",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--locked",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--script",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "labs/post-training/run.py",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "tools",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\\",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-output-authoring-recipe--1": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "  ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--output",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": ".authoring/recipe-tools",
+									"type": "default",
+									"color": "#9ECBFF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-2": {
+					"parts": {
+						"auto-line-2-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-2-empty"
+					]
+				},
+				"auto-bun-labs-post-training-c-3": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "bun",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "labs/post-training/check.ts",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": ".authoring/recipe-tools/results.json",
+									"type": "default",
+									"color": "#9ECBFF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-uv-run-locked-script-lab-0",
+					"auto-output-authoring-recipe--1",
+					"auto-line-2",
+					"auto-bun-labs-post-training-c-3"
+				],
+				"state": {
+					"auto-uv-run-locked-script-lab-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-output-authoring-recipe--1": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-2": {
+						"parts": {
+							"auto-line-2-empty": true
+						},
+						"entering": true
+					},
+					"auto-bun-labs-post-training-c-3": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 125
+	},
+	"groupId": "tool-tuning",
+	"groupTitle": "Train a tool-calling adapter",
+	"isFirstInGroup": true,
+	"audioFile": "train-the-tool-caller.624da700.webm"
+}

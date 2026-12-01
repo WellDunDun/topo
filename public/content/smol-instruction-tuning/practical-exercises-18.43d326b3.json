@@ -1,0 +1,2471 @@
+{
+	"id": "practical-exercises-18",
+	"title": "Process Different Dataset Types",
+	"text": "Process Different Dataset Types The SmolTalk2 dataset is a collection of open source datasets compiled together for convenience. It contains a mixture of useful post training use cases, like tool use, long context, and more. They are all in chat format, which is easy to use for training. However, not all datasets are shared in consistent format so often we need to process them into a unified chat messages layout. For this exercise, we will standardize multiple dataset formats into a unified chat messages layout. We define lightweight processors for QA and instruction datasets and walk through a concrete example using GSM8K.",
+	"code": "# Function to process different dataset formats\ndef process_qa_dataset(examples, question_col, answer_col):\n    \"\"\"Process Q&A datasets into chat format\"\"\"\n    processed = []\n    \n    for question, answer in zip(examples[question_col], examples[answer_col]):\n        messages = [\n            {\"role\": \"user\", \"content\": question},\n            {\"role\": \"assistant\", \"content\": answer}\n        ]\n        processed.append(messages)\n    \n    return {\"messages\": processed}\n\ndef process_instruction_dataset(examples):\n    \"\"\"Process instruction-following datasets\"\"\"\n    processed = []\n    \n    for instruction, response in zip(examples[\"instruction\"], examples[\"response\"]):\n        messages = [\n            {\"role\": \"user\", \"content\": instruction},\n            {\"role\": \"assistant\", \"content\": response}\n        ]\n        processed.append(messages)\n    \n    return {\"messages\": processed}\n\n# Example: Process GSM8K math dataset\nprint(\"=== PROCESSING GSM8K DATASET ===\\n\")\n\ngsm8k = load_dataset(\"openai/gsm8k\", \"main\", split=\"train[:100]\")  # Small subset for demo\nprint(f\"Original GSM8K example: {gsm8k[0]}\")\n\n# Convert to chat format\ndef process_gsm8k(examples):\n    processed = []\n    for question, answer in zip(examples[\"question\"], examples[\"answer\"]):\n        messages = [\n            {\"role\": \"system\", \"content\": \"You are a math tutor. Solve problems step by step.\"},\n            {\"role\": \"user\", \"content\": question},\n            {\"role\": \"assistant\", \"content\": answer}\n        ]\n        processed.append(messages)\n    return {\"messages\": processed}\n\ngsm8k_processed = gsm8k.map(process_gsm8k, batched=True, remove_columns=gsm8k.column_names)\nprint(f\"Processed example: {gsm8k_processed[0]}\")",
+	"contentHash": "c3b3b02eeab1d63d",
+	"wordTimings": [
+		{
+			"word": "Process",
+			"start": 0.25,
+			"end": 0.8,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Different",
+			"start": 0.8,
+			"end": 1.1,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Dataset",
+			"start": 1.1,
+			"end": 1.525,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Types",
+			"start": 1.525,
+			"end": 2.175,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "The",
+			"start": 2.795,
+			"end": 2.908,
+			"paragraphBreak": true
+		},
+		{
+			"word": "SmolTalk2",
+			"start": 2.908,
+			"end": 3.82
+		},
+		{
+			"word": "dataset",
+			"start": 3.82,
+			"end": 4.37
+		},
+		{
+			"word": "is",
+			"start": 4.37,
+			"end": 4.483
+		},
+		{
+			"word": "a",
+			"start": 4.483,
+			"end": 4.545
+		},
+		{
+			"word": "collection",
+			"start": 4.545,
+			"end": 5.045
+		},
+		{
+			"word": "of",
+			"start": 5.045,
+			"end": 5.183
+		},
+		{
+			"word": "open",
+			"start": 5.183,
+			"end": 5.583
+		},
+		{
+			"word": "source",
+			"start": 5.583,
+			"end": 5.895
+		},
+		{
+			"word": "datasets",
+			"start": 5.895,
+			"end": 6.445
+		},
+		{
+			"word": "compiled",
+			"start": 6.445,
+			"end": 6.895
+		},
+		{
+			"word": "together",
+			"start": 6.895,
+			"end": 7.32
+		},
+		{
+			"word": "for",
+			"start": 7.32,
+			"end": 7.445
+		},
+		{
+			"word": "convenience.",
+			"start": 7.445,
+			"end": 8.62
+		},
+		{
+			"word": "It",
+			"start": 8.62,
+			"end": 8.77
+		},
+		{
+			"word": "contains",
+			"start": 8.77,
+			"end": 9.233
+		},
+		{
+			"word": "a",
+			"start": 9.233,
+			"end": 9.32
+		},
+		{
+			"word": "mixture",
+			"start": 9.32,
+			"end": 9.72
+		},
+		{
+			"word": "of",
+			"start": 9.72,
+			"end": 9.858
+		},
+		{
+			"word": "useful",
+			"start": 9.858,
+			"end": 10.295
+		},
+		{
+			"word": "post",
+			"start": 10.295,
+			"end": 10.62
+		},
+		{
+			"word": "training",
+			"start": 10.62,
+			"end": 10.97
+		},
+		{
+			"word": "use",
+			"start": 10.97,
+			"end": 11.17
+		},
+		{
+			"word": "cases,",
+			"start": 11.17,
+			"end": 11.92
+		},
+		{
+			"word": "like",
+			"start": 11.92,
+			"end": 12.157
+		},
+		{
+			"word": "tool",
+			"start": 12.157,
+			"end": 12.445
+		},
+		{
+			"word": "use,",
+			"start": 12.445,
+			"end": 13.058
+		},
+		{
+			"word": "long",
+			"start": 13.058,
+			"end": 13.395
+		},
+		{
+			"word": "context,",
+			"start": 13.395,
+			"end": 14.17
+		},
+		{
+			"word": "and",
+			"start": 14.17,
+			"end": 14.32
+		},
+		{
+			"word": "more.",
+			"start": 14.32,
+			"end": 15.258
+		},
+		{
+			"word": "They",
+			"start": 15.258,
+			"end": 15.445
+		},
+		{
+			"word": "are",
+			"start": 15.445,
+			"end": 15.57
+		},
+		{
+			"word": "all",
+			"start": 15.57,
+			"end": 15.82
+		},
+		{
+			"word": "in",
+			"start": 15.82,
+			"end": 15.983
+		},
+		{
+			"word": "chat",
+			"start": 15.983,
+			"end": 16.27
+		},
+		{
+			"word": "format,",
+			"start": 16.27,
+			"end": 16.945
+		},
+		{
+			"word": "which",
+			"start": 16.945,
+			"end": 17.145
+		},
+		{
+			"word": "is",
+			"start": 17.145,
+			"end": 17.308
+		},
+		{
+			"word": "easy",
+			"start": 17.308,
+			"end": 17.695
+		},
+		{
+			"word": "to",
+			"start": 17.695,
+			"end": 18.22
+		},
+		{
+			"word": "use",
+			"start": 19.19,
+			"end": 19.44
+		},
+		{
+			"word": "for",
+			"start": 19.44,
+			"end": 19.565
+		},
+		{
+			"word": "training.",
+			"start": 19.565,
+			"end": 20.528
+		},
+		{
+			"word": "However,",
+			"start": 20.528,
+			"end": 21.253
+		},
+		{
+			"word": "not",
+			"start": 21.253,
+			"end": 21.515
+		},
+		{
+			"word": "all",
+			"start": 21.515,
+			"end": 21.74
+		},
+		{
+			"word": "datasets",
+			"start": 21.74,
+			"end": 22.303
+		},
+		{
+			"word": "are",
+			"start": 22.303,
+			"end": 22.428
+		},
+		{
+			"word": "shared",
+			"start": 22.428,
+			"end": 22.79
+		},
+		{
+			"word": "in",
+			"start": 22.79,
+			"end": 22.94
+		},
+		{
+			"word": "consistent",
+			"start": 22.94,
+			"end": 23.515
+		},
+		{
+			"word": "format",
+			"start": 23.515,
+			"end": 24.303
+		},
+		{
+			"word": "so",
+			"start": 24.303,
+			"end": 24.528
+		},
+		{
+			"word": "often",
+			"start": 24.528,
+			"end": 24.915
+		},
+		{
+			"word": "we",
+			"start": 24.915,
+			"end": 25.04
+		},
+		{
+			"word": "need",
+			"start": 25.04,
+			"end": 25.24
+		},
+		{
+			"word": "to",
+			"start": 25.24,
+			"end": 25.365
+		},
+		{
+			"word": "process",
+			"start": 25.365,
+			"end": 25.84
+		},
+		{
+			"word": "them",
+			"start": 25.84,
+			"end": 26.24
+		},
+		{
+			"word": "into",
+			"start": 26.24,
+			"end": 26.49
+		},
+		{
+			"word": "a",
+			"start": 26.49,
+			"end": 26.603
+		},
+		{
+			"word": "unified",
+			"start": 26.603,
+			"end": 27.228
+		},
+		{
+			"word": "chat",
+			"start": 27.228,
+			"end": 27.515
+		},
+		{
+			"word": "messages",
+			"start": 27.515,
+			"end": 28.04,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "layout.",
+			"start": 28.04,
+			"end": 28.915
+		},
+		{
+			"word": "For",
+			"start": 29.385,
+			"end": 29.51,
+			"paragraphBreak": true
+		},
+		{
+			"word": "this",
+			"start": 29.51,
+			"end": 29.71
+		},
+		{
+			"word": "exercise,",
+			"start": 29.71,
+			"end": 30.785
+		},
+		{
+			"word": "we",
+			"start": 30.785,
+			"end": 30.935
+		},
+		{
+			"word": "will",
+			"start": 30.935,
+			"end": 31.085
+		},
+		{
+			"word": "standardize",
+			"start": 31.085,
+			"end": 31.76
+		},
+		{
+			"word": "multiple",
+			"start": 31.76,
+			"end": 32.26
+		},
+		{
+			"word": "dataset",
+			"start": 32.26,
+			"end": 32.735
+		},
+		{
+			"word": "formats",
+			"start": 32.735,
+			"end": 33.46
+		},
+		{
+			"word": "into",
+			"start": 33.46,
+			"end": 33.71
+		},
+		{
+			"word": "a",
+			"start": 33.71,
+			"end": 33.823
+		},
+		{
+			"word": "unified",
+			"start": 33.823,
+			"end": 34.423
+		},
+		{
+			"word": "chat",
+			"start": 34.423,
+			"end": 34.71
+		},
+		{
+			"word": "messages",
+			"start": 34.71,
+			"end": 35.21,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "layout.",
+			"start": 35.21,
+			"end": 36.235
+		},
+		{
+			"word": "We",
+			"start": 36.235,
+			"end": 36.36
+		},
+		{
+			"word": "define",
+			"start": 36.36,
+			"end": 36.823
+		},
+		{
+			"word": "lightweight",
+			"start": 36.823,
+			"end": 37.21
+		},
+		{
+			"word": "processors",
+			"start": 37.21,
+			"end": 37.91
+		},
+		{
+			"word": "for",
+			"start": 37.91,
+			"end": 38.073
+		},
+		{
+			"word": "QA",
+			"start": 38.073,
+			"end": 38.61
+		},
+		{
+			"word": "and",
+			"start": 38.61,
+			"end": 38.723
+		},
+		{
+			"word": "instruction",
+			"start": 38.723,
+			"end": 39.26
+		},
+		{
+			"word": "datasets",
+			"start": 39.26,
+			"end": 40.21
+		},
+		{
+			"word": "and",
+			"start": 40.21,
+			"end": 40.373
+		},
+		{
+			"word": "walk",
+			"start": 40.373,
+			"end": 40.685
+		},
+		{
+			"word": "through",
+			"start": 40.685,
+			"end": 40.885
+		},
+		{
+			"word": "a",
+			"start": 40.885,
+			"end": 40.985
+		},
+		{
+			"word": "concrete",
+			"start": 40.985,
+			"end": 41.423
+		},
+		{
+			"word": "example",
+			"start": 41.423,
+			"end": 42.235
+		},
+		{
+			"word": "using",
+			"start": 42.235,
+			"end": 42.635
+		},
+		{
+			"word": "GSM8K.",
+			"start": 42.635,
+			"end": 44.635
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-function-to-process-diff-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Function to process different dataset formats",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-def-process-qa-dataset-e-1": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "def",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "process_qa_dataset",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": "(examples, question_col, answer_col):",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-process-q-a-datasets-int-2": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"\"\"Process Q&A datasets into chat format\"\"\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-processed-3": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    processed ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " []",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-4": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-for-question-answer-in-z-5": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "for",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " question, answer ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "in",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "zip",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "(examples[question_col], examples[answer_col]):",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-messages-6": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        messages ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " [",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-role-user-content-questi-7": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "            {",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"role\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"user\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ", ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"content\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": question},",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-role-assistant-content-a-8": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "            {",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"role\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"assistant\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ", ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"content\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": answer}",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-9": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        ]",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-processed-append-message-10": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        processed.append(messages)",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-11": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-return-messages-processe-12": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "return",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " {",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"messages\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": processed}",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-13": {
+					"parts": {
+						"auto-line-13-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-13-empty"
+					]
+				},
+				"auto-def-process-instruction--14": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "def",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "process_instruction_dataset",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": "(examples):",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-process-instruction-foll-15": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"\"\"Process instruction-following datasets\"\"\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-processed-16": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    processed ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " []",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-17": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-for-instruction-response-18": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "for",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " instruction, response ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "in",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "zip",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "(examples[",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"instruction\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "], examples[",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"response\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "]):",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-messages-19": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        messages ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " [",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-role-user-content-instru-20": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "            {",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"role\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"user\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ", ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"content\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": instruction},",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-role-assistant-content-r-21": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "            {",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"role\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"assistant\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ", ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"content\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": response}",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-22": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        ]",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-processed-append-message-23": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        processed.append(messages)",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-24": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-return-messages-processe-25": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "return",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " {",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"messages\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": processed}",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-26": {
+					"parts": {
+						"auto-line-26-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-26-empty"
+					]
+				},
+				"auto-example-process-gsm8k-ma-27": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Example: Process GSM8K math dataset",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-print-processing-gsm8k-d-28": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "print",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"=== PROCESSING GSM8K DATASET ===",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "\\n",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-29": {
+					"parts": {
+						"auto-line-29-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-29-empty"
+					]
+				},
+				"auto-gsm8k-load-dataset-opena-30": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "gsm8k ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " load_dataset(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"openai/gsm8k\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ", ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"main\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ", ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "split",
+									"type": "default",
+									"color": "#FFAB70"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "\"train[:100]\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ")  ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "# Small subset for demo",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-print-f-original-gsm8k-e-31": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "print",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "f",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "\"Original GSM8K example: ",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "{",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "gsm8k[",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "0",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "]",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "}",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-32": {
+					"parts": {
+						"auto-line-32-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-32-empty"
+					]
+				},
+				"auto-convert-to-chat-format-33": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Convert to chat format",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-def-process-gsm8k-exampl-34": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "def",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "process_gsm8k",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": "(examples):",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-processed-35": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    processed ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " []",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-for-question-answer-in-z-36": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "for",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " question, answer ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "in",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "zip",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "(examples[",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"question\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "], examples[",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"answer\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "]):",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-messages-37": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        messages ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " [",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-role-system-content-you--38": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "            {",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"role\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"system\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ", ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"content\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"You are a math tutor. Solve problems step by step.\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "},",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-role-user-content-questi-39": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "            {",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"role\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"user\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ", ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"content\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": question},",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-role-assistant-content-a-40": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "            {",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"role\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"assistant\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ", ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"content\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": answer}",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-41": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        ]",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-processed-append-message-42": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        processed.append(messages)",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-return-messages-processe-43": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "return",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " {",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"messages\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": processed}",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-44": {
+					"parts": {
+						"auto-line-44-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-44-empty"
+					]
+				},
+				"auto-gsm8k-processed-gsm8k-ma-45": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "gsm8k_processed ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " gsm8k.map(process_gsm8k, ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "batched",
+									"type": "default",
+									"color": "#FFAB70"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "True",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ", ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "remove_columns",
+									"type": "default",
+									"color": "#FFAB70"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "gsm8k.column_names)",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-print-f-processed-exampl-46": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "print",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "f",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "\"Processed example: ",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "{",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "gsm8k_processed[",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "0",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "]",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "}",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-function-to-process-diff-0",
+					"auto-def-process-qa-dataset-e-1",
+					"auto-process-q-a-datasets-int-2",
+					"auto-processed-3",
+					"auto-line-4",
+					"auto-for-question-answer-in-z-5",
+					"auto-messages-6",
+					"auto-role-user-content-questi-7",
+					"auto-role-assistant-content-a-8",
+					"auto-line-9",
+					"auto-processed-append-message-10",
+					"auto-line-11",
+					"auto-return-messages-processe-12",
+					"auto-line-13",
+					"auto-def-process-instruction--14",
+					"auto-process-instruction-foll-15",
+					"auto-processed-16",
+					"auto-line-17",
+					"auto-for-instruction-response-18",
+					"auto-messages-19",
+					"auto-role-user-content-instru-20",
+					"auto-role-assistant-content-r-21",
+					"auto-line-22",
+					"auto-processed-append-message-23",
+					"auto-line-24",
+					"auto-return-messages-processe-25",
+					"auto-line-26",
+					"auto-example-process-gsm8k-ma-27",
+					"auto-print-processing-gsm8k-d-28",
+					"auto-line-29",
+					"auto-gsm8k-load-dataset-opena-30",
+					"auto-print-f-original-gsm8k-e-31",
+					"auto-line-32",
+					"auto-convert-to-chat-format-33",
+					"auto-def-process-gsm8k-exampl-34",
+					"auto-processed-35",
+					"auto-for-question-answer-in-z-36",
+					"auto-messages-37",
+					"auto-role-system-content-you--38",
+					"auto-role-user-content-questi-39",
+					"auto-role-assistant-content-a-40",
+					"auto-line-41",
+					"auto-processed-append-message-42",
+					"auto-return-messages-processe-43",
+					"auto-line-44",
+					"auto-gsm8k-processed-gsm8k-ma-45",
+					"auto-print-f-processed-exampl-46"
+				],
+				"state": {
+					"auto-function-to-process-diff-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-def-process-qa-dataset-e-1": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-process-q-a-datasets-int-2": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-processed-3": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-4": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-for-question-answer-in-z-5": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-messages-6": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-role-user-content-questi-7": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-role-assistant-content-a-8": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-9": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-processed-append-message-10": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-11": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-return-messages-processe-12": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-13": {
+						"parts": {
+							"auto-line-13-empty": true
+						},
+						"entering": true
+					},
+					"auto-def-process-instruction--14": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-process-instruction-foll-15": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-processed-16": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-17": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-for-instruction-response-18": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-messages-19": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-role-user-content-instru-20": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-role-assistant-content-r-21": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-22": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-processed-append-message-23": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-24": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-return-messages-processe-25": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-26": {
+						"parts": {
+							"auto-line-26-empty": true
+						},
+						"entering": true
+					},
+					"auto-example-process-gsm8k-ma-27": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-print-processing-gsm8k-d-28": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-29": {
+						"parts": {
+							"auto-line-29-empty": true
+						},
+						"entering": true
+					},
+					"auto-gsm8k-load-dataset-opena-30": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-print-f-original-gsm8k-e-31": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-32": {
+						"parts": {
+							"auto-line-32-empty": true
+						},
+						"entering": true
+					},
+					"auto-convert-to-chat-format-33": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-def-process-gsm8k-exampl-34": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-processed-35": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-for-question-answer-in-z-36": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-messages-37": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-role-system-content-you--38": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-role-user-content-questi-39": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-role-assistant-content-a-40": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-41": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-processed-append-message-42": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-return-messages-processe-43": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-44": {
+						"parts": {
+							"auto-line-44-empty": true
+						},
+						"entering": true
+					},
+					"auto-gsm8k-processed-gsm8k-ma-45": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-print-f-processed-exampl-46": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 102
+	},
+	"groupId": "practical-exercises",
+	"groupTitle": "Practical Exercises",
+	"isFirstInGroup": false,
+	"audioFile": "practical-exercises-18.54e021e9.webm"
+}

@@ -1,0 +1,193 @@
+{
+	"wordTimings": [
+		{
+			"index": 0,
+			"word": "For",
+			"start": 0.25,
+			"end": 0.375
+		},
+		{
+			"index": 1,
+			"word": "convenience",
+			"start": 0.375,
+			"end": 1.138
+		},
+		{
+			"index": 2,
+			"word": "and",
+			"start": 1.138,
+			"end": 1.275
+		},
+		{
+			"index": 3,
+			"word": "reproducibility,",
+			"start": 1.275,
+			"end": 2.525
+		},
+		{
+			"index": 4,
+			"word": "we",
+			"start": 2.525,
+			"end": 2.65
+		},
+		{
+			"index": 5,
+			"word": "can",
+			"start": 2.65,
+			"end": 2.775
+		},
+		{
+			"index": 6,
+			"word": "also",
+			"start": 2.775,
+			"end": 3.163
+		},
+		{
+			"index": 7,
+			"word": "create",
+			"start": 3.163,
+			"end": 3.513
+		},
+		{
+			"index": 8,
+			"word": "a",
+			"start": 3.513,
+			"end": 3.575
+		},
+		{
+			"index": 9,
+			"word": "configuration",
+			"start": 3.575,
+			"end": 4.438
+		},
+		{
+			"index": 10,
+			"word": "file",
+			"start": 4.438,
+			"end": 4.775
+		},
+		{
+			"index": 11,
+			"word": "to",
+			"start": 4.775,
+			"end": 4.913
+		},
+		{
+			"index": 12,
+			"word": "fine-tune",
+			"start": 4.913,
+			"end": 5.438
+		},
+		{
+			"index": 13,
+			"word": "a",
+			"start": 5.438,
+			"end": 5.5
+		},
+		{
+			"index": 14,
+			"word": "model.",
+			"start": 5.5,
+			"end": 6.438
+		},
+		{
+			"index": 15,
+			"word": "For",
+			"start": 6.438,
+			"end": 6.588
+		},
+		{
+			"index": 16,
+			"word": "example,",
+			"start": 6.588,
+			"end": 7.425
+		},
+		{
+			"index": 17,
+			"word": "we",
+			"start": 7.425,
+			"end": 7.575
+		},
+		{
+			"index": 18,
+			"word": "could",
+			"start": 7.575,
+			"end": 7.725
+		},
+		{
+			"index": 19,
+			"word": "create",
+			"start": 7.725,
+			"end": 8.038
+		},
+		{
+			"index": 20,
+			"word": "a",
+			"start": 8.038,
+			"end": 8.15
+		},
+		{
+			"index": 21,
+			"word": "file",
+			"start": 8.15,
+			"end": 8.6
+		},
+		{
+			"index": 22,
+			"word": "called",
+			"start": 8.6,
+			"end": 8.938
+		},
+		{
+			"index": 23,
+			"word": "sft_config.yaml",
+			"start": 8.938,
+			"end": 11.113
+		},
+		{
+			"index": 24,
+			"word": "and",
+			"start": 11.113,
+			"end": 11.25
+		},
+		{
+			"index": 25,
+			"word": "put",
+			"start": 11.25,
+			"end": 11.413
+		},
+		{
+			"index": 26,
+			"word": "the",
+			"start": 11.413,
+			"end": 11.513
+		},
+		{
+			"index": 27,
+			"word": "following",
+			"start": 11.513,
+			"end": 12
+		},
+		{
+			"index": 28,
+			"word": "content",
+			"start": 12,
+			"end": 12.475
+		},
+		{
+			"index": 29,
+			"word": "in",
+			"start": 12.475,
+			"end": 12.6
+		},
+		{
+			"index": 30,
+			"word": "it:",
+			"start": 12.6,
+			"end": 13.2
+		}
+	],
+	"textHash": "b1ef96d9a9194487",
+	"wordCount": 31,
+	"source": "generated"
+}

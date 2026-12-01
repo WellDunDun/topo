@@ -1,0 +1,685 @@
+{
+	"wordTimings": [
+		{
+			"index": 0,
+			"word": "Exercise",
+			"start": 0.275,
+			"end": 0.875
+		},
+		{
+			"index": 1,
+			"word": "4:",
+			"start": 0.875,
+			"end": 1.438
+		},
+		{
+			"index": 2,
+			"word": "Training",
+			"start": 1.438,
+			"end": 1.788
+		},
+		{
+			"index": 3,
+			"word": "with",
+			"start": 1.788,
+			"end": 1.9
+		},
+		{
+			"index": 4,
+			"word": "Hugging",
+			"start": 1.9,
+			"end": 2.225
+		},
+		{
+			"index": 5,
+			"word": "Face",
+			"start": 2.225,
+			"end": 2.525
+		},
+		{
+			"index": 6,
+			"word": "Jobs",
+			"start": 2.525,
+			"end": 3.2
+		},
+		{
+			"index": 7,
+			"word": "In",
+			"start": 3.845,
+			"end": 3.945
+		},
+		{
+			"index": 8,
+			"word": "Unit",
+			"start": 3.945,
+			"end": 4.195
+		},
+		{
+			"index": 9,
+			"word": "1,",
+			"start": 4.195,
+			"end": 4.82
+		},
+		{
+			"index": 10,
+			"word": "we",
+			"start": 4.82,
+			"end": 4.958
+		},
+		{
+			"index": 11,
+			"word": "introduced",
+			"start": 4.958,
+			"end": 5.533
+		},
+		{
+			"index": 12,
+			"word": "Hugging",
+			"start": 5.533,
+			"end": 5.908
+		},
+		{
+			"index": 13,
+			"word": "Face",
+			"start": 5.908,
+			"end": 6.233
+		},
+		{
+			"index": 14,
+			"word": "Jobs",
+			"start": 6.233,
+			"end": 6.958
+		},
+		{
+			"index": 15,
+			"word": "(HF",
+			"start": 6.958,
+			"end": 7.483
+		},
+		{
+			"index": 16,
+			"word": "Jobs)",
+			"start": 7.483,
+			"end": 8.333
+		},
+		{
+			"index": 17,
+			"word": "and",
+			"start": 8.333,
+			"end": 8.47
+		},
+		{
+			"index": 18,
+			"word": "demonstrated",
+			"start": 8.47,
+			"end": 9.17
+		},
+		{
+			"index": 19,
+			"word": "how",
+			"start": 9.17,
+			"end": 9.308
+		},
+		{
+			"index": 20,
+			"word": "to",
+			"start": 9.308,
+			"end": 9.433
+		},
+		{
+			"index": 21,
+			"word": "fine-tune",
+			"start": 9.433,
+			"end": 9.958
+		},
+		{
+			"index": 22,
+			"word": "a",
+			"start": 9.958,
+			"end": 10.02
+		},
+		{
+			"index": 23,
+			"word": "model",
+			"start": 10.02,
+			"end": 10.558
+		},
+		{
+			"index": 24,
+			"word": "using",
+			"start": 10.558,
+			"end": 10.895
+		},
+		{
+			"index": 25,
+			"word": "this",
+			"start": 10.895,
+			"end": 11.133
+		},
+		{
+			"index": 26,
+			"word": "managed",
+			"start": 11.133,
+			"end": 11.633
+		},
+		{
+			"index": 27,
+			"word": "cloud",
+			"start": 11.633,
+			"end": 11.97
+		},
+		{
+			"index": 28,
+			"word": "service.",
+			"start": 11.97,
+			"end": 13.108
+		},
+		{
+			"index": 29,
+			"word": "HF",
+			"start": 13.108,
+			"end": 13.608
+		},
+		{
+			"index": 30,
+			"word": "Jobs",
+			"start": 13.608,
+			"end": 14.07
+		},
+		{
+			"index": 31,
+			"word": "provides",
+			"start": 14.07,
+			"end": 14.483
+		},
+		{
+			"index": 32,
+			"word": "a",
+			"start": 14.483,
+			"end": 14.608
+		},
+		{
+			"index": 33,
+			"word": "fully",
+			"start": 14.608,
+			"end": 14.995
+		},
+		{
+			"index": 34,
+			"word": "managed",
+			"start": 14.995,
+			"end": 15.445
+		},
+		{
+			"index": 35,
+			"word": "infrastructure",
+			"start": 15.445,
+			"end": 16.17
+		},
+		{
+			"index": 36,
+			"word": "for",
+			"start": 16.17,
+			"end": 16.295
+		},
+		{
+			"index": 37,
+			"word": "training",
+			"start": 16.295,
+			"end": 16.67
+		},
+		{
+			"index": 38,
+			"word": "models,",
+			"start": 16.67,
+			"end": 17.483
+		},
+		{
+			"index": 39,
+			"word": "eliminating",
+			"start": 17.483,
+			"end": 18.095
+		},
+		{
+			"index": 40,
+			"word": "the",
+			"start": 18.095,
+			"end": 18.195
+		},
+		{
+			"index": 41,
+			"word": "need",
+			"start": 18.195,
+			"end": 18.47
+		},
+		{
+			"index": 42,
+			"word": "to",
+			"start": 18.47,
+			"end": 18.595
+		},
+		{
+			"index": 43,
+			"word": "set",
+			"start": 18.595,
+			"end": 18.783
+		},
+		{
+			"index": 44,
+			"word": "up",
+			"start": 18.783,
+			"end": 18.983
+		},
+		{
+			"index": 45,
+			"word": "GPUs,",
+			"start": 18.983,
+			"end": 20.17
+		},
+		{
+			"index": 46,
+			"word": "manage",
+			"start": 20.69,
+			"end": 21.09
+		},
+		{
+			"index": 47,
+			"word": "dependencies,",
+			"start": 21.09,
+			"end": 22.19
+		},
+		{
+			"index": 48,
+			"word": "or",
+			"start": 22.19,
+			"end": 22.34
+		},
+		{
+			"index": 49,
+			"word": "configure",
+			"start": 22.34,
+			"end": 22.915
+		},
+		{
+			"index": 50,
+			"word": "environments",
+			"start": 22.915,
+			"end": 23.54
+		},
+		{
+			"index": 51,
+			"word": "locally.",
+			"start": 23.54,
+			"end": 24.615
+		},
+		{
+			"index": 52,
+			"word": "This",
+			"start": 24.615,
+			"end": 24.915
+		},
+		{
+			"index": 53,
+			"word": "is",
+			"start": 24.915,
+			"end": 25.04
+		},
+		{
+			"index": 54,
+			"word": "especially",
+			"start": 25.04,
+			"end": 25.678
+		},
+		{
+			"index": 55,
+			"word": "useful",
+			"start": 25.678,
+			"end": 26.09
+		},
+		{
+			"index": 56,
+			"word": "for",
+			"start": 26.09,
+			"end": 26.24
+		},
+		{
+			"index": 57,
+			"word": "SFT",
+			"start": 26.24,
+			"end": 26.765
+		},
+		{
+			"index": 58,
+			"word": "training,",
+			"start": 26.765,
+			"end": 27.565
+		},
+		{
+			"index": 59,
+			"word": "which",
+			"start": 27.565,
+			"end": 27.765
+		},
+		{
+			"index": 60,
+			"word": "can",
+			"start": 27.765,
+			"end": 27.928
+		},
+		{
+			"index": 61,
+			"word": "be",
+			"start": 27.928,
+			"end": 28.065
+		},
+		{
+			"index": 62,
+			"word": "both",
+			"start": 28.065,
+			"end": 28.353
+		},
+		{
+			"index": 63,
+			"word": "resource-intensive",
+			"start": 28.353,
+			"end": 29.69
+		},
+		{
+			"index": 64,
+			"word": "and",
+			"start": 29.69,
+			"end": 29.928
+		},
+		{
+			"index": 65,
+			"word": "time-consuming.",
+			"start": 29.928,
+			"end": 31.165
+		},
+		{
+			"index": 66,
+			"word": "Following",
+			"start": 31.66,
+			"end": 32.048
+		},
+		{
+			"index": 67,
+			"word": "the",
+			"start": 32.048,
+			"end": 32.135
+		},
+		{
+			"index": 68,
+			"word": "same",
+			"start": 32.135,
+			"end": 32.373
+		},
+		{
+			"index": 69,
+			"word": "approach,",
+			"start": 32.373,
+			"end": 33.16
+		},
+		{
+			"index": 70,
+			"word": "we",
+			"start": 33.16,
+			"end": 33.31
+		},
+		{
+			"index": 71,
+			"word": "can",
+			"start": 33.31,
+			"end": 33.435
+		},
+		{
+			"index": 72,
+			"word": "use",
+			"start": 33.435,
+			"end": 33.673
+		},
+		{
+			"index": 73,
+			"word": "HF",
+			"start": 33.673,
+			"end": 34.223
+		},
+		{
+			"index": 74,
+			"word": "Jobs",
+			"start": 34.223,
+			"end": 34.66
+		},
+		{
+			"index": 75,
+			"word": "to",
+			"start": 34.66,
+			"end": 34.798
+		},
+		{
+			"index": 76,
+			"word": "fine-tune",
+			"start": 34.798,
+			"end": 35.41
+		},
+		{
+			"index": 77,
+			"word": "our",
+			"start": 35.41,
+			"end": 35.56
+		},
+		{
+			"index": 78,
+			"word": "Vision-Language",
+			"start": 35.56,
+			"end": 36.285
+		},
+		{
+			"index": 79,
+			"word": "Model",
+			"start": 36.285,
+			"end": 36.898
+		},
+		{
+			"index": 80,
+			"word": "(VLM).",
+			"start": 36.898,
+			"end": 38.135
+		},
+		{
+			"index": 81,
+			"word": "If",
+			"start": 38.135,
+			"end": 38.335
+		},
+		{
+			"index": 82,
+			"word": "needed,",
+			"start": 38.335,
+			"end": 38.96
+		},
+		{
+			"index": 83,
+			"word": "refer",
+			"start": 38.96,
+			"end": 39.335
+		},
+		{
+			"index": 84,
+			"word": "back",
+			"start": 39.335,
+			"end": 39.61
+		},
+		{
+			"index": 85,
+			"word": "to",
+			"start": 39.61,
+			"end": 39.735
+		},
+		{
+			"index": 86,
+			"word": "Unit",
+			"start": 39.735,
+			"end": 40.01
+		},
+		{
+			"index": 87,
+			"word": "1",
+			"start": 40.01,
+			"end": 40.398
+		},
+		{
+			"index": 88,
+			"word": "to",
+			"start": 40.398,
+			"end": 40.535
+		},
+		{
+			"index": 89,
+			"word": "refresh",
+			"start": 40.535,
+			"end": 40.948
+		},
+		{
+			"index": 90,
+			"word": "your",
+			"start": 40.948,
+			"end": 41.06
+		},
+		{
+			"index": 91,
+			"word": "understanding",
+			"start": 41.06,
+			"end": 41.785
+		},
+		{
+			"index": 92,
+			"word": "of",
+			"start": 41.785,
+			"end": 41.923
+		},
+		{
+			"index": 93,
+			"word": "HF",
+			"start": 41.923,
+			"end": 42.448
+		},
+		{
+			"index": 94,
+			"word": "Jobs",
+			"start": 42.448,
+			"end": 43.085
+		},
+		{
+			"index": 95,
+			"word": "and",
+			"start": 43.085,
+			"end": 43.223
+		},
+		{
+			"index": 96,
+			"word": "their",
+			"start": 43.223,
+			"end": 43.385
+		},
+		{
+			"index": 97,
+			"word": "workflow.",
+			"start": 43.385,
+			"end": 44.36
+		},
+		{
+			"index": 98,
+			"word": "Here’s",
+			"start": 44.855,
+			"end": 45.118
+		},
+		{
+			"index": 99,
+			"word": "an",
+			"start": 45.118,
+			"end": 45.192
+		},
+		{
+			"index": 100,
+			"word": "example",
+			"start": 45.192,
+			"end": 45.705
+		},
+		{
+			"index": 101,
+			"word": "of",
+			"start": 45.705,
+			"end": 45.805
+		},
+		{
+			"index": 102,
+			"word": "how",
+			"start": 45.805,
+			"end": 45.98
+		},
+		{
+			"index": 103,
+			"word": "to",
+			"start": 45.98,
+			"end": 46.105
+		},
+		{
+			"index": 104,
+			"word": "launch",
+			"start": 46.105,
+			"end": 46.418
+		},
+		{
+			"index": 105,
+			"word": "a",
+			"start": 46.418,
+			"end": 46.48
+		},
+		{
+			"index": 106,
+			"word": "training",
+			"start": 46.48,
+			"end": 46.83
+		},
+		{
+			"index": 107,
+			"word": "job",
+			"start": 46.83,
+			"end": 47.518
+		},
+		{
+			"index": 108,
+			"word": "using",
+			"start": 47.518,
+			"end": 47.893
+		},
+		{
+			"index": 109,
+			"word": "TRL’s",
+			"start": 47.893,
+			"end": 48.505
+		},
+		{
+			"index": 110,
+			"word": "maintained",
+			"start": 48.505,
+			"end": 49.155
+		},
+		{
+			"index": 111,
+			"word": "SFT",
+			"start": 49.155,
+			"end": 49.705
+		},
+		{
+			"index": 112,
+			"word": "script:",
+			"start": 49.705,
+			"end": 50.555
+		}
+	],
+	"textHash": "f29d5551fd3c23d8",
+	"wordCount": 113,
+	"source": "generated"
+}

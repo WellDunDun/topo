@@ -1,0 +1,523 @@
+{
+	"wordTimings": [
+		{
+			"index": 0,
+			"word": "What",
+			"start": 0.325,
+			"end": 0.438
+		},
+		{
+			"index": 1,
+			"word": "You'll",
+			"start": 0.438,
+			"end": 0.575
+		},
+		{
+			"index": 2,
+			"word": "Build",
+			"start": 0.575,
+			"end": 1.2
+		},
+		{
+			"index": 3,
+			"word": "Throughout",
+			"start": 1.87,
+			"end": 2.195
+		},
+		{
+			"index": 4,
+			"word": "this",
+			"start": 2.195,
+			"end": 2.37
+		},
+		{
+			"index": 5,
+			"word": "unit,",
+			"start": 2.37,
+			"end": 2.995
+		},
+		{
+			"index": 6,
+			"word": "you'll",
+			"start": 2.995,
+			"end": 3.17
+		},
+		{
+			"index": 7,
+			"word": "develop",
+			"start": 3.17,
+			"end": 3.595
+		},
+		{
+			"index": 8,
+			"word": "practical",
+			"start": 3.595,
+			"end": 4.158
+		},
+		{
+			"index": 9,
+			"word": "skills",
+			"start": 4.158,
+			"end": 4.595
+		},
+		{
+			"index": 10,
+			"word": "in",
+			"start": 4.595,
+			"end": 4.72
+		},
+		{
+			"index": 11,
+			"word": "preference",
+			"start": 4.72,
+			"end": 5.17
+		},
+		{
+			"index": 12,
+			"word": "alignment",
+			"start": 5.17,
+			"end": 5.945
+		},
+		{
+			"index": 13,
+			"word": "through",
+			"start": 5.945,
+			"end": 6.183
+		},
+		{
+			"index": 14,
+			"word": "hands-on",
+			"start": 6.183,
+			"end": 6.745
+		},
+		{
+			"index": 15,
+			"word": "implementation.",
+			"start": 6.745,
+			"end": 8.283
+		},
+		{
+			"index": 16,
+			"word": "You'll",
+			"start": 8.283,
+			"end": 8.47
+		},
+		{
+			"index": 17,
+			"word": "learn",
+			"start": 8.47,
+			"end": 8.745
+		},
+		{
+			"index": 18,
+			"word": "to",
+			"start": 8.745,
+			"end": 8.87
+		},
+		{
+			"index": 19,
+			"word": "train",
+			"start": 8.87,
+			"end": 9.22
+		},
+		{
+			"index": 20,
+			"word": "SmolLM3",
+			"start": 9.22,
+			"end": 10.77
+		},
+		{
+			"index": 21,
+			"word": "using",
+			"start": 10.77,
+			"end": 11.158
+		},
+		{
+			"index": 22,
+			"word": "DPO",
+			"start": 11.158,
+			"end": 11.92
+		},
+		{
+			"index": 23,
+			"word": "on",
+			"start": 11.92,
+			"end": 12.07
+		},
+		{
+			"index": 24,
+			"word": "preference",
+			"start": 12.07,
+			"end": 12.52
+		},
+		{
+			"index": 25,
+			"word": "datasets.",
+			"start": 12.52,
+			"end": 13.545
+		},
+		{
+			"index": 26,
+			"word": "You'll",
+			"start": 14.065,
+			"end": 14.265
+		},
+		{
+			"index": 27,
+			"word": "master",
+			"start": 14.265,
+			"end": 14.74
+		},
+		{
+			"index": 28,
+			"word": "DPO",
+			"start": 14.74,
+			"end": 15.478
+		},
+		{
+			"index": 29,
+			"word": "hyperparameter",
+			"start": 15.478,
+			"end": 16.315
+		},
+		{
+			"index": 30,
+			"word": "configuration",
+			"start": 16.315,
+			"end": 17.415
+		},
+		{
+			"index": 31,
+			"word": "and",
+			"start": 17.415,
+			"end": 17.578
+		},
+		{
+			"index": 32,
+			"word": "tuning",
+			"start": 17.578,
+			"end": 17.94
+		},
+		{
+			"index": 33,
+			"word": "techniques.",
+			"start": 17.94,
+			"end": 18.94
+		},
+		{
+			"index": 34,
+			"word": "You'll",
+			"start": 19.435,
+			"end": 19.56
+		},
+		{
+			"index": 35,
+			"word": "compare",
+			"start": 19.56,
+			"end": 19.948
+		},
+		{
+			"index": 36,
+			"word": "DPO",
+			"start": 19.948,
+			"end": 20.51
+		},
+		{
+			"index": 37,
+			"word": "results",
+			"start": 20.51,
+			"end": 21.16
+		},
+		{
+			"index": 38,
+			"word": "with",
+			"start": 21.16,
+			"end": 21.348
+		},
+		{
+			"index": 39,
+			"word": "baseline",
+			"start": 21.348,
+			"end": 21.91
+		},
+		{
+			"index": 40,
+			"word": "instruction-tuned",
+			"start": 21.91,
+			"end": 22.685
+		},
+		{
+			"index": 41,
+			"word": "models.",
+			"start": 22.685,
+			"end": 23.56
+		},
+		{
+			"index": 42,
+			"word": "You'll",
+			"start": 24.08,
+			"end": 24.305
+		},
+		{
+			"index": 43,
+			"word": "evaluate",
+			"start": 24.305,
+			"end": 24.893
+		},
+		{
+			"index": 44,
+			"word": "model",
+			"start": 24.893,
+			"end": 25.293
+		},
+		{
+			"index": 45,
+			"word": "safety",
+			"start": 25.293,
+			"end": 25.943
+		},
+		{
+			"index": 46,
+			"word": "and",
+			"start": 25.943,
+			"end": 26.08
+		},
+		{
+			"index": 47,
+			"word": "alignment",
+			"start": 26.08,
+			"end": 26.53
+		},
+		{
+			"index": 48,
+			"word": "quality",
+			"start": 26.53,
+			"end": 27.255
+		},
+		{
+			"index": 49,
+			"word": "using",
+			"start": 27.255,
+			"end": 27.618
+		},
+		{
+			"index": 50,
+			"word": "standard",
+			"start": 27.618,
+			"end": 28.055
+		},
+		{
+			"index": 51,
+			"word": "benchmarks.",
+			"start": 28.055,
+			"end": 29.08
+		},
+		{
+			"index": 52,
+			"word": "You'll",
+			"start": 29.575,
+			"end": 29.738
+		},
+		{
+			"index": 53,
+			"word": "submit",
+			"start": 29.738,
+			"end": 30.063
+		},
+		{
+			"index": 54,
+			"word": "your",
+			"start": 30.063,
+			"end": 30.175
+		},
+		{
+			"index": 55,
+			"word": "aligned",
+			"start": 30.175,
+			"end": 30.625
+		},
+		{
+			"index": 56,
+			"word": "model",
+			"start": 30.625,
+			"end": 31.163
+		},
+		{
+			"index": 57,
+			"word": "to",
+			"start": 31.163,
+			"end": 31.263
+		},
+		{
+			"index": 58,
+			"word": "the",
+			"start": 31.263,
+			"end": 31.35
+		},
+		{
+			"index": 59,
+			"word": "course",
+			"start": 31.35,
+			"end": 31.65
+		},
+		{
+			"index": 60,
+			"word": "leaderboard.",
+			"start": 31.65,
+			"end": 32.65
+		},
+		{
+			"index": 61,
+			"word": "Finally,",
+			"start": 33.17,
+			"end": 33.795
+		},
+		{
+			"index": 62,
+			"word": "you'll",
+			"start": 33.795,
+			"end": 33.957
+		},
+		{
+			"index": 63,
+			"word": "explore",
+			"start": 33.957,
+			"end": 34.42
+		},
+		{
+			"index": 64,
+			"word": "how",
+			"start": 34.42,
+			"end": 34.558
+		},
+		{
+			"index": 65,
+			"word": "to",
+			"start": 34.558,
+			"end": 34.633
+		},
+		{
+			"index": 66,
+			"word": "deploy",
+			"start": 34.633,
+			"end": 35.07
+		},
+		{
+			"index": 67,
+			"word": "aligned",
+			"start": 35.07,
+			"end": 35.47
+		},
+		{
+			"index": 68,
+			"word": "models",
+			"start": 35.47,
+			"end": 36.158
+		},
+		{
+			"index": 69,
+			"word": "for",
+			"start": 36.158,
+			"end": 36.295
+		},
+		{
+			"index": 70,
+			"word": "practical",
+			"start": 36.295,
+			"end": 36.82
+		},
+		{
+			"index": 71,
+			"word": "applications.",
+			"start": 36.82,
+			"end": 38.02
+		},
+		{
+			"index": 72,
+			"word": "Ready",
+			"start": 38.515,
+			"end": 38.765
+		},
+		{
+			"index": 73,
+			"word": "to",
+			"start": 38.765,
+			"end": 38.853
+		},
+		{
+			"index": 74,
+			"word": "make",
+			"start": 38.853,
+			"end": 39.028
+		},
+		{
+			"index": 75,
+			"word": "your",
+			"start": 39.028,
+			"end": 39.14
+		},
+		{
+			"index": 76,
+			"word": "models",
+			"start": 39.14,
+			"end": 39.553
+		},
+		{
+			"index": 77,
+			"word": "more",
+			"start": 39.553,
+			"end": 39.765
+		},
+		{
+			"index": 78,
+			"word": "aligned",
+			"start": 39.765,
+			"end": 40.203
+		},
+		{
+			"index": 79,
+			"word": "with",
+			"start": 40.203,
+			"end": 40.34
+		},
+		{
+			"index": 80,
+			"word": "human",
+			"start": 40.34,
+			"end": 40.64
+		},
+		{
+			"index": 81,
+			"word": "preferences",
+			"start": 40.64,
+			"end": 41.353
+		},
+		{
+			"index": 82,
+			"word": "using",
+			"start": 41.353,
+			"end": 41.728
+		},
+		{
+			"index": 83,
+			"word": "DPO?",
+			"start": 41.728,
+			"end": 42.853
+		},
+		{
+			"index": 84,
+			"word": "Let's",
+			"start": 42.853,
+			"end": 43.14
+		},
+		{
+			"index": 85,
+			"word": "begin!",
+			"start": 43.14,
+			"end": 43.99
+		}
+	],
+	"textHash": "2bc3d62641c3552d",
+	"wordCount": 86,
+	"source": "generated"
+}

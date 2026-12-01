@@ -1,0 +1,1619 @@
+{
+	"id": "practical-exercises-10",
+	"title": "Test Dual-Mode Reasoning",
+	"text": "Test Dual-Mode Reasoning Here we probe SmolLM3's reasoning mode with math and proportionality problems, keeping temperature low for consistency and extracting only the assistant's response from the chat-formatted output.",
+	"code": "# Test SmolLM3's reasoning capabilities\nreasoning_prompts = [\n    \"What is 15 × 24? Show your work.\",\n    \"A recipe calls for 2 cups of flour for 12 cookies. How much flour is needed for 30 cookies?\",\n    \"If I have $50 and spend $18.75 on lunch and $12.30 on a book, how much money do I have left?\"\n]\n\nprint(\"=== TESTING REASONING CAPABILITIES ===\\n\")\n\nfor i, prompt in enumerate(reasoning_prompts, 1):\n    print(f\"Problem {i}: {prompt}\")\n    \n    messages = [{\"role\": \"user\", \"content\": prompt}]\n    formatted_prompt = instruct_tokenizer.apply_chat_template(\n        messages, tokenize=False, add_generation_prompt=True\n    )\n    inputs = instruct_tokenizer(formatted_prompt, return_tensors=\"pt\").to(device)\n    \n    with torch.no_grad():\n        outputs = instruct_model.generate(\n            **inputs,\n            max_new_tokens=200,\n            temperature=0.3,  # Lower temperature for more consistent reasoning\n            do_sample=True,\n            pad_token_id=instruct_tokenizer.eos_token_id\n        )\n        response = instruct_tokenizer.decode(outputs[0], skip_special_tokens=True)\n        assistant_start = response.find(\"<|im_start|>assistant\\n\") + len(\"<|im_start|>assistant\\n\")\n        assistant_response = response[assistant_start:].split(\"<|im_end|>\")[0]\n        print(f\"Answer: {assistant_response}\")\n    \n    print(\"\\n\" + \"-\"*50 + \"\\n\")",
+	"contentHash": "06a773efb1df6bc8",
+	"wordTimings": [
+		{
+			"word": "Test",
+			"start": 0.275,
+			"end": 0.575,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Dual-Mode",
+			"start": 0.575,
+			"end": 1.025,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Reasoning",
+			"start": 1.025,
+			"end": 1.8,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Here",
+			"start": 2.42,
+			"end": 2.645,
+			"paragraphBreak": true
+		},
+		{
+			"word": "we",
+			"start": 2.645,
+			"end": 2.808
+		},
+		{
+			"word": "probe",
+			"start": 2.808,
+			"end": 3.157
+		},
+		{
+			"word": "SmolLM3's",
+			"start": 3.157,
+			"end": 4.42
+		},
+		{
+			"word": "reasoning",
+			"start": 4.42,
+			"end": 5.145
+		},
+		{
+			"word": "mode",
+			"start": 5.145,
+			"end": 5.508
+		},
+		{
+			"word": "with",
+			"start": 5.508,
+			"end": 5.683
+		},
+		{
+			"word": "math",
+			"start": 5.683,
+			"end": 6.158
+		},
+		{
+			"word": "and",
+			"start": 6.158,
+			"end": 6.295
+		},
+		{
+			"word": "proportionality",
+			"start": 6.295,
+			"end": 7.195
+		},
+		{
+			"word": "problems,",
+			"start": 7.195,
+			"end": 8.245
+		},
+		{
+			"word": "keeping",
+			"start": 8.245,
+			"end": 8.62
+		},
+		{
+			"word": "temperature",
+			"start": 8.62,
+			"end": 9.12
+		},
+		{
+			"word": "low",
+			"start": 9.12,
+			"end": 9.495
+		},
+		{
+			"word": "for",
+			"start": 9.495,
+			"end": 9.62
+		},
+		{
+			"word": "consistency",
+			"start": 9.62,
+			"end": 10.808
+		},
+		{
+			"word": "and",
+			"start": 10.808,
+			"end": 10.958
+		},
+		{
+			"word": "extracting",
+			"start": 10.958,
+			"end": 11.633
+		},
+		{
+			"word": "only",
+			"start": 11.633,
+			"end": 11.945
+		},
+		{
+			"word": "the",
+			"start": 11.945,
+			"end": 12.095
+		},
+		{
+			"word": "assistant's",
+			"start": 12.095,
+			"end": 12.695
+		},
+		{
+			"word": "response",
+			"start": 12.695,
+			"end": 13.345
+		},
+		{
+			"word": "from",
+			"start": 13.345,
+			"end": 13.483
+		},
+		{
+			"word": "the",
+			"start": 13.483,
+			"end": 13.583
+		},
+		{
+			"word": "chat-formatted",
+			"start": 13.583,
+			"end": 14.37
+		},
+		{
+			"word": "output.",
+			"start": 14.37,
+			"end": 15.295
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-test-smollm3-s-reasoning-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Test SmolLM3's reasoning capabilities",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-reasoning-prompts-1": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "reasoning_prompts ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " [",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-what-is-15-24-show-your--2": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"What is 15 × 24? Show your work.\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-a-recipe-calls-for-2-cup-3": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"A recipe calls for 2 cups of flour for 12 cookies. How much flour is needed for 30 cookies?\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-if-i-have-50-and-spend-1-4": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"If I have $50 and spend $18.75 on lunch and $12.30 on a book, how much money do I have left?\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-5": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "]",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-6": {
+					"parts": {
+						"auto-line-6-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-6-empty"
+					]
+				},
+				"auto-print-testing-reasoning--7": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "print",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"=== TESTING REASONING CAPABILITIES ===",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "\\n",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-8": {
+					"parts": {
+						"auto-line-8-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-8-empty"
+					]
+				},
+				"auto-for-i-prompt-in-enumerat-9": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "for",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " i, prompt ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "in",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "enumerate",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "(reasoning_prompts, ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "1",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "):",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-print-f-problem-i-prompt-10": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "print",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "f",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "\"Problem ",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "{",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "i",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "}",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "{",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "prompt",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "}",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-11": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-messages-role-user-conte-12": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    messages ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " [{",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"role\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"user\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ", ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"content\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": prompt}]",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-formatted-prompt-instruc-13": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    formatted_prompt ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " instruct_tokenizer.apply_chat_template(",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-messages-tokenize-false--14": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        messages, tokenize",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "False",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ", add_generation_prompt",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "True",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-15": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    )",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-inputs-instruct-tokenize-16": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    inputs ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " instruct_tokenizer(formatted_prompt, ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "return_tensors",
+									"type": "default",
+									"color": "#FFAB70"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "\"pt\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ").to(device)",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-17": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-with-torch-no-grad-18": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "with",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " torch.no_grad():",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-outputs-instruct-model-g-19": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        outputs ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " instruct_model.generate(",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-inputs-20": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "            ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "**",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "inputs,",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-max-new-tokens-200-21": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "            max_new_tokens",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "200",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-temperature-0-3-lower-te-22": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "            temperature",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "0.3",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ",  ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "# Lower temperature for more consistent reasoning",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-do-sample-true-23": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "            do_sample",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "True",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-pad-token-id-instruct-to-24": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "            pad_token_id",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "instruct_tokenizer.eos_token_id",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-25": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        )",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-response-instruct-tokeni-26": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        response ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " instruct_tokenizer.decode(outputs[",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "0",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "], ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "skip_special_tokens",
+									"type": "default",
+									"color": "#FFAB70"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "True",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-assistant-start-response-27": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        assistant_start ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " response.find(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"<|im_start|>assistant",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "\\n",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ") ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "+",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "len",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"<|im_start|>assistant",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "\\n",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-assistant-response-respo-28": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        assistant_response ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " response[assistant_start:].split(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"<|im_end|>\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ")[",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "0",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "]",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-print-f-answer-assistant-29": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "print",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "f",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "\"Answer: ",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "{",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "assistant_response",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "}",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-30": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-print-n-50-n-31": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "print",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "\\n",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "+",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"-\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "*",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "50",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "+",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "\\n",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-test-smollm3-s-reasoning-0",
+					"auto-reasoning-prompts-1",
+					"auto-what-is-15-24-show-your--2",
+					"auto-a-recipe-calls-for-2-cup-3",
+					"auto-if-i-have-50-and-spend-1-4",
+					"auto-line-5",
+					"auto-line-6",
+					"auto-print-testing-reasoning--7",
+					"auto-line-8",
+					"auto-for-i-prompt-in-enumerat-9",
+					"auto-print-f-problem-i-prompt-10",
+					"auto-line-11",
+					"auto-messages-role-user-conte-12",
+					"auto-formatted-prompt-instruc-13",
+					"auto-messages-tokenize-false--14",
+					"auto-line-15",
+					"auto-inputs-instruct-tokenize-16",
+					"auto-line-17",
+					"auto-with-torch-no-grad-18",
+					"auto-outputs-instruct-model-g-19",
+					"auto-inputs-20",
+					"auto-max-new-tokens-200-21",
+					"auto-temperature-0-3-lower-te-22",
+					"auto-do-sample-true-23",
+					"auto-pad-token-id-instruct-to-24",
+					"auto-line-25",
+					"auto-response-instruct-tokeni-26",
+					"auto-assistant-start-response-27",
+					"auto-assistant-response-respo-28",
+					"auto-print-f-answer-assistant-29",
+					"auto-line-30",
+					"auto-print-n-50-n-31"
+				],
+				"state": {
+					"auto-test-smollm3-s-reasoning-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-reasoning-prompts-1": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-what-is-15-24-show-your--2": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-a-recipe-calls-for-2-cup-3": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-if-i-have-50-and-spend-1-4": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-5": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-6": {
+						"parts": {
+							"auto-line-6-empty": true
+						},
+						"entering": true
+					},
+					"auto-print-testing-reasoning--7": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-8": {
+						"parts": {
+							"auto-line-8-empty": true
+						},
+						"entering": true
+					},
+					"auto-for-i-prompt-in-enumerat-9": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-print-f-problem-i-prompt-10": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-11": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-messages-role-user-conte-12": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-formatted-prompt-instruc-13": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-messages-tokenize-false--14": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-15": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-inputs-instruct-tokenize-16": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-17": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-with-torch-no-grad-18": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-outputs-instruct-model-g-19": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-inputs-20": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-max-new-tokens-200-21": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-temperature-0-3-lower-te-22": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-do-sample-true-23": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-pad-token-id-instruct-to-24": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-25": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-response-instruct-tokeni-26": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-assistant-start-response-27": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-assistant-response-respo-28": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-print-f-answer-assistant-29": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-30": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-print-n-50-n-31": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 29
+	},
+	"groupId": "practical-exercises",
+	"groupTitle": "Practical Exercises",
+	"isFirstInGroup": false,
+	"audioFile": "practical-exercises-10.e07a3b03.webm"
+}

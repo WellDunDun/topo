@@ -1,0 +1,637 @@
+{
+	"wordTimings": [
+		{
+			"index": 0,
+			"word": "--flavor a100-large:",
+			"start": 0.25,
+			"end": 2.138
+		},
+		{
+			"index": 1,
+			"word": "GPU",
+			"start": 2.138,
+			"end": 2.7
+		},
+		{
+			"index": 2,
+			"word": "type",
+			"start": 2.7,
+			"end": 3
+		},
+		{
+			"index": 3,
+			"word": "for",
+			"start": 3,
+			"end": 3.125
+		},
+		{
+			"index": 4,
+			"word": "training.",
+			"start": 3.125,
+			"end": 4
+		},
+		{
+			"index": 5,
+			"word": "--secrets HF_TOKEN:",
+			"start": 4.52,
+			"end": 5.945
+		},
+		{
+			"index": 6,
+			"word": "Your",
+			"start": 5.945,
+			"end": 6.095
+		},
+		{
+			"index": 7,
+			"word": "Hugging",
+			"start": 6.095,
+			"end": 6.42
+		},
+		{
+			"index": 8,
+			"word": "Face",
+			"start": 6.42,
+			"end": 6.72
+		},
+		{
+			"index": 9,
+			"word": "token.",
+			"start": 6.72,
+			"end": 7.57
+		},
+		{
+			"index": 10,
+			"word": "The",
+			"start": 8.04,
+			"end": 8.14
+		},
+		{
+			"index": 11,
+			"word": "script",
+			"start": 8.14,
+			"end": 8.49
+		},
+		{
+			"index": 12,
+			"word": "handles",
+			"start": 8.49,
+			"end": 8.915
+		},
+		{
+			"index": 13,
+			"word": "processor",
+			"start": 8.915,
+			"end": 9.503
+		},
+		{
+			"index": 14,
+			"word": "setup,",
+			"start": 9.503,
+			"end": 10.203
+		},
+		{
+			"index": 15,
+			"word": "data",
+			"start": 10.203,
+			"end": 10.553
+		},
+		{
+			"index": 16,
+			"word": "formatting,",
+			"start": 10.553,
+			"end": 11.39
+		},
+		{
+			"index": 17,
+			"word": "and",
+			"start": 11.39,
+			"end": 11.515
+		},
+		{
+			"index": 18,
+			"word": "model",
+			"start": 11.515,
+			"end": 11.865
+		},
+		{
+			"index": 19,
+			"word": "training",
+			"start": 11.865,
+			"end": 12.303
+		},
+		{
+			"index": 20,
+			"word": "automatically.",
+			"start": 12.303,
+			"end": 13.728
+		},
+		{
+			"index": 21,
+			"word": "Once",
+			"start": 13.728,
+			"end": 13.99
+		},
+		{
+			"index": 22,
+			"word": "the",
+			"start": 13.99,
+			"end": 14.09
+		},
+		{
+			"index": 23,
+			"word": "job",
+			"start": 14.09,
+			"end": 14.365
+		},
+		{
+			"index": 24,
+			"word": "finishes,",
+			"start": 14.365,
+			"end": 15.115
+		},
+		{
+			"index": 25,
+			"word": "your",
+			"start": 15.115,
+			"end": 15.303
+		},
+		{
+			"index": 26,
+			"word": "fine-tuned",
+			"start": 15.303,
+			"end": 15.978
+		},
+		{
+			"index": 27,
+			"word": "VLM",
+			"start": 15.978,
+			"end": 16.665
+		},
+		{
+			"index": 28,
+			"word": "is",
+			"start": 16.665,
+			"end": 16.815
+		},
+		{
+			"index": 29,
+			"word": "ready",
+			"start": 16.815,
+			"end": 17.065
+		},
+		{
+			"index": 30,
+			"word": "to",
+			"start": 17.065,
+			"end": 17.19
+		},
+		{
+			"index": 31,
+			"word": "download",
+			"start": 17.19,
+			"end": 18.04
+		},
+		{
+			"index": 32,
+			"word": "and",
+			"start": 18.04,
+			"end": 18.203
+		},
+		{
+			"index": 33,
+			"word": "use",
+			"start": 18.203,
+			"end": 18.54
+		},
+		{
+			"index": 34,
+			"word": "in",
+			"start": 18.54,
+			"end": 18.69
+		},
+		{
+			"index": 35,
+			"word": "downstream",
+			"start": 18.69,
+			"end": 19.34
+		},
+		{
+			"index": 36,
+			"word": "tasks.",
+			"start": 19.34,
+			"end": 20.24
+		},
+		{
+			"index": 37,
+			"word": "Tip",
+			"start": 20.835,
+			"end": 21.285
+		},
+		{
+			"index": 38,
+			"word": "For",
+			"start": 22.03,
+			"end": 22.193
+		},
+		{
+			"index": 39,
+			"word": "memory-efficient",
+			"start": 22.193,
+			"end": 23.03
+		},
+		{
+			"index": 40,
+			"word": "fine-tuning",
+			"start": 23.03,
+			"end": 23.73
+		},
+		{
+			"index": 41,
+			"word": "of",
+			"start": 23.73,
+			"end": 23.893
+		},
+		{
+			"index": 42,
+			"word": "large",
+			"start": 23.893,
+			"end": 24.28
+		},
+		{
+			"index": 43,
+			"word": "VLMs,",
+			"start": 24.28,
+			"end": 25.355
+		},
+		{
+			"index": 44,
+			"word": "consider",
+			"start": 25.355,
+			"end": 25.78
+		},
+		{
+			"index": 45,
+			"word": "combining",
+			"start": 25.78,
+			"end": 26.318
+		},
+		{
+			"index": 46,
+			"word": "techniques",
+			"start": 26.318,
+			"end": 26.98
+		},
+		{
+			"index": 47,
+			"word": "like",
+			"start": 26.98,
+			"end": 27.218
+		},
+		{
+			"index": 48,
+			"word": "LoRA",
+			"start": 27.218,
+			"end": 27.68
+		},
+		{
+			"index": 49,
+			"word": "adapters,",
+			"start": 27.68,
+			"end": 28.667
+		},
+		{
+			"index": 50,
+			"word": "gradient",
+			"start": 28.667,
+			"end": 29.13
+		},
+		{
+			"index": 51,
+			"word": "accumulation,",
+			"start": 29.13,
+			"end": 30.305
+		},
+		{
+			"index": 52,
+			"word": "and",
+			"start": 30.305,
+			"end": 30.43
+		},
+		{
+			"index": 53,
+			"word": "quantization.",
+			"start": 30.43,
+			"end": 31.868
+		},
+		{
+			"index": 54,
+			"word": "These",
+			"start": 31.868,
+			"end": 32.105
+		},
+		{
+			"index": 55,
+			"word": "strategies",
+			"start": 32.105,
+			"end": 32.793
+		},
+		{
+			"index": 56,
+			"word": "help",
+			"start": 32.793,
+			"end": 33.08
+		},
+		{
+			"index": 57,
+			"word": "reduce",
+			"start": 33.08,
+			"end": 33.567
+		},
+		{
+			"index": 58,
+			"word": "memory",
+			"start": 33.567,
+			"end": 33.955
+		},
+		{
+			"index": 59,
+			"word": "usage",
+			"start": 33.955,
+			"end": 34.505
+		},
+		{
+			"index": 60,
+			"word": "while",
+			"start": 34.505,
+			"end": 34.73
+		},
+		{
+			"index": 61,
+			"word": "maintaining",
+			"start": 34.73,
+			"end": 35.38
+		},
+		{
+			"index": 62,
+			"word": "performance.",
+			"start": 35.38,
+			"end": 36.405
+		},
+		{
+			"index": 63,
+			"word": "Resources",
+			"start": 37.025,
+			"end": 38.05
+		},
+		{
+			"index": 64,
+			"word": "Fine-Tuning",
+			"start": 38.745,
+			"end": 39.37
+		},
+		{
+			"index": 65,
+			"word": "a",
+			"start": 39.37,
+			"end": 39.47
+		},
+		{
+			"index": 66,
+			"word": "Vision",
+			"start": 39.47,
+			"end": 39.77
+		},
+		{
+			"index": 67,
+			"word": "Language",
+			"start": 39.77,
+			"end": 40.145
+		},
+		{
+			"index": 68,
+			"word": "Model",
+			"start": 40.145,
+			"end": 40.683
+		},
+		{
+			"index": 69,
+			"word": "(Qwen2-VL-7B)",
+			"start": 40.683,
+			"end": 42.77
+		},
+		{
+			"index": 70,
+			"word": "with",
+			"start": 42.77,
+			"end": 42.883
+		},
+		{
+			"index": 71,
+			"word": "the",
+			"start": 42.883,
+			"end": 42.97
+		},
+		{
+			"index": 72,
+			"word": "Hugging",
+			"start": 42.97,
+			"end": 43.32
+		},
+		{
+			"index": 73,
+			"word": "Face",
+			"start": 43.32,
+			"end": 43.645
+		},
+		{
+			"index": 74,
+			"word": "Ecosystem",
+			"start": 43.645,
+			"end": 44.508
+		},
+		{
+			"index": 75,
+			"word": "(TRL)",
+			"start": 44.508,
+			"end": 45.595
+		},
+		{
+			"index": 76,
+			"word": "Fine-tuning",
+			"start": 46.09,
+			"end": 46.665
+		},
+		{
+			"index": 77,
+			"word": "SmolVLM",
+			"start": 46.665,
+			"end": 47.49
+		},
+		{
+			"index": 78,
+			"word": "with",
+			"start": 47.49,
+			"end": 47.677
+		},
+		{
+			"index": 79,
+			"word": "TRL",
+			"start": 47.677,
+			"end": 48.39
+		},
+		{
+			"index": 80,
+			"word": "on",
+			"start": 48.39,
+			"end": 48.503
+		},
+		{
+			"index": 81,
+			"word": "a",
+			"start": 48.503,
+			"end": 48.565
+		},
+		{
+			"index": 82,
+			"word": "consumer",
+			"start": 48.565,
+			"end": 49.128
+		},
+		{
+			"index": 83,
+			"word": "GPU",
+			"start": 49.128,
+			"end": 49.99
+		},
+		{
+			"index": 84,
+			"word": "Fine-tuning",
+			"start": 50.735,
+			"end": 51.323
+		},
+		{
+			"index": 85,
+			"word": "SmolVLM",
+			"start": 51.323,
+			"end": 52.348
+		},
+		{
+			"index": 86,
+			"word": "using",
+			"start": 52.348,
+			"end": 52.66
+		},
+		{
+			"index": 87,
+			"word": "direct",
+			"start": 52.66,
+			"end": 53.06
+		},
+		{
+			"index": 88,
+			"word": "preference",
+			"start": 53.06,
+			"end": 53.46
+		},
+		{
+			"index": 89,
+			"word": "optimization",
+			"start": 53.46,
+			"end": 54.56
+		},
+		{
+			"index": 90,
+			"word": "(DPO)",
+			"start": 54.56,
+			"end": 55.685
+		},
+		{
+			"index": 91,
+			"word": "with",
+			"start": 55.685,
+			"end": 55.898
+		},
+		{
+			"index": 92,
+			"word": "TRL",
+			"start": 55.898,
+			"end": 56.585
+		},
+		{
+			"index": 93,
+			"word": "on",
+			"start": 56.585,
+			"end": 56.698
+		},
+		{
+			"index": 94,
+			"word": "a",
+			"start": 56.698,
+			"end": 56.76
+		},
+		{
+			"index": 95,
+			"word": "consumer",
+			"start": 56.76,
+			"end": 57.348
+		},
+		{
+			"index": 96,
+			"word": "GPU",
+			"start": 57.348,
+			"end": 58.235
+		},
+		{
+			"index": 97,
+			"word": "Preference",
+			"start": 58.905,
+			"end": 59.355
+		},
+		{
+			"index": 98,
+			"word": "Optimization",
+			"start": 59.355,
+			"end": 60.455
+		},
+		{
+			"index": 99,
+			"word": "for",
+			"start": 60.455,
+			"end": 60.605
+		},
+		{
+			"index": 100,
+			"word": "Vision",
+			"start": 60.605,
+			"end": 60.905
+		},
+		{
+			"index": 101,
+			"word": "Language",
+			"start": 60.905,
+			"end": 61.28
+		},
+		{
+			"index": 102,
+			"word": "Models",
+			"start": 61.28,
+			"end": 61.755
+		},
+		{
+			"index": 103,
+			"word": "with",
+			"start": 61.755,
+			"end": 61.943
+		},
+		{
+			"index": 104,
+			"word": "TRL",
+			"start": 61.943,
+			"end": 62.78
+		}
+	],
+	"textHash": "40db6eba7cb89520",
+	"wordCount": 105,
+	"source": "generated"
+}

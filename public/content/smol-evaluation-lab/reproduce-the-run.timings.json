@@ -1,0 +1,775 @@
+{
+	"wordTimings": [
+		{
+			"index": 0,
+			"word": "Reproduce",
+			"start": 0.35,
+			"end": 0.875
+		},
+		{
+			"index": 1,
+			"word": "the",
+			"start": 0.875,
+			"end": 0.975
+		},
+		{
+			"index": 2,
+			"word": "run",
+			"start": 0.975,
+			"end": 1.25
+		},
+		{
+			"index": 3,
+			"word": "The",
+			"start": 1.82,
+			"end": 1.895
+		},
+		{
+			"index": 4,
+			"word": "scorecard",
+			"start": 1.895,
+			"end": 2.445
+		},
+		{
+			"index": 5,
+			"word": "uses",
+			"start": 2.445,
+			"end": 2.845
+		},
+		{
+			"index": 6,
+			"word": "real",
+			"start": 2.845,
+			"end": 3.145
+		},
+		{
+			"index": 7,
+			"word": "outputs",
+			"start": 3.145,
+			"end": 3.67
+		},
+		{
+			"index": 8,
+			"word": "from",
+			"start": 3.67,
+			"end": 3.808
+		},
+		{
+			"index": 9,
+			"word": "a",
+			"start": 3.808,
+			"end": 3.92
+		},
+		{
+			"index": 10,
+			"word": "small",
+			"start": 3.92,
+			"end": 4.408
+		},
+		{
+			"index": 11,
+			"word": "open",
+			"start": 4.408,
+			"end": 4.808
+		},
+		{
+			"index": 12,
+			"word": "weight",
+			"start": 4.808,
+			"end": 5.133
+		},
+		{
+			"index": 13,
+			"word": "Qwen",
+			"start": 5.133,
+			"end": 5.545
+		},
+		{
+			"index": 14,
+			"word": "model.",
+			"start": 5.545,
+			"end": 6.395
+		},
+		{
+			"index": 15,
+			"word": "We",
+			"start": 6.395,
+			"end": 6.52
+		},
+		{
+			"index": 16,
+			"word": "used",
+			"start": 6.52,
+			"end": 6.82
+		},
+		{
+			"index": 17,
+			"word": "one",
+			"start": 6.82,
+			"end": 6.995
+		},
+		{
+			"index": 18,
+			"word": "hundred",
+			"start": 6.995,
+			"end": 7.32
+		},
+		{
+			"index": 19,
+			"word": "twenty-eight",
+			"start": 7.32,
+			"end": 7.845
+		},
+		{
+			"index": 20,
+			"word": "training",
+			"start": 7.845,
+			"end": 8.22
+		},
+		{
+			"index": 21,
+			"word": "examples",
+			"start": 8.22,
+			"end": 9.145
+		},
+		{
+			"index": 22,
+			"word": "and",
+			"start": 9.145,
+			"end": 9.283
+		},
+		{
+			"index": 23,
+			"word": "an",
+			"start": 9.283,
+			"end": 9.42
+		},
+		{
+			"index": 24,
+			"word": "eight",
+			"start": 9.42,
+			"end": 9.67
+		},
+		{
+			"index": 25,
+			"word": "example",
+			"start": 9.67,
+			"end": 10.145
+		},
+		{
+			"index": 26,
+			"word": "development",
+			"start": 10.145,
+			"end": 10.67
+		},
+		{
+			"index": 27,
+			"word": "split.",
+			"start": 10.67,
+			"end": 11.558
+		},
+		{
+			"index": 28,
+			"word": "Only",
+			"start": 11.558,
+			"end": 11.945
+		},
+		{
+			"index": 29,
+			"word": "the",
+			"start": 11.945,
+			"end": 12.095
+		},
+		{
+			"index": 30,
+			"word": "assistant",
+			"start": 12.095,
+			"end": 12.57
+		},
+		{
+			"index": 31,
+			"word": "reply",
+			"start": 12.57,
+			"end": 13.083
+		},
+		{
+			"index": 32,
+			"word": "contributed",
+			"start": 13.083,
+			"end": 13.72
+		},
+		{
+			"index": 33,
+			"word": "to",
+			"start": 13.72,
+			"end": 13.808
+		},
+		{
+			"index": 34,
+			"word": "the",
+			"start": 13.808,
+			"end": 13.933
+		},
+		{
+			"index": 35,
+			"word": "supervised",
+			"start": 13.933,
+			"end": 14.57
+		},
+		{
+			"index": 36,
+			"word": "training",
+			"start": 14.57,
+			"end": 14.945
+		},
+		{
+			"index": 37,
+			"word": "loss.",
+			"start": 14.945,
+			"end": 15.895
+		},
+		{
+			"index": 38,
+			"word": "Both",
+			"start": 15.895,
+			"end": 16.595
+		},
+		{
+			"index": 39,
+			"word": "passes",
+			"start": 17.24,
+			"end": 17.715
+		},
+		{
+			"index": 40,
+			"word": "used",
+			"start": 17.715,
+			"end": 18.028
+		},
+		{
+			"index": 41,
+			"word": "greedy",
+			"start": 18.028,
+			"end": 18.365
+		},
+		{
+			"index": 42,
+			"word": "decoding",
+			"start": 18.365,
+			"end": 18.915
+		},
+		{
+			"index": 43,
+			"word": "with",
+			"start": 18.915,
+			"end": 19.053
+		},
+		{
+			"index": 44,
+			"word": "the",
+			"start": 19.053,
+			"end": 19.178
+		},
+		{
+			"index": 45,
+			"word": "same",
+			"start": 19.178,
+			"end": 19.528
+		},
+		{
+			"index": 46,
+			"word": "checkpoint",
+			"start": 19.528,
+			"end": 19.965
+		},
+		{
+			"index": 47,
+			"word": "revision,",
+			"start": 19.965,
+			"end": 20.703
+		},
+		{
+			"index": 48,
+			"word": "prompt,",
+			"start": 20.703,
+			"end": 21.34
+		},
+		{
+			"index": 49,
+			"word": "and",
+			"start": 21.34,
+			"end": 21.465
+		},
+		{
+			"index": 50,
+			"word": "token",
+			"start": 21.465,
+			"end": 21.84
+		},
+		{
+			"index": 51,
+			"word": "limit.",
+			"start": 21.84,
+			"end": 22.615
+		},
+		{
+			"index": 52,
+			"word": "You",
+			"start": 23.11,
+			"end": 23.21
+		},
+		{
+			"index": 53,
+			"word": "can",
+			"start": 23.21,
+			"end": 23.36
+		},
+		{
+			"index": 54,
+			"word": "run",
+			"start": 23.36,
+			"end": 23.548
+		},
+		{
+			"index": 55,
+			"word": "the",
+			"start": 23.548,
+			"end": 23.635
+		},
+		{
+			"index": 56,
+			"word": "scorer",
+			"start": 23.635,
+			"end": 24.06
+		},
+		{
+			"index": 57,
+			"word": "with",
+			"start": 24.06,
+			"end": 24.173
+		},
+		{
+			"index": 58,
+			"word": "the",
+			"start": 24.173,
+			"end": 24.298
+		},
+		{
+			"index": 59,
+			"word": "saved",
+			"start": 24.298,
+			"end": 24.685
+		},
+		{
+			"index": 60,
+			"word": "outputs",
+			"start": 24.685,
+			"end": 25.21
+		},
+		{
+			"index": 61,
+			"word": "using",
+			"start": 25.21,
+			"end": 25.56
+		},
+		{
+			"index": 62,
+			"word": "Bun.",
+			"start": 25.56,
+			"end": 26.373
+		},
+		{
+			"index": 63,
+			"word": "To",
+			"start": 26.373,
+			"end": 26.51
+		},
+		{
+			"index": 64,
+			"word": "reproduce",
+			"start": 26.51,
+			"end": 27.06
+		},
+		{
+			"index": 65,
+			"word": "training,",
+			"start": 27.06,
+			"end": 27.773
+		},
+		{
+			"index": 66,
+			"word": "use",
+			"start": 27.773,
+			"end": 28.035
+		},
+		{
+			"index": 67,
+			"word": "the",
+			"start": 28.035,
+			"end": 28.173
+		},
+		{
+			"index": 68,
+			"word": "locked",
+			"start": 28.173,
+			"end": 28.598
+		},
+		{
+			"index": 69,
+			"word": "Python",
+			"start": 28.598,
+			"end": 29.123
+		},
+		{
+			"index": 70,
+			"word": "script.",
+			"start": 29.123,
+			"end": 30.01
+		},
+		{
+			"index": 71,
+			"word": "It",
+			"start": 30.01,
+			"end": 30.223
+		},
+		{
+			"index": 72,
+			"word": "saves",
+			"start": 30.223,
+			"end": 30.573
+		},
+		{
+			"index": 73,
+			"word": "the",
+			"start": 30.573,
+			"end": 30.685
+		},
+		{
+			"index": 74,
+			"word": "adapter",
+			"start": 30.685,
+			"end": 31.348
+		},
+		{
+			"index": 75,
+			"word": "and",
+			"start": 31.348,
+			"end": 31.473
+		},
+		{
+			"index": 76,
+			"word": "the",
+			"start": 31.473,
+			"end": 31.56
+		},
+		{
+			"index": 77,
+			"word": "raw",
+			"start": 31.56,
+			"end": 31.785
+		},
+		{
+			"index": 78,
+			"word": "predictions.",
+			"start": 31.785,
+			"end": 32.985
+		},
+		{
+			"index": 79,
+			"word": "Then",
+			"start": 32.985,
+			"end": 33.348
+		},
+		{
+			"index": 80,
+			"word": "point",
+			"start": 33.348,
+			"end": 33.623
+		},
+		{
+			"index": 81,
+			"word": "the",
+			"start": 33.623,
+			"end": 33.723
+		},
+		{
+			"index": 82,
+			"word": "same",
+			"start": 33.723,
+			"end": 34.073
+		},
+		{
+			"index": 83,
+			"word": "scorer",
+			"start": 34.073,
+			"end": 34.535
+		},
+		{
+			"index": 84,
+			"word": "at",
+			"start": 34.535,
+			"end": 34.635
+		},
+		{
+			"index": 85,
+			"word": "your",
+			"start": 34.635,
+			"end": 34.76
+		},
+		{
+			"index": 86,
+			"word": "new",
+			"start": 34.76,
+			"end": 34.935
+		},
+		{
+			"index": 87,
+			"word": "results.",
+			"start": 34.935,
+			"end": 35.96
+		},
+		{
+			"index": 88,
+			"word": "The",
+			"start": 35.96,
+			"end": 36.06
+		},
+		{
+			"index": 89,
+			"word": "published",
+			"start": 36.06,
+			"end": 36.523
+		},
+		{
+			"index": 90,
+			"word": "run",
+			"start": 36.523,
+			"end": 36.973
+		},
+		{
+			"index": 91,
+			"word": "used",
+			"start": 36.973,
+			"end": 37.335
+		},
+		{
+			"index": 92,
+			"word": "Apple",
+			"start": 37.335,
+			"end": 37.685
+		},
+		{
+			"index": 93,
+			"word": "Metal",
+			"start": 37.685,
+			"end": 38.335
+		},
+		{
+			"index": 94,
+			"word": "on",
+			"start": 38.93,
+			"end": 39.068
+		},
+		{
+			"index": 95,
+			"word": "a",
+			"start": 39.068,
+			"end": 39.13
+		},
+		{
+			"index": 96,
+			"word": "Mac.",
+			"start": 39.13,
+			"end": 39.855
+		},
+		{
+			"index": 97,
+			"word": "The",
+			"start": 39.855,
+			"end": 39.955
+		},
+		{
+			"index": 98,
+			"word": "Python",
+			"start": 39.955,
+			"end": 40.43
+		},
+		{
+			"index": 99,
+			"word": "script",
+			"start": 40.43,
+			"end": 40.818
+		},
+		{
+			"index": 100,
+			"word": "also",
+			"start": 40.818,
+			"end": 41.18
+		},
+		{
+			"index": 101,
+			"word": "has",
+			"start": 41.18,
+			"end": 41.343
+		},
+		{
+			"index": 102,
+			"word": "a",
+			"start": 41.343,
+			"end": 41.418
+		},
+		{
+			"index": 103,
+			"word": "CUDA",
+			"start": 41.418,
+			"end": 42.03
+		},
+		{
+			"index": 104,
+			"word": "option.",
+			"start": 42.03,
+			"end": 42.88
+		},
+		{
+			"index": 105,
+			"word": "Treat",
+			"start": 43.375,
+			"end": 43.625
+		},
+		{
+			"index": 106,
+			"word": "the",
+			"start": 43.625,
+			"end": 43.725
+		},
+		{
+			"index": 107,
+			"word": "twenty-four",
+			"start": 43.725,
+			"end": 44.263
+		},
+		{
+			"index": 108,
+			"word": "tickets",
+			"start": 44.263,
+			"end": 44.838
+		},
+		{
+			"index": 109,
+			"word": "as",
+			"start": 44.838,
+			"end": 44.963
+		},
+		{
+			"index": 110,
+			"word": "a",
+			"start": 44.963,
+			"end": 45.038
+		},
+		{
+			"index": 111,
+			"word": "teaching",
+			"start": 45.038,
+			"end": 45.45
+		},
+		{
+			"index": 112,
+			"word": "sample.",
+			"start": 45.45,
+			"end": 46.438
+		},
+		{
+			"index": 113,
+			"word": "Review",
+			"start": 46.438,
+			"end": 46.8
+		},
+		{
+			"index": 114,
+			"word": "mistakes",
+			"start": 46.8,
+			"end": 47.325
+		},
+		{
+			"index": 115,
+			"word": "by",
+			"start": 47.325,
+			"end": 47.513
+		},
+		{
+			"index": 116,
+			"word": "category",
+			"start": 47.513,
+			"end": 48.4
+		},
+		{
+			"index": 117,
+			"word": "and",
+			"start": 48.4,
+			"end": 48.55
+		},
+		{
+			"index": 118,
+			"word": "collect",
+			"start": 48.55,
+			"end": 48.963
+		},
+		{
+			"index": 119,
+			"word": "fresh",
+			"start": 48.963,
+			"end": 49.238
+		},
+		{
+			"index": 120,
+			"word": "examples",
+			"start": 49.238,
+			"end": 49.85
+		},
+		{
+			"index": 121,
+			"word": "before",
+			"start": 49.85,
+			"end": 50.213
+		},
+		{
+			"index": 122,
+			"word": "drawing",
+			"start": 50.213,
+			"end": 50.6
+		},
+		{
+			"index": 123,
+			"word": "conclusions",
+			"start": 50.6,
+			"end": 51.488
+		},
+		{
+			"index": 124,
+			"word": "about",
+			"start": 51.488,
+			"end": 51.838
+		},
+		{
+			"index": 125,
+			"word": "real",
+			"start": 51.838,
+			"end": 52.125
+		},
+		{
+			"index": 126,
+			"word": "support",
+			"start": 52.125,
+			"end": 52.45
+		},
+		{
+			"index": 127,
+			"word": "traffic.",
+			"start": 52.45,
+			"end": 53.375
+		}
+	],
+	"textHash": "fb1c8d3ec4addc9a",
+	"wordCount": 128,
+	"source": "generated"
+}

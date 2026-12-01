@@ -1,0 +1,1067 @@
+{
+	"id": "direct-preference-optimization-dpo-04",
+	"title": "Implementation with TRL",
+	"text": "Implementation with TRL The TRL (Transformers Reinforcement Learning) library makes DPO implementation straightforward:",
+	"code": "from trl import DPOConfig, DPOTrainer\nfrom transformers import AutoModelForCausalLM, AutoTokenizer\nfrom datasets import load_dataset\n\n# Load model and tokenizer\nmodel = AutoModelForCausalLM.from_pretrained(\"HuggingFaceTB/SmolLM3-3B\")\ntokenizer = AutoTokenizer.from_pretrained(\"HuggingFaceTB/SmolLM3-3B\")\n\n# Configure DPO training\ntraining_args = DPOConfig(\n    beta=0.1,                    # Temperature parameter\n    learning_rate=5e-7,          # Lower LR for stability\n    max_length=1024,             # Maximum total length\n    per_device_train_batch_size=4,\n    gradient_accumulation_steps=4,\n    num_train_epochs=1,\n)\n\n# Initialize trainer\ntrainer = DPOTrainer(\n    model=model,\n    args=training_args,\n    train_dataset=preference_dataset,\n    processing_class=tokenizer,\n)\n\n# Train the model\ntrainer.train()",
+	"resources": [
+		{
+			"label": "Run the pinned DPO recipe",
+			"url": "https://github.com/WellDunDun/fine-tune-along/tree/main/labs/post-training#2-preference-tuning"
+		},
+		{
+			"label": "TRL (Transformers Reinforcement Learning)",
+			"url": "https://huggingface.co/docs/trl"
+		}
+	],
+	"note": {
+		"title": "Updated preference-tuning exercise",
+		"body": "The pinned recipe uses TRL 1.19 and starts from the adapter you saved in the text SFT exercise. It compares outputs on the same held-out tickets after DPO. The original lesson records the course-era cloud setup.",
+		"links": [
+			{
+				"label": "TRL 1.19 DPO configuration",
+				"url": "https://huggingface.co/docs/trl/v1.19.0/dpo_trainer#trl.DPOConfig"
+			}
+		]
+	},
+	"contentHash": "9a84c910ac276444",
+	"wordTimings": [
+		{
+			"word": "Implementation",
+			"start": 0.275,
+			"end": 1.038,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "with",
+			"start": 1.038,
+			"end": 1.213,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "TRL",
+			"start": 1.213,
+			"end": 1.975,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "The",
+			"start": 2.57,
+			"end": 2.682,
+			"paragraphBreak": true
+		},
+		{
+			"word": "TRL",
+			"start": 2.682,
+			"end": 3.608
+		},
+		{
+			"word": "(Transformers",
+			"start": 3.608,
+			"end": 4.408
+		},
+		{
+			"word": "Reinforcement",
+			"start": 4.408,
+			"end": 5.133
+		},
+		{
+			"word": "Learning)",
+			"start": 5.133,
+			"end": 5.445
+		},
+		{
+			"word": "library",
+			"start": 5.445,
+			"end": 6.32
+		},
+		{
+			"word": "makes",
+			"start": 6.32,
+			"end": 6.633
+		},
+		{
+			"word": "DPO",
+			"start": 6.633,
+			"end": 7.245
+		},
+		{
+			"word": "implementation",
+			"start": 7.245,
+			"end": 8.045
+		},
+		{
+			"word": "straightforward:",
+			"start": 8.045,
+			"end": 9.17
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-from-trl-import-dpoconfi-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "from",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " trl ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "import",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " DPOConfig, DPOTrainer",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-from-transformers-import-1": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "from",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " transformers ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "import",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " AutoModelForCausalLM, AutoTokenizer",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-from-datasets-import-loa-2": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "from",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " datasets ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "import",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " load_dataset",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-3": {
+					"parts": {
+						"auto-line-3-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-3-empty"
+					]
+				},
+				"auto-load-model-and-tokenizer-4": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Load model and tokenizer",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-model-automodelforcausal-5": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "model ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " AutoModelForCausalLM.from_pretrained(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"HuggingFaceTB/SmolLM3-3B\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-tokenizer-autotokenizer--6": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "tokenizer ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " AutoTokenizer.from_pretrained(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"HuggingFaceTB/SmolLM3-3B\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-7": {
+					"parts": {
+						"auto-line-7-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-7-empty"
+					]
+				},
+				"auto-configure-dpo-training-8": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Configure DPO training",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-training-args-dpoconfig-9": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "training_args ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " DPOConfig(",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-beta-0-1-temperature-par-10": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    beta",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "0.1",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ",                    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "# Temperature parameter",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-learning-rate-5e-7-lower-11": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    learning_rate",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "5e-7",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ",          ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "# Lower LR for stability",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-max-length-1024-maximum--12": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    max_length",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "1024",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ",             ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "# Maximum total length",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-per-device-train-batch-s-13": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    per_device_train_batch_size",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "4",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-gradient-accumulation-st-14": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    gradient_accumulation_steps",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "4",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-num-train-epochs-1-15": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    num_train_epochs",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "1",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-16": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-17": {
+					"parts": {
+						"auto-line-17-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-17-empty"
+					]
+				},
+				"auto-initialize-trainer-18": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Initialize trainer",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-trainer-dpotrainer-19": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "trainer ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " DPOTrainer(",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-model-model-20": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    model",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "model,",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-args-training-args-21": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    args",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "training_args,",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-train-dataset-preference-22": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    train_dataset",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "preference_dataset,",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-processing-class-tokeniz-23": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    processing_class",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "tokenizer,",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-24": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-25": {
+					"parts": {
+						"auto-line-25-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-25-empty"
+					]
+				},
+				"auto-train-the-model-26": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Train the model",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-trainer-train-27": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "trainer.train()",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-from-trl-import-dpoconfi-0",
+					"auto-from-transformers-import-1",
+					"auto-from-datasets-import-loa-2",
+					"auto-line-3",
+					"auto-load-model-and-tokenizer-4",
+					"auto-model-automodelforcausal-5",
+					"auto-tokenizer-autotokenizer--6",
+					"auto-line-7",
+					"auto-configure-dpo-training-8",
+					"auto-training-args-dpoconfig-9",
+					"auto-beta-0-1-temperature-par-10",
+					"auto-learning-rate-5e-7-lower-11",
+					"auto-max-length-1024-maximum--12",
+					"auto-per-device-train-batch-s-13",
+					"auto-gradient-accumulation-st-14",
+					"auto-num-train-epochs-1-15",
+					"auto-line-16",
+					"auto-line-17",
+					"auto-initialize-trainer-18",
+					"auto-trainer-dpotrainer-19",
+					"auto-model-model-20",
+					"auto-args-training-args-21",
+					"auto-train-dataset-preference-22",
+					"auto-processing-class-tokeniz-23",
+					"auto-line-24",
+					"auto-line-25",
+					"auto-train-the-model-26",
+					"auto-trainer-train-27"
+				],
+				"state": {
+					"auto-from-trl-import-dpoconfi-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-from-transformers-import-1": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-from-datasets-import-loa-2": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-3": {
+						"parts": {
+							"auto-line-3-empty": true
+						},
+						"entering": true
+					},
+					"auto-load-model-and-tokenizer-4": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-model-automodelforcausal-5": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-tokenizer-autotokenizer--6": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-7": {
+						"parts": {
+							"auto-line-7-empty": true
+						},
+						"entering": true
+					},
+					"auto-configure-dpo-training-8": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-training-args-dpoconfig-9": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-beta-0-1-temperature-par-10": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-learning-rate-5e-7-lower-11": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-max-length-1024-maximum--12": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-per-device-train-batch-s-13": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-gradient-accumulation-st-14": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-num-train-epochs-1-15": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-16": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-17": {
+						"parts": {
+							"auto-line-17-empty": true
+						},
+						"entering": true
+					},
+					"auto-initialize-trainer-18": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-trainer-dpotrainer-19": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-model-model-20": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-args-training-args-21": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-train-dataset-preference-22": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-processing-class-tokeniz-23": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-24": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-25": {
+						"parts": {
+							"auto-line-25-empty": true
+						},
+						"entering": true
+					},
+					"auto-train-the-model-26": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-trainer-train-27": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 13
+	},
+	"groupId": "direct-preference-optimization-dpo",
+	"groupTitle": "Direct Preference Optimization (DPO)",
+	"isFirstInGroup": false,
+	"audioFile": "direct-preference-optimization-dpo-04.b8bf2bc9.webm"
+}

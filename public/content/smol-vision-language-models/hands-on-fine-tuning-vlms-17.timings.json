@@ -1,0 +1,289 @@
+{
+	"wordTimings": [
+		{
+			"index": 0,
+			"word": "Set",
+			"start": 0.325,
+			"end": 0.488
+		},
+		{
+			"index": 1,
+			"word": "up",
+			"start": 0.488,
+			"end": 0.613
+		},
+		{
+			"index": 2,
+			"word": "the",
+			"start": 0.613,
+			"end": 0.7
+		},
+		{
+			"index": 3,
+			"word": "Trainer",
+			"start": 0.7,
+			"end": 1.375
+		},
+		{
+			"index": 4,
+			"word": "We",
+			"start": 2.02,
+			"end": 2.145
+		},
+		{
+			"index": 5,
+			"word": "configure",
+			"start": 2.145,
+			"end": 2.683
+		},
+		{
+			"index": 6,
+			"word": "the",
+			"start": 2.683,
+			"end": 2.833
+		},
+		{
+			"index": 7,
+			"word": "SFTTrainer",
+			"start": 2.833,
+			"end": 3.745
+		},
+		{
+			"index": 8,
+			"word": "from",
+			"start": 3.745,
+			"end": 3.958
+		},
+		{
+			"index": 9,
+			"word": "trl",
+			"start": 3.958,
+			"end": 4.908
+		},
+		{
+			"index": 10,
+			"word": "with",
+			"start": 4.908,
+			"end": 5.133
+		},
+		{
+			"index": 11,
+			"word": "SFTConfig:",
+			"start": 5.133,
+			"end": 6.62
+		},
+		{
+			"index": 12,
+			"word": "num_train_epochs,",
+			"start": 7.14,
+			"end": 8.165
+		},
+		{
+			"index": 13,
+			"word": "batch_size,",
+			"start": 8.165,
+			"end": 8.965
+		},
+		{
+			"index": 14,
+			"word": "and",
+			"start": 8.965,
+			"end": 9.09
+		},
+		{
+			"index": 15,
+			"word": "gradient_accumulation_steps",
+			"start": 9.09,
+			"end": 10.803
+		},
+		{
+			"index": 16,
+			"word": "control",
+			"start": 10.803,
+			"end": 11.303
+		},
+		{
+			"index": 17,
+			"word": "the",
+			"start": 11.303,
+			"end": 11.39
+		},
+		{
+			"index": 18,
+			"word": "training",
+			"start": 11.39,
+			"end": 11.74
+		},
+		{
+			"index": 19,
+			"word": "loop.",
+			"start": 11.74,
+			"end": 12.365
+		},
+		{
+			"index": 20,
+			"word": "gradient_checkpointing,",
+			"start": 12.86,
+			"end": 14.185
+		},
+		{
+			"index": 21,
+			"word": "and",
+			"start": 14.185,
+			"end": 14.31
+		},
+		{
+			"index": 22,
+			"word": "bf16",
+			"start": 14.31,
+			"end": 15.223
+		},
+		{
+			"index": 23,
+			"word": "optimize",
+			"start": 15.223,
+			"end": 15.798
+		},
+		{
+			"index": 24,
+			"word": "memory",
+			"start": 15.798,
+			"end": 16.235
+		},
+		{
+			"index": 25,
+			"word": "and",
+			"start": 16.235,
+			"end": 16.373
+		},
+		{
+			"index": 26,
+			"word": "speed.",
+			"start": 16.373,
+			"end": 17.21
+		},
+		{
+			"index": 27,
+			"word": "learning_rate",
+			"start": 17.755,
+			"end": 18.33
+		},
+		{
+			"index": 28,
+			"word": "manages",
+			"start": 18.33,
+			"end": 18.88
+		},
+		{
+			"index": 29,
+			"word": "optimization.",
+			"start": 18.88,
+			"end": 20.13
+		},
+		{
+			"index": 30,
+			"word": "train_dataset",
+			"start": 20.625,
+			"end": 21.588
+		},
+		{
+			"index": 31,
+			"word": "and",
+			"start": 21.588,
+			"end": 21.725
+		},
+		{
+			"index": 32,
+			"word": "eval_dataset",
+			"start": 21.725,
+			"end": 22.713
+		},
+		{
+			"index": 33,
+			"word": "are",
+			"start": 22.713,
+			"end": 22.85
+		},
+		{
+			"index": 34,
+			"word": "aligned",
+			"start": 22.85,
+			"end": 23.288
+		},
+		{
+			"index": 35,
+			"word": "with",
+			"start": 23.288,
+			"end": 23.413
+		},
+		{
+			"index": 36,
+			"word": "your",
+			"start": 23.413,
+			"end": 23.525
+		},
+		{
+			"index": 37,
+			"word": "dataset.",
+			"start": 23.525,
+			"end": 24.475
+		},
+		{
+			"index": 38,
+			"word": "This",
+			"start": 24.97,
+			"end": 25.145
+		},
+		{
+			"index": 39,
+			"word": "prepares",
+			"start": 25.145,
+			"end": 25.558
+		},
+		{
+			"index": 40,
+			"word": "the",
+			"start": 25.558,
+			"end": 25.645
+		},
+		{
+			"index": 41,
+			"word": "trainer",
+			"start": 25.645,
+			"end": 26.17
+		},
+		{
+			"index": 42,
+			"word": "to",
+			"start": 26.17,
+			"end": 26.27
+		},
+		{
+			"index": 43,
+			"word": "handle",
+			"start": 26.27,
+			"end": 26.595
+		},
+		{
+			"index": 44,
+			"word": "fine-tuning",
+			"start": 26.595,
+			"end": 27.37
+		},
+		{
+			"index": 45,
+			"word": "with",
+			"start": 27.37,
+			"end": 27.558
+		},
+		{
+			"index": 46,
+			"word": "PEFT/LoRA.",
+			"start": 27.558,
+			"end": 29.27
+		}
+	],
+	"textHash": "cfd68047087a1733",
+	"wordCount": 47,
+	"source": "generated"
+}

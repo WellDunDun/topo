@@ -4,6 +4,7 @@
 import { Effect } from "effect"
 import { Atom } from "effect/reactivity"
 import { fetchCourseManifest } from "@/lib/content/delivery"
+import { isSmolChapter } from "@/lib/content/manifest"
 import type { ChapterMetadata } from "@/lib/tooling/types"
 import { chapterAtom, narrationAtom } from "./narration"
 
@@ -50,7 +51,7 @@ export const nextChapterAtom = Atom.readable((get) => {
 
 	// Find next chapter that isn't comingSoon
 	for (let i = currentIndex + 1; i < chapters.length; i++) {
-		if (!chapters[i].comingSoon) {
+		if (!chapters[i].comingSoon && isSmolChapter(chapters[i].id) === isSmolChapter(currentChapter)) {
 			return chapters[i]
 		}
 	}

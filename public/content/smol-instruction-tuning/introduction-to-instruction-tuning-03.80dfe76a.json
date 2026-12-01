@@ -1,0 +1,851 @@
+{
+	"id": "introduction-to-instruction-tuning-03",
+	"title": "Hands-on Exercises",
+	"text": "Hands-on Exercises Put your knowledge into practice with progressively challenging exercises: Process datasets for instruction tuning Fine-tune SmolLM3 on different tasks Use both Python APIs and CLI tools Compare base model vs fine-tuned model performance Complete exercises and examples are in Exercises. Hugging Face Jobs Hugging Face Jobs is a fully managed cloud infrastructure for training models without the hassle of setting up GPUs, managing dependencies, or configuring environments locally. This is particularly valuable for SFT training, which can be resource-intensive and time-consuming. For a comprehensive guide, see Hugging Face Jobs. What You'll Build By the end of this module, you'll have: Fine-tuned your own SmolLM3 model on a custom dataset Understanding of chat template formatting and conversation structure Experience with both programmatic and CLI-based training workflows A model deployed to Hugging Face Hub that others can use Foundation knowledge for more advanced fine-tuning techniques Let's dive into the fascinating world of instruction tuning!",
+	"code": "",
+	"resources": [
+		{
+			"label": "Exercises",
+			"url": "https://github.com/huggingface/smol-course/blob/b712705327d1204353a1209e991334d441b4de7e/units/en/unit1/4.md"
+		},
+		{
+			"label": "Jobs",
+			"url": "https://huggingface.co/docs/huggingface_hub/en/guides/jobs"
+		},
+		{
+			"label": "Hugging Face Jobs",
+			"url": "https://github.com/huggingface/smol-course/blob/b712705327d1204353a1209e991334d441b4de7e/units/en/unit1/5.md"
+		}
+	],
+	"contentHash": "52d2d25a9105dab0",
+	"wordTimings": [
+		{
+			"word": "Hands-on",
+			"start": 0.275,
+			"end": 0.775,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Exercises",
+			"start": 0.775,
+			"end": 1.875,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Put",
+			"start": 2.47,
+			"end": 2.583,
+			"paragraphBreak": true
+		},
+		{
+			"word": "your",
+			"start": 2.583,
+			"end": 2.695
+		},
+		{
+			"word": "knowledge",
+			"start": 2.695,
+			"end": 3.145
+		},
+		{
+			"word": "into",
+			"start": 3.145,
+			"end": 3.37
+		},
+		{
+			"word": "practice",
+			"start": 3.37,
+			"end": 4.258
+		},
+		{
+			"word": "with",
+			"start": 4.258,
+			"end": 4.47
+		},
+		{
+			"word": "progressively",
+			"start": 4.47,
+			"end": 5.158
+		},
+		{
+			"word": "challenging",
+			"start": 5.158,
+			"end": 5.695
+		},
+		{
+			"word": "exercises:",
+			"start": 5.695,
+			"end": 6.945
+		},
+		{
+			"word": "Process",
+			"start": 7.415,
+			"end": 7.865,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "datasets",
+			"start": 7.865,
+			"end": 8.44
+		},
+		{
+			"word": "for",
+			"start": 8.44,
+			"end": 8.553
+		},
+		{
+			"word": "instruction",
+			"start": 8.553,
+			"end": 9.09
+		},
+		{
+			"word": "tuning",
+			"start": 9.09,
+			"end": 9.74
+		},
+		{
+			"word": "Fine-tune",
+			"start": 10.335,
+			"end": 10.81,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "SmolLM3",
+			"start": 10.81,
+			"end": 11.873
+		},
+		{
+			"word": "on",
+			"start": 11.873,
+			"end": 12.035
+		},
+		{
+			"word": "different",
+			"start": 12.035,
+			"end": 12.335
+		},
+		{
+			"word": "tasks",
+			"start": 12.335,
+			"end": 13.085
+		},
+		{
+			"word": "Use",
+			"start": 13.73,
+			"end": 13.955,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "both",
+			"start": 13.955,
+			"end": 14.18
+		},
+		{
+			"word": "Python",
+			"start": 14.18,
+			"end": 14.58
+		},
+		{
+			"word": "APIs",
+			"start": 14.58,
+			"end": 15.393
+		},
+		{
+			"word": "and",
+			"start": 15.393,
+			"end": 15.543
+		},
+		{
+			"word": "CLI",
+			"start": 15.543,
+			"end": 15.98
+		},
+		{
+			"word": "tools",
+			"start": 15.98,
+			"end": 16.705
+		},
+		{
+			"word": "Compare",
+			"start": 17.325,
+			"end": 17.7,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "base",
+			"start": 17.7,
+			"end": 18
+		},
+		{
+			"word": "model",
+			"start": 18,
+			"end": 18.25
+		},
+		{
+			"word": "vs",
+			"start": 18.25,
+			"end": 18.988
+		},
+		{
+			"word": "fine-tuned",
+			"start": 18.988,
+			"end": 19.675
+		},
+		{
+			"word": "model",
+			"start": 19.675,
+			"end": 20
+		},
+		{
+			"word": "performance",
+			"start": 20,
+			"end": 20.85
+		},
+		{
+			"word": "Complete",
+			"start": 21.47,
+			"end": 21.895,
+			"paragraphBreak": true
+		},
+		{
+			"word": "exercises",
+			"start": 21.895,
+			"end": 22.683
+		},
+		{
+			"word": "and",
+			"start": 22.683,
+			"end": 22.783
+		},
+		{
+			"word": "examples",
+			"start": 22.783,
+			"end": 23.595
+		},
+		{
+			"word": "are",
+			"start": 23.595,
+			"end": 23.745
+		},
+		{
+			"word": "in",
+			"start": 23.745,
+			"end": 23.87
+		},
+		{
+			"word": "Exercises.",
+			"start": 23.87,
+			"end": 25.17
+		},
+		{
+			"word": "Hugging",
+			"start": 25.715,
+			"end": 25.99,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "Face",
+			"start": 25.99,
+			"end": 26.303,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Jobs",
+			"start": 26.303,
+			"end": 27.015,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Hugging",
+			"start": 27.685,
+			"end": 28.023,
+			"paragraphBreak": true
+		},
+		{
+			"word": "Face",
+			"start": 28.023,
+			"end": 28.398
+		},
+		{
+			"word": "Jobs",
+			"start": 28.398,
+			"end": 28.898
+		},
+		{
+			"word": "is",
+			"start": 28.898,
+			"end": 29.023
+		},
+		{
+			"word": "a",
+			"start": 29.023,
+			"end": 29.148
+		},
+		{
+			"word": "fully",
+			"start": 29.148,
+			"end": 29.523
+		},
+		{
+			"word": "managed",
+			"start": 29.523,
+			"end": 29.998
+		},
+		{
+			"word": "cloud",
+			"start": 29.998,
+			"end": 30.348
+		},
+		{
+			"word": "infrastructure",
+			"start": 30.348,
+			"end": 31.035
+		},
+		{
+			"word": "for",
+			"start": 31.035,
+			"end": 31.16
+		},
+		{
+			"word": "training",
+			"start": 31.16,
+			"end": 31.535
+		},
+		{
+			"word": "models",
+			"start": 31.535,
+			"end": 32.222
+		},
+		{
+			"word": "without",
+			"start": 32.222,
+			"end": 32.548
+		},
+		{
+			"word": "the",
+			"start": 32.548,
+			"end": 32.648
+		},
+		{
+			"word": "hassle",
+			"start": 32.648,
+			"end": 33.135
+		},
+		{
+			"word": "of",
+			"start": 33.135,
+			"end": 33.273
+		},
+		{
+			"word": "setting",
+			"start": 33.273,
+			"end": 33.598
+		},
+		{
+			"word": "up",
+			"start": 33.598,
+			"end": 33.798
+		},
+		{
+			"word": "GPUs,",
+			"start": 33.798,
+			"end": 34.873
+		},
+		{
+			"word": "managing",
+			"start": 34.873,
+			"end": 35.36
+		},
+		{
+			"word": "dependencies,",
+			"start": 35.36,
+			"end": 36.523
+		},
+		{
+			"word": "or",
+			"start": 36.523,
+			"end": 36.685
+		},
+		{
+			"word": "configuring",
+			"start": 36.685,
+			"end": 37.285
+		},
+		{
+			"word": "environments",
+			"start": 37.285,
+			"end": 37.885
+		},
+		{
+			"word": "locally.",
+			"start": 37.885,
+			"end": 39.06
+		},
+		{
+			"word": "This",
+			"start": 39.06,
+			"end": 39.36
+		},
+		{
+			"word": "is",
+			"start": 39.36,
+			"end": 39.51
+		},
+		{
+			"word": "particularly",
+			"start": 39.51,
+			"end": 40.235
+		},
+		{
+			"word": "valuable",
+			"start": 40.235,
+			"end": 40.785
+		},
+		{
+			"word": "for",
+			"start": 40.785,
+			"end": 40.948
+		},
+		{
+			"word": "SFT",
+			"start": 40.948,
+			"end": 41.51
+		},
+		{
+			"word": "training,",
+			"start": 41.51,
+			"end": 42.285
+		},
+		{
+			"word": "which",
+			"start": 42.285,
+			"end": 42.485
+		},
+		{
+			"word": "can",
+			"start": 42.485,
+			"end": 42.685
+		},
+		{
+			"word": "be",
+			"start": 42.685,
+			"end": 43.41
+		},
+		{
+			"word": "resource-intensive",
+			"start": 44.055,
+			"end": 45.193
+		},
+		{
+			"word": "and",
+			"start": 45.193,
+			"end": 45.33
+		},
+		{
+			"word": "time-consuming.",
+			"start": 45.33,
+			"end": 46.53
+		},
+		{
+			"word": "For",
+			"start": 47.025,
+			"end": 47.138,
+			"paragraphBreak": true
+		},
+		{
+			"word": "a",
+			"start": 47.138,
+			"end": 47.2
+		},
+		{
+			"word": "comprehensive",
+			"start": 47.2,
+			"end": 47.9
+		},
+		{
+			"word": "guide,",
+			"start": 47.9,
+			"end": 48.5
+		},
+		{
+			"word": "see",
+			"start": 48.5,
+			"end": 48.675
+		},
+		{
+			"word": "Hugging",
+			"start": 48.675,
+			"end": 49
+		},
+		{
+			"word": "Face",
+			"start": 49,
+			"end": 49.3
+		},
+		{
+			"word": "Jobs.",
+			"start": 49.3,
+			"end": 50.15
+		},
+		{
+			"word": "What",
+			"start": 50.695,
+			"end": 50.808,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "You'll",
+			"start": 50.808,
+			"end": 50.945,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Build",
+			"start": 50.945,
+			"end": 51.57,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "By",
+			"start": 52.215,
+			"end": 52.378,
+			"paragraphBreak": true
+		},
+		{
+			"word": "the",
+			"start": 52.378,
+			"end": 52.515
+		},
+		{
+			"word": "end",
+			"start": 52.515,
+			"end": 52.678
+		},
+		{
+			"word": "of",
+			"start": 52.678,
+			"end": 52.753
+		},
+		{
+			"word": "this",
+			"start": 52.753,
+			"end": 52.915
+		},
+		{
+			"word": "module,",
+			"start": 52.915,
+			"end": 53.44
+		},
+		{
+			"word": "you'll",
+			"start": 53.44,
+			"end": 53.615
+		},
+		{
+			"word": "have:",
+			"start": 53.615,
+			"end": 54.365
+		},
+		{
+			"word": "Fine-tuned",
+			"start": 54.86,
+			"end": 55.373,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "your",
+			"start": 55.373,
+			"end": 55.523
+		},
+		{
+			"word": "own",
+			"start": 55.523,
+			"end": 55.785
+		},
+		{
+			"word": "SmolLM3",
+			"start": 55.785,
+			"end": 56.785
+		},
+		{
+			"word": "model",
+			"start": 56.785,
+			"end": 57.41
+		},
+		{
+			"word": "on",
+			"start": 57.41,
+			"end": 57.573
+		},
+		{
+			"word": "a",
+			"start": 57.573,
+			"end": 57.635
+		},
+		{
+			"word": "custom",
+			"start": 57.635,
+			"end": 58.06
+		},
+		{
+			"word": "dataset",
+			"start": 58.06,
+			"end": 58.835
+		},
+		{
+			"word": "Understanding",
+			"start": 59.43,
+			"end": 60.155,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "of",
+			"start": 60.155,
+			"end": 60.318
+		},
+		{
+			"word": "chat",
+			"start": 60.318,
+			"end": 60.63
+		},
+		{
+			"word": "template",
+			"start": 60.63,
+			"end": 61.03
+		},
+		{
+			"word": "formatting",
+			"start": 61.03,
+			"end": 61.855
+		},
+		{
+			"word": "and",
+			"start": 61.855,
+			"end": 62.005
+		},
+		{
+			"word": "conversation",
+			"start": 62.005,
+			"end": 62.73
+		},
+		{
+			"word": "structure",
+			"start": 62.73,
+			"end": 63.455
+		},
+		{
+			"word": "Experience",
+			"start": 64.1,
+			"end": 64.763,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "with",
+			"start": 64.763,
+			"end": 64.9
+		},
+		{
+			"word": "both",
+			"start": 64.9,
+			"end": 65.125
+		},
+		{
+			"word": "programmatic",
+			"start": 65.125,
+			"end": 66.113
+		},
+		{
+			"word": "and",
+			"start": 66.113,
+			"end": 66.313
+		},
+		{
+			"word": "CLI-based",
+			"start": 66.313,
+			"end": 67
+		},
+		{
+			"word": "training",
+			"start": 67,
+			"end": 67.375
+		},
+		{
+			"word": "workflows",
+			"start": 67.375,
+			"end": 68.25
+		},
+		{
+			"word": "A",
+			"start": 68.87,
+			"end": 68.958,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "model",
+			"start": 68.958,
+			"end": 69.345
+		},
+		{
+			"word": "deployed",
+			"start": 69.345,
+			"end": 69.77
+		},
+		{
+			"word": "to",
+			"start": 69.77,
+			"end": 69.87
+		},
+		{
+			"word": "Hugging",
+			"start": 69.87,
+			"end": 70.195
+		},
+		{
+			"word": "Face",
+			"start": 70.195,
+			"end": 70.495
+		},
+		{
+			"word": "Hub",
+			"start": 70.495,
+			"end": 70.97
+		},
+		{
+			"word": "that",
+			"start": 70.97,
+			"end": 71.145
+		},
+		{
+			"word": "others",
+			"start": 71.145,
+			"end": 71.495
+		},
+		{
+			"word": "can",
+			"start": 71.495,
+			"end": 71.67
+		},
+		{
+			"word": "use",
+			"start": 71.67,
+			"end": 72.32
+		},
+		{
+			"word": "Foundation",
+			"start": 72.94,
+			"end": 73.49,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "knowledge",
+			"start": 73.49,
+			"end": 73.94
+		},
+		{
+			"word": "for",
+			"start": 73.94,
+			"end": 74.065
+		},
+		{
+			"word": "more",
+			"start": 74.065,
+			"end": 74.228
+		},
+		{
+			"word": "advanced",
+			"start": 74.228,
+			"end": 74.69
+		},
+		{
+			"word": "fine-tuning",
+			"start": 74.69,
+			"end": 75.265
+		},
+		{
+			"word": "techniques",
+			"start": 75.265,
+			"end": 76.115
+		},
+		{
+			"word": "Let's",
+			"start": 76.735,
+			"end": 77.01,
+			"paragraphBreak": true
+		},
+		{
+			"word": "dive",
+			"start": 77.01,
+			"end": 77.373
+		},
+		{
+			"word": "into",
+			"start": 77.373,
+			"end": 77.548
+		},
+		{
+			"word": "the",
+			"start": 77.548,
+			"end": 77.673
+		},
+		{
+			"word": "fascinating",
+			"start": 77.673,
+			"end": 78.385
+		},
+		{
+			"word": "world",
+			"start": 78.385,
+			"end": 78.673
+		},
+		{
+			"word": "of",
+			"start": 78.673,
+			"end": 78.748
+		},
+		{
+			"word": "instruction",
+			"start": 78.748,
+			"end": 79.373
+		},
+		{
+			"word": "tuning!",
+			"start": 79.373,
+			"end": 80.21
+		}
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 154
+	},
+	"groupId": "introduction-to-instruction-tuning",
+	"groupTitle": "Introduction to Instruction Tuning",
+	"isFirstInGroup": false,
+	"audioFile": "introduction-to-instruction-tuning-03.fbc89244.webm"
+}

@@ -1,0 +1,855 @@
+{
+	"id": "hands-on-fine-tuning-vlms-06",
+	"title": "Explore the dataset",
+	"text": "Explore the dataset In this step, we load a small subset of the ChartQA dataset — just 10% of the training and validation splits — to keep the exercises fast and manageable for learning purposes. We then display one of the chart images using matplotlib to get a visual sense of the model's input. Additionally, we print the corresponding query and label so you can fully understand the dataset structure and the type of tasks the model will handle. Interactive example",
+	"code": "from datasets import load_dataset\nimport matplotlib.pyplot as plt\n\ntrain_dataset, eval_dataset = load_dataset(\"HuggingFaceM4/ChartQA\", split=[\"train[:10%]\", \"val[:10%]\"])\nexample = train_dataset[1]\nimage = load_image(example[\"image\"])\n\nprint(example[\"query\"])\nprint(example[\"label\"][0])",
+	"resources": [
+		{
+			"label": "Interactive example",
+			"url": "https://huggingface.co/datasets/HuggingFaceM4/ChartQA/embed/viewer/default/train"
+		}
+	],
+	"contentHash": "6725d6079d15c200",
+	"wordTimings": [
+		{
+			"word": "Explore",
+			"start": 0.3,
+			"end": 0.738,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "the",
+			"start": 0.738,
+			"end": 0.825,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "dataset",
+			"start": 0.825,
+			"end": 1.65,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "In",
+			"start": 2.32,
+			"end": 2.42,
+			"paragraphBreak": true
+		},
+		{
+			"word": "this",
+			"start": 2.42,
+			"end": 2.595
+		},
+		{
+			"word": "step,",
+			"start": 2.595,
+			"end": 3.12
+		},
+		{
+			"word": "we",
+			"start": 3.12,
+			"end": 3.27
+		},
+		{
+			"word": "load",
+			"start": 3.27,
+			"end": 3.483
+		},
+		{
+			"word": "a",
+			"start": 3.483,
+			"end": 3.595
+		},
+		{
+			"word": "small",
+			"start": 3.595,
+			"end": 4.008
+		},
+		{
+			"word": "subset",
+			"start": 4.008,
+			"end": 4.495
+		},
+		{
+			"word": "of",
+			"start": 4.495,
+			"end": 4.583
+		},
+		{
+			"word": "the",
+			"start": 4.583,
+			"end": 4.683
+		},
+		{
+			"word": "ChartQA",
+			"start": 4.683,
+			"end": 5.32,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "dataset",
+			"start": 5.32,
+			"end": 6.258,
+			"suffix": ""
+		},
+		{
+			"word": "—",
+			"start": 6.258,
+			"end": 6.345
+		},
+		{
+			"word": "just",
+			"start": 6.345,
+			"end": 6.608
+		},
+		{
+			"word": "10%",
+			"start": 6.608,
+			"end": 7.258
+		},
+		{
+			"word": "of",
+			"start": 7.258,
+			"end": 7.333
+		},
+		{
+			"word": "the",
+			"start": 7.333,
+			"end": 7.433
+		},
+		{
+			"word": "training",
+			"start": 7.433,
+			"end": 7.97
+		},
+		{
+			"word": "and",
+			"start": 7.97,
+			"end": 8.095
+		},
+		{
+			"word": "validation",
+			"start": 8.095,
+			"end": 8.745
+		},
+		{
+			"word": "splits",
+			"start": 8.745,
+			"end": 9.657,
+			"suffix": ""
+		},
+		{
+			"word": "—",
+			"start": 9.657,
+			"end": 9.745
+		},
+		{
+			"word": "to",
+			"start": 9.745,
+			"end": 9.87
+		},
+		{
+			"word": "keep",
+			"start": 9.87,
+			"end": 10.083
+		},
+		{
+			"word": "the",
+			"start": 10.083,
+			"end": 10.195
+		},
+		{
+			"word": "exercises",
+			"start": 10.195,
+			"end": 11.07
+		},
+		{
+			"word": "fast",
+			"start": 11.07,
+			"end": 11.608
+		},
+		{
+			"word": "and",
+			"start": 11.608,
+			"end": 11.745
+		},
+		{
+			"word": "manageable",
+			"start": 11.745,
+			"end": 12.458
+		},
+		{
+			"word": "for",
+			"start": 12.458,
+			"end": 12.62
+		},
+		{
+			"word": "learning",
+			"start": 12.62,
+			"end": 12.97
+		},
+		{
+			"word": "purposes.",
+			"start": 12.97,
+			"end": 13.945
+		},
+		{
+			"word": "We",
+			"start": 14.44,
+			"end": 14.54,
+			"paragraphBreak": true
+		},
+		{
+			"word": "then",
+			"start": 14.54,
+			"end": 14.765
+		},
+		{
+			"word": "display",
+			"start": 14.765,
+			"end": 15.24
+		},
+		{
+			"word": "one",
+			"start": 15.24,
+			"end": 15.378
+		},
+		{
+			"word": "of",
+			"start": 15.378,
+			"end": 15.452
+		},
+		{
+			"word": "the",
+			"start": 15.452,
+			"end": 15.552
+		},
+		{
+			"word": "chart",
+			"start": 15.552,
+			"end": 15.827
+		},
+		{
+			"word": "images",
+			"start": 15.827,
+			"end": 16.353
+		},
+		{
+			"word": "using",
+			"start": 16.353,
+			"end": 16.728
+		},
+		{
+			"word": "matplotlib",
+			"start": 16.728,
+			"end": 17.665,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "to",
+			"start": 17.665,
+			"end": 17.79
+		},
+		{
+			"word": "get",
+			"start": 17.79,
+			"end": 17.928
+		},
+		{
+			"word": "a",
+			"start": 17.928,
+			"end": 18.028
+		},
+		{
+			"word": "visual",
+			"start": 18.028,
+			"end": 18.428
+		},
+		{
+			"word": "sense",
+			"start": 18.428,
+			"end": 18.815
+		},
+		{
+			"word": "of",
+			"start": 18.815,
+			"end": 18.903
+		},
+		{
+			"word": "the",
+			"start": 18.903,
+			"end": 18.99
+		},
+		{
+			"word": "model's",
+			"start": 18.99,
+			"end": 19.39
+		},
+		{
+			"word": "input.",
+			"start": 19.39,
+			"end": 20.453
+		},
+		{
+			"word": "Additionally,",
+			"start": 20.453,
+			"end": 21.415
+		},
+		{
+			"word": "we",
+			"start": 21.415,
+			"end": 21.565
+		},
+		{
+			"word": "print",
+			"start": 21.565,
+			"end": 21.778
+		},
+		{
+			"word": "the",
+			"start": 21.778,
+			"end": 21.865
+		},
+		{
+			"word": "corresponding",
+			"start": 21.865,
+			"end": 22.653
+		},
+		{
+			"word": "query",
+			"start": 22.653,
+			"end": 23.153
+		},
+		{
+			"word": "and",
+			"start": 23.153,
+			"end": 23.29
+		},
+		{
+			"word": "label",
+			"start": 23.29,
+			"end": 23.99
+		},
+		{
+			"word": "so",
+			"start": 23.99,
+			"end": 24.165
+		},
+		{
+			"word": "you",
+			"start": 24.165,
+			"end": 24.265
+		},
+		{
+			"word": "can",
+			"start": 24.265,
+			"end": 24.49
+		},
+		{
+			"word": "fully",
+			"start": 24.49,
+			"end": 24.84
+		},
+		{
+			"word": "understand",
+			"start": 24.84,
+			"end": 25.403
+		},
+		{
+			"word": "the",
+			"start": 25.403,
+			"end": 25.49
+		},
+		{
+			"word": "dataset",
+			"start": 25.49,
+			"end": 25.99
+		},
+		{
+			"word": "structure",
+			"start": 25.99,
+			"end": 26.89
+		},
+		{
+			"word": "and",
+			"start": 26.89,
+			"end": 27.028
+		},
+		{
+			"word": "the",
+			"start": 27.028,
+			"end": 27.127
+		},
+		{
+			"word": "type",
+			"start": 27.127,
+			"end": 27.44
+		},
+		{
+			"word": "of",
+			"start": 27.44,
+			"end": 27.603
+		},
+		{
+			"word": "tasks",
+			"start": 27.603,
+			"end": 28.115
+		},
+		{
+			"word": "the",
+			"start": 28.115,
+			"end": 28.215
+		},
+		{
+			"word": "model",
+			"start": 28.215,
+			"end": 28.99
+		},
+		{
+			"word": "will",
+			"start": 29.66,
+			"end": 29.835
+		},
+		{
+			"word": "handle.",
+			"start": 29.835,
+			"end": 30.735
+		},
+		{
+			"word": "Interactive",
+			"start": 31.255,
+			"end": 31.842,
+			"paragraphBreak": true
+		},
+		{
+			"word": "example",
+			"start": 31.842,
+			"end": 32.58
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-from-datasets-import-loa-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "from",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " datasets ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "import",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " load_dataset",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-import-matplotlib-pyplot-1": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "import",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " matplotlib.pyplot ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "as",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " plt",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-2": {
+					"parts": {
+						"auto-line-2-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-2-empty"
+					]
+				},
+				"auto-train-dataset-eval-datas-3": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "train_dataset, eval_dataset ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " load_dataset(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"HuggingFaceM4/ChartQA\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ", ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "split",
+									"type": "default",
+									"color": "#FFAB70"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "[",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"train[:10%]\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ", ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"val[:10%]\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "])",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-example-train-dataset-1-4": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "example ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " train_dataset[",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "1",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "]",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-image-load-image-example-5": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "image ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " load_image(example[",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"image\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "])",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-6": {
+					"parts": {
+						"auto-line-6-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-6-empty"
+					]
+				},
+				"auto-print-example-query-7": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "print",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "(example[",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"query\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "])",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-print-example-label-0-8": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "print",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "(example[",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"label\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "][",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "0",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "])",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-from-datasets-import-loa-0",
+					"auto-import-matplotlib-pyplot-1",
+					"auto-line-2",
+					"auto-train-dataset-eval-datas-3",
+					"auto-example-train-dataset-1-4",
+					"auto-image-load-image-example-5",
+					"auto-line-6",
+					"auto-print-example-query-7",
+					"auto-print-example-label-0-8"
+				],
+				"state": {
+					"auto-from-datasets-import-loa-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-import-matplotlib-pyplot-1": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-2": {
+						"parts": {
+							"auto-line-2-empty": true
+						},
+						"entering": true
+					},
+					"auto-train-dataset-eval-datas-3": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-example-train-dataset-1-4": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-image-load-image-example-5": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-6": {
+						"parts": {
+							"auto-line-6-empty": true
+						},
+						"entering": true
+					},
+					"auto-print-example-query-7": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-print-example-label-0-8": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 81
+	},
+	"groupId": "hands-on-fine-tuning-vlms",
+	"groupTitle": "Hands-On Fine-Tuning VLMs",
+	"isFirstInGroup": false,
+	"audioFile": "hands-on-fine-tuning-vlms-06.5a61f62b.webm"
+}

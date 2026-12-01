@@ -1,0 +1,1231 @@
+{
+	"id": "direct-preference-optimization-dpo-03",
+	"title": "The DPO Loss Function",
+	"text": "The DPO Loss Function The core innovation of DPO lies in its loss function, which directly optimizes the policy (language model) using preference data: $$L_{DPO} = -\\mathbb{E} {(\\pi,r)\\sim D} \\left[\\log \\sigma\\left(\\beta \\log \\frac{\\pi \\theta(y_w|x)}{\\pi_{ref}(y_w|x)} - \\beta \\log \\frac{\\pi_\\theta(y_l|x)}{\\pi_{ref}(y_l|x)}\\right)\\right]$$ Where: π_θ is the model being trained π_ref is the reference model (usually the SFT model) y_w is the preferred (winning) response y_l is the rejected (losing) response β is a temperature parameter controlling optimization strength σ is the sigmoid function DPO Dataset Format DPO training requires preference datasets where each example contains: prompt. The input prompt or question. \"Explain quantum computing in simple terms\" chosen. The preferred response. \"Quantum computing uses quantum mechanics principles...\" rejected. The less preferred response. \"Quantum computing is very complex and hard to understand...\" The dataset can also include additional features to enhance training quality. It can include system prompts that provide instructions for the model's behavior. It can also incorporate multi-turn conversations that involve complex dialogues with preference annotations. Finally, it can contain metadata providing additional context like preference strength or annotator agreement. We can see an example of a DPO dataset below: Interactive example Tip High-quality preference datasets are crucial for successful DPO training. The preferences should be clear, consistent, and aligned with your target use case. Check out the HuggingFace preference datasets collection for examples.",
+	"code": "",
+	"resources": [
+		{
+			"label": "Interactive example",
+			"url": "https://huggingface.co/datasets/trl-lib/ultrafeedback_binarized/embed/viewer/default/train?row=0"
+		},
+		{
+			"label": "HuggingFace preference datasets collection",
+			"url": "https://huggingface.co/collections/argilla/preference-datasets-for-dpo-656f0ce6a00ad2dc33069478"
+		}
+	],
+	"contentHash": "80214dcb7a840e55",
+	"wordTimings": [
+		{
+			"word": "The",
+			"start": 0.275,
+			"end": 0.375,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "DPO",
+			"start": 0.375,
+			"end": 0.925,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Loss",
+			"start": 0.925,
+			"end": 1.2,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Function",
+			"start": 1.2,
+			"end": 1.9,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "The",
+			"start": 2.495,
+			"end": 2.608,
+			"paragraphBreak": true
+		},
+		{
+			"word": "core",
+			"start": 2.608,
+			"end": 2.858
+		},
+		{
+			"word": "innovation",
+			"start": 2.858,
+			"end": 3.42
+		},
+		{
+			"word": "of",
+			"start": 3.42,
+			"end": 3.583
+		},
+		{
+			"word": "DPO",
+			"start": 3.583,
+			"end": 4.345
+		},
+		{
+			"word": "lies",
+			"start": 4.345,
+			"end": 4.745
+		},
+		{
+			"word": "in",
+			"start": 4.745,
+			"end": 4.833
+		},
+		{
+			"word": "its",
+			"start": 4.833,
+			"end": 5.02
+		},
+		{
+			"word": "loss",
+			"start": 5.02,
+			"end": 5.345
+		},
+		{
+			"word": "function,",
+			"start": 5.345,
+			"end": 6.22
+		},
+		{
+			"word": "which",
+			"start": 6.22,
+			"end": 6.42
+		},
+		{
+			"word": "directly",
+			"start": 6.42,
+			"end": 7.008
+		},
+		{
+			"word": "optimizes",
+			"start": 7.008,
+			"end": 7.683
+		},
+		{
+			"word": "the",
+			"start": 7.683,
+			"end": 7.77
+		},
+		{
+			"word": "policy",
+			"start": 7.77,
+			"end": 8.545
+		},
+		{
+			"word": "(language",
+			"start": 8.545,
+			"end": 8.995
+		},
+		{
+			"word": "model)",
+			"start": 8.995,
+			"end": 9.733
+		},
+		{
+			"word": "using",
+			"start": 9.733,
+			"end": 10.095
+		},
+		{
+			"word": "preference",
+			"start": 10.095,
+			"end": 10.57
+		},
+		{
+			"word": "data:",
+			"start": 10.57,
+			"end": 11.37
+		},
+		{
+			"word": "$$L_{DPO}",
+			"start": 11.89,
+			"end": 12.715,
+			"paragraphBreak": true
+		},
+		{
+			"word": "=",
+			"start": 12.715,
+			"end": 13.09,
+			"suffix": ""
+		},
+		{
+			"word": "-\\mathbb{E}",
+			"start": 13.09,
+			"end": 14.453
+		},
+		{
+			"word": "{(\\pi,r)\\sim",
+			"start": 14.453,
+			"end": 16.39,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "D}",
+			"start": 16.39,
+			"end": 16.703,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "\\left[\\log",
+			"start": 16.703,
+			"end": 18.278,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "\\sigma\\left(\\beta",
+			"start": 18.278,
+			"end": 19.815,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "\\log",
+			"start": 19.815,
+			"end": 20.615,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "\\frac{\\pi",
+			"start": 20.615,
+			"end": 22.103,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "\\theta(y_w|x)}{\\pi_{ref}(y_w|x)}",
+			"start": 22.103,
+			"end": 26.103,
+			"suffix": ""
+		},
+		{
+			"word": "-",
+			"start": 26.103,
+			"end": 26.215
+		},
+		{
+			"word": "\\beta",
+			"start": 26.215,
+			"end": 27.04
+		},
+		{
+			"word": "\\log",
+			"start": 27.04,
+			"end": 27.865
+		},
+		{
+			"word": "\\frac{\\pi_\\theta(y_l|x)}{\\pi_{ref}(y_l|x)}\\right)\\right]$$",
+			"start": 27.947,
+			"end": 28.772
+		},
+		{
+			"word": "Where:",
+			"start": 36.41,
+			"end": 37.185,
+			"paragraphBreak": true
+		},
+		{
+			"word": "π_θ",
+			"start": 37.634,
+			"end": 37.721,
+			"style": {
+				"code": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "is",
+			"start": 37.73,
+			"end": 37.818
+		},
+		{
+			"word": "the",
+			"start": 37.818,
+			"end": 37.968
+		},
+		{
+			"word": "model",
+			"start": 37.968,
+			"end": 38.28
+		},
+		{
+			"word": "being",
+			"start": 38.28,
+			"end": 38.58
+		},
+		{
+			"word": "trained",
+			"start": 38.61,
+			"end": 38.91
+		},
+		{
+			"word": "π_ref",
+			"start": 39.85,
+			"end": 40.4,
+			"style": {
+				"code": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "is",
+			"start": 40.4,
+			"end": 40.538
+		},
+		{
+			"word": "the",
+			"start": 40.538,
+			"end": 40.625
+		},
+		{
+			"word": "reference",
+			"start": 40.625,
+			"end": 41.05
+		},
+		{
+			"word": "model",
+			"start": 41.05,
+			"end": 41.7
+		},
+		{
+			"word": "(usually",
+			"start": 41.7,
+			"end": 42.225
+		},
+		{
+			"word": "the",
+			"start": 42.225,
+			"end": 42.375
+		},
+		{
+			"word": "SFT",
+			"start": 42.375,
+			"end": 42.925
+		},
+		{
+			"word": "model)",
+			"start": 42.925,
+			"end": 43.725
+		},
+		{
+			"word": "y_w",
+			"start": 44.245,
+			"end": 44.845,
+			"style": {
+				"code": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "is",
+			"start": 44.845,
+			"end": 44.983
+		},
+		{
+			"word": "the",
+			"start": 44.983,
+			"end": 45.07
+		},
+		{
+			"word": "preferred",
+			"start": 45.07,
+			"end": 45.708
+		},
+		{
+			"word": "(winning)",
+			"start": 45.708,
+			"end": 46.12
+		},
+		{
+			"word": "response",
+			"start": 46.12,
+			"end": 46.945
+		},
+		{
+			"word": "y_l",
+			"start": 47.59,
+			"end": 48.14,
+			"style": {
+				"code": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "is",
+			"start": 48.14,
+			"end": 48.277
+		},
+		{
+			"word": "the",
+			"start": 48.277,
+			"end": 48.365
+		},
+		{
+			"word": "rejected",
+			"start": 48.365,
+			"end": 49.003
+		},
+		{
+			"word": "(losing)",
+			"start": 49.003,
+			"end": 49.478
+		},
+		{
+			"word": "response",
+			"start": 49.478,
+			"end": 50.265
+		},
+		{
+			"word": "β",
+			"start": 50.935,
+			"end": 51.323,
+			"style": {
+				"code": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "is",
+			"start": 51.323,
+			"end": 51.46
+		},
+		{
+			"word": "a",
+			"start": 51.46,
+			"end": 51.573
+		},
+		{
+			"word": "temperature",
+			"start": 51.573,
+			"end": 52.06
+		},
+		{
+			"word": "parameter",
+			"start": 52.06,
+			"end": 52.635
+		},
+		{
+			"word": "controlling",
+			"start": 52.635,
+			"end": 53.235
+		},
+		{
+			"word": "optimization",
+			"start": 53.235,
+			"end": 54.273
+		},
+		{
+			"word": "strength",
+			"start": 54.273,
+			"end": 54.96
+		},
+		{
+			"word": "σ",
+			"start": 55.68,
+			"end": 56.168,
+			"style": {
+				"code": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "is",
+			"start": 56.168,
+			"end": 56.317
+		},
+		{
+			"word": "the",
+			"start": 56.317,
+			"end": 56.442
+		},
+		{
+			"word": "sigmoid",
+			"start": 56.442,
+			"end": 56.855
+		},
+		{
+			"word": "function",
+			"start": 56.855,
+			"end": 57.58
+		},
+		{
+			"word": "DPO",
+			"start": 58.225,
+			"end": 58.775,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "Dataset",
+			"start": 58.775,
+			"end": 59.225,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Format",
+			"start": 59.225,
+			"end": 59.875,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "DPO",
+			"start": 60.52,
+			"end": 61.12,
+			"paragraphBreak": true
+		},
+		{
+			"word": "training",
+			"start": 61.12,
+			"end": 61.545
+		},
+		{
+			"word": "requires",
+			"start": 61.545,
+			"end": 62.07
+		},
+		{
+			"word": "preference",
+			"start": 62.07,
+			"end": 62.52
+		},
+		{
+			"word": "datasets",
+			"start": 62.52,
+			"end": 63.408
+		},
+		{
+			"word": "where",
+			"start": 63.408,
+			"end": 63.608
+		},
+		{
+			"word": "each",
+			"start": 63.608,
+			"end": 63.832
+		},
+		{
+			"word": "example",
+			"start": 63.832,
+			"end": 64.32
+		},
+		{
+			"word": "contains:",
+			"start": 64.32,
+			"end": 65.395
+		},
+		{
+			"word": "prompt.",
+			"start": 65.865,
+			"end": 66.34,
+			"style": {
+				"code": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "The",
+			"start": 66.34,
+			"end": 66.49
+		},
+		{
+			"word": "input",
+			"start": 66.49,
+			"end": 66.865
+		},
+		{
+			"word": "prompt",
+			"start": 66.865,
+			"end": 67.265
+		},
+		{
+			"word": "or",
+			"start": 67.265,
+			"end": 67.39
+		},
+		{
+			"word": "question.",
+			"start": 67.39,
+			"end": 68.315
+		},
+		{
+			"word": "\"Explain",
+			"start": 68.315,
+			"end": 68.89
+		},
+		{
+			"word": "quantum",
+			"start": 68.89,
+			"end": 69.315
+		},
+		{
+			"word": "computing",
+			"start": 69.315,
+			"end": 69.815
+		},
+		{
+			"word": "in",
+			"start": 69.815,
+			"end": 69.977
+		},
+		{
+			"word": "simple",
+			"start": 69.977,
+			"end": 70.315
+		},
+		{
+			"word": "terms\"",
+			"start": 70.315,
+			"end": 71.14
+		},
+		{
+			"word": "chosen.",
+			"start": 71.635,
+			"end": 72.335,
+			"style": {
+				"code": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "The",
+			"start": 72.335,
+			"end": 72.435
+		},
+		{
+			"word": "preferred",
+			"start": 72.435,
+			"end": 72.91
+		},
+		{
+			"word": "response.",
+			"start": 72.91,
+			"end": 73.96
+		},
+		{
+			"word": "\"Quantum",
+			"start": 73.96,
+			"end": 74.41
+		},
+		{
+			"word": "computing",
+			"start": 74.41,
+			"end": 74.96
+		},
+		{
+			"word": "uses",
+			"start": 74.96,
+			"end": 75.285
+		},
+		{
+			"word": "quantum",
+			"start": 75.285,
+			"end": 75.648
+		},
+		{
+			"word": "mechanics",
+			"start": 75.648,
+			"end": 76.135
+		},
+		{
+			"word": "principles...\"",
+			"start": 76.135,
+			"end": 77.135
+		},
+		{
+			"word": "rejected.",
+			"start": 77.63,
+			"end": 78.38,
+			"style": {
+				"code": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "The",
+			"start": 78.38,
+			"end": 78.505
+		},
+		{
+			"word": "less",
+			"start": 78.505,
+			"end": 78.73
+		},
+		{
+			"word": "preferred",
+			"start": 78.73,
+			"end": 79.205
+		},
+		{
+			"word": "response.",
+			"start": 79.205,
+			"end": 80.255
+		},
+		{
+			"word": "\"Quantum",
+			"start": 80.255,
+			"end": 80.68
+		},
+		{
+			"word": "computing",
+			"start": 80.68,
+			"end": 81.205
+		},
+		{
+			"word": "is",
+			"start": 81.205,
+			"end": 81.355
+		},
+		{
+			"word": "very",
+			"start": 81.355,
+			"end": 81.63
+		},
+		{
+			"word": "complex",
+			"start": 81.63,
+			"end": 82.28
+		},
+		{
+			"word": "and",
+			"start": 82.28,
+			"end": 82.418
+		},
+		{
+			"word": "hard",
+			"start": 82.418,
+			"end": 82.68
+		},
+		{
+			"word": "to",
+			"start": 82.68,
+			"end": 82.768
+		},
+		{
+			"word": "understand...\"",
+			"start": 82.768,
+			"end": 83.83
+		},
+		{
+			"word": "The",
+			"start": 84.325,
+			"end": 84.425,
+			"paragraphBreak": true
+		},
+		{
+			"word": "dataset",
+			"start": 84.425,
+			"end": 85.025
+		},
+		{
+			"word": "can",
+			"start": 85.025,
+			"end": 85.188
+		},
+		{
+			"word": "also",
+			"start": 85.188,
+			"end": 85.6
+		},
+		{
+			"word": "include",
+			"start": 85.6,
+			"end": 86.025
+		},
+		{
+			"word": "additional",
+			"start": 86.025,
+			"end": 86.538
+		},
+		{
+			"word": "features",
+			"start": 86.538,
+			"end": 87.238
+		},
+		{
+			"word": "to",
+			"start": 87.238,
+			"end": 87.4
+		},
+		{
+			"word": "enhance",
+			"start": 87.4,
+			"end": 87.913
+		},
+		{
+			"word": "training",
+			"start": 87.913,
+			"end": 88.3
+		},
+		{
+			"word": "quality.",
+			"start": 88.3,
+			"end": 89.35
+		},
+		{
+			"word": "It",
+			"start": 89.35,
+			"end": 89.5
+		},
+		{
+			"word": "can",
+			"start": 89.5,
+			"end": 89.613
+		},
+		{
+			"word": "include",
+			"start": 89.613,
+			"end": 90.063
+		},
+		{
+			"word": "system",
+			"start": 90.063,
+			"end": 90.425
+		},
+		{
+			"word": "prompts",
+			"start": 90.425,
+			"end": 91.087
+		},
+		{
+			"word": "that",
+			"start": 91.087,
+			"end": 91.25
+		},
+		{
+			"word": "provide",
+			"start": 91.25,
+			"end": 91.65
+		},
+		{
+			"word": "instructions",
+			"start": 91.65,
+			"end": 92.425
+		},
+		{
+			"word": "for",
+			"start": 92.425,
+			"end": 92.538
+		},
+		{
+			"word": "the",
+			"start": 92.538,
+			"end": 92.625
+		},
+		{
+			"word": "model's",
+			"start": 92.625,
+			"end": 93.025
+		},
+		{
+			"word": "behavior.",
+			"start": 93.025,
+			"end": 94.175
+		},
+		{
+			"word": "It",
+			"start": 94.175,
+			"end": 94.313
+		},
+		{
+			"word": "can",
+			"start": 94.313,
+			"end": 94.425
+		},
+		{
+			"word": "also",
+			"start": 94.425,
+			"end": 94.8
+		},
+		{
+			"word": "incorporate",
+			"start": 94.8,
+			"end": 95.513
+		},
+		{
+			"word": "multi-turn",
+			"start": 95.513,
+			"end": 96.15
+		},
+		{
+			"word": "conversations",
+			"start": 96.15,
+			"end": 97.313
+		},
+		{
+			"word": "that",
+			"start": 97.313,
+			"end": 97.475
+		},
+		{
+			"word": "involve",
+			"start": 97.475,
+			"end": 97.988
+		},
+		{
+			"word": "complex",
+			"start": 97.988,
+			"end": 98.575
+		},
+		{
+			"word": "dialogues",
+			"start": 98.575,
+			"end": 99.6
+		},
+		{
+			"word": "with",
+			"start": 100.17,
+			"end": 100.345
+		},
+		{
+			"word": "preference",
+			"start": 100.345,
+			"end": 100.82
+		},
+		{
+			"word": "annotations.",
+			"start": 100.82,
+			"end": 102.17
+		},
+		{
+			"word": "Finally,",
+			"start": 102.17,
+			"end": 102.995
+		},
+		{
+			"word": "it",
+			"start": 102.995,
+			"end": 103.12
+		},
+		{
+			"word": "can",
+			"start": 103.12,
+			"end": 103.27
+		},
+		{
+			"word": "contain",
+			"start": 103.27,
+			"end": 103.695
+		},
+		{
+			"word": "metadata",
+			"start": 103.695,
+			"end": 104.395
+		},
+		{
+			"word": "providing",
+			"start": 104.395,
+			"end": 104.895
+		},
+		{
+			"word": "additional",
+			"start": 104.895,
+			"end": 105.395
+		},
+		{
+			"word": "context",
+			"start": 105.395,
+			"end": 106.208
+		},
+		{
+			"word": "like",
+			"start": 106.208,
+			"end": 106.445
+		},
+		{
+			"word": "preference",
+			"start": 106.445,
+			"end": 106.87
+		},
+		{
+			"word": "strength",
+			"start": 106.87,
+			"end": 107.495
+		},
+		{
+			"word": "or",
+			"start": 107.495,
+			"end": 107.683
+		},
+		{
+			"word": "annotator",
+			"start": 107.683,
+			"end": 108.245
+		},
+		{
+			"word": "agreement.",
+			"start": 108.245,
+			"end": 109.145
+		},
+		{
+			"word": "We",
+			"start": 109.615,
+			"end": 109.715,
+			"paragraphBreak": true
+		},
+		{
+			"word": "can",
+			"start": 109.715,
+			"end": 109.928
+		},
+		{
+			"word": "see",
+			"start": 109.928,
+			"end": 110.128
+		},
+		{
+			"word": "an",
+			"start": 110.128,
+			"end": 110.203
+		},
+		{
+			"word": "example",
+			"start": 110.203,
+			"end": 110.902
+		},
+		{
+			"word": "of",
+			"start": 110.902,
+			"end": 111.003
+		},
+		{
+			"word": "a",
+			"start": 111.003,
+			"end": 111.102
+		},
+		{
+			"word": "DPO",
+			"start": 111.102,
+			"end": 111.665
+		},
+		{
+			"word": "dataset",
+			"start": 111.665,
+			"end": 112.14
+		},
+		{
+			"word": "below:",
+			"start": 112.14,
+			"end": 112.99
+		},
+		{
+			"word": "Interactive",
+			"start": 113.51,
+			"end": 114.098,
+			"paragraphBreak": true
+		},
+		{
+			"word": "example",
+			"start": 114.098,
+			"end": 114.835
+		},
+		{
+			"word": "Tip",
+			"start": 115.58,
+			"end": 116.03,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "High-quality",
+			"start": 116.775,
+			"end": 117.4,
+			"paragraphBreak": true
+		},
+		{
+			"word": "preference",
+			"start": 117.4,
+			"end": 117.875
+		},
+		{
+			"word": "datasets",
+			"start": 117.875,
+			"end": 118.425
+		},
+		{
+			"word": "are",
+			"start": 118.425,
+			"end": 118.563
+		},
+		{
+			"word": "crucial",
+			"start": 118.563,
+			"end": 119.075
+		},
+		{
+			"word": "for",
+			"start": 119.075,
+			"end": 119.225
+		},
+		{
+			"word": "successful",
+			"start": 119.225,
+			"end": 119.863
+		},
+		{
+			"word": "DPO",
+			"start": 119.863,
+			"end": 120.4
+		},
+		{
+			"word": "training.",
+			"start": 120.4,
+			"end": 121.375
+		},
+		{
+			"word": "The",
+			"start": 121.375,
+			"end": 121.475
+		},
+		{
+			"word": "preferences",
+			"start": 121.475,
+			"end": 122.2
+		},
+		{
+			"word": "should",
+			"start": 122.2,
+			"end": 122.338
+		},
+		{
+			"word": "be",
+			"start": 122.338,
+			"end": 122.5
+		},
+		{
+			"word": "clear,",
+			"start": 122.5,
+			"end": 123.2
+		},
+		{
+			"word": "consistent,",
+			"start": 123.2,
+			"end": 124.275
+		},
+		{
+			"word": "and",
+			"start": 124.275,
+			"end": 124.4
+		},
+		{
+			"word": "aligned",
+			"start": 124.4,
+			"end": 124.925
+		},
+		{
+			"word": "with",
+			"start": 124.925,
+			"end": 125.063
+		},
+		{
+			"word": "your",
+			"start": 125.063,
+			"end": 125.175
+		},
+		{
+			"word": "target",
+			"start": 125.175,
+			"end": 125.55
+		},
+		{
+			"word": "use",
+			"start": 125.55,
+			"end": 125.775
+		},
+		{
+			"word": "case.",
+			"start": 125.775,
+			"end": 126.725
+		},
+		{
+			"word": "Check",
+			"start": 126.725,
+			"end": 127
+		},
+		{
+			"word": "out",
+			"start": 127,
+			"end": 127.488
+		},
+		{
+			"word": "the",
+			"start": 127.488,
+			"end": 127.6
+		},
+		{
+			"word": "HuggingFace",
+			"start": 127.6,
+			"end": 128.175
+		},
+		{
+			"word": "preference",
+			"start": 128.175,
+			"end": 128.762
+		},
+		{
+			"word": "datasets",
+			"start": 128.762,
+			"end": 129.375
+		},
+		{
+			"word": "collection",
+			"start": 129.375,
+			"end": 129.975
+		},
+		{
+			"word": "for",
+			"start": 129.975,
+			"end": 130.125
+		},
+		{
+			"word": "examples.",
+			"start": 130.125,
+			"end": 131.2
+		}
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 221
+	},
+	"groupId": "direct-preference-optimization-dpo",
+	"groupTitle": "Direct Preference Optimization (DPO)",
+	"isFirstInGroup": false,
+	"audioFile": "direct-preference-optimization-dpo-03.ba7f0f4f.webm"
+}

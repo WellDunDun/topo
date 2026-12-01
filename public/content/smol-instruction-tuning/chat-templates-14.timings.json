@@ -1,0 +1,637 @@
+{
+	"wordTimings": [
+		{
+			"index": 0,
+			"word": "The",
+			"start": 0.275,
+			"end": 0.35
+		},
+		{
+			"index": 1,
+			"word": "generation",
+			"start": 0.35,
+			"end": 1.038
+		},
+		{
+			"index": 2,
+			"word": "prompt",
+			"start": 1.038,
+			"end": 1.4
+		},
+		{
+			"index": 3,
+			"word": "ensures",
+			"start": 1.4,
+			"end": 2.025
+		},
+		{
+			"index": 4,
+			"word": "that",
+			"start": 2.025,
+			"end": 2.3
+		},
+		{
+			"index": 5,
+			"word": "when",
+			"start": 2.3,
+			"end": 2.438
+		},
+		{
+			"index": 6,
+			"word": "the",
+			"start": 2.438,
+			"end": 2.525
+		},
+		{
+			"index": 7,
+			"word": "model",
+			"start": 2.525,
+			"end": 2.913
+		},
+		{
+			"index": 8,
+			"word": "generates",
+			"start": 2.913,
+			"end": 3.463
+		},
+		{
+			"index": 9,
+			"word": "text,",
+			"start": 3.463,
+			"end": 4.325
+		},
+		{
+			"index": 10,
+			"word": "it",
+			"start": 4.325,
+			"end": 4.413
+		},
+		{
+			"index": 11,
+			"word": "will",
+			"start": 4.413,
+			"end": 4.55
+		},
+		{
+			"index": 12,
+			"word": "write",
+			"start": 4.55,
+			"end": 4.738
+		},
+		{
+			"index": 13,
+			"word": "a",
+			"start": 4.738,
+			"end": 4.813
+		},
+		{
+			"index": 14,
+			"word": "bot",
+			"start": 4.813,
+			"end": 5.1
+		},
+		{
+			"index": 15,
+			"word": "response",
+			"start": 5.1,
+			"end": 5.938
+		},
+		{
+			"index": 16,
+			"word": "instead",
+			"start": 5.938,
+			"end": 6.288
+		},
+		{
+			"index": 17,
+			"word": "of",
+			"start": 6.288,
+			"end": 6.375
+		},
+		{
+			"index": 18,
+			"word": "doing",
+			"start": 6.375,
+			"end": 6.675
+		},
+		{
+			"index": 19,
+			"word": "something",
+			"start": 6.675,
+			"end": 7
+		},
+		{
+			"index": 20,
+			"word": "unexpected",
+			"start": 7,
+			"end": 7.963
+		},
+		{
+			"index": 21,
+			"word": "like",
+			"start": 7.963,
+			"end": 8.2
+		},
+		{
+			"index": 22,
+			"word": "continuing",
+			"start": 8.2,
+			"end": 8.838
+		},
+		{
+			"index": 23,
+			"word": "the",
+			"start": 8.838,
+			"end": 8.925
+		},
+		{
+			"index": 24,
+			"word": "user's",
+			"start": 8.925,
+			"end": 9.3
+		},
+		{
+			"index": 25,
+			"word": "message.",
+			"start": 9.3,
+			"end": 10.175
+		},
+		{
+			"index": 26,
+			"word": "When",
+			"start": 10.67,
+			"end": 10.82
+		},
+		{
+			"index": 27,
+			"word": "to",
+			"start": 10.82,
+			"end": 10.92
+		},
+		{
+			"index": 28,
+			"word": "Use",
+			"start": 10.92,
+			"end": 11.145
+		},
+		{
+			"index": 29,
+			"word": "Generation",
+			"start": 11.145,
+			"end": 11.695
+		},
+		{
+			"index": 30,
+			"word": "Prompts",
+			"start": 11.695,
+			"end": 12.37
+		},
+		{
+			"index": 31,
+			"word": "For",
+			"start": 12.99,
+			"end": 13.14
+		},
+		{
+			"index": 32,
+			"word": "inference:",
+			"start": 13.14,
+			"end": 14.14
+		},
+		{
+			"index": 33,
+			"word": "Use",
+			"start": 14.14,
+			"end": 14.528
+		},
+		{
+			"index": 34,
+			"word": "add_generation_prompt=True",
+			"start": 14.528,
+			"end": 16.94
+		},
+		{
+			"index": 35,
+			"word": "when",
+			"start": 16.94,
+			"end": 17.103
+		},
+		{
+			"index": 36,
+			"word": "you",
+			"start": 17.103,
+			"end": 17.19
+		},
+		{
+			"index": 37,
+			"word": "want",
+			"start": 17.19,
+			"end": 17.377
+		},
+		{
+			"index": 38,
+			"word": "the",
+			"start": 17.377,
+			"end": 17.465
+		},
+		{
+			"index": 39,
+			"word": "model",
+			"start": 17.465,
+			"end": 17.815
+		},
+		{
+			"index": 40,
+			"word": "to",
+			"start": 17.815,
+			"end": 17.953
+		},
+		{
+			"index": 41,
+			"word": "generate",
+			"start": 17.953,
+			"end": 18.403
+		},
+		{
+			"index": 42,
+			"word": "a",
+			"start": 18.403,
+			"end": 18.453
+		},
+		{
+			"index": 43,
+			"word": "response.",
+			"start": 18.453,
+			"end": 19.465
+		},
+		{
+			"index": 44,
+			"word": "For",
+			"start": 19.96,
+			"end": 20.085
+		},
+		{
+			"index": 45,
+			"word": "training:",
+			"start": 20.085,
+			"end": 21.135
+		},
+		{
+			"index": 46,
+			"word": "Use",
+			"start": 21.135,
+			"end": 21.535
+		},
+		{
+			"index": 47,
+			"word": "add_generation_prompt=False",
+			"start": 21.535,
+			"end": 23.898
+		},
+		{
+			"index": 48,
+			"word": "when",
+			"start": 23.898,
+			"end": 24.035
+		},
+		{
+			"index": 49,
+			"word": "preparing",
+			"start": 24.035,
+			"end": 24.585
+		},
+		{
+			"index": 50,
+			"word": "training",
+			"start": 24.585,
+			"end": 24.96
+		},
+		{
+			"index": 51,
+			"word": "data",
+			"start": 24.96,
+			"end": 25.447
+		},
+		{
+			"index": 52,
+			"word": "with",
+			"start": 25.447,
+			"end": 25.635
+		},
+		{
+			"index": 53,
+			"word": "complete",
+			"start": 25.635,
+			"end": 26.06
+		},
+		{
+			"index": 54,
+			"word": "conversations.",
+			"start": 26.06,
+			"end": 27.31
+		},
+		{
+			"index": 55,
+			"word": "For",
+			"start": 27.805,
+			"end": 27.93
+		},
+		{
+			"index": 56,
+			"word": "evaluation:",
+			"start": 27.93,
+			"end": 29.23
+		},
+		{
+			"index": 57,
+			"word": "Use",
+			"start": 29.23,
+			"end": 29.568
+		},
+		{
+			"index": 58,
+			"word": "add_generation_prompt=True",
+			"start": 29.568,
+			"end": 31.63
+		},
+		{
+			"index": 59,
+			"word": "to",
+			"start": 31.63,
+			"end": 31.755
+		},
+		{
+			"index": 60,
+			"word": "test",
+			"start": 31.755,
+			"end": 32.093
+		},
+		{
+			"index": 61,
+			"word": "model",
+			"start": 32.093,
+			"end": 32.443
+		},
+		{
+			"index": 62,
+			"word": "responses.",
+			"start": 32.443,
+			"end": 33.555
+		},
+		{
+			"index": 63,
+			"word": "Continuing",
+			"start": 34.05,
+			"end": 34.637
+		},
+		{
+			"index": 64,
+			"word": "Final",
+			"start": 34.637,
+			"end": 34.988
+		},
+		{
+			"index": 65,
+			"word": "Messages:",
+			"start": 34.988,
+			"end": 35.863
+		},
+		{
+			"index": 66,
+			"word": "Advanced",
+			"start": 35.863,
+			"end": 36.363
+		},
+		{
+			"index": 67,
+			"word": "Response",
+			"start": 36.363,
+			"end": 36.85
+		},
+		{
+			"index": 68,
+			"word": "Control",
+			"start": 36.85,
+			"end": 37.65
+		},
+		{
+			"index": 69,
+			"word": "The",
+			"start": 38.27,
+			"end": 38.345
+		},
+		{
+			"index": 70,
+			"word": "continue_final_message",
+			"start": 38.345,
+			"end": 39.595
+		},
+		{
+			"index": 71,
+			"word": "parameter",
+			"start": 39.595,
+			"end": 40.483
+		},
+		{
+			"index": 72,
+			"word": "allows",
+			"start": 40.483,
+			"end": 40.97
+		},
+		{
+			"index": 73,
+			"word": "you",
+			"start": 40.97,
+			"end": 41.12
+		},
+		{
+			"index": 74,
+			"word": "to",
+			"start": 41.12,
+			"end": 41.22
+		},
+		{
+			"index": 75,
+			"word": "make",
+			"start": 41.22,
+			"end": 41.445
+		},
+		{
+			"index": 76,
+			"word": "the",
+			"start": 41.445,
+			"end": 41.545
+		},
+		{
+			"index": 77,
+			"word": "model",
+			"start": 41.545,
+			"end": 41.92
+		},
+		{
+			"index": 78,
+			"word": "continue",
+			"start": 41.92,
+			"end": 42.395
+		},
+		{
+			"index": 79,
+			"word": "the",
+			"start": 42.395,
+			"end": 42.52
+		},
+		{
+			"index": 80,
+			"word": "last",
+			"start": 42.52,
+			"end": 42.895
+		},
+		{
+			"index": 81,
+			"word": "message",
+			"start": 42.895,
+			"end": 43.433
+		},
+		{
+			"index": 82,
+			"word": "in",
+			"start": 43.433,
+			"end": 43.533
+		},
+		{
+			"index": 83,
+			"word": "a",
+			"start": 43.533,
+			"end": 43.595
+		},
+		{
+			"index": 84,
+			"word": "conversation",
+			"start": 43.595,
+			"end": 44.695
+		},
+		{
+			"index": 85,
+			"word": "instead",
+			"start": 44.695,
+			"end": 45.058
+		},
+		{
+			"index": 86,
+			"word": "of",
+			"start": 45.058,
+			"end": 45.183
+		},
+		{
+			"index": 87,
+			"word": "starting",
+			"start": 45.183,
+			"end": 45.595
+		},
+		{
+			"index": 88,
+			"word": "a",
+			"start": 45.595,
+			"end": 45.67
+		},
+		{
+			"index": 89,
+			"word": "new",
+			"start": 45.67,
+			"end": 45.845
+		},
+		{
+			"index": 90,
+			"word": "one.",
+			"start": 45.845,
+			"end": 46.795
+		},
+		{
+			"index": 91,
+			"word": "This",
+			"start": 46.795,
+			"end": 47.12
+		},
+		{
+			"index": 92,
+			"word": "is",
+			"start": 47.12,
+			"end": 47.27
+		},
+		{
+			"index": 93,
+			"word": "particularly",
+			"start": 47.27,
+			"end": 47.983
+		},
+		{
+			"index": 94,
+			"word": "useful",
+			"start": 47.983,
+			"end": 48.583
+		},
+		{
+			"index": 95,
+			"word": "for",
+			"start": 48.583,
+			"end": 48.795
+		},
+		{
+			"index": 96,
+			"word": "\"prefilling\"",
+			"start": 48.795,
+			"end": 49.545
+		},
+		{
+			"index": 97,
+			"word": "responses",
+			"start": 49.545,
+			"end": 50.57
+		},
+		{
+			"index": 98,
+			"word": "or",
+			"start": 50.57,
+			"end": 50.77
+		},
+		{
+			"index": 99,
+			"word": "ensuring",
+			"start": 50.77,
+			"end": 51.345
+		},
+		{
+			"index": 100,
+			"word": "specific",
+			"start": 51.345,
+			"end": 51.845
+		},
+		{
+			"index": 101,
+			"word": "output",
+			"start": 51.845,
+			"end": 52.245
+		},
+		{
+			"index": 102,
+			"word": "formats.",
+			"start": 52.245,
+			"end": 53.22
+		},
+		{
+			"index": 103,
+			"word": "Basic",
+			"start": 53.79,
+			"end": 54.165
+		},
+		{
+			"index": 104,
+			"word": "Example",
+			"start": 54.165,
+			"end": 54.94
+		}
+	],
+	"textHash": "18fddc44e23a9e78",
+	"wordCount": 105,
+	"source": "generated"
+}

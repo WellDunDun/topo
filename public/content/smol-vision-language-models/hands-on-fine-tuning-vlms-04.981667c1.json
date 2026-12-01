@@ -1,0 +1,419 @@
+{
+	"id": "hands-on-fine-tuning-vlms-04",
+	"title": "2. Authenticate with Hugging Face",
+	"text": "2. Authenticate with Hugging Face To work with private models or to push your fine-tuned model to the Hub (as we'll do in this exercise), you need to authenticate with your Hugging Face account. Tip You can create and copy your access token from the Hugging Face tokens page in your profile.",
+	"code": "from huggingface_hub import login\nlogin()",
+	"resources": [
+		{
+			"label": "Hugging Face tokens page",
+			"url": "https://huggingface.co/settings/tokens"
+		}
+	],
+	"contentHash": "eee6c3127e6519e6",
+	"wordTimings": [
+		{
+			"word": "2.",
+			"start": 0.275,
+			"end": 0.713,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Authenticate",
+			"start": 0.713,
+			"end": 1.288,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "with",
+			"start": 1.288,
+			"end": 1.4,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Hugging",
+			"start": 1.4,
+			"end": 1.725,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Face",
+			"start": 1.725,
+			"end": 2.35,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "To",
+			"start": 2.97,
+			"end": 3.095,
+			"paragraphBreak": true
+		},
+		{
+			"word": "work",
+			"start": 3.095,
+			"end": 3.358
+		},
+		{
+			"word": "with",
+			"start": 3.358,
+			"end": 3.52
+		},
+		{
+			"word": "private",
+			"start": 3.52,
+			"end": 3.895
+		},
+		{
+			"word": "models",
+			"start": 3.895,
+			"end": 4.595
+		},
+		{
+			"word": "or",
+			"start": 4.595,
+			"end": 4.795
+		},
+		{
+			"word": "to",
+			"start": 4.795,
+			"end": 4.92
+		},
+		{
+			"word": "push",
+			"start": 4.92,
+			"end": 5.158,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "your",
+			"start": 5.158,
+			"end": 5.32,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "fine-tuned",
+			"start": 5.32,
+			"end": 6.045,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "model",
+			"start": 6.045,
+			"end": 6.395,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "to",
+			"start": 6.395,
+			"end": 6.483,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "the",
+			"start": 6.483,
+			"end": 6.57,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Hub",
+			"start": 6.57,
+			"end": 7.245,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "(as",
+			"start": 7.245,
+			"end": 7.545
+		},
+		{
+			"word": "we'll",
+			"start": 7.545,
+			"end": 7.72
+		},
+		{
+			"word": "do",
+			"start": 7.72,
+			"end": 7.945
+		},
+		{
+			"word": "in",
+			"start": 7.945,
+			"end": 8.057
+		},
+		{
+			"word": "this",
+			"start": 8.057,
+			"end": 8.22
+		},
+		{
+			"word": "exercise),",
+			"start": 8.22,
+			"end": 9.47
+		},
+		{
+			"word": "you",
+			"start": 9.47,
+			"end": 9.57
+		},
+		{
+			"word": "need",
+			"start": 9.57,
+			"end": 9.77
+		},
+		{
+			"word": "to",
+			"start": 9.77,
+			"end": 9.908
+		},
+		{
+			"word": "authenticate",
+			"start": 9.908,
+			"end": 10.62
+		},
+		{
+			"word": "with",
+			"start": 10.62,
+			"end": 10.758
+		},
+		{
+			"word": "your",
+			"start": 10.758,
+			"end": 10.895
+		},
+		{
+			"word": "Hugging",
+			"start": 10.895,
+			"end": 11.245
+		},
+		{
+			"word": "Face",
+			"start": 11.245,
+			"end": 11.545
+		},
+		{
+			"word": "account.",
+			"start": 11.545,
+			"end": 12.42
+		},
+		{
+			"word": "Tip",
+			"start": 13.015,
+			"end": 13.465,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "You",
+			"start": 14.21,
+			"end": 14.31,
+			"paragraphBreak": true
+		},
+		{
+			"word": "can",
+			"start": 14.31,
+			"end": 14.523
+		},
+		{
+			"word": "create",
+			"start": 14.523,
+			"end": 14.985
+		},
+		{
+			"word": "and",
+			"start": 14.985,
+			"end": 15.11
+		},
+		{
+			"word": "copy",
+			"start": 15.11,
+			"end": 15.423
+		},
+		{
+			"word": "your",
+			"start": 15.423,
+			"end": 15.573
+		},
+		{
+			"word": "access",
+			"start": 15.573,
+			"end": 16.273
+		},
+		{
+			"word": "token",
+			"start": 16.273,
+			"end": 16.61
+		},
+		{
+			"word": "from",
+			"start": 16.61,
+			"end": 16.748
+		},
+		{
+			"word": "the",
+			"start": 16.748,
+			"end": 16.835
+		},
+		{
+			"word": "Hugging",
+			"start": 16.835,
+			"end": 17.198
+		},
+		{
+			"word": "Face",
+			"start": 17.198,
+			"end": 17.91
+		},
+		{
+			"word": "tokens",
+			"start": 17.91,
+			"end": 18.348
+		},
+		{
+			"word": "page",
+			"start": 18.348,
+			"end": 18.723
+		},
+		{
+			"word": "in",
+			"start": 18.723,
+			"end": 18.798
+		},
+		{
+			"word": "your",
+			"start": 18.798,
+			"end": 18.91
+		},
+		{
+			"word": "profile.",
+			"start": 18.91,
+			"end": 19.86
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-from-huggingface-hub-imp-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "from",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " huggingface_hub ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "import",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " login",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-login-1": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "login()",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-from-huggingface-hub-imp-0",
+					"auto-login-1"
+				],
+				"state": {
+					"auto-from-huggingface-hub-imp-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-login-1": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 52
+	},
+	"groupId": "hands-on-fine-tuning-vlms",
+	"groupTitle": "Hands-On Fine-Tuning VLMs",
+	"isFirstInGroup": false,
+	"audioFile": "hands-on-fine-tuning-vlms-04.180725f0.webm"
+}

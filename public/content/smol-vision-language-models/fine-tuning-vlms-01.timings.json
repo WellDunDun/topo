@@ -1,0 +1,1129 @@
+{
+	"wordTimings": [
+		{
+			"index": 0,
+			"word": "Fine-Tuning",
+			"start": 0.3,
+			"end": 0.875
+		},
+		{
+			"index": 1,
+			"word": "VLMs",
+			"start": 0.875,
+			"end": 1.75
+		},
+		{
+			"index": 2,
+			"word": "In",
+			"start": 2.445,
+			"end": 2.545
+		},
+		{
+			"index": 3,
+			"word": "Unit",
+			"start": 2.545,
+			"end": 2.795
+		},
+		{
+			"index": 4,
+			"word": "1,",
+			"start": 2.795,
+			"end": 3.395
+		},
+		{
+			"index": 5,
+			"word": "we",
+			"start": 3.395,
+			"end": 3.545
+		},
+		{
+			"index": 6,
+			"word": "explored",
+			"start": 3.545,
+			"end": 4.095
+		},
+		{
+			"index": 7,
+			"word": "supervised",
+			"start": 4.095,
+			"end": 4.795
+		},
+		{
+			"index": 8,
+			"word": "fine-tuning",
+			"start": 4.795,
+			"end": 5.47
+		},
+		{
+			"index": 9,
+			"word": "on",
+			"start": 5.47,
+			"end": 5.658
+		},
+		{
+			"index": 10,
+			"word": "LLMs,",
+			"start": 5.658,
+			"end": 6.745
+		},
+		{
+			"index": 11,
+			"word": "including",
+			"start": 6.745,
+			"end": 7.245
+		},
+		{
+			"index": 12,
+			"word": "efficient",
+			"start": 7.245,
+			"end": 7.695
+		},
+		{
+			"index": 13,
+			"word": "strategies",
+			"start": 7.695,
+			"end": 8.345
+		},
+		{
+			"index": 14,
+			"word": "using",
+			"start": 8.345,
+			"end": 8.708
+		},
+		{
+			"index": 15,
+			"word": "TRL.",
+			"start": 8.708,
+			"end": 10.045
+		},
+		{
+			"index": 16,
+			"word": "In",
+			"start": 10.045,
+			"end": 10.195
+		},
+		{
+			"index": 17,
+			"word": "this",
+			"start": 10.195,
+			"end": 10.37
+		},
+		{
+			"index": 18,
+			"word": "section,",
+			"start": 10.37,
+			"end": 11.07
+		},
+		{
+			"index": 19,
+			"word": "we",
+			"start": 11.07,
+			"end": 11.22
+		},
+		{
+			"index": 20,
+			"word": "adapt",
+			"start": 11.22,
+			"end": 11.595
+		},
+		{
+			"index": 21,
+			"word": "these",
+			"start": 11.595,
+			"end": 11.82
+		},
+		{
+			"index": 22,
+			"word": "techniques",
+			"start": 11.82,
+			"end": 12.395
+		},
+		{
+			"index": 23,
+			"word": "for",
+			"start": 12.395,
+			"end": 12.545
+		},
+		{
+			"index": 24,
+			"word": "Vision",
+			"start": 12.545,
+			"end": 12.87
+		},
+		{
+			"index": 25,
+			"word": "Language",
+			"start": 12.87,
+			"end": 13.22
+		},
+		{
+			"index": 26,
+			"word": "Models",
+			"start": 13.22,
+			"end": 14.008
+		},
+		{
+			"index": 27,
+			"word": "(VLMs),",
+			"start": 14.008,
+			"end": 15.258
+		},
+		{
+			"index": 28,
+			"word": "focusing",
+			"start": 15.258,
+			"end": 15.708
+		},
+		{
+			"index": 29,
+			"word": "on",
+			"start": 15.708,
+			"end": 15.82
+		},
+		{
+			"index": 30,
+			"word": "efficiency",
+			"start": 15.82,
+			"end": 16.558
+		},
+		{
+			"index": 31,
+			"word": "and",
+			"start": 16.558,
+			"end": 16.708
+		},
+		{
+			"index": 32,
+			"word": "task-specific",
+			"start": 16.708,
+			"end": 17.545
+		},
+		{
+			"index": 33,
+			"word": "performance.",
+			"start": 17.545,
+			"end": 18.57
+		},
+		{
+			"index": 34,
+			"word": "Key",
+			"start": 19.09,
+			"end": 19.29
+		},
+		{
+			"index": 35,
+			"word": "Efficiency",
+			"start": 19.29,
+			"end": 19.79
+		},
+		{
+			"index": 36,
+			"word": "Techniques",
+			"start": 19.79,
+			"end": 20.59
+		},
+		{
+			"index": 37,
+			"word": "When",
+			"start": 21.185,
+			"end": 21.373
+		},
+		{
+			"index": 38,
+			"word": "fine-tuning",
+			"start": 21.373,
+			"end": 22.06
+		},
+		{
+			"index": 39,
+			"word": "VLMs,",
+			"start": 22.06,
+			"end": 23.123
+		},
+		{
+			"index": 40,
+			"word": "memory",
+			"start": 23.123,
+			"end": 23.585
+		},
+		{
+			"index": 41,
+			"word": "and",
+			"start": 23.585,
+			"end": 23.71
+		},
+		{
+			"index": 42,
+			"word": "computation",
+			"start": 23.71,
+			"end": 24.535
+		},
+		{
+			"index": 43,
+			"word": "can",
+			"start": 24.535,
+			"end": 24.71
+		},
+		{
+			"index": 44,
+			"word": "quickly",
+			"start": 24.71,
+			"end": 25.06
+		},
+		{
+			"index": 45,
+			"word": "become",
+			"start": 25.06,
+			"end": 25.398
+		},
+		{
+			"index": 46,
+			"word": "a",
+			"start": 25.398,
+			"end": 25.46
+		},
+		{
+			"index": 47,
+			"word": "bottleneck.",
+			"start": 25.46,
+			"end": 26.548
+		},
+		{
+			"index": 48,
+			"word": "Here",
+			"start": 26.548,
+			"end": 26.748
+		},
+		{
+			"index": 49,
+			"word": "are",
+			"start": 26.748,
+			"end": 26.822
+		},
+		{
+			"index": 50,
+			"word": "the",
+			"start": 26.822,
+			"end": 26.91
+		},
+		{
+			"index": 51,
+			"word": "main",
+			"start": 26.91,
+			"end": 27.21
+		},
+		{
+			"index": 52,
+			"word": "strategies:",
+			"start": 27.21,
+			"end": 28.335
+		},
+		{
+			"index": 53,
+			"word": "Quantization",
+			"start": 28.88,
+			"end": 29.93
+		},
+		{
+			"index": 54,
+			"word": "Quantization",
+			"start": 30.575,
+			"end": 31.613
+		},
+		{
+			"index": 55,
+			"word": "reduces",
+			"start": 31.613,
+			"end": 32.2
+		},
+		{
+			"index": 56,
+			"word": "the",
+			"start": 32.2,
+			"end": 32.3
+		},
+		{
+			"index": 57,
+			"word": "precision",
+			"start": 32.3,
+			"end": 32.875
+		},
+		{
+			"index": 58,
+			"word": "of",
+			"start": 32.875,
+			"end": 33.038
+		},
+		{
+			"index": 59,
+			"word": "model",
+			"start": 33.038,
+			"end": 33.425
+		},
+		{
+			"index": 60,
+			"word": "weights",
+			"start": 33.425,
+			"end": 33.775
+		},
+		{
+			"index": 61,
+			"word": "and",
+			"start": 33.775,
+			"end": 33.9
+		},
+		{
+			"index": 62,
+			"word": "activations,",
+			"start": 33.9,
+			"end": 35.213
+		},
+		{
+			"index": 63,
+			"word": "lowering",
+			"start": 35.213,
+			"end": 35.675
+		},
+		{
+			"index": 64,
+			"word": "memory",
+			"start": 35.675,
+			"end": 36.075
+		},
+		{
+			"index": 65,
+			"word": "usage",
+			"start": 36.075,
+			"end": 36.663
+		},
+		{
+			"index": 66,
+			"word": "and",
+			"start": 36.663,
+			"end": 36.813
+		},
+		{
+			"index": 67,
+			"word": "speeding",
+			"start": 36.813,
+			"end": 37.213
+		},
+		{
+			"index": 68,
+			"word": "up",
+			"start": 37.213,
+			"end": 37.35
+		},
+		{
+			"index": 69,
+			"word": "computation.",
+			"start": 37.35,
+			"end": 38.55
+		},
+		{
+			"index": 70,
+			"word": "bfloat16",
+			"start": 39.045,
+			"end": 40.12
+		},
+		{
+			"index": 71,
+			"word": "/",
+			"start": 40.12,
+			"end": 40.545
+		},
+		{
+			"index": 72,
+			"word": "float16",
+			"start": 40.545,
+			"end": 41.695
+		},
+		{
+			"index": 73,
+			"word": "halves",
+			"start": 41.695,
+			"end": 42.058
+		},
+		{
+			"index": 74,
+			"word": "memory",
+			"start": 42.058,
+			"end": 42.445
+		},
+		{
+			"index": 75,
+			"word": "requirements",
+			"start": 42.445,
+			"end": 43.12
+		},
+		{
+			"index": 76,
+			"word": "while",
+			"start": 43.12,
+			"end": 43.32
+		},
+		{
+			"index": 77,
+			"word": "maintaining",
+			"start": 43.32,
+			"end": 43.958
+		},
+		{
+			"index": 78,
+			"word": "accuracy.",
+			"start": 43.958,
+			"end": 44.945
+		},
+		{
+			"index": 79,
+			"word": "8-bit",
+			"start": 45.465,
+			"end": 45.928
+		},
+		{
+			"index": 80,
+			"word": "/",
+			"start": 45.928,
+			"end": 46.415
+		},
+		{
+			"index": 81,
+			"word": "4-bit",
+			"start": 46.415,
+			"end": 46.865
+		},
+		{
+			"index": 82,
+			"word": "quantization",
+			"start": 46.865,
+			"end": 47.703
+		},
+		{
+			"index": 83,
+			"word": "reduces",
+			"start": 47.703,
+			"end": 48.265
+		},
+		{
+			"index": 84,
+			"word": "memory",
+			"start": 48.265,
+			"end": 48.652
+		},
+		{
+			"index": 85,
+			"word": "further,",
+			"start": 48.652,
+			"end": 49.39
+		},
+		{
+			"index": 86,
+			"word": "with",
+			"start": 49.39,
+			"end": 49.603
+		},
+		{
+			"index": 87,
+			"word": "minor",
+			"start": 49.603,
+			"end": 49.99
+		},
+		{
+			"index": 88,
+			"word": "performance",
+			"start": 49.99,
+			"end": 50.54
+		},
+		{
+			"index": 89,
+			"word": "trade-offs.",
+			"start": 50.54,
+			"end": 51.515
+		},
+		{
+			"index": 90,
+			"word": "⚠️",
+			"start": 52.01,
+			"end": 52.01
+		},
+		{
+			"index": 91,
+			"word": "Especially",
+			"start": 52.01,
+			"end": 52.585
+		},
+		{
+			"index": 92,
+			"word": "relevant",
+			"start": 52.585,
+			"end": 53.01
+		},
+		{
+			"index": 93,
+			"word": "for",
+			"start": 53.01,
+			"end": 53.135
+		},
+		{
+			"index": 94,
+			"word": "VLMs,",
+			"start": 53.135,
+			"end": 54.135
+		},
+		{
+			"index": 95,
+			"word": "where",
+			"start": 54.135,
+			"end": 54.335
+		},
+		{
+			"index": 96,
+			"word": "image",
+			"start": 54.335,
+			"end": 54.66
+		},
+		{
+			"index": 97,
+			"word": "features",
+			"start": 54.66,
+			"end": 55.085
+		},
+		{
+			"index": 98,
+			"word": "increase",
+			"start": 55.085,
+			"end": 55.548
+		},
+		{
+			"index": 99,
+			"word": "memory",
+			"start": 55.548,
+			"end": 55.935
+		},
+		{
+			"index": 100,
+			"word": "demands.",
+			"start": 55.935,
+			"end": 56.86
+		},
+		{
+			"index": 101,
+			"word": "PEFT",
+			"start": 57.355,
+			"end": 58.055
+		},
+		{
+			"index": 102,
+			"word": "&",
+			"start": 58.055,
+			"end": 58.18
+		},
+		{
+			"index": 103,
+			"word": "LoRA",
+			"start": 58.18,
+			"end": 58.805
+		},
+		{
+			"index": 104,
+			"word": "Low-Rank",
+			"start": 59.55,
+			"end": 60.063
+		},
+		{
+			"index": 105,
+			"word": "Adaptation",
+			"start": 60.063,
+			"end": 61.15
+		},
+		{
+			"index": 106,
+			"word": "(LoRA)",
+			"start": 61.15,
+			"end": 61.863
+		},
+		{
+			"index": 107,
+			"word": "freezes",
+			"start": 61.863,
+			"end": 62.35
+		},
+		{
+			"index": 108,
+			"word": "the",
+			"start": 62.35,
+			"end": 62.45
+		},
+		{
+			"index": 109,
+			"word": "base",
+			"start": 62.45,
+			"end": 62.775
+		},
+		{
+			"index": 110,
+			"word": "model",
+			"start": 62.775,
+			"end": 63.125
+		},
+		{
+			"index": 111,
+			"word": "weights",
+			"start": 63.125,
+			"end": 63.688
+		},
+		{
+			"index": 112,
+			"word": "and",
+			"start": 63.688,
+			"end": 63.838
+		},
+		{
+			"index": 113,
+			"word": "trains",
+			"start": 63.838,
+			"end": 64.313
+		},
+		{
+			"index": 114,
+			"word": "compact",
+			"start": 64.313,
+			"end": 64.912
+		},
+		{
+			"index": 115,
+			"word": "rank-decomposition",
+			"start": 64.912,
+			"end": 65.9
+		},
+		{
+			"index": 116,
+			"word": "matrices,",
+			"start": 65.9,
+			"end": 66.913
+		},
+		{
+			"index": 117,
+			"word": "drastically",
+			"start": 66.913,
+			"end": 67.5
+		},
+		{
+			"index": 118,
+			"word": "reducing",
+			"start": 67.5,
+			"end": 68.05
+		},
+		{
+			"index": 119,
+			"word": "the",
+			"start": 68.05,
+			"end": 68.15
+		},
+		{
+			"index": 120,
+			"word": "number",
+			"start": 68.15,
+			"end": 68.45
+		},
+		{
+			"index": 121,
+			"word": "of",
+			"start": 68.45,
+			"end": 68.55
+		},
+		{
+			"index": 122,
+			"word": "trainable",
+			"start": 68.55,
+			"end": 69
+		},
+		{
+			"index": 123,
+			"word": "parameters.",
+			"start": 69,
+			"end": 70.313
+		},
+		{
+			"index": 124,
+			"word": "When",
+			"start": 70.313,
+			"end": 70.5
+		},
+		{
+			"index": 125,
+			"word": "combined",
+			"start": 70.5,
+			"end": 71.013
+		},
+		{
+			"index": 126,
+			"word": "with",
+			"start": 71.013,
+			"end": 71.188
+		},
+		{
+			"index": 127,
+			"word": "PEFT,",
+			"start": 71.188,
+			"end": 72.413
+		},
+		{
+			"index": 128,
+			"word": "fine-tuning",
+			"start": 72.413,
+			"end": 73.1
+		},
+		{
+			"index": 129,
+			"word": "requires",
+			"start": 73.1,
+			"end": 73.725
+		},
+		{
+			"index": 130,
+			"word": "millions",
+			"start": 73.725,
+			"end": 74.275
+		},
+		{
+			"index": 131,
+			"word": "of",
+			"start": 74.275,
+			"end": 74.375
+		},
+		{
+			"index": 132,
+			"word": "trainable",
+			"start": 74.375,
+			"end": 75.25
+		},
+		{
+			"index": 133,
+			"word": "parameters",
+			"start": 75.845,
+			"end": 76.52
+		},
+		{
+			"index": 134,
+			"word": "instead",
+			"start": 76.52,
+			"end": 76.857
+		},
+		{
+			"index": 135,
+			"word": "of",
+			"start": 76.857,
+			"end": 76.945
+		},
+		{
+			"index": 136,
+			"word": "billions,",
+			"start": 76.945,
+			"end": 77.845
+		},
+		{
+			"index": 137,
+			"word": "making",
+			"start": 77.845,
+			"end": 78.208
+		},
+		{
+			"index": 138,
+			"word": "large",
+			"start": 78.208,
+			"end": 78.633
+		},
+		{
+			"index": 139,
+			"word": "VLMs",
+			"start": 78.633,
+			"end": 79.295
+		},
+		{
+			"index": 140,
+			"word": "accessible",
+			"start": 79.295,
+			"end": 79.92
+		},
+		{
+			"index": 141,
+			"word": "on",
+			"start": 79.92,
+			"end": 80.12
+		},
+		{
+			"index": 142,
+			"word": "limited",
+			"start": 80.12,
+			"end": 80.495
+		},
+		{
+			"index": 143,
+			"word": "hardware.",
+			"start": 80.495,
+			"end": 81.42
+		},
+		{
+			"index": 144,
+			"word": "Batch",
+			"start": 81.915,
+			"end": 82.19
+		},
+		{
+			"index": 145,
+			"word": "Size",
+			"start": 82.19,
+			"end": 82.453
+		},
+		{
+			"index": 146,
+			"word": "Optimization",
+			"start": 82.453,
+			"end": 83.49
+		},
+		{
+			"index": 147,
+			"word": "Memory-efficient",
+			"start": 84.135,
+			"end": 84.835
+		},
+		{
+			"index": 148,
+			"word": "training",
+			"start": 84.835,
+			"end": 85.447
+		},
+		{
+			"index": 149,
+			"word": "can",
+			"start": 85.447,
+			"end": 85.598
+		},
+		{
+			"index": 150,
+			"word": "be",
+			"start": 85.598,
+			"end": 85.735
+		},
+		{
+			"index": 151,
+			"word": "achieved",
+			"start": 85.735,
+			"end": 86.21
+		},
+		{
+			"index": 152,
+			"word": "with:",
+			"start": 86.21,
+			"end": 86.86
+		},
+		{
+			"index": 153,
+			"word": "Gradient",
+			"start": 87.355,
+			"end": 87.83
+		},
+		{
+			"index": 154,
+			"word": "accumulation:",
+			"start": 87.83,
+			"end": 89.117
+		},
+		{
+			"index": 155,
+			"word": "maintain",
+			"start": 89.117,
+			"end": 89.63
+		},
+		{
+			"index": 156,
+			"word": "effective",
+			"start": 89.63,
+			"end": 90.105
+		},
+		{
+			"index": 157,
+			"word": "batch",
+			"start": 90.105,
+			"end": 90.468
+		},
+		{
+			"index": 158,
+			"word": "size",
+			"start": 90.468,
+			"end": 90.83
+		},
+		{
+			"index": 159,
+			"word": "over",
+			"start": 90.83,
+			"end": 91.08
+		},
+		{
+			"index": 160,
+			"word": "multiple",
+			"start": 91.08,
+			"end": 91.555
+		},
+		{
+			"index": 161,
+			"word": "steps.",
+			"start": 91.555,
+			"end": 92.38
+		},
+		{
+			"index": 162,
+			"word": "Gradient",
+			"start": 92.875,
+			"end": 93.387
+		},
+		{
+			"index": 163,
+			"word": "checkpointing:",
+			"start": 93.387,
+			"end": 94.438
+		},
+		{
+			"index": 164,
+			"word": "recompute",
+			"start": 94.438,
+			"end": 95.025
+		},
+		{
+			"index": 165,
+			"word": "intermediate",
+			"start": 95.025,
+			"end": 95.6
+		},
+		{
+			"index": 166,
+			"word": "activations",
+			"start": 95.6,
+			"end": 96.375
+		},
+		{
+			"index": 167,
+			"word": "to",
+			"start": 96.375,
+			"end": 96.5
+		},
+		{
+			"index": 168,
+			"word": "save",
+			"start": 96.5,
+			"end": 96.825
+		},
+		{
+			"index": 169,
+			"word": "memory.",
+			"start": 96.825,
+			"end": 97.675
+		},
+		{
+			"index": 170,
+			"word": "Start",
+			"start": 98.17,
+			"end": 98.432
+		},
+		{
+			"index": 171,
+			"word": "with",
+			"start": 98.432,
+			"end": 98.533
+		},
+		{
+			"index": 172,
+			"word": "a",
+			"start": 98.533,
+			"end": 98.62
+		},
+		{
+			"index": 173,
+			"word": "large",
+			"start": 98.62,
+			"end": 98.97
+		},
+		{
+			"index": 174,
+			"word": "batch,",
+			"start": 98.97,
+			"end": 99.67
+		},
+		{
+			"index": 175,
+			"word": "reduce",
+			"start": 99.67,
+			"end": 100.12
+		},
+		{
+			"index": 176,
+			"word": "if",
+			"start": 100.12,
+			"end": 100.295
+		},
+		{
+			"index": 177,
+			"word": "OOM",
+			"start": 100.295,
+			"end": 101.008
+		},
+		{
+			"index": 178,
+			"word": "errors",
+			"start": 101.008,
+			"end": 101.345
+		},
+		{
+			"index": 179,
+			"word": "occur,",
+			"start": 101.345,
+			"end": 102.145
+		},
+		{
+			"index": 180,
+			"word": "and",
+			"start": 102.145,
+			"end": 102.27
+		},
+		{
+			"index": 181,
+			"word": "combine",
+			"start": 102.27,
+			"end": 102.77
+		},
+		{
+			"index": 182,
+			"word": "with",
+			"start": 102.77,
+			"end": 102.958
+		},
+		{
+			"index": 183,
+			"word": "LoRA/quantization",
+			"start": 102.958,
+			"end": 104.22
+		},
+		{
+			"index": 184,
+			"word": "for",
+			"start": 104.22,
+			"end": 104.345
+		},
+		{
+			"index": 185,
+			"word": "best",
+			"start": 104.345,
+			"end": 104.608
+		},
+		{
+			"index": 186,
+			"word": "results.",
+			"start": 104.608,
+			"end": 105.495
+		}
+	],
+	"textHash": "37cc1c72de0d115a",
+	"wordCount": 187,
+	"source": "generated"
+}

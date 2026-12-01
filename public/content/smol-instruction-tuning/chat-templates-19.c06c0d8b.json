@@ -1,0 +1,1136 @@
+{
+	"id": "chat-templates-19",
+	"title": "Important Notes",
+	"text": "Important Notes You cannot use add_generation_prompt=True and continue_final_message=True together The final message must have the \"assistant\" role when using continue_final_message=True This feature removes end-of-sequence tokens from the final message Working with Reasoning Mode SmolLM3's dual-mode reasoning can be controlled through special formatting: Standard vs Thinking Mode",
+	"code": "# Standard mode - direct answer\nstandard_messages = [\n    {\"role\": \"user\", \"content\": \"What is 15 × 24?\"},\n    {\"role\": \"assistant\", \"content\": \"15 × 24 = 360\"}\n]\n\n# Thinking mode - show reasoning process\nthinking_messages = [\n    {\"role\": \"user\", \"content\": \"What is 15 × 24?\"},\n    {\"role\": \"assistant\", \"content\": \"<|thinking|>\\nI need to multiply 15 by 24. Let me break this down:\\n15 × 24 = 15 × (20 + 4) = (15 × 20) + (15 × 4) = 300 + 60 = 360\\n</|thinking|>\\n\\n15 × 24 = 360\"}\n]\n\n# Apply templates\nstandard_formatted = tokenizer.apply_chat_template(standard_messages, tokenize=False)\nthinking_formatted = tokenizer.apply_chat_template(thinking_messages, tokenize=False)\n\nprint(\"Standard mode:\")\nprint(standard_formatted)\nprint(\"\\nThinking mode:\")\nprint(thinking_formatted)",
+	"contentHash": "af08262e950aabf2",
+	"wordTimings": [
+		{
+			"word": "Important",
+			"start": 0.35,
+			"end": 0.8,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Notes",
+			"start": 0.8,
+			"end": 1.45,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "You",
+			"start": 2.095,
+			"end": 2.195,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "cannot",
+			"start": 2.195,
+			"end": 2.545
+		},
+		{
+			"word": "use",
+			"start": 2.545,
+			"end": 2.808
+		},
+		{
+			"word": "add_generation_prompt=True",
+			"start": 2.808,
+			"end": 5.383,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "and",
+			"start": 5.383,
+			"end": 5.545
+		},
+		{
+			"word": "continue_final_message=True",
+			"start": 5.545,
+			"end": 7.495,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "together",
+			"start": 7.495,
+			"end": 8.22
+		},
+		{
+			"word": "The",
+			"start": 8.84,
+			"end": 8.94,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "final",
+			"start": 8.94,
+			"end": 9.29
+		},
+		{
+			"word": "message",
+			"start": 9.29,
+			"end": 9.803
+		},
+		{
+			"word": "must",
+			"start": 9.803,
+			"end": 10.015
+		},
+		{
+			"word": "have",
+			"start": 10.015,
+			"end": 10.203
+		},
+		{
+			"word": "the",
+			"start": 10.203,
+			"end": 10.315
+		},
+		{
+			"word": "\"assistant\"",
+			"start": 10.315,
+			"end": 10.815
+		},
+		{
+			"word": "role",
+			"start": 10.815,
+			"end": 11.415
+		},
+		{
+			"word": "when",
+			"start": 11.415,
+			"end": 11.565
+		},
+		{
+			"word": "using",
+			"start": 11.565,
+			"end": 11.89
+		},
+		{
+			"word": "continue_final_message=True",
+			"start": 11.89,
+			"end": 14.015,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "This",
+			"start": 14.785,
+			"end": 14.985,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "feature",
+			"start": 14.985,
+			"end": 15.36
+		},
+		{
+			"word": "removes",
+			"start": 15.36,
+			"end": 15.848
+		},
+		{
+			"word": "end-of-sequence",
+			"start": 15.848,
+			"end": 16.86
+		},
+		{
+			"word": "tokens",
+			"start": 16.86,
+			"end": 17.335
+		},
+		{
+			"word": "from",
+			"start": 17.335,
+			"end": 17.473
+		},
+		{
+			"word": "the",
+			"start": 17.473,
+			"end": 17.572
+		},
+		{
+			"word": "final",
+			"start": 17.572,
+			"end": 17.935
+		},
+		{
+			"word": "message",
+			"start": 17.935,
+			"end": 18.685
+		},
+		{
+			"word": "Working",
+			"start": 19.33,
+			"end": 19.668,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "with",
+			"start": 19.668,
+			"end": 19.83,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Reasoning",
+			"start": 19.83,
+			"end": 20.28,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Mode",
+			"start": 20.28,
+			"end": 20.855,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "SmolLM3's",
+			"start": 21.525,
+			"end": 22.663,
+			"paragraphBreak": true
+		},
+		{
+			"word": "dual-mode",
+			"start": 22.663,
+			"end": 23.125
+		},
+		{
+			"word": "reasoning",
+			"start": 23.125,
+			"end": 23.925
+		},
+		{
+			"word": "can",
+			"start": 23.925,
+			"end": 24.088
+		},
+		{
+			"word": "be",
+			"start": 24.088,
+			"end": 24.225
+		},
+		{
+			"word": "controlled",
+			"start": 24.225,
+			"end": 24.8
+		},
+		{
+			"word": "through",
+			"start": 24.8,
+			"end": 24.975
+		},
+		{
+			"word": "special",
+			"start": 24.975,
+			"end": 25.375
+		},
+		{
+			"word": "formatting:",
+			"start": 25.375,
+			"end": 26.35
+		},
+		{
+			"word": "Standard",
+			"start": 26.845,
+			"end": 27.245,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "vs",
+			"start": 27.245,
+			"end": 27.62,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Thinking",
+			"start": 27.62,
+			"end": 27.97,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Mode",
+			"start": 27.97,
+			"end": 28.545,
+			"style": {
+				"bold": true
+			}
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-standard-mode-direct-ans-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Standard mode - direct answer",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-standard-messages-1": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "standard_messages ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " [",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-role-user-content-what-i-2": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    {",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"role\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"user\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ", ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"content\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"What is 15 × 24?\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "},",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-role-assistant-content-1-3": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    {",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"role\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"assistant\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ", ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"content\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"15 × 24 = 360\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "}",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-4": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "]",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-5": {
+					"parts": {
+						"auto-line-5-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-5-empty"
+					]
+				},
+				"auto-thinking-mode-show-reaso-6": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Thinking mode - show reasoning process",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-thinking-messages-7": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "thinking_messages ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " [",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-role-user-content-what-i-8": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    {",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"role\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"user\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ", ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"content\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"What is 15 × 24?\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "},",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-role-assistant-content-t-9": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    {",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"role\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"assistant\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ", ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"content\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"<|thinking|>",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "\\n",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "I need to multiply 15 by 24. Let me break this down:",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "\\n",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "15 × 24 = 15 × (20 + 4) = (15 × 20) + (15 × 4) = 300 + 60 = 360",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "\\n",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "</|thinking|>",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "\\n\\n",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "15 × 24 = 360\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "}",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-10": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "]",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-11": {
+					"parts": {
+						"auto-line-11-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-11-empty"
+					]
+				},
+				"auto-apply-templates-12": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Apply templates",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-standard-formatted-token-13": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "standard_formatted ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " tokenizer.apply_chat_template(standard_messages, ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "tokenize",
+									"type": "default",
+									"color": "#FFAB70"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "False",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-thinking-formatted-token-14": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "thinking_formatted ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " tokenizer.apply_chat_template(thinking_messages, ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "tokenize",
+									"type": "default",
+									"color": "#FFAB70"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "False",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-15": {
+					"parts": {
+						"auto-line-15-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-15-empty"
+					]
+				},
+				"auto-print-standard-mode-16": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "print",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"Standard mode:\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-print-standard-formatted-17": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "print",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "(standard_formatted)",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-print-nthinking-mode-18": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "print",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "\\n",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "Thinking mode:\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-print-thinking-formatted-19": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "print",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "(thinking_formatted)",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-standard-mode-direct-ans-0",
+					"auto-standard-messages-1",
+					"auto-role-user-content-what-i-2",
+					"auto-role-assistant-content-1-3",
+					"auto-line-4",
+					"auto-line-5",
+					"auto-thinking-mode-show-reaso-6",
+					"auto-thinking-messages-7",
+					"auto-role-user-content-what-i-8",
+					"auto-role-assistant-content-t-9",
+					"auto-line-10",
+					"auto-line-11",
+					"auto-apply-templates-12",
+					"auto-standard-formatted-token-13",
+					"auto-thinking-formatted-token-14",
+					"auto-line-15",
+					"auto-print-standard-mode-16",
+					"auto-print-standard-formatted-17",
+					"auto-print-nthinking-mode-18",
+					"auto-print-thinking-formatted-19"
+				],
+				"state": {
+					"auto-standard-mode-direct-ans-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-standard-messages-1": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-role-user-content-what-i-2": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-role-assistant-content-1-3": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-4": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-5": {
+						"parts": {
+							"auto-line-5-empty": true
+						},
+						"entering": true
+					},
+					"auto-thinking-mode-show-reaso-6": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-thinking-messages-7": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-role-user-content-what-i-8": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-role-assistant-content-t-9": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-10": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-11": {
+						"parts": {
+							"auto-line-11-empty": true
+						},
+						"entering": true
+					},
+					"auto-apply-templates-12": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-standard-formatted-token-13": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-thinking-formatted-token-14": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-15": {
+						"parts": {
+							"auto-line-15-empty": true
+						},
+						"entering": true
+					},
+					"auto-print-standard-mode-16": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-print-standard-formatted-17": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-print-nthinking-mode-18": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-print-thinking-formatted-19": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 46
+	},
+	"groupId": "chat-templates",
+	"groupTitle": "Chat Templates",
+	"isFirstInGroup": false,
+	"audioFile": "chat-templates-19.222fe243.webm"
+}

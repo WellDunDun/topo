@@ -28,6 +28,7 @@ const lazyComponentLoaders = {
 		import("./ErrorShortCircuitDemo").then((m) => ({
 			default: m.ErrorShortCircuitDemo as ComponentType<StepDrivenComponentProps<unknown>>,
 		})),
+	EvaluationLab: () => import("./EvaluationLab").then((m) => ({ default: m.EvaluationLab })),
 	EffectPromiseDemo: () =>
 		import("./EffectPromiseDemo").then((m) => ({
 			default: m.EffectPromiseDemo as ComponentType<StepDrivenComponentProps<unknown>>,
@@ -60,6 +61,7 @@ const lazyComponentLoaders = {
 		import("./SyncVsSucceedDemo").then((m) => ({
 			default: m.SyncVsSucceedDemo as ComponentType<StepDrivenComponentProps<unknown>>,
 		})),
+	ToolCallingLab: () => import("./ToolCallingLab").then((m) => ({ default: m.ToolCallingLab })),
 	WelcomeControls: () =>
 		import("./WelcomeControls").then((m) => ({
 			default: m.WelcomeControls as ComponentType<StepDrivenComponentProps<unknown>>,

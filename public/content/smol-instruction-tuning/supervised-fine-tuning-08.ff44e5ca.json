@@ -1,0 +1,942 @@
+{
+	"id": "supervised-fine-tuning-08",
+	"title": "Understanding Loss Patterns in SFT",
+	"text": "Understanding Loss Patterns in SFT Training loss typically follows three distinct phases, as illustrated in this example from the Hugging Face LLM Course: Initial Sharp Drop: Rapid adaptation to new data distribution Gradual Stabilization: Learning rate slows as model fine-tunes Convergence: Loss values stabilize, indicating training completion Healthy Training Pattern: The key indicator of successful training is a small gap between training and validation loss, suggesting the model is learning generalizable patterns rather than memorizing specific examples. Warning Signs to Watch For Several patterns in the loss curves can indicate potential issues: Overfitting Pattern If validation loss increases while training loss continues to decrease, your model is overfitting. Consider: Reducing training steps or epochs Increasing dataset size or diversity Adding regularization techniques Using early stopping based on validation loss Underfitting Pattern If loss doesn't show significant improvement, the model might be: Learning too slowly (try increasing learning rate) Struggling with task complexity (check data quality) Hitting architectural limitations (consider different model size)",
+	"code": "",
+	"resources": [
+		{
+			"label": "Hugging Face LLM Course",
+			"url": "https://huggingface.co/learn/llm-course/en/chapter11/3"
+		},
+		{
+			"label": "SFT Training Progress",
+			"url": "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/nlp_course_sft_loss_graphic.png"
+		},
+		{
+			"label": "SFT Overfitting Pattern",
+			"url": "https://huggingface.co/datasets/smol-course/images/resolve/main/sft_loss_1.png"
+		},
+		{
+			"label": "SFT Underfitting Pattern",
+			"url": "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/sft_loss_2.png"
+		}
+	],
+	"contentHash": "ab9e7b476add1952",
+	"wordTimings": [
+		{
+			"word": "Understanding",
+			"start": 0.275,
+			"end": 0.875,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Loss",
+			"start": 0.875,
+			"end": 1.175,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Patterns",
+			"start": 1.175,
+			"end": 1.688,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "in",
+			"start": 1.688,
+			"end": 1.8,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "SFT",
+			"start": 1.8,
+			"end": 2.725,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Training",
+			"start": 3.345,
+			"end": 3.72,
+			"paragraphBreak": true
+		},
+		{
+			"word": "loss",
+			"start": 3.72,
+			"end": 4.108
+		},
+		{
+			"word": "typically",
+			"start": 4.108,
+			"end": 4.533
+		},
+		{
+			"word": "follows",
+			"start": 4.533,
+			"end": 4.97
+		},
+		{
+			"word": "three",
+			"start": 4.97,
+			"end": 5.32
+		},
+		{
+			"word": "distinct",
+			"start": 5.32,
+			"end": 5.745
+		},
+		{
+			"word": "phases,",
+			"start": 5.745,
+			"end": 6.77
+		},
+		{
+			"word": "as",
+			"start": 6.77,
+			"end": 6.983
+		},
+		{
+			"word": "illustrated",
+			"start": 6.983,
+			"end": 7.62
+		},
+		{
+			"word": "in",
+			"start": 7.62,
+			"end": 7.708
+		},
+		{
+			"word": "this",
+			"start": 7.708,
+			"end": 7.87
+		},
+		{
+			"word": "example",
+			"start": 7.87,
+			"end": 8.633
+		},
+		{
+			"word": "from",
+			"start": 8.633,
+			"end": 8.783
+		},
+		{
+			"word": "the",
+			"start": 8.783,
+			"end": 8.87
+		},
+		{
+			"word": "Hugging",
+			"start": 8.87,
+			"end": 9.233
+		},
+		{
+			"word": "Face",
+			"start": 9.233,
+			"end": 9.683
+		},
+		{
+			"word": "LLM",
+			"start": 9.683,
+			"end": 10.195
+		},
+		{
+			"word": "Course:",
+			"start": 10.195,
+			"end": 11.045
+		},
+		{
+			"word": "Initial",
+			"start": 11.54,
+			"end": 11.978,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Sharp",
+			"start": 11.978,
+			"end": 12.29,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Drop:",
+			"start": 12.29,
+			"end": 13.028,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Rapid",
+			"start": 13.028,
+			"end": 13.39
+		},
+		{
+			"word": "adaptation",
+			"start": 13.39,
+			"end": 14.115
+		},
+		{
+			"word": "to",
+			"start": 14.115,
+			"end": 14.24
+		},
+		{
+			"word": "new",
+			"start": 14.24,
+			"end": 14.415
+		},
+		{
+			"word": "data",
+			"start": 14.415,
+			"end": 14.715
+		},
+		{
+			"word": "distribution",
+			"start": 14.715,
+			"end": 15.69
+		},
+		{
+			"word": "Gradual",
+			"start": 16.285,
+			"end": 16.735,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Stabilization:",
+			"start": 16.735,
+			"end": 17.923,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Learning",
+			"start": 17.923,
+			"end": 18.285
+		},
+		{
+			"word": "rate",
+			"start": 18.285,
+			"end": 18.535
+		},
+		{
+			"word": "slows",
+			"start": 18.535,
+			"end": 19.023
+		},
+		{
+			"word": "as",
+			"start": 19.023,
+			"end": 19.185
+		},
+		{
+			"word": "model",
+			"start": 19.185,
+			"end": 19.535
+		},
+		{
+			"word": "fine-tunes",
+			"start": 19.535,
+			"end": 20.51
+		},
+		{
+			"word": "Convergence:",
+			"start": 21.13,
+			"end": 22.168,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Loss",
+			"start": 22.168,
+			"end": 22.455
+		},
+		{
+			"word": "values",
+			"start": 22.455,
+			"end": 22.855
+		},
+		{
+			"word": "stabilize,",
+			"start": 22.855,
+			"end": 23.68
+		},
+		{
+			"word": "indicating",
+			"start": 23.68,
+			"end": 24.205
+		},
+		{
+			"word": "training",
+			"start": 24.205,
+			"end": 24.58
+		},
+		{
+			"word": "completion",
+			"start": 24.58,
+			"end": 25.43
+		},
+		{
+			"word": "Healthy",
+			"start": 26.025,
+			"end": 26.413,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "Training",
+			"start": 26.413,
+			"end": 26.825,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Pattern:",
+			"start": 26.825,
+			"end": 27.8,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "The",
+			"start": 27.8,
+			"end": 27.938
+		},
+		{
+			"word": "key",
+			"start": 27.938,
+			"end": 28.2
+		},
+		{
+			"word": "indicator",
+			"start": 28.2,
+			"end": 28.825
+		},
+		{
+			"word": "of",
+			"start": 28.825,
+			"end": 28.925
+		},
+		{
+			"word": "successful",
+			"start": 28.925,
+			"end": 29.525
+		},
+		{
+			"word": "training",
+			"start": 29.525,
+			"end": 30.275
+		},
+		{
+			"word": "is",
+			"start": 30.275,
+			"end": 30.413
+		},
+		{
+			"word": "a",
+			"start": 30.413,
+			"end": 30.525
+		},
+		{
+			"word": "small",
+			"start": 30.525,
+			"end": 30.925
+		},
+		{
+			"word": "gap",
+			"start": 30.925,
+			"end": 31.25
+		},
+		{
+			"word": "between",
+			"start": 31.25,
+			"end": 31.613
+		},
+		{
+			"word": "training",
+			"start": 31.613,
+			"end": 32.163
+		},
+		{
+			"word": "and",
+			"start": 32.163,
+			"end": 32.3
+		},
+		{
+			"word": "validation",
+			"start": 32.3,
+			"end": 32.95
+		},
+		{
+			"word": "loss,",
+			"start": 32.95,
+			"end": 33.838
+		},
+		{
+			"word": "suggesting",
+			"start": 33.838,
+			"end": 34.4
+		},
+		{
+			"word": "the",
+			"start": 34.4,
+			"end": 34.5
+		},
+		{
+			"word": "model",
+			"start": 34.5,
+			"end": 34.938
+		},
+		{
+			"word": "is",
+			"start": 34.938,
+			"end": 35.113
+		},
+		{
+			"word": "learning",
+			"start": 35.113,
+			"end": 35.6
+		},
+		{
+			"word": "generalizable",
+			"start": 35.6,
+			"end": 36.425
+		},
+		{
+			"word": "patterns",
+			"start": 36.425,
+			"end": 37.238
+		},
+		{
+			"word": "rather",
+			"start": 37.238,
+			"end": 37.65
+		},
+		{
+			"word": "than",
+			"start": 37.65,
+			"end": 37.838
+		},
+		{
+			"word": "memorizing",
+			"start": 37.838,
+			"end": 38.55
+		},
+		{
+			"word": "specific",
+			"start": 38.55,
+			"end": 39.025
+		},
+		{
+			"word": "examples.",
+			"start": 39.025,
+			"end": 40.125
+		},
+		{
+			"word": "Warning",
+			"start": 40.645,
+			"end": 40.995,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "Signs",
+			"start": 40.995,
+			"end": 41.345,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "to",
+			"start": 41.345,
+			"end": 41.445,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Watch",
+			"start": 41.445,
+			"end": 41.745,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "For",
+			"start": 41.745,
+			"end": 42.195,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Several",
+			"start": 42.94,
+			"end": 43.29,
+			"paragraphBreak": true
+		},
+		{
+			"word": "patterns",
+			"start": 43.29,
+			"end": 43.728
+		},
+		{
+			"word": "in",
+			"start": 43.728,
+			"end": 43.803
+		},
+		{
+			"word": "the",
+			"start": 43.803,
+			"end": 43.89
+		},
+		{
+			"word": "loss",
+			"start": 43.89,
+			"end": 44.19
+		},
+		{
+			"word": "curves",
+			"start": 44.19,
+			"end": 44.865
+		},
+		{
+			"word": "can",
+			"start": 44.865,
+			"end": 45.09
+		},
+		{
+			"word": "indicate",
+			"start": 45.09,
+			"end": 45.54
+		},
+		{
+			"word": "potential",
+			"start": 45.54,
+			"end": 45.99
+		},
+		{
+			"word": "issues:",
+			"start": 45.99,
+			"end": 46.865
+		},
+		{
+			"word": "Overfitting",
+			"start": 47.41,
+			"end": 47.935,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "Pattern",
+			"start": 47.935,
+			"end": 48.66,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "If",
+			"start": 49.33,
+			"end": 49.505,
+			"paragraphBreak": true
+		},
+		{
+			"word": "validation",
+			"start": 49.505,
+			"end": 50.155
+		},
+		{
+			"word": "loss",
+			"start": 50.155,
+			"end": 50.48
+		},
+		{
+			"word": "increases",
+			"start": 50.48,
+			"end": 51.105
+		},
+		{
+			"word": "while",
+			"start": 51.105,
+			"end": 51.343
+		},
+		{
+			"word": "training",
+			"start": 51.343,
+			"end": 51.755
+		},
+		{
+			"word": "loss",
+			"start": 51.755,
+			"end": 52.08
+		},
+		{
+			"word": "continues",
+			"start": 52.08,
+			"end": 52.605
+		},
+		{
+			"word": "to",
+			"start": 52.605,
+			"end": 52.692
+		},
+		{
+			"word": "decrease,",
+			"start": 52.692,
+			"end": 53.505
+		},
+		{
+			"word": "your",
+			"start": 53.505,
+			"end": 53.705
+		},
+		{
+			"word": "model",
+			"start": 53.705,
+			"end": 54.143
+		},
+		{
+			"word": "is",
+			"start": 54.143,
+			"end": 54.305
+		},
+		{
+			"word": "overfitting.",
+			"start": 54.305,
+			"end": 55.393
+		},
+		{
+			"word": "Consider:",
+			"start": 55.393,
+			"end": 56.38
+		},
+		{
+			"word": "Reducing",
+			"start": 56.875,
+			"end": 57.35,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "training",
+			"start": 57.35,
+			"end": 57.725
+		},
+		{
+			"word": "steps",
+			"start": 57.725,
+			"end": 58.1
+		},
+		{
+			"word": "or",
+			"start": 58.1,
+			"end": 58.25
+		},
+		{
+			"word": "epochs",
+			"start": 58.25,
+			"end": 58.9
+		},
+		{
+			"word": "Increasing",
+			"start": 59.52,
+			"end": 60.045,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "dataset",
+			"start": 60.045,
+			"end": 60.495
+		},
+		{
+			"word": "size",
+			"start": 60.495,
+			"end": 61.058
+		},
+		{
+			"word": "or",
+			"start": 61.058,
+			"end": 61.195
+		},
+		{
+			"word": "diversity",
+			"start": 61.195,
+			"end": 62.195
+		},
+		{
+			"word": "Adding",
+			"start": 62.815,
+			"end": 63.115,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "regularization",
+			"start": 63.115,
+			"end": 63.94
+		},
+		{
+			"word": "techniques",
+			"start": 63.94,
+			"end": 64.74
+		},
+		{
+			"word": "Using",
+			"start": 65.385,
+			"end": 65.71,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "early",
+			"start": 65.71,
+			"end": 66.01
+		},
+		{
+			"word": "stopping",
+			"start": 66.01,
+			"end": 66.697
+		},
+		{
+			"word": "based",
+			"start": 66.697,
+			"end": 66.973
+		},
+		{
+			"word": "on",
+			"start": 66.973,
+			"end": 67.085
+		},
+		{
+			"word": "validation",
+			"start": 67.085,
+			"end": 67.685
+		},
+		{
+			"word": "loss",
+			"start": 67.685,
+			"end": 68.31
+		},
+		{
+			"word": "Underfitting",
+			"start": 68.955,
+			"end": 69.48,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "Pattern",
+			"start": 69.48,
+			"end": 70.18,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "If",
+			"start": 70.825,
+			"end": 71,
+			"paragraphBreak": true
+		},
+		{
+			"word": "loss",
+			"start": 71,
+			"end": 71.325
+		},
+		{
+			"word": "doesn't",
+			"start": 71.325,
+			"end": 71.613
+		},
+		{
+			"word": "show",
+			"start": 71.613,
+			"end": 71.888
+		},
+		{
+			"word": "significant",
+			"start": 71.888,
+			"end": 72.463
+		},
+		{
+			"word": "improvement,",
+			"start": 72.463,
+			"end": 73.325
+		},
+		{
+			"word": "the",
+			"start": 73.325,
+			"end": 73.45
+		},
+		{
+			"word": "model",
+			"start": 73.45,
+			"end": 73.825
+		},
+		{
+			"word": "might",
+			"start": 73.825,
+			"end": 74.05
+		},
+		{
+			"word": "be:",
+			"start": 74.05,
+			"end": 74.75
+		},
+		{
+			"word": "Learning",
+			"start": 75.27,
+			"end": 75.608,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "too",
+			"start": 75.608,
+			"end": 75.833
+		},
+		{
+			"word": "slowly",
+			"start": 75.833,
+			"end": 76.483
+		},
+		{
+			"word": "(try",
+			"start": 76.483,
+			"end": 76.87
+		},
+		{
+			"word": "increasing",
+			"start": 76.87,
+			"end": 77.42
+		},
+		{
+			"word": "learning",
+			"start": 77.42,
+			"end": 77.745
+		},
+		{
+			"word": "rate)",
+			"start": 77.745,
+			"end": 78.445
+		},
+		{
+			"word": "Struggling",
+			"start": 78.965,
+			"end": 79.453,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "with",
+			"start": 79.453,
+			"end": 79.615
+		},
+		{
+			"word": "task",
+			"start": 79.615,
+			"end": 79.99
+		},
+		{
+			"word": "complexity",
+			"start": 79.99,
+			"end": 80.84
+		},
+		{
+			"word": "(check",
+			"start": 80.84,
+			"end": 81.165
+		},
+		{
+			"word": "data",
+			"start": 81.165,
+			"end": 81.44
+		},
+		{
+			"word": "quality)",
+			"start": 81.44,
+			"end": 82.365
+		},
+		{
+			"word": "Hitting",
+			"start": 82.86,
+			"end": 83.185,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "architectural",
+			"start": 83.185,
+			"end": 83.848
+		},
+		{
+			"word": "limitations",
+			"start": 83.848,
+			"end": 84.923
+		},
+		{
+			"word": "(consider",
+			"start": 84.923,
+			"end": 85.485
+		},
+		{
+			"word": "different",
+			"start": 85.485,
+			"end": 85.785
+		},
+		{
+			"word": "model",
+			"start": 85.785,
+			"end": 86.135
+		},
+		{
+			"word": "size)",
+			"start": 86.135,
+			"end": 86.985
+		}
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 162
+	},
+	"groupId": "supervised-fine-tuning",
+	"groupTitle": "Supervised Fine-Tuning",
+	"isFirstInGroup": false,
+	"audioFile": "supervised-fine-tuning-08.2f4b50c6.webm"
+}
