@@ -22,8 +22,8 @@ jobs:
       - name: Build and deploy production
         shell: bash
         run: |
-          if [ -z "$CLOUDFLARE_API_TOKEN" ] || [ -z "$CLOUDFLARE_ACCOUNT_ID" ] || [ -z "$VITE_SITE_URL" ]; then
-            echo "::error::Set the Cloudflare credentials and VITE_SITE_URL in the production environment."
+          if [ -z "$CLOUDFLARE_API_TOKEN" ] || [ -z "$CLOUDFLARE_ACCOUNT_ID" ]; then
+            echo "::error::Set the Cloudflare credentials in the production environment."
             exit 1
           fi
           bun run cf:deploy
@@ -31,4 +31,3 @@ jobs:
           CONFIRM_PRODUCTION_DEPLOY: fine-tune-along
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          VITE_SITE_URL: ${{ vars.VITE_SITE_URL }}

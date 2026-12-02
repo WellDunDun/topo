@@ -6,6 +6,8 @@
  * build can never reach the production Worker by accident.
  */
 
+import { LEGACY_HOSTNAME, PRODUCTION_HOSTNAME } from "../../src/lib/site-domain"
+
 export type TargetName = "dev" | "production"
 
 export interface DeployTarget {
@@ -27,7 +29,7 @@ export const TARGETS: Record<TargetName, DeployTarget> = {
 	production: {
 		cloudflareEnv: "production",
 		workerName: PRODUCTION_WORKER,
-		routePatterns: ["fine-tune-along.danielpetro.dev"],
+		routePatterns: [PRODUCTION_HOSTNAME, LEGACY_HOSTNAME],
 	},
 }
 

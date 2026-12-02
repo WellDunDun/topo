@@ -1,5 +1,6 @@
 import type { ServerEntry } from "@tanstack/react-start/server-entry"
 import { type AssetFetcher, serveContentAsset } from "./contentAssets"
+import { LEGACY_HOSTNAME, PRODUCTION_ORIGIN } from "./lib/site-domain"
 
 declare module "@tanstack/react-router" {
 	interface Register {
@@ -43,6 +44,12 @@ export default {
 		const assets = getAssets(env)
 		if (assets && url.pathname.startsWith("/content/")) {
 			return serveContentAsset(request, assets)
+		}
+		if (url.hostname === LEGACY_HOSTNAME) {
+			const destination = new URL(PRODUCTION_ORIGIN)
+			destination.pathname = url.pathname
+			destination.search = url.search
+			return Response.redirect(destination, 308)
 		}
 
 		const serverEntry = await getServerEntry()

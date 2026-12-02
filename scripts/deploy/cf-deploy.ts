@@ -10,6 +10,7 @@
 import { existsSync, readFileSync, rmSync } from "node:fs"
 import path from "node:path"
 import { parseArgs } from "node:util"
+import { PRODUCTION_ORIGIN } from "../../src/lib/site-domain"
 import {
 	checkDeployConfig,
 	type DeployConfig,
@@ -71,6 +72,7 @@ const readBuiltConfig = (): DeployConfig => {
 
 const buildEnv: Record<string, string | undefined> = { ...process.env, CLOUDFLARE_ENV: target.cloudflareEnv }
 if (target.cloudflareEnv === undefined) delete buildEnv.CLOUDFLARE_ENV
+if (targetName === "production") buildEnv.VITE_SITE_URL = PRODUCTION_ORIGIN
 
 try {
 	rmSync(redirectPath, { force: true })
