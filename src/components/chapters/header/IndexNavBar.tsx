@@ -10,7 +10,10 @@ export function IndexNavBar() {
 
 	return (
 		<NavBarRow className="border-b border-[var(--border-subtle)]">
-			<NavBarLink to="/">{PROJECT_NAME}</NavBarLink>
+			<NavBarLink to="/" className="gap-2">
+				<img src="/topo-mark-small.svg" alt="" width={20} height={20} />
+				{PROJECT_NAME}
+			</NavBarLink>
 			<div className="flex items-center h-full border-l border-[var(--border-subtle)]">
 				<Link
 					to="/hotkeys"

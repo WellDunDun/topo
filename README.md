@@ -1,8 +1,8 @@
-# Fine-Tune Along
+# Topo
 
 An independent edition of Hugging Face's English v2 smol-course, with narration, synced code, and hands-on labs. Built on Kit Langton's Effect Institute.
 
-Open [Fine-Tune Along](https://fine-tune-along.danielpetro.dev) in a desktop browser. Choose a chapter and press Space or click the transcript to play. Your progress stays in your browser.
+Open [Topo](https://fine-tune-along.danielpetro.dev) in a desktop browser. Choose a chapter and press Space or click the transcript to play. Your progress stays in your browser.
 
 The player includes 16 original lessons across four units, the [Evaluation Lab](labs/evaluation/README.md), and the [Tool Calling Lab](labs/post-training/README.md#4-tool-calling). Follow the [pinned recipes](labs/post-training/README.md) to run supervised tuning, DPO, and vision fine-tuning. Open the links beneath the transcript for figures and interactive examples. See the [source and narration notes](sources/smol-course/README.md) for the exact revision and regeneration commands.
 

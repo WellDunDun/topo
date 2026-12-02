@@ -1,4 +1,4 @@
-# Publish Fine-Tune Along
+# Publish Topo
 
 Publish `WellDunDun/fine-tune-along` as a standalone public repository. Push the release branch with its Git history so Kit's original commits and authorship stay visible. The credits and full license notices are in the [README](../README.md#credits-and-licenses) and [public/licenses](../public/licenses/).
 

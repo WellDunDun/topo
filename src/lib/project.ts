@@ -1,4 +1,4 @@
-export const PROJECT_NAME = "Fine-Tune Along"
+export const PROJECT_NAME = "Topo"
 export const PROJECT_DESCRIPTION =
 	"An independent edition of Hugging Face's smol-course, with narration, synced code, and hands-on labs."
 export const PROJECT_REPO_URL = "https://github.com/WellDunDun/fine-tune-along"

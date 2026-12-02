@@ -5,8 +5,8 @@ export function HeroBadge() {
 	return (
 		<section className="relative isolate px-6 py-16 text-center sm:py-20">
 			<PulsingDotGrid className="absolute inset-0 -z-10 opacity-60" baseOpacity={0.085} />
-			<div aria-hidden="true" className="mx-auto mb-6 h-0.5 w-10 bg-[#cfaa72]" />
-			<h1 className="text-[clamp(1.875rem,8.4vw,3.5rem)] leading-none font-bold tracking-[-0.06em] text-[#f4eee1]">
+			<h1 className="inline-flex items-center gap-4 text-5xl leading-none font-bold tracking-[-0.06em] text-[#f1efe8] sm:text-6xl">
+				<img src="/topo-mark.svg" alt="" width={96} height={96} className="size-20 sm:size-24" />
 				{PROJECT_NAME}
 			</h1>
 			<p className="mx-auto mt-5 max-w-lg text-sm leading-relaxed text-pretty text-white/70">
