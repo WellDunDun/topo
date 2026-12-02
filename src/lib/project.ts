@@ -1,6 +1,6 @@
 export const PROJECT_NAME = "Topo"
 export const PROJECT_DESCRIPTION =
-	"An independent edition of Hugging Face's smol-course, with narration, synced code, and hands-on labs."
+	"An open-source library for learning technical topics through narrated lessons, synced code, and hands-on labs."
 export const PROJECT_REPO_URL = "https://github.com/WellDunDun/topo"
 export const COURSE_REPO_URL = "https://github.com/huggingface/smol-course"
 export const COURSE_START_URL = "https://huggingface.co/learn/smol-course/unit0/1"
