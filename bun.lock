@@ -3,7 +3,7 @@
   "configVersion": 1,
   "workspaces": {
     "": {
-      "name": "fine-tune-along",
+      "name": "topo",
       "dependencies": {
         "@effect/atom-react": "4.1.7",
         "@effect/platform-browser": "4.1.7",

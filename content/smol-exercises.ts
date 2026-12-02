@@ -1,6 +1,6 @@
 import type { SectionDef } from "@/lib/content/dsl"
 
-const repo = "https://github.com/WellDunDun/fine-tune-along/tree/main/labs/post-training"
+const repo = "https://github.com/WellDunDun/topo/tree/main/labs/post-training"
 const resources = {
 	sft: { label: "Run the pinned SFT recipe", url: `${repo}#1-supervised-fine-tuning` },
 	dpo: { label: "Run the pinned DPO recipe", url: `${repo}#2-preference-tuning` },

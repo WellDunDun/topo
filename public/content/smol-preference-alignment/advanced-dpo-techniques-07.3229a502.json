@@ -1,12 +1,12 @@
 {
-	"id": "dpo-hands-on-implementation-02",
-	"title": "DPO Training with Hub Upload:",
-	"text": "DPO Training with Hub Upload:",
+	"id": "advanced-dpo-techniques-07",
+	"title": "Submit DPO Training Job",
+	"text": "Submit DPO Training Job Now submit your training job to HF Jobs:",
 	"code": "uv run --locked --script labs/post-training/run.py dpo \\\n  --sft-adapter .authoring/recipe-sft/adapter --output .authoring/recipe-dpo",
 	"resources": [
 		{
 			"label": "Run the pinned DPO recipe",
-			"url": "https://github.com/WellDunDun/fine-tune-along/tree/main/labs/post-training#2-preference-tuning"
+			"url": "https://github.com/WellDunDun/topo/tree/main/labs/post-training#2-preference-tuning"
 		}
 	],
 	"note": {
@@ -19,47 +19,80 @@
 			}
 		]
 	},
-	"contentHash": "8f222b50b26223f2",
+	"contentHash": "722abad0f24165f4",
 	"wordTimings": [
 		{
-			"word": "DPO",
+			"word": "Submit",
 			"start": 0.3,
-			"end": 0.875,
+			"end": 0.65,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "DPO",
+			"start": 0.65,
+			"end": 1.125,
 			"style": {
 				"bold": true
 			}
 		},
 		{
 			"word": "Training",
-			"start": 0.875,
-			"end": 1.213,
+			"start": 1.125,
+			"end": 1.513,
 			"style": {
 				"bold": true
 			}
 		},
 		{
-			"word": "with",
-			"start": 1.213,
-			"end": 1.325,
+			"word": "Job",
+			"start": 1.513,
+			"end": 2.05,
 			"style": {
 				"bold": true
 			}
 		},
 		{
-			"word": "Hub",
-			"start": 1.325,
-			"end": 1.55,
-			"style": {
-				"bold": true
-			}
+			"word": "Now",
+			"start": 2.795,
+			"end": 2.995,
+			"paragraphBreak": true
 		},
 		{
-			"word": "Upload:",
-			"start": 1.55,
-			"end": 2.45,
-			"style": {
-				"bold": true
-			}
+			"word": "submit",
+			"start": 2.995,
+			"end": 3.283
+		},
+		{
+			"word": "your",
+			"start": 3.283,
+			"end": 3.395
+		},
+		{
+			"word": "training",
+			"start": 3.395,
+			"end": 3.745
+		},
+		{
+			"word": "job",
+			"start": 3.745,
+			"end": 4.133
+		},
+		{
+			"word": "to",
+			"start": 4.133,
+			"end": 4.308
+		},
+		{
+			"word": "HF",
+			"start": 4.308,
+			"end": 4.77
+		},
+		{
+			"word": "Jobs:",
+			"start": 4.77,
+			"end": 5.595
 		}
 	],
 	"slideshowData": {
@@ -238,10 +271,10 @@
 	],
 	"_debug": {
 		"timingsStatus": "matched",
-		"dslWordCount": 5
+		"dslWordCount": 12
 	},
-	"groupId": "dpo-hands-on-implementation",
-	"groupTitle": "DPO Hands-on Implementation",
+	"groupId": "advanced-dpo-techniques",
+	"groupTitle": "Advanced DPO Techniques",
 	"isFirstInGroup": false,
-	"audioFile": "dpo-hands-on-implementation-02.86cb4bf0.webm"
+	"audioFile": "advanced-dpo-techniques-07.cfbf1e61.webm"
 }

@@ -38,7 +38,7 @@
 					"code": "bun labs/evaluation/check.ts\n\nuv run --locked --script labs/evaluation/train.py --output /tmp/ticket-routing-run\nbun labs/evaluation/check.ts /tmp/ticket-routing-run/results.json",
 					"codeLanguage": "shellscript",
 					"resources": [
-						{ "label": "Lab source and training instructions", "url": "https://github.com/WellDunDun/fine-tune-along/tree/main/labs/evaluation" },
+						{ "label": "Lab source and training instructions", "url": "https://github.com/WellDunDun/topo/tree/main/labs/evaluation" },
 						{ "label": "Qwen model card", "url": "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct" },
 						{ "label": "Hugging Face evaluation lesson", "url": "https://huggingface.co/learn/llm-course/en/chapter11/5" }
 					]

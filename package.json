@@ -1,8 +1,8 @@
 {
-  "name": "fine-tune-along",
+  "name": "topo",
   "private": true,
   "license": "MIT",
-  "repository": "https://github.com/WellDunDun/fine-tune-along",
+  "repository": "https://github.com/WellDunDun/topo",
   "type": "module",
   "scripts": {
     "dev": "vite dev --port 3210",

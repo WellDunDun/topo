@@ -33,7 +33,7 @@
 				"code": "uv run --locked --script labs/post-training/run.py tools \\\n  --output .authoring/recipe-tools\n\nbun labs/post-training/check.ts .authoring/recipe-tools/results.json",
 				"codeLanguage": "shellscript",
 				"resources": [
-					{ "label": "Tool training recipe", "url": "https://github.com/WellDunDun/fine-tune-along/tree/main/labs/post-training#4-tool-calling" },
+					{ "label": "Tool training recipe", "url": "https://github.com/WellDunDun/topo/tree/main/labs/post-training#4-tool-calling" },
 					{ "label": "Curate a training dataset", "url": "https://huggingface.co/learn/llm-course/en/chapter10/1" },
 					{ "label": "Hugging Face post-training electives", "url": "https://huggingface.co/blog/huggingface/train-agents" }
 				]

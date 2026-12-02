@@ -6,7 +6,7 @@ Open [Topo](https://topo.danielpetro.dev) in a desktop browser. Choose a chapter
 
 The player includes 16 original lessons across four units, the [Evaluation Lab](labs/evaluation/README.md), and the [Tool Calling Lab](labs/post-training/README.md#4-tool-calling). Follow the [pinned recipes](labs/post-training/README.md) to run supervised tuning, DPO, and vision fine-tuning. Open the links beneath the transcript for figures and interactive examples. See the [source and narration notes](sources/smol-course/README.md) for the exact revision and regeneration commands.
 
-For setup and playback bugs, use [the player issue tracker](https://github.com/WellDunDun/fine-tune-along/issues). For help with exercises or fine-tuning, join the [Hugging Face Discord](https://discord.gg/hugging-face-879548962464493619) and visit the [smol-course channel](https://discord.com/channels/879548962464493619/1313889336907010110).
+For setup and playback bugs, use [the player issue tracker](https://github.com/WellDunDun/topo/issues). For help with exercises or fine-tuning, join the [Hugging Face Discord](https://discord.gg/hugging-face-879548962464493619) and visit the [smol-course channel](https://discord.com/channels/879548962464493619/1313889336907010110).
 
 ## Credits and licenses
 

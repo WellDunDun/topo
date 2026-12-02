@@ -10,7 +10,7 @@ concurrency:
 jobs:
   deploy:
     name: Deploy to Cloudflare
-    if: github.repository == 'WellDunDun/fine-tune-along' && github.ref == 'refs/heads/main'
+    if: github.repository == 'WellDunDun/topo' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     environment: production
     steps:

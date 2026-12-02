@@ -1,6 +1,6 @@
 # Publish Topo
 
-Publish `WellDunDun/fine-tune-along` as a standalone public repository. Push the release branch with its Git history so Kit's original commits and authorship stay visible. The credits and full license notices are in the [README](../README.md#credits-and-licenses) and [public/licenses](../public/licenses/).
+Publish `WellDunDun/topo` as a standalone public repository. Push the release branch with its Git history so Kit's original commits and authorship stay visible. The credits and full license notices are in the [README](../README.md#credits-and-licenses) and [public/licenses](../public/licenses/).
 
 1. Push the intended release commit to `main` in the new repository. Enable GitHub Issues and wait for CI to pass.
 2. In GitHub's `production` environment, add `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` as secrets. Use the Cloudflare account that owns the `danielpetro.dev` zone.
