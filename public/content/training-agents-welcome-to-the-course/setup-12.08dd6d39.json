@@ -1,0 +1,328 @@
+{
+	"id": "setup-12",
+	"title": "You're ready",
+	"text": "It should run hf auth whoami and answer with your username. You're ready You have everything you need for the course. If a job fails later on, check the Troubleshooting page. In Unit 1 you'll learn what changes when the model you train is an agent, and you'll measure how well a small model solves coding tasks before any training.",
+	"code": "",
+	"resources": [
+		{
+			"label": "Troubleshooting",
+			"url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit0/troubleshooting.mdx"
+		},
+		{
+			"label": "Unit 1",
+			"url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit1/introduction.mdx"
+		}
+	],
+	"contentHash": "7013852e2a79b7e1",
+	"wordTimings": [
+		{
+			"word": "It",
+			"start": 0.25,
+			"end": 0.375
+		},
+		{
+			"word": "should",
+			"start": 0.375,
+			"end": 0.525
+		},
+		{
+			"word": "run",
+			"start": 0.525,
+			"end": 0.775
+		},
+		{
+			"word": "hf auth whoami",
+			"start": 0.775,
+			"end": 2.163,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "and",
+			"start": 2.163,
+			"end": 2.313
+		},
+		{
+			"word": "answer",
+			"start": 2.313,
+			"end": 2.725
+		},
+		{
+			"word": "with",
+			"start": 2.725,
+			"end": 2.863
+		},
+		{
+			"word": "your",
+			"start": 2.863,
+			"end": 2.975
+		},
+		{
+			"word": "username.",
+			"start": 2.975,
+			"end": 3.925
+		},
+		{
+			"word": "You're",
+			"start": 4.495,
+			"end": 4.62,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "ready",
+			"start": 4.62,
+			"end": 5.27,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "You",
+			"start": 5.99,
+			"end": 6.09,
+			"paragraphBreak": true
+		},
+		{
+			"word": "have",
+			"start": 6.09,
+			"end": 6.303
+		},
+		{
+			"word": "everything",
+			"start": 6.303,
+			"end": 6.765
+		},
+		{
+			"word": "you",
+			"start": 6.765,
+			"end": 6.89
+		},
+		{
+			"word": "need",
+			"start": 6.89,
+			"end": 7.115
+		},
+		{
+			"word": "for",
+			"start": 7.115,
+			"end": 7.228
+		},
+		{
+			"word": "the",
+			"start": 7.228,
+			"end": 7.315
+		},
+		{
+			"word": "course.",
+			"start": 7.315,
+			"end": 8.24
+		},
+		{
+			"word": "If",
+			"start": 8.24,
+			"end": 8.378
+		},
+		{
+			"word": "a",
+			"start": 8.378,
+			"end": 8.478
+		},
+		{
+			"word": "job",
+			"start": 8.478,
+			"end": 8.878
+		},
+		{
+			"word": "fails",
+			"start": 8.878,
+			"end": 9.24
+		},
+		{
+			"word": "later",
+			"start": 9.24,
+			"end": 9.565
+		},
+		{
+			"word": "on,",
+			"start": 9.565,
+			"end": 10.178
+		},
+		{
+			"word": "check",
+			"start": 10.178,
+			"end": 10.44
+		},
+		{
+			"word": "the",
+			"start": 10.44,
+			"end": 10.54
+		},
+		{
+			"word": "Troubleshooting",
+			"start": 10.54,
+			"end": 11.215
+		},
+		{
+			"word": "page.",
+			"start": 11.215,
+			"end": 12.203
+		},
+		{
+			"word": "In",
+			"start": 12.203,
+			"end": 12.34
+		},
+		{
+			"word": "Unit",
+			"start": 12.34,
+			"end": 12.615
+		},
+		{
+			"word": "1",
+			"start": 12.615,
+			"end": 12.865
+		},
+		{
+			"word": "you'll",
+			"start": 12.865,
+			"end": 13.04
+		},
+		{
+			"word": "learn",
+			"start": 13.04,
+			"end": 13.315
+		},
+		{
+			"word": "what",
+			"start": 13.315,
+			"end": 13.478
+		},
+		{
+			"word": "changes",
+			"start": 13.478,
+			"end": 14.015
+		},
+		{
+			"word": "when",
+			"start": 14.015,
+			"end": 14.153
+		},
+		{
+			"word": "the",
+			"start": 14.153,
+			"end": 14.24
+		},
+		{
+			"word": "model",
+			"start": 14.24,
+			"end": 14.59
+		},
+		{
+			"word": "you",
+			"start": 14.59,
+			"end": 14.753
+		},
+		{
+			"word": "train",
+			"start": 14.753,
+			"end": 15.215
+		},
+		{
+			"word": "is",
+			"start": 15.215,
+			"end": 15.328
+		},
+		{
+			"word": "an",
+			"start": 15.328,
+			"end": 15.415
+		},
+		{
+			"word": "agent,",
+			"start": 15.415,
+			"end": 16.19
+		},
+		{
+			"word": "and",
+			"start": 16.19,
+			"end": 16.303
+		},
+		{
+			"word": "you'll",
+			"start": 16.303,
+			"end": 16.465
+		},
+		{
+			"word": "measure",
+			"start": 16.465,
+			"end": 16.828
+		},
+		{
+			"word": "how",
+			"start": 16.828,
+			"end": 17.04
+		},
+		{
+			"word": "well",
+			"start": 17.04,
+			"end": 17.265
+		},
+		{
+			"word": "a",
+			"start": 17.265,
+			"end": 17.403
+		},
+		{
+			"word": "small",
+			"start": 17.403,
+			"end": 17.815
+		},
+		{
+			"word": "model",
+			"start": 17.815,
+			"end": 18.178
+		},
+		{
+			"word": "solves",
+			"start": 18.178,
+			"end": 18.59
+		},
+		{
+			"word": "coding",
+			"start": 18.59,
+			"end": 18.965
+		},
+		{
+			"word": "tasks",
+			"start": 18.965,
+			"end": 19.79
+		},
+		{
+			"word": "before",
+			"start": 20.41,
+			"end": 20.748
+		},
+		{
+			"word": "any",
+			"start": 20.748,
+			"end": 20.935
+		},
+		{
+			"word": "training.",
+			"start": 20.935,
+			"end": 21.835
+		}
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 58
+	},
+	"groupId": "setup",
+	"groupTitle": "Setup",
+	"isFirstInGroup": false,
+	"audioFile": "setup-12.403ffeea.webm"
+}

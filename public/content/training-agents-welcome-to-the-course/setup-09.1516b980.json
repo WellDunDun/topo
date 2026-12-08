@@ -1,0 +1,637 @@
+{
+	"id": "setup-09",
+	"title": "5. Set up your code agent (optional)",
+	"text": "The dashboard opens in your browser with one run, setup-check, and its loss curve. A training job on HF Jobs can't open a dashboard on your machine, so the course training scripts send their curves to a private Space on the Hub instead. Unit 2 shows how. 5. Set up your code agent (optional) If you work with a code agent, you can install the hf-cli skill from Hugging Face Skills, which teaches the agent the hf commands used in this course. It's optional. Many agents already handle the hf commands without it. Claude Code",
+	"code": "hf skills add hf-cli --claude",
+	"resources": [
+		{
+			"label": "Hugging Face Skills",
+			"url": "https://github.com/huggingface/skills"
+		}
+	],
+	"contentHash": "b15cbee1bbcf4b1e",
+	"wordTimings": [
+		{
+			"word": "The",
+			"start": 0.25,
+			"end": 0.325
+		},
+		{
+			"word": "dashboard",
+			"start": 0.325,
+			"end": 0.925
+		},
+		{
+			"word": "opens",
+			"start": 0.925,
+			"end": 1.375
+		},
+		{
+			"word": "in",
+			"start": 1.375,
+			"end": 1.463
+		},
+		{
+			"word": "your",
+			"start": 1.463,
+			"end": 1.575
+		},
+		{
+			"word": "browser",
+			"start": 1.575,
+			"end": 2
+		},
+		{
+			"word": "with",
+			"start": 2,
+			"end": 2.188
+		},
+		{
+			"word": "one",
+			"start": 2.188,
+			"end": 2.425
+		},
+		{
+			"word": "run,",
+			"start": 2.425,
+			"end": 3.113
+		},
+		{
+			"word": "setup-check,",
+			"start": 3.113,
+			"end": 4.1,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "and",
+			"start": 4.1,
+			"end": 4.213
+		},
+		{
+			"word": "its",
+			"start": 4.213,
+			"end": 4.375
+		},
+		{
+			"word": "loss",
+			"start": 4.375,
+			"end": 4.7,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "curve.",
+			"start": 4.7,
+			"end": 5.663
+		},
+		{
+			"word": "A",
+			"start": 5.663,
+			"end": 5.775
+		},
+		{
+			"word": "training",
+			"start": 5.775,
+			"end": 6.175
+		},
+		{
+			"word": "job",
+			"start": 6.175,
+			"end": 6.513
+		},
+		{
+			"word": "on",
+			"start": 6.513,
+			"end": 6.688
+		},
+		{
+			"word": "HF",
+			"start": 6.688,
+			"end": 7.188
+		},
+		{
+			"word": "Jobs",
+			"start": 7.188,
+			"end": 7.825
+		},
+		{
+			"word": "can't",
+			"start": 7.825,
+			"end": 8.15
+		},
+		{
+			"word": "open",
+			"start": 8.15,
+			"end": 8.45
+		},
+		{
+			"word": "a",
+			"start": 8.45,
+			"end": 8.525
+		},
+		{
+			"word": "dashboard",
+			"start": 8.525,
+			"end": 9.088
+		},
+		{
+			"word": "on",
+			"start": 9.088,
+			"end": 9.188
+		},
+		{
+			"word": "your",
+			"start": 9.188,
+			"end": 9.288
+		},
+		{
+			"word": "machine,",
+			"start": 9.288,
+			"end": 10.125
+		},
+		{
+			"word": "so",
+			"start": 10.125,
+			"end": 10.263
+		},
+		{
+			"word": "the",
+			"start": 10.263,
+			"end": 10.35
+		},
+		{
+			"word": "course",
+			"start": 10.35,
+			"end": 10.675
+		},
+		{
+			"word": "training",
+			"start": 10.675,
+			"end": 11.05
+		},
+		{
+			"word": "scripts",
+			"start": 11.05,
+			"end": 11.488
+		},
+		{
+			"word": "send",
+			"start": 11.488,
+			"end": 11.713
+		},
+		{
+			"word": "their",
+			"start": 11.713,
+			"end": 11.85
+		},
+		{
+			"word": "curves",
+			"start": 11.85,
+			"end": 12.275
+		},
+		{
+			"word": "to",
+			"start": 12.275,
+			"end": 12.363
+		},
+		{
+			"word": "a",
+			"start": 12.363,
+			"end": 12.425
+		},
+		{
+			"word": "private",
+			"start": 12.425,
+			"end": 12.825
+		},
+		{
+			"word": "Space",
+			"start": 12.825,
+			"end": 13.188
+		},
+		{
+			"word": "on",
+			"start": 13.188,
+			"end": 13.288
+		},
+		{
+			"word": "the",
+			"start": 13.288,
+			"end": 13.375
+		},
+		{
+			"word": "Hub",
+			"start": 13.375,
+			"end": 13.65
+		},
+		{
+			"word": "instead.",
+			"start": 13.65,
+			"end": 14.625
+		},
+		{
+			"word": "Unit",
+			"start": 15.195,
+			"end": 15.445
+		},
+		{
+			"word": "2",
+			"start": 15.445,
+			"end": 15.658
+		},
+		{
+			"word": "shows",
+			"start": 15.658,
+			"end": 15.97
+		},
+		{
+			"word": "how.",
+			"start": 15.97,
+			"end": 16.695
+		},
+		{
+			"word": "5.",
+			"start": 17.215,
+			"end": 17.703,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "Set",
+			"start": 17.703,
+			"end": 17.853,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "up",
+			"start": 17.853,
+			"end": 17.953,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "your",
+			"start": 17.953,
+			"end": 18.065,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "code",
+			"start": 18.065,
+			"end": 18.353,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "agent",
+			"start": 18.353,
+			"end": 18.79,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "(optional)",
+			"start": 18.79,
+			"end": 19.765,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "If",
+			"start": 20.235,
+			"end": 20.385,
+			"paragraphBreak": true
+		},
+		{
+			"word": "you",
+			"start": 20.385,
+			"end": 20.51
+		},
+		{
+			"word": "work",
+			"start": 20.51,
+			"end": 20.773
+		},
+		{
+			"word": "with",
+			"start": 20.773,
+			"end": 20.898
+		},
+		{
+			"word": "a",
+			"start": 20.898,
+			"end": 20.998
+		},
+		{
+			"word": "code",
+			"start": 20.998,
+			"end": 21.36
+		},
+		{
+			"word": "agent,",
+			"start": 21.36,
+			"end": 22.135
+		},
+		{
+			"word": "you",
+			"start": 22.135,
+			"end": 22.285
+		},
+		{
+			"word": "can",
+			"start": 22.285,
+			"end": 22.398
+		},
+		{
+			"word": "install",
+			"start": 22.398,
+			"end": 22.91
+		},
+		{
+			"word": "the",
+			"start": 22.91,
+			"end": 23.048
+		},
+		{
+			"word": "hf-cli",
+			"start": 23.048,
+			"end": 23.873,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "skill",
+			"start": 23.873,
+			"end": 24.26
+		},
+		{
+			"word": "from",
+			"start": 24.26,
+			"end": 24.473
+		},
+		{
+			"word": "Hugging",
+			"start": 24.473,
+			"end": 24.848
+		},
+		{
+			"word": "Face",
+			"start": 24.848,
+			"end": 25.135
+		},
+		{
+			"word": "Skills,",
+			"start": 25.135,
+			"end": 25.935
+		},
+		{
+			"word": "which",
+			"start": 25.935,
+			"end": 26.148
+		},
+		{
+			"word": "teaches",
+			"start": 26.148,
+			"end": 26.548
+		},
+		{
+			"word": "the",
+			"start": 26.548,
+			"end": 26.697
+		},
+		{
+			"word": "agent",
+			"start": 26.697,
+			"end": 27.085
+		},
+		{
+			"word": "the",
+			"start": 27.085,
+			"end": 27.248
+		},
+		{
+			"word": "hf",
+			"start": 27.248,
+			"end": 27.785,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "commands",
+			"start": 27.785,
+			"end": 28.322
+		},
+		{
+			"word": "used",
+			"start": 28.322,
+			"end": 28.697
+		},
+		{
+			"word": "in",
+			"start": 28.697,
+			"end": 28.773
+		},
+		{
+			"word": "this",
+			"start": 28.773,
+			"end": 28.935
+		},
+		{
+			"word": "course.",
+			"start": 28.935,
+			"end": 29.86
+		},
+		{
+			"word": "It's",
+			"start": 29.86,
+			"end": 30.085
+		},
+		{
+			"word": "optional.",
+			"start": 30.085,
+			"end": 31.085
+		},
+		{
+			"word": "Many",
+			"start": 31.085,
+			"end": 31.385
+		},
+		{
+			"word": "agents",
+			"start": 31.385,
+			"end": 31.822
+		},
+		{
+			"word": "already",
+			"start": 31.822,
+			"end": 32.21
+		},
+		{
+			"word": "handle",
+			"start": 32.21,
+			"end": 32.548
+		},
+		{
+			"word": "the",
+			"start": 32.548,
+			"end": 32.697
+		},
+		{
+			"word": "hf",
+			"start": 32.697,
+			"end": 33.185,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "commands",
+			"start": 33.185,
+			"end": 33.61
+		},
+		{
+			"word": "without",
+			"start": 33.61,
+			"end": 33.935
+		},
+		{
+			"word": "it.",
+			"start": 33.935,
+			"end": 34.51
+		},
+		{
+			"word": "Claude",
+			"start": 35.08,
+			"end": 35.38,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "Code",
+			"start": 35.38,
+			"end": 35.98,
+			"style": {
+				"bold": true
+			}
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-hf-skills-add-hf-cli-cla-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "hf",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "skills",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "add",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "hf-cli",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--claude",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-hf-skills-add-hf-cli-cla-0"
+				],
+				"state": {
+					"auto-hf-skills-add-hf-cli-cla-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 95
+	},
+	"groupId": "setup",
+	"groupTitle": "Setup",
+	"isFirstInGroup": false,
+	"audioFile": "setup-09.c1d5e833.webm"
+}

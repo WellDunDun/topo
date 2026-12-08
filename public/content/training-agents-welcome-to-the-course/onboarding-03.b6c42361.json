@@ -1,0 +1,1489 @@
+{
+	"id": "onboarding-03",
+	"title": "Working through the course with your agent",
+	"text": "Working through the course with your agent Your agent can read the course itself. Every page is also available as plain Markdown, which is easier for an agent to read. The Copy page button at the top right of each page copies it, or you can add .md to the end of the page's URL. The course also has an index of all its pages at llms.txt. The Hugging Face documentation works the same way, for example the TRL docs. Some ways to use this. They're examples, so phrase them however works best with your agent: Run an exercise: \"Read https://huggingface.co/learn/training-agents-course/unit1/hands-on.md and run the exercise on HF Jobs. Ask me before launching any paid job and tell me its estimated cost. Follow the job and tell me the final score. Never read, print or copy my HF token.\" Adapt an exercise: \"Read the Unit 1 hands-on and run it with a different small model. Tell me what you had to change. Never read, print or copy my HF token.\" Ask about the content: \"Read Unit 1 and explain the difference between a harness and the scaffolding, using the course's running example.\" Your agent can run the exercises for you (we tested it with the Unit 1 hands-on). Read the concept pages yourself, and let the agent handle the commands while you focus on why each method works.",
+	"code": "",
+	"resources": [
+		{
+			"label": "llms.txt",
+			"url": "https://huggingface.co/learn/training-agents-course/llms.txt"
+		},
+		{
+			"label": "TRL docs",
+			"url": "https://huggingface.co/docs/trl/llms.txt"
+		}
+	],
+	"contentHash": "c388f176cd742982",
+	"wordTimings": [
+		{
+			"word": "Working",
+			"start": 0.3,
+			"end": 0.625,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "through",
+			"start": 0.625,
+			"end": 0.813,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "the",
+			"start": 0.813,
+			"end": 0.9,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "course",
+			"start": 0.9,
+			"end": 1.3,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "with",
+			"start": 1.3,
+			"end": 1.438,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "your",
+			"start": 1.438,
+			"end": 1.55,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "agent",
+			"start": 1.55,
+			"end": 2.2,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Your",
+			"start": 2.82,
+			"end": 2.995,
+			"paragraphBreak": true
+		},
+		{
+			"word": "agent",
+			"start": 2.995,
+			"end": 3.395
+		},
+		{
+			"word": "can",
+			"start": 3.395,
+			"end": 3.545
+		},
+		{
+			"word": "read",
+			"start": 3.545,
+			"end": 3.758
+		},
+		{
+			"word": "the",
+			"start": 3.758,
+			"end": 3.845
+		},
+		{
+			"word": "course",
+			"start": 3.845,
+			"end": 4.17
+		},
+		{
+			"word": "itself.",
+			"start": 4.17,
+			"end": 5.233
+		},
+		{
+			"word": "Every",
+			"start": 5.233,
+			"end": 5.545
+		},
+		{
+			"word": "page",
+			"start": 5.545,
+			"end": 5.92
+		},
+		{
+			"word": "is",
+			"start": 5.92,
+			"end": 6.07
+		},
+		{
+			"word": "also",
+			"start": 6.07,
+			"end": 6.445
+		},
+		{
+			"word": "available",
+			"start": 6.445,
+			"end": 7.008
+		},
+		{
+			"word": "as",
+			"start": 7.008,
+			"end": 7.183
+		},
+		{
+			"word": "plain",
+			"start": 7.183,
+			"end": 7.52
+		},
+		{
+			"word": "Markdown,",
+			"start": 7.52,
+			"end": 8.345
+		},
+		{
+			"word": "which",
+			"start": 8.345,
+			"end": 8.545
+		},
+		{
+			"word": "is",
+			"start": 8.545,
+			"end": 8.708
+		},
+		{
+			"word": "easier",
+			"start": 8.708,
+			"end": 9.17
+		},
+		{
+			"word": "for",
+			"start": 9.17,
+			"end": 9.282
+		},
+		{
+			"word": "an",
+			"start": 9.282,
+			"end": 9.407
+		},
+		{
+			"word": "agent",
+			"start": 9.407,
+			"end": 9.745
+		},
+		{
+			"word": "to",
+			"start": 9.745,
+			"end": 9.87
+		},
+		{
+			"word": "read.",
+			"start": 9.87,
+			"end": 10.833
+		},
+		{
+			"word": "The",
+			"start": 10.833,
+			"end": 10.97
+		},
+		{
+			"word": "Copy",
+			"start": 10.97,
+			"end": 11.32,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "page",
+			"start": 11.32,
+			"end": 11.67,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "button",
+			"start": 11.67,
+			"end": 11.945
+		},
+		{
+			"word": "at",
+			"start": 11.945,
+			"end": 12.033
+		},
+		{
+			"word": "the",
+			"start": 12.033,
+			"end": 12.133
+		},
+		{
+			"word": "top",
+			"start": 12.133,
+			"end": 12.445
+		},
+		{
+			"word": "right",
+			"start": 12.445,
+			"end": 12.633
+		},
+		{
+			"word": "of",
+			"start": 12.633,
+			"end": 12.72
+		},
+		{
+			"word": "each",
+			"start": 12.72,
+			"end": 12.945
+		},
+		{
+			"word": "page",
+			"start": 12.945,
+			"end": 13.295
+		},
+		{
+			"word": "copies",
+			"start": 13.295,
+			"end": 13.733
+		},
+		{
+			"word": "it,",
+			"start": 13.733,
+			"end": 14.195
+		},
+		{
+			"word": "or",
+			"start": 14.195,
+			"end": 14.345
+		},
+		{
+			"word": "you",
+			"start": 14.345,
+			"end": 14.445
+		},
+		{
+			"word": "can",
+			"start": 14.445,
+			"end": 14.633
+		},
+		{
+			"word": "add",
+			"start": 14.633,
+			"end": 15.22
+		},
+		{
+			"word": ".md",
+			"start": 15.22,
+			"end": 15.795,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "to",
+			"start": 15.795,
+			"end": 15.883
+		},
+		{
+			"word": "the",
+			"start": 15.883,
+			"end": 15.995
+		},
+		{
+			"word": "end",
+			"start": 15.995,
+			"end": 16.182
+		},
+		{
+			"word": "of",
+			"start": 16.182,
+			"end": 16.258
+		},
+		{
+			"word": "the",
+			"start": 16.258,
+			"end": 16.345
+		},
+		{
+			"word": "page's",
+			"start": 16.345,
+			"end": 16.807
+		},
+		{
+			"word": "URL.",
+			"start": 16.807,
+			"end": 17.858
+		},
+		{
+			"word": "The",
+			"start": 17.858,
+			"end": 18.195
+		},
+		{
+			"word": "course",
+			"start": 18.915,
+			"end": 19.303
+		},
+		{
+			"word": "also",
+			"start": 19.303,
+			"end": 19.715
+		},
+		{
+			"word": "has",
+			"start": 19.715,
+			"end": 19.877
+		},
+		{
+			"word": "an",
+			"start": 19.877,
+			"end": 19.965
+		},
+		{
+			"word": "index",
+			"start": 19.965,
+			"end": 20.353
+		},
+		{
+			"word": "of",
+			"start": 20.353,
+			"end": 20.478
+		},
+		{
+			"word": "all",
+			"start": 20.478,
+			"end": 20.678
+		},
+		{
+			"word": "its",
+			"start": 20.678,
+			"end": 20.84
+		},
+		{
+			"word": "pages",
+			"start": 20.84,
+			"end": 21.353
+		},
+		{
+			"word": "at",
+			"start": 21.353,
+			"end": 21.528
+		},
+		{
+			"word": "llms.txt.",
+			"start": 21.528,
+			"end": 23.903,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "The",
+			"start": 23.903,
+			"end": 24.015
+		},
+		{
+			"word": "Hugging",
+			"start": 24.015,
+			"end": 24.377
+		},
+		{
+			"word": "Face",
+			"start": 24.377,
+			"end": 24.715
+		},
+		{
+			"word": "documentation",
+			"start": 24.715,
+			"end": 25.54
+		},
+		{
+			"word": "works",
+			"start": 25.54,
+			"end": 25.815
+		},
+		{
+			"word": "the",
+			"start": 25.815,
+			"end": 25.928
+		},
+		{
+			"word": "same",
+			"start": 25.928,
+			"end": 26.24
+		},
+		{
+			"word": "way,",
+			"start": 26.24,
+			"end": 26.79
+		},
+		{
+			"word": "for",
+			"start": 26.79,
+			"end": 26.903
+		},
+		{
+			"word": "example",
+			"start": 26.903,
+			"end": 27.39
+		},
+		{
+			"word": "the",
+			"start": 27.39,
+			"end": 27.502
+		},
+		{
+			"word": "TRL",
+			"start": 27.502,
+			"end": 28.065
+		},
+		{
+			"word": "docs.",
+			"start": 28.065,
+			"end": 28.89
+		},
+		{
+			"word": "Some",
+			"start": 29.41,
+			"end": 29.635,
+			"paragraphBreak": true
+		},
+		{
+			"word": "ways",
+			"start": 29.635,
+			"end": 29.91
+		},
+		{
+			"word": "to",
+			"start": 29.91,
+			"end": 30.01
+		},
+		{
+			"word": "use",
+			"start": 30.01,
+			"end": 30.26
+		},
+		{
+			"word": "this.",
+			"start": 30.26,
+			"end": 30.96
+		},
+		{
+			"word": "They're",
+			"start": 30.96,
+			"end": 31.135
+		},
+		{
+			"word": "examples,",
+			"start": 31.135,
+			"end": 31.96
+		},
+		{
+			"word": "so",
+			"start": 31.96,
+			"end": 32.148
+		},
+		{
+			"word": "phrase",
+			"start": 32.148,
+			"end": 32.498
+		},
+		{
+			"word": "them",
+			"start": 32.498,
+			"end": 32.66
+		},
+		{
+			"word": "however",
+			"start": 32.66,
+			"end": 33.085
+		},
+		{
+			"word": "works",
+			"start": 33.085,
+			"end": 33.41
+		},
+		{
+			"word": "best",
+			"start": 33.41,
+			"end": 33.723
+		},
+		{
+			"word": "with",
+			"start": 33.723,
+			"end": 33.848
+		},
+		{
+			"word": "your",
+			"start": 33.848,
+			"end": 33.96
+		},
+		{
+			"word": "agent:",
+			"start": 33.96,
+			"end": 34.785
+		},
+		{
+			"word": "Run",
+			"start": 35.33,
+			"end": 35.518,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "an",
+			"start": 35.518,
+			"end": 35.605,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "exercise:",
+			"start": 35.605,
+			"end": 36.73,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "\"Read",
+			"start": 36.73,
+			"end": 37.055,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "https://huggingface.co/learn/training-agents-course/unit1/hands-on.md",
+			"start": 37.055,
+			"end": 45.468,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "and",
+			"start": 45.468,
+			"end": 45.605,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "run",
+			"start": 45.605,
+			"end": 45.793,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "the",
+			"start": 45.793,
+			"end": 45.905,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "exercise",
+			"start": 45.905,
+			"end": 46.63,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "on",
+			"start": 46.63,
+			"end": 46.843,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "HF",
+			"start": 46.843,
+			"end": 47.343,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "Jobs.",
+			"start": 47.343,
+			"end": 48.355,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "Ask",
+			"start": 48.355,
+			"end": 48.693,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "me",
+			"start": 48.693,
+			"end": 48.83,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "before",
+			"start": 48.83,
+			"end": 49.18,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "launching",
+			"start": 49.18,
+			"end": 49.63,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "any",
+			"start": 49.63,
+			"end": 49.843,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "paid",
+			"start": 49.843,
+			"end": 50.18,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "job",
+			"start": 50.18,
+			"end": 50.705,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "and",
+			"start": 50.705,
+			"end": 50.868,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "tell",
+			"start": 50.868,
+			"end": 51.093,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "me",
+			"start": 51.093,
+			"end": 51.23,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "its",
+			"start": 51.23,
+			"end": 51.443,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "estimated",
+			"start": 51.443,
+			"end": 52.08,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "cost.",
+			"start": 52.08,
+			"end": 53.03,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "Follow",
+			"start": 53.03,
+			"end": 53.355,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "the",
+			"start": 53.355,
+			"end": 53.468,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "job",
+			"start": 53.468,
+			"end": 53.943,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "and",
+			"start": 53.943,
+			"end": 54.093,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "tell",
+			"start": 54.093,
+			"end": 54.318,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "me",
+			"start": 54.318,
+			"end": 54.418,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "the",
+			"start": 54.418,
+			"end": 54.518,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "final",
+			"start": 54.518,
+			"end": 54.918,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "score.",
+			"start": 54.918,
+			"end": 55.755,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "Never",
+			"start": 56.3,
+			"end": 56.575,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "read,",
+			"start": 56.575,
+			"end": 57.125,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "print",
+			"start": 57.125,
+			"end": 57.4,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "or",
+			"start": 57.4,
+			"end": 57.525,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "copy",
+			"start": 57.525,
+			"end": 57.863,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "my",
+			"start": 57.863,
+			"end": 58,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "HF",
+			"start": 58,
+			"end": 58.425,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "token.\"",
+			"start": 58.425,
+			"end": 59.275,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "Adapt",
+			"start": 59.77,
+			"end": 60.107,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "an",
+			"start": 60.107,
+			"end": 60.195,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "exercise:",
+			"start": 60.195,
+			"end": 61.37,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "\"Read",
+			"start": 61.37,
+			"end": 61.62,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "the",
+			"start": 61.62,
+			"end": 61.72,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "Unit",
+			"start": 61.72,
+			"end": 61.97,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "1",
+			"start": 61.97,
+			"end": 62.17,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "hands-on",
+			"start": 62.17,
+			"end": 62.832,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "and",
+			"start": 62.832,
+			"end": 62.982,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "run",
+			"start": 62.982,
+			"end": 63.22,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "it",
+			"start": 63.22,
+			"end": 63.332,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "with",
+			"start": 63.332,
+			"end": 63.457,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "a",
+			"start": 63.457,
+			"end": 63.533,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "different",
+			"start": 63.533,
+			"end": 63.883,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "small",
+			"start": 63.883,
+			"end": 64.27,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "model.",
+			"start": 64.27,
+			"end": 65.158,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "Tell",
+			"start": 65.158,
+			"end": 65.382,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "me",
+			"start": 65.382,
+			"end": 65.507,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "what",
+			"start": 65.507,
+			"end": 65.633,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "you",
+			"start": 65.633,
+			"end": 65.72,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "had",
+			"start": 65.72,
+			"end": 65.895,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "to",
+			"start": 65.895,
+			"end": 66.02,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "change.",
+			"start": 66.02,
+			"end": 66.895,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "Never",
+			"start": 66.895,
+			"end": 67.258,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "read,",
+			"start": 67.258,
+			"end": 67.858,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "print",
+			"start": 67.858,
+			"end": 68.258,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "or",
+			"start": 68.258,
+			"end": 68.433,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "copy",
+			"start": 68.433,
+			"end": 68.845,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "my",
+			"start": 68.845,
+			"end": 69.058,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "HF",
+			"start": 69.058,
+			"end": 69.52,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "token.\"",
+			"start": 69.52,
+			"end": 70.345,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "Ask",
+			"start": 70.865,
+			"end": 71.178,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "about",
+			"start": 71.178,
+			"end": 71.403,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "the",
+			"start": 71.403,
+			"end": 71.49,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "content:",
+			"start": 71.49,
+			"end": 72.615,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "\"Read",
+			"start": 72.615,
+			"end": 72.915,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "Unit",
+			"start": 72.915,
+			"end": 73.19,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "1",
+			"start": 73.19,
+			"end": 73.653,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "and",
+			"start": 73.653,
+			"end": 73.778,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "explain",
+			"start": 73.778,
+			"end": 74.227,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "the",
+			"start": 74.227,
+			"end": 74.315,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "difference",
+			"start": 74.315,
+			"end": 74.74,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "between",
+			"start": 74.74,
+			"end": 75.065,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "a",
+			"start": 75.065,
+			"end": 75.14,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "harness",
+			"start": 75.14,
+			"end": 75.615,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "and",
+			"start": 75.615,
+			"end": 75.727,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "the",
+			"start": 75.727,
+			"end": 75.815,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "scaffolding,",
+			"start": 75.815,
+			"end": 76.803,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "using",
+			"start": 76.803,
+			"end": 77.153,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "the",
+			"start": 77.153,
+			"end": 77.24,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "course's",
+			"start": 77.24,
+			"end": 77.74,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "running",
+			"start": 77.74,
+			"end": 78.04,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "example.\"",
+			"start": 78.04,
+			"end": 78.99,
+			"style": {
+				"italic": true
+			}
+		},
+		{
+			"word": "Your",
+			"start": 79.485,
+			"end": 79.673,
+			"paragraphBreak": true
+		},
+		{
+			"word": "agent",
+			"start": 79.673,
+			"end": 80.135
+		},
+		{
+			"word": "can",
+			"start": 80.135,
+			"end": 80.335
+		},
+		{
+			"word": "run",
+			"start": 80.335,
+			"end": 80.523
+		},
+		{
+			"word": "the",
+			"start": 80.523,
+			"end": 80.635
+		},
+		{
+			"word": "exercises",
+			"start": 80.635,
+			"end": 81.335
+		},
+		{
+			"word": "for",
+			"start": 81.335,
+			"end": 81.473
+		},
+		{
+			"word": "you",
+			"start": 81.473,
+			"end": 81.96
+		},
+		{
+			"word": "(we",
+			"start": 81.96,
+			"end": 82.197
+		},
+		{
+			"word": "tested",
+			"start": 82.197,
+			"end": 82.585
+		},
+		{
+			"word": "it",
+			"start": 82.585,
+			"end": 82.76
+		},
+		{
+			"word": "with",
+			"start": 82.76,
+			"end": 82.898
+		},
+		{
+			"word": "the",
+			"start": 82.898,
+			"end": 83.023
+		},
+		{
+			"word": "Unit",
+			"start": 83.023,
+			"end": 83.372
+		},
+		{
+			"word": "1",
+			"start": 83.372,
+			"end": 83.635
+		},
+		{
+			"word": "hands-on).",
+			"start": 83.635,
+			"end": 84.96
+		},
+		{
+			"word": "Read",
+			"start": 84.96,
+			"end": 85.285
+		},
+		{
+			"word": "the",
+			"start": 85.285,
+			"end": 85.385
+		},
+		{
+			"word": "concept",
+			"start": 85.385,
+			"end": 85.947
+		},
+		{
+			"word": "pages",
+			"start": 85.947,
+			"end": 86.298
+		},
+		{
+			"word": "yourself,",
+			"start": 86.298,
+			"end": 87.122
+		},
+		{
+			"word": "and",
+			"start": 87.122,
+			"end": 87.26
+		},
+		{
+			"word": "let",
+			"start": 87.26,
+			"end": 87.423
+		},
+		{
+			"word": "the",
+			"start": 87.423,
+			"end": 87.572
+		},
+		{
+			"word": "agent",
+			"start": 87.572,
+			"end": 87.973
+		},
+		{
+			"word": "handle",
+			"start": 87.973,
+			"end": 88.348
+		},
+		{
+			"word": "the",
+			"start": 88.348,
+			"end": 88.435
+		},
+		{
+			"word": "commands",
+			"start": 88.435,
+			"end": 89.085
+		},
+		{
+			"word": "while",
+			"start": 89.085,
+			"end": 89.285
+		},
+		{
+			"word": "you",
+			"start": 89.285,
+			"end": 89.423
+		},
+		{
+			"word": "focus",
+			"start": 89.423,
+			"end": 89.81
+		},
+		{
+			"word": "on",
+			"start": 89.81,
+			"end": 90.01
+		},
+		{
+			"word": "why",
+			"start": 90.01,
+			"end": 90.335
+		},
+		{
+			"word": "each",
+			"start": 90.335,
+			"end": 90.66
+		},
+		{
+			"word": "method",
+			"start": 90.66,
+			"end": 91.01
+		},
+		{
+			"word": "works.",
+			"start": 91.01,
+			"end": 91.81
+		}
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 227
+	},
+	"groupId": "onboarding",
+	"groupTitle": "Onboarding",
+	"isFirstInGroup": false,
+	"audioFile": "onboarding-03.4a1d2838.webm"
+}

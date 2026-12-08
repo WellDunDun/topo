@@ -1,0 +1,409 @@
+{
+	"wordTimings": [
+		{
+			"index": 0,
+			"word": "This",
+			"start": 0.275,
+			"end": 0.513
+		},
+		{
+			"index": 1,
+			"word": "job",
+			"start": 0.513,
+			"end": 0.85
+		},
+		{
+			"index": 2,
+			"word": "takes",
+			"start": 0.85,
+			"end": 1.088
+		},
+		{
+			"index": 3,
+			"word": "a",
+			"start": 1.088,
+			"end": 1.15
+		},
+		{
+			"index": 4,
+			"word": "while.",
+			"start": 1.15,
+			"end": 1.963
+		},
+		{
+			"index": 5,
+			"word": "To",
+			"start": 1.963,
+			"end": 2.075
+		},
+		{
+			"index": 6,
+			"word": "get",
+			"start": 2.075,
+			"end": 2.238
+		},
+		{
+			"index": 7,
+			"word": "your",
+			"start": 2.238,
+			"end": 2.35
+		},
+		{
+			"index": 8,
+			"word": "terminal",
+			"start": 2.35,
+			"end": 2.725
+		},
+		{
+			"index": 9,
+			"word": "back,",
+			"start": 2.725,
+			"end": 3.388
+		},
+		{
+			"index": 10,
+			"word": "add",
+			"start": 3.388,
+			"end": 3.6
+		},
+		{
+			"index": 11,
+			"word": "--detach",
+			"start": 3.6,
+			"end": 4.075
+		},
+		{
+			"index": 12,
+			"word": "after",
+			"start": 4.075,
+			"end": 4.375
+		},
+		{
+			"index": 13,
+			"word": "run",
+			"start": 4.375,
+			"end": 4.7
+		},
+		{
+			"index": 14,
+			"word": "and",
+			"start": 4.7,
+			"end": 4.838
+		},
+		{
+			"index": 15,
+			"word": "follow",
+			"start": 4.838,
+			"end": 5.175
+		},
+		{
+			"index": 16,
+			"word": "the",
+			"start": 5.175,
+			"end": 5.3
+		},
+		{
+			"index": 17,
+			"word": "logs",
+			"start": 5.3,
+			"end": 5.738
+		},
+		{
+			"index": 18,
+			"word": "with",
+			"start": 5.738,
+			"end": 5.913
+		},
+		{
+			"index": 19,
+			"word": "hf jobs logs -f <job_id>,",
+			"start": 5.913,
+			"end": 8.65
+		},
+		{
+			"index": 20,
+			"word": "as",
+			"start": 8.65,
+			"end": 8.875
+		},
+		{
+			"index": 21,
+			"word": "in",
+			"start": 8.875,
+			"end": 9
+		},
+		{
+			"index": 22,
+			"word": "Unit",
+			"start": 9,
+			"end": 9.25
+		},
+		{
+			"index": 23,
+			"word": "1.",
+			"start": 9.25,
+			"end": 9.95
+		},
+		{
+			"index": 24,
+			"word": "It",
+			"start": 10.42,
+			"end": 10.545
+		},
+		{
+			"index": 25,
+			"word": "takes",
+			"start": 10.545,
+			"end": 10.783
+		},
+		{
+			"index": 26,
+			"word": "about",
+			"start": 10.783,
+			"end": 11.058
+		},
+		{
+			"index": 27,
+			"word": "20",
+			"start": 11.058,
+			"end": 11.395
+		},
+		{
+			"index": 28,
+			"word": "minutes",
+			"start": 11.395,
+			"end": 11.683
+		},
+		{
+			"index": 29,
+			"word": "on",
+			"start": 11.683,
+			"end": 11.783
+		},
+		{
+			"index": 30,
+			"word": "an",
+			"start": 11.783,
+			"end": 11.908
+		},
+		{
+			"index": 31,
+			"word": "H200",
+			"start": 11.908,
+			"end": 13.157
+		},
+		{
+			"index": 32,
+			"word": "(",
+			"start": 13.157,
+			"end": 13.245
+		},
+		{
+			"index": 33,
+			"word": "h200,",
+			"start": 13.245,
+			"end": 14.407
+		},
+		{
+			"index": 34,
+			"word": "$5",
+			"start": 14.407,
+			"end": 15.17
+		},
+		{
+			"index": 35,
+			"word": "per",
+			"start": 15.17,
+			"end": 15.295
+		},
+		{
+			"index": 36,
+			"word": "hour),",
+			"start": 15.295,
+			"end": 16.083
+		},
+		{
+			"index": 37,
+			"word": "so",
+			"start": 16.083,
+			"end": 16.383
+		},
+		{
+			"index": 38,
+			"word": "around",
+			"start": 16.383,
+			"end": 16.72
+		},
+		{
+			"index": 39,
+			"word": "$1.70.",
+			"start": 16.72,
+			"end": 18.908
+		},
+		{
+			"index": 40,
+			"word": "The",
+			"start": 18.908,
+			"end": 19.045
+		},
+		{
+			"index": 41,
+			"word": "teacher",
+			"start": 19.045,
+			"end": 19.47
+		},
+		{
+			"index": 42,
+			"word": "needs",
+			"start": 19.47,
+			"end": 19.708
+		},
+		{
+			"index": 43,
+			"word": "a",
+			"start": 19.708,
+			"end": 19.82
+		},
+		{
+			"index": 44,
+			"word": "big",
+			"start": 19.82,
+			"end": 20.133
+		},
+		{
+			"index": 45,
+			"word": "GPU",
+			"start": 20.133,
+			"end": 20.72
+		},
+		{
+			"index": 46,
+			"word": "to",
+			"start": 20.72,
+			"end": 20.87
+		},
+		{
+			"index": 47,
+			"word": "fit,",
+			"start": 20.87,
+			"end": 21.545
+		},
+		{
+			"index": 48,
+			"word": "which",
+			"start": 21.545,
+			"end": 21.745
+		},
+		{
+			"index": 49,
+			"word": "is",
+			"start": 21.745,
+			"end": 21.895
+		},
+		{
+			"index": 50,
+			"word": "why",
+			"start": 21.895,
+			"end": 22.12
+		},
+		{
+			"index": 51,
+			"word": "this",
+			"start": 22.12,
+			"end": 22.295
+		},
+		{
+			"index": 52,
+			"word": "step",
+			"start": 22.295,
+			"end": 22.645
+		},
+		{
+			"index": 53,
+			"word": "is",
+			"start": 22.645,
+			"end": 22.795
+		},
+		{
+			"index": 54,
+			"word": "the",
+			"start": 22.795,
+			"end": 22.895
+		},
+		{
+			"index": 55,
+			"word": "most",
+			"start": 22.895,
+			"end": 23.17
+		},
+		{
+			"index": 56,
+			"word": "expensive",
+			"start": 23.17,
+			"end": 23.82
+		},
+		{
+			"index": 57,
+			"word": "one.",
+			"start": 23.82,
+			"end": 24.52
+		},
+		{
+			"index": 58,
+			"word": "When",
+			"start": 24.99,
+			"end": 25.103
+		},
+		{
+			"index": 59,
+			"word": "it",
+			"start": 25.103,
+			"end": 25.19
+		},
+		{
+			"index": 60,
+			"word": "finishes,",
+			"start": 25.19,
+			"end": 25.903
+		},
+		{
+			"index": 61,
+			"word": "train",
+			"start": 25.903,
+			"end": 26.178
+		},
+		{
+			"index": 62,
+			"word": "the",
+			"start": 26.178,
+			"end": 26.265
+		},
+		{
+			"index": 63,
+			"word": "student",
+			"start": 26.265,
+			"end": 26.603
+		},
+		{
+			"index": 64,
+			"word": "on",
+			"start": 26.603,
+			"end": 26.702
+		},
+		{
+			"index": 65,
+			"word": "the",
+			"start": 26.702,
+			"end": 26.79
+		},
+		{
+			"index": 66,
+			"word": "traces:",
+			"start": 26.79,
+			"end": 27.765
+		}
+	],
+	"textHash": "7c5433c79162facb",
+	"wordCount": 67,
+	"source": "generated"
+}

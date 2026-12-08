@@ -1,7 +1,5 @@
 import type { ChapterManifest } from "@/lib/tooling/types"
 
-export const isSmolChapter = (id: string) => id.startsWith("smol-")
-
 /** Get the published section count from groups, which exclude draft groups. */
 export function getPublishedSectionCount(manifest: ChapterManifest): number {
 	if (manifest.groups && manifest.groups.length > 0) {

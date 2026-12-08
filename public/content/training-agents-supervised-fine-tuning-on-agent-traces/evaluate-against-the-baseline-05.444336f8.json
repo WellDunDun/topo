@@ -1,0 +1,169 @@
+{
+	"id": "evaluate-against-the-baseline-05",
+	"title": "The agent got worse at recovering",
+	"text": "The agent got worse at recovering The evaluation script also prints a line like this one:",
+	"code": "[eval] /models/sft: 270/771 runs hit a tool error, 60 of them still passed every test (22.2%)",
+	"contentHash": "00f9070cd9d53fcc",
+	"wordTimings": [
+		{
+			"word": "The",
+			"start": 0.275,
+			"end": 0.413,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "agent",
+			"start": 0.413,
+			"end": 0.75,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "got",
+			"start": 0.75,
+			"end": 0.975,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "worse",
+			"start": 0.975,
+			"end": 1.3,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "at",
+			"start": 1.3,
+			"end": 1.388,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "recovering",
+			"start": 1.388,
+			"end": 2.225,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "The",
+			"start": 2.82,
+			"end": 2.945,
+			"paragraphBreak": true
+		},
+		{
+			"word": "evaluation",
+			"start": 2.945,
+			"end": 3.62
+		},
+		{
+			"word": "script",
+			"start": 3.62,
+			"end": 4.145
+		},
+		{
+			"word": "also",
+			"start": 4.145,
+			"end": 4.52
+		},
+		{
+			"word": "prints",
+			"start": 4.52,
+			"end": 4.758
+		},
+		{
+			"word": "a",
+			"start": 4.758,
+			"end": 4.845
+		},
+		{
+			"word": "line",
+			"start": 4.845,
+			"end": 5.158
+		},
+		{
+			"word": "like",
+			"start": 5.158,
+			"end": 5.32
+		},
+		{
+			"word": "this",
+			"start": 5.32,
+			"end": 5.52
+		},
+		{
+			"word": "one:",
+			"start": 5.52,
+			"end": 6.17
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-eval-models-sft-270-771--0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "[eval] /models/sft: 270/771 runs hit a tool error, 60 of them still passed every test (22.2%)",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-eval-models-sft-270-771--0"
+				],
+				"state": {
+					"auto-eval-models-sft-270-771--0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 16
+	},
+	"groupId": "evaluate-against-the-baseline",
+	"groupTitle": "Evaluate against the baseline",
+	"isFirstInGroup": false,
+	"audioFile": "evaluate-against-the-baseline-05.75762481.webm"
+}

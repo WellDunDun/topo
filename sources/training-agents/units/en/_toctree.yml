@@ -1,0 +1,52 @@
+- title: "0. Welcome to the course"
+  sections:
+  - local: unit0/introduction
+    title: "Welcome to the Training Agents course"
+  - local: unit0/onboarding
+    title: "Onboarding"
+  - local: unit0/setup
+    title: "Setup"
+  - local: unit0/troubleshooting
+    title: "Troubleshooting"
+
+- title: "1. Foundations: what it means to train an agent"
+  sections:
+  - local: unit1/introduction
+    title: "Introduction"
+  - local: unit1/from-responses-to-trajectories
+    title: "From responses to trajectories"
+  - local: unit1/vocabulary
+    title: "Key terms"
+  - local: unit1/anatomy-of-a-trace
+    title: "Anatomy of an agent trace"
+  - local: unit1/evaluating-agents
+    title: "Evaluating agents"
+  - local: unit1/hands-on
+    title: "Hands-on: measure your baseline"
+  - local: unit1/quiz
+    title: "Quiz"
+  - local: unit1/advanced
+    title: "Advanced: going further"
+  - local: unit1/conclusion
+    title: "Conclusion"
+
+- title: "2. Supervised fine-tuning on agent traces"
+  sections:
+  - local: unit2/introduction
+    title: "Introduction"
+  - local: unit2/learning-from-traces
+    title: "Learning from traces"
+  - local: unit2/trace-datasets
+    title: "Trace datasets"
+  - local: unit2/completion-only-loss
+    title: "Training only on the assistant turns"
+  - local: unit2/hands-on
+    title: "Hands-on: SFT on agent traces"
+  - local: unit2/evaluate
+    title: "Evaluate against the baseline"
+  - local: unit2/quiz
+    title: "Quiz"
+  - local: unit2/advanced
+    title: "Advanced: going further"
+  - local: unit2/conclusion
+    title: "Conclusion"

@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router"
+import { CATALOG, catalogIdForChapter, DEFAULT_CATALOG_ID } from "@/lib/content/catalog"
 import { fetchCourseManifest } from "@/lib/content/delivery"
-import { isSmolChapter } from "@/lib/content/manifest"
 import { SITE_ORIGIN } from "@/lib/project"
 
 export const Route = createFileRoute("/sitemap")({
@@ -10,7 +10,12 @@ export const Route = createFileRoute("/sitemap")({
 				const requestOrigin = new URL(request.url).origin
 				const siteOrigin = SITE_ORIGIN ?? requestOrigin
 				// Static pages
-				const staticPages = [{ loc: "/", priority: "1.0", changefreq: "weekly" }]
+				const staticPages = [
+					{ loc: "/", priority: "1.0", changefreq: "weekly" },
+					...Object.keys(CATALOG)
+						.filter((id) => id !== DEFAULT_CATALOG_ID)
+						.map((id) => ({ loc: `/?course=${id}`, priority: "0.8", changefreq: "weekly" })),
+				]
 
 				// Load chapter manifest to get dynamic pages
 				const chapterPages: Array<{ loc: string; priority: string; changefreq: string }> = []
@@ -23,7 +28,7 @@ export const Route = createFileRoute("/sitemap")({
 
 					for (const chapter of manifest.chapters) {
 						// Skip draft and coming soon chapters
-						if (!isSmolChapter(chapter.id) || chapter.draft || chapter.comingSoon) continue
+						if (!catalogIdForChapter(chapter.id) || chapter.draft || chapter.comingSoon) continue
 
 						chapterPages.push({
 							loc: `/chapters/${chapter.id}`,

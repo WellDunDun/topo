@@ -1,0 +1,1381 @@
+{
+	"wordTimings": [
+		{
+			"index": 0,
+			"word": "A",
+			"start": 0.275,
+			"end": 0.35
+		},
+		{
+			"index": 1,
+			"word": "trained",
+			"start": 0.35,
+			"end": 0.675
+		},
+		{
+			"index": 2,
+			"word": "model",
+			"start": 0.675,
+			"end": 1.05
+		},
+		{
+			"index": 3,
+			"word": "looks",
+			"start": 1.05,
+			"end": 1.3
+		},
+		{
+			"index": 4,
+			"word": "broken",
+			"start": 1.3,
+			"end": 2.025
+		},
+		{
+			"index": 5,
+			"word": "A",
+			"start": 2.67,
+			"end": 2.758
+		},
+		{
+			"index": 6,
+			"word": "trained",
+			"start": 2.758,
+			"end": 3.145
+		},
+		{
+			"index": 7,
+			"word": "model",
+			"start": 3.145,
+			"end": 3.495
+		},
+		{
+			"index": 8,
+			"word": "scores",
+			"start": 3.495,
+			"end": 3.933
+		},
+		{
+			"index": 9,
+			"word": "far",
+			"start": 3.933,
+			"end": 4.195
+		},
+		{
+			"index": 10,
+			"word": "below",
+			"start": 4.195,
+			"end": 4.508
+		},
+		{
+			"index": 11,
+			"word": "the",
+			"start": 4.508,
+			"end": 4.595
+		},
+		{
+			"index": 12,
+			"word": "page,",
+			"start": 4.595,
+			"end": 5.345
+		},
+		{
+			"index": 13,
+			"word": "and",
+			"start": 5.345,
+			"end": 5.458
+		},
+		{
+			"index": 14,
+			"word": "its",
+			"start": 5.458,
+			"end": 5.633
+		},
+		{
+			"index": 15,
+			"word": "tool",
+			"start": 5.633,
+			"end": 5.92
+		},
+		{
+			"index": 16,
+			"word": "calls",
+			"start": 5.92,
+			"end": 6.32
+		},
+		{
+			"index": 17,
+			"word": "have",
+			"start": 6.32,
+			"end": 6.533
+		},
+		{
+			"index": 18,
+			"word": "extra",
+			"start": 6.533,
+			"end": 6.895
+		},
+		{
+			"index": 19,
+			"word": "brackets",
+			"start": 6.895,
+			"end": 7.483
+		},
+		{
+			"index": 20,
+			"word": "or",
+			"start": 7.483,
+			"end": 7.658
+		},
+		{
+			"index": 21,
+			"word": "broken",
+			"start": 7.658,
+			"end": 8.095
+		},
+		{
+			"index": 22,
+			"word": "JSON.",
+			"start": 8.095,
+			"end": 9.408
+		},
+		{
+			"index": 23,
+			"word": "The",
+			"start": 9.408,
+			"end": 9.558
+		},
+		{
+			"index": 24,
+			"word": "cause",
+			"start": 9.558,
+			"end": 9.97
+		},
+		{
+			"index": 25,
+			"word": "can",
+			"start": 9.97,
+			"end": 10.145
+		},
+		{
+			"index": 26,
+			"word": "be",
+			"start": 10.145,
+			"end": 10.333
+		},
+		{
+			"index": 27,
+			"word": "how",
+			"start": 10.333,
+			"end": 10.508
+		},
+		{
+			"index": 28,
+			"word": "the",
+			"start": 10.508,
+			"end": 10.608
+		},
+		{
+			"index": 29,
+			"word": "checkpoint",
+			"start": 10.608,
+			"end": 11.145
+		},
+		{
+			"index": 30,
+			"word": "is",
+			"start": 11.145,
+			"end": 11.282
+		},
+		{
+			"index": 31,
+			"word": "served,",
+			"start": 11.282,
+			"end": 12.032
+		},
+		{
+			"index": 32,
+			"word": "so",
+			"start": 12.032,
+			"end": 12.22
+		},
+		{
+			"index": 33,
+			"word": "run",
+			"start": 12.22,
+			"end": 12.407
+		},
+		{
+			"index": 34,
+			"word": "a",
+			"start": 12.407,
+			"end": 12.47
+		},
+		{
+			"index": 35,
+			"word": "few",
+			"start": 12.47,
+			"end": 12.695
+		},
+		{
+			"index": 36,
+			"word": "problems",
+			"start": 12.695,
+			"end": 13.183
+		},
+		{
+			"index": 37,
+			"word": "with",
+			"start": 13.183,
+			"end": 13.32
+		},
+		{
+			"index": 38,
+			"word": "--print-samples 3",
+			"start": 13.32,
+			"end": 14.57
+		},
+		{
+			"index": 39,
+			"word": "and",
+			"start": 14.57,
+			"end": 14.72
+		},
+		{
+			"index": 40,
+			"word": "read",
+			"start": 14.72,
+			"end": 14.97
+		},
+		{
+			"index": 41,
+			"word": "what",
+			"start": 14.97,
+			"end": 15.12
+		},
+		{
+			"index": 42,
+			"word": "the",
+			"start": 15.12,
+			"end": 15.22
+		},
+		{
+			"index": 43,
+			"word": "model",
+			"start": 15.22,
+			"end": 15.57
+		},
+		{
+			"index": 44,
+			"word": "wrote.",
+			"start": 15.57,
+			"end": 16.433
+		},
+		{
+			"index": 45,
+			"word": "The",
+			"start": 16.433,
+			"end": 16.545
+		},
+		{
+			"index": 46,
+			"word": "training",
+			"start": 16.545,
+			"end": 17.42
+		},
+		{
+			"index": 47,
+			"word": "scripts",
+			"start": 18.015,
+			"end": 18.44
+		},
+		{
+			"index": 48,
+			"word": "patch",
+			"start": 18.44,
+			"end": 18.79
+		},
+		{
+			"index": 49,
+			"word": "the",
+			"start": 18.79,
+			"end": 18.928
+		},
+		{
+			"index": 50,
+			"word": "saved",
+			"start": 18.928,
+			"end": 19.34
+		},
+		{
+			"index": 51,
+			"word": "files",
+			"start": 19.34,
+			"end": 19.765
+		},
+		{
+			"index": 52,
+			"word": "for",
+			"start": 19.765,
+			"end": 19.877
+		},
+		{
+			"index": 53,
+			"word": "this",
+			"start": 19.877,
+			"end": 20.065
+		},
+		{
+			"index": 54,
+			"word": "reason,",
+			"start": 20.065,
+			"end": 20.803
+		},
+		{
+			"index": 55,
+			"word": "copying",
+			"start": 20.803,
+			"end": 21.252
+		},
+		{
+			"index": 56,
+			"word": "the",
+			"start": 21.252,
+			"end": 21.34
+		},
+		{
+			"index": 57,
+			"word": "base",
+			"start": 21.34,
+			"end": 21.665
+		},
+		{
+			"index": 58,
+			"word": "model's",
+			"start": 21.665,
+			"end": 22.127
+		},
+		{
+			"index": 59,
+			"word": "tokenizer",
+			"start": 22.127,
+			"end": 22.828
+		},
+		{
+			"index": 60,
+			"word": "files",
+			"start": 22.828,
+			"end": 23.527
+		},
+		{
+			"index": 61,
+			"word": "and",
+			"start": 23.527,
+			"end": 23.652
+		},
+		{
+			"index": 62,
+			"word": "a",
+			"start": 23.652,
+			"end": 23.728
+		},
+		{
+			"index": 63,
+			"word": "top-level",
+			"start": 23.728,
+			"end": 24.34
+		},
+		{
+			"index": 64,
+			"word": "rope_theta",
+			"start": 24.34,
+			"end": 24.89
+		},
+		{
+			"index": 65,
+			"word": "into",
+			"start": 24.89,
+			"end": 25.078
+		},
+		{
+			"index": 66,
+			"word": "the",
+			"start": 25.078,
+			"end": 25.178
+		},
+		{
+			"index": 67,
+			"word": "checkpoint's",
+			"start": 25.178,
+			"end": 25.715
+		},
+		{
+			"index": 68,
+			"word": "config,",
+			"start": 25.715,
+			"end": 26.59
+		},
+		{
+			"index": 69,
+			"word": "and",
+			"start": 26.59,
+			"end": 26.703
+		},
+		{
+			"index": 70,
+			"word": "they",
+			"start": 26.703,
+			"end": 26.853
+		},
+		{
+			"index": 71,
+			"word": "pin",
+			"start": 26.853,
+			"end": 27.103
+		},
+		{
+			"index": 72,
+			"word": "their",
+			"start": 27.103,
+			"end": 27.265
+		},
+		{
+			"index": 73,
+			"word": "package",
+			"start": 27.265,
+			"end": 27.69
+		},
+		{
+			"index": 74,
+			"word": "versions.",
+			"start": 27.69,
+			"end": 28.828
+		},
+		{
+			"index": 75,
+			"word": "Keep",
+			"start": 28.828,
+			"end": 29.09
+		},
+		{
+			"index": 76,
+			"word": "both",
+			"start": 29.09,
+			"end": 29.353
+		},
+		{
+			"index": 77,
+			"word": "if",
+			"start": 29.353,
+			"end": 29.453
+		},
+		{
+			"index": 78,
+			"word": "you",
+			"start": 29.453,
+			"end": 29.578
+		},
+		{
+			"index": 79,
+			"word": "change",
+			"start": 29.578,
+			"end": 29.877
+		},
+		{
+			"index": 80,
+			"word": "a",
+			"start": 29.877,
+			"end": 29.953
+		},
+		{
+			"index": 81,
+			"word": "script,",
+			"start": 29.953,
+			"end": 30.69
+		},
+		{
+			"index": 82,
+			"word": "and",
+			"start": 30.69,
+			"end": 30.828
+		},
+		{
+			"index": 83,
+			"word": "serve",
+			"start": 30.828,
+			"end": 31.078
+		},
+		{
+			"index": 84,
+			"word": "a",
+			"start": 31.078,
+			"end": 31.152
+		},
+		{
+			"index": 85,
+			"word": "trained",
+			"start": 31.152,
+			"end": 31.99
+		},
+		{
+			"index": 86,
+			"word": "model",
+			"start": 32.685,
+			"end": 32.998
+		},
+		{
+			"index": 87,
+			"word": "with",
+			"start": 32.998,
+			"end": 33.135
+		},
+		{
+			"index": 88,
+			"word": "--tokenizer Qwen/Qwen3-1.7B.",
+			"start": 33.135,
+			"end": 37.235
+		},
+		{
+			"index": 89,
+			"word": "**",
+			"start": 37.455,
+			"end": 37.534
+		},
+		{
+			"index": 90,
+			"word": "ServerDisconnectedError ... retry 1/3",
+			"start": 37.78,
+			"end": 40.243
+		},
+		{
+			"index": 91,
+			"word": "lines",
+			"start": 40.243,
+			"end": 40.593
+		},
+		{
+			"index": 92,
+			"word": "in",
+			"start": 40.593,
+			"end": 40.692
+		},
+		{
+			"index": 93,
+			"word": "Unit",
+			"start": 40.692,
+			"end": 41.018
+		},
+		{
+			"index": 94,
+			"word": "6**",
+			"start": 41.05,
+			"end": 41.375
+		},
+		{
+			"index": 95,
+			"word": "A",
+			"start": 42.175,
+			"end": 42.262
+		},
+		{
+			"index": 96,
+			"word": "few",
+			"start": 42.262,
+			"end": 42.488
+		},
+		{
+			"index": 97,
+			"word": "of",
+			"start": 42.488,
+			"end": 42.575
+		},
+		{
+			"index": 98,
+			"word": "these",
+			"start": 42.575,
+			"end": 42.813
+		},
+		{
+			"index": 99,
+			"word": "lines",
+			"start": 42.813,
+			"end": 43.275
+		},
+		{
+			"index": 100,
+			"word": "in",
+			"start": 43.275,
+			"end": 43.363
+		},
+		{
+			"index": 101,
+			"word": "an",
+			"start": 43.363,
+			"end": 43.45
+		},
+		{
+			"index": 102,
+			"word": "async",
+			"start": 43.45,
+			"end": 43.875
+		},
+		{
+			"index": 103,
+			"word": "run",
+			"start": 43.875,
+			"end": 44.213
+		},
+		{
+			"index": 104,
+			"word": "are",
+			"start": 44.213,
+			"end": 44.35
+		},
+		{
+			"index": 105,
+			"word": "harmless.",
+			"start": 44.35,
+			"end": 45.425
+		},
+		{
+			"index": 106,
+			"word": "The",
+			"start": 45.425,
+			"end": 45.525
+		},
+		{
+			"index": 107,
+			"word": "connection",
+			"start": 45.525,
+			"end": 46.075
+		},
+		{
+			"index": 108,
+			"word": "to",
+			"start": 46.075,
+			"end": 46.163
+		},
+		{
+			"index": 109,
+			"word": "the",
+			"start": 46.163,
+			"end": 46.25
+		},
+		{
+			"index": 110,
+			"word": "vLLM",
+			"start": 46.25,
+			"end": 47.05
+		},
+		{
+			"index": 111,
+			"word": "server",
+			"start": 47.05,
+			"end": 47.488
+		},
+		{
+			"index": 112,
+			"word": "drops",
+			"start": 47.488,
+			"end": 47.938
+		},
+		{
+			"index": 113,
+			"word": "now",
+			"start": 47.938,
+			"end": 48.275
+		},
+		{
+			"index": 114,
+			"word": "and",
+			"start": 48.275,
+			"end": 48.4
+		},
+		{
+			"index": 115,
+			"word": "then",
+			"start": 48.4,
+			"end": 48.975
+		},
+		{
+			"index": 116,
+			"word": "and",
+			"start": 48.975,
+			"end": 49.113
+		},
+		{
+			"index": 117,
+			"word": "the",
+			"start": 49.113,
+			"end": 49.2
+		},
+		{
+			"index": 118,
+			"word": "client",
+			"start": 49.2,
+			"end": 49.575
+		},
+		{
+			"index": 119,
+			"word": "retries.",
+			"start": 49.575,
+			"end": 50.7
+		},
+		{
+			"index": 120,
+			"word": "If",
+			"start": 50.7,
+			"end": 50.875
+		},
+		{
+			"index": 121,
+			"word": "they",
+			"start": 50.875,
+			"end": 51.037
+		},
+		{
+			"index": 122,
+			"word": "keep",
+			"start": 51.037,
+			"end": 51.3
+		},
+		{
+			"index": 123,
+			"word": "coming",
+			"start": 51.3,
+			"end": 51.7
+		},
+		{
+			"index": 124,
+			"word": "and",
+			"start": 51.7,
+			"end": 51.813
+		},
+		{
+			"index": 125,
+			"word": "the",
+			"start": 51.813,
+			"end": 51.9
+		},
+		{
+			"index": 126,
+			"word": "run",
+			"start": 51.9,
+			"end": 52.15
+		},
+		{
+			"index": 127,
+			"word": "stops,",
+			"start": 52.15,
+			"end": 52.787
+		},
+		{
+			"index": 128,
+			"word": "launch",
+			"start": 52.787,
+			"end": 53.113
+		},
+		{
+			"index": 129,
+			"word": "it",
+			"start": 53.113,
+			"end": 53.188
+		},
+		{
+			"index": 130,
+			"word": "again.",
+			"start": 53.188,
+			"end": 53.975
+		},
+		{
+			"index": 131,
+			"word": "A",
+			"start": 54.47,
+			"end": 54.545
+		},
+		{
+			"index": 132,
+			"word": "token",
+			"start": 54.545,
+			"end": 54.983
+		},
+		{
+			"index": 133,
+			"word": "shows",
+			"start": 54.983,
+			"end": 55.233
+		},
+		{
+			"index": 134,
+			"word": "up",
+			"start": 55.233,
+			"end": 55.358
+		},
+		{
+			"index": 135,
+			"word": "in",
+			"start": 55.358,
+			"end": 55.433
+		},
+		{
+			"index": 136,
+			"word": "a",
+			"start": 55.433,
+			"end": 55.495
+		},
+		{
+			"index": 137,
+			"word": "log,",
+			"start": 55.495,
+			"end": 56.12
+		},
+		{
+			"index": 138,
+			"word": "a",
+			"start": 56.12,
+			"end": 56.233
+		},
+		{
+			"index": 139,
+			"word": "trace",
+			"start": 56.233,
+			"end": 56.745
+		},
+		{
+			"index": 140,
+			"word": "or",
+			"start": 56.745,
+			"end": 56.858
+		},
+		{
+			"index": 141,
+			"word": "a",
+			"start": 56.858,
+			"end": 56.92
+		},
+		{
+			"index": 142,
+			"word": "dataset",
+			"start": 56.92,
+			"end": 57.72
+		},
+		{
+			"index": 143,
+			"word": "You",
+			"start": 58.315,
+			"end": 58.415
+		},
+		{
+			"index": 144,
+			"word": "find",
+			"start": 58.415,
+			"end": 58.678
+		},
+		{
+			"index": 145,
+			"word": "a",
+			"start": 58.678,
+			"end": 58.753
+		},
+		{
+			"index": 146,
+			"word": "string",
+			"start": 58.753,
+			"end": 59.165
+		},
+		{
+			"index": 147,
+			"word": "starting",
+			"start": 59.165,
+			"end": 59.527
+		},
+		{
+			"index": 148,
+			"word": "with",
+			"start": 59.527,
+			"end": 59.703
+		},
+		{
+			"index": 149,
+			"word": "hf_",
+			"start": 59.703,
+			"end": 60.29
+		},
+		{
+			"index": 150,
+			"word": "in",
+			"start": 60.29,
+			"end": 60.44
+		},
+		{
+			"index": 151,
+			"word": "something",
+			"start": 60.44,
+			"end": 60.74
+		},
+		{
+			"index": 152,
+			"word": "a",
+			"start": 60.74,
+			"end": 60.853
+		},
+		{
+			"index": 153,
+			"word": "job",
+			"start": 60.853,
+			"end": 61.228
+		},
+		{
+			"index": 154,
+			"word": "printed",
+			"start": 61.228,
+			"end": 61.703
+		},
+		{
+			"index": 155,
+			"word": "or",
+			"start": 61.703,
+			"end": 61.878
+		},
+		{
+			"index": 156,
+			"word": "saved.",
+			"start": 61.878,
+			"end": 62.828
+		},
+		{
+			"index": 157,
+			"word": "Revoke",
+			"start": 62.828,
+			"end": 63.24
+		},
+		{
+			"index": 158,
+			"word": "the",
+			"start": 63.24,
+			"end": 63.353
+		},
+		{
+			"index": 159,
+			"word": "token",
+			"start": 63.353,
+			"end": 63.753
+		},
+		{
+			"index": 160,
+			"word": "in",
+			"start": 63.753,
+			"end": 63.828
+		},
+		{
+			"index": 161,
+			"word": "your",
+			"start": 63.828,
+			"end": 63.94
+		},
+		{
+			"index": 162,
+			"word": "token",
+			"start": 63.94,
+			"end": 64.315
+		},
+		{
+			"index": 163,
+			"word": "settings",
+			"start": 64.315,
+			"end": 64.715
+		},
+		{
+			"index": 164,
+			"word": "first,",
+			"start": 64.715,
+			"end": 65.365
+		},
+		{
+			"index": 165,
+			"word": "then",
+			"start": 65.365,
+			"end": 65.602
+		},
+		{
+			"index": 166,
+			"word": "clean",
+			"start": 65.602,
+			"end": 65.878
+		},
+		{
+			"index": 167,
+			"word": "up.",
+			"start": 65.878,
+			"end": 66.628
+		},
+		{
+			"index": 168,
+			"word": "A",
+			"start": 66.628,
+			"end": 66.74
+		},
+		{
+			"index": 169,
+			"word": "private",
+			"start": 66.74,
+			"end": 67.115
+		},
+		{
+			"index": 170,
+			"word": "repo",
+			"start": 67.115,
+			"end": 67.628
+		},
+		{
+			"index": 171,
+			"word": "isn't",
+			"start": 67.628,
+			"end": 67.878
+		},
+		{
+			"index": 172,
+			"word": "a",
+			"start": 67.878,
+			"end": 67.977
+		},
+		{
+			"index": 173,
+			"word": "safe",
+			"start": 67.977,
+			"end": 68.29
+		},
+		{
+			"index": 174,
+			"word": "place",
+			"start": 68.29,
+			"end": 68.64
+		},
+		{
+			"index": 175,
+			"word": "for",
+			"start": 68.64,
+			"end": 68.765
+		},
+		{
+			"index": 176,
+			"word": "a",
+			"start": 68.765,
+			"end": 68.84
+		},
+		{
+			"index": 177,
+			"word": "live",
+			"start": 68.84,
+			"end": 69.165
+		},
+		{
+			"index": 178,
+			"word": "token.",
+			"start": 69.165,
+			"end": 70.078
+		},
+		{
+			"index": 179,
+			"word": "Before",
+			"start": 70.078,
+			"end": 70.39
+		},
+		{
+			"index": 180,
+			"word": "you",
+			"start": 70.39,
+			"end": 70.553
+		},
+		{
+			"index": 181,
+			"word": "share",
+			"start": 70.553,
+			"end": 70.815
+		},
+		{
+			"index": 182,
+			"word": "a",
+			"start": 70.815,
+			"end": 70.915
+		},
+		{
+			"index": 183,
+			"word": "log",
+			"start": 70.915,
+			"end": 71.365
+		},
+		{
+			"index": 184,
+			"word": "or",
+			"start": 71.365,
+			"end": 71.465
+		},
+		{
+			"index": 185,
+			"word": "push",
+			"start": 71.465,
+			"end": 71.703
+		},
+		{
+			"index": 186,
+			"word": "a",
+			"start": 71.703,
+			"end": 71.79
+		},
+		{
+			"index": 187,
+			"word": "dataset",
+			"start": 71.79,
+			"end": 72.253
+		},
+		{
+			"index": 188,
+			"word": "of",
+			"start": 72.253,
+			"end": 72.34
+		},
+		{
+			"index": 189,
+			"word": "agent",
+			"start": 72.34,
+			"end": 73.09
+		},
+		{
+			"index": 190,
+			"word": "outputs,",
+			"start": 73.735,
+			"end": 74.398
+		},
+		{
+			"index": 191,
+			"word": "search",
+			"start": 74.398,
+			"end": 74.673
+		},
+		{
+			"index": 192,
+			"word": "it",
+			"start": 74.673,
+			"end": 74.748
+		},
+		{
+			"index": 193,
+			"word": "for",
+			"start": 74.748,
+			"end": 74.848
+		},
+		{
+			"index": 194,
+			"word": "the",
+			"start": 74.848,
+			"end": 74.935
+		},
+		{
+			"index": 195,
+			"word": "token",
+			"start": 74.935,
+			"end": 75.335
+		},
+		{
+			"index": 196,
+			"word": "patterns",
+			"start": 75.335,
+			"end": 75.81
+		},
+		{
+			"index": 197,
+			"word": "listed",
+			"start": 75.81,
+			"end": 76.135
+		},
+		{
+			"index": 198,
+			"word": "in",
+			"start": 76.135,
+			"end": 76.298
+		},
+		{
+			"index": 199,
+			"word": "Setup",
+			"start": 76.298,
+			"end": 76.923
+		},
+		{
+			"index": 200,
+			"word": "(",
+			"start": 76.923,
+			"end": 77.01
+		},
+		{
+			"index": 201,
+			"word": "hf_,",
+			"start": 77.01,
+			"end": 77.76
+		},
+		{
+			"index": 202,
+			"word": "sk-,",
+			"start": 77.76,
+			"end": 78.498
+		},
+		{
+			"index": 203,
+			"word": "ghp_,",
+			"start": 78.498,
+			"end": 79.398
+		},
+		{
+			"index": 204,
+			"word": "AKIA",
+			"start": 79.398,
+			"end": 80.235
+		},
+		{
+			"index": 205,
+			"word": "and",
+			"start": 80.235,
+			"end": 80.348
+		},
+		{
+			"index": 206,
+			"word": "-----BEGIN",
+			"start": 80.348,
+			"end": 81.198
+		},
+		{
+			"index": 207,
+			"word": "),",
+			"start": 81.198,
+			"end": 81.323
+		},
+		{
+			"index": 208,
+			"word": "or",
+			"start": 81.323,
+			"end": 81.523
+		},
+		{
+			"index": 209,
+			"word": "run",
+			"start": 81.523,
+			"end": 81.835
+		},
+		{
+			"index": 210,
+			"word": "safeagents scrub,",
+			"start": 81.835,
+			"end": 83.06
+		},
+		{
+			"index": 211,
+			"word": "which",
+			"start": 83.06,
+			"end": 83.285
+		},
+		{
+			"index": 212,
+			"word": "masks",
+			"start": 83.285,
+			"end": 83.685
+		},
+		{
+			"index": 213,
+			"word": "tokens,",
+			"start": 83.685,
+			"end": 84.573
+		},
+		{
+			"index": 214,
+			"word": "API",
+			"start": 84.573,
+			"end": 85.198
+		},
+		{
+			"index": 215,
+			"word": "keys",
+			"start": 85.198,
+			"end": 85.635
+		},
+		{
+			"index": 216,
+			"word": "and",
+			"start": 85.635,
+			"end": 85.76
+		},
+		{
+			"index": 217,
+			"word": "other",
+			"start": 85.76,
+			"end": 86.01
+		},
+		{
+			"index": 218,
+			"word": "credentials.",
+			"start": 86.01,
+			"end": 87.223
+		},
+		{
+			"index": 219,
+			"word": "Setup",
+			"start": 87.223,
+			"end": 87.61
+		},
+		{
+			"index": 220,
+			"word": "explains",
+			"start": 87.61,
+			"end": 88.185
+		},
+		{
+			"index": 221,
+			"word": "how",
+			"start": 88.185,
+			"end": 88.323
+		},
+		{
+			"index": 222,
+			"word": "to",
+			"start": 88.323,
+			"end": 88.41
+		},
+		{
+			"index": 223,
+			"word": "keep",
+			"start": 88.41,
+			"end": 88.66
+		},
+		{
+			"index": 224,
+			"word": "tokens",
+			"start": 88.66,
+			"end": 89.035
+		},
+		{
+			"index": 225,
+			"word": "away",
+			"start": 89.035,
+			"end": 89.385
+		},
+		{
+			"index": 226,
+			"word": "from",
+			"start": 89.385,
+			"end": 89.585
+		},
+		{
+			"index": 227,
+			"word": "model-written",
+			"start": 89.585,
+			"end": 90.135
+		},
+		{
+			"index": 228,
+			"word": "code.",
+			"start": 90.135,
+			"end": 90.935
+		}
+	],
+	"textHash": "282f51a1870477d5",
+	"wordCount": 229,
+	"source": "generated"
+}

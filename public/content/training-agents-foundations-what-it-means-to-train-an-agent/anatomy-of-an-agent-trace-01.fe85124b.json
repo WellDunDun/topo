@@ -1,0 +1,1435 @@
+{
+	"id": "anatomy-of-an-agent-trace-01",
+	"title": "Anatomy of an agent trace",
+	"text": "Anatomy of an agent trace Before training on traces, it helps to look at one closely. You'll see it twice, first as your code sees it and then as the model sees it. The trace as messages Here is a short, illustrative rollout of our coding agent on an MBPP problem, as a list of chat messages. The tool definition is passed separately.",
+	"code": "tools = [{\n    \"type\": \"function\",\n    \"function\": {\n        \"name\": \"run_python\",\n        \"description\": \"Run Python code in the live session. Variables and functions persist across calls.\",\n        \"parameters\": {\n            \"type\": \"object\",\n            \"properties\": {\"code\": {\"type\": \"string\", \"description\": \"The Python code to execute.\"}},\n            \"required\": [\"code\"],\n        },\n    },\n}]\n\nmessages = [\n    {\"role\": \"user\", \"content\": \"Task: Write a function to find the shared elements from the given two lists.\\n\\nExample test: assert set(similar_elements((3, 4, 5, 6),(5, 7, 4, 10))) == set((4, 5))\"},\n    {\"role\": \"assistant\", \"content\": \"\", \"tool_calls\": [{\"type\": \"function\", \"function\": {\n        \"name\": \"run_python\",\n        \"arguments\": {\"code\": \"def similar_elements(a, b):\\n    return tuple(set(a) & set(b))\\n\\nprint(similar_elements((3, 4, 5, 6), (5, 7, 4, 10)))\"},\n    }}]},\n    {\"role\": \"tool\", \"content\": \"(4, 5)\\n\"},\n    {\"role\": \"assistant\", \"content\": \"The function returns the shared elements.\"},\n]",
+	"resources": [
+		{
+			"label": "Original lesson",
+			"url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit1/anatomy-of-a-trace.mdx"
+		},
+		{
+			"label": "Practice on Topo: Tool Calling Lab",
+			"url": "/chapters/smol-tool-calling-lab?section=run-the-proposals"
+		}
+	],
+	"contentHash": "7416b51f2b2bd667",
+	"wordTimings": [
+		{
+			"word": "Anatomy",
+			"start": 0.3,
+			"end": 0.85,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "of",
+			"start": 0.85,
+			"end": 0.938,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "an",
+			"start": 0.938,
+			"end": 1.063,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "agent",
+			"start": 1.063,
+			"end": 1.375,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "trace",
+			"start": 1.375,
+			"end": 2.025,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Before",
+			"start": 2.645,
+			"end": 2.97,
+			"paragraphBreak": true
+		},
+		{
+			"word": "training",
+			"start": 2.97,
+			"end": 3.308
+		},
+		{
+			"word": "on",
+			"start": 3.308,
+			"end": 3.445
+		},
+		{
+			"word": "traces,",
+			"start": 3.445,
+			"end": 4.17
+		},
+		{
+			"word": "it",
+			"start": 4.17,
+			"end": 4.27
+		},
+		{
+			"word": "helps",
+			"start": 4.27,
+			"end": 4.595
+		},
+		{
+			"word": "to",
+			"start": 4.595,
+			"end": 4.695
+		},
+		{
+			"word": "look",
+			"start": 4.695,
+			"end": 4.858
+		},
+		{
+			"word": "at",
+			"start": 4.858,
+			"end": 4.945
+		},
+		{
+			"word": "one",
+			"start": 4.945,
+			"end": 5.17
+		},
+		{
+			"word": "closely.",
+			"start": 5.17,
+			"end": 6.258
+		},
+		{
+			"word": "You'll",
+			"start": 6.258,
+			"end": 6.458
+		},
+		{
+			"word": "see",
+			"start": 6.458,
+			"end": 6.67
+		},
+		{
+			"word": "it",
+			"start": 6.67,
+			"end": 6.807
+		},
+		{
+			"word": "twice,",
+			"start": 6.807,
+			"end": 7.557
+		},
+		{
+			"word": "first",
+			"start": 7.557,
+			"end": 7.883
+		},
+		{
+			"word": "as",
+			"start": 7.883,
+			"end": 7.983
+		},
+		{
+			"word": "your",
+			"start": 7.983,
+			"end": 8.095
+		},
+		{
+			"word": "code",
+			"start": 8.095,
+			"end": 8.433
+		},
+		{
+			"word": "sees",
+			"start": 8.433,
+			"end": 8.758
+		},
+		{
+			"word": "it",
+			"start": 8.758,
+			"end": 9.058
+		},
+		{
+			"word": "and",
+			"start": 9.058,
+			"end": 9.195
+		},
+		{
+			"word": "then",
+			"start": 9.195,
+			"end": 9.458
+		},
+		{
+			"word": "as",
+			"start": 9.458,
+			"end": 9.62
+		},
+		{
+			"word": "the",
+			"start": 9.62,
+			"end": 9.72
+		},
+		{
+			"word": "model",
+			"start": 9.72,
+			"end": 10.095
+		},
+		{
+			"word": "sees",
+			"start": 10.095,
+			"end": 10.407
+		},
+		{
+			"word": "it.",
+			"start": 10.407,
+			"end": 10.995
+		},
+		{
+			"word": "The",
+			"start": 11.515,
+			"end": 11.64,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "trace",
+			"start": 11.64,
+			"end": 12.078,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "as",
+			"start": 12.078,
+			"end": 12.24,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "messages",
+			"start": 12.24,
+			"end": 13.115,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Here",
+			"start": 13.735,
+			"end": 13.985,
+			"paragraphBreak": true
+		},
+		{
+			"word": "is",
+			"start": 13.985,
+			"end": 14.11
+		},
+		{
+			"word": "a",
+			"start": 14.11,
+			"end": 14.248
+		},
+		{
+			"word": "short,",
+			"start": 14.248,
+			"end": 14.86
+		},
+		{
+			"word": "illustrative",
+			"start": 14.86,
+			"end": 15.473
+		},
+		{
+			"word": "rollout",
+			"start": 15.473,
+			"end": 15.873
+		},
+		{
+			"word": "of",
+			"start": 15.873,
+			"end": 15.948
+		},
+		{
+			"word": "our",
+			"start": 15.948,
+			"end": 16.085
+		},
+		{
+			"word": "coding",
+			"start": 16.085,
+			"end": 16.56
+		},
+		{
+			"word": "agent",
+			"start": 16.56,
+			"end": 17.01
+		},
+		{
+			"word": "on",
+			"start": 17.01,
+			"end": 17.148
+		},
+		{
+			"word": "an",
+			"start": 17.148,
+			"end": 17.273
+		},
+		{
+			"word": "MBPP",
+			"start": 17.273,
+			"end": 18.035
+		},
+		{
+			"word": "problem,",
+			"start": 18.035,
+			"end": 18.898
+		},
+		{
+			"word": "as",
+			"start": 18.898,
+			"end": 19.035
+		},
+		{
+			"word": "a",
+			"start": 19.035,
+			"end": 19.135
+		},
+		{
+			"word": "list",
+			"start": 19.135,
+			"end": 19.348
+		},
+		{
+			"word": "of",
+			"start": 19.348,
+			"end": 19.473
+		},
+		{
+			"word": "chat",
+			"start": 19.473,
+			"end": 19.723
+		},
+		{
+			"word": "messages.",
+			"start": 19.723,
+			"end": 20.86
+		},
+		{
+			"word": "The",
+			"start": 20.86,
+			"end": 20.998
+		},
+		{
+			"word": "tool",
+			"start": 20.998,
+			"end": 21.285
+		},
+		{
+			"word": "definition",
+			"start": 21.285,
+			"end": 21.885
+		},
+		{
+			"word": "is",
+			"start": 21.885,
+			"end": 22.048
+		},
+		{
+			"word": "passed",
+			"start": 22.048,
+			"end": 22.56
+		},
+		{
+			"word": "separately.",
+			"start": 22.56,
+			"end": 23.535
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-tools-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "tools ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " [{",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-type-function-1": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"type\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"function\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-function-2": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"function\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": {",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-name-run-python-3": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"name\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"run_python\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-description-run-python-c-4": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"description\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"Run Python code in the live session. Variables and functions persist across calls.\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-parameters-5": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"parameters\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": {",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-type-object-6": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "            ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"type\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"object\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-properties-code-type-str-7": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "            ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"properties\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": {",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"code\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": {",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"type\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"string\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ", ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"description\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"The Python code to execute.\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "}},",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-required-code-8": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "            ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"required\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": [",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"code\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "],",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-9": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        },",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-10": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    },",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-11": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "}]",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-12": {
+					"parts": {
+						"auto-line-12-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-12-empty"
+					]
+				},
+				"auto-messages-13": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "messages ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " [",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-role-user-content-task-w-14": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    {",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"role\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"user\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ", ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"content\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"Task: Write a function to find the shared elements from the given two lists.",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "\\n\\n",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "Example test: assert set(similar_elements((3, 4, 5, 6),(5, 7, 4, 10))) == set((4, 5))\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "},",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-role-assistant-content-t-15": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    {",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"role\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"assistant\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ", ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"content\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ", ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"tool_calls\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": [{",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"type\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"function\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ", ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"function\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": {",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-name-run-python-16": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"name\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"run_python\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-arguments-code-def-simil-17": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"arguments\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": {",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"code\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"def similar_elements(a, b):",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "\\n",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "    return tuple(set(a) & set(b))",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "\\n\\n",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "print(similar_elements((3, 4, 5, 6), (5, 7, 4, 10)))\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "},",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-18": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    }}]},",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-role-tool-content-4-5-n-19": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    {",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"role\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"tool\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ", ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"content\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"(4, 5)",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "\\n",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "},",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-role-assistant-content-t-20": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    {",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"role\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"assistant\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ", ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"content\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"The function returns the shared elements.\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "},",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-21": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "]",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-tools-0",
+					"auto-type-function-1",
+					"auto-function-2",
+					"auto-name-run-python-3",
+					"auto-description-run-python-c-4",
+					"auto-parameters-5",
+					"auto-type-object-6",
+					"auto-properties-code-type-str-7",
+					"auto-required-code-8",
+					"auto-line-9",
+					"auto-line-10",
+					"auto-line-11",
+					"auto-line-12",
+					"auto-messages-13",
+					"auto-role-user-content-task-w-14",
+					"auto-role-assistant-content-t-15",
+					"auto-name-run-python-16",
+					"auto-arguments-code-def-simil-17",
+					"auto-line-18",
+					"auto-role-tool-content-4-5-n-19",
+					"auto-role-assistant-content-t-20",
+					"auto-line-21"
+				],
+				"state": {
+					"auto-tools-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-type-function-1": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-function-2": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-name-run-python-3": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-description-run-python-c-4": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-parameters-5": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-type-object-6": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-properties-code-type-str-7": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-required-code-8": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-9": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-10": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-11": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-12": {
+						"parts": {
+							"auto-line-12-empty": true
+						},
+						"entering": true
+					},
+					"auto-messages-13": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-role-user-content-task-w-14": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-role-assistant-content-t-15": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-name-run-python-16": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-arguments-code-def-simil-17": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-18": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-role-tool-content-4-5-n-19": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-role-assistant-content-t-20": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-21": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 63
+	},
+	"groupId": "anatomy-of-an-agent-trace",
+	"groupTitle": "Anatomy of an agent trace",
+	"isFirstInGroup": true,
+	"audioFile": "anatomy-of-an-agent-trace-01.5a1e5e8d.webm"
+}

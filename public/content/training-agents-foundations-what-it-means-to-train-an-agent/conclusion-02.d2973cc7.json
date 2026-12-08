@@ -1,0 +1,499 @@
+{
+	"id": "conclusion-02",
+	"title": "Go deeper",
+	"text": "Go deeper A curriculum for post-training agents, the blog post this course grew from Train the agent, not just the model (talk slides) LLM Evaluation Guidebook, Hugging Face's guide to evaluating LLMs, by Clémentine Fourrier (GitHub) Evaluation, the evaluation chapter of Nathan Lambert's RLHF book τ-bench, the agent benchmark paper that introduced pass^k, the chance that all k tries succeed (see pass@k and pass^k) Agentic Evaluations Workshop: from 54:30, Mahesh Sathiamoorthy on graders, rubrics and pass@k for agents. Arvind Narayanan on agent reliability starts at 22:20",
+	"code": "",
+	"resources": [
+		{
+			"label": "A curriculum for post-training agents",
+			"url": "https://huggingface.co/blog/huggingface/train-agents"
+		},
+		{
+			"label": "Train the agent, not just the model (talk slides)",
+			"url": "https://huggingface.co/spaces/sergiopaniego/train-the-agent-slides"
+		},
+		{
+			"label": "LLM Evaluation Guidebook",
+			"url": "https://huggingface.co/spaces/OpenEvals/evaluation-guidebook"
+		},
+		{
+			"label": "GitHub",
+			"url": "https://github.com/huggingface/evaluation-guidebook"
+		},
+		{
+			"label": "Evaluation",
+			"url": "https://rlhfbook.com/c/16-evaluation"
+		},
+		{
+			"label": "τ-bench",
+			"url": "https://huggingface.co/papers/2406.12045"
+		},
+		{
+			"label": "pass@k and pass^k",
+			"url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit1/advanced.mdx#passk-and-passk"
+		},
+		{
+			"label": "Agentic Evaluations Workshop",
+			"url": "https://www.youtube.com/watch?v=UxMZfbWI3LY&t=3270s"
+		}
+	],
+	"contentHash": "7087dee9c51e3bd8",
+	"wordTimings": [
+		{
+			"word": "Go",
+			"start": 0.375,
+			"end": 0.55,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "deeper",
+			"start": 0.55,
+			"end": 1.15,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "A",
+			"start": 1.92,
+			"end": 1.995,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "curriculum",
+			"start": 1.995,
+			"end": 2.52
+		},
+		{
+			"word": "for",
+			"start": 2.52,
+			"end": 2.645
+		},
+		{
+			"word": "post-training",
+			"start": 2.645,
+			"end": 3.295
+		},
+		{
+			"word": "agents,",
+			"start": 3.295,
+			"end": 4.07
+		},
+		{
+			"word": "the",
+			"start": 4.07,
+			"end": 4.17
+		},
+		{
+			"word": "blog",
+			"start": 4.17,
+			"end": 4.545
+		},
+		{
+			"word": "post",
+			"start": 4.545,
+			"end": 4.858
+		},
+		{
+			"word": "this",
+			"start": 4.858,
+			"end": 5.02
+		},
+		{
+			"word": "course",
+			"start": 5.02,
+			"end": 5.345
+		},
+		{
+			"word": "grew",
+			"start": 5.345,
+			"end": 5.595
+		},
+		{
+			"word": "from",
+			"start": 5.595,
+			"end": 6.12
+		},
+		{
+			"word": "Train",
+			"start": 6.74,
+			"end": 6.953,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "the",
+			"start": 6.953,
+			"end": 7.065
+		},
+		{
+			"word": "agent,",
+			"start": 7.065,
+			"end": 7.715
+		},
+		{
+			"word": "not",
+			"start": 7.715,
+			"end": 7.915
+		},
+		{
+			"word": "just",
+			"start": 7.915,
+			"end": 8.078
+		},
+		{
+			"word": "the",
+			"start": 8.078,
+			"end": 8.165
+		},
+		{
+			"word": "model",
+			"start": 8.165,
+			"end": 8.528
+		},
+		{
+			"word": "(talk",
+			"start": 8.528,
+			"end": 8.815
+		},
+		{
+			"word": "slides)",
+			"start": 8.815,
+			"end": 9.715
+		},
+		{
+			"word": "LLM",
+			"start": 10.235,
+			"end": 10.81,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Evaluation",
+			"start": 10.81,
+			"end": 11.46
+		},
+		{
+			"word": "Guidebook,",
+			"start": 11.46,
+			"end": 12.285
+		},
+		{
+			"word": "Hugging",
+			"start": 12.285,
+			"end": 12.635
+		},
+		{
+			"word": "Face's",
+			"start": 12.635,
+			"end": 13.085
+		},
+		{
+			"word": "guide",
+			"start": 13.085,
+			"end": 13.435
+		},
+		{
+			"word": "to",
+			"start": 13.435,
+			"end": 13.585
+		},
+		{
+			"word": "evaluating",
+			"start": 13.585,
+			"end": 14.273
+		},
+		{
+			"word": "LLMs,",
+			"start": 14.273,
+			"end": 15.31
+		},
+		{
+			"word": "by",
+			"start": 15.31,
+			"end": 15.498
+		},
+		{
+			"word": "Clémentine",
+			"start": 15.498,
+			"end": 16.223
+		},
+		{
+			"word": "Fourrier",
+			"start": 16.223,
+			"end": 16.873
+		},
+		{
+			"word": "(GitHub)",
+			"start": 16.873,
+			"end": 17.86
+		},
+		{
+			"word": "Evaluation,",
+			"start": 18.355,
+			"end": 19.455,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "the",
+			"start": 19.455,
+			"end": 19.605
+		},
+		{
+			"word": "evaluation",
+			"start": 19.605,
+			"end": 20.255
+		},
+		{
+			"word": "chapter",
+			"start": 20.255,
+			"end": 20.68
+		},
+		{
+			"word": "of",
+			"start": 20.68,
+			"end": 20.83
+		},
+		{
+			"word": "Nathan",
+			"start": 20.83,
+			"end": 21.23
+		},
+		{
+			"word": "Lambert's",
+			"start": 21.23,
+			"end": 21.792
+		},
+		{
+			"word": "RLHF",
+			"start": 21.792,
+			"end": 22.48
+		},
+		{
+			"word": "book",
+			"start": 22.48,
+			"end": 23.005
+		},
+		{
+			"word": "τ-bench,",
+			"start": 23.675,
+			"end": 24.075,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "the",
+			"start": 24.075,
+			"end": 24.238
+		},
+		{
+			"word": "agent",
+			"start": 24.238,
+			"end": 24.6
+		},
+		{
+			"word": "benchmark",
+			"start": 24.6,
+			"end": 25.1
+		},
+		{
+			"word": "paper",
+			"start": 25.1,
+			"end": 25.475
+		},
+		{
+			"word": "that",
+			"start": 25.475,
+			"end": 25.625
+		},
+		{
+			"word": "introduced",
+			"start": 25.625,
+			"end": 26.15
+		},
+		{
+			"word": "pass^k,",
+			"start": 26.15,
+			"end": 27.2
+		},
+		{
+			"word": "the",
+			"start": 27.2,
+			"end": 27.313
+		},
+		{
+			"word": "chance",
+			"start": 27.313,
+			"end": 27.65
+		},
+		{
+			"word": "that",
+			"start": 27.65,
+			"end": 27.775
+		},
+		{
+			"word": "all",
+			"start": 27.775,
+			"end": 28.025
+		},
+		{
+			"word": "k",
+			"start": 28.025,
+			"end": 28.275
+		},
+		{
+			"word": "tries",
+			"start": 28.275,
+			"end": 28.575
+		},
+		{
+			"word": "succeed",
+			"start": 28.575,
+			"end": 29.425
+		},
+		{
+			"word": "(see",
+			"start": 29.425,
+			"end": 29.7
+		},
+		{
+			"word": "pass@k",
+			"start": 29.7,
+			"end": 30.513
+		},
+		{
+			"word": "and",
+			"start": 30.513,
+			"end": 30.65
+		},
+		{
+			"word": "pass^k)",
+			"start": 30.65,
+			"end": 31.7
+		},
+		{
+			"word": "Agentic",
+			"start": 32.245,
+			"end": 32.695,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Evaluations",
+			"start": 32.695,
+			"end": 33.47
+		},
+		{
+			"word": "Workshop:",
+			"start": 33.47,
+			"end": 34.32
+		},
+		{
+			"word": "from",
+			"start": 34.32,
+			"end": 34.495
+		},
+		{
+			"word": "54:30,",
+			"start": 34.495,
+			"end": 35.945
+		},
+		{
+			"word": "Mahesh",
+			"start": 35.945,
+			"end": 36.358
+		},
+		{
+			"word": "Sathiamoorthy",
+			"start": 36.358,
+			"end": 37.07
+		},
+		{
+			"word": "on",
+			"start": 37.07,
+			"end": 37.22
+		},
+		{
+			"word": "graders,",
+			"start": 37.22,
+			"end": 38.008
+		},
+		{
+			"word": "rubrics",
+			"start": 38.008,
+			"end": 38.52
+		},
+		{
+			"word": "and",
+			"start": 38.52,
+			"end": 38.658
+		},
+		{
+			"word": "pass@k",
+			"start": 38.658,
+			"end": 39.37
+		},
+		{
+			"word": "for",
+			"start": 39.37,
+			"end": 39.495
+		},
+		{
+			"word": "agents.",
+			"start": 39.495,
+			"end": 40.645
+		},
+		{
+			"word": "Arvind",
+			"start": 40.645,
+			"end": 41.07
+		},
+		{
+			"word": "Narayanan",
+			"start": 41.07,
+			"end": 41.72
+		},
+		{
+			"word": "on",
+			"start": 41.72,
+			"end": 41.908
+		},
+		{
+			"word": "agent",
+			"start": 41.908,
+			"end": 42.27
+		},
+		{
+			"word": "reliability",
+			"start": 42.27,
+			"end": 43.07
+		},
+		{
+			"word": "starts",
+			"start": 43.07,
+			"end": 43.408
+		},
+		{
+			"word": "at",
+			"start": 43.408,
+			"end": 43.495
+		},
+		{
+			"word": "22:20",
+			"start": 43.495,
+			"end": 45.195
+		}
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 86
+	},
+	"groupId": "conclusion",
+	"groupTitle": "Conclusion",
+	"isFirstInGroup": false,
+	"audioFile": "conclusion-02.1fc9dfa5.webm"
+}

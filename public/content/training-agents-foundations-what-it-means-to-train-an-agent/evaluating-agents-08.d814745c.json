@@ -1,0 +1,1443 @@
+{
+	"id": "evaluating-agents-08",
+	"title": "Comparing two models in one job (Part 3)",
+	"text": "Its parts: The difference is paired. For each problem, the script averages each model's runs and subtracts the earlier model's score from the later one's. The difference is the average of those per-problem differences, which is the same as the later model's score minus the earlier one's in this job. The order is the order of --models, so put the base model first. The brackets hold a 95% interval for that difference. The script gets it with a bootstrap. It draws as many problems as the evaluation has, at random and allowing repeats, averages their differences, and does that 5,000 times. The middle 95% of those 5,000 averages is the interval. It shows how much the difference could change with another set of problems of the same kind. The share of draws above 0 is the fraction of those 5,000 averages that came out above 0. 1.000 means every draw favored the later model, and a value near 0.5 means the data doesn't pick a side. Problems better/worse/tied counts the problems where the later model scored higher, lower or the same. Many ties are normal, since both models solve the easy problems and fail the hardest ones in every run. If the whole interval is above 0, as in the line above, the later model is better on these problems by more than the luck of which problems were drawn. If the interval includes 0, the difference could be noise. If it's entirely below 0, the later model is worse. The interval is only about the problems and runs in this job, so a gain on these problems doesn't promise the same gain on another task.",
+	"code": "",
+	"contentHash": "7d80801596993875",
+	"wordTimings": [
+		{
+			"word": "Its",
+			"start": 0.325,
+			"end": 0.55
+		},
+		{
+			"word": "parts:",
+			"start": 0.55,
+			"end": 1.45
+		},
+		{
+			"word": "The",
+			"start": 1.92,
+			"end": 1.995,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "difference",
+			"start": 1.995,
+			"end": 2.458,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "is",
+			"start": 2.458,
+			"end": 2.633
+		},
+		{
+			"word": "paired.",
+			"start": 2.633,
+			"end": 3.558
+		},
+		{
+			"word": "For",
+			"start": 3.558,
+			"end": 3.72
+		},
+		{
+			"word": "each",
+			"start": 3.72,
+			"end": 3.945
+		},
+		{
+			"word": "problem,",
+			"start": 3.945,
+			"end": 4.645
+		},
+		{
+			"word": "the",
+			"start": 4.645,
+			"end": 4.758
+		},
+		{
+			"word": "script",
+			"start": 4.758,
+			"end": 5.183
+		},
+		{
+			"word": "averages",
+			"start": 5.183,
+			"end": 5.758
+		},
+		{
+			"word": "each",
+			"start": 5.758,
+			"end": 6.07
+		},
+		{
+			"word": "model's",
+			"start": 6.07,
+			"end": 6.47
+		},
+		{
+			"word": "runs",
+			"start": 6.47,
+			"end": 7.058
+		},
+		{
+			"word": "and",
+			"start": 7.058,
+			"end": 7.195
+		},
+		{
+			"word": "subtracts",
+			"start": 7.195,
+			"end": 7.82
+		},
+		{
+			"word": "the",
+			"start": 7.82,
+			"end": 7.97
+		},
+		{
+			"word": "earlier",
+			"start": 7.97,
+			"end": 8.42
+		},
+		{
+			"word": "model's",
+			"start": 8.42,
+			"end": 8.845
+		},
+		{
+			"word": "score",
+			"start": 8.845,
+			"end": 9.27
+		},
+		{
+			"word": "from",
+			"start": 9.27,
+			"end": 9.407
+		},
+		{
+			"word": "the",
+			"start": 9.407,
+			"end": 9.495
+		},
+		{
+			"word": "later",
+			"start": 9.495,
+			"end": 9.77
+		},
+		{
+			"word": "one's.",
+			"start": 9.77,
+			"end": 10.733
+		},
+		{
+			"word": "The",
+			"start": 10.733,
+			"end": 10.883
+		},
+		{
+			"word": "difference",
+			"start": 10.883,
+			"end": 11.408
+		},
+		{
+			"word": "is",
+			"start": 11.408,
+			"end": 11.533
+		},
+		{
+			"word": "the",
+			"start": 11.533,
+			"end": 11.695
+		},
+		{
+			"word": "average",
+			"start": 11.695,
+			"end": 12.17
+		},
+		{
+			"word": "of",
+			"start": 12.17,
+			"end": 12.27
+		},
+		{
+			"word": "those",
+			"start": 12.27,
+			"end": 12.52
+		},
+		{
+			"word": "per-problem",
+			"start": 12.52,
+			"end": 13.045
+		},
+		{
+			"word": "differences,",
+			"start": 13.045,
+			"end": 14.02
+		},
+		{
+			"word": "which",
+			"start": 14.02,
+			"end": 14.22
+		},
+		{
+			"word": "is",
+			"start": 14.22,
+			"end": 14.37
+		},
+		{
+			"word": "the",
+			"start": 14.37,
+			"end": 14.52
+		},
+		{
+			"word": "same",
+			"start": 14.52,
+			"end": 14.92
+		},
+		{
+			"word": "as",
+			"start": 14.92,
+			"end": 15.07
+		},
+		{
+			"word": "the",
+			"start": 15.07,
+			"end": 15.17
+		},
+		{
+			"word": "later",
+			"start": 15.17,
+			"end": 15.87
+		},
+		{
+			"word": "model's",
+			"start": 16.54,
+			"end": 16.953
+		},
+		{
+			"word": "score",
+			"start": 16.953,
+			"end": 17.378
+		},
+		{
+			"word": "minus",
+			"start": 17.378,
+			"end": 17.74
+		},
+		{
+			"word": "the",
+			"start": 17.74,
+			"end": 17.89
+		},
+		{
+			"word": "earlier",
+			"start": 17.89,
+			"end": 18.315
+		},
+		{
+			"word": "one's",
+			"start": 18.315,
+			"end": 18.603
+		},
+		{
+			"word": "in",
+			"start": 18.603,
+			"end": 18.703
+		},
+		{
+			"word": "this",
+			"start": 18.703,
+			"end": 18.865
+		},
+		{
+			"word": "job.",
+			"start": 18.865,
+			"end": 19.665
+		},
+		{
+			"word": "The",
+			"start": 19.665,
+			"end": 19.815
+		},
+		{
+			"word": "order",
+			"start": 19.815,
+			"end": 20.19
+		},
+		{
+			"word": "is",
+			"start": 20.19,
+			"end": 20.303
+		},
+		{
+			"word": "the",
+			"start": 20.303,
+			"end": 20.453
+		},
+		{
+			"word": "order",
+			"start": 20.453,
+			"end": 20.803
+		},
+		{
+			"word": "of",
+			"start": 20.803,
+			"end": 20.915,
+			"suffix": ""
+		},
+		{
+			"word": "--models,",
+			"start": 20.915,
+			"end": 21.64,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "so",
+			"start": 21.64,
+			"end": 21.815
+		},
+		{
+			"word": "put",
+			"start": 21.815,
+			"end": 21.978
+		},
+		{
+			"word": "the",
+			"start": 21.978,
+			"end": 22.065
+		},
+		{
+			"word": "base",
+			"start": 22.065,
+			"end": 22.39
+		},
+		{
+			"word": "model",
+			"start": 22.39,
+			"end": 22.715
+		},
+		{
+			"word": "first.",
+			"start": 22.715,
+			"end": 23.515
+		},
+		{
+			"word": "The",
+			"start": 23.985,
+			"end": 24.06,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "brackets",
+			"start": 24.06,
+			"end": 24.56
+		},
+		{
+			"word": "hold",
+			"start": 24.56,
+			"end": 24.798
+		},
+		{
+			"word": "a",
+			"start": 24.798,
+			"end": 24.898
+		},
+		{
+			"word": "95%",
+			"start": 24.898,
+			"end": 26.035,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "interval",
+			"start": 26.035,
+			"end": 26.435,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "for",
+			"start": 26.435,
+			"end": 26.56
+		},
+		{
+			"word": "that",
+			"start": 26.56,
+			"end": 26.785
+		},
+		{
+			"word": "difference.",
+			"start": 26.785,
+			"end": 27.773
+		},
+		{
+			"word": "The",
+			"start": 27.773,
+			"end": 27.91
+		},
+		{
+			"word": "script",
+			"start": 27.91,
+			"end": 28.31
+		},
+		{
+			"word": "gets",
+			"start": 28.31,
+			"end": 28.535
+		},
+		{
+			"word": "it",
+			"start": 28.535,
+			"end": 28.648
+		},
+		{
+			"word": "with",
+			"start": 28.648,
+			"end": 28.773
+		},
+		{
+			"word": "a",
+			"start": 28.773,
+			"end": 28.835
+		},
+		{
+			"word": "bootstrap.",
+			"start": 28.835,
+			"end": 29.835,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "It",
+			"start": 29.835,
+			"end": 29.985
+		},
+		{
+			"word": "draws",
+			"start": 29.985,
+			"end": 30.41
+		},
+		{
+			"word": "as",
+			"start": 30.41,
+			"end": 30.572
+		},
+		{
+			"word": "many",
+			"start": 30.572,
+			"end": 30.81
+		},
+		{
+			"word": "problems",
+			"start": 30.81,
+			"end": 31.385
+		},
+		{
+			"word": "as",
+			"start": 31.385,
+			"end": 31.498
+		},
+		{
+			"word": "the",
+			"start": 31.498,
+			"end": 31.585
+		},
+		{
+			"word": "evaluation",
+			"start": 31.585,
+			"end": 32.285
+		},
+		{
+			"word": "has,",
+			"start": 32.285,
+			"end": 32.873
+		},
+		{
+			"word": "at",
+			"start": 32.873,
+			"end": 33.048
+		},
+		{
+			"word": "random",
+			"start": 33.048,
+			"end": 33.585
+		},
+		{
+			"word": "and",
+			"start": 33.585,
+			"end": 33.71
+		},
+		{
+			"word": "allowing",
+			"start": 33.71,
+			"end": 34.11
+		},
+		{
+			"word": "repeats,",
+			"start": 34.11,
+			"end": 34.948
+		},
+		{
+			"word": "averages",
+			"start": 34.948,
+			"end": 35.435
+		},
+		{
+			"word": "their",
+			"start": 35.435,
+			"end": 35.61
+		},
+		{
+			"word": "differences,",
+			"start": 35.61,
+			"end": 36.535
+		},
+		{
+			"word": "and",
+			"start": 36.535,
+			"end": 36.648
+		},
+		{
+			"word": "does",
+			"start": 36.648,
+			"end": 36.835
+		},
+		{
+			"word": "that",
+			"start": 36.835,
+			"end": 37.085
+		},
+		{
+			"word": "5,000",
+			"start": 37.085,
+			"end": 37.885
+		},
+		{
+			"word": "times.",
+			"start": 37.885,
+			"end": 38.898
+		},
+		{
+			"word": "The",
+			"start": 38.898,
+			"end": 39.01
+		},
+		{
+			"word": "middle",
+			"start": 39.01,
+			"end": 39.485
+		},
+		{
+			"word": "95%",
+			"start": 40.155,
+			"end": 41.33
+		},
+		{
+			"word": "of",
+			"start": 41.33,
+			"end": 41.418
+		},
+		{
+			"word": "those",
+			"start": 41.418,
+			"end": 41.668
+		},
+		{
+			"word": "5,000",
+			"start": 41.668,
+			"end": 42.53
+		},
+		{
+			"word": "averages",
+			"start": 42.53,
+			"end": 43.355
+		},
+		{
+			"word": "is",
+			"start": 43.355,
+			"end": 43.493
+		},
+		{
+			"word": "the",
+			"start": 43.493,
+			"end": 43.63
+		},
+		{
+			"word": "interval.",
+			"start": 43.63,
+			"end": 44.605
+		},
+		{
+			"word": "It",
+			"start": 44.605,
+			"end": 44.817
+		},
+		{
+			"word": "shows",
+			"start": 44.817,
+			"end": 45.192
+		},
+		{
+			"word": "how",
+			"start": 45.192,
+			"end": 45.405
+		},
+		{
+			"word": "much",
+			"start": 45.405,
+			"end": 45.63
+		},
+		{
+			"word": "the",
+			"start": 45.63,
+			"end": 45.73
+		},
+		{
+			"word": "difference",
+			"start": 45.73,
+			"end": 46.18
+		},
+		{
+			"word": "could",
+			"start": 46.18,
+			"end": 46.393
+		},
+		{
+			"word": "change",
+			"start": 46.393,
+			"end": 46.967
+		},
+		{
+			"word": "with",
+			"start": 46.967,
+			"end": 47.13
+		},
+		{
+			"word": "another",
+			"start": 47.13,
+			"end": 47.53
+		},
+		{
+			"word": "set",
+			"start": 47.53,
+			"end": 47.717
+		},
+		{
+			"word": "of",
+			"start": 47.717,
+			"end": 47.805
+		},
+		{
+			"word": "problems",
+			"start": 47.805,
+			"end": 48.355
+		},
+		{
+			"word": "of",
+			"start": 48.355,
+			"end": 48.442
+		},
+		{
+			"word": "the",
+			"start": 48.442,
+			"end": 48.543
+		},
+		{
+			"word": "same",
+			"start": 48.543,
+			"end": 48.88
+		},
+		{
+			"word": "kind.",
+			"start": 48.88,
+			"end": 49.73
+		},
+		{
+			"word": "The",
+			"start": 50.2,
+			"end": 50.325,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "share",
+			"start": 50.325,
+			"end": 50.588,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "of",
+			"start": 50.588,
+			"end": 50.713,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "draws",
+			"start": 50.713,
+			"end": 51.15,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "above",
+			"start": 51.15,
+			"end": 51.463,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "0",
+			"start": 51.463,
+			"end": 52.1,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "is",
+			"start": 52.1,
+			"end": 52.263
+		},
+		{
+			"word": "the",
+			"start": 52.263,
+			"end": 52.363
+		},
+		{
+			"word": "fraction",
+			"start": 52.363,
+			"end": 52.875
+		},
+		{
+			"word": "of",
+			"start": 52.875,
+			"end": 52.963
+		},
+		{
+			"word": "those",
+			"start": 52.963,
+			"end": 53.2
+		},
+		{
+			"word": "5,000",
+			"start": 53.2,
+			"end": 54.05
+		},
+		{
+			"word": "averages",
+			"start": 54.05,
+			"end": 54.75
+		},
+		{
+			"word": "that",
+			"start": 54.75,
+			"end": 54.9
+		},
+		{
+			"word": "came",
+			"start": 54.9,
+			"end": 55.138
+		},
+		{
+			"word": "out",
+			"start": 55.138,
+			"end": 55.313
+		},
+		{
+			"word": "above",
+			"start": 55.313,
+			"end": 55.6
+		},
+		{
+			"word": "0.",
+			"start": 55.6,
+			"end": 56.65
+		},
+		{
+			"word": "1.000",
+			"start": 56.65,
+			"end": 56.925
+		},
+		{
+			"word": "means",
+			"start": 56.925,
+			"end": 57.263
+		},
+		{
+			"word": "every",
+			"start": 57.263,
+			"end": 57.575
+		},
+		{
+			"word": "draw",
+			"start": 57.575,
+			"end": 57.975
+		},
+		{
+			"word": "favored",
+			"start": 57.975,
+			"end": 58.413
+		},
+		{
+			"word": "the",
+			"start": 58.413,
+			"end": 58.5
+		},
+		{
+			"word": "later",
+			"start": 58.5,
+			"end": 58.775
+		},
+		{
+			"word": "model,",
+			"start": 58.775,
+			"end": 59.55
+		},
+		{
+			"word": "and",
+			"start": 59.55,
+			"end": 59.663
+		},
+		{
+			"word": "a",
+			"start": 59.663,
+			"end": 59.725
+		},
+		{
+			"word": "value",
+			"start": 59.725,
+			"end": 60.125
+		},
+		{
+			"word": "near",
+			"start": 60.125,
+			"end": 60.363
+		},
+		{
+			"word": "0.5",
+			"start": 60.363,
+			"end": 61.45
+		},
+		{
+			"word": "means",
+			"start": 61.45,
+			"end": 62.013
+		},
+		{
+			"word": "the",
+			"start": 62.013,
+			"end": 62.125
+		},
+		{
+			"word": "data",
+			"start": 62.125,
+			"end": 62.45
+		},
+		{
+			"word": "doesn't",
+			"start": 62.45,
+			"end": 62.725
+		},
+		{
+			"word": "pick",
+			"start": 62.725,
+			"end": 62.888
+		},
+		{
+			"word": "a",
+			"start": 62.888,
+			"end": 62.963
+		},
+		{
+			"word": "side.",
+			"start": 62.963,
+			"end": 63.8
+		},
+		{
+			"word": "Problems",
+			"start": 64.245,
+			"end": 64.783,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "better/worse/tied",
+			"start": 64.783,
+			"end": 65.97,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "counts",
+			"start": 65.97,
+			"end": 66.307
+		},
+		{
+			"word": "the",
+			"start": 66.307,
+			"end": 66.395
+		},
+		{
+			"word": "problems",
+			"start": 66.395,
+			"end": 66.908
+		},
+		{
+			"word": "where",
+			"start": 66.908,
+			"end": 67.033
+		},
+		{
+			"word": "the",
+			"start": 67.033,
+			"end": 67.12
+		},
+		{
+			"word": "later",
+			"start": 67.12,
+			"end": 67.47
+		},
+		{
+			"word": "model",
+			"start": 67.47,
+			"end": 67.833
+		},
+		{
+			"word": "scored",
+			"start": 67.833,
+			"end": 68.208
+		},
+		{
+			"word": "higher,",
+			"start": 68.208,
+			"end": 68.995
+		},
+		{
+			"word": "lower",
+			"start": 68.995,
+			"end": 69.595
+		},
+		{
+			"word": "or",
+			"start": 69.595,
+			"end": 69.733
+		},
+		{
+			"word": "the",
+			"start": 69.733,
+			"end": 69.858
+		},
+		{
+			"word": "same.",
+			"start": 69.858,
+			"end": 70.97
+		},
+		{
+			"word": "Many",
+			"start": 70.97,
+			"end": 71.283
+		},
+		{
+			"word": "ties",
+			"start": 71.283,
+			"end": 71.695
+		},
+		{
+			"word": "are",
+			"start": 71.695,
+			"end": 71.795
+		},
+		{
+			"word": "normal,",
+			"start": 71.795,
+			"end": 72.495
+		},
+		{
+			"word": "since",
+			"start": 72.495,
+			"end": 72.733
+		},
+		{
+			"word": "both",
+			"start": 72.733,
+			"end": 73.02
+		},
+		{
+			"word": "models",
+			"start": 73.02,
+			"end": 73.432
+		},
+		{
+			"word": "solve",
+			"start": 73.432,
+			"end": 73.758
+		},
+		{
+			"word": "the",
+			"start": 73.758,
+			"end": 73.883
+		},
+		{
+			"word": "easy",
+			"start": 73.883,
+			"end": 74.22
+		},
+		{
+			"word": "problems",
+			"start": 74.22,
+			"end": 74.958
+		},
+		{
+			"word": "and",
+			"start": 74.958,
+			"end": 75.108
+		},
+		{
+			"word": "fail",
+			"start": 75.108,
+			"end": 75.42
+		},
+		{
+			"word": "the",
+			"start": 75.42,
+			"end": 75.533
+		},
+		{
+			"word": "hardest",
+			"start": 75.533,
+			"end": 75.932
+		},
+		{
+			"word": "ones",
+			"start": 75.932,
+			"end": 76.22
+		},
+		{
+			"word": "in",
+			"start": 76.22,
+			"end": 76.358
+		},
+		{
+			"word": "every",
+			"start": 76.358,
+			"end": 76.695
+		},
+		{
+			"word": "run.",
+			"start": 76.695,
+			"end": 77.445
+		},
+		{
+			"word": "If",
+			"start": 77.915,
+			"end": 78.065,
+			"paragraphBreak": true
+		},
+		{
+			"word": "the",
+			"start": 78.065,
+			"end": 78.178
+		},
+		{
+			"word": "whole",
+			"start": 78.178,
+			"end": 78.44
+		},
+		{
+			"word": "interval",
+			"start": 78.44,
+			"end": 78.928
+		},
+		{
+			"word": "is",
+			"start": 78.928,
+			"end": 79.065
+		},
+		{
+			"word": "above",
+			"start": 79.065,
+			"end": 79.378
+		},
+		{
+			"word": "0,",
+			"start": 79.378,
+			"end": 80.115
+		},
+		{
+			"word": "as",
+			"start": 80.115,
+			"end": 80.315
+		},
+		{
+			"word": "in",
+			"start": 80.315,
+			"end": 80.403
+		},
+		{
+			"word": "the",
+			"start": 80.403,
+			"end": 80.49
+		},
+		{
+			"word": "line",
+			"start": 80.49,
+			"end": 80.765
+		},
+		{
+			"word": "above,",
+			"start": 80.765,
+			"end": 81.465
+		},
+		{
+			"word": "the",
+			"start": 81.465,
+			"end": 81.603
+		},
+		{
+			"word": "later",
+			"start": 81.603,
+			"end": 81.94
+		},
+		{
+			"word": "model",
+			"start": 81.94,
+			"end": 82.29
+		},
+		{
+			"word": "is",
+			"start": 82.29,
+			"end": 82.453
+		},
+		{
+			"word": "better",
+			"start": 82.453,
+			"end": 82.765
+		},
+		{
+			"word": "on",
+			"start": 82.765,
+			"end": 82.903
+		},
+		{
+			"word": "these",
+			"start": 82.903,
+			"end": 83.115
+		},
+		{
+			"word": "problems",
+			"start": 83.115,
+			"end": 83.715
+		},
+		{
+			"word": "by",
+			"start": 83.715,
+			"end": 83.928
+		},
+		{
+			"word": "more",
+			"start": 83.928,
+			"end": 84.165
+		},
+		{
+			"word": "than",
+			"start": 84.165,
+			"end": 84.303
+		},
+		{
+			"word": "the",
+			"start": 84.303,
+			"end": 84.428
+		},
+		{
+			"word": "luck",
+			"start": 84.428,
+			"end": 84.74
+		},
+		{
+			"word": "of",
+			"start": 84.74,
+			"end": 84.853
+		},
+		{
+			"word": "which",
+			"start": 84.853,
+			"end": 85.04
+		},
+		{
+			"word": "problems",
+			"start": 85.04,
+			"end": 85.528
+		},
+		{
+			"word": "were",
+			"start": 85.528,
+			"end": 85.64
+		},
+		{
+			"word": "drawn.",
+			"start": 85.64,
+			"end": 86.64
+		},
+		{
+			"word": "If",
+			"start": 86.64,
+			"end": 86.803
+		},
+		{
+			"word": "the",
+			"start": 86.803,
+			"end": 86.915
+		},
+		{
+			"word": "interval",
+			"start": 86.915,
+			"end": 87.315
+		},
+		{
+			"word": "includes",
+			"start": 87.315,
+			"end": 87.803
+		},
+		{
+			"word": "0,",
+			"start": 87.803,
+			"end": 88.515
+		},
+		{
+			"word": "the",
+			"start": 88.515,
+			"end": 88.615
+		},
+		{
+			"word": "difference",
+			"start": 88.615,
+			"end": 89.04
+		},
+		{
+			"word": "could",
+			"start": 89.04,
+			"end": 89.19
+		},
+		{
+			"word": "be",
+			"start": 89.19,
+			"end": 89.34
+		},
+		{
+			"word": "noise.",
+			"start": 89.34,
+			"end": 90.265
+		},
+		{
+			"word": "If",
+			"start": 90.265,
+			"end": 90.428
+		},
+		{
+			"word": "it's",
+			"start": 90.428,
+			"end": 90.553
+		},
+		{
+			"word": "entirely",
+			"start": 90.553,
+			"end": 91.215
+		},
+		{
+			"word": "below",
+			"start": 91.215,
+			"end": 91.59
+		},
+		{
+			"word": "0,",
+			"start": 91.59,
+			"end": 92.078
+		},
+		{
+			"word": "the",
+			"start": 92.078,
+			"end": 92.565
+		},
+		{
+			"word": "later",
+			"start": 93.435,
+			"end": 93.735
+		},
+		{
+			"word": "model",
+			"start": 93.735,
+			"end": 94.173
+		},
+		{
+			"word": "is",
+			"start": 94.173,
+			"end": 94.348
+		},
+		{
+			"word": "worse.",
+			"start": 94.348,
+			"end": 95.26
+		},
+		{
+			"word": "The",
+			"start": 95.26,
+			"end": 95.41
+		},
+		{
+			"word": "interval",
+			"start": 95.41,
+			"end": 95.86
+		},
+		{
+			"word": "is",
+			"start": 95.86,
+			"end": 96.023
+		},
+		{
+			"word": "only",
+			"start": 96.023,
+			"end": 96.36
+		},
+		{
+			"word": "about",
+			"start": 96.36,
+			"end": 96.573
+		},
+		{
+			"word": "the",
+			"start": 96.573,
+			"end": 96.66
+		},
+		{
+			"word": "problems",
+			"start": 96.66,
+			"end": 97.248
+		},
+		{
+			"word": "and",
+			"start": 97.248,
+			"end": 97.423
+		},
+		{
+			"word": "runs",
+			"start": 97.423,
+			"end": 97.81
+		},
+		{
+			"word": "in",
+			"start": 97.81,
+			"end": 97.898
+		},
+		{
+			"word": "this",
+			"start": 97.898,
+			"end": 98.06
+		},
+		{
+			"word": "job,",
+			"start": 98.06,
+			"end": 98.798
+		},
+		{
+			"word": "so",
+			"start": 98.798,
+			"end": 98.96
+		},
+		{
+			"word": "a",
+			"start": 98.96,
+			"end": 99.073
+		},
+		{
+			"word": "gain",
+			"start": 99.073,
+			"end": 99.373
+		},
+		{
+			"word": "on",
+			"start": 99.373,
+			"end": 99.473
+		},
+		{
+			"word": "these",
+			"start": 99.473,
+			"end": 99.685
+		},
+		{
+			"word": "problems",
+			"start": 99.685,
+			"end": 100.373
+		},
+		{
+			"word": "doesn't",
+			"start": 100.373,
+			"end": 100.685
+		},
+		{
+			"word": "promise",
+			"start": 100.685,
+			"end": 101.085
+		},
+		{
+			"word": "the",
+			"start": 101.085,
+			"end": 101.223
+		},
+		{
+			"word": "same",
+			"start": 101.223,
+			"end": 101.56
+		},
+		{
+			"word": "gain",
+			"start": 101.56,
+			"end": 101.96
+		},
+		{
+			"word": "on",
+			"start": 101.96,
+			"end": 102.085
+		},
+		{
+			"word": "another",
+			"start": 102.085,
+			"end": 102.435
+		},
+		{
+			"word": "task.",
+			"start": 102.435,
+			"end": 103.31
+		}
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 276
+	},
+	"groupId": "evaluating-agents",
+	"groupTitle": "Evaluating agents",
+	"isFirstInGroup": false,
+	"audioFile": "evaluating-agents-08.011df24c.webm"
+}

@@ -71,6 +71,7 @@ export function computeChapterProgress(
 }
 
 interface ChapterListProps {
+	label: string
 	chapters: readonly ChapterMetadata[]
 	chapterProgress: ReadonlyMap<string, ChapterProgress>
 	continueTarget: ContinueTarget | null
@@ -83,6 +84,7 @@ interface ChapterListProps {
 }
 
 export function ChapterList({
+	label,
 	chapters,
 	chapterProgress,
 	continueTarget,
@@ -103,7 +105,7 @@ export function ChapterList({
 				className="px-5 border-t border-[var(--border-subtle)] flex items-center justify-between"
 				style={{ height: NAV_BAR_HEIGHT }}
 			>
-				<h2 className="text-xs uppercase tracking-[0.3em] text-white/40">Chapters</h2>
+				<h2 className="text-xs uppercase tracking-[0.3em] text-white/40">{label}</h2>
 				{!isLoading && !progressLoading && (
 					<button
 						type="button"

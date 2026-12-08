@@ -1,0 +1,773 @@
+{
+	"id": "evaluate-against-the-baseline-01",
+	"title": "Evaluate against the baseline",
+	"text": "Evaluate against the baseline Now run the Unit 1 evaluation on your trained model. It's the same script, the same 257 test problems and the same harness. Evaluate the base model in the same job, as Unit 1 recommends, so the two scores and the two tool error lines come from the same run.",
+	"code": "hf jobs uv run \\\n  --flavor l4x1 \\\n  --timeout 1h \\\n  -v hf://<you>/qwen3-1.7b-sft:/models/sft:ro \\\n  scripts/unit1/evaluate.py \\\n  --models Qwen/Qwen3-1.7B /models/sft \\\n  --tokenizer Qwen/Qwen3-1.7B \\\n  --num-samples 3",
+	"resources": [
+		{
+			"label": "Original lesson",
+			"url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit2/evaluate.mdx"
+		},
+		{
+			"label": "script",
+			"url": "https://github.com/huggingface/training-agents-course/blob/main/scripts/unit1/evaluate.py"
+		},
+		{
+			"label": "Unit 1 recommends",
+			"url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit1/evaluating-agents.mdx#habits-against-noise"
+		}
+	],
+	"contentHash": "19f067e646bd31b7",
+	"wordTimings": [
+		{
+			"word": "Evaluate",
+			"start": 0.275,
+			"end": 0.8,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "against",
+			"start": 0.8,
+			"end": 1.138,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "the",
+			"start": 1.138,
+			"end": 1.225,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "baseline",
+			"start": 1.225,
+			"end": 2.025,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Now",
+			"start": 2.745,
+			"end": 3.008,
+			"paragraphBreak": true
+		},
+		{
+			"word": "run",
+			"start": 3.008,
+			"end": 3.27
+		},
+		{
+			"word": "the",
+			"start": 3.27,
+			"end": 3.37
+		},
+		{
+			"word": "Unit",
+			"start": 3.37,
+			"end": 3.645
+		},
+		{
+			"word": "1",
+			"start": 3.645,
+			"end": 3.87
+		},
+		{
+			"word": "evaluation",
+			"start": 3.87,
+			"end": 4.62
+		},
+		{
+			"word": "on",
+			"start": 4.62,
+			"end": 4.733
+		},
+		{
+			"word": "your",
+			"start": 4.733,
+			"end": 4.845
+		},
+		{
+			"word": "trained",
+			"start": 4.845,
+			"end": 5.145
+		},
+		{
+			"word": "model.",
+			"start": 5.145,
+			"end": 6.045
+		},
+		{
+			"word": "It's",
+			"start": 6.045,
+			"end": 6.258
+		},
+		{
+			"word": "the",
+			"start": 6.258,
+			"end": 6.358
+		},
+		{
+			"word": "same",
+			"start": 6.358,
+			"end": 6.708
+		},
+		{
+			"word": "script,",
+			"start": 6.708,
+			"end": 7.495
+		},
+		{
+			"word": "the",
+			"start": 7.495,
+			"end": 7.633
+		},
+		{
+			"word": "same",
+			"start": 7.633,
+			"end": 7.983
+		},
+		{
+			"word": "257",
+			"start": 7.983,
+			"end": 9.195
+		},
+		{
+			"word": "test",
+			"start": 9.195,
+			"end": 9.47
+		},
+		{
+			"word": "problems",
+			"start": 9.47,
+			"end": 10.22
+		},
+		{
+			"word": "and",
+			"start": 10.22,
+			"end": 10.358
+		},
+		{
+			"word": "the",
+			"start": 10.358,
+			"end": 10.458
+		},
+		{
+			"word": "same",
+			"start": 10.458,
+			"end": 10.745
+		},
+		{
+			"word": "harness.",
+			"start": 10.745,
+			"end": 11.845
+		},
+		{
+			"word": "Evaluate",
+			"start": 11.845,
+			"end": 12.433
+		},
+		{
+			"word": "the",
+			"start": 12.433,
+			"end": 12.532
+		},
+		{
+			"word": "base",
+			"start": 12.532,
+			"end": 12.87
+		},
+		{
+			"word": "model",
+			"start": 12.87,
+			"end": 13.245
+		},
+		{
+			"word": "in",
+			"start": 13.245,
+			"end": 13.333
+		},
+		{
+			"word": "the",
+			"start": 13.333,
+			"end": 13.433
+		},
+		{
+			"word": "same",
+			"start": 13.433,
+			"end": 13.77
+		},
+		{
+			"word": "job,",
+			"start": 13.77,
+			"end": 14.508
+		},
+		{
+			"word": "as",
+			"start": 14.508,
+			"end": 14.67
+		},
+		{
+			"word": "Unit",
+			"start": 14.67,
+			"end": 14.92
+		},
+		{
+			"word": "1",
+			"start": 14.92,
+			"end": 15.145
+		},
+		{
+			"word": "recommends,",
+			"start": 15.145,
+			"end": 16.095
+		},
+		{
+			"word": "so",
+			"start": 16.095,
+			"end": 16.27
+		},
+		{
+			"word": "the",
+			"start": 16.27,
+			"end": 16.383
+		},
+		{
+			"word": "two",
+			"start": 16.383,
+			"end": 16.608
+		},
+		{
+			"word": "scores",
+			"start": 16.608,
+			"end": 17.22
+		},
+		{
+			"word": "and",
+			"start": 17.22,
+			"end": 17.333
+		},
+		{
+			"word": "the",
+			"start": 17.333,
+			"end": 17.433
+		},
+		{
+			"word": "two",
+			"start": 17.433,
+			"end": 17.72
+		},
+		{
+			"word": "tool",
+			"start": 17.72,
+			"end": 18.02
+		},
+		{
+			"word": "error",
+			"start": 18.02,
+			"end": 18.32
+		},
+		{
+			"word": "lines",
+			"start": 18.32,
+			"end": 18.695
+		},
+		{
+			"word": "come",
+			"start": 18.695,
+			"end": 19.395
+		},
+		{
+			"word": "from",
+			"start": 20.065,
+			"end": 20.178
+		},
+		{
+			"word": "the",
+			"start": 20.178,
+			"end": 20.303
+		},
+		{
+			"word": "same",
+			"start": 20.303,
+			"end": 20.59
+		},
+		{
+			"word": "run.",
+			"start": 20.59,
+			"end": 21.315
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-hf-jobs-uv-run-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "hf",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "jobs",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "uv",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "run",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\\",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-flavor-l4x1-1": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "  ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--flavor",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "l4x1",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\\",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-timeout-1h-2": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "  ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--timeout",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "1h",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\\",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-v-hf-you-qwen3-1-7b-sft--3": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "  ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "-v",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "hf://",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "<",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "yo",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "u",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": ">",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "/qwen3-1.7b-sft:/models/sft:ro",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\\",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-scripts-unit1-evaluate-p-4": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "  ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "scripts/unit1/evaluate.py",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\\",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-models-qwen-qwen3-1-7b-m-5": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "  ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--models",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "Qwen/Qwen3-1.7B",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "/models/sft",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\\",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-tokenizer-qwen-qwen3-1-7-6": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "  ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--tokenizer",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "Qwen/Qwen3-1.7B",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\\",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-num-samples-3-7": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "  ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--num-samples",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "3",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-hf-jobs-uv-run-0",
+					"auto-flavor-l4x1-1",
+					"auto-timeout-1h-2",
+					"auto-v-hf-you-qwen3-1-7b-sft--3",
+					"auto-scripts-unit1-evaluate-p-4",
+					"auto-models-qwen-qwen3-1-7b-m-5",
+					"auto-tokenizer-qwen-qwen3-1-7-6",
+					"auto-num-samples-3-7"
+				],
+				"state": {
+					"auto-hf-jobs-uv-run-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-flavor-l4x1-1": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-timeout-1h-2": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-v-hf-you-qwen3-1-7b-sft--3": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-scripts-unit1-evaluate-p-4": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-models-qwen-qwen3-1-7b-m-5": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-tokenizer-qwen-qwen3-1-7-6": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-num-samples-3-7": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 54
+	},
+	"groupId": "evaluate-against-the-baseline",
+	"groupTitle": "Evaluate against the baseline",
+	"isFirstInGroup": true,
+	"audioFile": "evaluate-against-the-baseline-01.be29154e.webm"
+}

@@ -1,0 +1,232 @@
+{
+	"id": "training-agents-foundations-what-it-means-to-train-an-agent",
+	"title": "1. Foundations: what it means to train an agent",
+	"sections": [
+		{
+			"id": "introduction-01",
+			"file": "introduction-01.b1889e18.json"
+		},
+		{
+			"id": "introduction-02",
+			"file": "introduction-02.5a9e2d6f.json"
+		},
+		{
+			"id": "from-responses-to-trajectories-01",
+			"file": "from-responses-to-trajectories-01.3d0124c0.json"
+		},
+		{
+			"id": "from-responses-to-trajectories-02",
+			"file": "from-responses-to-trajectories-02.a7421f5c.json"
+		},
+		{
+			"id": "from-responses-to-trajectories-03",
+			"file": "from-responses-to-trajectories-03.8e808077.json"
+		},
+		{
+			"id": "from-responses-to-trajectories-04",
+			"file": "from-responses-to-trajectories-04.59de1559.json"
+		},
+		{
+			"id": "key-terms-01",
+			"file": "key-terms-01.1dc17630.json"
+		},
+		{
+			"id": "key-terms-02",
+			"file": "key-terms-02.37c7715b.json"
+		},
+		{
+			"id": "key-terms-03",
+			"file": "key-terms-03.bc447b65.json"
+		},
+		{
+			"id": "anatomy-of-an-agent-trace-01",
+			"file": "anatomy-of-an-agent-trace-01.fe85124b.json"
+		},
+		{
+			"id": "anatomy-of-an-agent-trace-02",
+			"file": "anatomy-of-an-agent-trace-02.1e40227f.json"
+		},
+		{
+			"id": "anatomy-of-an-agent-trace-03",
+			"file": "anatomy-of-an-agent-trace-03.ce943669.json"
+		},
+		{
+			"id": "evaluating-agents-01",
+			"file": "evaluating-agents-01.0bc8b234.json"
+		},
+		{
+			"id": "evaluating-agents-02",
+			"file": "evaluating-agents-02.fab2a52c.json"
+		},
+		{
+			"id": "evaluating-agents-03",
+			"file": "evaluating-agents-03.f3a54820.json"
+		},
+		{
+			"id": "evaluating-agents-04",
+			"file": "evaluating-agents-04.f6899473.json"
+		},
+		{
+			"id": "evaluating-agents-05",
+			"file": "evaluating-agents-05.07cf6903.json"
+		},
+		{
+			"id": "evaluating-agents-06",
+			"file": "evaluating-agents-06.2efa113b.json"
+		},
+		{
+			"id": "evaluating-agents-07",
+			"file": "evaluating-agents-07.5e0a01ab.json"
+		},
+		{
+			"id": "evaluating-agents-08",
+			"file": "evaluating-agents-08.d814745c.json"
+		},
+		{
+			"id": "evaluating-agents-09",
+			"file": "evaluating-agents-09.e6fb386b.json"
+		},
+		{
+			"id": "evaluating-agents-10",
+			"file": "evaluating-agents-10.18b282f8.json"
+		},
+		{
+			"id": "hands-on-measure-your-baseline-01",
+			"file": "hands-on-measure-your-baseline-01.b64f84f6.json"
+		},
+		{
+			"id": "hands-on-measure-your-baseline-02",
+			"file": "hands-on-measure-your-baseline-02.c520e188.json"
+		},
+		{
+			"id": "hands-on-measure-your-baseline-03",
+			"file": "hands-on-measure-your-baseline-03.acf7cbc3.json"
+		},
+		{
+			"id": "hands-on-measure-your-baseline-04",
+			"file": "hands-on-measure-your-baseline-04.8a3055bc.json"
+		},
+		{
+			"id": "hands-on-measure-your-baseline-05",
+			"file": "hands-on-measure-your-baseline-05.092ed61d.json"
+		},
+		{
+			"id": "hands-on-measure-your-baseline-06",
+			"file": "hands-on-measure-your-baseline-06.ed6cccc9.json"
+		},
+		{
+			"id": "quiz-01",
+			"file": "quiz-01.cd5d5aa0.json"
+		},
+		{
+			"id": "advanced-going-further-01",
+			"file": "advanced-going-further-01.d92d2f11.json"
+		},
+		{
+			"id": "advanced-going-further-02",
+			"file": "advanced-going-further-02.1b0d5ac8.json"
+		},
+		{
+			"id": "advanced-going-further-03",
+			"file": "advanced-going-further-03.fe4d8c54.json"
+		},
+		{
+			"id": "conclusion-01",
+			"file": "conclusion-01.45f3212c.json"
+		},
+		{
+			"id": "conclusion-02",
+			"file": "conclusion-02.d2973cc7.json"
+		}
+	],
+	"groups": [
+		{
+			"id": "introduction",
+			"title": "Introduction",
+			"sectionIds": [
+				"introduction-01",
+				"introduction-02"
+			]
+		},
+		{
+			"id": "from-responses-to-trajectories",
+			"title": "From responses to trajectories",
+			"sectionIds": [
+				"from-responses-to-trajectories-01",
+				"from-responses-to-trajectories-02",
+				"from-responses-to-trajectories-03",
+				"from-responses-to-trajectories-04"
+			]
+		},
+		{
+			"id": "key-terms",
+			"title": "Key terms",
+			"sectionIds": [
+				"key-terms-01",
+				"key-terms-02",
+				"key-terms-03"
+			]
+		},
+		{
+			"id": "anatomy-of-an-agent-trace",
+			"title": "Anatomy of an agent trace",
+			"sectionIds": [
+				"anatomy-of-an-agent-trace-01",
+				"anatomy-of-an-agent-trace-02",
+				"anatomy-of-an-agent-trace-03"
+			]
+		},
+		{
+			"id": "evaluating-agents",
+			"title": "Evaluating agents",
+			"sectionIds": [
+				"evaluating-agents-01",
+				"evaluating-agents-02",
+				"evaluating-agents-03",
+				"evaluating-agents-04",
+				"evaluating-agents-05",
+				"evaluating-agents-06",
+				"evaluating-agents-07",
+				"evaluating-agents-08",
+				"evaluating-agents-09",
+				"evaluating-agents-10"
+			]
+		},
+		{
+			"id": "hands-on-measure-your-baseline",
+			"title": "Hands-on: measure your baseline",
+			"sectionIds": [
+				"hands-on-measure-your-baseline-01",
+				"hands-on-measure-your-baseline-02",
+				"hands-on-measure-your-baseline-03",
+				"hands-on-measure-your-baseline-04",
+				"hands-on-measure-your-baseline-05",
+				"hands-on-measure-your-baseline-06"
+			]
+		},
+		{
+			"id": "quiz",
+			"title": "Quiz",
+			"sectionIds": [
+				"quiz-01"
+			]
+		},
+		{
+			"id": "advanced-going-further",
+			"title": "Advanced: going further",
+			"sectionIds": [
+				"advanced-going-further-01",
+				"advanced-going-further-02",
+				"advanced-going-further-03"
+			]
+		},
+		{
+			"id": "conclusion",
+			"title": "Conclusion",
+			"sectionIds": [
+				"conclusion-01",
+				"conclusion-02"
+			]
+		}
+	]
+}

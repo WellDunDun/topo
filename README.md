@@ -4,14 +4,19 @@ Topo is an open-source library for learning technical topics through narrated le
 
 Open [Topo](https://topo.danielpetro.dev) in a desktop browser. Choose a chapter and press Space or click the transcript to play. Your progress stays in your browser.
 
-The first course adapts 16 lessons across four units from the English v2 edition of [Hugging Face's smol-course](https://github.com/huggingface/smol-course). Topo adds the [Evaluation Lab](labs/evaluation/README.md), the [Tool Calling Lab](labs/post-training/README.md#4-tool-calling), and [pinned recipes](labs/post-training/README.md) for supervised tuning, DPO, and vision fine-tuning. Open the links beneath the transcript for figures and interactive examples. See the [source and narration notes](sources/smol-course/README.md) for the exact revision and regeneration commands.
+## Courses and labs
+
+- [Fine-tuning foundations](https://topo.danielpetro.dev/?course=smol-course) adapts 16 lessons from Hugging Face's English v2 smol-course. It covers chat templates, LoRA, preference tuning, and vision fine-tuning, with [tested recipes](labs/post-training/README.md). See the [smol-course source notes](sources/smol-course/README.md).
+- [Training Agents](https://topo.danielpetro.dev/?course=training-agents) adapts the three released units of Hugging Face's course on agent traces, evaluation, and supervised fine-tuning. Open the links beneath the transcript for the original figures, quizzes, and Hugging Face Jobs exercises. See the [Training Agents source notes](sources/training-agents/README.md).
+- [Topo Labs](https://topo.danielpetro.dev/?course=labs) contains the shared [Evaluation Lab](labs/evaluation/README.md) and [Tool Calling Lab](labs/post-training/README.md#4-tool-calling). Links in the courses open the same labs, which run in the browser using saved model outputs.
 
 For setup and playback bugs, use [the player issue tracker](https://github.com/WellDunDun/topo/issues). For help with exercises or fine-tuning, join the [Hugging Face Discord](https://discord.gg/hugging-face-879548962464493619) and visit the [smol-course channel](https://discord.com/channels/879548962464493619/1313889336907010110).
 
 ## Credits and licenses
 
 - Kit Langton built the original player and authoring tools in [Effect Institute](https://github.com/kitlangton/effect-institute). The player code and its adaptations use the [MIT license](LICENSE).
-- Ben Burtenshaw and the [Hugging Face smol-course contributors](https://github.com/huggingface/smol-course) wrote the first course's lesson text and examples. The materials and this narrated adaptation retain the [Apache-2.0 license](sources/smol-course/LICENSE).
+- Ben Burtenshaw and the [Hugging Face smol-course contributors](https://github.com/huggingface/smol-course) wrote the lesson text and examples for Fine-tuning foundations. The materials and narrated adaptation retain the [Apache-2.0 license](sources/smol-course/LICENSE).
+- Sergio Paniego and Ben Burtenshaw wrote [Hugging Face's Training Agents course](https://github.com/huggingface/training-agents-course). The materials and narrated adaptation retain the [Apache-2.0 license](sources/training-agents/LICENSE).
 - Narration uses [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M). The interface uses Eigil Nikolajsen's [Commit Mono](https://github.com/eigilnikolajsen/commit-mono) under the [SIL Open Font License](public/licenses/commit-mono.txt).
 
 The app runs without an account, database, or API key. The bundled audio is ready to play. Authoring tools can use an optional ElevenLabs key when you record or generate new lessons.

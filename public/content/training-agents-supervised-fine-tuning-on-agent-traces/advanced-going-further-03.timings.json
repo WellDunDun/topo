@@ -1,0 +1,301 @@
+{
+	"wordTimings": [
+		{
+			"index": 0,
+			"word": "Traces",
+			"start": 0.275,
+			"end": 0.725
+		},
+		{
+			"index": 1,
+			"word": "from",
+			"start": 0.725,
+			"end": 0.863
+		},
+		{
+			"index": 2,
+			"word": "a",
+			"start": 0.863,
+			"end": 0.95
+		},
+		{
+			"index": 3,
+			"word": "real",
+			"start": 0.95,
+			"end": 1.25
+		},
+		{
+			"index": 4,
+			"word": "agent",
+			"start": 1.25,
+			"end": 1.925
+		},
+		{
+			"index": 5,
+			"word": "Our",
+			"start": 2.52,
+			"end": 2.67
+		},
+		{
+			"index": 6,
+			"word": "traces",
+			"start": 2.67,
+			"end": 3.145
+		},
+		{
+			"index": 7,
+			"word": "come",
+			"start": 3.145,
+			"end": 3.37
+		},
+		{
+			"index": 8,
+			"word": "from",
+			"start": 3.37,
+			"end": 3.508
+		},
+		{
+			"index": 9,
+			"word": "a",
+			"start": 3.508,
+			"end": 3.62
+		},
+		{
+			"index": 10,
+			"word": "small",
+			"start": 3.62,
+			"end": 4.082
+		},
+		{
+			"index": 11,
+			"word": "agent",
+			"start": 4.082,
+			"end": 4.445
+		},
+		{
+			"index": 12,
+			"word": "loop",
+			"start": 4.445,
+			"end": 4.758
+		},
+		{
+			"index": 13,
+			"word": "written",
+			"start": 4.758,
+			"end": 5.045
+		},
+		{
+			"index": 14,
+			"word": "for",
+			"start": 5.045,
+			"end": 5.158
+		},
+		{
+			"index": 15,
+			"word": "the",
+			"start": 5.158,
+			"end": 5.245
+		},
+		{
+			"index": 16,
+			"word": "course.",
+			"start": 5.245,
+			"end": 6.245
+		},
+		{
+			"index": 17,
+			"word": "TRL's",
+			"start": 6.245,
+			"end": 7.008
+		},
+		{
+			"index": 18,
+			"word": "sft_agent_traces",
+			"start": 7.008,
+			"end": 8.47
+		},
+		{
+			"index": 19,
+			"word": "example",
+			"start": 8.47,
+			"end": 9.27
+		},
+		{
+			"index": 20,
+			"word": "does",
+			"start": 9.27,
+			"end": 9.508
+		},
+		{
+			"index": 21,
+			"word": "the",
+			"start": 9.508,
+			"end": 9.608
+		},
+		{
+			"index": 22,
+			"word": "same",
+			"start": 9.608,
+			"end": 9.958
+		},
+		{
+			"index": 23,
+			"word": "with",
+			"start": 9.958,
+			"end": 10.083
+		},
+		{
+			"index": 24,
+			"word": "a",
+			"start": 10.083,
+			"end": 10.183
+		},
+		{
+			"index": 25,
+			"word": "real",
+			"start": 10.183,
+			"end": 10.483
+		},
+		{
+			"index": 26,
+			"word": "coding",
+			"start": 10.483,
+			"end": 10.87
+		},
+		{
+			"index": 27,
+			"word": "agent,",
+			"start": 10.87,
+			"end": 11.495
+		},
+		{
+			"index": 28,
+			"word": "OpenCode,",
+			"start": 11.495,
+			"end": 12.52
+		},
+		{
+			"index": 29,
+			"word": "whose",
+			"start": 12.52,
+			"end": 12.733
+		},
+		{
+			"index": 30,
+			"word": "calls",
+			"start": 12.733,
+			"end": 13.108
+		},
+		{
+			"index": 31,
+			"word": "are",
+			"start": 13.108,
+			"end": 13.195
+		},
+		{
+			"index": 32,
+			"word": "recorded",
+			"start": 13.195,
+			"end": 13.72
+		},
+		{
+			"index": 33,
+			"word": "while",
+			"start": 13.72,
+			"end": 13.907
+		},
+		{
+			"index": 34,
+			"word": "it",
+			"start": 13.907,
+			"end": 13.995
+		},
+		{
+			"index": 35,
+			"word": "runs.",
+			"start": 13.995,
+			"end": 15.095
+		},
+		{
+			"index": 36,
+			"word": "Unit",
+			"start": 15.095,
+			"end": 15.407
+		},
+		{
+			"index": 37,
+			"word": "6",
+			"start": 15.407,
+			"end": 15.907
+		},
+		{
+			"index": 38,
+			"word": "explains",
+			"start": 15.907,
+			"end": 16.595
+		},
+		{
+			"index": 39,
+			"word": "how",
+			"start": 16.595,
+			"end": 16.795
+		},
+		{
+			"index": 40,
+			"word": "that",
+			"start": 16.795,
+			"end": 16.958
+		},
+		{
+			"index": 41,
+			"word": "recording",
+			"start": 16.958,
+			"end": 17.445
+		},
+		{
+			"index": 42,
+			"word": "works",
+			"start": 17.445,
+			"end": 17.833
+		},
+		{
+			"index": 43,
+			"word": "and",
+			"start": 17.833,
+			"end": 17.995
+		},
+		{
+			"index": 44,
+			"word": "what",
+			"start": 17.995,
+			"end": 18.595
+		},
+		{
+			"index": 45,
+			"word": "changes",
+			"start": 19.24,
+			"end": 19.603
+		},
+		{
+			"index": 46,
+			"word": "at",
+			"start": 19.603,
+			"end": 19.69
+		},
+		{
+			"index": 47,
+			"word": "that",
+			"start": 19.69,
+			"end": 19.94
+		},
+		{
+			"index": 48,
+			"word": "scale.",
+			"start": 19.94,
+			"end": 20.765
+		}
+	],
+	"textHash": "4de7b800e001bbc9",
+	"wordCount": 49,
+	"source": "generated"
+}

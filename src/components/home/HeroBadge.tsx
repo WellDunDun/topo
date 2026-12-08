@@ -1,5 +1,5 @@
 import { PulsingDotGrid } from "@/components/chapters/backgrounds/PulsingDotGrid"
-import { COURSE_REPO_URL, PROJECT_DESCRIPTION, PROJECT_NAME } from "@/lib/project"
+import { PROJECT_DESCRIPTION, PROJECT_NAME } from "@/lib/project"
 
 export function HeroBadge() {
 	return (
@@ -10,16 +10,6 @@ export function HeroBadge() {
 				{PROJECT_NAME}
 			</h1>
 			<p className="mx-auto mt-5 max-w-lg text-sm leading-relaxed text-pretty text-white/70">{PROJECT_DESCRIPTION}</p>
-			<p className="mx-auto mt-3 max-w-lg text-sm leading-relaxed text-pretty text-white/70">
-				Learn to fine-tune models in the first course, Hugging Face's{" "}
-				<a
-					href={COURSE_REPO_URL}
-					className="whitespace-nowrap text-[#e5c596] underline underline-offset-4 hover:text-white"
-				>
-					smol-course
-				</a>
-				.
-			</p>
 			<p className="mt-4 text-xs text-white/50">Desktop player. Progress is saved in your browser.</p>
 		</section>
 	)

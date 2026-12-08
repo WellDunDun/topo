@@ -1,0 +1,287 @@
+{
+	"id": "advanced-going-further-03",
+	"title": "Traces from a real agent",
+	"text": "Traces from a real agent Our traces come from a small agent loop written for the course. TRL's sft_agent_traces example does the same with a real coding agent, OpenCode, whose calls are recorded while it runs. Unit 6 explains how that recording works and what changes at that scale.",
+	"code": "",
+	"resources": [
+		{
+			"label": "sft_agent_traces",
+			"url": "https://github.com/huggingface/trl/tree/main/examples/sft_agent_traces"
+		}
+	],
+	"contentHash": "e9a9829ef4d0538d",
+	"wordTimings": [
+		{
+			"word": "Traces",
+			"start": 0.275,
+			"end": 0.725,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "from",
+			"start": 0.725,
+			"end": 0.863,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "a",
+			"start": 0.863,
+			"end": 0.95,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "real",
+			"start": 0.95,
+			"end": 1.25,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "agent",
+			"start": 1.25,
+			"end": 1.925,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Our",
+			"start": 2.52,
+			"end": 2.67,
+			"paragraphBreak": true
+		},
+		{
+			"word": "traces",
+			"start": 2.67,
+			"end": 3.145
+		},
+		{
+			"word": "come",
+			"start": 3.145,
+			"end": 3.37
+		},
+		{
+			"word": "from",
+			"start": 3.37,
+			"end": 3.508
+		},
+		{
+			"word": "a",
+			"start": 3.508,
+			"end": 3.62
+		},
+		{
+			"word": "small",
+			"start": 3.62,
+			"end": 4.082
+		},
+		{
+			"word": "agent",
+			"start": 4.082,
+			"end": 4.445
+		},
+		{
+			"word": "loop",
+			"start": 4.445,
+			"end": 4.758
+		},
+		{
+			"word": "written",
+			"start": 4.758,
+			"end": 5.045
+		},
+		{
+			"word": "for",
+			"start": 5.045,
+			"end": 5.158
+		},
+		{
+			"word": "the",
+			"start": 5.158,
+			"end": 5.245
+		},
+		{
+			"word": "course.",
+			"start": 5.245,
+			"end": 6.245
+		},
+		{
+			"word": "TRL's",
+			"start": 6.245,
+			"end": 7.008
+		},
+		{
+			"word": "sft_agent_traces",
+			"start": 7.008,
+			"end": 8.47,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "example",
+			"start": 8.47,
+			"end": 9.27
+		},
+		{
+			"word": "does",
+			"start": 9.27,
+			"end": 9.508
+		},
+		{
+			"word": "the",
+			"start": 9.508,
+			"end": 9.608
+		},
+		{
+			"word": "same",
+			"start": 9.608,
+			"end": 9.958
+		},
+		{
+			"word": "with",
+			"start": 9.958,
+			"end": 10.083
+		},
+		{
+			"word": "a",
+			"start": 10.083,
+			"end": 10.183
+		},
+		{
+			"word": "real",
+			"start": 10.183,
+			"end": 10.483
+		},
+		{
+			"word": "coding",
+			"start": 10.483,
+			"end": 10.87
+		},
+		{
+			"word": "agent,",
+			"start": 10.87,
+			"end": 11.495
+		},
+		{
+			"word": "OpenCode,",
+			"start": 11.495,
+			"end": 12.52
+		},
+		{
+			"word": "whose",
+			"start": 12.52,
+			"end": 12.733
+		},
+		{
+			"word": "calls",
+			"start": 12.733,
+			"end": 13.108
+		},
+		{
+			"word": "are",
+			"start": 13.108,
+			"end": 13.195
+		},
+		{
+			"word": "recorded",
+			"start": 13.195,
+			"end": 13.72
+		},
+		{
+			"word": "while",
+			"start": 13.72,
+			"end": 13.907
+		},
+		{
+			"word": "it",
+			"start": 13.907,
+			"end": 13.995
+		},
+		{
+			"word": "runs.",
+			"start": 13.995,
+			"end": 15.095
+		},
+		{
+			"word": "Unit",
+			"start": 15.095,
+			"end": 15.407
+		},
+		{
+			"word": "6",
+			"start": 15.407,
+			"end": 15.907
+		},
+		{
+			"word": "explains",
+			"start": 15.907,
+			"end": 16.595
+		},
+		{
+			"word": "how",
+			"start": 16.595,
+			"end": 16.795
+		},
+		{
+			"word": "that",
+			"start": 16.795,
+			"end": 16.958
+		},
+		{
+			"word": "recording",
+			"start": 16.958,
+			"end": 17.445
+		},
+		{
+			"word": "works",
+			"start": 17.445,
+			"end": 17.833
+		},
+		{
+			"word": "and",
+			"start": 17.833,
+			"end": 17.995
+		},
+		{
+			"word": "what",
+			"start": 17.995,
+			"end": 18.595
+		},
+		{
+			"word": "changes",
+			"start": 19.24,
+			"end": 19.603
+		},
+		{
+			"word": "at",
+			"start": 19.603,
+			"end": 19.69
+		},
+		{
+			"word": "that",
+			"start": 19.69,
+			"end": 19.94
+		},
+		{
+			"word": "scale.",
+			"start": 19.94,
+			"end": 20.765
+		}
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 49
+	},
+	"groupId": "advanced-going-further",
+	"groupTitle": "Advanced: going further",
+	"isFirstInGroup": false,
+	"audioFile": "advanced-going-further-03.4e9c5f6e.webm"
+}

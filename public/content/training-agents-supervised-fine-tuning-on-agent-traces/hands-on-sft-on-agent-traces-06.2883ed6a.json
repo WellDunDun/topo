@@ -1,0 +1,1817 @@
+{
+	"id": "hands-on-sft-on-agent-traces-06",
+	"title": "Training settings",
+	"text": "Each row has a messages column with the conversation and a tools column with the tool's schema. SFTTrainer renders both with the model's chat template, tokenizes them and builds the loss mask, so the dataset doesn't need any other preparation. Training settings The settings below use a few more terms. The learning rate sets how big each update is, and a cosine schedule lowers it smoothly during training, after a short warmup where it rises from zero. When a batch doesn't fit in memory, gradient accumulation adds up several smaller batches before each update, and gradient checkpointing saves memory by recomputing some values instead of storing them. bf16 is a 16-bit number format that halves memory compared with 32-bit. TRL turns on gradient checkpointing and bf16 by default, so the script doesn't set them. The script updates every weight of the model, which is called full fine-tuning. For a 1.7B model that fits on one A100, so the script doesn't use LoRA, a lighter method that trains a small set of extra weights. The advanced page explains when you'd want it. These are the settings train_sft.py changes from TRL's defaults, so you know what to change if you experiment. The Default column is what SFTConfig uses in TRL 1.18 when a setting isn't passed: assistant_only_loss. True. False. loss only on what the model writes enable_thinking. False, in a chat_template_kwargs column. True (Qwen3 chat template). renders the traces the way the agent runs, so the empty thinking block is part of the prompt and stays out of the loss num_train_epochs. 2. 3. a small dataset. We didn't compare with one learning_rate. 1e-5. 2e-5. a common value for full fine-tuning of a small model lr_scheduler_type, warmup_steps. cosine, 5% of the steps. linear, no warmup. a smooth decay after a short warmup gradient_accumulation_steps. 2. 1. 16 traces per update, processed 8 at a time (the default batch size per device) max_length. 4096 tokens. 1024 tokens. the longest trace is about 3,800 tokens, and half are under 500 (median 483)",
+	"code": "",
+	"resources": [
+		{
+			"label": "advanced page",
+			"url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit2/advanced.mdx"
+		}
+	],
+	"contentHash": "7f8ef50e07dbd733",
+	"wordTimings": [
+		{
+			"word": "Each",
+			"start": 0.3,
+			"end": 0.588
+		},
+		{
+			"word": "row",
+			"start": 0.588,
+			"end": 0.95
+		},
+		{
+			"word": "has",
+			"start": 0.95,
+			"end": 1.113
+		},
+		{
+			"word": "a",
+			"start": 1.113,
+			"end": 1.2
+		},
+		{
+			"word": "messages",
+			"start": 1.2,
+			"end": 1.675,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "column",
+			"start": 1.675,
+			"end": 2.075
+		},
+		{
+			"word": "with",
+			"start": 2.075,
+			"end": 2.213
+		},
+		{
+			"word": "the",
+			"start": 2.213,
+			"end": 2.3
+		},
+		{
+			"word": "conversation",
+			"start": 2.3,
+			"end": 3.4
+		},
+		{
+			"word": "and",
+			"start": 3.4,
+			"end": 3.538
+		},
+		{
+			"word": "a",
+			"start": 3.538,
+			"end": 3.638
+		},
+		{
+			"word": "tools",
+			"start": 3.638,
+			"end": 4.025,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "column",
+			"start": 4.025,
+			"end": 4.45
+		},
+		{
+			"word": "with",
+			"start": 4.45,
+			"end": 4.588
+		},
+		{
+			"word": "the",
+			"start": 4.588,
+			"end": 4.688
+		},
+		{
+			"word": "tool's",
+			"start": 4.688,
+			"end": 5.075
+		},
+		{
+			"word": "schema.",
+			"start": 5.075,
+			"end": 6.188
+		},
+		{
+			"word": "SFTTrainer",
+			"start": 6.188,
+			"end": 7.15,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "renders",
+			"start": 7.15,
+			"end": 7.513
+		},
+		{
+			"word": "both",
+			"start": 7.513,
+			"end": 7.9
+		},
+		{
+			"word": "with",
+			"start": 7.9,
+			"end": 8.038
+		},
+		{
+			"word": "the",
+			"start": 8.038,
+			"end": 8.15
+		},
+		{
+			"word": "model's",
+			"start": 8.15,
+			"end": 8.588
+		},
+		{
+			"word": "chat",
+			"start": 8.588,
+			"end": 8.85
+		},
+		{
+			"word": "template,",
+			"start": 8.85,
+			"end": 9.663
+		},
+		{
+			"word": "tokenizes",
+			"start": 9.663,
+			"end": 10.4
+		},
+		{
+			"word": "them",
+			"start": 10.4,
+			"end": 10.713
+		},
+		{
+			"word": "and",
+			"start": 10.713,
+			"end": 10.875
+		},
+		{
+			"word": "builds",
+			"start": 10.875,
+			"end": 11.225
+		},
+		{
+			"word": "the",
+			"start": 11.225,
+			"end": 11.35
+		},
+		{
+			"word": "loss",
+			"start": 11.35,
+			"end": 11.7
+		},
+		{
+			"word": "mask,",
+			"start": 11.7,
+			"end": 12.5
+		},
+		{
+			"word": "so",
+			"start": 12.5,
+			"end": 12.65
+		},
+		{
+			"word": "the",
+			"start": 12.65,
+			"end": 12.75
+		},
+		{
+			"word": "dataset",
+			"start": 12.75,
+			"end": 13.275
+		},
+		{
+			"word": "doesn't",
+			"start": 13.275,
+			"end": 13.55
+		},
+		{
+			"word": "need",
+			"start": 13.55,
+			"end": 13.738
+		},
+		{
+			"word": "any",
+			"start": 13.738,
+			"end": 13.913
+		},
+		{
+			"word": "other",
+			"start": 13.913,
+			"end": 14.525
+		},
+		{
+			"word": "preparation.",
+			"start": 15.195,
+			"end": 16.37
+		},
+		{
+			"word": "Training",
+			"start": 16.915,
+			"end": 17.29,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "settings",
+			"start": 17.29,
+			"end": 18.04,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "The",
+			"start": 18.71,
+			"end": 18.822,
+			"paragraphBreak": true
+		},
+		{
+			"word": "settings",
+			"start": 18.822,
+			"end": 19.285
+		},
+		{
+			"word": "below",
+			"start": 19.285,
+			"end": 19.685
+		},
+		{
+			"word": "use",
+			"start": 19.685,
+			"end": 19.897
+		},
+		{
+			"word": "a",
+			"start": 19.897,
+			"end": 19.96
+		},
+		{
+			"word": "few",
+			"start": 19.96,
+			"end": 20.185
+		},
+		{
+			"word": "more",
+			"start": 20.185,
+			"end": 20.41
+		},
+		{
+			"word": "terms.",
+			"start": 20.41,
+			"end": 21.397
+		},
+		{
+			"word": "The",
+			"start": 21.397,
+			"end": 21.535
+		},
+		{
+			"word": "learning",
+			"start": 21.535,
+			"end": 21.91,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "rate",
+			"start": 21.91,
+			"end": 22.223,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "sets",
+			"start": 22.223,
+			"end": 22.51
+		},
+		{
+			"word": "how",
+			"start": 22.51,
+			"end": 22.697
+		},
+		{
+			"word": "big",
+			"start": 22.697,
+			"end": 22.935
+		},
+		{
+			"word": "each",
+			"start": 22.935,
+			"end": 23.16
+		},
+		{
+			"word": "update",
+			"start": 23.16,
+			"end": 23.623
+		},
+		{
+			"word": "is,",
+			"start": 23.623,
+			"end": 24.21
+		},
+		{
+			"word": "and",
+			"start": 24.21,
+			"end": 24.322
+		},
+		{
+			"word": "a",
+			"start": 24.322,
+			"end": 24.423
+		},
+		{
+			"word": "cosine",
+			"start": 24.423,
+			"end": 24.935,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "schedule",
+			"start": 24.935,
+			"end": 25.423,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "lowers",
+			"start": 25.423,
+			"end": 25.86
+		},
+		{
+			"word": "it",
+			"start": 25.86,
+			"end": 26.035
+		},
+		{
+			"word": "smoothly",
+			"start": 26.035,
+			"end": 26.585
+		},
+		{
+			"word": "during",
+			"start": 26.585,
+			"end": 26.835
+		},
+		{
+			"word": "training,",
+			"start": 26.835,
+			"end": 27.61
+		},
+		{
+			"word": "after",
+			"start": 27.61,
+			"end": 27.873
+		},
+		{
+			"word": "a",
+			"start": 27.873,
+			"end": 27.985
+		},
+		{
+			"word": "short",
+			"start": 27.985,
+			"end": 28.31
+		},
+		{
+			"word": "warmup",
+			"start": 28.31,
+			"end": 28.722,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "where",
+			"start": 28.722,
+			"end": 28.847
+		},
+		{
+			"word": "it",
+			"start": 28.847,
+			"end": 28.935
+		},
+		{
+			"word": "rises",
+			"start": 28.935,
+			"end": 29.36
+		},
+		{
+			"word": "from",
+			"start": 29.36,
+			"end": 29.56
+		},
+		{
+			"word": "zero.",
+			"start": 29.56,
+			"end": 30.535
+		},
+		{
+			"word": "When",
+			"start": 30.535,
+			"end": 30.673
+		},
+		{
+			"word": "a",
+			"start": 30.673,
+			"end": 30.735
+		},
+		{
+			"word": "batch",
+			"start": 30.735,
+			"end": 31.11
+		},
+		{
+			"word": "doesn't",
+			"start": 31.11,
+			"end": 31.398
+		},
+		{
+			"word": "fit",
+			"start": 31.398,
+			"end": 31.635
+		},
+		{
+			"word": "in",
+			"start": 31.635,
+			"end": 31.785
+		},
+		{
+			"word": "memory,",
+			"start": 31.785,
+			"end": 32.472
+		},
+		{
+			"word": "gradient",
+			"start": 32.472,
+			"end": 33.36,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "accumulation",
+			"start": 33.93,
+			"end": 34.768,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "adds",
+			"start": 34.768,
+			"end": 35.018
+		},
+		{
+			"word": "up",
+			"start": 35.018,
+			"end": 35.23
+		},
+		{
+			"word": "several",
+			"start": 35.23,
+			"end": 35.643
+		},
+		{
+			"word": "smaller",
+			"start": 35.643,
+			"end": 36.03
+		},
+		{
+			"word": "batches",
+			"start": 36.03,
+			"end": 36.53
+		},
+		{
+			"word": "before",
+			"start": 36.53,
+			"end": 36.88
+		},
+		{
+			"word": "each",
+			"start": 36.88,
+			"end": 37.105
+		},
+		{
+			"word": "update,",
+			"start": 37.105,
+			"end": 37.98
+		},
+		{
+			"word": "and",
+			"start": 37.98,
+			"end": 38.105
+		},
+		{
+			"word": "gradient",
+			"start": 38.105,
+			"end": 38.518,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "checkpointing",
+			"start": 38.518,
+			"end": 39.343,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "saves",
+			"start": 39.343,
+			"end": 39.73
+		},
+		{
+			"word": "memory",
+			"start": 39.73,
+			"end": 40.218
+		},
+		{
+			"word": "by",
+			"start": 40.218,
+			"end": 40.405
+		},
+		{
+			"word": "recomputing",
+			"start": 40.405,
+			"end": 41.055
+		},
+		{
+			"word": "some",
+			"start": 41.055,
+			"end": 41.255
+		},
+		{
+			"word": "values",
+			"start": 41.255,
+			"end": 41.78
+		},
+		{
+			"word": "instead",
+			"start": 41.78,
+			"end": 42.118
+		},
+		{
+			"word": "of",
+			"start": 42.118,
+			"end": 42.205
+		},
+		{
+			"word": "storing",
+			"start": 42.205,
+			"end": 42.58
+		},
+		{
+			"word": "them.",
+			"start": 42.58,
+			"end": 43.455
+		},
+		{
+			"word": "bf16",
+			"start": 43.455,
+			"end": 44.655,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "is",
+			"start": 44.655,
+			"end": 44.805
+		},
+		{
+			"word": "a",
+			"start": 44.805,
+			"end": 44.93
+		},
+		{
+			"word": "16-bit",
+			"start": 44.93,
+			"end": 45.705
+		},
+		{
+			"word": "number",
+			"start": 45.705,
+			"end": 45.98
+		},
+		{
+			"word": "format",
+			"start": 45.98,
+			"end": 46.505
+		},
+		{
+			"word": "that",
+			"start": 46.505,
+			"end": 46.655
+		},
+		{
+			"word": "halves",
+			"start": 46.655,
+			"end": 46.955
+		},
+		{
+			"word": "memory",
+			"start": 46.955,
+			"end": 47.355
+		},
+		{
+			"word": "compared",
+			"start": 47.355,
+			"end": 47.793
+		},
+		{
+			"word": "with",
+			"start": 47.793,
+			"end": 47.968
+		},
+		{
+			"word": "32-bit.",
+			"start": 47.968,
+			"end": 49.43
+		},
+		{
+			"word": "TRL",
+			"start": 49.43,
+			"end": 50.03
+		},
+		{
+			"word": "turns",
+			"start": 50.03,
+			"end": 50.855
+		},
+		{
+			"word": "on",
+			"start": 51.475,
+			"end": 51.625
+		},
+		{
+			"word": "gradient",
+			"start": 51.625,
+			"end": 52.025
+		},
+		{
+			"word": "checkpointing",
+			"start": 52.025,
+			"end": 52.763
+		},
+		{
+			"word": "and",
+			"start": 52.763,
+			"end": 52.913
+		},
+		{
+			"word": "bf16",
+			"start": 52.913,
+			"end": 53.775
+		},
+		{
+			"word": "by",
+			"start": 53.775,
+			"end": 53.95
+		},
+		{
+			"word": "default,",
+			"start": 53.95,
+			"end": 54.775
+		},
+		{
+			"word": "so",
+			"start": 54.775,
+			"end": 54.913
+		},
+		{
+			"word": "the",
+			"start": 54.913,
+			"end": 55
+		},
+		{
+			"word": "script",
+			"start": 55,
+			"end": 55.375
+		},
+		{
+			"word": "doesn't",
+			"start": 55.375,
+			"end": 55.675
+		},
+		{
+			"word": "set",
+			"start": 55.675,
+			"end": 55.888
+		},
+		{
+			"word": "them.",
+			"start": 55.888,
+			"end": 56.525
+		},
+		{
+			"word": "The",
+			"start": 56.995,
+			"end": 57.095,
+			"paragraphBreak": true
+		},
+		{
+			"word": "script",
+			"start": 57.095,
+			"end": 57.47
+		},
+		{
+			"word": "updates",
+			"start": 57.47,
+			"end": 57.982
+		},
+		{
+			"word": "every",
+			"start": 57.982,
+			"end": 58.32
+		},
+		{
+			"word": "weight",
+			"start": 58.32,
+			"end": 58.533
+		},
+		{
+			"word": "of",
+			"start": 58.533,
+			"end": 58.607
+		},
+		{
+			"word": "the",
+			"start": 58.607,
+			"end": 58.695
+		},
+		{
+			"word": "model,",
+			"start": 58.695,
+			"end": 59.32
+		},
+		{
+			"word": "which",
+			"start": 59.32,
+			"end": 59.508
+		},
+		{
+			"word": "is",
+			"start": 59.508,
+			"end": 59.645
+		},
+		{
+			"word": "called",
+			"start": 59.645,
+			"end": 59.995
+		},
+		{
+			"word": "full",
+			"start": 59.995,
+			"end": 60.332,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "fine-tuning.",
+			"start": 60.332,
+			"end": 61.607,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "For",
+			"start": 61.607,
+			"end": 61.77
+		},
+		{
+			"word": "a",
+			"start": 61.77,
+			"end": 61.87
+		},
+		{
+			"word": "1.7B",
+			"start": 61.87,
+			"end": 62.87
+		},
+		{
+			"word": "model",
+			"start": 62.87,
+			"end": 63.22
+		},
+		{
+			"word": "that",
+			"start": 63.22,
+			"end": 63.433
+		},
+		{
+			"word": "fits",
+			"start": 63.433,
+			"end": 63.683
+		},
+		{
+			"word": "on",
+			"start": 63.683,
+			"end": 63.883
+		},
+		{
+			"word": "one",
+			"start": 63.883,
+			"end": 64.12
+		},
+		{
+			"word": "A100,",
+			"start": 64.12,
+			"end": 65.195
+		},
+		{
+			"word": "so",
+			"start": 65.195,
+			"end": 65.332
+		},
+		{
+			"word": "the",
+			"start": 65.332,
+			"end": 65.42
+		},
+		{
+			"word": "script",
+			"start": 65.42,
+			"end": 65.82
+		},
+		{
+			"word": "doesn't",
+			"start": 65.82,
+			"end": 66.12
+		},
+		{
+			"word": "use",
+			"start": 66.12,
+			"end": 66.383
+		},
+		{
+			"word": "LoRA,",
+			"start": 66.383,
+			"end": 67.183
+		},
+		{
+			"word": "a",
+			"start": 67.183,
+			"end": 67.308
+		},
+		{
+			"word": "lighter",
+			"start": 67.308,
+			"end": 67.67
+		},
+		{
+			"word": "method",
+			"start": 67.67,
+			"end": 68.045
+		},
+		{
+			"word": "that",
+			"start": 68.045,
+			"end": 68.208
+		},
+		{
+			"word": "trains",
+			"start": 68.208,
+			"end": 68.62
+		},
+		{
+			"word": "a",
+			"start": 68.62,
+			"end": 68.745
+		},
+		{
+			"word": "small",
+			"start": 68.745,
+			"end": 69.158
+		},
+		{
+			"word": "set",
+			"start": 69.158,
+			"end": 69.445
+		},
+		{
+			"word": "of",
+			"start": 69.445,
+			"end": 69.583
+		},
+		{
+			"word": "extra",
+			"start": 69.583,
+			"end": 69.995
+		},
+		{
+			"word": "weights.",
+			"start": 69.995,
+			"end": 70.933
+		},
+		{
+			"word": "The",
+			"start": 70.933,
+			"end": 71.095
+		},
+		{
+			"word": "advanced",
+			"start": 71.095,
+			"end": 71.633
+		},
+		{
+			"word": "page",
+			"start": 71.633,
+			"end": 72.045
+		},
+		{
+			"word": "explains",
+			"start": 72.045,
+			"end": 73.07
+		},
+		{
+			"word": "when",
+			"start": 73.715,
+			"end": 73.84
+		},
+		{
+			"word": "you'd",
+			"start": 73.84,
+			"end": 73.99
+		},
+		{
+			"word": "want",
+			"start": 73.99,
+			"end": 74.228
+		},
+		{
+			"word": "it.",
+			"start": 74.228,
+			"end": 74.84
+		},
+		{
+			"word": "These",
+			"start": 75.36,
+			"end": 75.66,
+			"paragraphBreak": true
+		},
+		{
+			"word": "are",
+			"start": 75.66,
+			"end": 75.748
+		},
+		{
+			"word": "the",
+			"start": 75.748,
+			"end": 75.873
+		},
+		{
+			"word": "settings",
+			"start": 75.873,
+			"end": 76.373
+		},
+		{
+			"word": "train_sft.py",
+			"start": 76.373,
+			"end": 78.323,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "changes",
+			"start": 78.323,
+			"end": 78.835
+		},
+		{
+			"word": "from",
+			"start": 78.835,
+			"end": 79.048
+		},
+		{
+			"word": "TRL's",
+			"start": 79.048,
+			"end": 79.685
+		},
+		{
+			"word": "defaults,",
+			"start": 79.685,
+			"end": 80.61
+		},
+		{
+			"word": "so",
+			"start": 80.61,
+			"end": 80.735
+		},
+		{
+			"word": "you",
+			"start": 80.735,
+			"end": 80.835
+		},
+		{
+			"word": "know",
+			"start": 80.835,
+			"end": 81.01
+		},
+		{
+			"word": "what",
+			"start": 81.01,
+			"end": 81.148
+		},
+		{
+			"word": "to",
+			"start": 81.148,
+			"end": 81.273
+		},
+		{
+			"word": "change",
+			"start": 81.273,
+			"end": 81.71
+		},
+		{
+			"word": "if",
+			"start": 81.71,
+			"end": 81.835
+		},
+		{
+			"word": "you",
+			"start": 81.835,
+			"end": 81.985
+		},
+		{
+			"word": "experiment.",
+			"start": 81.985,
+			"end": 83.198
+		},
+		{
+			"word": "The",
+			"start": 83.198,
+			"end": 83.31
+		},
+		{
+			"word": "Default",
+			"start": 83.31,
+			"end": 83.773
+		},
+		{
+			"word": "column",
+			"start": 83.773,
+			"end": 84.348
+		},
+		{
+			"word": "is",
+			"start": 84.348,
+			"end": 84.51
+		},
+		{
+			"word": "what",
+			"start": 84.51,
+			"end": 84.698
+		},
+		{
+			"word": "SFTConfig",
+			"start": 84.698,
+			"end": 85.773,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "uses",
+			"start": 85.773,
+			"end": 86.223
+		},
+		{
+			"word": "in",
+			"start": 86.223,
+			"end": 86.398
+		},
+		{
+			"word": "TRL",
+			"start": 86.398,
+			"end": 87.123
+		},
+		{
+			"word": "1.18",
+			"start": 87.123,
+			"end": 88.373
+		},
+		{
+			"word": "when",
+			"start": 88.373,
+			"end": 88.523
+		},
+		{
+			"word": "a",
+			"start": 88.523,
+			"end": 88.623
+		},
+		{
+			"word": "setting",
+			"start": 88.623,
+			"end": 88.985
+		},
+		{
+			"word": "isn't",
+			"start": 88.985,
+			"end": 89.235
+		},
+		{
+			"word": "passed:",
+			"start": 89.235,
+			"end": 90.06
+		},
+		{
+			"word": "assistant_only_loss.",
+			"start": 90.555,
+			"end": 91.793,
+			"style": {
+				"code": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "True.",
+			"start": 91.793,
+			"end": 92.33,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "False.",
+			"start": 92.33,
+			"end": 93.093,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "loss",
+			"start": 93.093,
+			"end": 93.43
+		},
+		{
+			"word": "only",
+			"start": 93.43,
+			"end": 93.718
+		},
+		{
+			"word": "on",
+			"start": 93.718,
+			"end": 93.818
+		},
+		{
+			"word": "what",
+			"start": 93.818,
+			"end": 93.943
+		},
+		{
+			"word": "the",
+			"start": 93.943,
+			"end": 94.03
+		},
+		{
+			"word": "model",
+			"start": 94.03,
+			"end": 94.405
+		},
+		{
+			"word": "writes",
+			"start": 94.405,
+			"end": 95.03
+		},
+		{
+			"word": "enable_thinking.",
+			"start": 95.65,
+			"end": 96.825,
+			"style": {
+				"code": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "False,",
+			"start": 96.825,
+			"end": 97.35,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "in",
+			"start": 97.35,
+			"end": 97.438
+		},
+		{
+			"word": "a",
+			"start": 97.438,
+			"end": 97.538
+		},
+		{
+			"word": "chat_template_kwargs",
+			"start": 97.538,
+			"end": 98.625,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "column.",
+			"start": 98.625,
+			"end": 99.575
+		},
+		{
+			"word": "True",
+			"start": 99.575,
+			"end": 100.125,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "(Qwen3",
+			"start": 100.125,
+			"end": 100.913
+		},
+		{
+			"word": "chat",
+			"start": 100.913,
+			"end": 101.175
+		},
+		{
+			"word": "template).",
+			"start": 101.175,
+			"end": 102.113
+		},
+		{
+			"word": "renders",
+			"start": 102.113,
+			"end": 102.5
+		},
+		{
+			"word": "the",
+			"start": 102.5,
+			"end": 102.6
+		},
+		{
+			"word": "traces",
+			"start": 102.6,
+			"end": 103.075
+		},
+		{
+			"word": "the",
+			"start": 103.075,
+			"end": 103.175
+		},
+		{
+			"word": "way",
+			"start": 103.175,
+			"end": 103.4
+		},
+		{
+			"word": "the",
+			"start": 103.4,
+			"end": 103.563
+		},
+		{
+			"word": "agent",
+			"start": 103.563,
+			"end": 103.925
+		},
+		{
+			"word": "runs,",
+			"start": 103.925,
+			"end": 104.65
+		},
+		{
+			"word": "so",
+			"start": 104.65,
+			"end": 104.788
+		},
+		{
+			"word": "the",
+			"start": 104.788,
+			"end": 104.913
+		},
+		{
+			"word": "empty",
+			"start": 104.913,
+			"end": 105.288
+		},
+		{
+			"word": "thinking",
+			"start": 105.288,
+			"end": 105.625
+		},
+		{
+			"word": "block",
+			"start": 105.625,
+			"end": 106
+		},
+		{
+			"word": "is",
+			"start": 106,
+			"end": 106.163
+		},
+		{
+			"word": "part",
+			"start": 106.163,
+			"end": 106.387
+		},
+		{
+			"word": "of",
+			"start": 106.387,
+			"end": 106.462
+		},
+		{
+			"word": "the",
+			"start": 106.462,
+			"end": 106.55
+		},
+		{
+			"word": "prompt",
+			"start": 106.55,
+			"end": 107.012
+		},
+		{
+			"word": "and",
+			"start": 107.012,
+			"end": 107.188
+		},
+		{
+			"word": "stays",
+			"start": 107.188,
+			"end": 107.55
+		},
+		{
+			"word": "out",
+			"start": 107.55,
+			"end": 107.712
+		},
+		{
+			"word": "of",
+			"start": 107.712,
+			"end": 107.788
+		},
+		{
+			"word": "the",
+			"start": 107.788,
+			"end": 107.875
+		},
+		{
+			"word": "loss",
+			"start": 107.875,
+			"end": 108.625
+		},
+		{
+			"word": "num_train_epochs.",
+			"start": 109.27,
+			"end": 110.408,
+			"style": {
+				"code": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "2.",
+			"start": 110.408,
+			"end": 110.683
+		},
+		{
+			"word": "3.",
+			"start": 110.683,
+			"end": 110.92
+		},
+		{
+			"word": "a",
+			"start": 110.92,
+			"end": 111.033
+		},
+		{
+			"word": "small",
+			"start": 111.033,
+			"end": 111.345
+		},
+		{
+			"word": "dataset.",
+			"start": 111.345,
+			"end": 112.095
+		},
+		{
+			"word": "We",
+			"start": 112.095,
+			"end": 112.208
+		},
+		{
+			"word": "didn't",
+			"start": 112.208,
+			"end": 112.42
+		},
+		{
+			"word": "compare",
+			"start": 112.42,
+			"end": 112.783
+		},
+		{
+			"word": "with",
+			"start": 112.783,
+			"end": 112.945
+		},
+		{
+			"word": "one",
+			"start": 112.945,
+			"end": 113.445
+		},
+		{
+			"word": "learning_rate.",
+			"start": 114.09,
+			"end": 114.928,
+			"style": {
+				"code": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "1e-5.",
+			"start": 114.928,
+			"end": 116.003
+		},
+		{
+			"word": "2e-5.",
+			"start": 116.003,
+			"end": 117.178
+		},
+		{
+			"word": "a",
+			"start": 117.178,
+			"end": 117.29
+		},
+		{
+			"word": "common",
+			"start": 117.29,
+			"end": 117.665
+		},
+		{
+			"word": "value",
+			"start": 117.665,
+			"end": 118.065
+		},
+		{
+			"word": "for",
+			"start": 118.065,
+			"end": 118.228
+		},
+		{
+			"word": "full",
+			"start": 118.228,
+			"end": 118.503
+		},
+		{
+			"word": "fine-tuning",
+			"start": 118.503,
+			"end": 119.153
+		},
+		{
+			"word": "of",
+			"start": 119.153,
+			"end": 119.228
+		},
+		{
+			"word": "a",
+			"start": 119.228,
+			"end": 119.303
+		},
+		{
+			"word": "small",
+			"start": 119.303,
+			"end": 119.665
+		},
+		{
+			"word": "model",
+			"start": 119.665,
+			"end": 120.315
+		},
+		{
+			"word": "lr_scheduler_type,",
+			"start": 120.935,
+			"end": 122.26,
+			"style": {
+				"code": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "warmup_steps.",
+			"start": 122.26,
+			"end": 122.91,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "cosine,",
+			"start": 122.91,
+			"end": 123.673
+		},
+		{
+			"word": "5%",
+			"start": 123.673,
+			"end": 124.348
+		},
+		{
+			"word": "of",
+			"start": 124.348,
+			"end": 124.423
+		},
+		{
+			"word": "the",
+			"start": 124.423,
+			"end": 124.51
+		},
+		{
+			"word": "steps.",
+			"start": 124.51,
+			"end": 125.435
+		},
+		{
+			"word": "linear,",
+			"start": 125.435,
+			"end": 126.023
+		},
+		{
+			"word": "no",
+			"start": 126.023,
+			"end": 126.26
+		},
+		{
+			"word": "warmup.",
+			"start": 126.26,
+			"end": 127.072
+		},
+		{
+			"word": "a",
+			"start": 127.072,
+			"end": 127.21
+		},
+		{
+			"word": "smooth",
+			"start": 127.21,
+			"end": 127.635
+		},
+		{
+			"word": "decay",
+			"start": 127.635,
+			"end": 128.098
+		},
+		{
+			"word": "after",
+			"start": 128.098,
+			"end": 128.373
+		},
+		{
+			"word": "a",
+			"start": 128.373,
+			"end": 128.447
+		},
+		{
+			"word": "short",
+			"start": 128.447,
+			"end": 128.735
+		},
+		{
+			"word": "warmup",
+			"start": 128.735,
+			"end": 129.335
+		},
+		{
+			"word": "gradient_accumulation_steps.",
+			"start": 130.005,
+			"end": 131.517,
+			"style": {
+				"code": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "2.",
+			"start": 131.517,
+			"end": 131.818
+		},
+		{
+			"word": "1.",
+			"start": 131.818,
+			"end": 132.068
+		},
+		{
+			"word": "16",
+			"start": 132.068,
+			"end": 132.53
+		},
+		{
+			"word": "traces",
+			"start": 132.53,
+			"end": 133.005
+		},
+		{
+			"word": "per",
+			"start": 133.005,
+			"end": 133.13
+		},
+		{
+			"word": "update,",
+			"start": 133.13,
+			"end": 133.93
+		},
+		{
+			"word": "processed",
+			"start": 133.93,
+			"end": 134.455
+		},
+		{
+			"word": "8",
+			"start": 134.455,
+			"end": 134.655
+		},
+		{
+			"word": "at",
+			"start": 134.655,
+			"end": 134.742
+		},
+		{
+			"word": "a",
+			"start": 134.742,
+			"end": 134.805
+		},
+		{
+			"word": "time",
+			"start": 134.805,
+			"end": 135.568
+		},
+		{
+			"word": "(the",
+			"start": 135.568,
+			"end": 135.73
+		},
+		{
+			"word": "default",
+			"start": 135.73,
+			"end": 136.155
+		},
+		{
+			"word": "batch",
+			"start": 136.155,
+			"end": 136.492
+		},
+		{
+			"word": "size",
+			"start": 136.492,
+			"end": 136.88
+		},
+		{
+			"word": "per",
+			"start": 136.88,
+			"end": 137.005
+		},
+		{
+			"word": "device)",
+			"start": 137.005,
+			"end": 137.93
+		},
+		{
+			"word": "max_length.",
+			"start": 138.45,
+			"end": 139.4,
+			"style": {
+				"code": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "4096",
+			"start": 139.4,
+			"end": 140.375
+		},
+		{
+			"word": "tokens.",
+			"start": 140.375,
+			"end": 141.388
+		},
+		{
+			"word": "1024",
+			"start": 141.388,
+			"end": 142.175
+		},
+		{
+			"word": "tokens.",
+			"start": 142.175,
+			"end": 143.288
+		},
+		{
+			"word": "the",
+			"start": 143.288,
+			"end": 143.425
+		},
+		{
+			"word": "longest",
+			"start": 143.425,
+			"end": 143.875
+		},
+		{
+			"word": "trace",
+			"start": 143.875,
+			"end": 144.25
+		},
+		{
+			"word": "is",
+			"start": 144.25,
+			"end": 144.363
+		},
+		{
+			"word": "about",
+			"start": 144.363,
+			"end": 144.688
+		},
+		{
+			"word": "3,800",
+			"start": 144.688,
+			"end": 145.85
+		},
+		{
+			"word": "tokens,",
+			"start": 145.85,
+			"end": 146.75
+		},
+		{
+			"word": "and",
+			"start": 146.75,
+			"end": 146.888
+		},
+		{
+			"word": "half",
+			"start": 146.888,
+			"end": 147.25
+		},
+		{
+			"word": "are",
+			"start": 147.25,
+			"end": 147.338
+		},
+		{
+			"word": "under",
+			"start": 147.338,
+			"end": 147.563
+		},
+		{
+			"word": "500",
+			"start": 147.563,
+			"end": 148.438
+		},
+		{
+			"word": "(median",
+			"start": 148.438,
+			"end": 148.95
+		},
+		{
+			"word": "483)",
+			"start": 148.95,
+			"end": 150.575
+		}
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 336
+	},
+	"groupId": "hands-on-sft-on-agent-traces",
+	"groupTitle": "Hands-on: SFT on agent traces",
+	"isFirstInGroup": false,
+	"audioFile": "hands-on-sft-on-agent-traces-06.2e6f14d1.webm"
+}

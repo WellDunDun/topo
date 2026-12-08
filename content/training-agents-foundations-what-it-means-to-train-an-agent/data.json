@@ -1,0 +1,528 @@
+{
+  "id": "training-agents-foundations-what-it-means-to-train-an-agent",
+  "title": "1. Foundations: what it means to train an agent",
+  "order": 1,
+  "comingSoon": false,
+  "groups": [
+    {
+      "id": "introduction",
+      "title": "Introduction",
+      "sections": [
+        {
+          "id": "introduction-01",
+          "title": "Introduction",
+          "transcript": "**Introduction**\n\nWhen you fine-tune a chat model, each training example is usually one response to a conversation: a response to imitate, a better and a worse response to compare, or a score for a response the model wrote. Training an agent uses the same tools, but an agent's output is a loop instead. It works with tools, such as a web search, an API or a code interpreter. The model asks for a tool, the tool's result comes back, and the model decides what to do next, until the task is done. What comes back depends on what the model did. A coding agent, for example, writes some code, has it run, reads the error and fixes the code before answering. Training has to take that whole sequence into account.\n\nThis unit starts with what changes when you train an agent instead of a chat model, and with the key terms the rest of the course uses (model, scaffolding, harness, environment, agent, rollout, trajectory, trace, reward and trainer). People use these words loosely, so we fix one meaning for each.\n\nThen you'll see what an agent trace looks like, both as the messages your code sees and as the tokens the model is trained on, and how to measure an agent so you can tell whether training helped.\n\nAt the end, in the hands-on exercise, you'll measure your **baseline**, the score of the model before any training. The units that train this model evaluate it again, in the same job as each trained model, and compare the two there.",
+          "resources": [
+            {
+              "label": "Original lesson",
+              "url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit1/introduction.mdx"
+            },
+            {
+              "label": "Unit 1: Foundations",
+              "url": "https://huggingface.co/datasets/training-agents-course/course-images/resolve/main/thumbnails/unit1.png"
+            }
+          ]
+        },
+        {
+          "id": "introduction-02",
+          "title": "The running example",
+          "transcript": "**The running example**\n\nThe running example is a small coding agent:\n\n- **Model:** Qwen3-1.7B, a small open model that already knows how to call tools.\n\n- **Tasks:** Python problems from MBPP (Mostly Basic Python Problems), a set of about 1,000 short, entry-level programming tasks. Each one asks for a function and comes with tests, usually three. The prompt shows the first test as an example, and the agent doesn't see the others. The course scripts call them the **hidden tests**, although the first one is in the prompt. Coding is a good test bed because you can check the answer by running tests.\n\n- **Tool:** `run_python`, which runs code in a live Python session. Functions and variables persist between calls, so the model can write a function, try it and fix it.\n\n- **Score:** the fraction of the problem's tests that the final function passes, the example one included. With three tests, a problem scores 0, 1/3, 2/3 or 1.\n\nWe picked a small task on purpose. Every run is short and cheap, a whole evaluation runs on one small GPU in 10 to 15 minutes, and the score is a plain fraction of tests, so you can see what each training method changes. The price is that most episodes are short: a strong model usually solves an MBPP problem with one tool call and an answer. Agents trained by labs work on far longer tasks. Kimi K3's report, for example, lists \"million-token agentic RL\" among its capabilities (One sandbox per rollout collects what labs report). The methods are the same, and Units 5 and 6 train on the full multi-turn loop, on a longer task where the agent has to explore data files before it answers.\n\nHere are the MBPP problems the agent is evaluated on. Each row has the task description, the reference solution and the tests:\n\nInteractive example\n\nUnits 2 to 4 train this same agent, so you can compare each method against the base model, evaluated in the same job. Units 5 and 6 move to a task where the later turns matter more, with Qwen3.5-2B answering questions about data files, and measure a new baseline for it. Here is what each unit's method learns from. Don't worry if some of these words are new. Each unit explains its method from the start.\n\nFive ways to train an agent, one per unit\n\nUnits 2 to 5 each train the agent with a different signal, and Unit 6 changes how the training runs. Units 1 to 4 use Qwen3-1.7B solving Python problems with run_python, and Units 5 and 6 use Qwen3.5-2B answering questions about data files.",
+          "resources": [
+            {
+              "label": "Qwen3-1.7B",
+              "url": "https://huggingface.co/Qwen/Qwen3-1.7B"
+            },
+            {
+              "label": "MBPP",
+              "url": "https://huggingface.co/datasets/google-research-datasets/mbpp"
+            },
+            {
+              "label": "Kimi K3's report",
+              "url": "https://huggingface.co/papers/2607.24653"
+            },
+            {
+              "label": "One sandbox per rollout",
+              "url": "https://huggingface.co/blog/sergiopaniego/rl-environments-2026"
+            },
+            {
+              "label": "Interactive example",
+              "url": "https://huggingface.co/datasets/google-research-datasets/mbpp/embed/viewer/sanitized/test"
+            },
+            {
+              "label": "Five ways to train an agent, one per unit",
+              "url": "https://training-agents-course-figures.static.hf.space/unit1-five-ways.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "from-responses-to-trajectories",
+      "title": "From responses to trajectories",
+      "sections": [
+        {
+          "id": "from-responses-to-trajectories-01",
+          "title": "From responses to trajectories",
+          "transcript": "**From responses to trajectories**\n\n**Post-training, briefly**\n\nA **pretrained** model has read a huge amount of text and learned to predict the next token. It can continue any text, but it doesn't follow instructions or use tools reliably. **Post-training** is every training stage that comes after pretraining and turns that model into one that does. The three main methods are **supervised fine-tuning**, **distillation** and **reinforcement learning**, and this course covers each of them.\n\nThese methods aren't a fixed recipe. Real models combine them in different ways: some go through several rounds of supervised fine-tuning and reinforcement learning, small models are often distilled from bigger ones, and some labs train separate expert models and then merge them into one. This course teaches the methods one at a time, in the order that makes each one easiest to understand. Labs combine them in whatever order suits their model.\n\nIf you've followed the LLM Course, you've already post-trained a model on single answers. A prompt goes in, a response comes out, and training makes good responses more likely.\n\nIn this course you start from Qwen3-1.7B, a model that has already been post-trained to chat, call tools and reason step by step before answering (its \"thinking\" mode). Reasoning is also something you can post-train. In the running example thinking is turned off, which keeps each turn short and training cheaper. You'll post-train the model further to make it a better coding agent.\n\n**Tip**\n\n**What about mid-training?** You may also hear about **mid-training**. It sits between pretraining and post-training. The model keeps learning to predict the next token, like in pretraining, but on a smaller, curated mix aimed at the skills the model builders care about, such as math, code, long documents or agent trajectories. Not every model goes through a separate mid-training stage. This course starts once pretraining, and mid-training if there was one, are done.",
+          "resources": [
+            {
+              "label": "Original lesson",
+              "url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit1/from-responses-to-trajectories.mdx"
+            },
+            {
+              "label": "LLM Course",
+              "url": "https://huggingface.co/learn/llm-course"
+            },
+            {
+              "label": "Qwen3-1.7B",
+              "url": "https://huggingface.co/Qwen/Qwen3-1.7B"
+            }
+          ]
+        },
+        {
+          "id": "from-responses-to-trajectories-02",
+          "title": "What changes with an agent",
+          "transcript": "**What changes with an agent**\n\nA chat model asked to write a function answers once, and that answer is the whole training example. An agent works in a loop instead:\n\n- The model reads the task and writes a turn. A turn can hold text and one or more tool calls. Here it calls `run_python` with a first version of the function.\n\n- The tool runs the code and sends back the output, or the error.\n\n- The model reads the result and decides what to do next. It can fix the code, test another case, or stop.\n\n- The loop repeats until the model answers without calling a tool, or until it reaches a turn limit.\n\nHere's an illustrative example on an MBPP problem. The model's first attempt fails, and it fixes it on the second turn (the error message is shortened):",
+          "resources": [],
+          "code": "Task      Write a python function to identify non-prime numbers.\n          Example test: assert is_not_prime(2) == False\n\nModel     calls run_python:\n              def is_not_prime(n):\n                  for i in range(2, int(math.sqrt(n)) + 1):\n                      if n % i == 0:\n                          return True\n                  return False\n              print(is_not_prime(2), is_not_prime(10))\n\nTool      NameError: name 'math' is not defined\n\nModel     calls run_python:\n              import math\n              print(is_not_prime(2), is_not_prime(10))\n\nTool      False True\n\nModel     The function is defined and works on the examples.",
+          "codeLanguage": "text"
+        },
+        {
+          "id": "from-responses-to-trajectories-03",
+          "title": "What changes with an agent (Part 2)",
+          "transcript": "The second call doesn't define `is_not_prime` again, and it still works. The first call defined the function before the error happened, and the Python session keeps it between calls, so importing `math` was enough.\n\nRunning the agent once on a task, from the task to the final answer, is called a **rollout**. The record of that rollout, made of the task, every model message and every tool result, is its **trajectory**. A number that says how good a rollout was is its **reward**. Here it's the fraction of the hidden tests that pass, and they only run after the last turn.\n\nFrom a single answer to a loop\n\nA chat model answers once. An agent's turns mix text and tool calls, and the loop goes on until the model answers without calling a tool.\n\nThe figure below maps the terms onto the example above: who writes each step, where the trajectory ends and when the reward arrives.\n\nOne rollout, turn by turn\n\nThe task, every model message and every tool result form the trajectory. The reward comes only after the last turn.",
+          "resources": [
+            {
+              "label": "From a single answer to a loop",
+              "url": "https://training-agents-course-figures.static.hf.space/unit1-response-vs-trajectory.html"
+            },
+            {
+              "label": "One rollout, turn by turn",
+              "url": "https://training-agents-course-figures.static.hf.space/unit1-trajectory.html"
+            }
+          ]
+        },
+        {
+          "id": "from-responses-to-trajectories-04",
+          "title": "Why this matters for training",
+          "transcript": "**Why this matters for training**\n\nTraining on trajectories instead of single answers raises three new questions:\n\n- **Part of the text wasn't written by the model.** The tool results come from running the code. The model should learn to read them, not to produce them. So when training measures the model's mistakes (the **loss**, the number training tries to lower), it shouldn't count those parts.\n\n- **Mistakes in the middle matter.** In the example, the model recovered from a failed first attempt. Whether a model learns to recover like that depends on what it trains on. A model trained only on clean traces never sees an error to recover from, while one trained on its own rollouts does. The units that train this agent measure how often it recovers.\n\n- **The result often arrives only at the end.** You only know whether the function passes its tests after the last turn, and that single result doesn't tell you which turn helped. Working out which steps deserve the credit for a result is called the **credit assignment** problem.",
+          "resources": []
+        }
+      ]
+    },
+    {
+      "id": "key-terms",
+      "title": "Key terms",
+      "sections": [
+        {
+          "id": "key-terms-01",
+          "title": "Key terms",
+          "transcript": "**Key terms**\n\nAgent vocabulary is still settling, and different projects use the same word for different things. This page fixes one meaning for each term, following the agent glossary post on the Hugging Face blog.\n\n**Running an agent**\n\n- **Model:** the LLM. Text in, text out. It can write that it wants to call a tool, but it can't run anything by itself, and it doesn't remember anything between calls.\n\n- **Scaffolding:** what the model is given to work from. The system prompt, the task prompt, the tool descriptions and the format its answers must follow.\n\n- **Harness:** the loop that runs the model. It calls the model, passes each tool call on to be executed, adds the result to the conversation and decides when to stop. It also decides what the model sees from earlier steps. Our harness sends back the whole conversation every turn.\n\n- **Environment:** the world the agent acts in. It keeps the state, executes the tool calls the harness passes to it and can check the final result.\n\n- **Agent:** the model plus everything around it that lets it act. A common shorthand is *agent = model + harness*, where \"harness\" is used in a broad sense that includes the scaffolding.\n\nIn the running example, each one is a concrete piece of code from the hands-on script:\n\n- the scaffolding is the task prompt (`TASK_TEMPLATE`) and the description of the `run_python` tool (`TOOLS`),\n\n- the harness is the `solve_one` function in `scripts/unit1/evaluate.py`, about 50 lines of Python that call the model, pass its `run_python` calls to the environment, append the output and repeat, up to six times,\n\n- the environment is the coding environment server, which gives each rollout its own live Python session, executes the code and runs the problem's tests at the end.\n\nWe wrote this harness, so it's a **white box** where we see every prompt, tool call and token. Units 2 to 5 train through a white-box loop, ours or TRL's, and Unit 6 covers training through **black-box** agents like OpenCode, where the trainer only sees the calls they make to the model. A figure in Unit 6 compares the two.\n\nWhite-box and black-box harnesses\n\nWith our harness the trainer sees and controls every prompt, tool call and token. With a product harness like OpenCode it only sees the requests to the model, through a proxy, and the final result.\n\nProducts like Claude Code, Codex, OpenCode or Pi are harnesses in that broad sense, with their own scaffolding built in. When you train, it helps to keep them apart. Changing the scaffolding changes the text the model reads, and changing the harness changes how its turns are run.\n\nWhen this course talks about training an agent, it means updating the model's weights so that it does better inside its harness. The scaffolding, the harness and the environment don't change. The model learns from what happens when the agent runs, with the tools and the results they return, instead of from single answers.",
+          "resources": [
+            {
+              "label": "Original lesson",
+              "url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit1/vocabulary.mdx"
+            },
+            {
+              "label": "agent glossary",
+              "url": "https://huggingface.co/blog/agent-glossary"
+            },
+            {
+              "label": "scripts/unit1/evaluate.py",
+              "url": "https://github.com/huggingface/training-agents-course/blob/main/scripts/unit1/evaluate.py"
+            },
+            {
+              "label": "White-box and black-box harnesses",
+              "url": "https://training-agents-course-figures.static.hf.space/unit1-white-black-box.html"
+            }
+          ]
+        },
+        {
+          "id": "key-terms-02",
+          "title": "Training an agent",
+          "transcript": "**Training an agent**\n\nThe course uses three words for one run of the agent, each in a specific context:\n\n- **Rollout:** running the agent once on one task, from the task to the final answer.\n\n- **Trajectory:** the record of a rollout, made of the task, every model message and every tool result.\n\n- **Trace:** a trajectory stored or logged, usually as training data in a dataset. This unit already uses it for the example runs you read, and from Unit 2 on, where trajectories become datasets, the pages mostly say trace.\n\nAnd a few words for training itself:\n\n- **Reward:** a number that says how good a rollout was. In the running example it's the fraction of the problem's tests passed, the same number this unit calls the score.\n\n- **Trainer:** the code that takes trajectories, plus a reward or a teacher's probabilities when the method uses them, and updates the model's weights. In this course the trainers come from TRL.\n\nOther terms, like episode, policy or attempt, are defined where the course first uses them.",
+          "resources": [
+            {
+              "label": "TRL",
+              "url": "https://huggingface.co/docs/trl"
+            }
+          ]
+        },
+        {
+          "id": "key-terms-03",
+          "title": "How the terms fit together",
+          "transcript": "**How the terms fit together**\n\nEvery method in this course has the same shape. Rollouts produce trajectories, and the trainer uses them to update the model's weights. The methods differ in who runs the rollouts and what signal the trainer gets with them:\n\n- **Supervised fine-tuning (Unit 2):** a stronger model runs the rollouts, once, before training. The trainer gets its traces and trains our model to write the same assistant turns. The tests only decide which traces to keep. There's no reward during training, and the traces don't change.\n\n- **Distillation (Unit 3):** our model writes the text, and a stronger teacher model gives its probability for every token. The trainer moves our model's probabilities towards the teacher's.\n\n- **Reinforcement learning (Units 4 to 6):** our model generates the rollouts, each one gets a reward, and the trainer makes the rollouts with higher rewards more likely. Then the loop starts again with the updated model. In Unit 4 a rollout is only the model's first turn, which keeps the reward simple, since it only has to run one piece of code. From Unit 5 on it's the full loop, run by the harness in the environment.\n\nThe figure starts with the reinforcement learning loop, where most of the terms on this page appear together. Switch to SFT or distillation to see which pieces change.\n\nHow the pieces fit together during training\n\nThe loop for reinforcement learning. In supervised fine-tuning the rollouts come from a stronger model and there's no reward. In distillation a teacher's token probabilities take the place of the reward.",
+          "resources": [
+            {
+              "label": "How the pieces fit together during training",
+              "url": "https://training-agents-course-figures.static.hf.space/unit1-training-loop.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "anatomy-of-an-agent-trace",
+      "title": "Anatomy of an agent trace",
+      "sections": [
+        {
+          "id": "anatomy-of-an-agent-trace-01",
+          "title": "Anatomy of an agent trace",
+          "transcript": "**Anatomy of an agent trace**\n\nBefore training on traces, it helps to look at one closely. You'll see it twice, first as your code sees it and then as the model sees it.\n\n**The trace as messages**\n\nHere is a short, illustrative rollout of our coding agent on an MBPP problem, as a list of chat messages. The tool definition is passed separately.",
+          "resources": [
+            {
+              "label": "Original lesson",
+              "url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit1/anatomy-of-a-trace.mdx"
+            }
+          ],
+          "code": "tools = [{\n    \"type\": \"function\",\n    \"function\": {\n        \"name\": \"run_python\",\n        \"description\": \"Run Python code in the live session. Variables and functions persist across calls.\",\n        \"parameters\": {\n            \"type\": \"object\",\n            \"properties\": {\"code\": {\"type\": \"string\", \"description\": \"The Python code to execute.\"}},\n            \"required\": [\"code\"],\n        },\n    },\n}]\n\nmessages = [\n    {\"role\": \"user\", \"content\": \"Task: Write a function to find the shared elements from the given two lists.\\n\\nExample test: assert set(similar_elements((3, 4, 5, 6),(5, 7, 4, 10))) == set((4, 5))\"},\n    {\"role\": \"assistant\", \"content\": \"\", \"tool_calls\": [{\"type\": \"function\", \"function\": {\n        \"name\": \"run_python\",\n        \"arguments\": {\"code\": \"def similar_elements(a, b):\\n    return tuple(set(a) & set(b))\\n\\nprint(similar_elements((3, 4, 5, 6), (5, 7, 4, 10)))\"},\n    }}]},\n    {\"role\": \"tool\", \"content\": \"(4, 5)\\n\"},\n    {\"role\": \"assistant\", \"content\": \"The function returns the shared elements.\"},\n]",
+          "codeLanguage": "python"
+        },
+        {
+          "id": "anatomy-of-an-agent-trace-02",
+          "title": "The trace as tokens",
+          "transcript": "The list has three kinds of messages:\n\n- **`user`:** the task.\n\n- **`assistant`:** what the model produced. Either a tool call, with the tool name and its arguments, or a final answer.\n\n- **`tool`:** what the environment returned after running the call. The harness adds it to the list.\n\n**The trace as tokens**\n\nThe model never sees this list. It only sees text. Chat models ship with a **chat template**, a small program in their tokenizer that formats a conversation into the exact text layout the model was trained on. Before training or generation, the chat template turns the list into one string. For Qwen3-1.7B, with thinking turned off as in our running example, it looks like this:",
+          "resources": [],
+          "code": "<|im_start|>system\n# Tools\n\nYou may call one or more functions to assist with the user query.\n\nYou are provided with function signatures within <tools></tools> XML tags:\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"run_python\", ...}}\n</tools>\n\nFor each function call, return a json object with function name and arguments within <tool_call></tool_call> XML tags:\n...<|im_end|>\n<|im_start|>user\nTask: Write a function to find the shared elements from the given two lists. ...<|im_end|>\n<|im_start|>assistant\n<tool_call>\n{\"name\": \"run_python\", \"arguments\": {\"code\": \"def similar_elements(a, b): ...\"}}\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\n(4, 5)\n\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nThe function returns the shared elements.<|im_end|>",
+          "codeLanguage": "text"
+        },
+        {
+          "id": "anatomy-of-an-agent-trace-03",
+          "title": "Which tokens to learn from",
+          "transcript": "Four details in this text matter for training:\n\n- **The tools become part of the system prompt.** The model learns which tools exist by reading their description.\n\n- **A tool call is plain text.** The model writes a JSON object between `<tool_call>` tags, and the harness parses it. If the model writes it wrong, the call fails.\n\n- **The tool result comes back inside a `user` turn**, wrapped in `<tool_response>` tags. It's part of the sequence, but the model didn't write it.\n\n- **The template is not uniform across turns.** With thinking turned off, Qwen3's template adds an empty `<think>` block to the last assistant turn only, so the earlier turns here don't look exactly like the prompt the model had when it wrote them. Advanced explains why, and what it means for training.\n\nYou can reproduce this with `tokenizer.apply_chat_template(messages, tools=tools, tokenize=False, enable_thinking=False)`.\n\n**Which tokens to learn from**\n\nOne trace, two views: the messages and the text the model sees\n\nThe same trace as chat messages and as the text the model sees. Hover a message to find its text, turn on the tokens, then the loss mask.\n\nOnly the assistant turns are the model's own output. When you train on a trace, you want the model to learn to write those turns and to treat everything else (the system prompt, the task, the tool results) as context it reads. This is done with a **loss mask**, which tells training which tokens to learn from and which to skip. Turn on \"Loss mask\" in the figure above. Of the 321 tokens of this trace, the 79 the model wrote are trained on, and the other 242 are context. The 79 leave out the role headers and the empty think block, which the template writes on its own. Unit 2 shows how TRL builds this mask, in Training only on the assistant turns.",
+          "resources": [
+            {
+              "label": "Advanced",
+              "url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit1/advanced.mdx#template-mismatches"
+            },
+            {
+              "label": "One trace, two views: the messages and the text the model sees",
+              "url": "https://training-agents-course-figures.static.hf.space/unit1-loss-mask.html"
+            },
+            {
+              "label": "Training only on the assistant turns",
+              "url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit2/completion-only-loss.mdx"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluating-agents",
+      "title": "Evaluating agents",
+      "sections": [
+        {
+          "id": "evaluating-agents-01",
+          "title": "Evaluating agents",
+          "transcript": "**Evaluating agents**\n\nThe units that train this agent all end by asking whether the model got better. To answer that, you need a measurement you can trust and repeat.\n\n**Measure the task you train on**\n\nThe agent learns to solve Python problems with a tool, so that's what we measure. It works on unseen problems with `run_python` as in training, and the problem's tests then run on the function it leaves behind. One of those tests is the example shown in the prompt.\n\nThe problems are **held out**, from MBPP's `test` split, kept apart from training. A model scored on its training problems looks better than it is. The agent runs in **the same harness as training**, with the same prompt, tool and turn limit, so a change in score comes from the model. In the FineEnvs multi-harness RL guide, the same model solved 62% of 250 data-analysis tasks under one harness and 33% under another (Unit 6 has the details). Each model gets **one number**, the mean fraction of tests passed over 257 problems.\n\nTraining on one task can also change what the model does elsewhere, which Measure what you didn't train on covers.",
+          "resources": [
+            {
+              "label": "Original lesson",
+              "url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit1/evaluating-agents.mdx"
+            },
+            {
+              "label": "multi-harness RL guide",
+              "url": "https://huggingface.co/spaces/FineEnvs/multi-harness-rl"
+            },
+            {
+              "label": "Measure what you didn't train on",
+              "url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit1/evaluating-agents.mdx#measure-what-you-didnt-train-on"
+            }
+          ]
+        },
+        {
+          "id": "evaluating-agents-02",
+          "title": "Noise",
+          "transcript": "**Noise**\n\nThe model **samples** each token from its predicted probabilities, and the **temperature** controls how random that choice is. We evaluate at 1.0, the temperature the reinforcement learning units train with, so the score reflects the model as it trains. **Greedy decoding** (temperature 0, always the most likely token) would vary less but measures a different setup, and agent scores still move there. In On Randomness in Agentic Evals (Bjarnason, Silva and Monperrus, KTH, 2026), the standard deviation at temperature 0 was above 1.5 points.\n\n**Noise in the score**\n\nWe evaluated Qwen3-1.7B five times, each on the 257 problems with three rollouts per problem, and got scores between **0.467** and **0.499**. Later evaluations of the same model gave between 0.465 and 0.511. So in this setup, a difference of up to about 0.05 between two evaluations can be noise.\n\nIn the simulation below, each evaluation adds its score as a dot, and a slider starts over with 20 new ones. With a handful of problems and one rollout each, the dots spread widely. With all 257 problems and three rollouts each, they stay within about 0.03 of the true level.\n\nHow much an evaluation score moves between runs\n\nA simulation, not real runs. Each problem gets a made-up pass rate, 0.49 on average, chosen so that 257 problems with three rollouts each vary about as much as our five real evaluations (the shaded band).\n\nThe KTH study shows the same effect at scale. Over 60,000 agent runs on SWE-bench Verified, the score of a single run moved by 2.2 to 6.0 points, so a gain of 2 to 3 points can be noise.",
+          "resources": [
+            {
+              "label": "On Randomness in Agentic Evals",
+              "url": "https://huggingface.co/papers/2602.07150"
+            },
+            {
+              "label": "How much an evaluation score moves between runs",
+              "url": "https://training-agents-course-figures.static.hf.space/unit1-eval-noise.html"
+            }
+          ]
+        },
+        {
+          "id": "evaluating-agents-03",
+          "title": "A second number: recovery",
+          "transcript": "**A second number: recovery**\n\nAn agent that writes a bug, reads the error and fixes it scores the same as one that was right the first time. To see the difference, the evaluation script prints two more numbers. The share of **runs with a tool error** counts runs where at least one tool call returned an error, 48% to 53% for the base model (369 to 405 of 771). The **recovery rate** is the share of those runs that still passed every test.\n\nAny tool output containing `Error` or `Traceback` counts as an error, including an `assert` the model wrote on purpose to check its code. Only a run that passes every test counts as recovered, so a run that fixed its error but failed one test doesn't. The rate is also counted over different runs for each model, only those with an error. A model that makes fewer errors has fewer runs in the count, often on harder problems where fixing an error is harder. So read the recovery rate next to the share of runs with an error, as the later units do.",
+          "resources": []
+        },
+        {
+          "id": "evaluating-agents-04",
+          "title": "Noise in the recovery rate",
+          "transcript": "**Noise in the recovery rate**\n\nThe recovery rate moves more than the score because it counts fewer runs, not all 771 but only those with a tool error, about 385 for the base model and fewer, down to about 200, for trained models that make fewer errors. Its **binomial standard error** is the square root of p(1 - p) / n, where p is the rate and n the number of runs. For a rate near 30%, that's about 2.3 points with 390 runs and about 3.2 points with 200. The real standard error is at least that, because the formula assumes independent runs and the three rollouts of a problem aren't. A difference between two evaluations varies about 1.4 times as much as one evaluation, so two evaluations of the same model can differ by 5 points or more in recovery by chance.\n\n**Habits against noise**\n\nCompare models on the same problems, in the same job. The evaluation script takes several models (`--models Qwen/Qwen3-1.7B <your-model>`), so package versions and settings match and only the model changes. Anthropic's A statistical approach to model evaluations (2024) recommends this kind of paired comparison on the same questions, with several samples per question.\n\nUse enough problems and rollouts. On a handful of problems, the luck of which ones you drew matters more than the model, and running each problem several times (`--num-samples 3`) steadies the score.\n\nDon't judge training from the training reward alone. Each step sees a few problems, some easy and some hard, so the reward jumps around. A fixed set of held-out problems scored every few steps gives a much clearer signal.",
+          "resources": [
+            {
+              "label": "A statistical approach to model evaluations",
+              "url": "https://www.anthropic.com/research/statistical-approach-to-model-evals"
+            }
+          ]
+        },
+        {
+          "id": "evaluating-agents-05",
+          "title": "Reading a result",
+          "transcript": "**Reading a result**\n\nWhich rule applies depends on whether the two scores come from the same job.\n\nBetween two separate evaluations, in two jobs, a score difference below about 0.05 can be noise, since the base model alone moved that much from one job to the next. A difference in recovery needs about 10 points, more than between two runs of the same model, because a trained model has fewer runs with an error (down to about 200) and its rate moves more. SFT (Unit 2) raised the score by about 0.24, nearly five times the noise. Over our jobs, GRPO on the first turn (Unit 4) scored 0.639 to 0.664 and on-policy distillation (Unit 3) 0.610 to 0.639, so depending on which two evaluations you pair, GRPO comes out level with distillation or up to 0.054 ahead, mostly inside the noise. The hands-on's band of about 0.46 to 0.52 is the same idea applied to one model. It tells you whether a single run of the base model worked.\n\nFor two models in the same job, the job-to-job part of the noise is gone, and the 0.05 rule is too coarse. Read the `[compare]` line the script prints for the pair, explained next. For GRPO against distillation in one job, it gives +0.020 with an interval of [-0.002, +0.042], too close to call on those problems.",
+          "resources": [
+            {
+              "label": "Unit 2",
+              "url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit2/evaluate.mdx"
+            }
+          ]
+        },
+        {
+          "id": "evaluating-agents-06",
+          "title": "Comparing two models in one job",
+          "transcript": "**Comparing two models in one job**\n\nWith two or more models in `--models`, the script ends with one `[compare]` line for each pair, in this form:",
+          "resources": [],
+          "code": "[compare] <later model> - <earlier model>: <difference> [<low>, <high>], share of draws above 0 <share>, problems better/worse/tied <better>/<worse>/<tied>",
+          "codeLanguage": "text"
+        },
+        {
+          "id": "evaluating-agents-07",
+          "title": "Comparing two models in one job (Part 2)",
+          "transcript": "Here is a real one, from the GRPO model of Unit 4 against the base model, on the 257 test problems:",
+          "resources": [],
+          "code": "[compare] /models/grpo - Qwen/Qwen3-1.7B: +0.1582 [+0.1219, +0.1958], share of draws above 0 1.000, problems better/worse/tied 111/31/115",
+          "codeLanguage": "text"
+        },
+        {
+          "id": "evaluating-agents-08",
+          "title": "Comparing two models in one job (Part 3)",
+          "transcript": "Its parts:\n\n- The **difference** is paired. For each problem, the script averages each model's runs and subtracts the earlier model's score from the later one's. The difference is the average of those per-problem differences, which is the same as the later model's score minus the earlier one's in this job. The order is the order of `--models`, so put the base model first.\n\n- The brackets hold a **95% interval** for that difference. The script gets it with a **bootstrap**. It draws as many problems as the evaluation has, at random and allowing repeats, averages their differences, and does that 5,000 times. The middle 95% of those 5,000 averages is the interval. It shows how much the difference could change with another set of problems of the same kind.\n\n- The **share of draws above 0** is the fraction of those 5,000 averages that came out above 0. 1.000 means every draw favored the later model, and a value near 0.5 means the data doesn't pick a side.\n\n- **Problems better/worse/tied** counts the problems where the later model scored higher, lower or the same. Many ties are normal, since both models solve the easy problems and fail the hardest ones in every run.\n\nIf the whole interval is above 0, as in the line above, the later model is better on these problems by more than the luck of which problems were drawn. If the interval includes 0, the difference could be noise. If it's entirely below 0, the later model is worse. The interval is only about the problems and runs in this job, so a gain on these problems doesn't promise the same gain on another task.",
+          "resources": []
+        },
+        {
+          "id": "evaluating-agents-09",
+          "title": "Measure what you didn't train on",
+          "transcript": "**Measure what you didn't train on**\n\nTraining on a narrow task can make a model worse at things it wasn't trained on. This is called **forgetting**, and keeping those abilities is called **retention**. The coding score can't show it, since it only looks at the task you trained on. So once you have a trained model, also run a general benchmark the training never touched, with the base model in the same job, and read the paired difference as above.\n\nFor this course's agent, `scripts/unit1/evaluate_retention.py` does it with GSM8K, grade-school math word problems answered in plain text, with no tools. It takes the first 500 problems of the test split, runs each three times at temperature 1.0 with thinking off, as the coding evaluation does, and counts an answer as correct when its final number equals the reference. Put the base model first and your trained model next, mounted as in Unit 2:",
+          "resources": [
+            {
+              "label": "GSM8K",
+              "url": "https://huggingface.co/datasets/openai/gsm8k"
+            },
+            {
+              "label": "Unit 2",
+              "url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit2/evaluate.mdx"
+            }
+          ],
+          "code": "hf jobs uv run \\\n  --flavor a100-large \\\n  --timeout 1h \\\n  -v hf://<you>/qwen3-1.7b-grpo:/models/grpo:ro \\\n  scripts/unit1/evaluate_retention.py \\\n  --models Qwen/Qwen3-1.7B /models/grpo \\\n  --tokenizer Qwen/Qwen3-1.7B",
+          "codeLanguage": "shellscript"
+        },
+        {
+          "id": "evaluating-agents-10",
+          "title": "Measure what you didn't train on (Part 2)",
+          "transcript": "The logs end with an `[eval] RESULT` line per model and a `[compare]` line in the same format as the coding evaluation. The run is optional. Our job with three models took about 15 minutes on an `a100-large` ($2.50 per hour), setup included, so about $0.60.\n\nWe ran it with the base model, the SFT model of Unit 2 and the GRPO model of Unit 4 in one job:\n\n- Qwen3-1.7B, no training. 0.838\n\n- SFT (Unit 2). 0.796. -0.042 [-0.061, -0.023]. 41/90/369\n\n- GRPO, first turn (Unit 4). 0.842. +0.004 [-0.010, +0.018]. 42/33/425\n\nThe SFT interval is entirely below 0. Training on the teacher's coding traces cost the model about 4 points on math word problems it never saw in training, with 90 problems worse and 41 better. The GRPO interval includes 0, so on these problems GRPO left the model's math where it was. In the same job, the `[compare]` line of GRPO against SFT gives +0.046 [+0.027, +0.065].\n\nThis doesn't make GRPO the better method. SFT gained more on the coding task (Unit 4 has both), and the cost is real too. Which one matters depends on what you'll use the model for. Reinforcement learning is often said to forget less than SFT, because it learns from the model's own answers instead of a teacher's. This measurement fits that idea, but one benchmark and two models can't confirm it, and a longer run, another method or another task can behave differently. So run the check for every model you keep.\n\nGSM8K is one general ability among many. For a model you'll use on other tasks, add benchmarks for those, such as instruction following (IFEval) or general knowledge (MMLU).",
+          "resources": []
+        }
+      ]
+    },
+    {
+      "id": "hands-on-measure-your-baseline",
+      "title": "Hands-on: measure your baseline",
+      "sections": [
+        {
+          "id": "hands-on-measure-your-baseline-01",
+          "title": "Hands-on: measure your baseline",
+          "transcript": "**Hands-on: measure your baseline**\n\nIn this exercise you measure how well Qwen3-1.7B solves held-out MBPP problems before any training. The units that train this model evaluate the base model again next to the trained one, and this run shows you what to expect from it.\n\n**What the script does**\n\nThe evaluation script, `scripts/unit1/evaluate.py` in the course repository, does four things for each model:\n\n- Serves the model with vLLM, a fast inference server for LLMs.\n\n- Starts the coding environment, a small server that gives each run its own live Python session, inside the same job.\n\n- For each of the 257 problems in MBPP's `test` split, opens a fresh session and runs the agent loop: call the model, run any `run_python` call it makes, return the output, up to six turns.\n\n- Runs the problem's tests in that same session, the example one included, and records the fraction that pass.\n\nThe `solve_one` function is the whole harness of our agent. Here it is, slightly shortened (the statistics it records and the cleanup are left out):",
+          "resources": [
+            {
+              "label": "Original lesson",
+              "url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit1/hands-on.mdx"
+            },
+            {
+              "label": "scripts/unit1/evaluate.py",
+              "url": "https://github.com/huggingface/training-agents-course/blob/main/scripts/unit1/evaluate.py"
+            }
+          ],
+          "code": "def solve_one(client, model, problem, args):\n    env = CodingEnv(base_url=args.env_url, message_timeout_s=300).sync()\n    env.reset()  # a fresh Python session for this rollout\n    messages = [{\n        \"role\": \"user\",\n        \"content\": TASK_TEMPLATE.format(task=problem[\"prompt\"], example_test=problem[\"test_list\"][0]),\n    }]\n    for _ in range(args.max_turns):  # up to six turns\n        response = client.chat.completions.create(\n            model=model,\n            messages=messages,\n            tools=TOOLS,\n            temperature=args.temperature,\n            max_tokens=args.max_tokens,\n            extra_body={\"chat_template_kwargs\": {\"enable_thinking\": args.enable_thinking}},\n        )\n        message = response.choices[0].message\n        messages.append(message.model_dump(exclude_none=True))\n        if not message.tool_calls:  # a final answer ends the rollout\n            break\n        for call in message.tool_calls:\n            try:\n                code = json.loads(call.function.arguments)[\"code\"]\n                result = env.step(CodeAction(code=code))  # the environment runs the code\n                output = (result.observation.stdout or \"\") + (result.observation.stderr or \"\")\n                if not output.strip():\n                    output = f\"(no output, exit_code={result.observation.exit_code})\"\n            except Exception as e:\n                output = f\"(tool error: {type(e).__name__})\"\n            messages.append({\"role\": \"tool\", \"tool_call_id\": call.id, \"content\": output[:1000]})\n    for imp in problem[\"test_imports\"]:\n        env.step(CodeAction(code=imp))\n    passed = 0\n    for test in problem[\"test_list\"]:  # every test, in the same session\n        result = env.step(CodeAction(code=test))\n        passed += int(result.observation.exit_code == 0)\n    return passed / len(problem[\"test_list\"])",
+          "codeLanguage": "python"
+        },
+        {
+          "id": "hands-on-measure-your-baseline-02",
+          "title": "Run it",
+          "transcript": "`TASK_TEMPLATE` and `TOOLS`, the scaffolding, are defined at the top of the script.\n\n**Run it**\n\nFrom the root of the course repository, the folder you cloned in Setup:",
+          "resources": [
+            {
+              "label": "Setup",
+              "url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit0/setup.mdx"
+            }
+          ],
+          "code": "hf jobs uv run \\\n  --flavor l4x1 \\\n  --timeout 45m \\\n  scripts/unit1/evaluate.py \\\n  --models Qwen/Qwen3-1.7B \\\n  --num-samples 3",
+          "codeLanguage": "shellscript"
+        },
+        {
+          "id": "hands-on-measure-your-baseline-03",
+          "title": "What to expect",
+          "transcript": "`--num-samples 3` runs every problem three times and averages, which gives a steadier number. Add `--print-samples 1` if you also want the logs to show one full trajectory, which you can compare with Anatomy of an agent trace. The command prints the job ID (`Job started with ID: ...`) and then streams the logs until the job ends. To get your terminal back instead, add `--detach` after `run` and follow the logs with `hf jobs logs -f <job_id>`.\n\nThe command passes no token. The job only downloads a public model and a public dataset, and pushes nothing, so the code the model writes has no token to find.\n\nIt takes 10 to 15 minutes on an L4 GPU (`l4x1`, $0.80 per hour), so around $0.20.\n\nYou can also hand this page to your code agent. It can read the `.md` version and run the same command. See Working through the course with your agent.\n\n**What to expect**\n\nThe job prints a running mean every 25 runs. Near the end come these lines, and the one to look for is `RESULT`:",
+          "resources": [
+            {
+              "label": "Anatomy of an agent trace",
+              "url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit1/anatomy-of-a-trace.mdx"
+            },
+            {
+              "label": "Working through the course with your agent",
+              "url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit0/onboarding.mdx#working-through-the-course-with-your-agent"
+            }
+          ],
+          "code": "[eval] Qwen/Qwen3-1.7B: 2667 model turns, 104 tokens per turn on average, 3 cut at --max-tokens\n[eval] Qwen/Qwen3-1.7B: 385/771 runs hit a tool error, 116 of them still passed every test (30.1%)\n[eval] RESULT Qwen/Qwen3-1.7B: mean fraction of hidden tests passed = 0.4855",
+          "codeLanguage": "text"
+        },
+        {
+          "id": "hands-on-measure-your-baseline-04",
+          "title": "What to expect (Part 2)",
+          "transcript": "What each line means:\n\n- The first line counts **model turns**. With 257 problems run three times, there are 771 runs, each one a rollout. 2,667 model turns over 771 rollouts is about 3.5 turns per rollout, and a turn is about 104 tokens long. `3 cut at --max-tokens` means three turns hit the limit of 2,048 new tokens per turn and were cut off.\n\n- The second line counts **tool errors**. In about half of the rollouts, at least one `run_python` call returned an error. 30.1% of those rollouts still ended with a function that passed every test, so the model most likely fixed its mistake. The script counts a tool error whenever a tool output contains `Error` or `Traceback`. This is the agent's **recovery** rate, the second number the later units compare. Evaluating agents explains what it does and doesn't measure.\n\n- The `RESULT` line is the score, the mean fraction of the problems' hidden tests passed.\n\nAfter them, the job prints a `FINAL COMPARISON` block with one score per model. With a single model there's nothing to compare, so you won't see a `[compare]` line yet. It appears in Unit 2, when you evaluate two models in the same job.\n\nWe ran this evaluation five times for Qwen3-1.7B, each with three runs per problem, and got scores between **0.467** and **0.499**, **0.490** on average. Later evaluations gave between 0.465 and 0.511 (0.486 in the output above). The recovery rate was between 25.7% and 35.0% in every evaluation where we measured it. The agent samples at temperature 1.0, so every run gives a slightly different number, as described in Evaluating agents. If you get something between about 0.46 and 0.52, your run worked. Write down your score and your recovery rate. Units 2 to 4 evaluate the base model again in the same job as each trained model and compare the two there, so this run is a check that your setup works and a reference for what the base model does. Unit 5 measures a new baseline, for its own task and model.",
+          "resources": [
+            {
+              "label": "Evaluating agents",
+              "url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit1/evaluating-agents.mdx#a-second-number-recovery"
+            },
+            {
+              "label": "Evaluating agents",
+              "url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit1/evaluating-agents.mdx"
+            }
+          ]
+        },
+        {
+          "id": "hands-on-measure-your-baseline-05",
+          "title": "If something looks wrong",
+          "transcript": "**If something looks wrong**\n\n- **Lines like `[eval] retrying a problem after ConnectionClosedError (1/2)`.** The connection to the coding environment dropped, and the script ran that problem again from the start. A few, up to about a dozen in a run, are normal and don't change the score.\n\n- **The score is far below 0.5.** Run again with `--print-samples 3` and read what the model wrote. If its tool calls are broken, the problem may be in how the model is served rather than in the model. Many turns cut at `--max-tokens` mean the model is writing much longer turns than ours did.\n\n- **The job fails before it evaluates anything.** Look for \"vLLM server ... never came up\" in the logs. vLLM is the inference engine that serves the model inside the job, and the script prints its error lines.\n\n- **You use another model.** The script starts vLLM with the tool-call parser for Qwen3's format (`--tool-call-parser hermes`), which turns the model's text into tool calls. Another model may need a different parser, and your numbers will differ from ours, so compare your trained model against your own baseline.\n\nThe Troubleshooting page in Unit 0 lists more problems and how to fix them.\n\n**Tip**\n\n**What if the model thinks first?** Qwen3 can reason step by step before each turn, but the course runs it with thinking turned off. You can see the difference with a run that has thinking on. Thinking turns are much longer, so use a bigger GPU and one run per problem:",
+          "resources": [
+            {
+              "label": "Troubleshooting",
+              "url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit0/troubleshooting.mdx"
+            }
+          ],
+          "code": "hf jobs uv run \\\n  --flavor a100-large \\\n  --timeout 1h \\\n  scripts/unit1/evaluate.py \\\n  --models Qwen/Qwen3-1.7B \\\n  --num-samples 1 \\\n  --enable-thinking \\\n  --max-tokens 8192",
+          "codeLanguage": "shellscript"
+        },
+        {
+          "id": "hands-on-measure-your-baseline-06",
+          "title": "If something looks wrong (Part 2)",
+          "transcript": "When we ran it, the job took about 30 minutes on an A100, around $1.25. With one run per problem the score went up to **0.586**, and each turn used about 1,190 tokens instead of 104. Thinking makes the model better at the task without any training, and much more expensive to run, which is why the running example keeps it off.",
+          "resources": []
+        }
+      ]
+    },
+    {
+      "id": "quiz",
+      "title": "Quiz",
+      "sections": [
+        {
+          "id": "quiz-01",
+          "title": "Quiz",
+          "transcript": "**Quiz**\n\nThese questions are a self-check. Nothing is graded or saved, and they don't count toward a certificate. Answer them on your own, without going back to the pages or asking your agent, and reread the parts behind the ones you miss. Some questions have more than one correct answer.\n\n**Q1: What is a trajectory?**\n\n**Q2: In our running example, what is the harness?**\n\n**Q3: Why does training on a trace leave the tool results out of the loss?**\n\n**Q4: Which number tells you whether training improved our coding agent?**\n\n**Q5: How does a Qwen3 model receive a tool result?**\n\n**Q6: In the running example, which part executes the code in a run_python call?**\n\n**Q7: Two evaluations of the same model gave 0.47 and 0.50. Later, a trained model scores 0.53. Which two of these help you tell whether that's a real improvement?**\n\n**Q8: Your baseline run prints this line. What does the 30.1% measure?**",
+          "resources": [
+            {
+              "label": "Original lesson",
+              "url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit1/quiz.mdx"
+            },
+            {
+              "label": "Take the interactive quiz on Hugging Face",
+              "url": "https://huggingface.co/learn/training-agents-course/unit1/quiz"
+            }
+          ],
+          "code": "[eval] Qwen/Qwen3-1.7B: 385/771 runs hit a tool error, 116 of them still passed every test (30.1%)",
+          "codeLanguage": "text"
+        }
+      ]
+    },
+    {
+      "id": "advanced-going-further",
+      "title": "Advanced: going further",
+      "sections": [
+        {
+          "id": "advanced-going-further-01",
+          "title": "Advanced: going further",
+          "transcript": "**Advanced: going further**\n\nThis page goes deeper into evaluating agents. You don't need it to follow the course, but it helps when you read papers or evaluate your own agent.\n\n**Template mismatches**\n\nIn Anatomy of an agent trace you saw that, with thinking turned off, Qwen3's chat template adds an empty `<think>` block to the last assistant turn only. When the agent runs, though, the template puts that empty block at the end of the prompt, right before the model writes each new turn.\n\nThis means no single rendering of a multi-turn trace matches, turn by turn, what the model saw while it wrote. When the agent writes its second turn, the prompt shows the first turn without the think block and ends with a new empty one. A training example renders the whole conversation once, so it has to pick one layout:\n\n- **The inference template** gives the empty block to the last turn only. Earlier turns are trained without the block they were written after.\n\n- **TRL's training template**, the one Unit 2 uses, gives every assistant turn its empty block. The text right before each trained turn then matches what the model saw when it wrote it. Only the history differs, because earlier turns keep a block that the agent's prompt had dropped.\n\nThe empty block is masked, so in both cases the model is trained to write the same tokens. Only a few context tokens differ, and it didn't stop our SFT from working (Unit 2). A mismatch matters more when it changes what the model writes or a large part of what it reads, for example thinking on in training and off at inference, a different system prompt or a different tool description. So render the training data with the same options as the agent (here `enable_thinking=False`), and when you switch models, render the same multi-turn conversation with both templates and compare the token ids as well as the text.",
+          "resources": [
+            {
+              "label": "Original lesson",
+              "url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit1/advanced.mdx"
+            },
+            {
+              "label": "Anatomy of an agent trace",
+              "url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit1/anatomy-of-a-trace.mdx"
+            }
+          ]
+        },
+        {
+          "id": "advanced-going-further-02",
+          "title": "Contamination",
+          "transcript": "**Contamination**\n\nA model is **contaminated** on a benchmark when the benchmark's problems, or their solutions, were part of its training data. Its score then measures memory as much as skill.\n\nMBPP was published in 2021, and its problems and solutions are on the public web, so a recent base model may well have seen them during pretraining. We can't rule that out for Qwen3-1.7B. For this course it matters less than it seems, because we compare the same model before and after our own training, and our training never trains on the test split. But it's a reason not to compare our scores with other models' scores on MBPP.\n\nWays to reduce the problem:\n\n- Check whether the evaluation problems appear in the training data you control, for example by looking for long overlapping text.\n\n- Use benchmarks built to avoid it, such as ones that only include problems published after the model's training data was collected.\n\n**pass@k and pass^k**\n\nIn the hands-on you run each problem three times (`--num-samples 3`) and average all the scores into one number. Papers often report numbers that look at the several attempts on each problem separately instead. For these, a rollout counts as a success only if it passes every test (a score of 1.0).\n\n- **pass@k** is the probability that **at least one** of k attempts solves the problem. It became common with code models: if a model gets several tries, how often does one of them work? pass@k grows with k, so a model that is right only sometimes can still score high.\n\n- **pass^k** is the probability that **all** k attempts solve it. It asks whether the agent is reliable, which is what you need when an agent runs on its own many times. pass^k shrinks with k, and the gap between pass@k and pass^k tells you how inconsistent the agent is.\n\nBoth are computed from n ≥ k samples per problem, not by literally running k attempts once. If c of the n samples of a problem succeed, the usual estimates for that problem are pass@k = 1 − C(n−c, k) / C(n, k) and pass^k = C(c, k) / C(n, k), where C(a, b) is the number of ways to choose b items out of a. The reported number is the average over all problems. The pass@k estimate comes from the Codex paper. Our evaluation script already runs n = 3 samples per problem, so you could compute both for k up to 3. It only prints the mean score, so you'd need to save each run's result per problem first.",
+          "resources": [
+            {
+              "label": "Codex paper",
+              "url": "https://huggingface.co/papers/2107.03374"
+            }
+          ]
+        },
+        {
+          "id": "advanced-going-further-03",
+          "title": "LLM-as-judge",
+          "transcript": "**LLM-as-judge**\n\nOur agent has a perfect verifier, since tests either pass or they don't. Many tasks have no such check, for example a research summary or a support conversation. A common answer is to ask another model to grade the result, called **LLM-as-judge**, usually with a written rubric.\n\nIt works, but judges have known biases: they can prefer longer answers, answers in a certain position, or answers in their own style. To keep a judge honest, check a sample of its grades by hand, give it a precise rubric instead of \"rate from 1 to 10\", and avoid using the same model as both the agent and the judge.",
+          "resources": []
+        }
+      ]
+    },
+    {
+      "id": "conclusion",
+      "title": "Conclusion",
+      "sections": [
+        {
+          "id": "conclusion-01",
+          "title": "Conclusion",
+          "transcript": "**Conclusion**\n\nIn this unit you learned:\n\n- An agent works in a loop, and the record of that loop is a **trajectory**. Training an agent means training on trajectories instead of single answers.\n\n- The **key terms** of the course: model, scaffolding, harness, environment, agent, rollout, trajectory, trace, reward and trainer.\n\n- A trace is a list of messages for your code and a single sequence of tokens for the model, built by the **chat template**. Only the assistant turns are written by the model.\n\n- How to evaluate the agent, and your **baseline**: the score of Qwen3-1.7B on held-out MBPP problems, measured with the same harness the agent runs in. In our runs it was about 0.49, and 26 to 35% of the rollouts with a tool error still passed every test.\n\nThe simplest way to improve this agent is to show it how a stronger model solves the same kind of task, and train it to do the same. That's supervised fine-tuning on agent traces, the topic of the next unit.",
+          "resources": [
+            {
+              "label": "Original lesson",
+              "url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit1/conclusion.mdx"
+            }
+          ]
+        },
+        {
+          "id": "conclusion-02",
+          "title": "Go deeper",
+          "transcript": "**Go deeper**\n\n- A curriculum for post-training agents, the blog post this course grew from\n\n- Train the agent, not just the model (talk slides)\n\n- LLM Evaluation Guidebook, Hugging Face's guide to evaluating LLMs, by Clémentine Fourrier (GitHub)\n\n- Evaluation, the evaluation chapter of Nathan Lambert's RLHF book\n\n- τ-bench, the agent benchmark paper that introduced pass^k, the chance that all k tries succeed (see pass@k and pass^k)\n\n- Agentic Evaluations Workshop: from 54:30, Mahesh Sathiamoorthy on graders, rubrics and pass@k for agents. Arvind Narayanan on agent reliability starts at 22:20",
+          "resources": [
+            {
+              "label": "A curriculum for post-training agents",
+              "url": "https://huggingface.co/blog/huggingface/train-agents"
+            },
+            {
+              "label": "Train the agent, not just the model (talk slides)",
+              "url": "https://huggingface.co/spaces/sergiopaniego/train-the-agent-slides"
+            },
+            {
+              "label": "LLM Evaluation Guidebook",
+              "url": "https://huggingface.co/spaces/OpenEvals/evaluation-guidebook"
+            },
+            {
+              "label": "GitHub",
+              "url": "https://github.com/huggingface/evaluation-guidebook"
+            },
+            {
+              "label": "Evaluation",
+              "url": "https://rlhfbook.com/c/16-evaluation"
+            },
+            {
+              "label": "τ-bench",
+              "url": "https://huggingface.co/papers/2406.12045"
+            },
+            {
+              "label": "pass@k and pass^k",
+              "url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit1/advanced.mdx#passk-and-passk"
+            },
+            {
+              "label": "Agentic Evaluations Workshop",
+              "url": "https://www.youtube.com/watch?v=UxMZfbWI3LY&t=3270s"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

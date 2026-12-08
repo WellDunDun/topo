@@ -1,0 +1,327 @@
+{
+	"id": "setup-08",
+	"title": "4. See a curve in Trackio (Part 2)",
+	"text": "The comment block at the top lists the script's dependencies, and uv reads it to install them. Run the script, then open the dashboard ( uvx runs the trackio command without installing it):",
+	"code": "uv run first_run.py\nuvx trackio show --project \"training-agents-course\"",
+	"contentHash": "54c4fefebd3e0a9b",
+	"wordTimings": [
+		{
+			"word": "The",
+			"start": 0.25,
+			"end": 0.35
+		},
+		{
+			"word": "comment",
+			"start": 0.35,
+			"end": 0.7
+		},
+		{
+			"word": "block",
+			"start": 0.7,
+			"end": 0.963
+		},
+		{
+			"word": "at",
+			"start": 0.963,
+			"end": 1.038
+		},
+		{
+			"word": "the",
+			"start": 1.038,
+			"end": 1.138
+		},
+		{
+			"word": "top",
+			"start": 1.138,
+			"end": 1.538
+		},
+		{
+			"word": "lists",
+			"start": 1.538,
+			"end": 1.875
+		},
+		{
+			"word": "the",
+			"start": 1.875,
+			"end": 1.975
+		},
+		{
+			"word": "script's",
+			"start": 1.975,
+			"end": 2.375
+		},
+		{
+			"word": "dependencies,",
+			"start": 2.375,
+			"end": 3.5
+		},
+		{
+			"word": "and",
+			"start": 3.5,
+			"end": 3.638
+		},
+		{
+			"word": "uv",
+			"start": 3.638,
+			"end": 4.125
+		},
+		{
+			"word": "reads",
+			"start": 4.125,
+			"end": 4.475
+		},
+		{
+			"word": "it",
+			"start": 4.475,
+			"end": 4.6
+		},
+		{
+			"word": "to",
+			"start": 4.6,
+			"end": 4.75
+		},
+		{
+			"word": "install",
+			"start": 4.75,
+			"end": 5.25
+		},
+		{
+			"word": "them.",
+			"start": 5.25,
+			"end": 6.1
+		},
+		{
+			"word": "Run",
+			"start": 6.1,
+			"end": 6.375
+		},
+		{
+			"word": "the",
+			"start": 6.375,
+			"end": 6.475
+		},
+		{
+			"word": "script,",
+			"start": 6.475,
+			"end": 7.125
+		},
+		{
+			"word": "then",
+			"start": 7.125,
+			"end": 7.363
+		},
+		{
+			"word": "open",
+			"start": 7.363,
+			"end": 7.663
+		},
+		{
+			"word": "the",
+			"start": 7.663,
+			"end": 7.75
+		},
+		{
+			"word": "dashboard",
+			"start": 7.75,
+			"end": 8.725
+		},
+		{
+			"word": "(",
+			"start": 8.725,
+			"end": 8.863
+		},
+		{
+			"word": "uvx",
+			"start": 8.863,
+			"end": 9.288,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "runs",
+			"start": 9.288,
+			"end": 9.613
+		},
+		{
+			"word": "the",
+			"start": 9.613,
+			"end": 9.7
+		},
+		{
+			"word": "trackio",
+			"start": 9.7,
+			"end": 10.175,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "command",
+			"start": 10.175,
+			"end": 10.675
+		},
+		{
+			"word": "without",
+			"start": 10.675,
+			"end": 11
+		},
+		{
+			"word": "installing",
+			"start": 11,
+			"end": 11.6
+		},
+		{
+			"word": "it):",
+			"start": 11.6,
+			"end": 12.175
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-uv-run-first-run-py-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "uv",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "run",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "first_run.py",
+									"type": "default",
+									"color": "#9ECBFF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-uvx-trackio-show-project-1": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "uvx",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "trackio",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "show",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--project",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"training-agents-course\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-uv-run-first-run-py-0",
+					"auto-uvx-trackio-show-project-1"
+				],
+				"state": {
+					"auto-uv-run-first-run-py-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-uvx-trackio-show-project-1": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 33
+	},
+	"groupId": "setup",
+	"groupTitle": "Setup",
+	"isFirstInGroup": false,
+	"audioFile": "setup-08.650f1934.webm"
+}

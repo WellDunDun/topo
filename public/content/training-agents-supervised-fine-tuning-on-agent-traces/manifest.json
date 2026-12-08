@@ -1,0 +1,212 @@
+{
+	"id": "training-agents-supervised-fine-tuning-on-agent-traces",
+	"title": "2. Supervised fine-tuning on agent traces",
+	"sections": [
+		{
+			"id": "introduction-01",
+			"file": "introduction-01.86b32e34.json"
+		},
+		{
+			"id": "learning-from-traces-01",
+			"file": "learning-from-traces-01.7a13cb87.json"
+		},
+		{
+			"id": "learning-from-traces-02",
+			"file": "learning-from-traces-02.e329a85c.json"
+		},
+		{
+			"id": "learning-from-traces-03",
+			"file": "learning-from-traces-03.141e9b95.json"
+		},
+		{
+			"id": "trace-datasets-01",
+			"file": "trace-datasets-01.41ba8950.json"
+		},
+		{
+			"id": "trace-datasets-02",
+			"file": "trace-datasets-02.2323e9c5.json"
+		},
+		{
+			"id": "training-only-on-the-assistant-turns-01",
+			"file": "training-only-on-the-assistant-turns-01.dc6678ca.json"
+		},
+		{
+			"id": "training-only-on-the-assistant-turns-02",
+			"file": "training-only-on-the-assistant-turns-02.d8e21fd3.json"
+		},
+		{
+			"id": "training-only-on-the-assistant-turns-03",
+			"file": "training-only-on-the-assistant-turns-03.307d5b83.json"
+		},
+		{
+			"id": "training-only-on-the-assistant-turns-04",
+			"file": "training-only-on-the-assistant-turns-04.b7164ebd.json"
+		},
+		{
+			"id": "hands-on-sft-on-agent-traces-01",
+			"file": "hands-on-sft-on-agent-traces-01.6275b69a.json"
+		},
+		{
+			"id": "hands-on-sft-on-agent-traces-02",
+			"file": "hands-on-sft-on-agent-traces-02.deeee431.json"
+		},
+		{
+			"id": "hands-on-sft-on-agent-traces-03",
+			"file": "hands-on-sft-on-agent-traces-03.2038ba7c.json"
+		},
+		{
+			"id": "hands-on-sft-on-agent-traces-04",
+			"file": "hands-on-sft-on-agent-traces-04.136f9316.json"
+		},
+		{
+			"id": "hands-on-sft-on-agent-traces-05",
+			"file": "hands-on-sft-on-agent-traces-05.0d620fa1.json"
+		},
+		{
+			"id": "hands-on-sft-on-agent-traces-06",
+			"file": "hands-on-sft-on-agent-traces-06.2883ed6a.json"
+		},
+		{
+			"id": "hands-on-sft-on-agent-traces-07",
+			"file": "hands-on-sft-on-agent-traces-07.49451929.json"
+		},
+		{
+			"id": "hands-on-sft-on-agent-traces-08",
+			"file": "hands-on-sft-on-agent-traces-08.4564dcfd.json"
+		},
+		{
+			"id": "hands-on-sft-on-agent-traces-09",
+			"file": "hands-on-sft-on-agent-traces-09.4e16a171.json"
+		},
+		{
+			"id": "evaluate-against-the-baseline-01",
+			"file": "evaluate-against-the-baseline-01.1772d57b.json"
+		},
+		{
+			"id": "evaluate-against-the-baseline-02",
+			"file": "evaluate-against-the-baseline-02.27893b6c.json"
+		},
+		{
+			"id": "evaluate-against-the-baseline-03",
+			"file": "evaluate-against-the-baseline-03.edac456f.json"
+		},
+		{
+			"id": "evaluate-against-the-baseline-04",
+			"file": "evaluate-against-the-baseline-04.025a4613.json"
+		},
+		{
+			"id": "evaluate-against-the-baseline-05",
+			"file": "evaluate-against-the-baseline-05.444336f8.json"
+		},
+		{
+			"id": "evaluate-against-the-baseline-06",
+			"file": "evaluate-against-the-baseline-06.bbf5264e.json"
+		},
+		{
+			"id": "quiz-01",
+			"file": "quiz-01.cb35610b.json"
+		},
+		{
+			"id": "advanced-going-further-01",
+			"file": "advanced-going-further-01.aabac962.json"
+		},
+		{
+			"id": "advanced-going-further-02",
+			"file": "advanced-going-further-02.3291a541.json"
+		},
+		{
+			"id": "advanced-going-further-03",
+			"file": "advanced-going-further-03.afcf0e78.json"
+		},
+		{
+			"id": "conclusion-01",
+			"file": "conclusion-01.d0980b22.json"
+		}
+	],
+	"groups": [
+		{
+			"id": "introduction",
+			"title": "Introduction",
+			"sectionIds": [
+				"introduction-01"
+			]
+		},
+		{
+			"id": "learning-from-traces",
+			"title": "Learning from traces",
+			"sectionIds": [
+				"learning-from-traces-01",
+				"learning-from-traces-02",
+				"learning-from-traces-03"
+			]
+		},
+		{
+			"id": "trace-datasets",
+			"title": "Trace datasets",
+			"sectionIds": [
+				"trace-datasets-01",
+				"trace-datasets-02"
+			]
+		},
+		{
+			"id": "training-only-on-the-assistant-turns",
+			"title": "Training only on the assistant turns",
+			"sectionIds": [
+				"training-only-on-the-assistant-turns-01",
+				"training-only-on-the-assistant-turns-02",
+				"training-only-on-the-assistant-turns-03",
+				"training-only-on-the-assistant-turns-04"
+			]
+		},
+		{
+			"id": "hands-on-sft-on-agent-traces",
+			"title": "Hands-on: SFT on agent traces",
+			"sectionIds": [
+				"hands-on-sft-on-agent-traces-01",
+				"hands-on-sft-on-agent-traces-02",
+				"hands-on-sft-on-agent-traces-03",
+				"hands-on-sft-on-agent-traces-04",
+				"hands-on-sft-on-agent-traces-05",
+				"hands-on-sft-on-agent-traces-06",
+				"hands-on-sft-on-agent-traces-07",
+				"hands-on-sft-on-agent-traces-08",
+				"hands-on-sft-on-agent-traces-09"
+			]
+		},
+		{
+			"id": "evaluate-against-the-baseline",
+			"title": "Evaluate against the baseline",
+			"sectionIds": [
+				"evaluate-against-the-baseline-01",
+				"evaluate-against-the-baseline-02",
+				"evaluate-against-the-baseline-03",
+				"evaluate-against-the-baseline-04",
+				"evaluate-against-the-baseline-05",
+				"evaluate-against-the-baseline-06"
+			]
+		},
+		{
+			"id": "quiz",
+			"title": "Quiz",
+			"sectionIds": [
+				"quiz-01"
+			]
+		},
+		{
+			"id": "advanced-going-further",
+			"title": "Advanced: going further",
+			"sectionIds": [
+				"advanced-going-further-01",
+				"advanced-going-further-02",
+				"advanced-going-further-03"
+			]
+		},
+		{
+			"id": "conclusion",
+			"title": "Conclusion",
+			"sectionIds": [
+				"conclusion-01"
+			]
+		}
+	]
+}

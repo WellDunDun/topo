@@ -1,0 +1,1352 @@
+{
+	"id": "anatomy-of-an-agent-trace-02",
+	"title": "The trace as tokens",
+	"text": "The list has three kinds of messages: ** user :** the task. ** assistant :** what the model produced. Either a tool call, with the tool name and its arguments, or a final answer. ** tool :** what the environment returned after running the call. The harness adds it to the list. The trace as tokens The model never sees this list. It only sees text. Chat models ship with a chat template, a small program in their tokenizer that formats a conversation into the exact text layout the model was trained on. Before training or generation, the chat template turns the list into one string. For Qwen3-1.7B, with thinking turned off as in our running example, it looks like this:",
+	"code": "<|im_start|>system\n# Tools\n\nYou may call one or more functions to assist with the user query.\n\nYou are provided with function signatures within <tools></tools> XML tags:\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"run_python\", ...}}\n</tools>\n\nFor each function call, return a json object with function name and arguments within <tool_call></tool_call> XML tags:\n...<|im_end|>\n<|im_start|>user\nTask: Write a function to find the shared elements from the given two lists. ...<|im_end|>\n<|im_start|>assistant\n<tool_call>\n{\"name\": \"run_python\", \"arguments\": {\"code\": \"def similar_elements(a, b): ...\"}}\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\n(4, 5)\n\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nThe function returns the shared elements.<|im_end|>",
+	"contentHash": "8c5af53af584c9e7",
+	"wordTimings": [
+		{
+			"word": "The",
+			"start": 0.275,
+			"end": 0.375
+		},
+		{
+			"word": "list",
+			"start": 0.375,
+			"end": 0.725
+		},
+		{
+			"word": "has",
+			"start": 0.725,
+			"end": 0.963
+		},
+		{
+			"word": "three",
+			"start": 0.963,
+			"end": 1.225
+		},
+		{
+			"word": "kinds",
+			"start": 1.225,
+			"end": 1.513
+		},
+		{
+			"word": "of",
+			"start": 1.513,
+			"end": 1.6
+		},
+		{
+			"word": "messages:",
+			"start": 1.6,
+			"end": 2.625
+		},
+		{
+			"word": "**",
+			"start": 2.845,
+			"end": 3.154,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "user",
+			"start": 3.195,
+			"end": 3.608,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": ":**",
+			"start": 3.608,
+			"end": 4.07
+		},
+		{
+			"word": "the",
+			"start": 4.095,
+			"end": 4.37
+		},
+		{
+			"word": "task.",
+			"start": 4.398,
+			"end": 4.672
+		},
+		{
+			"word": "**",
+			"start": 5.54,
+			"end": 6.015,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "assistant",
+			"start": 6.015,
+			"end": 6.828,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": ":**",
+			"start": 6.828,
+			"end": 7.39
+		},
+		{
+			"word": "what",
+			"start": 7.403,
+			"end": 7.528
+		},
+		{
+			"word": "the",
+			"start": 7.528,
+			"end": 7.628
+		},
+		{
+			"word": "model",
+			"start": 7.628,
+			"end": 7.99
+		},
+		{
+			"word": "produced.",
+			"start": 7.99,
+			"end": 9.065
+		},
+		{
+			"word": "Either",
+			"start": 9.065,
+			"end": 9.315
+		},
+		{
+			"word": "a",
+			"start": 9.315,
+			"end": 9.44
+		},
+		{
+			"word": "tool",
+			"start": 9.44,
+			"end": 9.74
+		},
+		{
+			"word": "call,",
+			"start": 9.74,
+			"end": 10.228
+		},
+		{
+			"word": "with",
+			"start": 10.228,
+			"end": 10.353
+		},
+		{
+			"word": "the",
+			"start": 10.353,
+			"end": 10.49
+		},
+		{
+			"word": "tool",
+			"start": 10.49,
+			"end": 10.765
+		},
+		{
+			"word": "name",
+			"start": 10.765,
+			"end": 11.078
+		},
+		{
+			"word": "and",
+			"start": 11.078,
+			"end": 11.178
+		},
+		{
+			"word": "its",
+			"start": 11.178,
+			"end": 11.34
+		},
+		{
+			"word": "arguments,",
+			"start": 11.34,
+			"end": 12.04
+		},
+		{
+			"word": "or",
+			"start": 12.04,
+			"end": 12.165
+		},
+		{
+			"word": "a",
+			"start": 12.165,
+			"end": 12.29
+		},
+		{
+			"word": "final",
+			"start": 12.29,
+			"end": 12.678
+		},
+		{
+			"word": "answer.",
+			"start": 12.678,
+			"end": 13.49
+		},
+		{
+			"word": "**",
+			"start": 13.76,
+			"end": 14.036,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "tool",
+			"start": 14.085,
+			"end": 14.573,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": ":**",
+			"start": 14.573,
+			"end": 15.11
+		},
+		{
+			"word": "what",
+			"start": 15.123,
+			"end": 15.285
+		},
+		{
+			"word": "the",
+			"start": 15.285,
+			"end": 15.46
+		},
+		{
+			"word": "environment",
+			"start": 15.46,
+			"end": 16.06
+		},
+		{
+			"word": "returned",
+			"start": 16.06,
+			"end": 16.56
+		},
+		{
+			"word": "after",
+			"start": 16.56,
+			"end": 16.822
+		},
+		{
+			"word": "running",
+			"start": 16.822,
+			"end": 17.06
+		},
+		{
+			"word": "the",
+			"start": 17.06,
+			"end": 17.285
+		},
+		{
+			"word": "call.",
+			"start": 17.285,
+			"end": 17.935
+		},
+		{
+			"word": "The",
+			"start": 17.935,
+			"end": 18.06
+		},
+		{
+			"word": "harness",
+			"start": 18.06,
+			"end": 18.66
+		},
+		{
+			"word": "adds",
+			"start": 18.66,
+			"end": 18.86
+		},
+		{
+			"word": "it",
+			"start": 18.86,
+			"end": 18.947
+		},
+		{
+			"word": "to",
+			"start": 18.947,
+			"end": 19.035
+		},
+		{
+			"word": "the",
+			"start": 19.035,
+			"end": 19.21
+		},
+		{
+			"word": "list.",
+			"start": 19.228,
+			"end": 19.403
+		},
+		{
+			"word": "The",
+			"start": 20.405,
+			"end": 20.48,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "trace",
+			"start": 20.48,
+			"end": 20.83,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "as",
+			"start": 20.83,
+			"end": 20.98,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "tokens",
+			"start": 20.98,
+			"end": 21.78,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "The",
+			"start": 22.425,
+			"end": 22.5,
+			"paragraphBreak": true
+		},
+		{
+			"word": "model",
+			"start": 22.5,
+			"end": 22.862
+		},
+		{
+			"word": "never",
+			"start": 22.862,
+			"end": 23.213
+		},
+		{
+			"word": "sees",
+			"start": 23.213,
+			"end": 23.525
+		},
+		{
+			"word": "this",
+			"start": 23.525,
+			"end": 23.725
+		},
+		{
+			"word": "list.",
+			"start": 23.725,
+			"end": 24.4
+		},
+		{
+			"word": "It",
+			"start": 24.4,
+			"end": 24.55
+		},
+		{
+			"word": "only",
+			"start": 24.55,
+			"end": 24.862
+		},
+		{
+			"word": "sees",
+			"start": 24.862,
+			"end": 25.175
+		},
+		{
+			"word": "text.",
+			"start": 25.175,
+			"end": 26.125
+		},
+		{
+			"word": "Chat",
+			"start": 26.125,
+			"end": 26.425
+		},
+		{
+			"word": "models",
+			"start": 26.425,
+			"end": 26.875
+		},
+		{
+			"word": "ship",
+			"start": 26.875,
+			"end": 27.138
+		},
+		{
+			"word": "with",
+			"start": 27.138,
+			"end": 27.263
+		},
+		{
+			"word": "a",
+			"start": 27.263,
+			"end": 27.362
+		},
+		{
+			"word": "chat",
+			"start": 27.362,
+			"end": 27.625,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "template,",
+			"start": 27.625,
+			"end": 28.438,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "a",
+			"start": 28.438,
+			"end": 28.563
+		},
+		{
+			"word": "small",
+			"start": 28.563,
+			"end": 28.95
+		},
+		{
+			"word": "program",
+			"start": 28.95,
+			"end": 29.438
+		},
+		{
+			"word": "in",
+			"start": 29.438,
+			"end": 29.513
+		},
+		{
+			"word": "their",
+			"start": 29.513,
+			"end": 29.675
+		},
+		{
+			"word": "tokenizer",
+			"start": 29.675,
+			"end": 30.662
+		},
+		{
+			"word": "that",
+			"start": 30.662,
+			"end": 30.888
+		},
+		{
+			"word": "formats",
+			"start": 30.888,
+			"end": 31.338
+		},
+		{
+			"word": "a",
+			"start": 31.338,
+			"end": 31.4
+		},
+		{
+			"word": "conversation",
+			"start": 31.4,
+			"end": 32.175
+		},
+		{
+			"word": "into",
+			"start": 32.175,
+			"end": 32.362
+		},
+		{
+			"word": "the",
+			"start": 32.362,
+			"end": 32.5
+		},
+		{
+			"word": "exact",
+			"start": 32.5,
+			"end": 32.988
+		},
+		{
+			"word": "text",
+			"start": 32.988,
+			"end": 33.662
+		},
+		{
+			"word": "layout",
+			"start": 33.662,
+			"end": 34.013
+		},
+		{
+			"word": "the",
+			"start": 34.013,
+			"end": 34.1
+		},
+		{
+			"word": "model",
+			"start": 34.1,
+			"end": 34.412
+		},
+		{
+			"word": "was",
+			"start": 34.412,
+			"end": 34.575
+		},
+		{
+			"word": "trained",
+			"start": 34.575,
+			"end": 34.9
+		},
+		{
+			"word": "on.",
+			"start": 34.9,
+			"end": 35.688
+		},
+		{
+			"word": "Before",
+			"start": 35.688,
+			"end": 36.063
+		},
+		{
+			"word": "training",
+			"start": 36.063,
+			"end": 36.588
+		},
+		{
+			"word": "or",
+			"start": 36.588,
+			"end": 36.75
+		},
+		{
+			"word": "generation,",
+			"start": 36.75,
+			"end": 37.5
+		},
+		{
+			"word": "the",
+			"start": 37.5,
+			"end": 37.975
+		},
+		{
+			"word": "chat",
+			"start": 38.845,
+			"end": 39.095
+		},
+		{
+			"word": "template",
+			"start": 39.095,
+			"end": 39.52
+		},
+		{
+			"word": "turns",
+			"start": 39.52,
+			"end": 39.895
+		},
+		{
+			"word": "the",
+			"start": 39.895,
+			"end": 39.995
+		},
+		{
+			"word": "list",
+			"start": 39.995,
+			"end": 40.283
+		},
+		{
+			"word": "into",
+			"start": 40.283,
+			"end": 40.533
+		},
+		{
+			"word": "one",
+			"start": 40.533,
+			"end": 40.808
+		},
+		{
+			"word": "string.",
+			"start": 40.808,
+			"end": 41.695
+		},
+		{
+			"word": "For",
+			"start": 41.695,
+			"end": 41.858
+		},
+		{
+			"word": "Qwen3-1.7B,",
+			"start": 41.858,
+			"end": 44.495
+		},
+		{
+			"word": "with",
+			"start": 44.495,
+			"end": 44.645
+		},
+		{
+			"word": "thinking",
+			"start": 44.645,
+			"end": 44.97
+		},
+		{
+			"word": "turned",
+			"start": 44.97,
+			"end": 45.27
+		},
+		{
+			"word": "off",
+			"start": 45.27,
+			"end": 45.545
+		},
+		{
+			"word": "as",
+			"start": 45.545,
+			"end": 45.67
+		},
+		{
+			"word": "in",
+			"start": 45.67,
+			"end": 45.758
+		},
+		{
+			"word": "our",
+			"start": 45.758,
+			"end": 45.895
+		},
+		{
+			"word": "running",
+			"start": 45.895,
+			"end": 46.17
+		},
+		{
+			"word": "example,",
+			"start": 46.17,
+			"end": 47.008
+		},
+		{
+			"word": "it",
+			"start": 47.008,
+			"end": 47.145
+		},
+		{
+			"word": "looks",
+			"start": 47.145,
+			"end": 47.395
+		},
+		{
+			"word": "like",
+			"start": 47.395,
+			"end": 47.62
+		},
+		{
+			"word": "this:",
+			"start": 47.62,
+			"end": 48.32
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-im-start-system-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "<|im_start|>system",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-tools-1": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Tools",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-2": {
+					"parts": {
+						"auto-line-2-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-2-empty"
+					]
+				},
+				"auto-you-may-call-one-or-more-3": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "You may call one or more functions to assist with the user query.",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-4": {
+					"parts": {
+						"auto-line-4-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-4-empty"
+					]
+				},
+				"auto-you-are-provided-with-fu-5": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "You are provided with function signatures within <tools></tools> XML tags:",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-tools-6": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "<tools>",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-type-function-function-n-7": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "{\"type\": \"function\", \"function\": {\"name\": \"run_python\", ...}}",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-tools-8": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "</tools>",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-9": {
+					"parts": {
+						"auto-line-9-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-9-empty"
+					]
+				},
+				"auto-for-each-function-call-r-10": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "For each function call, return a json object with function name and arguments within <tool_call></tool_call> XML tags:",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-im-end-11": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "...<|im_end|>",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-im-start-user-12": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "<|im_start|>user",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-task-write-a-function-to-13": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Task: Write a function to find the shared elements from the given two lists. ...<|im_end|>",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-im-start-assistant-14": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "<|im_start|>assistant",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-tool-call-15": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "<tool_call>",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-name-run-python-argument-16": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "{\"name\": \"run_python\", \"arguments\": {\"code\": \"def similar_elements(a, b): ...\"}}",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-tool-call-im-end-17": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "</tool_call><|im_end|>",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-im-start-user-18": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "<|im_start|>user",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-tool-response-19": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "<tool_response>",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-4-5-20": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "(4, 5)",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-21": {
+					"parts": {
+						"auto-line-21-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-21-empty"
+					]
+				},
+				"auto-tool-response-im-end-22": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "</tool_response><|im_end|>",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-im-start-assistant-23": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "<|im_start|>assistant",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-think-24": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "<think>",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-25": {
+					"parts": {
+						"auto-line-25-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-25-empty"
+					]
+				},
+				"auto-think-26": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "</think>",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-27": {
+					"parts": {
+						"auto-line-27-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-27-empty"
+					]
+				},
+				"auto-the-function-returns-the-28": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "The function returns the shared elements.<|im_end|>",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-im-start-system-0",
+					"auto-tools-1",
+					"auto-line-2",
+					"auto-you-may-call-one-or-more-3",
+					"auto-line-4",
+					"auto-you-are-provided-with-fu-5",
+					"auto-tools-6",
+					"auto-type-function-function-n-7",
+					"auto-tools-8",
+					"auto-line-9",
+					"auto-for-each-function-call-r-10",
+					"auto-im-end-11",
+					"auto-im-start-user-12",
+					"auto-task-write-a-function-to-13",
+					"auto-im-start-assistant-14",
+					"auto-tool-call-15",
+					"auto-name-run-python-argument-16",
+					"auto-tool-call-im-end-17",
+					"auto-im-start-user-18",
+					"auto-tool-response-19",
+					"auto-4-5-20",
+					"auto-line-21",
+					"auto-tool-response-im-end-22",
+					"auto-im-start-assistant-23",
+					"auto-think-24",
+					"auto-line-25",
+					"auto-think-26",
+					"auto-line-27",
+					"auto-the-function-returns-the-28"
+				],
+				"state": {
+					"auto-im-start-system-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-tools-1": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-2": {
+						"parts": {
+							"auto-line-2-empty": true
+						},
+						"entering": true
+					},
+					"auto-you-may-call-one-or-more-3": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-4": {
+						"parts": {
+							"auto-line-4-empty": true
+						},
+						"entering": true
+					},
+					"auto-you-are-provided-with-fu-5": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-tools-6": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-type-function-function-n-7": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-tools-8": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-9": {
+						"parts": {
+							"auto-line-9-empty": true
+						},
+						"entering": true
+					},
+					"auto-for-each-function-call-r-10": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-im-end-11": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-im-start-user-12": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-task-write-a-function-to-13": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-im-start-assistant-14": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-tool-call-15": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-name-run-python-argument-16": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-tool-call-im-end-17": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-im-start-user-18": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-tool-response-19": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-4-5-20": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-21": {
+						"parts": {
+							"auto-line-21-empty": true
+						},
+						"entering": true
+					},
+					"auto-tool-response-im-end-22": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-im-start-assistant-23": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-think-24": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-25": {
+						"parts": {
+							"auto-line-25-empty": true
+						},
+						"entering": true
+					},
+					"auto-think-26": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-27": {
+						"parts": {
+							"auto-line-27-empty": true
+						},
+						"entering": true
+					},
+					"auto-the-function-returns-the-28": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 121
+	},
+	"groupId": "anatomy-of-an-agent-trace",
+	"groupTitle": "Anatomy of an agent trace",
+	"isFirstInGroup": false,
+	"audioFile": "anatomy-of-an-agent-trace-02.aad3313d.webm"
+}

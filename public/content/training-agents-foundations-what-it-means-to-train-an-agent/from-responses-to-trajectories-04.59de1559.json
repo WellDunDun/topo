@@ -1,0 +1,984 @@
+{
+	"id": "from-responses-to-trajectories-04",
+	"title": "Why this matters for training",
+	"text": "Why this matters for training Training on trajectories instead of single answers raises three new questions: Part of the text wasn't written by the model. The tool results come from running the code. The model should learn to read them, not to produce them. So when training measures the model's mistakes (the loss, the number training tries to lower), it shouldn't count those parts. Mistakes in the middle matter. In the example, the model recovered from a failed first attempt. Whether a model learns to recover like that depends on what it trains on. A model trained only on clean traces never sees an error to recover from, while one trained on its own rollouts does. The units that train this agent measure how often it recovers. The result often arrives only at the end. You only know whether the function passes its tests after the last turn, and that single result doesn't tell you which turn helped. Working out which steps deserve the credit for a result is called the credit assignment problem.",
+	"code": "",
+	"contentHash": "9058120a08fb7585",
+	"wordTimings": [
+		{
+			"word": "Why",
+			"start": 0.3,
+			"end": 0.5,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "this",
+			"start": 0.5,
+			"end": 0.7,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "matters",
+			"start": 0.7,
+			"end": 1.125,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "for",
+			"start": 1.125,
+			"end": 1.25,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "training",
+			"start": 1.25,
+			"end": 1.95,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Training",
+			"start": 2.57,
+			"end": 2.907,
+			"paragraphBreak": true
+		},
+		{
+			"word": "on",
+			"start": 2.907,
+			"end": 3.02
+		},
+		{
+			"word": "trajectories",
+			"start": 3.02,
+			"end": 3.782
+		},
+		{
+			"word": "instead",
+			"start": 3.782,
+			"end": 4.108
+		},
+		{
+			"word": "of",
+			"start": 4.108,
+			"end": 4.195
+		},
+		{
+			"word": "single",
+			"start": 4.195,
+			"end": 4.52
+		},
+		{
+			"word": "answers",
+			"start": 4.52,
+			"end": 5.358
+		},
+		{
+			"word": "raises",
+			"start": 5.358,
+			"end": 5.895
+		},
+		{
+			"word": "three",
+			"start": 5.895,
+			"end": 6.17
+		},
+		{
+			"word": "new",
+			"start": 6.17,
+			"end": 6.345
+		},
+		{
+			"word": "questions:",
+			"start": 6.345,
+			"end": 7.37
+		},
+		{
+			"word": "Part",
+			"start": 7.84,
+			"end": 8.053,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "of",
+			"start": 8.053,
+			"end": 8.127,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "the",
+			"start": 8.127,
+			"end": 8.228,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "text",
+			"start": 8.228,
+			"end": 8.703,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "wasn't",
+			"start": 8.703,
+			"end": 9.053,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "written",
+			"start": 9.053,
+			"end": 9.34,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "by",
+			"start": 9.34,
+			"end": 9.515,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "the",
+			"start": 9.515,
+			"end": 9.615,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "model.",
+			"start": 9.615,
+			"end": 10.44,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "The",
+			"start": 10.44,
+			"end": 10.578
+		},
+		{
+			"word": "tool",
+			"start": 10.578,
+			"end": 10.865
+		},
+		{
+			"word": "results",
+			"start": 10.865,
+			"end": 11.34
+		},
+		{
+			"word": "come",
+			"start": 11.34,
+			"end": 11.59
+		},
+		{
+			"word": "from",
+			"start": 11.59,
+			"end": 11.79
+		},
+		{
+			"word": "running",
+			"start": 11.79,
+			"end": 12.053
+		},
+		{
+			"word": "the",
+			"start": 12.053,
+			"end": 12.14
+		},
+		{
+			"word": "code.",
+			"start": 12.14,
+			"end": 13.015
+		},
+		{
+			"word": "The",
+			"start": 13.015,
+			"end": 13.115
+		},
+		{
+			"word": "model",
+			"start": 13.115,
+			"end": 13.465
+		},
+		{
+			"word": "should",
+			"start": 13.465,
+			"end": 13.665
+		},
+		{
+			"word": "learn",
+			"start": 13.665,
+			"end": 13.94
+		},
+		{
+			"word": "to",
+			"start": 13.94,
+			"end": 14.065
+		},
+		{
+			"word": "read",
+			"start": 14.065,
+			"end": 14.315
+		},
+		{
+			"word": "them,",
+			"start": 14.315,
+			"end": 14.765
+		},
+		{
+			"word": "not",
+			"start": 14.765,
+			"end": 14.99
+		},
+		{
+			"word": "to",
+			"start": 14.99,
+			"end": 15.09
+		},
+		{
+			"word": "produce",
+			"start": 15.09,
+			"end": 15.49
+		},
+		{
+			"word": "them.",
+			"start": 15.49,
+			"end": 16.24
+		},
+		{
+			"word": "So",
+			"start": 16.24,
+			"end": 16.44
+		},
+		{
+			"word": "when",
+			"start": 16.44,
+			"end": 16.627
+		},
+		{
+			"word": "training",
+			"start": 16.627,
+			"end": 17.065
+		},
+		{
+			"word": "measures",
+			"start": 17.065,
+			"end": 17.465
+		},
+		{
+			"word": "the",
+			"start": 17.465,
+			"end": 17.565
+		},
+		{
+			"word": "model's",
+			"start": 17.565,
+			"end": 17.99
+		},
+		{
+			"word": "mistakes",
+			"start": 17.99,
+			"end": 18.765
+		},
+		{
+			"word": "(the",
+			"start": 18.765,
+			"end": 18.89
+		},
+		{
+			"word": "loss,",
+			"start": 18.89,
+			"end": 19.54,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "the",
+			"start": 19.54,
+			"end": 19.665
+		},
+		{
+			"word": "number",
+			"start": 19.665,
+			"end": 19.965
+		},
+		{
+			"word": "training",
+			"start": 19.965,
+			"end": 20.365
+		},
+		{
+			"word": "tries",
+			"start": 20.365,
+			"end": 20.752
+		},
+		{
+			"word": "to",
+			"start": 20.752,
+			"end": 21.215
+		},
+		{
+			"word": "lower),",
+			"start": 22.16,
+			"end": 22.635
+		},
+		{
+			"word": "it",
+			"start": 22.635,
+			"end": 22.785
+		},
+		{
+			"word": "shouldn't",
+			"start": 22.785,
+			"end": 23.01
+		},
+		{
+			"word": "count",
+			"start": 23.01,
+			"end": 23.248
+		},
+		{
+			"word": "those",
+			"start": 23.248,
+			"end": 23.46
+		},
+		{
+			"word": "parts.",
+			"start": 23.46,
+			"end": 24.285
+		},
+		{
+			"word": "Mistakes",
+			"start": 24.755,
+			"end": 25.355,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "in",
+			"start": 25.355,
+			"end": 25.443,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "the",
+			"start": 25.443,
+			"end": 25.53,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "middle",
+			"start": 25.53,
+			"end": 25.78,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "matter.",
+			"start": 25.78,
+			"end": 26.693,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "In",
+			"start": 26.693,
+			"end": 26.818
+		},
+		{
+			"word": "the",
+			"start": 26.818,
+			"end": 26.955
+		},
+		{
+			"word": "example,",
+			"start": 26.955,
+			"end": 27.78
+		},
+		{
+			"word": "the",
+			"start": 27.78,
+			"end": 27.905
+		},
+		{
+			"word": "model",
+			"start": 27.905,
+			"end": 28.255
+		},
+		{
+			"word": "recovered",
+			"start": 28.255,
+			"end": 28.805
+		},
+		{
+			"word": "from",
+			"start": 28.805,
+			"end": 28.943
+		},
+		{
+			"word": "a",
+			"start": 28.943,
+			"end": 29.055
+		},
+		{
+			"word": "failed",
+			"start": 29.055,
+			"end": 29.518
+		},
+		{
+			"word": "first",
+			"start": 29.518,
+			"end": 29.83
+		},
+		{
+			"word": "attempt.",
+			"start": 29.83,
+			"end": 30.818
+		},
+		{
+			"word": "Whether",
+			"start": 30.818,
+			"end": 31.093
+		},
+		{
+			"word": "a",
+			"start": 31.093,
+			"end": 31.18
+		},
+		{
+			"word": "model",
+			"start": 31.18,
+			"end": 31.555
+		},
+		{
+			"word": "learns",
+			"start": 31.555,
+			"end": 31.905
+		},
+		{
+			"word": "to",
+			"start": 31.905,
+			"end": 32.005
+		},
+		{
+			"word": "recover",
+			"start": 32.005,
+			"end": 32.48
+		},
+		{
+			"word": "like",
+			"start": 32.48,
+			"end": 32.705
+		},
+		{
+			"word": "that",
+			"start": 32.705,
+			"end": 32.98
+		},
+		{
+			"word": "depends",
+			"start": 32.98,
+			"end": 33.442
+		},
+		{
+			"word": "on",
+			"start": 33.442,
+			"end": 33.555
+		},
+		{
+			"word": "what",
+			"start": 33.555,
+			"end": 33.692
+		},
+		{
+			"word": "it",
+			"start": 33.692,
+			"end": 33.78
+		},
+		{
+			"word": "trains",
+			"start": 33.78,
+			"end": 34.13
+		},
+		{
+			"word": "on.",
+			"start": 34.13,
+			"end": 34.893
+		},
+		{
+			"word": "A",
+			"start": 34.893,
+			"end": 35.005
+		},
+		{
+			"word": "model",
+			"start": 35.005,
+			"end": 35.368
+		},
+		{
+			"word": "trained",
+			"start": 35.368,
+			"end": 35.793
+		},
+		{
+			"word": "only",
+			"start": 35.793,
+			"end": 36.105
+		},
+		{
+			"word": "on",
+			"start": 36.105,
+			"end": 36.317
+		},
+		{
+			"word": "clean",
+			"start": 36.317,
+			"end": 36.68
+		},
+		{
+			"word": "traces",
+			"start": 36.68,
+			"end": 37.442
+		},
+		{
+			"word": "never",
+			"start": 37.442,
+			"end": 37.817
+		},
+		{
+			"word": "sees",
+			"start": 37.817,
+			"end": 38.143
+		},
+		{
+			"word": "an",
+			"start": 38.143,
+			"end": 38.255
+		},
+		{
+			"word": "error",
+			"start": 38.255,
+			"end": 38.555
+		},
+		{
+			"word": "to",
+			"start": 38.555,
+			"end": 38.68
+		},
+		{
+			"word": "recover",
+			"start": 38.68,
+			"end": 39.53
+		},
+		{
+			"word": "from,",
+			"start": 40.175,
+			"end": 40.625
+		},
+		{
+			"word": "while",
+			"start": 40.625,
+			"end": 40.825
+		},
+		{
+			"word": "one",
+			"start": 40.825,
+			"end": 41.063
+		},
+		{
+			"word": "trained",
+			"start": 41.063,
+			"end": 41.388
+		},
+		{
+			"word": "on",
+			"start": 41.388,
+			"end": 41.488
+		},
+		{
+			"word": "its",
+			"start": 41.488,
+			"end": 41.663
+		},
+		{
+			"word": "own",
+			"start": 41.663,
+			"end": 41.95
+		},
+		{
+			"word": "rollouts",
+			"start": 41.95,
+			"end": 42.45
+		},
+		{
+			"word": "does.",
+			"start": 42.45,
+			"end": 43.288
+		},
+		{
+			"word": "The",
+			"start": 43.288,
+			"end": 43.438
+		},
+		{
+			"word": "units",
+			"start": 43.438,
+			"end": 43.85
+		},
+		{
+			"word": "that",
+			"start": 43.85,
+			"end": 44.025
+		},
+		{
+			"word": "train",
+			"start": 44.025,
+			"end": 44.313
+		},
+		{
+			"word": "this",
+			"start": 44.313,
+			"end": 44.513
+		},
+		{
+			"word": "agent",
+			"start": 44.513,
+			"end": 44.875
+		},
+		{
+			"word": "measure",
+			"start": 44.875,
+			"end": 45.313
+		},
+		{
+			"word": "how",
+			"start": 45.313,
+			"end": 45.575
+		},
+		{
+			"word": "often",
+			"start": 45.575,
+			"end": 45.938
+		},
+		{
+			"word": "it",
+			"start": 45.938,
+			"end": 46.013
+		},
+		{
+			"word": "recovers.",
+			"start": 46.013,
+			"end": 47
+		},
+		{
+			"word": "The",
+			"start": 47.495,
+			"end": 47.57,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "result",
+			"start": 47.57,
+			"end": 48.095,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "often",
+			"start": 48.095,
+			"end": 48.47,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "arrives",
+			"start": 48.47,
+			"end": 49.058,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "only",
+			"start": 49.058,
+			"end": 49.395,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "at",
+			"start": 49.395,
+			"end": 49.483,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "the",
+			"start": 49.483,
+			"end": 49.62,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "end.",
+			"start": 49.62,
+			"end": 50.457,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "You",
+			"start": 50.457,
+			"end": 50.595
+		},
+		{
+			"word": "only",
+			"start": 50.595,
+			"end": 50.895
+		},
+		{
+			"word": "know",
+			"start": 50.895,
+			"end": 51.095
+		},
+		{
+			"word": "whether",
+			"start": 51.095,
+			"end": 51.358
+		},
+		{
+			"word": "the",
+			"start": 51.358,
+			"end": 51.457
+		},
+		{
+			"word": "function",
+			"start": 51.457,
+			"end": 51.92
+		},
+		{
+			"word": "passes",
+			"start": 51.92,
+			"end": 52.345
+		},
+		{
+			"word": "its",
+			"start": 52.345,
+			"end": 52.545
+		},
+		{
+			"word": "tests",
+			"start": 52.545,
+			"end": 53.133
+		},
+		{
+			"word": "after",
+			"start": 53.133,
+			"end": 53.408
+		},
+		{
+			"word": "the",
+			"start": 53.408,
+			"end": 53.495
+		},
+		{
+			"word": "last",
+			"start": 53.495,
+			"end": 53.845
+		},
+		{
+			"word": "turn,",
+			"start": 53.845,
+			"end": 54.595
+		},
+		{
+			"word": "and",
+			"start": 54.595,
+			"end": 54.707
+		},
+		{
+			"word": "that",
+			"start": 54.707,
+			"end": 54.97
+		},
+		{
+			"word": "single",
+			"start": 54.97,
+			"end": 55.345
+		},
+		{
+			"word": "result",
+			"start": 55.345,
+			"end": 55.808
+		},
+		{
+			"word": "doesn't",
+			"start": 55.808,
+			"end": 56.12
+		},
+		{
+			"word": "tell",
+			"start": 56.12,
+			"end": 56.37
+		},
+		{
+			"word": "you",
+			"start": 56.37,
+			"end": 56.52
+		},
+		{
+			"word": "which",
+			"start": 56.52,
+			"end": 56.72
+		},
+		{
+			"word": "turn",
+			"start": 56.72,
+			"end": 57.02
+		},
+		{
+			"word": "helped.",
+			"start": 57.02,
+			"end": 57.908
+		},
+		{
+			"word": "Working",
+			"start": 57.908,
+			"end": 58.245
+		},
+		{
+			"word": "out",
+			"start": 58.245,
+			"end": 58.47
+		},
+		{
+			"word": "which",
+			"start": 58.47,
+			"end": 58.683
+		},
+		{
+			"word": "steps",
+			"start": 58.683,
+			"end": 59.02
+		},
+		{
+			"word": "deserve",
+			"start": 59.02,
+			"end": 59.408
+		},
+		{
+			"word": "the",
+			"start": 59.408,
+			"end": 59.495
+		},
+		{
+			"word": "credit",
+			"start": 59.495,
+			"end": 59.87
+		},
+		{
+			"word": "for",
+			"start": 59.87,
+			"end": 60.02
+		},
+		{
+			"word": "a",
+			"start": 60.02,
+			"end": 60.095
+		},
+		{
+			"word": "result",
+			"start": 60.095,
+			"end": 60.608
+		},
+		{
+			"word": "is",
+			"start": 60.608,
+			"end": 60.783
+		},
+		{
+			"word": "called",
+			"start": 60.783,
+			"end": 61.47
+		},
+		{
+			"word": "the",
+			"start": 62.115,
+			"end": 62.228
+		},
+		{
+			"word": "credit",
+			"start": 62.228,
+			"end": 62.565,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "assignment",
+			"start": 62.565,
+			"end": 63.065,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "problem.",
+			"start": 63.065,
+			"end": 63.94
+		}
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 174
+	},
+	"groupId": "from-responses-to-trajectories",
+	"groupTitle": "From responses to trajectories",
+	"isFirstInGroup": false,
+	"audioFile": "from-responses-to-trajectories-04.5e0f4db7.webm"
+}

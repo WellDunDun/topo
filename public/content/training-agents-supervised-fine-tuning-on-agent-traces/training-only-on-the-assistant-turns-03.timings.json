@@ -1,0 +1,1873 @@
+{
+	"wordTimings": [
+		{
+			"index": 0,
+			"word": "The",
+			"start": 0.25,
+			"end": 0.35
+		},
+		{
+			"index": 1,
+			"word": "header",
+			"start": 0.35,
+			"end": 0.725
+		},
+		{
+			"index": 2,
+			"word": "and",
+			"start": 0.725,
+			"end": 0.838
+		},
+		{
+			"index": 3,
+			"word": "the",
+			"start": 0.838,
+			"end": 0.95
+		},
+		{
+			"index": 4,
+			"word": "empty",
+			"start": 0.95,
+			"end": 1.275
+		},
+		{
+			"index": 5,
+			"word": "think",
+			"start": 1.275,
+			"end": 1.5
+		},
+		{
+			"index": 6,
+			"word": "block",
+			"start": 1.5,
+			"end": 1.825
+		},
+		{
+			"index": 7,
+			"word": "come",
+			"start": 1.825,
+			"end": 2.013
+		},
+		{
+			"index": 8,
+			"word": "before",
+			"start": 2.013,
+			"end": 2.45
+		},
+		{
+			"index": 9,
+			"word": "{% generation %},",
+			"start": 2.45,
+			"end": 4.05
+		},
+		{
+			"index": 10,
+			"word": "so",
+			"start": 4.05,
+			"end": 4.163
+		},
+		{
+			"index": 11,
+			"word": "they",
+			"start": 4.163,
+			"end": 4.313
+		},
+		{
+			"index": 12,
+			"word": "stay",
+			"start": 4.313,
+			"end": 4.6
+		},
+		{
+			"index": 13,
+			"word": "out",
+			"start": 4.6,
+			"end": 4.738
+		},
+		{
+			"index": 14,
+			"word": "of",
+			"start": 4.738,
+			"end": 4.813
+		},
+		{
+			"index": 15,
+			"word": "the",
+			"start": 4.813,
+			"end": 4.9
+		},
+		{
+			"index": 16,
+			"word": "loss.",
+			"start": 4.9,
+			"end": 5.825
+		},
+		{
+			"index": 17,
+			"word": "Most",
+			"start": 5.825,
+			"end": 6.15
+		},
+		{
+			"index": 18,
+			"word": "models'",
+			"start": 6.15,
+			"end": 6.525
+		},
+		{
+			"index": 19,
+			"word": "templates",
+			"start": 6.525,
+			"end": 7
+		},
+		{
+			"index": 20,
+			"word": "don't",
+			"start": 7,
+			"end": 7.2
+		},
+		{
+			"index": 21,
+			"word": "have",
+			"start": 7.2,
+			"end": 7.425
+		},
+		{
+			"index": 22,
+			"word": "these",
+			"start": 7.425,
+			"end": 7.65
+		},
+		{
+			"index": 23,
+			"word": "markers,",
+			"start": 7.65,
+			"end": 8.4
+		},
+		{
+			"index": 24,
+			"word": "so",
+			"start": 8.4,
+			"end": 8.575
+		},
+		{
+			"index": 25,
+			"word": "for",
+			"start": 8.575,
+			"end": 8.7
+		},
+		{
+			"index": 26,
+			"word": "common",
+			"start": 8.7,
+			"end": 9.05
+		},
+		{
+			"index": 27,
+			"word": "models,",
+			"start": 9.05,
+			"end": 9.763
+		},
+		{
+			"index": 28,
+			"word": "Qwen3",
+			"start": 9.763,
+			"end": 10.413
+		},
+		{
+			"index": 29,
+			"word": "included,",
+			"start": 10.413,
+			"end": 11.213
+		},
+		{
+			"index": 30,
+			"word": "TRL",
+			"start": 11.213,
+			"end": 11.9
+		},
+		{
+			"index": 31,
+			"word": "swaps",
+			"start": 11.9,
+			"end": 12.35
+		},
+		{
+			"index": 32,
+			"word": "in",
+			"start": 12.35,
+			"end": 12.438
+		},
+		{
+			"index": 33,
+			"word": "a",
+			"start": 12.438,
+			"end": 12.513
+		},
+		{
+			"index": 34,
+			"word": "training",
+			"start": 12.513,
+			"end": 12.95
+		},
+		{
+			"index": 35,
+			"word": "version",
+			"start": 12.95,
+			"end": 13.325
+		},
+		{
+			"index": 36,
+			"word": "that",
+			"start": 13.325,
+			"end": 13.5
+		},
+		{
+			"index": 37,
+			"word": "does.",
+			"start": 13.5,
+			"end": 14.45
+		},
+		{
+			"index": 38,
+			"word": "If",
+			"start": 14.45,
+			"end": 14.613
+		},
+		{
+			"index": 39,
+			"word": "it",
+			"start": 14.613,
+			"end": 14.725
+		},
+		{
+			"index": 40,
+			"word": "can't",
+			"start": 14.725,
+			"end": 15.275
+		},
+		{
+			"index": 41,
+			"word": "find",
+			"start": 15.895,
+			"end": 16.195
+		},
+		{
+			"index": 42,
+			"word": "any",
+			"start": 16.195,
+			"end": 16.445
+		},
+		{
+			"index": 43,
+			"word": "assistant",
+			"start": 16.445,
+			"end": 16.945
+		},
+		{
+			"index": 44,
+			"word": "tokens",
+			"start": 16.945,
+			"end": 17.47
+		},
+		{
+			"index": 45,
+			"word": "in",
+			"start": 17.47,
+			"end": 17.557
+		},
+		{
+			"index": 46,
+			"word": "an",
+			"start": 17.557,
+			"end": 17.633
+		},
+		{
+			"index": 47,
+			"word": "example,",
+			"start": 17.633,
+			"end": 18.533
+		},
+		{
+			"index": 48,
+			"word": "it",
+			"start": 18.533,
+			"end": 18.67
+		},
+		{
+			"index": 49,
+			"word": "raises",
+			"start": 18.67,
+			"end": 19.12
+		},
+		{
+			"index": 50,
+			"word": "an",
+			"start": 19.12,
+			"end": 19.27
+		},
+		{
+			"index": 51,
+			"word": "error",
+			"start": 19.27,
+			"end": 19.783
+		},
+		{
+			"index": 52,
+			"word": "instead",
+			"start": 19.783,
+			"end": 20.158
+		},
+		{
+			"index": 53,
+			"word": "of",
+			"start": 20.158,
+			"end": 20.295
+		},
+		{
+			"index": 54,
+			"word": "silently",
+			"start": 20.295,
+			"end": 20.857
+		},
+		{
+			"index": 55,
+			"word": "training",
+			"start": 20.857,
+			"end": 21.345
+		},
+		{
+			"index": 56,
+			"word": "on",
+			"start": 21.345,
+			"end": 21.52
+		},
+		{
+			"index": 57,
+			"word": "everything.",
+			"start": 21.52,
+			"end": 22.645
+		},
+		{
+			"index": 58,
+			"word": "It",
+			"start": 22.645,
+			"end": 22.795
+		},
+		{
+			"index": 59,
+			"word": "also",
+			"start": 22.795,
+			"end": 23.182
+		},
+		{
+			"index": 60,
+			"word": "warns",
+			"start": 23.182,
+			"end": 23.595
+		},
+		{
+			"index": 61,
+			"word": "you",
+			"start": 23.595,
+			"end": 23.833
+		},
+		{
+			"index": 62,
+			"word": "if",
+			"start": 23.833,
+			"end": 23.983
+		},
+		{
+			"index": 63,
+			"word": "the",
+			"start": 23.983,
+			"end": 24.083
+		},
+		{
+			"index": 64,
+			"word": "template",
+			"start": 24.083,
+			"end": 24.557
+		},
+		{
+			"index": 65,
+			"word": "leaves",
+			"start": 24.557,
+			"end": 24.883
+		},
+		{
+			"index": 66,
+			"word": "the",
+			"start": 24.883,
+			"end": 25.033
+		},
+		{
+			"index": 67,
+			"word": "end-of-turn",
+			"start": 25.033,
+			"end": 25.67
+		},
+		{
+			"index": 68,
+			"word": "token",
+			"start": 25.67,
+			"end": 25.97
+		},
+		{
+			"index": 69,
+			"word": "out",
+			"start": 25.97,
+			"end": 26.108
+		},
+		{
+			"index": 70,
+			"word": "of",
+			"start": 26.108,
+			"end": 26.182
+		},
+		{
+			"index": 71,
+			"word": "the",
+			"start": 26.182,
+			"end": 26.27
+		},
+		{
+			"index": 72,
+			"word": "mask,",
+			"start": 26.27,
+			"end": 27.145
+		},
+		{
+			"index": 73,
+			"word": "which",
+			"start": 27.145,
+			"end": 27.345
+		},
+		{
+			"index": 74,
+			"word": "you'd",
+			"start": 27.345,
+			"end": 27.495
+		},
+		{
+			"index": 75,
+			"word": "otherwise",
+			"start": 27.495,
+			"end": 28.108
+		},
+		{
+			"index": 76,
+			"word": "only",
+			"start": 28.108,
+			"end": 28.42
+		},
+		{
+			"index": 77,
+			"word": "notice",
+			"start": 28.42,
+			"end": 28.908
+		},
+		{
+			"index": 78,
+			"word": "at",
+			"start": 28.908,
+			"end": 29.07
+		},
+		{
+			"index": 79,
+			"word": "inference",
+			"start": 29.07,
+			"end": 29.495
+		},
+		{
+			"index": 80,
+			"word": "time.",
+			"start": 29.495,
+			"end": 30.32
+		},
+		{
+			"index": 81,
+			"word": "Tip",
+			"start": 30.915,
+			"end": 31.365
+		},
+		{
+			"index": 82,
+			"word": "In",
+			"start": 32.135,
+			"end": 32.26
+		},
+		{
+			"index": 83,
+			"word": "Qwen3's",
+			"start": 32.26,
+			"end": 32.973
+		},
+		{
+			"index": 84,
+			"word": "format",
+			"start": 32.973,
+			"end": 33.648
+		},
+		{
+			"index": 85,
+			"word": "the",
+			"start": 33.648,
+			"end": 33.798
+		},
+		{
+			"index": 86,
+			"word": "tool",
+			"start": 33.798,
+			"end": 34.085
+		},
+		{
+			"index": 87,
+			"word": "results",
+			"start": 34.085,
+			"end": 34.56
+		},
+		{
+			"index": 88,
+			"word": "are",
+			"start": 34.56,
+			"end": 34.71
+		},
+		{
+			"index": 89,
+			"word": "inside",
+			"start": 34.71,
+			"end": 35.235
+		},
+		{
+			"index": 90,
+			"word": "a",
+			"start": 35.235,
+			"end": 35.348
+		},
+		{
+			"index": 91,
+			"word": "user",
+			"start": 35.348,
+			"end": 35.71
+		},
+		{
+			"index": 92,
+			"word": "turn.",
+			"start": 35.71,
+			"end": 36.698
+		},
+		{
+			"index": 93,
+			"word": "The",
+			"start": 36.698,
+			"end": 36.848
+		},
+		{
+			"index": 94,
+			"word": "mask",
+			"start": 36.848,
+			"end": 37.298
+		},
+		{
+			"index": 95,
+			"word": "comes",
+			"start": 37.298,
+			"end": 37.66
+		},
+		{
+			"index": 96,
+			"word": "from",
+			"start": 37.66,
+			"end": 37.823
+		},
+		{
+			"index": 97,
+			"word": "the",
+			"start": 37.823,
+			"end": 37.935
+		},
+		{
+			"index": 98,
+			"word": "{% generation %}",
+			"start": 37.935,
+			"end": 39.535
+		},
+		{
+			"index": 99,
+			"word": "markers",
+			"start": 39.535,
+			"end": 40.01
+		},
+		{
+			"index": 100,
+			"word": "in",
+			"start": 40.01,
+			"end": 40.098
+		},
+		{
+			"index": 101,
+			"word": "the",
+			"start": 40.098,
+			"end": 40.185
+		},
+		{
+			"index": 102,
+			"word": "template,",
+			"start": 40.185,
+			"end": 41.123
+		},
+		{
+			"index": 103,
+			"word": "not",
+			"start": 41.123,
+			"end": 41.36
+		},
+		{
+			"index": 104,
+			"word": "from",
+			"start": 41.36,
+			"end": 41.498
+		},
+		{
+			"index": 105,
+			"word": "the",
+			"start": 41.498,
+			"end": 41.598
+		},
+		{
+			"index": 106,
+			"word": "role",
+			"start": 41.598,
+			"end": 41.91
+		},
+		{
+			"index": 107,
+			"word": "names",
+			"start": 41.91,
+			"end": 42.248
+		},
+		{
+			"index": 108,
+			"word": "in",
+			"start": 42.248,
+			"end": 42.323
+		},
+		{
+			"index": 109,
+			"word": "your",
+			"start": 42.323,
+			"end": 42.435
+		},
+		{
+			"index": 110,
+			"word": "messages,",
+			"start": 42.435,
+			"end": 43.385
+		},
+		{
+			"index": 111,
+			"word": "so",
+			"start": 43.385,
+			"end": 43.56
+		},
+		{
+			"index": 112,
+			"word": "it",
+			"start": 43.56,
+			"end": 43.66
+		},
+		{
+			"index": 113,
+			"word": "stays",
+			"start": 43.66,
+			"end": 44.035
+		},
+		{
+			"index": 114,
+			"word": "correct",
+			"start": 44.035,
+			"end": 44.623
+		},
+		{
+			"index": 115,
+			"word": "whatever",
+			"start": 44.623,
+			"end": 45.073
+		},
+		{
+			"index": 116,
+			"word": "role",
+			"start": 45.073,
+			"end": 45.385
+		},
+		{
+			"index": 117,
+			"word": "a",
+			"start": 45.385,
+			"end": 45.485
+		},
+		{
+			"index": 118,
+			"word": "turn",
+			"start": 45.485,
+			"end": 45.86
+		},
+		{
+			"index": 119,
+			"word": "has",
+			"start": 45.86,
+			"end": 46.085
+		},
+		{
+			"index": 120,
+			"word": "in",
+			"start": 46.085,
+			"end": 46.198
+		},
+		{
+			"index": 121,
+			"word": "the",
+			"start": 46.198,
+			"end": 46.285
+		},
+		{
+			"index": 122,
+			"word": "rendered",
+			"start": 46.285,
+			"end": 46.635
+		},
+		{
+			"index": 123,
+			"word": "text.",
+			"start": 46.635,
+			"end": 47.485
+		},
+		{
+			"index": 124,
+			"word": "The",
+			"start": 47.98,
+			"end": 48.08
+		},
+		{
+			"index": 125,
+			"word": "loss",
+			"start": 48.08,
+			"end": 48.393
+		},
+		{
+			"index": 126,
+			"word": "on",
+			"start": 48.393,
+			"end": 48.493
+		},
+		{
+			"index": 127,
+			"word": "the",
+			"start": 48.493,
+			"end": 48.58
+		},
+		{
+			"index": 128,
+			"word": "counted",
+			"start": 48.58,
+			"end": 48.93
+		},
+		{
+			"index": 129,
+			"word": "tokens",
+			"start": 48.93,
+			"end": 49.705
+		},
+		{
+			"index": 130,
+			"word": "For",
+			"start": 50.325,
+			"end": 50.45
+		},
+		{
+			"index": 131,
+			"word": "each",
+			"start": 50.45,
+			"end": 50.688
+		},
+		{
+			"index": 132,
+			"word": "counted",
+			"start": 50.688,
+			"end": 51.1
+		},
+		{
+			"index": 133,
+			"word": "token",
+			"start": 51.1,
+			"end": 51.475
+		},
+		{
+			"index": 134,
+			"word": "\\(",
+			"start": 51.475,
+			"end": 52.175
+		},
+		{
+			"index": 135,
+			"word": "x_t",
+			"start": 52.175,
+			"end": 52.55
+		},
+		{
+			"index": 136,
+			"word": "\\),",
+			"start": 52.55,
+			"end": 53.6
+		},
+		{
+			"index": 137,
+			"word": "the",
+			"start": 53.6,
+			"end": 53.7
+		},
+		{
+			"index": 138,
+			"word": "model",
+			"start": 53.7,
+			"end": 54.063
+		},
+		{
+			"index": 139,
+			"word": "reads",
+			"start": 54.063,
+			"end": 54.387
+		},
+		{
+			"index": 140,
+			"word": "the",
+			"start": 54.387,
+			"end": 54.475
+		},
+		{
+			"index": 141,
+			"word": "tokens",
+			"start": 54.475,
+			"end": 54.975
+		},
+		{
+			"index": 142,
+			"word": "before",
+			"start": 54.975,
+			"end": 55.375
+		},
+		{
+			"index": 143,
+			"word": "it",
+			"start": 55.375,
+			"end": 55.525
+		},
+		{
+			"index": 144,
+			"word": "and",
+			"start": 55.525,
+			"end": 55.637
+		},
+		{
+			"index": 145,
+			"word": "gives",
+			"start": 55.637,
+			"end": 55.838
+		},
+		{
+			"index": 146,
+			"word": "a",
+			"start": 55.838,
+			"end": 55.9
+		},
+		{
+			"index": 147,
+			"word": "probability",
+			"start": 55.9,
+			"end": 56.575
+		},
+		{
+			"index": 148,
+			"word": "to",
+			"start": 56.575,
+			"end": 56.713
+		},
+		{
+			"index": 149,
+			"word": "every",
+			"start": 56.713,
+			"end": 57.063
+		},
+		{
+			"index": 150,
+			"word": "token",
+			"start": 57.063,
+			"end": 57.5
+		},
+		{
+			"index": 151,
+			"word": "in",
+			"start": 57.5,
+			"end": 57.588
+		},
+		{
+			"index": 152,
+			"word": "its",
+			"start": 57.588,
+			"end": 57.725
+		},
+		{
+			"index": 153,
+			"word": "vocabulary.",
+			"start": 57.725,
+			"end": 59.113
+		},
+		{
+			"index": 154,
+			"word": "The",
+			"start": 59.113,
+			"end": 59.25
+		},
+		{
+			"index": 155,
+			"word": "loss",
+			"start": 59.25,
+			"end": 59.575
+		},
+		{
+			"index": 156,
+			"word": "for",
+			"start": 59.575,
+			"end": 59.688
+		},
+		{
+			"index": 157,
+			"word": "that",
+			"start": 59.688,
+			"end": 59.9
+		},
+		{
+			"index": 158,
+			"word": "position",
+			"start": 59.9,
+			"end": 60.4
+		},
+		{
+			"index": 159,
+			"word": "is",
+			"start": 60.4,
+			"end": 60.55
+		},
+		{
+			"index": 160,
+			"word": "\\(",
+			"start": 60.55,
+			"end": 61.425
+		},
+		{
+			"index": 161,
+			"word": "-\\log",
+			"start": 61.425,
+			"end": 62.225
+		},
+		{
+			"index": 162,
+			"word": "p(x_t",
+			"start": 62.225,
+			"end": 63.45
+		},
+		{
+			"index": 163,
+			"word": "\\mid",
+			"start": 63.45,
+			"end": 64.225
+		},
+		{
+			"index": 164,
+			"word": "x_1,",
+			"start": 64.225,
+			"end": 65.05
+		},
+		{
+			"index": 165,
+			"word": "\\ldots,",
+			"start": 65.05,
+			"end": 66.325
+		},
+		{
+			"index": 166,
+			"word": "x_{t-1})",
+			"start": 66.325,
+			"end": 67.575
+		},
+		{
+			"index": 167,
+			"word": "\\),",
+			"start": 67.575,
+			"end": 68.538
+		},
+		{
+			"index": 168,
+			"word": "the",
+			"start": 68.538,
+			"end": 68.688
+		},
+		{
+			"index": 169,
+			"word": "negative",
+			"start": 68.688,
+			"end": 69.15
+		},
+		{
+			"index": 170,
+			"word": "log",
+			"start": 69.15,
+			"end": 69.463
+		},
+		{
+			"index": 171,
+			"word": "of",
+			"start": 69.463,
+			"end": 69.538
+		},
+		{
+			"index": 172,
+			"word": "the",
+			"start": 69.538,
+			"end": 69.65
+		},
+		{
+			"index": 173,
+			"word": "probability",
+			"start": 69.661,
+			"end": 69.774
+		},
+		{
+			"index": 174,
+			"word": "it",
+			"start": 71.395,
+			"end": 71.495
+		},
+		{
+			"index": 175,
+			"word": "gave",
+			"start": 71.495,
+			"end": 71.795
+		},
+		{
+			"index": 176,
+			"word": "to",
+			"start": 71.795,
+			"end": 71.883
+		},
+		{
+			"index": 177,
+			"word": "the",
+			"start": 71.883,
+			"end": 71.97
+		},
+		{
+			"index": 178,
+			"word": "token",
+			"start": 71.97,
+			"end": 72.395
+		},
+		{
+			"index": 179,
+			"word": "that's",
+			"start": 72.395,
+			"end": 72.658
+		},
+		{
+			"index": 180,
+			"word": "actually",
+			"start": 72.658,
+			"end": 73.12
+		},
+		{
+			"index": 181,
+			"word": "in",
+			"start": 73.12,
+			"end": 73.208
+		},
+		{
+			"index": 182,
+			"word": "the",
+			"start": 73.208,
+			"end": 73.295
+		},
+		{
+			"index": 183,
+			"word": "trace.",
+			"start": 73.295,
+			"end": 74.145
+		},
+		{
+			"index": 184,
+			"word": "It",
+			"start": 74.145,
+			"end": 74.295
+		},
+		{
+			"index": 185,
+			"word": "is",
+			"start": 74.295,
+			"end": 74.47
+		},
+		{
+			"index": 186,
+			"word": "0",
+			"start": 74.47,
+			"end": 74.92
+		},
+		{
+			"index": 187,
+			"word": "when",
+			"start": 74.92,
+			"end": 75.058
+		},
+		{
+			"index": 188,
+			"word": "that",
+			"start": 75.058,
+			"end": 75.245
+		},
+		{
+			"index": 189,
+			"word": "probability",
+			"start": 75.245,
+			"end": 75.92
+		},
+		{
+			"index": 190,
+			"word": "is",
+			"start": 75.92,
+			"end": 76.095
+		},
+		{
+			"index": 191,
+			"word": "1",
+			"start": 76.095,
+			"end": 76.47
+		},
+		{
+			"index": 192,
+			"word": "and",
+			"start": 76.47,
+			"end": 76.608
+		},
+		{
+			"index": 193,
+			"word": "grows",
+			"start": 76.608,
+			"end": 77.133
+		},
+		{
+			"index": 194,
+			"word": "as",
+			"start": 77.133,
+			"end": 77.27
+		},
+		{
+			"index": 195,
+			"word": "it",
+			"start": 77.27,
+			"end": 77.433
+		},
+		{
+			"index": 196,
+			"word": "shrinks.",
+			"start": 77.433,
+			"end": 78.483
+		},
+		{
+			"index": 197,
+			"word": "The",
+			"start": 78.483,
+			"end": 78.595
+		},
+		{
+			"index": 198,
+			"word": "training",
+			"start": 78.595,
+			"end": 78.995
+		},
+		{
+			"index": 199,
+			"word": "loss",
+			"start": 78.995,
+			"end": 79.37
+		},
+		{
+			"index": 200,
+			"word": "is",
+			"start": 79.37,
+			"end": 79.483
+		},
+		{
+			"index": 201,
+			"word": "the",
+			"start": 79.483,
+			"end": 79.633
+		},
+		{
+			"index": 202,
+			"word": "average",
+			"start": 79.633,
+			"end": 80.12
+		},
+		{
+			"index": 203,
+			"word": "over",
+			"start": 80.12,
+			"end": 80.333
+		},
+		{
+			"index": 204,
+			"word": "the",
+			"start": 80.333,
+			"end": 80.42
+		},
+		{
+			"index": 205,
+			"word": "\\(",
+			"start": 80.42,
+			"end": 81.445
+		},
+		{
+			"index": 206,
+			"word": "N",
+			"start": 81.445,
+			"end": 81.645
+		},
+		{
+			"index": 207,
+			"word": "\\)",
+			"start": 81.645,
+			"end": 82.495
+		},
+		{
+			"index": 208,
+			"word": "counted",
+			"start": 82.495,
+			"end": 82.87
+		},
+		{
+			"index": 209,
+			"word": "tokens:",
+			"start": 82.87,
+			"end": 83.845
+		},
+		{
+			"index": 210,
+			"word": "$$\\text{loss}",
+			"start": 84.34,
+			"end": 85.815
+		},
+		{
+			"index": 211,
+			"word": "=",
+			"start": 85.815,
+			"end": 86.19
+		},
+		{
+			"index": 212,
+			"word": "-\\frac{1}{N}",
+			"start": 86.19,
+			"end": 87.615
+		},
+		{
+			"index": 213,
+			"word": "\\sum_{t",
+			"start": 87.615,
+			"end": 88.615
+		},
+		{
+			"index": 214,
+			"word": ",\\in,",
+			"start": 88.615,
+			"end": 89.503
+		},
+		{
+			"index": 215,
+			"word": "\\text{counted}}",
+			"start": 89.503,
+			"end": 91.352
+		},
+		{
+			"index": 216,
+			"word": "\\log",
+			"start": 91.352,
+			"end": 92.615
+		},
+		{
+			"index": 217,
+			"word": "p(x_t",
+			"start": 92.615,
+			"end": 93.403
+		},
+		{
+			"index": 218,
+			"word": "\\mid",
+			"start": 93.403,
+			"end": 94.165
+		},
+		{
+			"index": 219,
+			"word": "x_1,",
+			"start": 94.165,
+			"end": 94.953
+		},
+		{
+			"index": 220,
+			"word": "\\ldots,",
+			"start": 94.953,
+			"end": 96.178
+		},
+		{
+			"index": 221,
+			"word": "x_{t-1})$$",
+			"start": 96.3,
+			"end": 97.525
+		},
+		{
+			"index": 222,
+			"word": "This",
+			"start": 98.16,
+			"end": 98.423
+		},
+		{
+			"index": 223,
+			"word": "is",
+			"start": 98.423,
+			"end": 98.585
+		},
+		{
+			"index": 224,
+			"word": "the",
+			"start": 98.585,
+			"end": 98.723
+		},
+		{
+			"index": 225,
+			"word": "cross-entropy",
+			"start": 98.723,
+			"end": 99.485
+		},
+		{
+			"index": 226,
+			"word": "loss,",
+			"start": 99.485,
+			"end": 100.16
+		},
+		{
+			"index": 227,
+			"word": "also",
+			"start": 100.16,
+			"end": 100.535
+		},
+		{
+			"index": 228,
+			"word": "called",
+			"start": 100.535,
+			"end": 100.835
+		},
+		{
+			"index": 229,
+			"word": "the",
+			"start": 100.835,
+			"end": 100.973
+		},
+		{
+			"index": 230,
+			"word": "negative",
+			"start": 100.973,
+			"end": 101.46
+		},
+		{
+			"index": 231,
+			"word": "log-likelihood,",
+			"start": 101.46,
+			"end": 102.61
+		},
+		{
+			"index": 232,
+			"word": "the",
+			"start": 102.61,
+			"end": 102.748
+		},
+		{
+			"index": 233,
+			"word": "same",
+			"start": 102.748,
+			"end": 103.085
+		},
+		{
+			"index": 234,
+			"word": "loss",
+			"start": 103.085,
+			"end": 103.498
+		},
+		{
+			"index": 235,
+			"word": "used",
+			"start": 103.498,
+			"end": 103.76
+		},
+		{
+			"index": 236,
+			"word": "to",
+			"start": 103.76,
+			"end": 103.86
+		},
+		{
+			"index": 237,
+			"word": "pretrain",
+			"start": 103.86,
+			"end": 104.348
+		},
+		{
+			"index": 238,
+			"word": "the",
+			"start": 104.348,
+			"end": 104.435
+		},
+		{
+			"index": 239,
+			"word": "model.",
+			"start": 104.435,
+			"end": 105.373
+		},
+		{
+			"index": 240,
+			"word": "The",
+			"start": 105.373,
+			"end": 105.51
+		},
+		{
+			"index": 241,
+			"word": "mask",
+			"start": 105.51,
+			"end": 105.948
+		},
+		{
+			"index": 242,
+			"word": "only",
+			"start": 105.948,
+			"end": 106.26
+		},
+		{
+			"index": 243,
+			"word": "decides",
+			"start": 106.26,
+			"end": 106.848
+		},
+		{
+			"index": 244,
+			"word": "which",
+			"start": 106.848,
+			"end": 107.035
+		},
+		{
+			"index": 245,
+			"word": "positions",
+			"start": 107.035,
+			"end": 107.66
+		},
+		{
+			"index": 246,
+			"word": "go",
+			"start": 107.66,
+			"end": 107.823
+		},
+		{
+			"index": 247,
+			"word": "into",
+			"start": 107.823,
+			"end": 107.998
+		},
+		{
+			"index": 248,
+			"word": "the",
+			"start": 107.998,
+			"end": 108.123
+		},
+		{
+			"index": 249,
+			"word": "sum.",
+			"start": 108.123,
+			"end": 109.035
+		},
+		{
+			"index": 250,
+			"word": "TRL",
+			"start": 109.035,
+			"end": 109.673
+		},
+		{
+			"index": 251,
+			"word": "averages",
+			"start": 109.673,
+			"end": 110.26
+		},
+		{
+			"index": 252,
+			"word": "over",
+			"start": 110.26,
+			"end": 110.548
+		},
+		{
+			"index": 253,
+			"word": "every",
+			"start": 110.548,
+			"end": 110.898
+		},
+		{
+			"index": 254,
+			"word": "counted",
+			"start": 110.898,
+			"end": 111.335
+		},
+		{
+			"index": 255,
+			"word": "token",
+			"start": 111.335,
+			"end": 111.748
+		},
+		{
+			"index": 256,
+			"word": "in",
+			"start": 111.748,
+			"end": 111.823
+		},
+		{
+			"index": 257,
+			"word": "the",
+			"start": 111.823,
+			"end": 111.91
+		},
+		{
+			"index": 258,
+			"word": "batch,",
+			"start": 111.91,
+			"end": 112.585
+		},
+		{
+			"index": 259,
+			"word": "not",
+			"start": 112.585,
+			"end": 112.81
+		},
+		{
+			"index": 260,
+			"word": "trace",
+			"start": 112.81,
+			"end": 113.135
+		},
+		{
+			"index": 261,
+			"word": "by",
+			"start": 113.135,
+			"end": 113.885
+		},
+		{
+			"index": 262,
+			"word": "trace,",
+			"start": 114.48,
+			"end": 115.03
+		},
+		{
+			"index": 263,
+			"word": "so",
+			"start": 115.03,
+			"end": 115.205
+		},
+		{
+			"index": 264,
+			"word": "a",
+			"start": 115.205,
+			"end": 115.318
+		},
+		{
+			"index": 265,
+			"word": "long",
+			"start": 115.318,
+			"end": 115.668
+		},
+		{
+			"index": 266,
+			"word": "trace",
+			"start": 115.668,
+			"end": 116.08
+		},
+		{
+			"index": 267,
+			"word": "weighs",
+			"start": 116.08,
+			"end": 116.367
+		},
+		{
+			"index": 268,
+			"word": "more",
+			"start": 116.367,
+			"end": 116.593
+		},
+		{
+			"index": 269,
+			"word": "than",
+			"start": 116.593,
+			"end": 116.693
+		},
+		{
+			"index": 270,
+			"word": "a",
+			"start": 116.693,
+			"end": 116.793
+		},
+		{
+			"index": 271,
+			"word": "short",
+			"start": 116.793,
+			"end": 117.068
+		},
+		{
+			"index": 272,
+			"word": "one.",
+			"start": 117.068,
+			"end": 117.818
+		},
+		{
+			"index": 273,
+			"word": "This",
+			"start": 117.818,
+			"end": 118.055
+		},
+		{
+			"index": 274,
+			"word": "is",
+			"start": 118.055,
+			"end": 118.205
+		},
+		{
+			"index": 275,
+			"word": "the",
+			"start": 118.205,
+			"end": 118.305
+		},
+		{
+			"index": 276,
+			"word": "number",
+			"start": 118.305,
+			"end": 118.63
+		},
+		{
+			"index": 277,
+			"word": "the",
+			"start": 118.63,
+			"end": 118.73
+		},
+		{
+			"index": 278,
+			"word": "trainer",
+			"start": 118.73,
+			"end": 119.13
+		},
+		{
+			"index": 279,
+			"word": "logs.",
+			"start": 119.13,
+			"end": 120.143
+		},
+		{
+			"index": 280,
+			"word": "Our",
+			"start": 120.143,
+			"end": 120.367
+		},
+		{
+			"index": 281,
+			"word": "run",
+			"start": 120.367,
+			"end": 120.617
+		},
+		{
+			"index": 282,
+			"word": "on",
+			"start": 120.617,
+			"end": 120.718
+		},
+		{
+			"index": 283,
+			"word": "the",
+			"start": 120.718,
+			"end": 120.805
+		},
+		{
+			"index": 284,
+			"word": "hands-on",
+			"start": 120.805,
+			"end": 121.33
+		},
+		{
+			"index": 285,
+			"word": "page",
+			"start": 121.33,
+			"end": 121.943
+		},
+		{
+			"index": 286,
+			"word": "ends",
+			"start": 121.943,
+			"end": 122.28
+		},
+		{
+			"index": 287,
+			"word": "at",
+			"start": 122.28,
+			"end": 122.367
+		},
+		{
+			"index": 288,
+			"word": "about",
+			"start": 122.367,
+			"end": 122.693
+		},
+		{
+			"index": 289,
+			"word": "0.18,",
+			"start": 122.693,
+			"end": 124.13
+		},
+		{
+			"index": 290,
+			"word": "which",
+			"start": 124.13,
+			"end": 124.33
+		},
+		{
+			"index": 291,
+			"word": "means",
+			"start": 124.33,
+			"end": 124.655
+		},
+		{
+			"index": 292,
+			"word": "the",
+			"start": 124.655,
+			"end": 124.755
+		},
+		{
+			"index": 293,
+			"word": "model",
+			"start": 124.755,
+			"end": 125.13
+		},
+		{
+			"index": 294,
+			"word": "gives",
+			"start": 125.13,
+			"end": 125.405
+		},
+		{
+			"index": 295,
+			"word": "the",
+			"start": 125.405,
+			"end": 125.505
+		},
+		{
+			"index": 296,
+			"word": "teacher's",
+			"start": 125.505,
+			"end": 126.093
+		},
+		{
+			"index": 297,
+			"word": "tokens",
+			"start": 126.093,
+			"end": 126.468
+		},
+		{
+			"index": 298,
+			"word": "a",
+			"start": 126.468,
+			"end": 126.53
+		},
+		{
+			"index": 299,
+			"word": "probability",
+			"start": 126.53,
+			"end": 127.23
+		},
+		{
+			"index": 300,
+			"word": "of",
+			"start": 127.23,
+			"end": 127.343
+		},
+		{
+			"index": 301,
+			"word": "about",
+			"start": 127.343,
+			"end": 127.668
+		},
+		{
+			"index": 302,
+			"word": "0.84",
+			"start": 127.668,
+			"end": 128.855
+		},
+		{
+			"index": 303,
+			"word": "on",
+			"start": 128.855,
+			"end": 129.042
+		},
+		{
+			"index": 304,
+			"word": "average",
+			"start": 129.042,
+			"end": 129.58
+		},
+		{
+			"index": 305,
+			"word": "(\\(",
+			"start": 129.58,
+			"end": 130.618
+		},
+		{
+			"index": 306,
+			"word": "e^{-0.18}",
+			"start": 130.618,
+			"end": 133.005
+		},
+		{
+			"index": 307,
+			"word": "\\),",
+			"start": 133.5,
+			"end": 134.225
+		},
+		{
+			"index": 308,
+			"word": "a",
+			"start": 134.225,
+			"end": 134.338
+		},
+		{
+			"index": 309,
+			"word": "geometric",
+			"start": 134.338,
+			"end": 134.925
+		},
+		{
+			"index": 310,
+			"word": "mean).",
+			"start": 134.925,
+			"end": 135.75
+		}
+	],
+	"textHash": "ac37450d364ce829",
+	"wordCount": 311,
+	"source": "generated"
+}

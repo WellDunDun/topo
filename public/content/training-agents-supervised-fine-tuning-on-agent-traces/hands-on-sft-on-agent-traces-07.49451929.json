@@ -1,0 +1,761 @@
+{
+	"id": "hands-on-sft-on-agent-traces-07",
+	"title": "Try a change",
+	"text": "Try a change The settings table says we didn't compare two epochs with one. Run the training command again with one epoch, a new repo and a new run name:",
+	"code": "hf jobs uv run \\\n  --flavor a100-large \\\n  --timeout 1h \\\n  -s HF_TOKEN \\\n  scripts/unit2/train_sft.py \\\n  --dataset <you>/mbpp-teacher-traces \\\n  --push-to <you>/qwen3-1.7b-sft-1-epoch \\\n  --trackio-space-id <you>/training-agents-course-trackio \\\n  --run-name sft-1-epoch \\\n  --epochs 1",
+	"contentHash": "eb2b634928eca811",
+	"wordTimings": [
+		{
+			"word": "Try",
+			"start": 0.35,
+			"end": 0.588,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "a",
+			"start": 0.588,
+			"end": 0.688,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "change",
+			"start": 0.688,
+			"end": 1.6,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "The",
+			"start": 2.07,
+			"end": 2.183,
+			"paragraphBreak": true
+		},
+		{
+			"word": "settings",
+			"start": 2.183,
+			"end": 2.595
+		},
+		{
+			"word": "table",
+			"start": 2.595,
+			"end": 3.02
+		},
+		{
+			"word": "says",
+			"start": 3.02,
+			"end": 3.245
+		},
+		{
+			"word": "we",
+			"start": 3.245,
+			"end": 3.37
+		},
+		{
+			"word": "didn't",
+			"start": 3.37,
+			"end": 3.595
+		},
+		{
+			"word": "compare",
+			"start": 3.595,
+			"end": 3.995
+		},
+		{
+			"word": "two",
+			"start": 3.995,
+			"end": 4.245
+		},
+		{
+			"word": "epochs",
+			"start": 4.245,
+			"end": 4.633
+		},
+		{
+			"word": "with",
+			"start": 4.633,
+			"end": 4.795
+		},
+		{
+			"word": "one.",
+			"start": 4.795,
+			"end": 5.72
+		},
+		{
+			"word": "Run",
+			"start": 5.72,
+			"end": 5.983
+		},
+		{
+			"word": "the",
+			"start": 5.983,
+			"end": 6.07
+		},
+		{
+			"word": "training",
+			"start": 6.07,
+			"end": 6.47
+		},
+		{
+			"word": "command",
+			"start": 6.47,
+			"end": 6.833
+		},
+		{
+			"word": "again",
+			"start": 6.833,
+			"end": 7.145
+		},
+		{
+			"word": "with",
+			"start": 7.145,
+			"end": 7.32
+		},
+		{
+			"word": "one",
+			"start": 7.32,
+			"end": 7.52
+		},
+		{
+			"word": "epoch,",
+			"start": 7.52,
+			"end": 8.22
+		},
+		{
+			"word": "a",
+			"start": 8.22,
+			"end": 8.333
+		},
+		{
+			"word": "new",
+			"start": 8.333,
+			"end": 8.52
+		},
+		{
+			"word": "repo",
+			"start": 8.52,
+			"end": 9.058
+		},
+		{
+			"word": "and",
+			"start": 9.058,
+			"end": 9.183
+		},
+		{
+			"word": "a",
+			"start": 9.183,
+			"end": 9.245
+		},
+		{
+			"word": "new",
+			"start": 9.245,
+			"end": 9.42
+		},
+		{
+			"word": "run",
+			"start": 9.42,
+			"end": 9.633
+		},
+		{
+			"word": "name:",
+			"start": 9.633,
+			"end": 10.37
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-hf-jobs-uv-run-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "hf",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "jobs",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "uv",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "run",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\\",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-flavor-a100-large-1": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "  ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--flavor",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "a100-large",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\\",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-timeout-1h-2": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "  ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--timeout",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "1h",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\\",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-s-hf-token-3": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "  ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "-s",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "HF_TOKEN",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\\",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-scripts-unit2-train-sft--4": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "  ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "scripts/unit2/train_sft.py",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\\",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-dataset-you-mbpp-teacher-5": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "  ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--dataset",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "<",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "yo",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "u",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": ">",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "/mbpp-teacher-traces",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\\",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-push-to-you-qwen3-1-7b-s-6": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "  ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--push-to",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "<",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "yo",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "u",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": ">",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "/qwen3-1.7b-sft-1-epoch",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\\",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-trackio-space-id-you-tra-7": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "  ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--trackio-space-id",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "<",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "yo",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "u",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": ">",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "/training-agents-course-trackio",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\\",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-run-name-sft-1-epoch-8": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "  ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--run-name",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "sft-1-epoch",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\\",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-epochs-1-9": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "  ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--epochs",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "1",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-hf-jobs-uv-run-0",
+					"auto-flavor-a100-large-1",
+					"auto-timeout-1h-2",
+					"auto-s-hf-token-3",
+					"auto-scripts-unit2-train-sft--4",
+					"auto-dataset-you-mbpp-teacher-5",
+					"auto-push-to-you-qwen3-1-7b-s-6",
+					"auto-trackio-space-id-you-tra-7",
+					"auto-run-name-sft-1-epoch-8",
+					"auto-epochs-1-9"
+				],
+				"state": {
+					"auto-hf-jobs-uv-run-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-flavor-a100-large-1": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-timeout-1h-2": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-s-hf-token-3": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-scripts-unit2-train-sft--4": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-dataset-you-mbpp-teacher-5": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-push-to-you-qwen3-1-7b-s-6": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-trackio-space-id-you-tra-7": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-run-name-sft-1-epoch-8": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-epochs-1-9": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 30
+	},
+	"groupId": "hands-on-sft-on-agent-traces",
+	"groupTitle": "Hands-on: SFT on agent traces",
+	"isFirstInGroup": false,
+	"audioFile": "hands-on-sft-on-agent-traces-07.12ddc38d.webm"
+}

@@ -1,0 +1,469 @@
+{
+	"wordTimings": [
+		{
+			"index": 0,
+			"word": "The",
+			"start": 0.25,
+			"end": 0.325
+		},
+		{
+			"index": 1,
+			"word": "course",
+			"start": 0.325,
+			"end": 0.625
+		},
+		{
+			"index": 2,
+			"word": "scripts",
+			"start": 0.625,
+			"end": 1.063
+		},
+		{
+			"index": 3,
+			"word": "run",
+			"start": 1.063,
+			"end": 1.375
+		},
+		{
+			"index": 4,
+			"word": "with",
+			"start": 1.375,
+			"end": 1.563
+		},
+		{
+			"index": 5,
+			"word": "hf jobs uv run,",
+			"start": 1.563,
+			"end": 3.713
+		},
+		{
+			"index": 6,
+			"word": "a",
+			"start": 3.713,
+			"end": 3.825
+		},
+		{
+			"index": 7,
+			"word": "variant",
+			"start": 3.825,
+			"end": 4.3
+		},
+		{
+			"index": 8,
+			"word": "that",
+			"start": 4.3,
+			"end": 4.475
+		},
+		{
+			"index": 9,
+			"word": "runs",
+			"start": 4.475,
+			"end": 4.713
+		},
+		{
+			"index": 10,
+			"word": "a",
+			"start": 4.713,
+			"end": 4.788
+		},
+		{
+			"index": 11,
+			"word": "Python",
+			"start": 4.788,
+			"end": 5.3
+		},
+		{
+			"index": 12,
+			"word": "script",
+			"start": 5.3,
+			"end": 6
+		},
+		{
+			"index": 13,
+			"word": "and",
+			"start": 6,
+			"end": 6.138
+		},
+		{
+			"index": 14,
+			"word": "installs",
+			"start": 6.138,
+			"end": 6.725
+		},
+		{
+			"index": 15,
+			"word": "the",
+			"start": 6.725,
+			"end": 6.825
+		},
+		{
+			"index": 16,
+			"word": "dependencies",
+			"start": 6.825,
+			"end": 7.575
+		},
+		{
+			"index": 17,
+			"word": "listed",
+			"start": 7.575,
+			"end": 7.925
+		},
+		{
+			"index": 18,
+			"word": "at",
+			"start": 7.925,
+			"end": 8.012
+		},
+		{
+			"index": 19,
+			"word": "the",
+			"start": 8.012,
+			"end": 8.113
+		},
+		{
+			"index": 20,
+			"word": "top",
+			"start": 8.113,
+			"end": 8.388
+		},
+		{
+			"index": 21,
+			"word": "of",
+			"start": 8.388,
+			"end": 8.463
+		},
+		{
+			"index": 22,
+			"word": "the",
+			"start": 8.463,
+			"end": 8.563
+		},
+		{
+			"index": 23,
+			"word": "file.",
+			"start": 8.563,
+			"end": 9.588
+		},
+		{
+			"index": 24,
+			"word": "You'll",
+			"start": 9.588,
+			"end": 9.775
+		},
+		{
+			"index": 25,
+			"word": "use",
+			"start": 9.775,
+			"end": 10.025
+		},
+		{
+			"index": 26,
+			"word": "it",
+			"start": 10.025,
+			"end": 10.15
+		},
+		{
+			"index": 27,
+			"word": "for",
+			"start": 10.15,
+			"end": 10.263
+		},
+		{
+			"index": 28,
+			"word": "the",
+			"start": 10.263,
+			"end": 10.363
+		},
+		{
+			"index": 29,
+			"word": "first",
+			"start": 10.363,
+			"end": 10.675
+		},
+		{
+			"index": 30,
+			"word": "time",
+			"start": 10.675,
+			"end": 10.988
+		},
+		{
+			"index": 31,
+			"word": "in",
+			"start": 10.988,
+			"end": 11.075
+		},
+		{
+			"index": 32,
+			"word": "Unit",
+			"start": 11.075,
+			"end": 11.325
+		},
+		{
+			"index": 33,
+			"word": "1.",
+			"start": 11.325,
+			"end": 12.075
+		},
+		{
+			"index": 34,
+			"word": "4.",
+			"start": 12.595,
+			"end": 13.033
+		},
+		{
+			"index": 35,
+			"word": "See",
+			"start": 13.033,
+			"end": 13.158
+		},
+		{
+			"index": 36,
+			"word": "a",
+			"start": 13.158,
+			"end": 13.22
+		},
+		{
+			"index": 37,
+			"word": "curve",
+			"start": 13.22,
+			"end": 13.508
+		},
+		{
+			"index": 38,
+			"word": "in",
+			"start": 13.508,
+			"end": 13.595
+		},
+		{
+			"index": 39,
+			"word": "Trackio",
+			"start": 13.595,
+			"end": 14.395
+		},
+		{
+			"index": 40,
+			"word": "Save",
+			"start": 15.09,
+			"end": 15.39
+		},
+		{
+			"index": 41,
+			"word": "this",
+			"start": 15.39,
+			"end": 15.603
+		},
+		{
+			"index": 42,
+			"word": "script",
+			"start": 15.603,
+			"end": 16.015
+		},
+		{
+			"index": 43,
+			"word": "as",
+			"start": 16.015,
+			"end": 16.165
+		},
+		{
+			"index": 44,
+			"word": "first_run.py,",
+			"start": 16.165,
+			"end": 17.665
+		},
+		{
+			"index": 45,
+			"word": "anywhere",
+			"start": 17.665,
+			"end": 18.015
+		},
+		{
+			"index": 46,
+			"word": "you",
+			"start": 18.015,
+			"end": 18.165
+		},
+		{
+			"index": 47,
+			"word": "like,",
+			"start": 18.165,
+			"end": 18.59
+		},
+		{
+			"index": 48,
+			"word": "for",
+			"start": 18.59,
+			"end": 18.703
+		},
+		{
+			"index": 49,
+			"word": "example",
+			"start": 18.703,
+			"end": 19.19
+		},
+		{
+			"index": 50,
+			"word": "the",
+			"start": 19.19,
+			"end": 19.29
+		},
+		{
+			"index": 51,
+			"word": "repo",
+			"start": 19.29,
+			"end": 19.69
+		},
+		{
+			"index": 52,
+			"word": "root.",
+			"start": 19.69,
+			"end": 20.415
+		},
+		{
+			"index": 53,
+			"word": "It",
+			"start": 20.415,
+			"end": 20.528
+		},
+		{
+			"index": 54,
+			"word": "doesn't",
+			"start": 20.528,
+			"end": 20.79
+		},
+		{
+			"index": 55,
+			"word": "train",
+			"start": 20.79,
+			"end": 21.065
+		},
+		{
+			"index": 56,
+			"word": "anything.",
+			"start": 21.065,
+			"end": 22.015
+		},
+		{
+			"index": 57,
+			"word": "It",
+			"start": 22.015,
+			"end": 22.19
+		},
+		{
+			"index": 58,
+			"word": "logs",
+			"start": 22.19,
+			"end": 22.528
+		},
+		{
+			"index": 59,
+			"word": "a",
+			"start": 22.528,
+			"end": 22.627
+		},
+		{
+			"index": 60,
+			"word": "made-up",
+			"start": 22.627,
+			"end": 23.065
+		},
+		{
+			"index": 61,
+			"word": "loss",
+			"start": 23.065,
+			"end": 23.415
+		},
+		{
+			"index": 62,
+			"word": "that",
+			"start": 23.415,
+			"end": 23.565
+		},
+		{
+			"index": 63,
+			"word": "goes",
+			"start": 23.565,
+			"end": 23.84
+		},
+		{
+			"index": 64,
+			"word": "down,",
+			"start": 23.84,
+			"end": 24.465
+		},
+		{
+			"index": 65,
+			"word": "so",
+			"start": 24.465,
+			"end": 24.59
+		},
+		{
+			"index": 66,
+			"word": "you",
+			"start": 24.59,
+			"end": 24.69
+		},
+		{
+			"index": 67,
+			"word": "can",
+			"start": 24.69,
+			"end": 24.865
+		},
+		{
+			"index": 68,
+			"word": "see",
+			"start": 24.865,
+			"end": 25.065
+		},
+		{
+			"index": 69,
+			"word": "what",
+			"start": 25.065,
+			"end": 25.203
+		},
+		{
+			"index": 70,
+			"word": "a",
+			"start": 25.203,
+			"end": 25.278
+		},
+		{
+			"index": 71,
+			"word": "training",
+			"start": 25.278,
+			"end": 25.74
+		},
+		{
+			"index": 72,
+			"word": "curve",
+			"start": 25.74,
+			"end": 26.09
+		},
+		{
+			"index": 73,
+			"word": "looks",
+			"start": 26.09,
+			"end": 26.34
+		},
+		{
+			"index": 74,
+			"word": "like",
+			"start": 26.34,
+			"end": 26.528
+		},
+		{
+			"index": 75,
+			"word": "in",
+			"start": 26.528,
+			"end": 26.615
+		},
+		{
+			"index": 76,
+			"word": "Trackio:",
+			"start": 26.615,
+			"end": 27.59
+		}
+	],
+	"textHash": "2d10156df8980368",
+	"wordCount": 77,
+	"source": "generated"
+}

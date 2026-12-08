@@ -1,0 +1,1247 @@
+{
+	"id": "conclusion-01",
+	"title": "Conclusion",
+	"text": "Conclusion In this unit you learned: How to build an SFT dataset for an agent: run a stronger teacher in the same harness, and keep only the runs that pass the tests ( rejection sampling ). What a trace dataset looks like ( messages and tools ), and how the chat template turns it into tokens. Why the loss only counts the assistant turns, and how TRL finds them. That SFT raised our agent's score from 0.480 to 0.719 in one job, a gain of 0.239 with a 95% interval far above 0, and that in our evaluations it recovered from its errors less often than before training, which fits traces that almost never contained an error. Because SFT trains on someone else's runs, the student never sees its own mistakes and gets little practice at fixing them. In the next unit the student writes its own attempts, and the teacher gives its probabilities for every token of them. Go deeper SFT on agent traces (livestream): from 41:00, the SFT loss and masking written in plain PyTorch, then the training curves in Trackio. Its mask covers only the user's turns, while the course also masks the tool results OpenEnv tutorial: SFT warmup SFT Trainer docs Post-Training AI, a book by Ben Burtenshaw (O'Reilly, early release) that follows one model through SFT, preference learning and RL with TRL",
+	"code": "",
+	"resources": [
+		{
+			"label": "Original lesson",
+			"url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit2/conclusion.mdx"
+		},
+		{
+			"label": "SFT on agent traces (livestream)",
+			"url": "https://www.youtube.com/watch?v=rNgUoH7Wbv8&t=2460s"
+		},
+		{
+			"label": "OpenEnv tutorial: SFT warmup",
+			"url": "https://openenv.github.io/OpenEnv/main/tutorials/sft-warmup"
+		},
+		{
+			"label": "SFT Trainer docs",
+			"url": "https://huggingface.co/docs/trl/sft_trainer"
+		},
+		{
+			"label": "Post-Training AI",
+			"url": "https://www.oreilly.com/library/view/post-training-ai/0642572382193/"
+		}
+	],
+	"contentHash": "05a1cb665c0f98bb",
+	"wordTimings": [
+		{
+			"word": "Conclusion",
+			"start": 0.35,
+			"end": 1.25,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "In",
+			"start": 1.97,
+			"end": 2.07,
+			"paragraphBreak": true
+		},
+		{
+			"word": "this",
+			"start": 2.07,
+			"end": 2.27
+		},
+		{
+			"word": "unit",
+			"start": 2.27,
+			"end": 2.52
+		},
+		{
+			"word": "you",
+			"start": 2.52,
+			"end": 2.67
+		},
+		{
+			"word": "learned:",
+			"start": 2.67,
+			"end": 3.495
+		},
+		{
+			"word": "How",
+			"start": 3.99,
+			"end": 4.103,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "to",
+			"start": 4.103,
+			"end": 4.19
+		},
+		{
+			"word": "build",
+			"start": 4.19,
+			"end": 4.428
+		},
+		{
+			"word": "an",
+			"start": 4.428,
+			"end": 4.553
+		},
+		{
+			"word": "SFT",
+			"start": 4.553,
+			"end": 5.14
+		},
+		{
+			"word": "dataset",
+			"start": 5.14,
+			"end": 5.665
+		},
+		{
+			"word": "for",
+			"start": 5.665,
+			"end": 5.778
+		},
+		{
+			"word": "an",
+			"start": 5.778,
+			"end": 5.865
+		},
+		{
+			"word": "agent:",
+			"start": 5.865,
+			"end": 6.703
+		},
+		{
+			"word": "run",
+			"start": 6.703,
+			"end": 6.965
+		},
+		{
+			"word": "a",
+			"start": 6.965,
+			"end": 7.078
+		},
+		{
+			"word": "stronger",
+			"start": 7.078,
+			"end": 7.59
+		},
+		{
+			"word": "teacher",
+			"start": 7.59,
+			"end": 8.015,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "in",
+			"start": 8.015,
+			"end": 8.102
+		},
+		{
+			"word": "the",
+			"start": 8.102,
+			"end": 8.203
+		},
+		{
+			"word": "same",
+			"start": 8.203,
+			"end": 8.49
+		},
+		{
+			"word": "harness,",
+			"start": 8.49,
+			"end": 9.265
+		},
+		{
+			"word": "and",
+			"start": 9.265,
+			"end": 9.403
+		},
+		{
+			"word": "keep",
+			"start": 9.403,
+			"end": 9.69
+		},
+		{
+			"word": "only",
+			"start": 9.69,
+			"end": 9.99
+		},
+		{
+			"word": "the",
+			"start": 9.99,
+			"end": 10.128
+		},
+		{
+			"word": "runs",
+			"start": 10.128,
+			"end": 10.565
+		},
+		{
+			"word": "that",
+			"start": 10.565,
+			"end": 10.715
+		},
+		{
+			"word": "pass",
+			"start": 10.715,
+			"end": 11.04
+		},
+		{
+			"word": "the",
+			"start": 11.04,
+			"end": 11.14
+		},
+		{
+			"word": "tests",
+			"start": 11.14,
+			"end": 12.028
+		},
+		{
+			"word": "(",
+			"start": 12.028,
+			"end": 12.115
+		},
+		{
+			"word": "rejection",
+			"start": 12.115,
+			"end": 12.79,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "sampling",
+			"start": 12.79,
+			"end": 13.628,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": ").",
+			"start": 13.628,
+			"end": 13.715
+		},
+		{
+			"word": "What",
+			"start": 14.185,
+			"end": 14.298,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "a",
+			"start": 14.298,
+			"end": 14.398
+		},
+		{
+			"word": "trace",
+			"start": 14.398,
+			"end": 14.81,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "dataset",
+			"start": 14.81,
+			"end": 15.335,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "looks",
+			"start": 15.335,
+			"end": 15.585
+		},
+		{
+			"word": "like",
+			"start": 15.585,
+			"end": 15.998
+		},
+		{
+			"word": "(",
+			"start": 15.998,
+			"end": 16.085
+		},
+		{
+			"word": "messages",
+			"start": 16.085,
+			"end": 16.635,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "and",
+			"start": 16.635,
+			"end": 16.773
+		},
+		{
+			"word": "tools",
+			"start": 16.773,
+			"end": 17.61,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "),",
+			"start": 17.61,
+			"end": 17.71
+		},
+		{
+			"word": "and",
+			"start": 17.71,
+			"end": 17.835
+		},
+		{
+			"word": "how",
+			"start": 17.835,
+			"end": 18.023
+		},
+		{
+			"word": "the",
+			"start": 18.023,
+			"end": 18.123
+		},
+		{
+			"word": "chat",
+			"start": 18.123,
+			"end": 18.41
+		},
+		{
+			"word": "template",
+			"start": 18.41,
+			"end": 18.81
+		},
+		{
+			"word": "turns",
+			"start": 18.81,
+			"end": 19.098
+		},
+		{
+			"word": "it",
+			"start": 19.098,
+			"end": 19.173
+		},
+		{
+			"word": "into",
+			"start": 19.173,
+			"end": 19.385
+		},
+		{
+			"word": "tokens.",
+			"start": 19.385,
+			"end": 20.385
+		},
+		{
+			"word": "Why",
+			"start": 20.88,
+			"end": 21.08,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "the",
+			"start": 21.08,
+			"end": 21.205
+		},
+		{
+			"word": "loss",
+			"start": 21.205,
+			"end": 21.555
+		},
+		{
+			"word": "only",
+			"start": 21.555,
+			"end": 21.868
+		},
+		{
+			"word": "counts",
+			"start": 21.868,
+			"end": 22.193
+		},
+		{
+			"word": "the",
+			"start": 22.193,
+			"end": 22.28
+		},
+		{
+			"word": "assistant",
+			"start": 22.28,
+			"end": 22.705,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "turns,",
+			"start": 22.705,
+			"end": 23.505,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "and",
+			"start": 23.505,
+			"end": 23.63
+		},
+		{
+			"word": "how",
+			"start": 23.63,
+			"end": 23.818
+		},
+		{
+			"word": "TRL",
+			"start": 23.818,
+			"end": 24.355
+		},
+		{
+			"word": "finds",
+			"start": 24.355,
+			"end": 24.643
+		},
+		{
+			"word": "them.",
+			"start": 24.643,
+			"end": 25.28
+		},
+		{
+			"word": "That",
+			"start": 25.75,
+			"end": 25.9,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "SFT",
+			"start": 25.9,
+			"end": 26.538
+		},
+		{
+			"word": "raised",
+			"start": 26.538,
+			"end": 26.888
+		},
+		{
+			"word": "our",
+			"start": 26.888,
+			"end": 27.025
+		},
+		{
+			"word": "agent's",
+			"start": 27.025,
+			"end": 27.425
+		},
+		{
+			"word": "score",
+			"start": 27.425,
+			"end": 27.8
+		},
+		{
+			"word": "from",
+			"start": 27.8,
+			"end": 28
+		},
+		{
+			"word": "0.480",
+			"start": 28,
+			"end": 29.45
+		},
+		{
+			"word": "to",
+			"start": 29.45,
+			"end": 29.6
+		},
+		{
+			"word": "0.719",
+			"start": 29.6,
+			"end": 31.125
+		},
+		{
+			"word": "in",
+			"start": 31.125,
+			"end": 31.275
+		},
+		{
+			"word": "one",
+			"start": 31.275,
+			"end": 31.5
+		},
+		{
+			"word": "job,",
+			"start": 31.5,
+			"end": 32.338
+		},
+		{
+			"word": "a",
+			"start": 32.338,
+			"end": 32.45
+		},
+		{
+			"word": "gain",
+			"start": 32.45,
+			"end": 32.763
+		},
+		{
+			"word": "of",
+			"start": 32.763,
+			"end": 32.888
+		},
+		{
+			"word": "0.239",
+			"start": 32.888,
+			"end": 34.45
+		},
+		{
+			"word": "with",
+			"start": 34.45,
+			"end": 34.588
+		},
+		{
+			"word": "a",
+			"start": 34.588,
+			"end": 34.688
+		},
+		{
+			"word": "95%",
+			"start": 34.688,
+			"end": 35.788
+		},
+		{
+			"word": "interval",
+			"start": 35.788,
+			"end": 36.188
+		},
+		{
+			"word": "far",
+			"start": 36.188,
+			"end": 36.45
+		},
+		{
+			"word": "above",
+			"start": 36.45,
+			"end": 36.75
+		},
+		{
+			"word": "0,",
+			"start": 36.75,
+			"end": 37.713
+		},
+		{
+			"word": "and",
+			"start": 37.713,
+			"end": 37.838
+		},
+		{
+			"word": "that",
+			"start": 37.838,
+			"end": 38.025
+		},
+		{
+			"word": "in",
+			"start": 38.025,
+			"end": 38.113
+		},
+		{
+			"word": "our",
+			"start": 38.113,
+			"end": 38.25
+		},
+		{
+			"word": "evaluations",
+			"start": 38.25,
+			"end": 39.1
+		},
+		{
+			"word": "it",
+			"start": 39.1,
+			"end": 39.2
+		},
+		{
+			"word": "recovered",
+			"start": 39.2,
+			"end": 39.7,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "from",
+			"start": 39.7,
+			"end": 39.838,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "its",
+			"start": 39.838,
+			"end": 39.95,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "errors",
+			"start": 39.95,
+			"end": 40.363,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "less",
+			"start": 40.363,
+			"end": 40.663,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "often",
+			"start": 40.663,
+			"end": 41.013,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "than",
+			"start": 41.013,
+			"end": 41.113
+		},
+		{
+			"word": "before",
+			"start": 41.113,
+			"end": 41.4
+		},
+		{
+			"word": "training,",
+			"start": 41.4,
+			"end": 42.275
+		},
+		{
+			"word": "which",
+			"start": 42.275,
+			"end": 42.513
+		},
+		{
+			"word": "fits",
+			"start": 42.513,
+			"end": 42.8
+		},
+		{
+			"word": "traces",
+			"start": 42.8,
+			"end": 43.35
+		},
+		{
+			"word": "that",
+			"start": 43.35,
+			"end": 43.5
+		},
+		{
+			"word": "almost",
+			"start": 43.5,
+			"end": 43.988
+		},
+		{
+			"word": "never",
+			"start": 43.988,
+			"end": 44.375
+		},
+		{
+			"word": "contained",
+			"start": 45.295,
+			"end": 45.758
+		},
+		{
+			"word": "an",
+			"start": 45.758,
+			"end": 45.883
+		},
+		{
+			"word": "error.",
+			"start": 45.883,
+			"end": 46.72
+		},
+		{
+			"word": "Because",
+			"start": 47.19,
+			"end": 47.578,
+			"paragraphBreak": true
+		},
+		{
+			"word": "SFT",
+			"start": 47.578,
+			"end": 48.203
+		},
+		{
+			"word": "trains",
+			"start": 48.203,
+			"end": 48.578
+		},
+		{
+			"word": "on",
+			"start": 48.578,
+			"end": 48.765
+		},
+		{
+			"word": "someone",
+			"start": 48.765,
+			"end": 49.003
+		},
+		{
+			"word": "else's",
+			"start": 49.003,
+			"end": 49.39
+		},
+		{
+			"word": "runs,",
+			"start": 49.39,
+			"end": 50.14
+		},
+		{
+			"word": "the",
+			"start": 50.14,
+			"end": 50.265
+		},
+		{
+			"word": "student",
+			"start": 50.265,
+			"end": 50.665
+		},
+		{
+			"word": "never",
+			"start": 50.665,
+			"end": 51.003
+		},
+		{
+			"word": "sees",
+			"start": 51.003,
+			"end": 51.315
+		},
+		{
+			"word": "its",
+			"start": 51.315,
+			"end": 51.515
+		},
+		{
+			"word": "own",
+			"start": 51.515,
+			"end": 51.753
+		},
+		{
+			"word": "mistakes",
+			"start": 51.753,
+			"end": 52.59
+		},
+		{
+			"word": "and",
+			"start": 52.59,
+			"end": 52.74
+		},
+		{
+			"word": "gets",
+			"start": 52.74,
+			"end": 52.99
+		},
+		{
+			"word": "little",
+			"start": 52.99,
+			"end": 53.215
+		},
+		{
+			"word": "practice",
+			"start": 53.215,
+			"end": 53.777
+		},
+		{
+			"word": "at",
+			"start": 53.777,
+			"end": 53.94
+		},
+		{
+			"word": "fixing",
+			"start": 53.94,
+			"end": 54.315
+		},
+		{
+			"word": "them.",
+			"start": 54.315,
+			"end": 55.228
+		},
+		{
+			"word": "In",
+			"start": 55.228,
+			"end": 55.353
+		},
+		{
+			"word": "the",
+			"start": 55.353,
+			"end": 55.44
+		},
+		{
+			"word": "next",
+			"start": 55.44,
+			"end": 55.74
+		},
+		{
+			"word": "unit",
+			"start": 55.74,
+			"end": 56.19
+		},
+		{
+			"word": "the",
+			"start": 56.19,
+			"end": 56.302
+		},
+		{
+			"word": "student",
+			"start": 56.302,
+			"end": 56.74
+		},
+		{
+			"word": "writes",
+			"start": 56.74,
+			"end": 56.978
+		},
+		{
+			"word": "its",
+			"start": 56.978,
+			"end": 57.165
+		},
+		{
+			"word": "own",
+			"start": 57.165,
+			"end": 57.39
+		},
+		{
+			"word": "attempts,",
+			"start": 57.39,
+			"end": 58.315
+		},
+		{
+			"word": "and",
+			"start": 58.315,
+			"end": 58.427
+		},
+		{
+			"word": "the",
+			"start": 58.427,
+			"end": 58.515
+		},
+		{
+			"word": "teacher",
+			"start": 58.515,
+			"end": 58.915
+		},
+		{
+			"word": "gives",
+			"start": 58.915,
+			"end": 59.152
+		},
+		{
+			"word": "its",
+			"start": 59.152,
+			"end": 59.29
+		},
+		{
+			"word": "probabilities",
+			"start": 59.29,
+			"end": 60.065
+		},
+		{
+			"word": "for",
+			"start": 60.065,
+			"end": 60.228
+		},
+		{
+			"word": "every",
+			"start": 60.228,
+			"end": 60.565
+		},
+		{
+			"word": "token",
+			"start": 60.565,
+			"end": 60.978
+		},
+		{
+			"word": "of",
+			"start": 60.978,
+			"end": 61.49
+		},
+		{
+			"word": "them.",
+			"start": 62.21,
+			"end": 62.96
+		},
+		{
+			"word": "Go",
+			"start": 63.555,
+			"end": 63.73,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "deeper",
+			"start": 63.73,
+			"end": 64.33,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "SFT",
+			"start": 65.1,
+			"end": 65.675,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "on",
+			"start": 65.675,
+			"end": 65.863
+		},
+		{
+			"word": "agent",
+			"start": 65.863,
+			"end": 66.2
+		},
+		{
+			"word": "traces",
+			"start": 66.2,
+			"end": 66.8
+		},
+		{
+			"word": "(livestream):",
+			"start": 66.8,
+			"end": 67.875
+		},
+		{
+			"word": "from",
+			"start": 67.875,
+			"end": 68.088
+		},
+		{
+			"word": "41:00,",
+			"start": 68.088,
+			"end": 69.95
+		},
+		{
+			"word": "the",
+			"start": 69.95,
+			"end": 70.1
+		},
+		{
+			"word": "SFT",
+			"start": 70.1,
+			"end": 70.688
+		},
+		{
+			"word": "loss",
+			"start": 70.688,
+			"end": 71.1
+		},
+		{
+			"word": "and",
+			"start": 71.1,
+			"end": 71.225
+		},
+		{
+			"word": "masking",
+			"start": 71.225,
+			"end": 71.713
+		},
+		{
+			"word": "written",
+			"start": 71.713,
+			"end": 72.025
+		},
+		{
+			"word": "in",
+			"start": 72.025,
+			"end": 72.175
+		},
+		{
+			"word": "plain",
+			"start": 72.175,
+			"end": 72.5
+		},
+		{
+			"word": "PyTorch,",
+			"start": 72.5,
+			"end": 73.525
+		},
+		{
+			"word": "then",
+			"start": 73.525,
+			"end": 73.688
+		},
+		{
+			"word": "the",
+			"start": 73.688,
+			"end": 73.775
+		},
+		{
+			"word": "training",
+			"start": 73.775,
+			"end": 74.188
+		},
+		{
+			"word": "curves",
+			"start": 74.188,
+			"end": 74.625
+		},
+		{
+			"word": "in",
+			"start": 74.625,
+			"end": 74.75
+		},
+		{
+			"word": "Trackio.",
+			"start": 74.75,
+			"end": 75.875
+		},
+		{
+			"word": "Its",
+			"start": 75.875,
+			"end": 76.125
+		},
+		{
+			"word": "mask",
+			"start": 76.125,
+			"end": 76.55
+		},
+		{
+			"word": "covers",
+			"start": 76.55,
+			"end": 76.938
+		},
+		{
+			"word": "only",
+			"start": 76.938,
+			"end": 77.25
+		},
+		{
+			"word": "the",
+			"start": 77.25,
+			"end": 77.35
+		},
+		{
+			"word": "user's",
+			"start": 77.35,
+			"end": 77.725
+		},
+		{
+			"word": "turns,",
+			"start": 77.725,
+			"end": 78.425
+		},
+		{
+			"word": "while",
+			"start": 78.425,
+			"end": 78.613
+		},
+		{
+			"word": "the",
+			"start": 78.613,
+			"end": 78.7
+		},
+		{
+			"word": "course",
+			"start": 78.7,
+			"end": 79.025
+		},
+		{
+			"word": "also",
+			"start": 79.025,
+			"end": 79.4
+		},
+		{
+			"word": "masks",
+			"start": 79.4,
+			"end": 79.85
+		},
+		{
+			"word": "the",
+			"start": 79.85,
+			"end": 79.963
+		},
+		{
+			"word": "tool",
+			"start": 79.963,
+			"end": 80.3
+		},
+		{
+			"word": "results",
+			"start": 80.3,
+			"end": 81.175
+		},
+		{
+			"word": "OpenEnv",
+			"start": 81.77,
+			"end": 82.245,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "tutorial:",
+			"start": 82.245,
+			"end": 83.095
+		},
+		{
+			"word": "SFT",
+			"start": 83.095,
+			"end": 83.62
+		},
+		{
+			"word": "warmup",
+			"start": 83.62,
+			"end": 84.22
+		},
+		{
+			"word": "SFT",
+			"start": 84.865,
+			"end": 85.365,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Trainer",
+			"start": 85.365,
+			"end": 85.74
+		},
+		{
+			"word": "docs",
+			"start": 85.74,
+			"end": 86.365
+		},
+		{
+			"word": "Post-Training",
+			"start": 86.985,
+			"end": 87.648,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "AI,",
+			"start": 87.648,
+			"end": 88.335
+		},
+		{
+			"word": "a",
+			"start": 88.335,
+			"end": 88.41
+		},
+		{
+			"word": "book",
+			"start": 88.41,
+			"end": 88.635
+		},
+		{
+			"word": "by",
+			"start": 88.635,
+			"end": 88.785
+		},
+		{
+			"word": "Ben",
+			"start": 88.785,
+			"end": 89.01
+		},
+		{
+			"word": "Burtenshaw",
+			"start": 89.01,
+			"end": 89.61
+		},
+		{
+			"word": "(O'Reilly,",
+			"start": 89.61,
+			"end": 90.385
+		},
+		{
+			"word": "early",
+			"start": 90.385,
+			"end": 90.71
+		},
+		{
+			"word": "release)",
+			"start": 90.71,
+			"end": 91.535
+		},
+		{
+			"word": "that",
+			"start": 91.535,
+			"end": 91.685
+		},
+		{
+			"word": "follows",
+			"start": 91.685,
+			"end": 92.073
+		},
+		{
+			"word": "one",
+			"start": 92.073,
+			"end": 92.31
+		},
+		{
+			"word": "model",
+			"start": 92.31,
+			"end": 92.66
+		},
+		{
+			"word": "through",
+			"start": 92.66,
+			"end": 92.898
+		},
+		{
+			"word": "SFT,",
+			"start": 92.898,
+			"end": 93.91
+		},
+		{
+			"word": "preference",
+			"start": 93.91,
+			"end": 94.335
+		},
+		{
+			"word": "learning",
+			"start": 94.335,
+			"end": 94.798
+		},
+		{
+			"word": "and",
+			"start": 94.798,
+			"end": 94.973
+		},
+		{
+			"word": "RL",
+			"start": 94.973,
+			"end": 95.46
+		},
+		{
+			"word": "with",
+			"start": 95.46,
+			"end": 95.648
+		},
+		{
+			"word": "TRL",
+			"start": 95.648,
+			"end": 96.535
+		}
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 227
+	},
+	"groupId": "conclusion",
+	"groupTitle": "Conclusion",
+	"isFirstInGroup": true,
+	"audioFile": "conclusion-01.32ec5b28.webm"
+}

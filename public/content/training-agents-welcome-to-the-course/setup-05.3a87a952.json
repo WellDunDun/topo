@@ -1,0 +1,190 @@
+{
+	"id": "setup-05",
+	"title": "3. Run your first job (Part 2)",
+	"text": "The command prints the job ID and a link to the job page, then streams the logs. After a short wait you should see:",
+	"code": "Hello from HF Jobs",
+	"contentHash": "19e80c8cddb03815",
+	"wordTimings": [
+		{
+			"word": "The",
+			"start": 0.25,
+			"end": 0.325
+		},
+		{
+			"word": "command",
+			"start": 0.325,
+			"end": 0.813
+		},
+		{
+			"word": "prints",
+			"start": 0.813,
+			"end": 1.1
+		},
+		{
+			"word": "the",
+			"start": 1.1,
+			"end": 1.213
+		},
+		{
+			"word": "job",
+			"start": 1.213,
+			"end": 1.538
+		},
+		{
+			"word": "ID",
+			"start": 1.538,
+			"end": 1.975
+		},
+		{
+			"word": "and",
+			"start": 1.975,
+			"end": 2.088
+		},
+		{
+			"word": "a",
+			"start": 2.088,
+			"end": 2.15
+		},
+		{
+			"word": "link",
+			"start": 2.15,
+			"end": 2.375
+		},
+		{
+			"word": "to",
+			"start": 2.375,
+			"end": 2.463
+		},
+		{
+			"word": "the",
+			"start": 2.463,
+			"end": 2.55
+		},
+		{
+			"word": "job",
+			"start": 2.55,
+			"end": 2.825
+		},
+		{
+			"word": "page,",
+			"start": 2.825,
+			"end": 3.5
+		},
+		{
+			"word": "then",
+			"start": 3.5,
+			"end": 3.725
+		},
+		{
+			"word": "streams",
+			"start": 3.725,
+			"end": 4.125
+		},
+		{
+			"word": "the",
+			"start": 4.125,
+			"end": 4.225
+		},
+		{
+			"word": "logs.",
+			"start": 4.225,
+			"end": 5.263
+		},
+		{
+			"word": "After",
+			"start": 5.263,
+			"end": 5.538
+		},
+		{
+			"word": "a",
+			"start": 5.538,
+			"end": 5.638
+		},
+		{
+			"word": "short",
+			"start": 5.638,
+			"end": 5.95
+		},
+		{
+			"word": "wait",
+			"start": 5.95,
+			"end": 6.225
+		},
+		{
+			"word": "you",
+			"start": 6.225,
+			"end": 6.35
+		},
+		{
+			"word": "should",
+			"start": 6.35,
+			"end": 6.563
+		},
+		{
+			"word": "see:",
+			"start": 6.563,
+			"end": 7.25
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-hello-from-hf-jobs-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Hello from HF Jobs",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-hello-from-hf-jobs-0"
+				],
+				"state": {
+					"auto-hello-from-hf-jobs-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 24
+	},
+	"groupId": "setup",
+	"groupTitle": "Setup",
+	"isFirstInGroup": false,
+	"audioFile": "setup-05.49162ec3.webm"
+}

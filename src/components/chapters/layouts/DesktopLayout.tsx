@@ -11,6 +11,7 @@ import { responsiveSettingsAtom } from "@/atoms/responsiveSettings"
 import type { AudioController } from "@/hooks/useAudioController"
 import { useClickSound } from "@/hooks/useClickSound"
 import { useDesktopLayoutScroll } from "@/hooks/useDesktopLayoutScroll"
+import { homeSearchForChapter } from "@/lib/content/catalog"
 import { FooterLinks } from "../../FooterLinks"
 import { CompletionRingPortal } from "../../narrated/CompletionRingPortal"
 import { PulsingDotGrid } from "../backgrounds/PulsingDotGrid"
@@ -170,7 +171,7 @@ export function DesktopLayout({
 	const handleGoHome = useCallback(() => {
 		clickAnd(() => {
 			setLastChapter(chapter)
-			navigate({ to: "/" })
+			navigate({ to: "/", search: homeSearchForChapter(chapter) })
 		})
 	}, [clickAnd, navigate, setLastChapter, chapter])
 

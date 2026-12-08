@@ -1,0 +1,260 @@
+{
+	"id": "onboarding-04",
+	"title": "Getting help",
+	"text": "Getting help When a job fails: the Troubleshooting page lists common problems with jobs and how to fix them. Discord: the #courses channel of the Hugging Face Discord Course content bugs: open an issue in the course repository.",
+	"code": "",
+	"resources": [
+		{
+			"label": "Troubleshooting",
+			"url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit0/troubleshooting.mdx"
+		},
+		{
+			"label": "Hugging Face Discord",
+			"url": "https://discord.gg/huggingface"
+		},
+		{
+			"label": "course repository",
+			"url": "https://github.com/huggingface/training-agents-course/issues"
+		}
+	],
+	"contentHash": "a9bb5158a24be326",
+	"wordTimings": [
+		{
+			"word": "Getting",
+			"start": 0.375,
+			"end": 0.7,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "help",
+			"start": 0.7,
+			"end": 1.25,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "When",
+			"start": 1.92,
+			"end": 2.032,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "a",
+			"start": 2.032,
+			"end": 2.133,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "job",
+			"start": 2.133,
+			"end": 2.47,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "fails:",
+			"start": 2.47,
+			"end": 3.345,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "the",
+			"start": 3.345,
+			"end": 3.445
+		},
+		{
+			"word": "Troubleshooting",
+			"start": 3.445,
+			"end": 4.02
+		},
+		{
+			"word": "page",
+			"start": 4.02,
+			"end": 4.42
+		},
+		{
+			"word": "lists",
+			"start": 4.42,
+			"end": 4.733
+		},
+		{
+			"word": "common",
+			"start": 4.733,
+			"end": 5.12
+		},
+		{
+			"word": "problems",
+			"start": 5.12,
+			"end": 5.608
+		},
+		{
+			"word": "with",
+			"start": 5.608,
+			"end": 5.783
+		},
+		{
+			"word": "jobs",
+			"start": 5.783,
+			"end": 6.395
+		},
+		{
+			"word": "and",
+			"start": 6.395,
+			"end": 6.545
+		},
+		{
+			"word": "how",
+			"start": 6.545,
+			"end": 6.683
+		},
+		{
+			"word": "to",
+			"start": 6.683,
+			"end": 6.77
+		},
+		{
+			"word": "fix",
+			"start": 6.77,
+			"end": 7.045
+		},
+		{
+			"word": "them.",
+			"start": 7.045,
+			"end": 7.72
+		},
+		{
+			"word": "Discord:",
+			"start": 8.215,
+			"end": 8.89,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "the",
+			"start": 8.89,
+			"end": 8.99
+		},
+		{
+			"word": "#courses",
+			"start": 8.99,
+			"end": 9.478,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "channel",
+			"start": 9.478,
+			"end": 9.828
+		},
+		{
+			"word": "of",
+			"start": 9.828,
+			"end": 9.903
+		},
+		{
+			"word": "the",
+			"start": 9.903,
+			"end": 9.99
+		},
+		{
+			"word": "Hugging",
+			"start": 9.99,
+			"end": 10.34
+		},
+		{
+			"word": "Face",
+			"start": 10.34,
+			"end": 10.64
+		},
+		{
+			"word": "Discord",
+			"start": 10.64,
+			"end": 11.365
+		},
+		{
+			"word": "Course",
+			"start": 11.985,
+			"end": 12.285,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "content",
+			"start": 12.285,
+			"end": 12.76,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "bugs:",
+			"start": 12.76,
+			"end": 13.522,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "open",
+			"start": 13.522,
+			"end": 13.823
+		},
+		{
+			"word": "an",
+			"start": 13.823,
+			"end": 13.91
+		},
+		{
+			"word": "issue",
+			"start": 13.91,
+			"end": 14.31
+		},
+		{
+			"word": "in",
+			"start": 14.31,
+			"end": 14.397
+		},
+		{
+			"word": "the",
+			"start": 14.397,
+			"end": 14.485
+		},
+		{
+			"word": "course",
+			"start": 14.485,
+			"end": 14.785
+		},
+		{
+			"word": "repository.",
+			"start": 14.785,
+			"end": 15.935
+		}
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 38
+	},
+	"groupId": "onboarding",
+	"groupTitle": "Onboarding",
+	"isFirstInGroup": false,
+	"audioFile": "onboarding-04.fc65bc8f.webm"
+}

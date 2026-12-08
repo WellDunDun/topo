@@ -1,0 +1,523 @@
+{
+	"wordTimings": [
+		{
+			"index": 0,
+			"word": "Go",
+			"start": 0.375,
+			"end": 0.55
+		},
+		{
+			"index": 1,
+			"word": "deeper",
+			"start": 0.55,
+			"end": 1.15
+		},
+		{
+			"index": 2,
+			"word": "A",
+			"start": 1.92,
+			"end": 1.995
+		},
+		{
+			"index": 3,
+			"word": "curriculum",
+			"start": 1.995,
+			"end": 2.52
+		},
+		{
+			"index": 4,
+			"word": "for",
+			"start": 2.52,
+			"end": 2.645
+		},
+		{
+			"index": 5,
+			"word": "post-training",
+			"start": 2.645,
+			"end": 3.295
+		},
+		{
+			"index": 6,
+			"word": "agents,",
+			"start": 3.295,
+			"end": 4.07
+		},
+		{
+			"index": 7,
+			"word": "the",
+			"start": 4.07,
+			"end": 4.17
+		},
+		{
+			"index": 8,
+			"word": "blog",
+			"start": 4.17,
+			"end": 4.545
+		},
+		{
+			"index": 9,
+			"word": "post",
+			"start": 4.545,
+			"end": 4.858
+		},
+		{
+			"index": 10,
+			"word": "this",
+			"start": 4.858,
+			"end": 5.02
+		},
+		{
+			"index": 11,
+			"word": "course",
+			"start": 5.02,
+			"end": 5.345
+		},
+		{
+			"index": 12,
+			"word": "grew",
+			"start": 5.345,
+			"end": 5.595
+		},
+		{
+			"index": 13,
+			"word": "from",
+			"start": 5.595,
+			"end": 6.12
+		},
+		{
+			"index": 14,
+			"word": "Train",
+			"start": 6.74,
+			"end": 6.953
+		},
+		{
+			"index": 15,
+			"word": "the",
+			"start": 6.953,
+			"end": 7.065
+		},
+		{
+			"index": 16,
+			"word": "agent,",
+			"start": 7.065,
+			"end": 7.715
+		},
+		{
+			"index": 17,
+			"word": "not",
+			"start": 7.715,
+			"end": 7.915
+		},
+		{
+			"index": 18,
+			"word": "just",
+			"start": 7.915,
+			"end": 8.078
+		},
+		{
+			"index": 19,
+			"word": "the",
+			"start": 8.078,
+			"end": 8.165
+		},
+		{
+			"index": 20,
+			"word": "model",
+			"start": 8.165,
+			"end": 8.528
+		},
+		{
+			"index": 21,
+			"word": "(talk",
+			"start": 8.528,
+			"end": 8.815
+		},
+		{
+			"index": 22,
+			"word": "slides)",
+			"start": 8.815,
+			"end": 9.715
+		},
+		{
+			"index": 23,
+			"word": "LLM",
+			"start": 10.235,
+			"end": 10.81
+		},
+		{
+			"index": 24,
+			"word": "Evaluation",
+			"start": 10.81,
+			"end": 11.46
+		},
+		{
+			"index": 25,
+			"word": "Guidebook,",
+			"start": 11.46,
+			"end": 12.285
+		},
+		{
+			"index": 26,
+			"word": "Hugging",
+			"start": 12.285,
+			"end": 12.635
+		},
+		{
+			"index": 27,
+			"word": "Face's",
+			"start": 12.635,
+			"end": 13.085
+		},
+		{
+			"index": 28,
+			"word": "guide",
+			"start": 13.085,
+			"end": 13.435
+		},
+		{
+			"index": 29,
+			"word": "to",
+			"start": 13.435,
+			"end": 13.585
+		},
+		{
+			"index": 30,
+			"word": "evaluating",
+			"start": 13.585,
+			"end": 14.273
+		},
+		{
+			"index": 31,
+			"word": "LLMs,",
+			"start": 14.273,
+			"end": 15.31
+		},
+		{
+			"index": 32,
+			"word": "by",
+			"start": 15.31,
+			"end": 15.498
+		},
+		{
+			"index": 33,
+			"word": "Clémentine",
+			"start": 15.498,
+			"end": 16.223
+		},
+		{
+			"index": 34,
+			"word": "Fourrier",
+			"start": 16.223,
+			"end": 16.873
+		},
+		{
+			"index": 35,
+			"word": "(GitHub)",
+			"start": 16.873,
+			"end": 17.86
+		},
+		{
+			"index": 36,
+			"word": "Evaluation,",
+			"start": 18.355,
+			"end": 19.455
+		},
+		{
+			"index": 37,
+			"word": "the",
+			"start": 19.455,
+			"end": 19.605
+		},
+		{
+			"index": 38,
+			"word": "evaluation",
+			"start": 19.605,
+			"end": 20.255
+		},
+		{
+			"index": 39,
+			"word": "chapter",
+			"start": 20.255,
+			"end": 20.68
+		},
+		{
+			"index": 40,
+			"word": "of",
+			"start": 20.68,
+			"end": 20.83
+		},
+		{
+			"index": 41,
+			"word": "Nathan",
+			"start": 20.83,
+			"end": 21.23
+		},
+		{
+			"index": 42,
+			"word": "Lambert's",
+			"start": 21.23,
+			"end": 21.792
+		},
+		{
+			"index": 43,
+			"word": "RLHF",
+			"start": 21.792,
+			"end": 22.48
+		},
+		{
+			"index": 44,
+			"word": "book",
+			"start": 22.48,
+			"end": 23.005
+		},
+		{
+			"index": 45,
+			"word": "τ-bench,",
+			"start": 23.675,
+			"end": 24.075
+		},
+		{
+			"index": 46,
+			"word": "the",
+			"start": 24.075,
+			"end": 24.238
+		},
+		{
+			"index": 47,
+			"word": "agent",
+			"start": 24.238,
+			"end": 24.6
+		},
+		{
+			"index": 48,
+			"word": "benchmark",
+			"start": 24.6,
+			"end": 25.1
+		},
+		{
+			"index": 49,
+			"word": "paper",
+			"start": 25.1,
+			"end": 25.475
+		},
+		{
+			"index": 50,
+			"word": "that",
+			"start": 25.475,
+			"end": 25.625
+		},
+		{
+			"index": 51,
+			"word": "introduced",
+			"start": 25.625,
+			"end": 26.15
+		},
+		{
+			"index": 52,
+			"word": "pass^k,",
+			"start": 26.15,
+			"end": 27.2
+		},
+		{
+			"index": 53,
+			"word": "the",
+			"start": 27.2,
+			"end": 27.313
+		},
+		{
+			"index": 54,
+			"word": "chance",
+			"start": 27.313,
+			"end": 27.65
+		},
+		{
+			"index": 55,
+			"word": "that",
+			"start": 27.65,
+			"end": 27.775
+		},
+		{
+			"index": 56,
+			"word": "all",
+			"start": 27.775,
+			"end": 28.025
+		},
+		{
+			"index": 57,
+			"word": "k",
+			"start": 28.025,
+			"end": 28.275
+		},
+		{
+			"index": 58,
+			"word": "tries",
+			"start": 28.275,
+			"end": 28.575
+		},
+		{
+			"index": 59,
+			"word": "succeed",
+			"start": 28.575,
+			"end": 29.425
+		},
+		{
+			"index": 60,
+			"word": "(see",
+			"start": 29.425,
+			"end": 29.7
+		},
+		{
+			"index": 61,
+			"word": "pass@k",
+			"start": 29.7,
+			"end": 30.513
+		},
+		{
+			"index": 62,
+			"word": "and",
+			"start": 30.513,
+			"end": 30.65
+		},
+		{
+			"index": 63,
+			"word": "pass^k)",
+			"start": 30.65,
+			"end": 31.7
+		},
+		{
+			"index": 64,
+			"word": "Agentic",
+			"start": 32.245,
+			"end": 32.695
+		},
+		{
+			"index": 65,
+			"word": "Evaluations",
+			"start": 32.695,
+			"end": 33.47
+		},
+		{
+			"index": 66,
+			"word": "Workshop:",
+			"start": 33.47,
+			"end": 34.32
+		},
+		{
+			"index": 67,
+			"word": "from",
+			"start": 34.32,
+			"end": 34.495
+		},
+		{
+			"index": 68,
+			"word": "54:30,",
+			"start": 34.495,
+			"end": 35.945
+		},
+		{
+			"index": 69,
+			"word": "Mahesh",
+			"start": 35.945,
+			"end": 36.358
+		},
+		{
+			"index": 70,
+			"word": "Sathiamoorthy",
+			"start": 36.358,
+			"end": 37.07
+		},
+		{
+			"index": 71,
+			"word": "on",
+			"start": 37.07,
+			"end": 37.22
+		},
+		{
+			"index": 72,
+			"word": "graders,",
+			"start": 37.22,
+			"end": 38.008
+		},
+		{
+			"index": 73,
+			"word": "rubrics",
+			"start": 38.008,
+			"end": 38.52
+		},
+		{
+			"index": 74,
+			"word": "and",
+			"start": 38.52,
+			"end": 38.658
+		},
+		{
+			"index": 75,
+			"word": "pass@k",
+			"start": 38.658,
+			"end": 39.37
+		},
+		{
+			"index": 76,
+			"word": "for",
+			"start": 39.37,
+			"end": 39.495
+		},
+		{
+			"index": 77,
+			"word": "agents.",
+			"start": 39.495,
+			"end": 40.645
+		},
+		{
+			"index": 78,
+			"word": "Arvind",
+			"start": 40.645,
+			"end": 41.07
+		},
+		{
+			"index": 79,
+			"word": "Narayanan",
+			"start": 41.07,
+			"end": 41.72
+		},
+		{
+			"index": 80,
+			"word": "on",
+			"start": 41.72,
+			"end": 41.908
+		},
+		{
+			"index": 81,
+			"word": "agent",
+			"start": 41.908,
+			"end": 42.27
+		},
+		{
+			"index": 82,
+			"word": "reliability",
+			"start": 42.27,
+			"end": 43.07
+		},
+		{
+			"index": 83,
+			"word": "starts",
+			"start": 43.07,
+			"end": 43.408
+		},
+		{
+			"index": 84,
+			"word": "at",
+			"start": 43.408,
+			"end": 43.495
+		},
+		{
+			"index": 85,
+			"word": "22:20",
+			"start": 43.495,
+			"end": 45.195
+		}
+	],
+	"textHash": "81c02fb68620e700",
+	"wordCount": 86,
+	"source": "generated"
+}

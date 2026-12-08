@@ -1,0 +1,210 @@
+{
+	"id": "hands-on-sft-on-agent-traces-09",
+	"title": "Try a change (Part 3)",
+	"text": "Read the [compare] line for the pair. If its interval includes 0, the second pass over the traces isn't adding anything you can measure. We haven't run this. It costs about $0.50 to train and $0.40 to evaluate.",
+	"code": "",
+	"contentHash": "0e7d965678849ca7",
+	"wordTimings": [
+		{
+			"word": "Read",
+			"start": 0.3,
+			"end": 0.575
+		},
+		{
+			"word": "the",
+			"start": 0.575,
+			"end": 0.675
+		},
+		{
+			"word": "[compare]",
+			"start": 0.675,
+			"end": 1.4,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "line",
+			"start": 1.4,
+			"end": 1.713
+		},
+		{
+			"word": "for",
+			"start": 1.713,
+			"end": 1.813
+		},
+		{
+			"word": "the",
+			"start": 1.813,
+			"end": 1.925
+		},
+		{
+			"word": "pair.",
+			"start": 1.925,
+			"end": 2.825
+		},
+		{
+			"word": "If",
+			"start": 2.825,
+			"end": 2.975
+		},
+		{
+			"word": "its",
+			"start": 2.975,
+			"end": 3.138
+		},
+		{
+			"word": "interval",
+			"start": 3.138,
+			"end": 3.55
+		},
+		{
+			"word": "includes",
+			"start": 3.55,
+			"end": 4.037
+		},
+		{
+			"word": "0,",
+			"start": 4.037,
+			"end": 4.713
+		},
+		{
+			"word": "the",
+			"start": 4.713,
+			"end": 4.875
+		},
+		{
+			"word": "second",
+			"start": 4.875,
+			"end": 5.3
+		},
+		{
+			"word": "pass",
+			"start": 5.3,
+			"end": 5.575
+		},
+		{
+			"word": "over",
+			"start": 5.575,
+			"end": 5.763
+		},
+		{
+			"word": "the",
+			"start": 5.763,
+			"end": 5.875
+		},
+		{
+			"word": "traces",
+			"start": 5.875,
+			"end": 6.413
+		},
+		{
+			"word": "isn't",
+			"start": 6.413,
+			"end": 6.738
+		},
+		{
+			"word": "adding",
+			"start": 6.738,
+			"end": 7.075
+		},
+		{
+			"word": "anything",
+			"start": 7.075,
+			"end": 7.55
+		},
+		{
+			"word": "you",
+			"start": 7.55,
+			"end": 7.7
+		},
+		{
+			"word": "can",
+			"start": 7.7,
+			"end": 7.863
+		},
+		{
+			"word": "measure.",
+			"start": 7.863,
+			"end": 8.763
+		},
+		{
+			"word": "We",
+			"start": 8.763,
+			"end": 8.888
+		},
+		{
+			"word": "haven't",
+			"start": 8.888,
+			"end": 9.188
+		},
+		{
+			"word": "run",
+			"start": 9.188,
+			"end": 9.413
+		},
+		{
+			"word": "this.",
+			"start": 9.413,
+			"end": 10.125
+		},
+		{
+			"word": "It",
+			"start": 10.125,
+			"end": 10.275
+		},
+		{
+			"word": "costs",
+			"start": 10.275,
+			"end": 10.65
+		},
+		{
+			"word": "about",
+			"start": 10.65,
+			"end": 10.963
+		},
+		{
+			"word": "$0.50",
+			"start": 10.963,
+			"end": 11.588
+		},
+		{
+			"word": "to",
+			"start": 11.588,
+			"end": 11.738
+		},
+		{
+			"word": "train",
+			"start": 11.738,
+			"end": 12.375
+		},
+		{
+			"word": "and",
+			"start": 12.375,
+			"end": 12.588
+		},
+		{
+			"word": "$0.40",
+			"start": 12.588,
+			"end": 13.3
+		},
+		{
+			"word": "to",
+			"start": 13.3,
+			"end": 13.45
+		},
+		{
+			"word": "evaluate.",
+			"start": 13.45,
+			"end": 14.4
+		}
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 38
+	},
+	"groupId": "hands-on-sft-on-agent-traces",
+	"groupTitle": "Hands-on: SFT on agent traces",
+	"isFirstInGroup": false,
+	"audioFile": "hands-on-sft-on-agent-traces-09.6e48a23c.webm"
+}

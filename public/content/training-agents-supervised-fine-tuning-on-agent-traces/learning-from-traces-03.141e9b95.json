@@ -1,0 +1,640 @@
+{
+	"id": "learning-from-traces-03",
+	"title": "What the traces don't show",
+	"text": "What the traces don't show A trace where the teacher's code fails, and the teacher reads the error and fixes it, is only kept if the fix works. The teacher is good enough that it rarely makes a mistake in the first place. Only 65 of the 1,380 traces (4.7%) contain a tool error at all. So the student learns from runs that mostly go right the first time. It sees very few examples of what to do after an error, and it never sees its own errors, only the teacher's. The evaluation page measures what this does, and compares how often the trained student hits a tool error with how often its training traces had one.",
+	"code": "",
+	"resources": [
+		{
+			"label": "evaluation page",
+			"url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit2/evaluate.mdx"
+		}
+	],
+	"contentHash": "80b1e614b45198e8",
+	"wordTimings": [
+		{
+			"word": "What",
+			"start": 0.275,
+			"end": 0.388,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "the",
+			"start": 0.388,
+			"end": 0.475,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "traces",
+			"start": 0.475,
+			"end": 0.925,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "don't",
+			"start": 0.925,
+			"end": 1.163,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "show",
+			"start": 1.163,
+			"end": 1.7,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "A",
+			"start": 2.37,
+			"end": 2.458,
+			"paragraphBreak": true
+		},
+		{
+			"word": "trace",
+			"start": 2.458,
+			"end": 2.883
+		},
+		{
+			"word": "where",
+			"start": 2.883,
+			"end": 3.008
+		},
+		{
+			"word": "the",
+			"start": 3.008,
+			"end": 3.095
+		},
+		{
+			"word": "teacher's",
+			"start": 3.095,
+			"end": 3.52
+		},
+		{
+			"word": "code",
+			"start": 3.52,
+			"end": 3.833
+		},
+		{
+			"word": "fails,",
+			"start": 3.833,
+			"end": 4.67
+		},
+		{
+			"word": "and",
+			"start": 4.67,
+			"end": 4.783
+		},
+		{
+			"word": "the",
+			"start": 4.783,
+			"end": 4.87
+		},
+		{
+			"word": "teacher",
+			"start": 4.87,
+			"end": 5.258
+		},
+		{
+			"word": "reads",
+			"start": 5.258,
+			"end": 5.583
+		},
+		{
+			"word": "the",
+			"start": 5.583,
+			"end": 5.733
+		},
+		{
+			"word": "error",
+			"start": 5.733,
+			"end": 6.145
+		},
+		{
+			"word": "and",
+			"start": 6.145,
+			"end": 6.283
+		},
+		{
+			"word": "fixes",
+			"start": 6.283,
+			"end": 6.733
+		},
+		{
+			"word": "it,",
+			"start": 6.733,
+			"end": 7.22
+		},
+		{
+			"word": "is",
+			"start": 7.22,
+			"end": 7.37
+		},
+		{
+			"word": "only",
+			"start": 7.37,
+			"end": 7.683
+		},
+		{
+			"word": "kept",
+			"start": 7.683,
+			"end": 8.02
+		},
+		{
+			"word": "if",
+			"start": 8.02,
+			"end": 8.133
+		},
+		{
+			"word": "the",
+			"start": 8.133,
+			"end": 8.233
+		},
+		{
+			"word": "fix",
+			"start": 8.233,
+			"end": 8.52
+		},
+		{
+			"word": "works.",
+			"start": 8.52,
+			"end": 9.483
+		},
+		{
+			"word": "The",
+			"start": 9.483,
+			"end": 9.595
+		},
+		{
+			"word": "teacher",
+			"start": 9.595,
+			"end": 9.97
+		},
+		{
+			"word": "is",
+			"start": 9.97,
+			"end": 10.12
+		},
+		{
+			"word": "good",
+			"start": 10.12,
+			"end": 10.308
+		},
+		{
+			"word": "enough",
+			"start": 10.308,
+			"end": 10.62
+		},
+		{
+			"word": "that",
+			"start": 10.62,
+			"end": 10.758
+		},
+		{
+			"word": "it",
+			"start": 10.758,
+			"end": 10.908
+		},
+		{
+			"word": "rarely",
+			"start": 10.908,
+			"end": 11.295
+		},
+		{
+			"word": "makes",
+			"start": 11.295,
+			"end": 11.533
+		},
+		{
+			"word": "a",
+			"start": 11.533,
+			"end": 11.583
+		},
+		{
+			"word": "mistake",
+			"start": 11.583,
+			"end": 12.12
+		},
+		{
+			"word": "in",
+			"start": 12.12,
+			"end": 12.208
+		},
+		{
+			"word": "the",
+			"start": 12.208,
+			"end": 12.295
+		},
+		{
+			"word": "first",
+			"start": 12.295,
+			"end": 12.57
+		},
+		{
+			"word": "place.",
+			"start": 12.57,
+			"end": 13.508
+		},
+		{
+			"word": "Only",
+			"start": 13.508,
+			"end": 13.858
+		},
+		{
+			"word": "65",
+			"start": 13.858,
+			"end": 14.608,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "of",
+			"start": 14.608,
+			"end": 14.683,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "the",
+			"start": 14.683,
+			"end": 14.77,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "1,380",
+			"start": 14.77,
+			"end": 16.12,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "traces",
+			"start": 16.12,
+			"end": 16.933,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "(4.7%)",
+			"start": 16.933,
+			"end": 18.545
+		},
+		{
+			"word": "contain",
+			"start": 18.545,
+			"end": 19.057
+		},
+		{
+			"word": "a",
+			"start": 19.057,
+			"end": 19.52
+		},
+		{
+			"word": "tool",
+			"start": 20.315,
+			"end": 20.565
+		},
+		{
+			"word": "error",
+			"start": 20.565,
+			"end": 20.827
+		},
+		{
+			"word": "at",
+			"start": 20.827,
+			"end": 20.915
+		},
+		{
+			"word": "all.",
+			"start": 20.915,
+			"end": 21.615
+		},
+		{
+			"word": "So",
+			"start": 22.135,
+			"end": 22.235,
+			"paragraphBreak": true
+		},
+		{
+			"word": "the",
+			"start": 22.235,
+			"end": 22.335
+		},
+		{
+			"word": "student",
+			"start": 22.335,
+			"end": 22.735
+		},
+		{
+			"word": "learns",
+			"start": 22.735,
+			"end": 23.135
+		},
+		{
+			"word": "from",
+			"start": 23.135,
+			"end": 23.348
+		},
+		{
+			"word": "runs",
+			"start": 23.348,
+			"end": 23.785
+		},
+		{
+			"word": "that",
+			"start": 23.785,
+			"end": 23.973
+		},
+		{
+			"word": "mostly",
+			"start": 23.973,
+			"end": 24.385
+		},
+		{
+			"word": "go",
+			"start": 24.385,
+			"end": 24.56
+		},
+		{
+			"word": "right",
+			"start": 24.56,
+			"end": 24.823
+		},
+		{
+			"word": "the",
+			"start": 24.823,
+			"end": 24.91
+		},
+		{
+			"word": "first",
+			"start": 24.91,
+			"end": 25.21
+		},
+		{
+			"word": "time.",
+			"start": 25.21,
+			"end": 26.11
+		},
+		{
+			"word": "It",
+			"start": 26.11,
+			"end": 26.285
+		},
+		{
+			"word": "sees",
+			"start": 26.285,
+			"end": 26.548
+		},
+		{
+			"word": "very",
+			"start": 26.548,
+			"end": 26.873
+		},
+		{
+			"word": "few",
+			"start": 26.873,
+			"end": 27.11
+		},
+		{
+			"word": "examples",
+			"start": 27.11,
+			"end": 27.723
+		},
+		{
+			"word": "of",
+			"start": 27.723,
+			"end": 27.81
+		},
+		{
+			"word": "what",
+			"start": 27.81,
+			"end": 27.96
+		},
+		{
+			"word": "to",
+			"start": 27.96,
+			"end": 28.085
+		},
+		{
+			"word": "do",
+			"start": 28.085,
+			"end": 28.323
+		},
+		{
+			"word": "after",
+			"start": 28.323,
+			"end": 28.598
+		},
+		{
+			"word": "an",
+			"start": 28.598,
+			"end": 28.685
+		},
+		{
+			"word": "error,",
+			"start": 28.685,
+			"end": 29.385
+		},
+		{
+			"word": "and",
+			"start": 29.385,
+			"end": 29.498
+		},
+		{
+			"word": "it",
+			"start": 29.498,
+			"end": 29.585
+		},
+		{
+			"word": "never",
+			"start": 29.585,
+			"end": 29.923
+		},
+		{
+			"word": "sees",
+			"start": 29.923,
+			"end": 30.235
+		},
+		{
+			"word": "its",
+			"start": 30.235,
+			"end": 30.448
+		},
+		{
+			"word": "own",
+			"start": 30.448,
+			"end": 30.71
+		},
+		{
+			"word": "errors,",
+			"start": 30.71,
+			"end": 31.423
+		},
+		{
+			"word": "only",
+			"start": 31.423,
+			"end": 31.76
+		},
+		{
+			"word": "the",
+			"start": 31.76,
+			"end": 31.86
+		},
+		{
+			"word": "teacher's.",
+			"start": 31.86,
+			"end": 32.96
+		},
+		{
+			"word": "The",
+			"start": 32.96,
+			"end": 33.11
+		},
+		{
+			"word": "evaluation",
+			"start": 33.11,
+			"end": 33.785
+		},
+		{
+			"word": "page",
+			"start": 33.785,
+			"end": 34.198
+		},
+		{
+			"word": "measures",
+			"start": 34.198,
+			"end": 34.598
+		},
+		{
+			"word": "what",
+			"start": 34.598,
+			"end": 34.735
+		},
+		{
+			"word": "this",
+			"start": 34.735,
+			"end": 34.91
+		},
+		{
+			"word": "does,",
+			"start": 34.91,
+			"end": 35.51
+		},
+		{
+			"word": "and",
+			"start": 35.51,
+			"end": 35.635
+		},
+		{
+			"word": "compares",
+			"start": 35.635,
+			"end": 36.085
+		},
+		{
+			"word": "how",
+			"start": 36.085,
+			"end": 36.81
+		},
+		{
+			"word": "often",
+			"start": 37.43,
+			"end": 37.768
+		},
+		{
+			"word": "the",
+			"start": 37.768,
+			"end": 37.855
+		},
+		{
+			"word": "trained",
+			"start": 37.855,
+			"end": 38.155
+		},
+		{
+			"word": "student",
+			"start": 38.155,
+			"end": 38.718
+		},
+		{
+			"word": "hits",
+			"start": 38.718,
+			"end": 38.943
+		},
+		{
+			"word": "a",
+			"start": 38.943,
+			"end": 39.043
+		},
+		{
+			"word": "tool",
+			"start": 39.043,
+			"end": 39.405
+		},
+		{
+			"word": "error",
+			"start": 39.405,
+			"end": 40.043
+		},
+		{
+			"word": "with",
+			"start": 40.043,
+			"end": 40.23
+		},
+		{
+			"word": "how",
+			"start": 40.23,
+			"end": 40.468
+		},
+		{
+			"word": "often",
+			"start": 40.468,
+			"end": 40.818
+		},
+		{
+			"word": "its",
+			"start": 40.818,
+			"end": 40.93
+		},
+		{
+			"word": "training",
+			"start": 40.93,
+			"end": 41.28
+		},
+		{
+			"word": "traces",
+			"start": 41.28,
+			"end": 41.705
+		},
+		{
+			"word": "had",
+			"start": 41.705,
+			"end": 41.905
+		},
+		{
+			"word": "one.",
+			"start": 41.905,
+			"end": 42.63
+		}
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 117
+	},
+	"groupId": "learning-from-traces",
+	"groupTitle": "Learning from traces",
+	"isFirstInGroup": false,
+	"audioFile": "learning-from-traces-03.4969e2d8.webm"
+}

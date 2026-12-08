@@ -7,50 +7,68 @@
 			"sectionsCount": 5
 		},
 		{
+			"id": "training-agents-welcome-to-the-course",
+			"title": "0. Welcome to the course",
+			"order": 2,
+			"sectionsCount": 26
+		},
+		{
 			"id": "intro",
 			"title": "Introduction to Effect",
 			"description": "Why Effect exists and the problems it solves",
-			"order": 2,
+			"order": 3,
 			"sectionsCount": 17
+		},
+		{
+			"id": "smol-evaluation-lab",
+			"title": "1. Evaluation Lab",
+			"description": "Score a ticket router before and after LoRA tuning.",
+			"order": 4,
+			"sectionsCount": 3
 		},
 		{
 			"id": "smol-instruction-tuning",
 			"title": "1. Instruction Tuning",
-			"order": 3,
+			"order": 5,
 			"sectionsCount": 111
+		},
+		{
+			"id": "training-agents-foundations-what-it-means-to-train-an-agent",
+			"title": "1. Foundations: what it means to train an agent",
+			"order": 6,
+			"sectionsCount": 34
 		},
 		{
 			"id": "basics",
 			"title": "Effect Basics",
 			"description": "Constructing, running, and composing basic Effects",
-			"order": 4,
+			"order": 7,
 			"sectionsCount": 16
 		},
 		{
 			"id": "smol-preference-alignment",
 			"title": "2. Preference Alignment",
-			"order": 5,
+			"order": 8,
 			"sectionsCount": 27
+		},
+		{
+			"id": "smol-tool-calling-lab",
+			"title": "2. Tool Calling Lab",
+			"description": "Train a small assistant and check whether its tool calls complete the task.",
+			"order": 9,
+			"sectionsCount": 3
+		},
+		{
+			"id": "training-agents-supervised-fine-tuning-on-agent-traces",
+			"title": "2. Supervised fine-tuning on agent traces",
+			"order": 10,
+			"sectionsCount": 30
 		},
 		{
 			"id": "smol-vision-language-models",
 			"title": "3. Vision Language Models",
-			"order": 6,
+			"order": 11,
 			"sectionsCount": 40
-		},
-		{
-			"id": "smol-evaluation-lab",
-			"title": "4. Evaluation Lab",
-			"description": "Score a ticket router before and after LoRA tuning.",
-			"order": 7,
-			"sectionsCount": 3
-		},
-		{
-			"id": "smol-tool-calling-lab",
-			"title": "5. Tool Calling Lab",
-			"description": "Train a small assistant and check whether its tool calls complete the task.",
-			"order": 8,
-			"sectionsCount": 3
 		}
 	]
 }

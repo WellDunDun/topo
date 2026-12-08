@@ -1,0 +1,277 @@
+{
+	"id": "setup-04",
+	"title": "3. Run your first job",
+	"text": "3. Run your first job This job runs one line of Python on a basic CPU, which costs less than a cent:",
+	"code": "hf jobs run --flavor cpu-basic python:3.12 python -c \"print('Hello from HF Jobs')\"",
+	"contentHash": "bdc13bf73b95121c",
+	"wordTimings": [
+		{
+			"word": "3.",
+			"start": 0.3,
+			"end": 0.763,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Run",
+			"start": 0.763,
+			"end": 0.988,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "your",
+			"start": 0.988,
+			"end": 1.1,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "first",
+			"start": 1.1,
+			"end": 1.35,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "job",
+			"start": 1.35,
+			"end": 1.9,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "This",
+			"start": 2.62,
+			"end": 2.833,
+			"paragraphBreak": true
+		},
+		{
+			"word": "job",
+			"start": 2.833,
+			"end": 3.17
+		},
+		{
+			"word": "runs",
+			"start": 3.17,
+			"end": 3.483
+		},
+		{
+			"word": "one",
+			"start": 3.483,
+			"end": 3.745
+		},
+		{
+			"word": "line",
+			"start": 3.745,
+			"end": 3.958
+		},
+		{
+			"word": "of",
+			"start": 3.958,
+			"end": 4.045
+		},
+		{
+			"word": "Python",
+			"start": 4.045,
+			"end": 4.583
+		},
+		{
+			"word": "on",
+			"start": 4.583,
+			"end": 4.683
+		},
+		{
+			"word": "a",
+			"start": 4.683,
+			"end": 4.745
+		},
+		{
+			"word": "basic",
+			"start": 4.745,
+			"end": 5.17
+		},
+		{
+			"word": "CPU,",
+			"start": 5.17,
+			"end": 6.12
+		},
+		{
+			"word": "which",
+			"start": 6.12,
+			"end": 6.32
+		},
+		{
+			"word": "costs",
+			"start": 6.32,
+			"end": 6.695
+		},
+		{
+			"word": "less",
+			"start": 6.695,
+			"end": 6.92
+		},
+		{
+			"word": "than",
+			"start": 6.92,
+			"end": 7.033
+		},
+		{
+			"word": "a",
+			"start": 7.033,
+			"end": 7.133
+		},
+		{
+			"word": "cent:",
+			"start": 7.133,
+			"end": 7.87
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-hf-jobs-run-flavor-cpu-b-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "hf",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "jobs",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "run",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--flavor",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "cpu-basic",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "python:3.12",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "python",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "-c",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"print('Hello from HF Jobs')\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-hf-jobs-run-flavor-cpu-b-0"
+				],
+				"state": {
+					"auto-hf-jobs-run-flavor-cpu-b-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 22
+	},
+	"groupId": "setup",
+	"groupTitle": "Setup",
+	"isFirstInGroup": false,
+	"audioFile": "setup-04.742ba621.webm"
+}

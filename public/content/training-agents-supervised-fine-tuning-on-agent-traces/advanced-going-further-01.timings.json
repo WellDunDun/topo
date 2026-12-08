@@ -1,0 +1,1315 @@
+{
+	"wordTimings": [
+		{
+			"index": 0,
+			"word": "Advanced:",
+			"start": 0.3,
+			"end": 0.925
+		},
+		{
+			"index": 1,
+			"word": "going",
+			"start": 0.925,
+			"end": 1.225
+		},
+		{
+			"index": 2,
+			"word": "further",
+			"start": 1.225,
+			"end": 1.55
+		},
+		{
+			"index": 3,
+			"word": "This",
+			"start": 2.12,
+			"end": 2.358
+		},
+		{
+			"index": 4,
+			"word": "page",
+			"start": 2.358,
+			"end": 2.72
+		},
+		{
+			"index": 5,
+			"word": "is",
+			"start": 2.72,
+			"end": 2.883
+		},
+		{
+			"index": 6,
+			"word": "optional.",
+			"start": 2.883,
+			"end": 3.845
+		},
+		{
+			"index": 7,
+			"word": "It",
+			"start": 3.845,
+			"end": 3.995
+		},
+		{
+			"index": 8,
+			"word": "covers",
+			"start": 3.995,
+			"end": 4.37
+		},
+		{
+			"index": 9,
+			"word": "details",
+			"start": 4.37,
+			"end": 4.945
+		},
+		{
+			"index": 10,
+			"word": "that",
+			"start": 4.945,
+			"end": 5.095
+		},
+		{
+			"index": 11,
+			"word": "matter",
+			"start": 5.095,
+			"end": 5.47
+		},
+		{
+			"index": 12,
+			"word": "once",
+			"start": 5.47,
+			"end": 5.72
+		},
+		{
+			"index": 13,
+			"word": "you",
+			"start": 5.72,
+			"end": 5.845
+		},
+		{
+			"index": 14,
+			"word": "build",
+			"start": 5.845,
+			"end": 6.083
+		},
+		{
+			"index": 15,
+			"word": "your",
+			"start": 6.083,
+			"end": 6.233
+		},
+		{
+			"index": 16,
+			"word": "own",
+			"start": 6.233,
+			"end": 6.52
+		},
+		{
+			"index": 17,
+			"word": "trace",
+			"start": 6.52,
+			"end": 6.845
+		},
+		{
+			"index": 18,
+			"word": "datasets.",
+			"start": 6.845,
+			"end": 7.845
+		},
+		{
+			"index": 19,
+			"word": "SFT",
+			"start": 8.34,
+			"end": 8.915
+		},
+		{
+			"index": 20,
+			"word": "before",
+			"start": 8.915,
+			"end": 9.29
+		},
+		{
+			"index": 21,
+			"word": "RL",
+			"start": 9.29,
+			"end": 9.89
+		},
+		{
+			"index": 22,
+			"word": "SFT",
+			"start": 10.535,
+			"end": 11.223
+		},
+		{
+			"index": 23,
+			"word": "is",
+			"start": 11.223,
+			"end": 11.41
+		},
+		{
+			"index": 24,
+			"word": "often",
+			"start": 11.41,
+			"end": 11.772
+		},
+		{
+			"index": 25,
+			"word": "the",
+			"start": 11.772,
+			"end": 11.873
+		},
+		{
+			"index": 26,
+			"word": "first",
+			"start": 11.873,
+			"end": 12.16
+		},
+		{
+			"index": 27,
+			"word": "step",
+			"start": 12.16,
+			"end": 12.485
+		},
+		{
+			"index": 28,
+			"word": "of",
+			"start": 12.485,
+			"end": 12.573
+		},
+		{
+			"index": 29,
+			"word": "a",
+			"start": 12.573,
+			"end": 12.66
+		},
+		{
+			"index": 30,
+			"word": "longer",
+			"start": 12.66,
+			"end": 13.06
+		},
+		{
+			"index": 31,
+			"word": "recipe.",
+			"start": 13.06,
+			"end": 14.148
+		},
+		{
+			"index": 32,
+			"word": "The",
+			"start": 14.148,
+			"end": 14.26
+		},
+		{
+			"index": 33,
+			"word": "model",
+			"start": 14.26,
+			"end": 14.648
+		},
+		{
+			"index": 34,
+			"word": "learns",
+			"start": 14.648,
+			"end": 14.997
+		},
+		{
+			"index": 35,
+			"word": "the",
+			"start": 14.997,
+			"end": 15.098
+		},
+		{
+			"index": 36,
+			"word": "format",
+			"start": 15.098,
+			"end": 15.785
+		},
+		{
+			"index": 37,
+			"word": "and",
+			"start": 15.785,
+			"end": 15.923
+		},
+		{
+			"index": 38,
+			"word": "the",
+			"start": 15.923,
+			"end": 16.01
+		},
+		{
+			"index": 39,
+			"word": "basic",
+			"start": 16.01,
+			"end": 16.435
+		},
+		{
+			"index": 40,
+			"word": "behavior",
+			"start": 16.435,
+			"end": 16.91
+		},
+		{
+			"index": 41,
+			"word": "from",
+			"start": 16.91,
+			"end": 17.06
+		},
+		{
+			"index": 42,
+			"word": "traces,",
+			"start": 17.06,
+			"end": 18.035
+		},
+		{
+			"index": 43,
+			"word": "and",
+			"start": 18.035,
+			"end": 18.148
+		},
+		{
+			"index": 44,
+			"word": "then",
+			"start": 18.148,
+			"end": 18.348
+		},
+		{
+			"index": 45,
+			"word": "reinforcement",
+			"start": 18.348,
+			"end": 19.11
+		},
+		{
+			"index": 46,
+			"word": "learning",
+			"start": 19.11,
+			"end": 19.635
+		},
+		{
+			"index": 47,
+			"word": "improves",
+			"start": 19.635,
+			"end": 20.185
+		},
+		{
+			"index": 48,
+			"word": "it",
+			"start": 20.185,
+			"end": 20.31
+		},
+		{
+			"index": 49,
+			"word": "from",
+			"start": 20.31,
+			"end": 20.447
+		},
+		{
+			"index": 50,
+			"word": "a",
+			"start": 20.447,
+			"end": 20.523
+		},
+		{
+			"index": 51,
+			"word": "score",
+			"start": 20.523,
+			"end": 20.935
+		},
+		{
+			"index": 52,
+			"word": "on",
+			"start": 20.935,
+			"end": 21.048
+		},
+		{
+			"index": 53,
+			"word": "its",
+			"start": 21.048,
+			"end": 21.185
+		},
+		{
+			"index": 54,
+			"word": "own",
+			"start": 21.185,
+			"end": 21.385
+		},
+		{
+			"index": 55,
+			"word": "attempts.",
+			"start": 21.385,
+			"end": 22.535
+		},
+		{
+			"index": 56,
+			"word": "Unit",
+			"start": 22.535,
+			"end": 22.848
+		},
+		{
+			"index": 57,
+			"word": "4",
+			"start": 22.848,
+			"end": 23.26
+		},
+		{
+			"index": 58,
+			"word": "tries",
+			"start": 23.26,
+			"end": 23.685
+		},
+		{
+			"index": 59,
+			"word": "this",
+			"start": 23.685,
+			"end": 23.935
+		},
+		{
+			"index": 60,
+			"word": "with",
+			"start": 23.935,
+			"end": 24.072
+		},
+		{
+			"index": 61,
+			"word": "the",
+			"start": 24.072,
+			"end": 24.185
+		},
+		{
+			"index": 62,
+			"word": "SFT",
+			"start": 24.185,
+			"end": 24.735
+		},
+		{
+			"index": 63,
+			"word": "model",
+			"start": 24.735,
+			"end": 25.085
+		},
+		{
+			"index": 64,
+			"word": "from",
+			"start": 25.085,
+			"end": 25.26
+		},
+		{
+			"index": 65,
+			"word": "this",
+			"start": 25.26,
+			"end": 25.935
+		},
+		{
+			"index": 66,
+			"word": "unit,",
+			"start": 26.58,
+			"end": 27.08
+		},
+		{
+			"index": 67,
+			"word": "and",
+			"start": 27.08,
+			"end": 27.217
+		},
+		{
+			"index": 68,
+			"word": "GRPO",
+			"start": 27.217,
+			"end": 27.905
+		},
+		{
+			"index": 69,
+			"word": "on",
+			"start": 27.905,
+			"end": 28.03
+		},
+		{
+			"index": 70,
+			"word": "top",
+			"start": 28.03,
+			"end": 28.293
+		},
+		{
+			"index": 71,
+			"word": "of",
+			"start": 28.293,
+			"end": 28.405
+		},
+		{
+			"index": 72,
+			"word": "it",
+			"start": 28.405,
+			"end": 28.717
+		},
+		{
+			"index": 73,
+			"word": "gives",
+			"start": 28.717,
+			"end": 28.943
+		},
+		{
+			"index": 74,
+			"word": "a",
+			"start": 28.943,
+			"end": 29.018
+		},
+		{
+			"index": 75,
+			"word": "gain",
+			"start": 29.018,
+			"end": 29.342
+		},
+		{
+			"index": 76,
+			"word": "too",
+			"start": 29.342,
+			"end": 29.568
+		},
+		{
+			"index": 77,
+			"word": "small",
+			"start": 29.568,
+			"end": 29.93
+		},
+		{
+			"index": 78,
+			"word": "to",
+			"start": 29.93,
+			"end": 30.03
+		},
+		{
+			"index": 79,
+			"word": "tell",
+			"start": 30.03,
+			"end": 30.255
+		},
+		{
+			"index": 80,
+			"word": "apart",
+			"start": 30.255,
+			"end": 30.63
+		},
+		{
+			"index": 81,
+			"word": "from",
+			"start": 30.63,
+			"end": 30.843
+		},
+		{
+			"index": 82,
+			"word": "noise",
+			"start": 30.843,
+			"end": 31.343
+		},
+		{
+			"index": 83,
+			"word": "(see",
+			"start": 31.343,
+			"end": 32.018
+		},
+		{
+			"index": 84,
+			"word": "\"Starting",
+			"start": 32.018,
+			"end": 32.53
+		},
+		{
+			"index": 85,
+			"word": "from",
+			"start": 32.53,
+			"end": 32.743
+		},
+		{
+			"index": 86,
+			"word": "SFT\"",
+			"start": 32.743,
+			"end": 33.768
+		},
+		{
+			"index": 87,
+			"word": "in",
+			"start": 33.768,
+			"end": 33.905
+		},
+		{
+			"index": 88,
+			"word": "Unit",
+			"start": 33.905,
+			"end": 34.18
+		},
+		{
+			"index": 89,
+			"word": "4).",
+			"start": 34.18,
+			"end": 35.168
+		},
+		{
+			"index": 90,
+			"word": "Once",
+			"start": 35.168,
+			"end": 35.43
+		},
+		{
+			"index": 91,
+			"word": "the",
+			"start": 35.43,
+			"end": 35.53
+		},
+		{
+			"index": 92,
+			"word": "model",
+			"start": 35.53,
+			"end": 35.893
+		},
+		{
+			"index": 93,
+			"word": "solves",
+			"start": 35.893,
+			"end": 36.305
+		},
+		{
+			"index": 94,
+			"word": "most",
+			"start": 36.305,
+			"end": 36.555
+		},
+		{
+			"index": 95,
+			"word": "training",
+			"start": 36.555,
+			"end": 36.905
+		},
+		{
+			"index": 96,
+			"word": "problems",
+			"start": 36.905,
+			"end": 37.43
+		},
+		{
+			"index": 97,
+			"word": "in",
+			"start": 37.43,
+			"end": 37.567
+		},
+		{
+			"index": 98,
+			"word": "every",
+			"start": 37.567,
+			"end": 37.88
+		},
+		{
+			"index": 99,
+			"word": "attempt,",
+			"start": 37.88,
+			"end": 38.768
+		},
+		{
+			"index": 100,
+			"word": "all",
+			"start": 38.768,
+			"end": 39.018
+		},
+		{
+			"index": 101,
+			"word": "its",
+			"start": 39.018,
+			"end": 39.155
+		},
+		{
+			"index": 102,
+			"word": "attempts",
+			"start": 39.155,
+			"end": 39.567
+		},
+		{
+			"index": 103,
+			"word": "on",
+			"start": 39.567,
+			"end": 39.668
+		},
+		{
+			"index": 104,
+			"word": "a",
+			"start": 39.668,
+			"end": 39.73
+		},
+		{
+			"index": 105,
+			"word": "problem",
+			"start": 39.73,
+			"end": 40.18
+		},
+		{
+			"index": 106,
+			"word": "get",
+			"start": 40.18,
+			"end": 40.343
+		},
+		{
+			"index": 107,
+			"word": "the",
+			"start": 40.343,
+			"end": 40.442
+		},
+		{
+			"index": 108,
+			"word": "same",
+			"start": 40.442,
+			"end": 40.705
+		},
+		{
+			"index": 109,
+			"word": "reward",
+			"start": 40.705,
+			"end": 41.455
+		},
+		{
+			"index": 110,
+			"word": "and",
+			"start": 41.455,
+			"end": 41.605
+		},
+		{
+			"index": 111,
+			"word": "give",
+			"start": 41.605,
+			"end": 41.843
+		},
+		{
+			"index": 112,
+			"word": "RL",
+			"start": 41.843,
+			"end": 42.255
+		},
+		{
+			"index": 113,
+			"word": "no",
+			"start": 42.255,
+			"end": 42.98
+		},
+		{
+			"index": 114,
+			"word": "signal,",
+			"start": 43.6,
+			"end": 44.125
+		},
+		{
+			"index": 115,
+			"word": "so",
+			"start": 44.125,
+			"end": 44.287
+		},
+		{
+			"index": 116,
+			"word": "on",
+			"start": 44.287,
+			"end": 44.387
+		},
+		{
+			"index": 117,
+			"word": "a",
+			"start": 44.387,
+			"end": 44.463
+		},
+		{
+			"index": 118,
+			"word": "task",
+			"start": 44.463,
+			"end": 45.2
+		},
+		{
+			"index": 119,
+			"word": "this",
+			"start": 45.2,
+			"end": 45.463
+		},
+		{
+			"index": 120,
+			"word": "easy",
+			"start": 45.463,
+			"end": 45.8
+		},
+		{
+			"index": 121,
+			"word": "SFT",
+			"start": 45.8,
+			"end": 46.438
+		},
+		{
+			"index": 122,
+			"word": "already",
+			"start": 46.438,
+			"end": 46.825
+		},
+		{
+			"index": 123,
+			"word": "takes",
+			"start": 46.825,
+			"end": 47.125
+		},
+		{
+			"index": 124,
+			"word": "most",
+			"start": 47.125,
+			"end": 47.363
+		},
+		{
+			"index": 125,
+			"word": "of",
+			"start": 47.363,
+			"end": 47.438
+		},
+		{
+			"index": 126,
+			"word": "the",
+			"start": 47.438,
+			"end": 47.525
+		},
+		{
+			"index": 127,
+			"word": "gain.",
+			"start": 47.525,
+			"end": 48.3
+		},
+		{
+			"index": 128,
+			"word": "LoRA",
+			"start": 48.92,
+			"end": 49.595
+		},
+		{
+			"index": 129,
+			"word": "The",
+			"start": 50.39,
+			"end": 50.465
+		},
+		{
+			"index": 130,
+			"word": "hands-on",
+			"start": 50.465,
+			"end": 50.99
+		},
+		{
+			"index": 131,
+			"word": "exercise",
+			"start": 50.99,
+			"end": 51.69
+		},
+		{
+			"index": 132,
+			"word": "updates",
+			"start": 51.69,
+			"end": 52.178
+		},
+		{
+			"index": 133,
+			"word": "every",
+			"start": 52.178,
+			"end": 52.49
+		},
+		{
+			"index": 134,
+			"word": "weight",
+			"start": 52.49,
+			"end": 52.703
+		},
+		{
+			"index": 135,
+			"word": "of",
+			"start": 52.703,
+			"end": 52.778
+		},
+		{
+			"index": 136,
+			"word": "the",
+			"start": 52.778,
+			"end": 52.865
+		},
+		{
+			"index": 137,
+			"word": "model,",
+			"start": 52.865,
+			"end": 53.515
+		},
+		{
+			"index": 138,
+			"word": "which",
+			"start": 53.515,
+			"end": 53.715
+		},
+		{
+			"index": 139,
+			"word": "is",
+			"start": 53.715,
+			"end": 53.865
+		},
+		{
+			"index": 140,
+			"word": "called",
+			"start": 53.865,
+			"end": 54.19
+		},
+		{
+			"index": 141,
+			"word": "full",
+			"start": 54.19,
+			"end": 54.54
+		},
+		{
+			"index": 142,
+			"word": "fine-tuning.",
+			"start": 54.54,
+			"end": 55.828
+		},
+		{
+			"index": 143,
+			"word": "For",
+			"start": 55.828,
+			"end": 55.99
+		},
+		{
+			"index": 144,
+			"word": "a",
+			"start": 55.99,
+			"end": 56.09
+		},
+		{
+			"index": 145,
+			"word": "1.7B",
+			"start": 56.09,
+			"end": 57.065
+		},
+		{
+			"index": 146,
+			"word": "model",
+			"start": 57.065,
+			"end": 57.415
+		},
+		{
+			"index": 147,
+			"word": "that",
+			"start": 57.415,
+			"end": 57.628
+		},
+		{
+			"index": 148,
+			"word": "fits",
+			"start": 57.628,
+			"end": 57.878
+		},
+		{
+			"index": 149,
+			"word": "on",
+			"start": 57.878,
+			"end": 58.078
+		},
+		{
+			"index": 150,
+			"word": "one",
+			"start": 58.078,
+			"end": 58.315
+		},
+		{
+			"index": 151,
+			"word": "A100,",
+			"start": 58.315,
+			"end": 59.365
+		},
+		{
+			"index": 152,
+			"word": "and",
+			"start": 59.365,
+			"end": 59.49
+		},
+		{
+			"index": 153,
+			"word": "training",
+			"start": 59.49,
+			"end": 59.915
+		},
+		{
+			"index": 154,
+			"word": "takes",
+			"start": 59.915,
+			"end": 60.178
+		},
+		{
+			"index": 155,
+			"word": "about",
+			"start": 60.178,
+			"end": 60.478
+		},
+		{
+			"index": 156,
+			"word": "five",
+			"start": 60.478,
+			"end": 60.815
+		},
+		{
+			"index": 157,
+			"word": "minutes.",
+			"start": 60.815,
+			"end": 61.74
+		},
+		{
+			"index": 158,
+			"word": "With",
+			"start": 61.74,
+			"end": 61.903
+		},
+		{
+			"index": 159,
+			"word": "a",
+			"start": 61.903,
+			"end": 61.965
+		},
+		{
+			"index": 160,
+			"word": "bigger",
+			"start": 61.965,
+			"end": 62.265
+		},
+		{
+			"index": 161,
+			"word": "model,",
+			"start": 62.265,
+			"end": 62.865
+		},
+		{
+			"index": 162,
+			"word": "or",
+			"start": 62.865,
+			"end": 63.015
+		},
+		{
+			"index": 163,
+			"word": "a",
+			"start": 63.015,
+			"end": 63.14
+		},
+		{
+			"index": 164,
+			"word": "smaller",
+			"start": 63.14,
+			"end": 63.59
+		},
+		{
+			"index": 165,
+			"word": "GPU,",
+			"start": 63.59,
+			"end": 64.44
+		},
+		{
+			"index": 166,
+			"word": "you'd",
+			"start": 64.44,
+			"end": 64.615
+		},
+		{
+			"index": 167,
+			"word": "use",
+			"start": 64.615,
+			"end": 64.865
+		},
+		{
+			"index": 168,
+			"word": "LoRA",
+			"start": 64.865,
+			"end": 65.265
+		},
+		{
+			"index": 169,
+			"word": "instead.",
+			"start": 65.265,
+			"end": 66.278
+		},
+		{
+			"index": 170,
+			"word": "The",
+			"start": 66.278,
+			"end": 66.54
+		},
+		{
+			"index": 171,
+			"word": "original",
+			"start": 67.11,
+			"end": 67.56
+		},
+		{
+			"index": 172,
+			"word": "weights",
+			"start": 67.56,
+			"end": 68.048
+		},
+		{
+			"index": 173,
+			"word": "stay",
+			"start": 68.048,
+			"end": 68.385
+		},
+		{
+			"index": 174,
+			"word": "frozen",
+			"start": 68.385,
+			"end": 69.235
+		},
+		{
+			"index": 175,
+			"word": "and",
+			"start": 69.235,
+			"end": 69.372
+		},
+		{
+			"index": 176,
+			"word": "the",
+			"start": 69.372,
+			"end": 69.46
+		},
+		{
+			"index": 177,
+			"word": "trainer",
+			"start": 69.46,
+			"end": 69.91
+		},
+		{
+			"index": 178,
+			"word": "learns",
+			"start": 69.91,
+			"end": 70.285
+		},
+		{
+			"index": 179,
+			"word": "a",
+			"start": 70.285,
+			"end": 70.41
+		},
+		{
+			"index": 180,
+			"word": "small",
+			"start": 70.41,
+			"end": 70.822
+		},
+		{
+			"index": 181,
+			"word": "set",
+			"start": 70.822,
+			"end": 71.023
+		},
+		{
+			"index": 182,
+			"word": "of",
+			"start": 71.023,
+			"end": 71.148
+		},
+		{
+			"index": 183,
+			"word": "extra",
+			"start": 71.148,
+			"end": 71.56
+		},
+		{
+			"index": 184,
+			"word": "weights",
+			"start": 71.56,
+			"end": 72.01
+		},
+		{
+			"index": 185,
+			"word": "added",
+			"start": 72.01,
+			"end": 72.36
+		},
+		{
+			"index": 186,
+			"word": "to",
+			"start": 72.36,
+			"end": 72.485
+		},
+		{
+			"index": 187,
+			"word": "some",
+			"start": 72.485,
+			"end": 72.71
+		},
+		{
+			"index": 188,
+			"word": "layers.",
+			"start": 72.71,
+			"end": 73.785
+		},
+		{
+			"index": 189,
+			"word": "It",
+			"start": 73.785,
+			"end": 73.935
+		},
+		{
+			"index": 190,
+			"word": "uses",
+			"start": 73.935,
+			"end": 74.273
+		},
+		{
+			"index": 191,
+			"word": "much",
+			"start": 74.273,
+			"end": 74.535
+		},
+		{
+			"index": 192,
+			"word": "less",
+			"start": 74.535,
+			"end": 74.76
+		},
+		{
+			"index": 193,
+			"word": "memory,",
+			"start": 74.76,
+			"end": 75.598
+		},
+		{
+			"index": 194,
+			"word": "and",
+			"start": 75.598,
+			"end": 75.723
+		},
+		{
+			"index": 195,
+			"word": "the",
+			"start": 75.723,
+			"end": 75.81
+		},
+		{
+			"index": 196,
+			"word": "result",
+			"start": 75.81,
+			"end": 76.322
+		},
+		{
+			"index": 197,
+			"word": "is",
+			"start": 76.322,
+			"end": 76.46
+		},
+		{
+			"index": 198,
+			"word": "a",
+			"start": 76.46,
+			"end": 76.585
+		},
+		{
+			"index": 199,
+			"word": "small",
+			"start": 76.585,
+			"end": 76.985
+		},
+		{
+			"index": 200,
+			"word": "adapter",
+			"start": 76.985,
+			"end": 77.598
+		},
+		{
+			"index": 201,
+			"word": "you",
+			"start": 77.598,
+			"end": 77.71
+		},
+		{
+			"index": 202,
+			"word": "can",
+			"start": 77.71,
+			"end": 77.91
+		},
+		{
+			"index": 203,
+			"word": "load",
+			"start": 77.91,
+			"end": 78.223
+		},
+		{
+			"index": 204,
+			"word": "on",
+			"start": 78.223,
+			"end": 78.385
+		},
+		{
+			"index": 205,
+			"word": "top",
+			"start": 78.385,
+			"end": 78.622
+		},
+		{
+			"index": 206,
+			"word": "of",
+			"start": 78.622,
+			"end": 78.697
+		},
+		{
+			"index": 207,
+			"word": "the",
+			"start": 78.697,
+			"end": 78.785
+		},
+		{
+			"index": 208,
+			"word": "base",
+			"start": 78.785,
+			"end": 79.11
+		},
+		{
+			"index": 209,
+			"word": "model.",
+			"start": 79.11,
+			"end": 79.91
+		},
+		{
+			"index": 210,
+			"word": "In",
+			"start": 80.43,
+			"end": 80.568
+		},
+		{
+			"index": 211,
+			"word": "TRL",
+			"start": 80.568,
+			"end": 81.393
+		},
+		{
+			"index": 212,
+			"word": "you",
+			"start": 81.393,
+			"end": 81.505
+		},
+		{
+			"index": 213,
+			"word": "pass",
+			"start": 81.505,
+			"end": 81.768
+		},
+		{
+			"index": 214,
+			"word": "a",
+			"start": 81.768,
+			"end": 81.83
+		},
+		{
+			"index": 215,
+			"word": "peft_config",
+			"start": 81.83,
+			"end": 82.58
+		},
+		{
+			"index": 216,
+			"word": "to",
+			"start": 82.58,
+			"end": 82.742
+		},
+		{
+			"index": 217,
+			"word": "SFTTrainer:",
+			"start": 82.742,
+			"end": 84.08
+		}
+	],
+	"textHash": "1e186fe48b2e9342",
+	"wordCount": 218,
+	"source": "generated"
+}

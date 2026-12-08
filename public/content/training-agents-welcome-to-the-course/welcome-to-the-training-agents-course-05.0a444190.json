@@ -1,0 +1,335 @@
+{
+	"id": "welcome-to-the-training-agents-course-05",
+	"title": "Meet your instructors",
+	"text": "Meet your instructors Sergio Paniego, ML Engineer at Hugging Face (Hugging Face, X, LinkedIn) Ben Burtenshaw, ML Engineer at Hugging Face (Hugging Face, X, LinkedIn) Connect with the community Discord: the #courses channel of the Hugging Face Discord Report issues: GitHub issues for course content bugs",
+	"code": "",
+	"resources": [
+		{
+			"label": "Hugging Face",
+			"url": "https://huggingface.co/sergiopaniego"
+		},
+		{
+			"label": "X",
+			"url": "https://x.com/sergiopaniego"
+		},
+		{
+			"label": "LinkedIn",
+			"url": "https://www.linkedin.com/in/sergio-paniego-blanco"
+		},
+		{
+			"label": "Hugging Face",
+			"url": "https://huggingface.co/burtenshaw"
+		},
+		{
+			"label": "X",
+			"url": "https://x.com/ben_burtenshaw"
+		},
+		{
+			"label": "LinkedIn",
+			"url": "https://www.linkedin.com/in/ben-burtenshaw"
+		},
+		{
+			"label": "Hugging Face Discord",
+			"url": "https://discord.gg/huggingface"
+		},
+		{
+			"label": "GitHub issues",
+			"url": "https://github.com/huggingface/training-agents-course/issues"
+		}
+	],
+	"contentHash": "915b786c1942184f",
+	"wordTimings": [
+		{
+			"word": "Meet",
+			"start": 0.325,
+			"end": 0.525,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "your",
+			"start": 0.525,
+			"end": 0.638,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "instructors",
+			"start": 0.638,
+			"end": 1.625,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Sergio",
+			"start": 2.295,
+			"end": 2.695,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Paniego,",
+			"start": 2.695,
+			"end": 3.558,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "ML",
+			"start": 3.558,
+			"end": 3.92
+		},
+		{
+			"word": "Engineer",
+			"start": 3.92,
+			"end": 4.395
+		},
+		{
+			"word": "at",
+			"start": 4.395,
+			"end": 4.495
+		},
+		{
+			"word": "Hugging",
+			"start": 4.495,
+			"end": 4.82
+		},
+		{
+			"word": "Face",
+			"start": 4.82,
+			"end": 5.458
+		},
+		{
+			"word": "(Hugging",
+			"start": 5.458,
+			"end": 5.87
+		},
+		{
+			"word": "Face,",
+			"start": 5.87,
+			"end": 6.358
+		},
+		{
+			"word": "X,",
+			"start": 6.358,
+			"end": 6.745
+		},
+		{
+			"word": "LinkedIn)",
+			"start": 6.745,
+			"end": 7.695
+		},
+		{
+			"word": "Ben",
+			"start": 8.19,
+			"end": 8.415,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Burtenshaw,",
+			"start": 8.415,
+			"end": 9.253,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "ML",
+			"start": 9.253,
+			"end": 9.615
+		},
+		{
+			"word": "Engineer",
+			"start": 9.615,
+			"end": 10.09
+		},
+		{
+			"word": "at",
+			"start": 10.09,
+			"end": 10.19
+		},
+		{
+			"word": "Hugging",
+			"start": 10.19,
+			"end": 10.515
+		},
+		{
+			"word": "Face",
+			"start": 10.515,
+			"end": 11.153
+		},
+		{
+			"word": "(Hugging",
+			"start": 11.153,
+			"end": 11.54
+		},
+		{
+			"word": "Face,",
+			"start": 11.54,
+			"end": 12.028
+		},
+		{
+			"word": "X,",
+			"start": 12.028,
+			"end": 12.39
+		},
+		{
+			"word": "LinkedIn)",
+			"start": 12.39,
+			"end": 13.315
+		},
+		{
+			"word": "Connect",
+			"start": 13.81,
+			"end": 14.198,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "with",
+			"start": 14.198,
+			"end": 14.323,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "the",
+			"start": 14.323,
+			"end": 14.41,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "community",
+			"start": 14.41,
+			"end": 15.235,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Discord:",
+			"start": 15.88,
+			"end": 16.555,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "the",
+			"start": 16.555,
+			"end": 16.655
+		},
+		{
+			"word": "#courses",
+			"start": 16.655,
+			"end": 17.143,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "channel",
+			"start": 17.143,
+			"end": 17.493
+		},
+		{
+			"word": "of",
+			"start": 17.493,
+			"end": 17.568
+		},
+		{
+			"word": "the",
+			"start": 17.568,
+			"end": 17.655
+		},
+		{
+			"word": "Hugging",
+			"start": 17.655,
+			"end": 18.005
+		},
+		{
+			"word": "Face",
+			"start": 18.005,
+			"end": 18.305
+		},
+		{
+			"word": "Discord",
+			"start": 18.305,
+			"end": 19.03
+		},
+		{
+			"word": "Report",
+			"start": 19.675,
+			"end": 20.05,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "issues:",
+			"start": 20.05,
+			"end": 20.838,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "GitHub",
+			"start": 20.838,
+			"end": 21.213
+		},
+		{
+			"word": "issues",
+			"start": 21.213,
+			"end": 21.625
+		},
+		{
+			"word": "for",
+			"start": 21.625,
+			"end": 21.75
+		},
+		{
+			"word": "course",
+			"start": 21.75,
+			"end": 22.05
+		},
+		{
+			"word": "content",
+			"start": 22.05,
+			"end": 22.5
+		},
+		{
+			"word": "bugs",
+			"start": 22.5,
+			"end": 23.1
+		}
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 46
+	},
+	"groupId": "welcome-to-the-training-agents-course",
+	"groupTitle": "Welcome to the Training Agents course",
+	"isFirstInGroup": false,
+	"audioFile": "welcome-to-the-training-agents-course-05.4f34887e.webm"
+}

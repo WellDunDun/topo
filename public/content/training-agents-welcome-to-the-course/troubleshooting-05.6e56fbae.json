@@ -1,0 +1,433 @@
+{
+	"id": "troubleshooting-05",
+	"title": "A script fails after you change package versions",
+	"text": "A script fails after you change package versions An unknown argument, or a package that can't be installed, after you change a version in a script's header. Libraries change between versions (transformers v5 removed warmup_ratio, for example), and they depend on each other: the TRL version limits vLLM, which limits transformers and PyTorch. Keep the pinned versions, which are the ones we ran. If you change one, change them together and check that they resolve with uv pip compile.",
+	"code": "",
+	"contentHash": "8665089160a5a72a",
+	"wordTimings": [
+		{
+			"word": "A",
+			"start": 0.275,
+			"end": 0.35,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "script",
+			"start": 0.35,
+			"end": 0.725,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "fails",
+			"start": 0.725,
+			"end": 1.075,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "after",
+			"start": 1.075,
+			"end": 1.338,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "you",
+			"start": 1.338,
+			"end": 1.425,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "change",
+			"start": 1.425,
+			"end": 1.75,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "package",
+			"start": 1.75,
+			"end": 2.175,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "versions",
+			"start": 2.175,
+			"end": 2.975,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "An",
+			"start": 3.595,
+			"end": 3.733,
+			"paragraphBreak": true
+		},
+		{
+			"word": "unknown",
+			"start": 3.733,
+			"end": 4.245
+		},
+		{
+			"word": "argument,",
+			"start": 4.245,
+			"end": 4.92
+		},
+		{
+			"word": "or",
+			"start": 4.92,
+			"end": 5.033
+		},
+		{
+			"word": "a",
+			"start": 5.033,
+			"end": 5.108
+		},
+		{
+			"word": "package",
+			"start": 5.108,
+			"end": 5.62
+		},
+		{
+			"word": "that",
+			"start": 5.62,
+			"end": 5.783
+		},
+		{
+			"word": "can't",
+			"start": 5.783,
+			"end": 6.057
+		},
+		{
+			"word": "be",
+			"start": 6.057,
+			"end": 6.195
+		},
+		{
+			"word": "installed,",
+			"start": 6.195,
+			"end": 7.17
+		},
+		{
+			"word": "after",
+			"start": 7.17,
+			"end": 7.445
+		},
+		{
+			"word": "you",
+			"start": 7.445,
+			"end": 7.608
+		},
+		{
+			"word": "change",
+			"start": 7.608,
+			"end": 7.908
+		},
+		{
+			"word": "a",
+			"start": 7.908,
+			"end": 7.97
+		},
+		{
+			"word": "version",
+			"start": 7.97,
+			"end": 8.42
+		},
+		{
+			"word": "in",
+			"start": 8.42,
+			"end": 8.508
+		},
+		{
+			"word": "a",
+			"start": 8.508,
+			"end": 8.57
+		},
+		{
+			"word": "script's",
+			"start": 8.57,
+			"end": 8.97
+		},
+		{
+			"word": "header.",
+			"start": 8.97,
+			"end": 10.02
+		},
+		{
+			"word": "Libraries",
+			"start": 10.02,
+			"end": 10.683
+		},
+		{
+			"word": "change",
+			"start": 10.683,
+			"end": 11.045
+		},
+		{
+			"word": "between",
+			"start": 11.045,
+			"end": 11.395
+		},
+		{
+			"word": "versions",
+			"start": 11.395,
+			"end": 12.12
+		},
+		{
+			"word": "(transformers",
+			"start": 12.12,
+			"end": 12.908
+		},
+		{
+			"word": "v5",
+			"start": 12.908,
+			"end": 13.57
+		},
+		{
+			"word": "removed",
+			"start": 13.57,
+			"end": 14.045
+		},
+		{
+			"word": "warmup_ratio,",
+			"start": 14.045,
+			"end": 15.17,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "for",
+			"start": 15.17,
+			"end": 15.295
+		},
+		{
+			"word": "example),",
+			"start": 15.295,
+			"end": 16.145
+		},
+		{
+			"word": "and",
+			"start": 16.145,
+			"end": 16.258
+		},
+		{
+			"word": "they",
+			"start": 16.258,
+			"end": 16.395
+		},
+		{
+			"word": "depend",
+			"start": 16.395,
+			"end": 16.808
+		},
+		{
+			"word": "on",
+			"start": 16.808,
+			"end": 16.908
+		},
+		{
+			"word": "each",
+			"start": 16.908,
+			"end": 17.083
+		},
+		{
+			"word": "other:",
+			"start": 17.083,
+			"end": 17.795
+		},
+		{
+			"word": "the",
+			"start": 17.795,
+			"end": 17.908
+		},
+		{
+			"word": "TRL",
+			"start": 17.908,
+			"end": 18.87
+		},
+		{
+			"word": "version",
+			"start": 19.515,
+			"end": 19.94
+		},
+		{
+			"word": "limits",
+			"start": 19.94,
+			"end": 20.378
+		},
+		{
+			"word": "vLLM,",
+			"start": 20.378,
+			"end": 21.415
+		},
+		{
+			"word": "which",
+			"start": 21.415,
+			"end": 21.653
+		},
+		{
+			"word": "limits",
+			"start": 21.653,
+			"end": 22.015
+		},
+		{
+			"word": "transformers",
+			"start": 22.015,
+			"end": 22.828
+		},
+		{
+			"word": "and",
+			"start": 22.828,
+			"end": 22.978
+		},
+		{
+			"word": "PyTorch.",
+			"start": 22.978,
+			"end": 24.278
+		},
+		{
+			"word": "Keep",
+			"start": 24.278,
+			"end": 24.528
+		},
+		{
+			"word": "the",
+			"start": 24.528,
+			"end": 24.615
+		},
+		{
+			"word": "pinned",
+			"start": 24.615,
+			"end": 24.89
+		},
+		{
+			"word": "versions,",
+			"start": 24.89,
+			"end": 25.59
+		},
+		{
+			"word": "which",
+			"start": 25.59,
+			"end": 25.79
+		},
+		{
+			"word": "are",
+			"start": 25.79,
+			"end": 25.878
+		},
+		{
+			"word": "the",
+			"start": 25.878,
+			"end": 25.965
+		},
+		{
+			"word": "ones",
+			"start": 25.965,
+			"end": 26.24
+		},
+		{
+			"word": "we",
+			"start": 26.24,
+			"end": 26.39
+		},
+		{
+			"word": "ran.",
+			"start": 26.39,
+			"end": 27.315
+		},
+		{
+			"word": "If",
+			"start": 27.315,
+			"end": 27.49
+		},
+		{
+			"word": "you",
+			"start": 27.49,
+			"end": 27.628
+		},
+		{
+			"word": "change",
+			"start": 27.628,
+			"end": 28.015
+		},
+		{
+			"word": "one,",
+			"start": 28.015,
+			"end": 28.553
+		},
+		{
+			"word": "change",
+			"start": 28.553,
+			"end": 28.928
+		},
+		{
+			"word": "them",
+			"start": 28.928,
+			"end": 29.09
+		},
+		{
+			"word": "together",
+			"start": 29.09,
+			"end": 29.653
+		},
+		{
+			"word": "and",
+			"start": 29.653,
+			"end": 29.803
+		},
+		{
+			"word": "check",
+			"start": 29.803,
+			"end": 30.065
+		},
+		{
+			"word": "that",
+			"start": 30.065,
+			"end": 30.24
+		},
+		{
+			"word": "they",
+			"start": 30.24,
+			"end": 30.39
+		},
+		{
+			"word": "resolve",
+			"start": 30.39,
+			"end": 30.94
+		},
+		{
+			"word": "with",
+			"start": 30.94,
+			"end": 31.128
+		},
+		{
+			"word": "uv pip compile.",
+			"start": 31.128,
+			"end": 32.69,
+			"style": {
+				"code": true
+			}
+		}
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 77
+	},
+	"groupId": "troubleshooting",
+	"groupTitle": "Troubleshooting",
+	"isFirstInGroup": false,
+	"audioFile": "troubleshooting-05.c21886a2.webm"
+}

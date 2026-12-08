@@ -3,8 +3,8 @@
  */
 import { Effect } from "effect"
 import { Atom } from "effect/reactivity"
+import { catalogIdForChapter } from "@/lib/content/catalog"
 import { fetchCourseManifest } from "@/lib/content/delivery"
-import { isSmolChapter } from "@/lib/content/manifest"
 import type { ChapterMetadata } from "@/lib/tooling/types"
 import { chapterAtom, narrationAtom } from "./narration"
 
@@ -49,9 +49,9 @@ export const nextChapterAtom = Atom.readable((get) => {
 	const currentIndex = chapters.findIndex((c) => c.id === currentChapter)
 	if (currentIndex === -1) return null
 
-	// Find next chapter that isn't comingSoon
+	const catalogId = catalogIdForChapter(currentChapter)
 	for (let i = currentIndex + 1; i < chapters.length; i++) {
-		if (!chapters[i].comingSoon && isSmolChapter(chapters[i].id) === isSmolChapter(currentChapter)) {
+		if (!chapters[i].comingSoon && catalogIdForChapter(chapters[i].id) === catalogId) {
 			return chapters[i]
 		}
 	}

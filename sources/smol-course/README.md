@@ -4,7 +4,7 @@ The English v2 source under `units/en/` is an unmodified snapshot of Hugging Fac
 
 The import converts the original Markdown and MDX into Effect Institute chapter data. Prose becomes narrated sections and fenced blocks appear in the code panel. Tables become lists. Images, notebooks, and embeds open from resource links. The player also links back to each original lesson.
 
-[Compatibility notes](../../content/smol-notes.ts) and [exercise corrections](../../content/smol-exercises.ts) are applied when the player builds its chapters. The source snapshot records the original code. The player adds the [Evaluation Lab](../../labs/evaluation/README.md) and [Tool Calling Lab](../../labs/post-training/README.md#4-tool-calling) as chapters four and five.
+[Compatibility notes](../../content/smol-notes.ts) and [exercise corrections](../../content/smol-exercises.ts) are applied when the player builds its chapters. The source snapshot records the original code. The [Evaluation Lab](../../labs/evaluation/README.md) and [Tool Calling Lab](../../labs/post-training/README.md#4-tool-calling) are under Topo Labs, with links from relevant lessons.
 
 The audio uses the `af_heart` voice from [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M). Its word timestamps drive transcript highlighting. The generator interpolates timings for words it cannot match. It skips emoji, code blocks, and link destinations when speaking. Emoji remain visible in the transcript.
 

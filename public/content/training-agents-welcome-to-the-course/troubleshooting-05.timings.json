@@ -1,0 +1,469 @@
+{
+	"wordTimings": [
+		{
+			"index": 0,
+			"word": "A",
+			"start": 0.275,
+			"end": 0.35
+		},
+		{
+			"index": 1,
+			"word": "script",
+			"start": 0.35,
+			"end": 0.725
+		},
+		{
+			"index": 2,
+			"word": "fails",
+			"start": 0.725,
+			"end": 1.075
+		},
+		{
+			"index": 3,
+			"word": "after",
+			"start": 1.075,
+			"end": 1.338
+		},
+		{
+			"index": 4,
+			"word": "you",
+			"start": 1.338,
+			"end": 1.425
+		},
+		{
+			"index": 5,
+			"word": "change",
+			"start": 1.425,
+			"end": 1.75
+		},
+		{
+			"index": 6,
+			"word": "package",
+			"start": 1.75,
+			"end": 2.175
+		},
+		{
+			"index": 7,
+			"word": "versions",
+			"start": 2.175,
+			"end": 2.975
+		},
+		{
+			"index": 8,
+			"word": "An",
+			"start": 3.595,
+			"end": 3.733
+		},
+		{
+			"index": 9,
+			"word": "unknown",
+			"start": 3.733,
+			"end": 4.245
+		},
+		{
+			"index": 10,
+			"word": "argument,",
+			"start": 4.245,
+			"end": 4.92
+		},
+		{
+			"index": 11,
+			"word": "or",
+			"start": 4.92,
+			"end": 5.033
+		},
+		{
+			"index": 12,
+			"word": "a",
+			"start": 5.033,
+			"end": 5.108
+		},
+		{
+			"index": 13,
+			"word": "package",
+			"start": 5.108,
+			"end": 5.62
+		},
+		{
+			"index": 14,
+			"word": "that",
+			"start": 5.62,
+			"end": 5.783
+		},
+		{
+			"index": 15,
+			"word": "can't",
+			"start": 5.783,
+			"end": 6.057
+		},
+		{
+			"index": 16,
+			"word": "be",
+			"start": 6.057,
+			"end": 6.195
+		},
+		{
+			"index": 17,
+			"word": "installed,",
+			"start": 6.195,
+			"end": 7.17
+		},
+		{
+			"index": 18,
+			"word": "after",
+			"start": 7.17,
+			"end": 7.445
+		},
+		{
+			"index": 19,
+			"word": "you",
+			"start": 7.445,
+			"end": 7.608
+		},
+		{
+			"index": 20,
+			"word": "change",
+			"start": 7.608,
+			"end": 7.908
+		},
+		{
+			"index": 21,
+			"word": "a",
+			"start": 7.908,
+			"end": 7.97
+		},
+		{
+			"index": 22,
+			"word": "version",
+			"start": 7.97,
+			"end": 8.42
+		},
+		{
+			"index": 23,
+			"word": "in",
+			"start": 8.42,
+			"end": 8.508
+		},
+		{
+			"index": 24,
+			"word": "a",
+			"start": 8.508,
+			"end": 8.57
+		},
+		{
+			"index": 25,
+			"word": "script's",
+			"start": 8.57,
+			"end": 8.97
+		},
+		{
+			"index": 26,
+			"word": "header.",
+			"start": 8.97,
+			"end": 10.02
+		},
+		{
+			"index": 27,
+			"word": "Libraries",
+			"start": 10.02,
+			"end": 10.683
+		},
+		{
+			"index": 28,
+			"word": "change",
+			"start": 10.683,
+			"end": 11.045
+		},
+		{
+			"index": 29,
+			"word": "between",
+			"start": 11.045,
+			"end": 11.395
+		},
+		{
+			"index": 30,
+			"word": "versions",
+			"start": 11.395,
+			"end": 12.12
+		},
+		{
+			"index": 31,
+			"word": "(transformers",
+			"start": 12.12,
+			"end": 12.908
+		},
+		{
+			"index": 32,
+			"word": "v5",
+			"start": 12.908,
+			"end": 13.57
+		},
+		{
+			"index": 33,
+			"word": "removed",
+			"start": 13.57,
+			"end": 14.045
+		},
+		{
+			"index": 34,
+			"word": "warmup_ratio,",
+			"start": 14.045,
+			"end": 15.17
+		},
+		{
+			"index": 35,
+			"word": "for",
+			"start": 15.17,
+			"end": 15.295
+		},
+		{
+			"index": 36,
+			"word": "example),",
+			"start": 15.295,
+			"end": 16.145
+		},
+		{
+			"index": 37,
+			"word": "and",
+			"start": 16.145,
+			"end": 16.258
+		},
+		{
+			"index": 38,
+			"word": "they",
+			"start": 16.258,
+			"end": 16.395
+		},
+		{
+			"index": 39,
+			"word": "depend",
+			"start": 16.395,
+			"end": 16.808
+		},
+		{
+			"index": 40,
+			"word": "on",
+			"start": 16.808,
+			"end": 16.908
+		},
+		{
+			"index": 41,
+			"word": "each",
+			"start": 16.908,
+			"end": 17.083
+		},
+		{
+			"index": 42,
+			"word": "other:",
+			"start": 17.083,
+			"end": 17.795
+		},
+		{
+			"index": 43,
+			"word": "the",
+			"start": 17.795,
+			"end": 17.908
+		},
+		{
+			"index": 44,
+			"word": "TRL",
+			"start": 17.908,
+			"end": 18.87
+		},
+		{
+			"index": 45,
+			"word": "version",
+			"start": 19.515,
+			"end": 19.94
+		},
+		{
+			"index": 46,
+			"word": "limits",
+			"start": 19.94,
+			"end": 20.378
+		},
+		{
+			"index": 47,
+			"word": "vLLM,",
+			"start": 20.378,
+			"end": 21.415
+		},
+		{
+			"index": 48,
+			"word": "which",
+			"start": 21.415,
+			"end": 21.653
+		},
+		{
+			"index": 49,
+			"word": "limits",
+			"start": 21.653,
+			"end": 22.015
+		},
+		{
+			"index": 50,
+			"word": "transformers",
+			"start": 22.015,
+			"end": 22.828
+		},
+		{
+			"index": 51,
+			"word": "and",
+			"start": 22.828,
+			"end": 22.978
+		},
+		{
+			"index": 52,
+			"word": "PyTorch.",
+			"start": 22.978,
+			"end": 24.278
+		},
+		{
+			"index": 53,
+			"word": "Keep",
+			"start": 24.278,
+			"end": 24.528
+		},
+		{
+			"index": 54,
+			"word": "the",
+			"start": 24.528,
+			"end": 24.615
+		},
+		{
+			"index": 55,
+			"word": "pinned",
+			"start": 24.615,
+			"end": 24.89
+		},
+		{
+			"index": 56,
+			"word": "versions,",
+			"start": 24.89,
+			"end": 25.59
+		},
+		{
+			"index": 57,
+			"word": "which",
+			"start": 25.59,
+			"end": 25.79
+		},
+		{
+			"index": 58,
+			"word": "are",
+			"start": 25.79,
+			"end": 25.878
+		},
+		{
+			"index": 59,
+			"word": "the",
+			"start": 25.878,
+			"end": 25.965
+		},
+		{
+			"index": 60,
+			"word": "ones",
+			"start": 25.965,
+			"end": 26.24
+		},
+		{
+			"index": 61,
+			"word": "we",
+			"start": 26.24,
+			"end": 26.39
+		},
+		{
+			"index": 62,
+			"word": "ran.",
+			"start": 26.39,
+			"end": 27.315
+		},
+		{
+			"index": 63,
+			"word": "If",
+			"start": 27.315,
+			"end": 27.49
+		},
+		{
+			"index": 64,
+			"word": "you",
+			"start": 27.49,
+			"end": 27.628
+		},
+		{
+			"index": 65,
+			"word": "change",
+			"start": 27.628,
+			"end": 28.015
+		},
+		{
+			"index": 66,
+			"word": "one,",
+			"start": 28.015,
+			"end": 28.553
+		},
+		{
+			"index": 67,
+			"word": "change",
+			"start": 28.553,
+			"end": 28.928
+		},
+		{
+			"index": 68,
+			"word": "them",
+			"start": 28.928,
+			"end": 29.09
+		},
+		{
+			"index": 69,
+			"word": "together",
+			"start": 29.09,
+			"end": 29.653
+		},
+		{
+			"index": 70,
+			"word": "and",
+			"start": 29.653,
+			"end": 29.803
+		},
+		{
+			"index": 71,
+			"word": "check",
+			"start": 29.803,
+			"end": 30.065
+		},
+		{
+			"index": 72,
+			"word": "that",
+			"start": 30.065,
+			"end": 30.24
+		},
+		{
+			"index": 73,
+			"word": "they",
+			"start": 30.24,
+			"end": 30.39
+		},
+		{
+			"index": 74,
+			"word": "resolve",
+			"start": 30.39,
+			"end": 30.94
+		},
+		{
+			"index": 75,
+			"word": "with",
+			"start": 30.94,
+			"end": 31.128
+		},
+		{
+			"index": 76,
+			"word": "uv pip compile.",
+			"start": 31.128,
+			"end": 32.69
+		}
+	],
+	"textHash": "9cea999d7f047159",
+	"wordCount": 77,
+	"source": "generated"
+}

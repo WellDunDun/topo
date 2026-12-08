@@ -1,0 +1,355 @@
+{
+	"wordTimings": [
+		{
+			"index": 0,
+			"word": "It",
+			"start": 0.25,
+			"end": 0.375
+		},
+		{
+			"index": 1,
+			"word": "should",
+			"start": 0.375,
+			"end": 0.525
+		},
+		{
+			"index": 2,
+			"word": "run",
+			"start": 0.525,
+			"end": 0.775
+		},
+		{
+			"index": 3,
+			"word": "hf auth whoami",
+			"start": 0.775,
+			"end": 2.163
+		},
+		{
+			"index": 4,
+			"word": "and",
+			"start": 2.163,
+			"end": 2.313
+		},
+		{
+			"index": 5,
+			"word": "answer",
+			"start": 2.313,
+			"end": 2.725
+		},
+		{
+			"index": 6,
+			"word": "with",
+			"start": 2.725,
+			"end": 2.863
+		},
+		{
+			"index": 7,
+			"word": "your",
+			"start": 2.863,
+			"end": 2.975
+		},
+		{
+			"index": 8,
+			"word": "username.",
+			"start": 2.975,
+			"end": 3.925
+		},
+		{
+			"index": 9,
+			"word": "You're",
+			"start": 4.495,
+			"end": 4.62
+		},
+		{
+			"index": 10,
+			"word": "ready",
+			"start": 4.62,
+			"end": 5.27
+		},
+		{
+			"index": 11,
+			"word": "You",
+			"start": 5.99,
+			"end": 6.09
+		},
+		{
+			"index": 12,
+			"word": "have",
+			"start": 6.09,
+			"end": 6.303
+		},
+		{
+			"index": 13,
+			"word": "everything",
+			"start": 6.303,
+			"end": 6.765
+		},
+		{
+			"index": 14,
+			"word": "you",
+			"start": 6.765,
+			"end": 6.89
+		},
+		{
+			"index": 15,
+			"word": "need",
+			"start": 6.89,
+			"end": 7.115
+		},
+		{
+			"index": 16,
+			"word": "for",
+			"start": 7.115,
+			"end": 7.228
+		},
+		{
+			"index": 17,
+			"word": "the",
+			"start": 7.228,
+			"end": 7.315
+		},
+		{
+			"index": 18,
+			"word": "course.",
+			"start": 7.315,
+			"end": 8.24
+		},
+		{
+			"index": 19,
+			"word": "If",
+			"start": 8.24,
+			"end": 8.378
+		},
+		{
+			"index": 20,
+			"word": "a",
+			"start": 8.378,
+			"end": 8.478
+		},
+		{
+			"index": 21,
+			"word": "job",
+			"start": 8.478,
+			"end": 8.878
+		},
+		{
+			"index": 22,
+			"word": "fails",
+			"start": 8.878,
+			"end": 9.24
+		},
+		{
+			"index": 23,
+			"word": "later",
+			"start": 9.24,
+			"end": 9.565
+		},
+		{
+			"index": 24,
+			"word": "on,",
+			"start": 9.565,
+			"end": 10.178
+		},
+		{
+			"index": 25,
+			"word": "check",
+			"start": 10.178,
+			"end": 10.44
+		},
+		{
+			"index": 26,
+			"word": "the",
+			"start": 10.44,
+			"end": 10.54
+		},
+		{
+			"index": 27,
+			"word": "Troubleshooting",
+			"start": 10.54,
+			"end": 11.215
+		},
+		{
+			"index": 28,
+			"word": "page.",
+			"start": 11.215,
+			"end": 12.203
+		},
+		{
+			"index": 29,
+			"word": "In",
+			"start": 12.203,
+			"end": 12.34
+		},
+		{
+			"index": 30,
+			"word": "Unit",
+			"start": 12.34,
+			"end": 12.615
+		},
+		{
+			"index": 31,
+			"word": "1",
+			"start": 12.615,
+			"end": 12.865
+		},
+		{
+			"index": 32,
+			"word": "you'll",
+			"start": 12.865,
+			"end": 13.04
+		},
+		{
+			"index": 33,
+			"word": "learn",
+			"start": 13.04,
+			"end": 13.315
+		},
+		{
+			"index": 34,
+			"word": "what",
+			"start": 13.315,
+			"end": 13.478
+		},
+		{
+			"index": 35,
+			"word": "changes",
+			"start": 13.478,
+			"end": 14.015
+		},
+		{
+			"index": 36,
+			"word": "when",
+			"start": 14.015,
+			"end": 14.153
+		},
+		{
+			"index": 37,
+			"word": "the",
+			"start": 14.153,
+			"end": 14.24
+		},
+		{
+			"index": 38,
+			"word": "model",
+			"start": 14.24,
+			"end": 14.59
+		},
+		{
+			"index": 39,
+			"word": "you",
+			"start": 14.59,
+			"end": 14.753
+		},
+		{
+			"index": 40,
+			"word": "train",
+			"start": 14.753,
+			"end": 15.215
+		},
+		{
+			"index": 41,
+			"word": "is",
+			"start": 15.215,
+			"end": 15.328
+		},
+		{
+			"index": 42,
+			"word": "an",
+			"start": 15.328,
+			"end": 15.415
+		},
+		{
+			"index": 43,
+			"word": "agent,",
+			"start": 15.415,
+			"end": 16.19
+		},
+		{
+			"index": 44,
+			"word": "and",
+			"start": 16.19,
+			"end": 16.303
+		},
+		{
+			"index": 45,
+			"word": "you'll",
+			"start": 16.303,
+			"end": 16.465
+		},
+		{
+			"index": 46,
+			"word": "measure",
+			"start": 16.465,
+			"end": 16.828
+		},
+		{
+			"index": 47,
+			"word": "how",
+			"start": 16.828,
+			"end": 17.04
+		},
+		{
+			"index": 48,
+			"word": "well",
+			"start": 17.04,
+			"end": 17.265
+		},
+		{
+			"index": 49,
+			"word": "a",
+			"start": 17.265,
+			"end": 17.403
+		},
+		{
+			"index": 50,
+			"word": "small",
+			"start": 17.403,
+			"end": 17.815
+		},
+		{
+			"index": 51,
+			"word": "model",
+			"start": 17.815,
+			"end": 18.178
+		},
+		{
+			"index": 52,
+			"word": "solves",
+			"start": 18.178,
+			"end": 18.59
+		},
+		{
+			"index": 53,
+			"word": "coding",
+			"start": 18.59,
+			"end": 18.965
+		},
+		{
+			"index": 54,
+			"word": "tasks",
+			"start": 18.965,
+			"end": 19.79
+		},
+		{
+			"index": 55,
+			"word": "before",
+			"start": 20.41,
+			"end": 20.748
+		},
+		{
+			"index": 56,
+			"word": "any",
+			"start": 20.748,
+			"end": 20.935
+		},
+		{
+			"index": 57,
+			"word": "training.",
+			"start": 20.935,
+			"end": 21.835
+		}
+	],
+	"textHash": "118bb4d03b709d2a",
+	"wordCount": 58,
+	"source": "generated"
+}

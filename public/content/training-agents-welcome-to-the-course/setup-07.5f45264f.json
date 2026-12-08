@@ -1,0 +1,904 @@
+{
+	"id": "setup-07",
+	"title": "4. See a curve in Trackio",
+	"text": "The course scripts run with hf jobs uv run, a variant that runs a Python script and installs the dependencies listed at the top of the file. You'll use it for the first time in Unit 1. 4. See a curve in Trackio Save this script as first_run.py, anywhere you like, for example the repo root. It doesn't train anything. It logs a made-up loss that goes down, so you can see what a training curve looks like in Trackio:",
+	"code": "# /// script\n# dependencies = [\"trackio\"]\n# ///\n\nimport math\n\nimport trackio\n\ntrackio.init(project=\"training-agents-course\", name=\"setup-check\")\nfor step in range(50):\n    trackio.log({\"loss\": 2.0 * math.exp(-step / 15) + 0.1})\ntrackio.finish()",
+	"contentHash": "c01e376d3c4b87c3",
+	"wordTimings": [
+		{
+			"word": "The",
+			"start": 0.25,
+			"end": 0.325
+		},
+		{
+			"word": "course",
+			"start": 0.325,
+			"end": 0.625
+		},
+		{
+			"word": "scripts",
+			"start": 0.625,
+			"end": 1.063
+		},
+		{
+			"word": "run",
+			"start": 1.063,
+			"end": 1.375
+		},
+		{
+			"word": "with",
+			"start": 1.375,
+			"end": 1.563
+		},
+		{
+			"word": "hf jobs uv run,",
+			"start": 1.563,
+			"end": 3.713,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "a",
+			"start": 3.713,
+			"end": 3.825
+		},
+		{
+			"word": "variant",
+			"start": 3.825,
+			"end": 4.3
+		},
+		{
+			"word": "that",
+			"start": 4.3,
+			"end": 4.475
+		},
+		{
+			"word": "runs",
+			"start": 4.475,
+			"end": 4.713
+		},
+		{
+			"word": "a",
+			"start": 4.713,
+			"end": 4.788
+		},
+		{
+			"word": "Python",
+			"start": 4.788,
+			"end": 5.3
+		},
+		{
+			"word": "script",
+			"start": 5.3,
+			"end": 6
+		},
+		{
+			"word": "and",
+			"start": 6,
+			"end": 6.138
+		},
+		{
+			"word": "installs",
+			"start": 6.138,
+			"end": 6.725
+		},
+		{
+			"word": "the",
+			"start": 6.725,
+			"end": 6.825
+		},
+		{
+			"word": "dependencies",
+			"start": 6.825,
+			"end": 7.575
+		},
+		{
+			"word": "listed",
+			"start": 7.575,
+			"end": 7.925
+		},
+		{
+			"word": "at",
+			"start": 7.925,
+			"end": 8.012
+		},
+		{
+			"word": "the",
+			"start": 8.012,
+			"end": 8.113
+		},
+		{
+			"word": "top",
+			"start": 8.113,
+			"end": 8.388
+		},
+		{
+			"word": "of",
+			"start": 8.388,
+			"end": 8.463
+		},
+		{
+			"word": "the",
+			"start": 8.463,
+			"end": 8.563
+		},
+		{
+			"word": "file.",
+			"start": 8.563,
+			"end": 9.588
+		},
+		{
+			"word": "You'll",
+			"start": 9.588,
+			"end": 9.775
+		},
+		{
+			"word": "use",
+			"start": 9.775,
+			"end": 10.025
+		},
+		{
+			"word": "it",
+			"start": 10.025,
+			"end": 10.15
+		},
+		{
+			"word": "for",
+			"start": 10.15,
+			"end": 10.263
+		},
+		{
+			"word": "the",
+			"start": 10.263,
+			"end": 10.363
+		},
+		{
+			"word": "first",
+			"start": 10.363,
+			"end": 10.675
+		},
+		{
+			"word": "time",
+			"start": 10.675,
+			"end": 10.988
+		},
+		{
+			"word": "in",
+			"start": 10.988,
+			"end": 11.075
+		},
+		{
+			"word": "Unit",
+			"start": 11.075,
+			"end": 11.325
+		},
+		{
+			"word": "1.",
+			"start": 11.325,
+			"end": 12.075
+		},
+		{
+			"word": "4.",
+			"start": 12.595,
+			"end": 13.033,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "See",
+			"start": 13.033,
+			"end": 13.158,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "a",
+			"start": 13.158,
+			"end": 13.22,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "curve",
+			"start": 13.22,
+			"end": 13.508,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "in",
+			"start": 13.508,
+			"end": 13.595,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Trackio",
+			"start": 13.595,
+			"end": 14.395,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Save",
+			"start": 15.09,
+			"end": 15.39,
+			"paragraphBreak": true
+		},
+		{
+			"word": "this",
+			"start": 15.39,
+			"end": 15.603
+		},
+		{
+			"word": "script",
+			"start": 15.603,
+			"end": 16.015
+		},
+		{
+			"word": "as",
+			"start": 16.015,
+			"end": 16.165
+		},
+		{
+			"word": "first_run.py,",
+			"start": 16.165,
+			"end": 17.665,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "anywhere",
+			"start": 17.665,
+			"end": 18.015
+		},
+		{
+			"word": "you",
+			"start": 18.015,
+			"end": 18.165
+		},
+		{
+			"word": "like,",
+			"start": 18.165,
+			"end": 18.59
+		},
+		{
+			"word": "for",
+			"start": 18.59,
+			"end": 18.703
+		},
+		{
+			"word": "example",
+			"start": 18.703,
+			"end": 19.19
+		},
+		{
+			"word": "the",
+			"start": 19.19,
+			"end": 19.29
+		},
+		{
+			"word": "repo",
+			"start": 19.29,
+			"end": 19.69
+		},
+		{
+			"word": "root.",
+			"start": 19.69,
+			"end": 20.415
+		},
+		{
+			"word": "It",
+			"start": 20.415,
+			"end": 20.528
+		},
+		{
+			"word": "doesn't",
+			"start": 20.528,
+			"end": 20.79
+		},
+		{
+			"word": "train",
+			"start": 20.79,
+			"end": 21.065
+		},
+		{
+			"word": "anything.",
+			"start": 21.065,
+			"end": 22.015
+		},
+		{
+			"word": "It",
+			"start": 22.015,
+			"end": 22.19
+		},
+		{
+			"word": "logs",
+			"start": 22.19,
+			"end": 22.528
+		},
+		{
+			"word": "a",
+			"start": 22.528,
+			"end": 22.627
+		},
+		{
+			"word": "made-up",
+			"start": 22.627,
+			"end": 23.065
+		},
+		{
+			"word": "loss",
+			"start": 23.065,
+			"end": 23.415
+		},
+		{
+			"word": "that",
+			"start": 23.415,
+			"end": 23.565
+		},
+		{
+			"word": "goes",
+			"start": 23.565,
+			"end": 23.84
+		},
+		{
+			"word": "down,",
+			"start": 23.84,
+			"end": 24.465
+		},
+		{
+			"word": "so",
+			"start": 24.465,
+			"end": 24.59
+		},
+		{
+			"word": "you",
+			"start": 24.59,
+			"end": 24.69
+		},
+		{
+			"word": "can",
+			"start": 24.69,
+			"end": 24.865
+		},
+		{
+			"word": "see",
+			"start": 24.865,
+			"end": 25.065
+		},
+		{
+			"word": "what",
+			"start": 25.065,
+			"end": 25.203
+		},
+		{
+			"word": "a",
+			"start": 25.203,
+			"end": 25.278
+		},
+		{
+			"word": "training",
+			"start": 25.278,
+			"end": 25.74
+		},
+		{
+			"word": "curve",
+			"start": 25.74,
+			"end": 26.09
+		},
+		{
+			"word": "looks",
+			"start": 26.09,
+			"end": 26.34
+		},
+		{
+			"word": "like",
+			"start": 26.34,
+			"end": 26.528
+		},
+		{
+			"word": "in",
+			"start": 26.528,
+			"end": 26.615
+		},
+		{
+			"word": "Trackio:",
+			"start": 26.615,
+			"end": 27.59
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-script-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# /// script",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-dependencies-trackio-1": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# dependencies = [\"trackio\"]",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-2": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# ///",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-3": {
+					"parts": {
+						"auto-line-3-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-3-empty"
+					]
+				},
+				"auto-import-math-4": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "import",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " math",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-5": {
+					"parts": {
+						"auto-line-5-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-5-empty"
+					]
+				},
+				"auto-import-trackio-6": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "import",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " trackio",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-7": {
+					"parts": {
+						"auto-line-7-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-7-empty"
+					]
+				},
+				"auto-trackio-init-project-tra-8": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "trackio.init(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "project",
+									"type": "default",
+									"color": "#FFAB70"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "\"training-agents-course\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ", ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "name",
+									"type": "default",
+									"color": "#FFAB70"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "\"setup-check\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-for-step-in-range-50-9": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "for",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " step ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "in",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "range",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "50",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "):",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-trackio-log-loss-2-0-mat-10": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    trackio.log({",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"loss\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "2.0",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "*",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " math.exp(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "-",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "step ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "/",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "15",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ") ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "+",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "0.1",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "})",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-trackio-finish-11": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "trackio.finish()",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-script-0",
+					"auto-dependencies-trackio-1",
+					"auto-line-2",
+					"auto-line-3",
+					"auto-import-math-4",
+					"auto-line-5",
+					"auto-import-trackio-6",
+					"auto-line-7",
+					"auto-trackio-init-project-tra-8",
+					"auto-for-step-in-range-50-9",
+					"auto-trackio-log-loss-2-0-mat-10",
+					"auto-trackio-finish-11"
+				],
+				"state": {
+					"auto-script-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-dependencies-trackio-1": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-2": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-3": {
+						"parts": {
+							"auto-line-3-empty": true
+						},
+						"entering": true
+					},
+					"auto-import-math-4": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-5": {
+						"parts": {
+							"auto-line-5-empty": true
+						},
+						"entering": true
+					},
+					"auto-import-trackio-6": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-7": {
+						"parts": {
+							"auto-line-7-empty": true
+						},
+						"entering": true
+					},
+					"auto-trackio-init-project-tra-8": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-for-step-in-range-50-9": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-trackio-log-loss-2-0-mat-10": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-trackio-finish-11": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 77
+	},
+	"groupId": "setup",
+	"groupTitle": "Setup",
+	"isFirstInGroup": false,
+	"audioFile": "setup-07.8785eddc.webm"
+}

@@ -1,0 +1,1753 @@
+{
+	"wordTimings": [
+		{
+			"index": 0,
+			"word": "Trackio:",
+			"start": 0.25,
+			"end": 0.913
+		},
+		{
+			"index": 1,
+			"word": "where",
+			"start": 0.913,
+			"end": 1.05
+		},
+		{
+			"index": 2,
+			"word": "training",
+			"start": 1.05,
+			"end": 1.4
+		},
+		{
+			"index": 3,
+			"word": "curves",
+			"start": 1.4,
+			"end": 1.75
+		},
+		{
+			"index": 4,
+			"word": "live",
+			"start": 1.75,
+			"end": 2.25
+		},
+		{
+			"index": 5,
+			"word": "While",
+			"start": 2.92,
+			"end": 3.083
+		},
+		{
+			"index": 6,
+			"word": "a",
+			"start": 3.083,
+			"end": 3.145
+		},
+		{
+			"index": 7,
+			"word": "model",
+			"start": 3.145,
+			"end": 3.495
+		},
+		{
+			"index": 8,
+			"word": "trains,",
+			"start": 3.495,
+			"end": 4.32
+		},
+		{
+			"index": 9,
+			"word": "you",
+			"start": 4.32,
+			"end": 4.42
+		},
+		{
+			"index": 10,
+			"word": "want",
+			"start": 4.42,
+			"end": 4.583
+		},
+		{
+			"index": 11,
+			"word": "to",
+			"start": 4.583,
+			"end": 4.67
+		},
+		{
+			"index": 12,
+			"word": "watch",
+			"start": 4.67,
+			"end": 4.995
+		},
+		{
+			"index": 13,
+			"word": "numbers",
+			"start": 4.995,
+			"end": 5.42
+		},
+		{
+			"index": 14,
+			"word": "like",
+			"start": 5.42,
+			"end": 5.62
+		},
+		{
+			"index": 15,
+			"word": "the",
+			"start": 5.62,
+			"end": 5.745
+		},
+		{
+			"index": 16,
+			"word": "loss",
+			"start": 5.745,
+			"end": 6.258
+		},
+		{
+			"index": 17,
+			"word": "or",
+			"start": 6.258,
+			"end": 6.395
+		},
+		{
+			"index": 18,
+			"word": "the",
+			"start": 6.395,
+			"end": 6.495
+		},
+		{
+			"index": 19,
+			"word": "reward",
+			"start": 6.495,
+			"end": 6.995
+		},
+		{
+			"index": 20,
+			"word": "go",
+			"start": 6.995,
+			"end": 7.17
+		},
+		{
+			"index": 21,
+			"word": "up",
+			"start": 7.17,
+			"end": 7.37
+		},
+		{
+			"index": 22,
+			"word": "or",
+			"start": 7.37,
+			"end": 7.495
+		},
+		{
+			"index": 23,
+			"word": "down.",
+			"start": 7.495,
+			"end": 8.395
+		},
+		{
+			"index": 24,
+			"word": "The",
+			"start": 8.395,
+			"end": 8.495
+		},
+		{
+			"index": 25,
+			"word": "course",
+			"start": 8.495,
+			"end": 8.845
+		},
+		{
+			"index": 26,
+			"word": "uses",
+			"start": 8.845,
+			"end": 9.17
+		},
+		{
+			"index": 27,
+			"word": "Trackio,",
+			"start": 9.17,
+			"end": 10.058
+		},
+		{
+			"index": 28,
+			"word": "a",
+			"start": 10.058,
+			"end": 10.183
+		},
+		{
+			"index": 29,
+			"word": "lightweight",
+			"start": 10.183,
+			"end": 10.67
+		},
+		{
+			"index": 30,
+			"word": "experiment",
+			"start": 10.67,
+			"end": 11.22
+		},
+		{
+			"index": 31,
+			"word": "tracker.",
+			"start": 11.22,
+			"end": 12.17
+		},
+		{
+			"index": 32,
+			"word": "TRL",
+			"start": 12.17,
+			"end": 12.795
+		},
+		{
+			"index": 33,
+			"word": "trainers",
+			"start": 12.795,
+			"end": 13.27
+		},
+		{
+			"index": 34,
+			"word": "can",
+			"start": 13.27,
+			"end": 13.483
+		},
+		{
+			"index": 35,
+			"word": "log",
+			"start": 13.483,
+			"end": 13.82
+		},
+		{
+			"index": 36,
+			"word": "to",
+			"start": 13.82,
+			"end": 13.97
+		},
+		{
+			"index": 37,
+			"word": "it",
+			"start": 13.97,
+			"end": 14.07
+		},
+		{
+			"index": 38,
+			"word": "directly.",
+			"start": 14.07,
+			"end": 15.02
+		},
+		{
+			"index": 39,
+			"word": "Trackio",
+			"start": 15.49,
+			"end": 15.99
+		},
+		{
+			"index": 40,
+			"word": "can",
+			"start": 15.99,
+			"end": 16.178
+		},
+		{
+			"index": 41,
+			"word": "show",
+			"start": 16.178,
+			"end": 16.403
+		},
+		{
+			"index": 42,
+			"word": "the",
+			"start": 16.403,
+			"end": 16.49
+		},
+		{
+			"index": 43,
+			"word": "dashboard",
+			"start": 16.49,
+			"end": 17.053
+		},
+		{
+			"index": 44,
+			"word": "on",
+			"start": 17.053,
+			"end": 17.153
+		},
+		{
+			"index": 45,
+			"word": "your",
+			"start": 17.153,
+			"end": 17.253
+		},
+		{
+			"index": 46,
+			"word": "machine,",
+			"start": 17.253,
+			"end": 17.99
+		},
+		{
+			"index": 47,
+			"word": "or",
+			"start": 17.99,
+			"end": 18.153
+		},
+		{
+			"index": 48,
+			"word": "publish",
+			"start": 18.153,
+			"end": 18.565
+		},
+		{
+			"index": 49,
+			"word": "it",
+			"start": 18.565,
+			"end": 18.665
+		},
+		{
+			"index": 50,
+			"word": "to",
+			"start": 18.665,
+			"end": 18.753
+		},
+		{
+			"index": 51,
+			"word": "a",
+			"start": 18.753,
+			"end": 18.84
+		},
+		{
+			"index": 52,
+			"word": "Space",
+			"start": 18.84,
+			"end": 19.178
+		},
+		{
+			"index": 53,
+			"word": "on",
+			"start": 19.178,
+			"end": 19.278
+		},
+		{
+			"index": 54,
+			"word": "the",
+			"start": 19.278,
+			"end": 19.365
+		},
+		{
+			"index": 55,
+			"word": "Hub",
+			"start": 19.365,
+			"end": 19.94
+		},
+		{
+			"index": 56,
+			"word": "so",
+			"start": 19.94,
+			"end": 20.09
+		},
+		{
+			"index": 57,
+			"word": "you",
+			"start": 20.09,
+			"end": 20.19
+		},
+		{
+			"index": 58,
+			"word": "can",
+			"start": 20.19,
+			"end": 20.378
+		},
+		{
+			"index": 59,
+			"word": "follow",
+			"start": 20.378,
+			"end": 20.74
+		},
+		{
+			"index": 60,
+			"word": "a",
+			"start": 20.74,
+			"end": 20.853
+		},
+		{
+			"index": 61,
+			"word": "job",
+			"start": 20.853,
+			"end": 21.278
+		},
+		{
+			"index": 62,
+			"word": "running",
+			"start": 21.278,
+			"end": 21.603
+		},
+		{
+			"index": 63,
+			"word": "on",
+			"start": 21.603,
+			"end": 21.778
+		},
+		{
+			"index": 64,
+			"word": "HF",
+			"start": 21.778,
+			"end": 22.278
+		},
+		{
+			"index": 65,
+			"word": "Jobs.",
+			"start": 22.278,
+			"end": 23.252
+		},
+		{
+			"index": 66,
+			"word": "On",
+			"start": 23.252,
+			"end": 23.465
+		},
+		{
+			"index": 67,
+			"word": "its",
+			"start": 23.465,
+			"end": 23.64
+		},
+		{
+			"index": 68,
+			"word": "own,",
+			"start": 23.64,
+			"end": 24.278
+		},
+		{
+			"index": 69,
+			"word": "Trackio",
+			"start": 24.278,
+			"end": 24.828
+		},
+		{
+			"index": 70,
+			"word": "creates",
+			"start": 24.828,
+			"end": 25.265
+		},
+		{
+			"index": 71,
+			"word": "that",
+			"start": 25.265,
+			"end": 25.49
+		},
+		{
+			"index": 72,
+			"word": "Space",
+			"start": 25.49,
+			"end": 25.84
+		},
+		{
+			"index": 73,
+			"word": "public.",
+			"start": 25.84,
+			"end": 26.765
+		},
+		{
+			"index": 74,
+			"word": "The",
+			"start": 26.765,
+			"end": 26.865
+		},
+		{
+			"index": 75,
+			"word": "course",
+			"start": 26.865,
+			"end": 27.19
+		},
+		{
+			"index": 76,
+			"word": "training",
+			"start": 27.19,
+			"end": 27.59
+		},
+		{
+			"index": 77,
+			"word": "scripts",
+			"start": 27.59,
+			"end": 28.028
+		},
+		{
+			"index": 78,
+			"word": "create",
+			"start": 28.028,
+			"end": 28.353
+		},
+		{
+			"index": 79,
+			"word": "it",
+			"start": 28.353,
+			"end": 28.465
+		},
+		{
+			"index": 80,
+			"word": "private",
+			"start": 28.465,
+			"end": 28.89
+		},
+		{
+			"index": 81,
+			"word": "instead,",
+			"start": 28.89,
+			"end": 29.565
+		},
+		{
+			"index": 82,
+			"word": "like",
+			"start": 29.565,
+			"end": 29.79
+		},
+		{
+			"index": 83,
+			"word": "the",
+			"start": 29.79,
+			"end": 30.265
+		},
+		{
+			"index": 84,
+			"word": "model",
+			"start": 31.11,
+			"end": 31.46
+		},
+		{
+			"index": 85,
+			"word": "repo.",
+			"start": 31.46,
+			"end": 32.423
+		},
+		{
+			"index": 86,
+			"word": "They",
+			"start": 32.423,
+			"end": 32.61
+		},
+		{
+			"index": 87,
+			"word": "log",
+			"start": 32.61,
+			"end": 32.91
+		},
+		{
+			"index": 88,
+			"word": "to",
+			"start": 32.91,
+			"end": 33.01
+		},
+		{
+			"index": 89,
+			"word": "Trackio",
+			"start": 33.01,
+			"end": 33.598
+		},
+		{
+			"index": 90,
+			"word": "only",
+			"start": 33.598,
+			"end": 33.923
+		},
+		{
+			"index": 91,
+			"word": "when",
+			"start": 33.923,
+			"end": 34.048
+		},
+		{
+			"index": 92,
+			"word": "you",
+			"start": 34.048,
+			"end": 34.16
+		},
+		{
+			"index": 93,
+			"word": "pass",
+			"start": 34.16,
+			"end": 34.523
+		},
+		{
+			"index": 94,
+			"word": "--trackio-space-id",
+			"start": 34.523,
+			"end": 35.773
+		},
+		{
+			"index": 95,
+			"word": "with",
+			"start": 35.773,
+			"end": 35.923
+		},
+		{
+			"index": 96,
+			"word": "the",
+			"start": 35.923,
+			"end": 36.01
+		},
+		{
+			"index": 97,
+			"word": "name",
+			"start": 36.01,
+			"end": 36.223
+		},
+		{
+			"index": 98,
+			"word": "of",
+			"start": 36.223,
+			"end": 36.298
+		},
+		{
+			"index": 99,
+			"word": "a",
+			"start": 36.298,
+			"end": 36.373
+		},
+		{
+			"index": 100,
+			"word": "Space",
+			"start": 36.373,
+			"end": 36.785
+		},
+		{
+			"index": 101,
+			"word": "in",
+			"start": 36.785,
+			"end": 36.873
+		},
+		{
+			"index": 102,
+			"word": "your",
+			"start": 36.873,
+			"end": 36.985
+		},
+		{
+			"index": 103,
+			"word": "account,",
+			"start": 36.985,
+			"end": 37.785
+		},
+		{
+			"index": 104,
+			"word": "for",
+			"start": 37.785,
+			"end": 37.898
+		},
+		{
+			"index": 105,
+			"word": "example",
+			"start": 37.898,
+			"end": 38.385
+		},
+		{
+			"index": 106,
+			"word": "<you>/training-agents-course-trackio.",
+			"start": 38.385,
+			"end": 41.198
+		},
+		{
+			"index": 107,
+			"word": "The",
+			"start": 41.198,
+			"end": 41.31
+		},
+		{
+			"index": 108,
+			"word": "first",
+			"start": 41.31,
+			"end": 41.585
+		},
+		{
+			"index": 109,
+			"word": "time,",
+			"start": 41.585,
+			"end": 42.185
+		},
+		{
+			"index": 110,
+			"word": "use",
+			"start": 42.185,
+			"end": 42.373
+		},
+		{
+			"index": 111,
+			"word": "a",
+			"start": 42.373,
+			"end": 42.435
+		},
+		{
+			"index": 112,
+			"word": "name",
+			"start": 42.435,
+			"end": 42.723
+		},
+		{
+			"index": 113,
+			"word": "that",
+			"start": 42.723,
+			"end": 42.835
+		},
+		{
+			"index": 114,
+			"word": "doesn't",
+			"start": 42.835,
+			"end": 43.123
+		},
+		{
+			"index": 115,
+			"word": "exist",
+			"start": 43.123,
+			"end": 43.585
+		},
+		{
+			"index": 116,
+			"word": "yet,",
+			"start": 43.585,
+			"end": 44.01
+		},
+		{
+			"index": 117,
+			"word": "because",
+			"start": 44.01,
+			"end": 44.298
+		},
+		{
+			"index": 118,
+			"word": "a",
+			"start": 44.298,
+			"end": 44.373
+		},
+		{
+			"index": 119,
+			"word": "Space",
+			"start": 44.373,
+			"end": 44.76
+		},
+		{
+			"index": 120,
+			"word": "that",
+			"start": 44.76,
+			"end": 45.31
+		},
+		{
+			"index": 121,
+			"word": "already",
+			"start": 45.93,
+			"end": 46.28
+		},
+		{
+			"index": 122,
+			"word": "exists",
+			"start": 46.28,
+			"end": 46.83
+		},
+		{
+			"index": 123,
+			"word": "keeps",
+			"start": 46.83,
+			"end": 47.093
+		},
+		{
+			"index": 124,
+			"word": "its",
+			"start": 47.093,
+			"end": 47.205
+		},
+		{
+			"index": 125,
+			"word": "visibility.",
+			"start": 47.205,
+			"end": 48.23
+		},
+		{
+			"index": 126,
+			"word": "The",
+			"start": 48.23,
+			"end": 48.355
+		},
+		{
+			"index": 127,
+			"word": "later",
+			"start": 48.355,
+			"end": 48.705
+		},
+		{
+			"index": 128,
+			"word": "units",
+			"start": 48.705,
+			"end": 49.068
+		},
+		{
+			"index": 129,
+			"word": "log",
+			"start": 49.068,
+			"end": 49.43
+		},
+		{
+			"index": 130,
+			"word": "to",
+			"start": 49.43,
+			"end": 49.518
+		},
+		{
+			"index": 131,
+			"word": "the",
+			"start": 49.518,
+			"end": 49.605
+		},
+		{
+			"index": 132,
+			"word": "same",
+			"start": 49.605,
+			"end": 49.88
+		},
+		{
+			"index": 133,
+			"word": "Space.",
+			"start": 49.88,
+			"end": 50.743
+		},
+		{
+			"index": 134,
+			"word": "Unit",
+			"start": 50.743,
+			"end": 51.043
+		},
+		{
+			"index": 135,
+			"word": "2",
+			"start": 51.043,
+			"end": 51.455
+		},
+		{
+			"index": 136,
+			"word": "shows",
+			"start": 51.455,
+			"end": 51.768
+		},
+		{
+			"index": 137,
+			"word": "the",
+			"start": 51.768,
+			"end": 51.855
+		},
+		{
+			"index": 138,
+			"word": "full",
+			"start": 51.855,
+			"end": 52.08
+		},
+		{
+			"index": 139,
+			"word": "command.",
+			"start": 52.08,
+			"end": 52.98
+		},
+		{
+			"index": 140,
+			"word": "Who",
+			"start": 53.475,
+			"end": 53.638
+		},
+		{
+			"index": 141,
+			"word": "launches",
+			"start": 53.638,
+			"end": 54.113
+		},
+		{
+			"index": 142,
+			"word": "the",
+			"start": 54.113,
+			"end": 54.225
+		},
+		{
+			"index": 143,
+			"word": "exercises",
+			"start": 54.225,
+			"end": 55.3
+		},
+		{
+			"index": 144,
+			"word": "Every",
+			"start": 55.92,
+			"end": 56.22
+		},
+		{
+			"index": 145,
+			"word": "hands-on",
+			"start": 56.22,
+			"end": 56.745
+		},
+		{
+			"index": 146,
+			"word": "exercise",
+			"start": 56.745,
+			"end": 57.608
+		},
+		{
+			"index": 147,
+			"word": "can",
+			"start": 57.608,
+			"end": 57.758
+		},
+		{
+			"index": 148,
+			"word": "be",
+			"start": 57.758,
+			"end": 57.895
+		},
+		{
+			"index": 149,
+			"word": "run",
+			"start": 57.895,
+			"end": 58.108
+		},
+		{
+			"index": 150,
+			"word": "in",
+			"start": 58.108,
+			"end": 58.22
+		},
+		{
+			"index": 151,
+			"word": "two",
+			"start": 58.22,
+			"end": 58.42
+		},
+		{
+			"index": 152,
+			"word": "ways:",
+			"start": 58.42,
+			"end": 59.245
+		},
+		{
+			"index": 153,
+			"word": "You",
+			"start": 59.765,
+			"end": 59.915
+		},
+		{
+			"index": 154,
+			"word": "run",
+			"start": 59.915,
+			"end": 60.178
+		},
+		{
+			"index": 155,
+			"word": "it,",
+			"start": 60.178,
+			"end": 60.54
+		},
+		{
+			"index": 156,
+			"word": "copying",
+			"start": 60.54,
+			"end": 60.978
+		},
+		{
+			"index": 157,
+			"word": "the",
+			"start": 60.978,
+			"end": 61.065
+		},
+		{
+			"index": 158,
+			"word": "commands",
+			"start": 61.065,
+			"end": 61.49
+		},
+		{
+			"index": 159,
+			"word": "from",
+			"start": 61.49,
+			"end": 61.628
+		},
+		{
+			"index": 160,
+			"word": "the",
+			"start": 61.628,
+			"end": 61.715
+		},
+		{
+			"index": 161,
+			"word": "page.",
+			"start": 61.715,
+			"end": 62.565
+		},
+		{
+			"index": 162,
+			"word": "Your",
+			"start": 63.06,
+			"end": 63.223
+		},
+		{
+			"index": 163,
+			"word": "code",
+			"start": 63.223,
+			"end": 63.56
+		},
+		{
+			"index": 164,
+			"word": "agent",
+			"start": 63.56,
+			"end": 63.885
+		},
+		{
+			"index": 165,
+			"word": "runs",
+			"start": 63.885,
+			"end": 64.197
+		},
+		{
+			"index": 166,
+			"word": "it.",
+			"start": 64.197,
+			"end": 64.76
+		},
+		{
+			"index": 167,
+			"word": "You",
+			"start": 64.76,
+			"end": 64.885
+		},
+		{
+			"index": 168,
+			"word": "point",
+			"start": 64.885,
+			"end": 65.147
+		},
+		{
+			"index": 169,
+			"word": "it",
+			"start": 65.147,
+			"end": 65.235
+		},
+		{
+			"index": 170,
+			"word": "to",
+			"start": 65.235,
+			"end": 65.322
+		},
+		{
+			"index": 171,
+			"word": "the",
+			"start": 65.322,
+			"end": 65.423
+		},
+		{
+			"index": 172,
+			"word": "page,",
+			"start": 65.423,
+			"end": 66.085
+		},
+		{
+			"index": 173,
+			"word": "and",
+			"start": 66.085,
+			"end": 66.197
+		},
+		{
+			"index": 174,
+			"word": "it",
+			"start": 66.197,
+			"end": 66.298
+		},
+		{
+			"index": 175,
+			"word": "launches",
+			"start": 66.298,
+			"end": 66.81
+		},
+		{
+			"index": 176,
+			"word": "the",
+			"start": 66.81,
+			"end": 66.923
+		},
+		{
+			"index": 177,
+			"word": "job,",
+			"start": 66.923,
+			"end": 67.598
+		},
+		{
+			"index": 178,
+			"word": "follows",
+			"start": 67.598,
+			"end": 68.06
+		},
+		{
+			"index": 179,
+			"word": "it",
+			"start": 68.06,
+			"end": 68.273
+		},
+		{
+			"index": 180,
+			"word": "and",
+			"start": 68.273,
+			"end": 68.41
+		},
+		{
+			"index": 181,
+			"word": "reports",
+			"start": 68.41,
+			"end": 68.885
+		},
+		{
+			"index": 182,
+			"word": "the",
+			"start": 68.885,
+			"end": 68.985
+		},
+		{
+			"index": 183,
+			"word": "result.",
+			"start": 68.985,
+			"end": 70.098
+		},
+		{
+			"index": 184,
+			"word": "Each",
+			"start": 70.098,
+			"end": 70.423
+		},
+		{
+			"index": 185,
+			"word": "page",
+			"start": 70.423,
+			"end": 70.835
+		},
+		{
+			"index": 186,
+			"word": "tells",
+			"start": 70.835,
+			"end": 71.11
+		},
+		{
+			"index": 187,
+			"word": "you",
+			"start": 71.11,
+			"end": 71.26
+		},
+		{
+			"index": 188,
+			"word": "what",
+			"start": 71.26,
+			"end": 71.41
+		},
+		{
+			"index": 189,
+			"word": "result",
+			"start": 71.41,
+			"end": 71.81
+		},
+		{
+			"index": 190,
+			"word": "to",
+			"start": 71.81,
+			"end": 71.96
+		},
+		{
+			"index": 191,
+			"word": "expect,",
+			"start": 71.96,
+			"end": 72.785
+		},
+		{
+			"index": 192,
+			"word": "so",
+			"start": 72.785,
+			"end": 72.935
+		},
+		{
+			"index": 193,
+			"word": "you",
+			"start": 72.935,
+			"end": 73.035
+		},
+		{
+			"index": 194,
+			"word": "can",
+			"start": 73.035,
+			"end": 73.223
+		},
+		{
+			"index": 195,
+			"word": "check",
+			"start": 73.223,
+			"end": 73.498
+		},
+		{
+			"index": 196,
+			"word": "what",
+			"start": 73.498,
+			"end": 73.623
+		},
+		{
+			"index": 197,
+			"word": "the",
+			"start": 73.623,
+			"end": 73.76
+		},
+		{
+			"index": 198,
+			"word": "agent",
+			"start": 73.76,
+			"end": 74.135
+		},
+		{
+			"index": 199,
+			"word": "did.",
+			"start": 74.135,
+			"end": 74.885
+		},
+		{
+			"index": 200,
+			"word": "Any",
+			"start": 75.38,
+			"end": 75.58
+		},
+		{
+			"index": 201,
+			"word": "code",
+			"start": 75.58,
+			"end": 75.855
+		},
+		{
+			"index": 202,
+			"word": "agent",
+			"start": 75.855,
+			"end": 76.255
+		},
+		{
+			"index": 203,
+			"word": "that",
+			"start": 76.255,
+			"end": 76.393
+		},
+		{
+			"index": 204,
+			"word": "can",
+			"start": 76.393,
+			"end": 76.555
+		},
+		{
+			"index": 205,
+			"word": "run",
+			"start": 76.555,
+			"end": 76.818
+		},
+		{
+			"index": 206,
+			"word": "shell",
+			"start": 76.818,
+			"end": 77.08
+		},
+		{
+			"index": 207,
+			"word": "commands",
+			"start": 77.08,
+			"end": 77.555
+		},
+		{
+			"index": 208,
+			"word": "can",
+			"start": 77.555,
+			"end": 77.73
+		},
+		{
+			"index": 209,
+			"word": "do",
+			"start": 77.73,
+			"end": 77.905
+		},
+		{
+			"index": 210,
+			"word": "this.",
+			"start": 77.905,
+			"end": 78.63
+		},
+		{
+			"index": 211,
+			"word": "Four",
+			"start": 78.63,
+			"end": 78.968
+		},
+		{
+			"index": 212,
+			"word": "common",
+			"start": 78.968,
+			"end": 79.355
+		},
+		{
+			"index": 213,
+			"word": "choices:",
+			"start": 79.355,
+			"end": 80.305
+		},
+		{
+			"index": 214,
+			"word": "Claude",
+			"start": 80.775,
+			"end": 81.063
+		},
+		{
+			"index": 215,
+			"word": "Code",
+			"start": 81.063,
+			"end": 81.45
+		},
+		{
+			"index": 216,
+			"word": "and",
+			"start": 81.45,
+			"end": 81.575
+		},
+		{
+			"index": 217,
+			"word": "Codex,",
+			"start": 81.575,
+			"end": 82.475
+		},
+		{
+			"index": 218,
+			"word": "made",
+			"start": 82.475,
+			"end": 82.675
+		},
+		{
+			"index": 219,
+			"word": "by",
+			"start": 82.675,
+			"end": 82.863
+		},
+		{
+			"index": 220,
+			"word": "Anthropic",
+			"start": 82.863,
+			"end": 83.575
+		},
+		{
+			"index": 221,
+			"word": "and",
+			"start": 83.575,
+			"end": 83.7
+		},
+		{
+			"index": 222,
+			"word": "OpenAI",
+			"start": 83.7,
+			"end": 84.65
+		},
+		{
+			"index": 223,
+			"word": "and",
+			"start": 84.65,
+			"end": 84.8
+		},
+		{
+			"index": 224,
+			"word": "meant",
+			"start": 84.8,
+			"end": 85.063
+		},
+		{
+			"index": 225,
+			"word": "mainly",
+			"start": 85.063,
+			"end": 85.425
+		},
+		{
+			"index": 226,
+			"word": "for",
+			"start": 85.425,
+			"end": 85.538
+		},
+		{
+			"index": 227,
+			"word": "their",
+			"start": 85.538,
+			"end": 85.725
+		},
+		{
+			"index": 228,
+			"word": "own",
+			"start": 85.725,
+			"end": 85.9
+		},
+		{
+			"index": 229,
+			"word": "models.",
+			"start": 85.9,
+			"end": 86.913
+		},
+		{
+			"index": 230,
+			"word": "They",
+			"start": 86.913,
+			"end": 87.113
+		},
+		{
+			"index": 231,
+			"word": "usually",
+			"start": 87.113,
+			"end": 87.525
+		},
+		{
+			"index": 232,
+			"word": "need",
+			"start": 87.525,
+			"end": 87.713
+		},
+		{
+			"index": 233,
+			"word": "a",
+			"start": 87.713,
+			"end": 87.788
+		},
+		{
+			"index": 234,
+			"word": "paid",
+			"start": 87.788,
+			"end": 88.15
+		},
+		{
+			"index": 235,
+			"word": "subscription",
+			"start": 88.15,
+			"end": 88.925
+		},
+		{
+			"index": 236,
+			"word": "or",
+			"start": 88.925,
+			"end": 89.063
+		},
+		{
+			"index": 237,
+			"word": "an",
+			"start": 89.063,
+			"end": 89.188
+		},
+		{
+			"index": 238,
+			"word": "API",
+			"start": 89.188,
+			"end": 89.813
+		},
+		{
+			"index": 239,
+			"word": "key.",
+			"start": 89.813,
+			"end": 90.525
+		},
+		{
+			"index": 240,
+			"word": "OpenCode",
+			"start": 91.02,
+			"end": 91.72
+		},
+		{
+			"index": 241,
+			"word": "and",
+			"start": 91.72,
+			"end": 91.858
+		},
+		{
+			"index": 242,
+			"word": "Pi,",
+			"start": 91.858,
+			"end": 92.633
+		},
+		{
+			"index": 243,
+			"word": "open",
+			"start": 92.633,
+			"end": 92.983
+		},
+		{
+			"index": 244,
+			"word": "source",
+			"start": 92.983,
+			"end": 93.295
+		},
+		{
+			"index": 245,
+			"word": "agents",
+			"start": 93.295,
+			"end": 93.795
+		},
+		{
+			"index": 246,
+			"word": "that",
+			"start": 93.795,
+			"end": 93.945
+		},
+		{
+			"index": 247,
+			"word": "work",
+			"start": 93.945,
+			"end": 94.208
+		},
+		{
+			"index": 248,
+			"word": "with",
+			"start": 94.208,
+			"end": 94.37
+		},
+		{
+			"index": 249,
+			"word": "different",
+			"start": 94.37,
+			"end": 94.67
+		},
+		{
+			"index": 250,
+			"word": "model",
+			"start": 94.67,
+			"end": 94.995
+		},
+		{
+			"index": 251,
+			"word": "providers.",
+			"start": 94.995,
+			"end": 96.02
+		},
+		{
+			"index": 252,
+			"word": "Your",
+			"start": 96.515,
+			"end": 96.69
+		},
+		{
+			"index": 253,
+			"word": "agent",
+			"start": 96.69,
+			"end": 97.065
+		},
+		{
+			"index": 254,
+			"word": "doesn't",
+			"start": 97.065,
+			"end": 97.365
+		},
+		{
+			"index": 255,
+			"word": "need",
+			"start": 97.365,
+			"end": 97.59
+		},
+		{
+			"index": 256,
+			"word": "anything",
+			"start": 97.59,
+			"end": 97.977
+		},
+		{
+			"index": 257,
+			"word": "extra",
+			"start": 97.977,
+			"end": 98.39
+		},
+		{
+			"index": 258,
+			"word": "to",
+			"start": 98.39,
+			"end": 98.515
+		},
+		{
+			"index": 259,
+			"word": "follow",
+			"start": 98.515,
+			"end": 98.803
+		},
+		{
+			"index": 260,
+			"word": "the",
+			"start": 98.803,
+			"end": 98.89
+		},
+		{
+			"index": 261,
+			"word": "course.",
+			"start": 98.89,
+			"end": 99.79
+		},
+		{
+			"index": 262,
+			"word": "It",
+			"start": 99.79,
+			"end": 99.928
+		},
+		{
+			"index": 263,
+			"word": "can",
+			"start": 99.928,
+			"end": 100.04
+		},
+		{
+			"index": 264,
+			"word": "use",
+			"start": 100.04,
+			"end": 100.253
+		},
+		{
+			"index": 265,
+			"word": "the",
+			"start": 100.253,
+			"end": 100.402
+		},
+		{
+			"index": 266,
+			"word": "hf",
+			"start": 100.402,
+			"end": 100.965
+		},
+		{
+			"index": 267,
+			"word": "CLI",
+			"start": 100.965,
+			"end": 101.865
+		},
+		{
+			"index": 268,
+			"word": "and",
+			"start": 101.865,
+			"end": 102.015
+		},
+		{
+			"index": 269,
+			"word": "read",
+			"start": 102.015,
+			"end": 102.203
+		},
+		{
+			"index": 270,
+			"word": "the",
+			"start": 102.203,
+			"end": 102.29
+		},
+		{
+			"index": 271,
+			"word": "course",
+			"start": 102.29,
+			"end": 102.59
+		},
+		{
+			"index": 272,
+			"word": "pages",
+			"start": 102.59,
+			"end": 103.365
+		},
+		{
+			"index": 273,
+			"word": "and",
+			"start": 103.365,
+			"end": 103.503
+		},
+		{
+			"index": 274,
+			"word": "the",
+			"start": 103.503,
+			"end": 103.59
+		},
+		{
+			"index": 275,
+			"word": "Hugging",
+			"start": 103.59,
+			"end": 103.94
+		},
+		{
+			"index": 276,
+			"word": "Face",
+			"start": 103.94,
+			"end": 104.215
+		},
+		{
+			"index": 277,
+			"word": "docs.",
+			"start": 104.215,
+			"end": 105.152
+		},
+		{
+			"index": 278,
+			"word": "The",
+			"start": 105.152,
+			"end": 105.303
+		},
+		{
+			"index": 279,
+			"word": "setup",
+			"start": 105.303,
+			"end": 105.715
+		},
+		{
+			"index": 280,
+			"word": "page",
+			"start": 105.715,
+			"end": 106.115
+		},
+		{
+			"index": 281,
+			"word": "shows",
+			"start": 106.115,
+			"end": 106.402
+		},
+		{
+			"index": 282,
+			"word": "an",
+			"start": 106.402,
+			"end": 106.54
+		},
+		{
+			"index": 283,
+			"word": "optional",
+			"start": 106.54,
+			"end": 107.053
+		},
+		{
+			"index": 284,
+			"word": "skill",
+			"start": 107.053,
+			"end": 107.54
+		},
+		{
+			"index": 285,
+			"word": "that",
+			"start": 107.54,
+			"end": 107.703
+		},
+		{
+			"index": 286,
+			"word": "teaches",
+			"start": 107.703,
+			"end": 108.115
+		},
+		{
+			"index": 287,
+			"word": "it",
+			"start": 108.115,
+			"end": 108.24
+		},
+		{
+			"index": 288,
+			"word": "the",
+			"start": 108.24,
+			"end": 108.402
+		},
+		{
+			"index": 289,
+			"word": "hf",
+			"start": 108.402,
+			"end": 108.865
+		},
+		{
+			"index": 290,
+			"word": "commands.",
+			"start": 108.865,
+			"end": 109.84
+		}
+	],
+	"textHash": "d7cdf3cc017b086f",
+	"wordCount": 291,
+	"source": "generated"
+}

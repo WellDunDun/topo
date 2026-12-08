@@ -1,0 +1,1435 @@
+{
+	"id": "evaluating-agents-04",
+	"title": "Noise in the recovery rate",
+	"text": "Noise in the recovery rate The recovery rate moves more than the score because it counts fewer runs, not all 771 but only those with a tool error, about 385 for the base model and fewer, down to about 200, for trained models that make fewer errors. Its binomial standard error is the square root of p(1 - p) / n, where p is the rate and n the number of runs. For a rate near 30%, that's about 2.3 points with 390 runs and about 3.2 points with 200. The real standard error is at least that, because the formula assumes independent runs and the three rollouts of a problem aren't. A difference between two evaluations varies about 1.4 times as much as one evaluation, so two evaluations of the same model can differ by 5 points or more in recovery by chance. Habits against noise Compare models on the same problems, in the same job. The evaluation script takes several models ( --models Qwen/Qwen3-1.7B <your-model> ), so package versions and settings match and only the model changes. Anthropic's A statistical approach to model evaluations (2024) recommends this kind of paired comparison on the same questions, with several samples per question. Use enough problems and rollouts. On a handful of problems, the luck of which ones you drew matters more than the model, and running each problem several times ( --num-samples 3 ) steadies the score. Don't judge training from the training reward alone. Each step sees a few problems, some easy and some hard, so the reward jumps around. A fixed set of held-out problems scored every few steps gives a much clearer signal.",
+	"code": "",
+	"resources": [
+		{
+			"label": "A statistical approach to model evaluations",
+			"url": "https://www.anthropic.com/research/statistical-approach-to-model-evals"
+		}
+	],
+	"contentHash": "1b5494c518fbb76e",
+	"wordTimings": [
+		{
+			"word": "Noise",
+			"start": 0.35,
+			"end": 0.738,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "in",
+			"start": 0.738,
+			"end": 0.813,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "the",
+			"start": 0.813,
+			"end": 0.9,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "recovery",
+			"start": 0.9,
+			"end": 1.375,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "rate",
+			"start": 1.375,
+			"end": 1.875,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "The",
+			"start": 2.495,
+			"end": 2.57,
+			"paragraphBreak": true
+		},
+		{
+			"word": "recovery",
+			"start": 2.57,
+			"end": 3.07
+		},
+		{
+			"word": "rate",
+			"start": 3.07,
+			"end": 3.383
+		},
+		{
+			"word": "moves",
+			"start": 3.383,
+			"end": 3.77
+		},
+		{
+			"word": "more",
+			"start": 3.77,
+			"end": 3.983
+		},
+		{
+			"word": "than",
+			"start": 3.983,
+			"end": 4.083
+		},
+		{
+			"word": "the",
+			"start": 4.083,
+			"end": 4.183
+		},
+		{
+			"word": "score",
+			"start": 4.183,
+			"end": 4.57
+		},
+		{
+			"word": "because",
+			"start": 4.57,
+			"end": 4.833
+		},
+		{
+			"word": "it",
+			"start": 4.833,
+			"end": 4.92
+		},
+		{
+			"word": "counts",
+			"start": 4.92,
+			"end": 5.283
+		},
+		{
+			"word": "fewer",
+			"start": 5.283,
+			"end": 5.62
+		},
+		{
+			"word": "runs,",
+			"start": 5.62,
+			"end": 6.42
+		},
+		{
+			"word": "not",
+			"start": 6.42,
+			"end": 6.645
+		},
+		{
+			"word": "all",
+			"start": 6.645,
+			"end": 6.883
+		},
+		{
+			"word": "771",
+			"start": 6.883,
+			"end": 8.308
+		},
+		{
+			"word": "but",
+			"start": 8.308,
+			"end": 8.47
+		},
+		{
+			"word": "only",
+			"start": 8.47,
+			"end": 8.77
+		},
+		{
+			"word": "those",
+			"start": 8.77,
+			"end": 9.07
+		},
+		{
+			"word": "with",
+			"start": 9.07,
+			"end": 9.208
+		},
+		{
+			"word": "a",
+			"start": 9.208,
+			"end": 9.308
+		},
+		{
+			"word": "tool",
+			"start": 9.308,
+			"end": 9.62
+		},
+		{
+			"word": "error,",
+			"start": 9.62,
+			"end": 10.458
+		},
+		{
+			"word": "about",
+			"start": 10.458,
+			"end": 10.808
+		},
+		{
+			"word": "385",
+			"start": 10.808,
+			"end": 12.045
+		},
+		{
+			"word": "for",
+			"start": 12.045,
+			"end": 12.158
+		},
+		{
+			"word": "the",
+			"start": 12.158,
+			"end": 12.245
+		},
+		{
+			"word": "base",
+			"start": 12.245,
+			"end": 12.57
+		},
+		{
+			"word": "model",
+			"start": 12.57,
+			"end": 12.945
+		},
+		{
+			"word": "and",
+			"start": 12.945,
+			"end": 13.083
+		},
+		{
+			"word": "fewer,",
+			"start": 13.083,
+			"end": 13.833
+		},
+		{
+			"word": "down",
+			"start": 13.833,
+			"end": 14.195
+		},
+		{
+			"word": "to",
+			"start": 14.195,
+			"end": 14.345
+		},
+		{
+			"word": "about",
+			"start": 14.345,
+			"end": 14.658
+		},
+		{
+			"word": "200,",
+			"start": 14.658,
+			"end": 15.57
+		},
+		{
+			"word": "for",
+			"start": 15.57,
+			"end": 15.708
+		},
+		{
+			"word": "trained",
+			"start": 15.708,
+			"end": 16.145
+		},
+		{
+			"word": "models",
+			"start": 16.145,
+			"end": 16.595
+		},
+		{
+			"word": "that",
+			"start": 16.595,
+			"end": 16.745
+		},
+		{
+			"word": "make",
+			"start": 16.745,
+			"end": 16.982
+		},
+		{
+			"word": "fewer",
+			"start": 16.982,
+			"end": 17.32
+		},
+		{
+			"word": "errors.",
+			"start": 17.32,
+			"end": 18.395
+		},
+		{
+			"word": "Its",
+			"start": 18.395,
+			"end": 18.645
+		},
+		{
+			"word": "binomial",
+			"start": 18.645,
+			"end": 19.695,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "standard",
+			"start": 20.29,
+			"end": 20.69,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "error",
+			"start": 20.69,
+			"end": 21.065,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "is",
+			"start": 21.065,
+			"end": 21.203
+		},
+		{
+			"word": "the",
+			"start": 21.203,
+			"end": 21.328
+		},
+		{
+			"word": "square",
+			"start": 21.328,
+			"end": 21.69
+		},
+		{
+			"word": "root",
+			"start": 21.69,
+			"end": 21.915
+		},
+		{
+			"word": "of",
+			"start": 21.915,
+			"end": 22.078
+		},
+		{
+			"word": "p(1",
+			"start": 22.078,
+			"end": 22.865,
+			"suffix": ""
+		},
+		{
+			"word": "-",
+			"start": 22.878,
+			"end": 22.903
+		},
+		{
+			"word": "p)",
+			"start": 22.915,
+			"end": 23.24
+		},
+		{
+			"word": "/",
+			"start": 23.24,
+			"end": 23.628
+		},
+		{
+			"word": "n,",
+			"start": 23.628,
+			"end": 24.203
+		},
+		{
+			"word": "where",
+			"start": 24.203,
+			"end": 24.415
+		},
+		{
+			"word": "p",
+			"start": 24.415,
+			"end": 24.69
+		},
+		{
+			"word": "is",
+			"start": 24.69,
+			"end": 24.803
+		},
+		{
+			"word": "the",
+			"start": 24.803,
+			"end": 24.915
+		},
+		{
+			"word": "rate",
+			"start": 24.915,
+			"end": 25.303
+		},
+		{
+			"word": "and",
+			"start": 25.303,
+			"end": 25.49
+		},
+		{
+			"word": "n",
+			"start": 25.49,
+			"end": 25.653
+		},
+		{
+			"word": "the",
+			"start": 25.653,
+			"end": 25.753
+		},
+		{
+			"word": "number",
+			"start": 25.753,
+			"end": 25.978
+		},
+		{
+			"word": "of",
+			"start": 25.978,
+			"end": 26.09
+		},
+		{
+			"word": "runs.",
+			"start": 26.09,
+			"end": 27.078
+		},
+		{
+			"word": "For",
+			"start": 27.078,
+			"end": 27.215
+		},
+		{
+			"word": "a",
+			"start": 27.215,
+			"end": 27.315
+		},
+		{
+			"word": "rate",
+			"start": 27.315,
+			"end": 27.553
+		},
+		{
+			"word": "near",
+			"start": 27.553,
+			"end": 27.828
+		},
+		{
+			"word": "30%,",
+			"start": 27.828,
+			"end": 28.953
+		},
+		{
+			"word": "that's",
+			"start": 28.953,
+			"end": 29.215
+		},
+		{
+			"word": "about",
+			"start": 29.215,
+			"end": 29.565
+		},
+		{
+			"word": "2.3",
+			"start": 29.565,
+			"end": 30.34
+		},
+		{
+			"word": "points",
+			"start": 30.34,
+			"end": 30.753
+		},
+		{
+			"word": "with",
+			"start": 30.753,
+			"end": 30.965
+		},
+		{
+			"word": "390",
+			"start": 30.965,
+			"end": 31.89
+		},
+		{
+			"word": "runs",
+			"start": 31.89,
+			"end": 32.627
+		},
+		{
+			"word": "and",
+			"start": 32.627,
+			"end": 32.728
+		},
+		{
+			"word": "about",
+			"start": 32.728,
+			"end": 33.09
+		},
+		{
+			"word": "3.2",
+			"start": 33.09,
+			"end": 33.84
+		},
+		{
+			"word": "points",
+			"start": 33.84,
+			"end": 34.203
+		},
+		{
+			"word": "with",
+			"start": 34.203,
+			"end": 34.415
+		},
+		{
+			"word": "200.",
+			"start": 34.415,
+			"end": 35.628
+		},
+		{
+			"word": "The",
+			"start": 35.628,
+			"end": 35.778
+		},
+		{
+			"word": "real",
+			"start": 35.778,
+			"end": 36.065
+		},
+		{
+			"word": "standard",
+			"start": 36.065,
+			"end": 36.49
+		},
+		{
+			"word": "error",
+			"start": 36.49,
+			"end": 36.89
+		},
+		{
+			"word": "is",
+			"start": 36.89,
+			"end": 37.015
+		},
+		{
+			"word": "at",
+			"start": 37.015,
+			"end": 37.128
+		},
+		{
+			"word": "least",
+			"start": 37.128,
+			"end": 37.378
+		},
+		{
+			"word": "that,",
+			"start": 37.378,
+			"end": 37.74
+		},
+		{
+			"word": "because",
+			"start": 37.74,
+			"end": 38.115
+		},
+		{
+			"word": "the",
+			"start": 38.153,
+			"end": 38.528
+		},
+		{
+			"word": "formula",
+			"start": 39.435,
+			"end": 39.948
+		},
+		{
+			"word": "assumes",
+			"start": 39.948,
+			"end": 40.473
+		},
+		{
+			"word": "independent",
+			"start": 40.473,
+			"end": 41.06
+		},
+		{
+			"word": "runs",
+			"start": 41.06,
+			"end": 41.81
+		},
+		{
+			"word": "and",
+			"start": 41.81,
+			"end": 41.948
+		},
+		{
+			"word": "the",
+			"start": 41.948,
+			"end": 42.085
+		},
+		{
+			"word": "three",
+			"start": 42.085,
+			"end": 42.385
+		},
+		{
+			"word": "rollouts",
+			"start": 42.385,
+			"end": 42.872
+		},
+		{
+			"word": "of",
+			"start": 42.872,
+			"end": 42.948
+		},
+		{
+			"word": "a",
+			"start": 42.948,
+			"end": 43.01
+		},
+		{
+			"word": "problem",
+			"start": 43.01,
+			"end": 43.435
+		},
+		{
+			"word": "aren't.",
+			"start": 43.435,
+			"end": 44.348
+		},
+		{
+			"word": "A",
+			"start": 44.348,
+			"end": 44.46
+		},
+		{
+			"word": "difference",
+			"start": 44.46,
+			"end": 44.885
+		},
+		{
+			"word": "between",
+			"start": 44.885,
+			"end": 45.26
+		},
+		{
+			"word": "two",
+			"start": 45.26,
+			"end": 45.535
+		},
+		{
+			"word": "evaluations",
+			"start": 45.535,
+			"end": 46.723
+		},
+		{
+			"word": "varies",
+			"start": 46.723,
+			"end": 47.185
+		},
+		{
+			"word": "about",
+			"start": 47.185,
+			"end": 47.497
+		},
+		{
+			"word": "1.4",
+			"start": 47.497,
+			"end": 48.323
+		},
+		{
+			"word": "times",
+			"start": 48.323,
+			"end": 48.823
+		},
+		{
+			"word": "as",
+			"start": 48.823,
+			"end": 48.997
+		},
+		{
+			"word": "much",
+			"start": 48.997,
+			"end": 49.26
+		},
+		{
+			"word": "as",
+			"start": 49.26,
+			"end": 49.41
+		},
+		{
+			"word": "one",
+			"start": 49.41,
+			"end": 49.585
+		},
+		{
+			"word": "evaluation,",
+			"start": 49.585,
+			"end": 50.823
+		},
+		{
+			"word": "so",
+			"start": 50.823,
+			"end": 51.022
+		},
+		{
+			"word": "two",
+			"start": 51.022,
+			"end": 51.285
+		},
+		{
+			"word": "evaluations",
+			"start": 51.285,
+			"end": 52.022
+		},
+		{
+			"word": "of",
+			"start": 52.022,
+			"end": 52.098
+		},
+		{
+			"word": "the",
+			"start": 52.098,
+			"end": 52.198
+		},
+		{
+			"word": "same",
+			"start": 52.198,
+			"end": 52.485
+		},
+		{
+			"word": "model",
+			"start": 52.485,
+			"end": 53.048
+		},
+		{
+			"word": "can",
+			"start": 53.048,
+			"end": 53.26
+		},
+		{
+			"word": "differ",
+			"start": 53.26,
+			"end": 53.585
+		},
+		{
+			"word": "by",
+			"start": 53.585,
+			"end": 53.81
+		},
+		{
+			"word": "5",
+			"start": 53.81,
+			"end": 54.185
+		},
+		{
+			"word": "points",
+			"start": 54.185,
+			"end": 54.647
+		},
+		{
+			"word": "or",
+			"start": 54.647,
+			"end": 54.81
+		},
+		{
+			"word": "more",
+			"start": 54.81,
+			"end": 55.048
+		},
+		{
+			"word": "in",
+			"start": 55.048,
+			"end": 55.685
+		},
+		{
+			"word": "recovery",
+			"start": 56.33,
+			"end": 56.78
+		},
+		{
+			"word": "by",
+			"start": 56.78,
+			"end": 56.968
+		},
+		{
+			"word": "chance.",
+			"start": 56.968,
+			"end": 57.805
+		},
+		{
+			"word": "Habits",
+			"start": 58.325,
+			"end": 58.688,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "against",
+			"start": 58.688,
+			"end": 59.025,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "noise",
+			"start": 59.025,
+			"end": 59.675,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Compare",
+			"start": 60.32,
+			"end": 60.695,
+			"paragraphBreak": true
+		},
+		{
+			"word": "models",
+			"start": 60.695,
+			"end": 61.058
+		},
+		{
+			"word": "on",
+			"start": 61.058,
+			"end": 61.158
+		},
+		{
+			"word": "the",
+			"start": 61.158,
+			"end": 61.258
+		},
+		{
+			"word": "same",
+			"start": 61.258,
+			"end": 61.545
+		},
+		{
+			"word": "problems,",
+			"start": 61.545,
+			"end": 62.145
+		},
+		{
+			"word": "in",
+			"start": 62.145,
+			"end": 62.233
+		},
+		{
+			"word": "the",
+			"start": 62.233,
+			"end": 62.333
+		},
+		{
+			"word": "same",
+			"start": 62.333,
+			"end": 62.67
+		},
+		{
+			"word": "job.",
+			"start": 62.67,
+			"end": 63.52
+		},
+		{
+			"word": "The",
+			"start": 63.52,
+			"end": 63.645
+		},
+		{
+			"word": "evaluation",
+			"start": 63.645,
+			"end": 64.358
+		},
+		{
+			"word": "script",
+			"start": 64.358,
+			"end": 64.783
+		},
+		{
+			"word": "takes",
+			"start": 64.783,
+			"end": 65.058
+		},
+		{
+			"word": "several",
+			"start": 65.058,
+			"end": 65.395
+		},
+		{
+			"word": "models",
+			"start": 65.395,
+			"end": 66.158
+		},
+		{
+			"word": "(",
+			"start": 66.158,
+			"end": 66.245,
+			"suffix": ""
+		},
+		{
+			"word": "--models Qwen/Qwen3-1.7B <your-model>",
+			"start": 66.245,
+			"end": 70.62,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "),",
+			"start": 70.62,
+			"end": 70.72
+		},
+		{
+			"word": "so",
+			"start": 70.72,
+			"end": 70.97
+		},
+		{
+			"word": "package",
+			"start": 70.97,
+			"end": 71.42
+		},
+		{
+			"word": "versions",
+			"start": 71.42,
+			"end": 71.945
+		},
+		{
+			"word": "and",
+			"start": 71.945,
+			"end": 72.083
+		},
+		{
+			"word": "settings",
+			"start": 72.083,
+			"end": 72.533
+		},
+		{
+			"word": "match",
+			"start": 72.533,
+			"end": 73.008
+		},
+		{
+			"word": "and",
+			"start": 73.008,
+			"end": 73.183
+		},
+		{
+			"word": "only",
+			"start": 73.183,
+			"end": 73.495
+		},
+		{
+			"word": "the",
+			"start": 73.495,
+			"end": 73.595
+		},
+		{
+			"word": "model",
+			"start": 73.595,
+			"end": 73.92
+		},
+		{
+			"word": "changes.",
+			"start": 73.92,
+			"end": 75.045
+		},
+		{
+			"word": "Anthropic's",
+			"start": 75.045,
+			"end": 75.72
+		},
+		{
+			"word": "A",
+			"start": 75.72,
+			"end": 75.82
+		},
+		{
+			"word": "statistical",
+			"start": 75.82,
+			"end": 76.895
+		},
+		{
+			"word": "approach",
+			"start": 77.49,
+			"end": 77.978
+		},
+		{
+			"word": "to",
+			"start": 77.978,
+			"end": 78.128
+		},
+		{
+			"word": "model",
+			"start": 78.128,
+			"end": 78.515
+		},
+		{
+			"word": "evaluations",
+			"start": 78.515,
+			"end": 79.703
+		},
+		{
+			"word": "(2024)",
+			"start": 79.703,
+			"end": 81.128
+		},
+		{
+			"word": "recommends",
+			"start": 81.128,
+			"end": 81.715
+		},
+		{
+			"word": "this",
+			"start": 81.715,
+			"end": 81.915
+		},
+		{
+			"word": "kind",
+			"start": 81.915,
+			"end": 82.153
+		},
+		{
+			"word": "of",
+			"start": 82.153,
+			"end": 82.278
+		},
+		{
+			"word": "paired",
+			"start": 82.278,
+			"end": 82.64
+		},
+		{
+			"word": "comparison",
+			"start": 82.64,
+			"end": 83.29
+		},
+		{
+			"word": "on",
+			"start": 83.29,
+			"end": 83.403
+		},
+		{
+			"word": "the",
+			"start": 83.403,
+			"end": 83.503
+		},
+		{
+			"word": "same",
+			"start": 83.503,
+			"end": 83.79
+		},
+		{
+			"word": "questions,",
+			"start": 83.79,
+			"end": 84.715
+		},
+		{
+			"word": "with",
+			"start": 84.715,
+			"end": 84.928
+		},
+		{
+			"word": "several",
+			"start": 84.928,
+			"end": 85.328
+		},
+		{
+			"word": "samples",
+			"start": 85.328,
+			"end": 85.79
+		},
+		{
+			"word": "per",
+			"start": 85.79,
+			"end": 85.915
+		},
+		{
+			"word": "question.",
+			"start": 85.915,
+			"end": 86.84
+		},
+		{
+			"word": "Use",
+			"start": 87.36,
+			"end": 87.585,
+			"paragraphBreak": true
+		},
+		{
+			"word": "enough",
+			"start": 87.585,
+			"end": 87.91
+		},
+		{
+			"word": "problems",
+			"start": 87.91,
+			"end": 88.46
+		},
+		{
+			"word": "and",
+			"start": 88.46,
+			"end": 88.585
+		},
+		{
+			"word": "rollouts.",
+			"start": 88.585,
+			"end": 89.685
+		},
+		{
+			"word": "On",
+			"start": 89.685,
+			"end": 89.835
+		},
+		{
+			"word": "a",
+			"start": 89.835,
+			"end": 89.948
+		},
+		{
+			"word": "handful",
+			"start": 89.948,
+			"end": 90.373
+		},
+		{
+			"word": "of",
+			"start": 90.373,
+			"end": 90.46
+		},
+		{
+			"word": "problems,",
+			"start": 90.46,
+			"end": 91.31
+		},
+		{
+			"word": "the",
+			"start": 91.31,
+			"end": 91.448
+		},
+		{
+			"word": "luck",
+			"start": 91.448,
+			"end": 91.735
+		},
+		{
+			"word": "of",
+			"start": 91.735,
+			"end": 91.885
+		},
+		{
+			"word": "which",
+			"start": 91.885,
+			"end": 92.135
+		},
+		{
+			"word": "ones",
+			"start": 92.135,
+			"end": 92.41
+		},
+		{
+			"word": "you",
+			"start": 92.41,
+			"end": 92.573
+		},
+		{
+			"word": "drew",
+			"start": 92.573,
+			"end": 92.823
+		},
+		{
+			"word": "matters",
+			"start": 92.823,
+			"end": 93.298
+		},
+		{
+			"word": "more",
+			"start": 93.298,
+			"end": 93.535
+		},
+		{
+			"word": "than",
+			"start": 93.535,
+			"end": 93.648
+		},
+		{
+			"word": "the",
+			"start": 93.648,
+			"end": 93.735
+		},
+		{
+			"word": "model,",
+			"start": 93.735,
+			"end": 94.485
+		},
+		{
+			"word": "and",
+			"start": 94.485,
+			"end": 94.61
+		},
+		{
+			"word": "running",
+			"start": 94.61,
+			"end": 94.96
+		},
+		{
+			"word": "each",
+			"start": 94.96,
+			"end": 95.185
+		},
+		{
+			"word": "problem",
+			"start": 95.185,
+			"end": 95.66
+		},
+		{
+			"word": "several",
+			"start": 95.66,
+			"end": 96.06
+		},
+		{
+			"word": "times",
+			"start": 96.06,
+			"end": 96.748
+		},
+		{
+			"word": "(",
+			"start": 96.748,
+			"end": 96.835,
+			"suffix": ""
+		},
+		{
+			"word": "--num-samples 3",
+			"start": 96.835,
+			"end": 98.11,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": ")",
+			"start": 98.11,
+			"end": 98.21
+		},
+		{
+			"word": "steadies",
+			"start": 98.21,
+			"end": 98.635
+		},
+		{
+			"word": "the",
+			"start": 98.635,
+			"end": 98.735
+		},
+		{
+			"word": "score.",
+			"start": 98.735,
+			"end": 99.56
+		},
+		{
+			"word": "Don't",
+			"start": 100.055,
+			"end": 100.293,
+			"paragraphBreak": true
+		},
+		{
+			"word": "judge",
+			"start": 100.293,
+			"end": 100.643
+		},
+		{
+			"word": "training",
+			"start": 100.643,
+			"end": 101.055
+		},
+		{
+			"word": "from",
+			"start": 101.055,
+			"end": 101.193
+		},
+		{
+			"word": "the",
+			"start": 101.193,
+			"end": 101.28
+		},
+		{
+			"word": "training",
+			"start": 101.28,
+			"end": 101.68
+		},
+		{
+			"word": "reward",
+			"start": 101.68,
+			"end": 102.055
+		},
+		{
+			"word": "alone.",
+			"start": 102.055,
+			"end": 102.993
+		},
+		{
+			"word": "Each",
+			"start": 102.993,
+			"end": 103.23
+		},
+		{
+			"word": "step",
+			"start": 103.23,
+			"end": 103.555
+		},
+		{
+			"word": "sees",
+			"start": 103.555,
+			"end": 103.768
+		},
+		{
+			"word": "a",
+			"start": 103.768,
+			"end": 103.83
+		},
+		{
+			"word": "few",
+			"start": 103.83,
+			"end": 104.055
+		},
+		{
+			"word": "problems,",
+			"start": 104.055,
+			"end": 104.893
+		},
+		{
+			"word": "some",
+			"start": 104.893,
+			"end": 105.143
+		},
+		{
+			"word": "easy",
+			"start": 105.143,
+			"end": 105.605
+		},
+		{
+			"word": "and",
+			"start": 105.605,
+			"end": 105.73
+		},
+		{
+			"word": "some",
+			"start": 105.73,
+			"end": 105.93
+		},
+		{
+			"word": "hard,",
+			"start": 105.93,
+			"end": 106.605
+		},
+		{
+			"word": "so",
+			"start": 106.605,
+			"end": 106.78
+		},
+		{
+			"word": "the",
+			"start": 106.78,
+			"end": 106.88
+		},
+		{
+			"word": "reward",
+			"start": 106.88,
+			"end": 107.343
+		},
+		{
+			"word": "jumps",
+			"start": 107.343,
+			"end": 107.655
+		},
+		{
+			"word": "around.",
+			"start": 107.655,
+			"end": 108.743
+		},
+		{
+			"word": "A",
+			"start": 108.743,
+			"end": 108.88
+		},
+		{
+			"word": "fixed",
+			"start": 108.88,
+			"end": 109.18
+		},
+		{
+			"word": "set",
+			"start": 109.18,
+			"end": 109.368
+		},
+		{
+			"word": "of",
+			"start": 109.368,
+			"end": 109.455
+		},
+		{
+			"word": "held-out",
+			"start": 109.455,
+			"end": 109.855
+		},
+		{
+			"word": "problems",
+			"start": 109.855,
+			"end": 110.418
+		},
+		{
+			"word": "scored",
+			"start": 110.418,
+			"end": 110.793
+		},
+		{
+			"word": "every",
+			"start": 110.793,
+			"end": 111.118
+		},
+		{
+			"word": "few",
+			"start": 111.118,
+			"end": 111.355
+		},
+		{
+			"word": "steps",
+			"start": 111.355,
+			"end": 111.843
+		},
+		{
+			"word": "gives",
+			"start": 111.843,
+			"end": 112.093
+		},
+		{
+			"word": "a",
+			"start": 112.093,
+			"end": 112.193
+		},
+		{
+			"word": "much",
+			"start": 112.193,
+			"end": 112.493
+		},
+		{
+			"word": "clearer",
+			"start": 112.493,
+			"end": 112.893
+		},
+		{
+			"word": "signal.",
+			"start": 112.893,
+			"end": 113.755
+		}
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 273
+	},
+	"groupId": "evaluating-agents",
+	"groupTitle": "Evaluating agents",
+	"isFirstInGroup": false,
+	"audioFile": "evaluating-agents-04.68c05827.webm"
+}

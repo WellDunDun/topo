@@ -1,0 +1,1036 @@
+{
+	"id": "hands-on-measure-your-baseline-03",
+	"title": "What to expect",
+	"text": "--num-samples 3 runs every problem three times and averages, which gives a steadier number. Add --print-samples 1 if you also want the logs to show one full trajectory, which you can compare with Anatomy of an agent trace. The command prints the job ID ( Job started with ID: ... ) and then streams the logs until the job ends. To get your terminal back instead, add --detach after run and follow the logs with hf jobs logs -f <job_id>. The command passes no token. The job only downloads a public model and a public dataset, and pushes nothing, so the code the model writes has no token to find. It takes 10 to 15 minutes on an L4 GPU ( l4x1, $0.80 per hour), so around $0.20. You can also hand this page to your code agent. It can read the .md version and run the same command. See Working through the course with your agent. What to expect The job prints a running mean every 25 runs. Near the end come these lines, and the one to look for is RESULT:",
+	"code": "[eval] Qwen/Qwen3-1.7B: 2667 model turns, 104 tokens per turn on average, 3 cut at --max-tokens\n[eval] Qwen/Qwen3-1.7B: 385/771 runs hit a tool error, 116 of them still passed every test (30.1%)\n[eval] RESULT Qwen/Qwen3-1.7B: mean fraction of hidden tests passed = 0.4855",
+	"resources": [
+		{
+			"label": "Anatomy of an agent trace",
+			"url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit1/anatomy-of-a-trace.mdx"
+		},
+		{
+			"label": "Working through the course with your agent",
+			"url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit0/onboarding.mdx#working-through-the-course-with-your-agent"
+		}
+	],
+	"contentHash": "586f14ea2bc7d2e5",
+	"wordTimings": [
+		{
+			"word": "--num-samples 3",
+			"start": 0.3,
+			"end": 1.338,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "runs",
+			"start": 1.338,
+			"end": 1.738
+		},
+		{
+			"word": "every",
+			"start": 1.738,
+			"end": 2.05
+		},
+		{
+			"word": "problem",
+			"start": 2.05,
+			"end": 2.525
+		},
+		{
+			"word": "three",
+			"start": 2.525,
+			"end": 2.788
+		},
+		{
+			"word": "times",
+			"start": 2.788,
+			"end": 3.238
+		},
+		{
+			"word": "and",
+			"start": 3.238,
+			"end": 3.35
+		},
+		{
+			"word": "averages,",
+			"start": 3.35,
+			"end": 4.25
+		},
+		{
+			"word": "which",
+			"start": 4.25,
+			"end": 4.45
+		},
+		{
+			"word": "gives",
+			"start": 4.45,
+			"end": 4.663
+		},
+		{
+			"word": "a",
+			"start": 4.663,
+			"end": 4.725
+		},
+		{
+			"word": "steadier",
+			"start": 4.725,
+			"end": 5.175
+		},
+		{
+			"word": "number.",
+			"start": 5.175,
+			"end": 6.2
+		},
+		{
+			"word": "Add",
+			"start": 6.2,
+			"end": 6.475,
+			"suffix": ""
+		},
+		{
+			"word": "--print-samples 1",
+			"start": 6.475,
+			"end": 7.475,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "if",
+			"start": 7.475,
+			"end": 7.588
+		},
+		{
+			"word": "you",
+			"start": 7.588,
+			"end": 7.713
+		},
+		{
+			"word": "also",
+			"start": 7.713,
+			"end": 8.075
+		},
+		{
+			"word": "want",
+			"start": 8.075,
+			"end": 8.238
+		},
+		{
+			"word": "the",
+			"start": 8.238,
+			"end": 8.325
+		},
+		{
+			"word": "logs",
+			"start": 8.325,
+			"end": 8.775
+		},
+		{
+			"word": "to",
+			"start": 8.775,
+			"end": 8.913
+		},
+		{
+			"word": "show",
+			"start": 8.913,
+			"end": 9.188
+		},
+		{
+			"word": "one",
+			"start": 9.188,
+			"end": 9.438
+		},
+		{
+			"word": "full",
+			"start": 9.438,
+			"end": 9.675
+		},
+		{
+			"word": "trajectory,",
+			"start": 9.675,
+			"end": 10.65
+		},
+		{
+			"word": "which",
+			"start": 10.65,
+			"end": 10.85
+		},
+		{
+			"word": "you",
+			"start": 10.85,
+			"end": 10.95
+		},
+		{
+			"word": "can",
+			"start": 10.95,
+			"end": 11.1
+		},
+		{
+			"word": "compare",
+			"start": 11.1,
+			"end": 11.6
+		},
+		{
+			"word": "with",
+			"start": 11.6,
+			"end": 11.75
+		},
+		{
+			"word": "Anatomy",
+			"start": 11.75,
+			"end": 12.438
+		},
+		{
+			"word": "of",
+			"start": 12.438,
+			"end": 12.538
+		},
+		{
+			"word": "an",
+			"start": 12.538,
+			"end": 12.663
+		},
+		{
+			"word": "agent",
+			"start": 12.663,
+			"end": 13.025
+		},
+		{
+			"word": "trace.",
+			"start": 13.025,
+			"end": 14.013
+		},
+		{
+			"word": "The",
+			"start": 14.013,
+			"end": 14.125
+		},
+		{
+			"word": "command",
+			"start": 14.125,
+			"end": 14.95
+		},
+		{
+			"word": "prints",
+			"start": 15.57,
+			"end": 15.87
+		},
+		{
+			"word": "the",
+			"start": 15.87,
+			"end": 15.983
+		},
+		{
+			"word": "job",
+			"start": 15.983,
+			"end": 16.333
+		},
+		{
+			"word": "ID",
+			"start": 16.333,
+			"end": 16.983
+		},
+		{
+			"word": "(",
+			"start": 16.983,
+			"end": 17.083
+		},
+		{
+			"word": "Job started with ID: ...",
+			"start": 17.083,
+			"end": 18.883,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": ")",
+			"start": 18.883,
+			"end": 18.983
+		},
+		{
+			"word": "and",
+			"start": 19.045,
+			"end": 19.158
+		},
+		{
+			"word": "then",
+			"start": 19.158,
+			"end": 19.358
+		},
+		{
+			"word": "streams",
+			"start": 19.358,
+			"end": 19.77
+		},
+		{
+			"word": "the",
+			"start": 19.77,
+			"end": 19.87
+		},
+		{
+			"word": "logs",
+			"start": 19.87,
+			"end": 20.258
+		},
+		{
+			"word": "until",
+			"start": 20.258,
+			"end": 20.508
+		},
+		{
+			"word": "the",
+			"start": 20.508,
+			"end": 20.595
+		},
+		{
+			"word": "job",
+			"start": 20.595,
+			"end": 20.87
+		},
+		{
+			"word": "ends.",
+			"start": 20.87,
+			"end": 21.808
+		},
+		{
+			"word": "To",
+			"start": 21.808,
+			"end": 21.92
+		},
+		{
+			"word": "get",
+			"start": 21.92,
+			"end": 22.083
+		},
+		{
+			"word": "your",
+			"start": 22.083,
+			"end": 22.195
+		},
+		{
+			"word": "terminal",
+			"start": 22.195,
+			"end": 22.595
+		},
+		{
+			"word": "back",
+			"start": 22.595,
+			"end": 22.858
+		},
+		{
+			"word": "instead,",
+			"start": 22.858,
+			"end": 23.758
+		},
+		{
+			"word": "add",
+			"start": 23.758,
+			"end": 24.02,
+			"suffix": ""
+		},
+		{
+			"word": "--detach",
+			"start": 24.02,
+			"end": 24.545,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "after",
+			"start": 24.545,
+			"end": 24.845
+		},
+		{
+			"word": "run",
+			"start": 24.845,
+			"end": 25.358,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "and",
+			"start": 25.358,
+			"end": 25.508
+		},
+		{
+			"word": "follow",
+			"start": 25.508,
+			"end": 25.845
+		},
+		{
+			"word": "the",
+			"start": 25.845,
+			"end": 25.97
+		},
+		{
+			"word": "logs",
+			"start": 25.97,
+			"end": 26.42
+		},
+		{
+			"word": "with",
+			"start": 26.42,
+			"end": 26.608
+		},
+		{
+			"word": "hf jobs logs -f <job_id>.",
+			"start": 26.608,
+			"end": 29.395,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "The",
+			"start": 29.865,
+			"end": 29.94,
+			"paragraphBreak": true
+		},
+		{
+			"word": "command",
+			"start": 29.94,
+			"end": 30.478
+		},
+		{
+			"word": "passes",
+			"start": 30.478,
+			"end": 30.99
+		},
+		{
+			"word": "no",
+			"start": 30.99,
+			"end": 31.19
+		},
+		{
+			"word": "token.",
+			"start": 31.19,
+			"end": 32.203
+		},
+		{
+			"word": "The",
+			"start": 32.203,
+			"end": 32.353
+		},
+		{
+			"word": "job",
+			"start": 32.353,
+			"end": 32.728
+		},
+		{
+			"word": "only",
+			"start": 32.728,
+			"end": 33.052
+		},
+		{
+			"word": "downloads",
+			"start": 33.052,
+			"end": 33.628
+		},
+		{
+			"word": "a",
+			"start": 33.628,
+			"end": 33.69
+		},
+		{
+			"word": "public",
+			"start": 33.69,
+			"end": 34.09
+		},
+		{
+			"word": "model",
+			"start": 34.09,
+			"end": 34.515
+		},
+		{
+			"word": "and",
+			"start": 34.515,
+			"end": 34.628
+		},
+		{
+			"word": "a",
+			"start": 34.628,
+			"end": 34.69
+		},
+		{
+			"word": "public",
+			"start": 34.69,
+			"end": 35.09
+		},
+		{
+			"word": "dataset,",
+			"start": 35.09,
+			"end": 35.915
+		},
+		{
+			"word": "and",
+			"start": 35.915,
+			"end": 36.04
+		},
+		{
+			"word": "pushes",
+			"start": 36.04,
+			"end": 36.44
+		},
+		{
+			"word": "nothing,",
+			"start": 36.44,
+			"end": 37.19
+		},
+		{
+			"word": "so",
+			"start": 37.19,
+			"end": 37.328
+		},
+		{
+			"word": "the",
+			"start": 37.328,
+			"end": 37.415
+		},
+		{
+			"word": "code",
+			"start": 37.415,
+			"end": 37.703
+		},
+		{
+			"word": "the",
+			"start": 37.703,
+			"end": 37.79
+		},
+		{
+			"word": "model",
+			"start": 37.79,
+			"end": 38.14
+		},
+		{
+			"word": "writes",
+			"start": 38.14,
+			"end": 38.49
+		},
+		{
+			"word": "has",
+			"start": 38.49,
+			"end": 38.665
+		},
+		{
+			"word": "no",
+			"start": 38.665,
+			"end": 38.84
+		},
+		{
+			"word": "token",
+			"start": 38.84,
+			"end": 39.14
+		},
+		{
+			"word": "to",
+			"start": 39.14,
+			"end": 39.265
+		},
+		{
+			"word": "find.",
+			"start": 39.265,
+			"end": 40.115
+		},
+		{
+			"word": "It",
+			"start": 40.585,
+			"end": 40.71,
+			"paragraphBreak": true
+		},
+		{
+			"word": "takes",
+			"start": 40.71,
+			"end": 40.998
+		},
+		{
+			"word": "10",
+			"start": 40.998,
+			"end": 41.26
+		},
+		{
+			"word": "to",
+			"start": 41.26,
+			"end": 41.36
+		},
+		{
+			"word": "15",
+			"start": 41.36,
+			"end": 41.748
+		},
+		{
+			"word": "minutes",
+			"start": 41.748,
+			"end": 42.023
+		},
+		{
+			"word": "on",
+			"start": 42.023,
+			"end": 42.123
+		},
+		{
+			"word": "an",
+			"start": 42.123,
+			"end": 42.248
+		},
+		{
+			"word": "L4",
+			"start": 42.248,
+			"end": 42.723
+		},
+		{
+			"word": "GPU",
+			"start": 42.723,
+			"end": 43.698
+		},
+		{
+			"word": "(",
+			"start": 43.698,
+			"end": 43.885
+		},
+		{
+			"word": "l4x1,",
+			"start": 43.885,
+			"end": 45.173,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "$0.80",
+			"start": 45.173,
+			"end": 45.81
+		},
+		{
+			"word": "per",
+			"start": 45.81,
+			"end": 45.935
+		},
+		{
+			"word": "hour),",
+			"start": 45.935,
+			"end": 46.585
+		},
+		{
+			"word": "so",
+			"start": 46.585,
+			"end": 46.785
+		},
+		{
+			"word": "around",
+			"start": 46.785,
+			"end": 47.11
+		},
+		{
+			"word": "$0.20.",
+			"start": 47.11,
+			"end": 48.21
+		},
+		{
+			"word": "You",
+			"start": 48.68,
+			"end": 48.768,
+			"paragraphBreak": true
+		},
+		{
+			"word": "can",
+			"start": 48.768,
+			"end": 48.88
+		},
+		{
+			"word": "also",
+			"start": 48.88,
+			"end": 49.23
+		},
+		{
+			"word": "hand",
+			"start": 49.23,
+			"end": 49.493
+		},
+		{
+			"word": "this",
+			"start": 49.493,
+			"end": 49.655
+		},
+		{
+			"word": "page",
+			"start": 49.655,
+			"end": 50.005
+		},
+		{
+			"word": "to",
+			"start": 50.005,
+			"end": 50.093
+		},
+		{
+			"word": "your",
+			"start": 50.093,
+			"end": 50.205
+		},
+		{
+			"word": "code",
+			"start": 50.205,
+			"end": 50.455
+		},
+		{
+			"word": "agent.",
+			"start": 50.455,
+			"end": 51.305
+		},
+		{
+			"word": "It",
+			"start": 51.305,
+			"end": 51.455
+		},
+		{
+			"word": "can",
+			"start": 51.455,
+			"end": 51.63
+		},
+		{
+			"word": "read",
+			"start": 51.63,
+			"end": 51.93
+		},
+		{
+			"word": "the",
+			"start": 51.93,
+			"end": 52.068
+		},
+		{
+			"word": ".md",
+			"start": 52.068,
+			"end": 52.53,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "version",
+			"start": 52.53,
+			"end": 53.043
+		},
+		{
+			"word": "and",
+			"start": 53.043,
+			"end": 53.18
+		},
+		{
+			"word": "run",
+			"start": 53.18,
+			"end": 53.418
+		},
+		{
+			"word": "the",
+			"start": 53.418,
+			"end": 53.518
+		},
+		{
+			"word": "same",
+			"start": 53.518,
+			"end": 53.855
+		},
+		{
+			"word": "command.",
+			"start": 53.855,
+			"end": 54.893
+		},
+		{
+			"word": "See",
+			"start": 54.893,
+			"end": 55.18
+		},
+		{
+			"word": "Working",
+			"start": 55.18,
+			"end": 55.53
+		},
+		{
+			"word": "through",
+			"start": 55.53,
+			"end": 55.718
+		},
+		{
+			"word": "the",
+			"start": 55.718,
+			"end": 55.805
+		},
+		{
+			"word": "course",
+			"start": 55.805,
+			"end": 56.13
+		},
+		{
+			"word": "with",
+			"start": 56.13,
+			"end": 56.268
+		},
+		{
+			"word": "your",
+			"start": 56.268,
+			"end": 56.38
+		},
+		{
+			"word": "agent.",
+			"start": 56.38,
+			"end": 57.23
+		},
+		{
+			"word": "What",
+			"start": 57.8,
+			"end": 57.975,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "to",
+			"start": 57.975,
+			"end": 58.113,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "expect",
+			"start": 58.113,
+			"end": 58.825,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "The",
+			"start": 59.445,
+			"end": 59.558,
+			"paragraphBreak": true
+		},
+		{
+			"word": "job",
+			"start": 59.558,
+			"end": 59.958
+		},
+		{
+			"word": "prints",
+			"start": 59.958,
+			"end": 60.22
+		},
+		{
+			"word": "a",
+			"start": 60.22,
+			"end": 60.333
+		},
+		{
+			"word": "running",
+			"start": 60.333,
+			"end": 60.695
+		},
+		{
+			"word": "mean",
+			"start": 60.695,
+			"end": 61.083
+		},
+		{
+			"word": "every",
+			"start": 61.083,
+			"end": 61.408
+		},
+		{
+			"word": "25",
+			"start": 61.408,
+			"end": 62.07
+		},
+		{
+			"word": "runs.",
+			"start": 62.07,
+			"end": 63.02
+		},
+		{
+			"word": "Near",
+			"start": 63.02,
+			"end": 63.258
+		},
+		{
+			"word": "the",
+			"start": 63.258,
+			"end": 63.395
+		},
+		{
+			"word": "end",
+			"start": 63.395,
+			"end": 63.695
+		},
+		{
+			"word": "come",
+			"start": 63.695,
+			"end": 63.883
+		},
+		{
+			"word": "these",
+			"start": 63.883,
+			"end": 64.095
+		},
+		{
+			"word": "lines,",
+			"start": 64.095,
+			"end": 64.895
+		},
+		{
+			"word": "and",
+			"start": 64.895,
+			"end": 65.007
+		},
+		{
+			"word": "the",
+			"start": 65.007,
+			"end": 65.095
+		},
+		{
+			"word": "one",
+			"start": 65.095,
+			"end": 65.27
+		},
+		{
+			"word": "to",
+			"start": 65.27,
+			"end": 65.395
+		},
+		{
+			"word": "look",
+			"start": 65.395,
+			"end": 65.595
+		},
+		{
+			"word": "for",
+			"start": 65.595,
+			"end": 65.87
+		},
+		{
+			"word": "is",
+			"start": 65.87,
+			"end": 66.02
+		},
+		{
+			"word": "RESULT:",
+			"start": 66.02,
+			"end": 66.945,
+			"style": {
+				"code": true
+			}
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-eval-qwen-qwen3-1-7b-266-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "[eval] Qwen/Qwen3-1.7B: 2667 model turns, 104 tokens per turn on average, 3 cut at --max-tokens",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-eval-qwen-qwen3-1-7b-385-1": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "[eval] Qwen/Qwen3-1.7B: 385/771 runs hit a tool error, 116 of them still passed every test (30.1%)",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-eval-result-qwen-qwen3-1-2": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "[eval] RESULT Qwen/Qwen3-1.7B: mean fraction of hidden tests passed = 0.4855",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-eval-qwen-qwen3-1-7b-266-0",
+					"auto-eval-qwen-qwen3-1-7b-385-1",
+					"auto-eval-result-qwen-qwen3-1-2"
+				],
+				"state": {
+					"auto-eval-qwen-qwen3-1-7b-266-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-eval-qwen-qwen3-1-7b-385-1": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-eval-result-qwen-qwen3-1-2": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 173
+	},
+	"groupId": "hands-on-measure-your-baseline",
+	"groupTitle": "Hands-on: measure your baseline",
+	"isFirstInGroup": false,
+	"audioFile": "hands-on-measure-your-baseline-03.9012f4c2.webm"
+}

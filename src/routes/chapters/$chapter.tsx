@@ -31,6 +31,7 @@ import { useAudioController } from "@/hooks/useAudioController"
 import { useChapterControls } from "@/hooks/useChapterControls"
 import { useNarrationHmr } from "@/hooks/useNarrationHmr"
 import { usePreloadComponents } from "@/hooks/usePreloadComponents"
+import { homeSearchForChapter } from "@/lib/content/catalog"
 import { fetchChapterManifest, fetchChapterSections } from "@/lib/content/delivery"
 import type { ChapterManifest } from "@/lib/tooling/types"
 
@@ -261,7 +262,7 @@ function ChapterPage() {
 		onToggleDebug: toggleDebugMode,
 		onGoHome: () => {
 			setLastChapter(chapter)
-			navigate({ to: "/" })
+			navigate({ to: "/", search: homeSearchForChapter(chapter) })
 		},
 		onScrollAttempt: handleScrollAttempt,
 	})

@@ -1,0 +1,841 @@
+{
+	"wordTimings": [
+		{
+			"index": 0,
+			"word": "What",
+			"start": 0.275,
+			"end": 0.438
+		},
+		{
+			"index": 1,
+			"word": "changes",
+			"start": 0.438,
+			"end": 0.888
+		},
+		{
+			"index": 2,
+			"word": "with",
+			"start": 0.888,
+			"end": 1.013
+		},
+		{
+			"index": 3,
+			"word": "an",
+			"start": 1.013,
+			"end": 1.138
+		},
+		{
+			"index": 4,
+			"word": "agent",
+			"start": 1.138,
+			"end": 1.8
+		},
+		{
+			"index": 5,
+			"word": "A",
+			"start": 2.42,
+			"end": 2.508
+		},
+		{
+			"index": 6,
+			"word": "chat",
+			"start": 2.508,
+			"end": 2.845
+		},
+		{
+			"index": 7,
+			"word": "model",
+			"start": 2.845,
+			"end": 3.282
+		},
+		{
+			"index": 8,
+			"word": "asked",
+			"start": 3.282,
+			"end": 3.583
+		},
+		{
+			"index": 9,
+			"word": "to",
+			"start": 3.583,
+			"end": 3.695
+		},
+		{
+			"index": 10,
+			"word": "write",
+			"start": 3.695,
+			"end": 3.907
+		},
+		{
+			"index": 11,
+			"word": "a",
+			"start": 3.907,
+			"end": 3.983
+		},
+		{
+			"index": 12,
+			"word": "function",
+			"start": 3.983,
+			"end": 4.445
+		},
+		{
+			"index": 13,
+			"word": "answers",
+			"start": 4.445,
+			"end": 4.87
+		},
+		{
+			"index": 14,
+			"word": "once,",
+			"start": 4.87,
+			"end": 5.57
+		},
+		{
+			"index": 15,
+			"word": "and",
+			"start": 5.57,
+			"end": 5.695
+		},
+		{
+			"index": 16,
+			"word": "that",
+			"start": 5.695,
+			"end": 5.945
+		},
+		{
+			"index": 17,
+			"word": "answer",
+			"start": 5.945,
+			"end": 6.458
+		},
+		{
+			"index": 18,
+			"word": "is",
+			"start": 6.458,
+			"end": 6.62
+		},
+		{
+			"index": 19,
+			"word": "the",
+			"start": 6.62,
+			"end": 6.758
+		},
+		{
+			"index": 20,
+			"word": "whole",
+			"start": 6.758,
+			"end": 7.083
+		},
+		{
+			"index": 21,
+			"word": "training",
+			"start": 7.083,
+			"end": 7.47
+		},
+		{
+			"index": 22,
+			"word": "example.",
+			"start": 7.47,
+			"end": 8.508
+		},
+		{
+			"index": 23,
+			"word": "An",
+			"start": 8.508,
+			"end": 8.683
+		},
+		{
+			"index": 24,
+			"word": "agent",
+			"start": 8.683,
+			"end": 9.095
+		},
+		{
+			"index": 25,
+			"word": "works",
+			"start": 9.095,
+			"end": 9.383
+		},
+		{
+			"index": 26,
+			"word": "in",
+			"start": 9.383,
+			"end": 9.458
+		},
+		{
+			"index": 27,
+			"word": "a",
+			"start": 9.458,
+			"end": 9.545
+		},
+		{
+			"index": 28,
+			"word": "loop",
+			"start": 9.545,
+			"end": 9.795
+		},
+		{
+			"index": 29,
+			"word": "instead:",
+			"start": 9.795,
+			"end": 10.77
+		},
+		{
+			"index": 30,
+			"word": "The",
+			"start": 11.24,
+			"end": 11.34
+		},
+		{
+			"index": 31,
+			"word": "model",
+			"start": 11.34,
+			"end": 11.715
+		},
+		{
+			"index": 32,
+			"word": "reads",
+			"start": 11.715,
+			"end": 12.04
+		},
+		{
+			"index": 33,
+			"word": "the",
+			"start": 12.04,
+			"end": 12.153
+		},
+		{
+			"index": 34,
+			"word": "task",
+			"start": 12.153,
+			"end": 12.79
+		},
+		{
+			"index": 35,
+			"word": "and",
+			"start": 12.79,
+			"end": 12.94
+		},
+		{
+			"index": 36,
+			"word": "writes",
+			"start": 12.94,
+			"end": 13.203
+		},
+		{
+			"index": 37,
+			"word": "a",
+			"start": 13.203,
+			"end": 13.265
+		},
+		{
+			"index": 38,
+			"word": "turn.",
+			"start": 13.265,
+			"end": 14.153
+		},
+		{
+			"index": 39,
+			"word": "A",
+			"start": 14.153,
+			"end": 14.278
+		},
+		{
+			"index": 40,
+			"word": "turn",
+			"start": 14.278,
+			"end": 14.615
+		},
+		{
+			"index": 41,
+			"word": "can",
+			"start": 14.615,
+			"end": 14.74
+		},
+		{
+			"index": 42,
+			"word": "hold",
+			"start": 14.74,
+			"end": 15.028
+		},
+		{
+			"index": 43,
+			"word": "text",
+			"start": 15.028,
+			"end": 15.578
+		},
+		{
+			"index": 44,
+			"word": "and",
+			"start": 15.578,
+			"end": 15.753
+		},
+		{
+			"index": 45,
+			"word": "one",
+			"start": 15.753,
+			"end": 16.153
+		},
+		{
+			"index": 46,
+			"word": "or",
+			"start": 16.153,
+			"end": 16.29
+		},
+		{
+			"index": 47,
+			"word": "more",
+			"start": 16.29,
+			"end": 16.528
+		},
+		{
+			"index": 48,
+			"word": "tool",
+			"start": 16.528,
+			"end": 16.815
+		},
+		{
+			"index": 49,
+			"word": "calls.",
+			"start": 16.815,
+			"end": 17.728
+		},
+		{
+			"index": 50,
+			"word": "Here",
+			"start": 17.728,
+			"end": 17.953
+		},
+		{
+			"index": 51,
+			"word": "it",
+			"start": 17.953,
+			"end": 18.04
+		},
+		{
+			"index": 52,
+			"word": "calls",
+			"start": 18.04,
+			"end": 18.328
+		},
+		{
+			"index": 53,
+			"word": "run_python",
+			"start": 18.328,
+			"end": 19.165
+		},
+		{
+			"index": 54,
+			"word": "with",
+			"start": 19.165,
+			"end": 19.303
+		},
+		{
+			"index": 55,
+			"word": "a",
+			"start": 19.303,
+			"end": 19.403
+		},
+		{
+			"index": 56,
+			"word": "first",
+			"start": 19.403,
+			"end": 19.715
+		},
+		{
+			"index": 57,
+			"word": "version",
+			"start": 19.715,
+			"end": 20.053
+		},
+		{
+			"index": 58,
+			"word": "of",
+			"start": 20.053,
+			"end": 20.127
+		},
+		{
+			"index": 59,
+			"word": "the",
+			"start": 20.127,
+			"end": 20.215
+		},
+		{
+			"index": 60,
+			"word": "function.",
+			"start": 20.215,
+			"end": 21.14
+		},
+		{
+			"index": 61,
+			"word": "The",
+			"start": 21.61,
+			"end": 21.723
+		},
+		{
+			"index": 62,
+			"word": "tool",
+			"start": 21.723,
+			"end": 22.01
+		},
+		{
+			"index": 63,
+			"word": "runs",
+			"start": 22.01,
+			"end": 22.273
+		},
+		{
+			"index": 64,
+			"word": "the",
+			"start": 22.273,
+			"end": 22.36
+		},
+		{
+			"index": 65,
+			"word": "code",
+			"start": 22.36,
+			"end": 22.848
+		},
+		{
+			"index": 66,
+			"word": "and",
+			"start": 22.848,
+			"end": 22.985
+		},
+		{
+			"index": 67,
+			"word": "sends",
+			"start": 22.985,
+			"end": 23.235
+		},
+		{
+			"index": 68,
+			"word": "back",
+			"start": 23.235,
+			"end": 23.498
+		},
+		{
+			"index": 69,
+			"word": "the",
+			"start": 23.498,
+			"end": 23.61
+		},
+		{
+			"index": 70,
+			"word": "output,",
+			"start": 23.61,
+			"end": 24.31
+		},
+		{
+			"index": 71,
+			"word": "or",
+			"start": 24.31,
+			"end": 24.423
+		},
+		{
+			"index": 72,
+			"word": "the",
+			"start": 24.423,
+			"end": 24.56
+		},
+		{
+			"index": 73,
+			"word": "error.",
+			"start": 24.56,
+			"end": 25.335
+		},
+		{
+			"index": 74,
+			"word": "The",
+			"start": 25.83,
+			"end": 25.93
+		},
+		{
+			"index": 75,
+			"word": "model",
+			"start": 25.93,
+			"end": 26.305
+		},
+		{
+			"index": 76,
+			"word": "reads",
+			"start": 26.305,
+			"end": 26.655
+		},
+		{
+			"index": 77,
+			"word": "the",
+			"start": 26.655,
+			"end": 26.755
+		},
+		{
+			"index": 78,
+			"word": "result",
+			"start": 26.755,
+			"end": 27.293
+		},
+		{
+			"index": 79,
+			"word": "and",
+			"start": 27.293,
+			"end": 27.418
+		},
+		{
+			"index": 80,
+			"word": "decides",
+			"start": 27.418,
+			"end": 27.893
+		},
+		{
+			"index": 81,
+			"word": "what",
+			"start": 27.893,
+			"end": 28.03
+		},
+		{
+			"index": 82,
+			"word": "to",
+			"start": 28.03,
+			"end": 28.13
+		},
+		{
+			"index": 83,
+			"word": "do",
+			"start": 28.13,
+			"end": 28.305
+		},
+		{
+			"index": 84,
+			"word": "next.",
+			"start": 28.305,
+			"end": 29.23
+		},
+		{
+			"index": 85,
+			"word": "It",
+			"start": 29.23,
+			"end": 29.368
+		},
+		{
+			"index": 86,
+			"word": "can",
+			"start": 29.368,
+			"end": 29.518
+		},
+		{
+			"index": 87,
+			"word": "fix",
+			"start": 29.518,
+			"end": 29.78
+		},
+		{
+			"index": 88,
+			"word": "the",
+			"start": 29.78,
+			"end": 29.88
+		},
+		{
+			"index": 89,
+			"word": "code,",
+			"start": 29.88,
+			"end": 30.568
+		},
+		{
+			"index": 90,
+			"word": "test",
+			"start": 30.568,
+			"end": 30.843
+		},
+		{
+			"index": 91,
+			"word": "another",
+			"start": 30.843,
+			"end": 31.18
+		},
+		{
+			"index": 92,
+			"word": "case,",
+			"start": 31.18,
+			"end": 31.605
+		},
+		{
+			"index": 93,
+			"word": "or",
+			"start": 31.605,
+			"end": 31.768
+		},
+		{
+			"index": 94,
+			"word": "stop.",
+			"start": 31.768,
+			"end": 32.58
+		},
+		{
+			"index": 95,
+			"word": "The",
+			"start": 33.075,
+			"end": 33.188
+		},
+		{
+			"index": 96,
+			"word": "loop",
+			"start": 33.188,
+			"end": 33.45
+		},
+		{
+			"index": 97,
+			"word": "repeats",
+			"start": 33.45,
+			"end": 34.1
+		},
+		{
+			"index": 98,
+			"word": "until",
+			"start": 34.1,
+			"end": 34.338
+		},
+		{
+			"index": 99,
+			"word": "the",
+			"start": 34.338,
+			"end": 34.425
+		},
+		{
+			"index": 100,
+			"word": "model",
+			"start": 34.425,
+			"end": 34.8
+		},
+		{
+			"index": 101,
+			"word": "answers",
+			"start": 34.8,
+			"end": 35.3
+		},
+		{
+			"index": 102,
+			"word": "without",
+			"start": 35.3,
+			"end": 35.65
+		},
+		{
+			"index": 103,
+			"word": "calling",
+			"start": 35.65,
+			"end": 35.963
+		},
+		{
+			"index": 104,
+			"word": "a",
+			"start": 35.963,
+			"end": 36.063
+		},
+		{
+			"index": 105,
+			"word": "tool,",
+			"start": 36.063,
+			"end": 36.863
+		},
+		{
+			"index": 106,
+			"word": "or",
+			"start": 36.863,
+			"end": 37.037
+		},
+		{
+			"index": 107,
+			"word": "until",
+			"start": 37.037,
+			"end": 37.338
+		},
+		{
+			"index": 108,
+			"word": "it",
+			"start": 37.338,
+			"end": 37.425
+		},
+		{
+			"index": 109,
+			"word": "reaches",
+			"start": 37.425,
+			"end": 37.775
+		},
+		{
+			"index": 110,
+			"word": "a",
+			"start": 37.775,
+			"end": 37.875
+		},
+		{
+			"index": 111,
+			"word": "turn",
+			"start": 37.875,
+			"end": 38.175
+		},
+		{
+			"index": 112,
+			"word": "limit.",
+			"start": 38.175,
+			"end": 38.95
+		},
+		{
+			"index": 113,
+			"word": "Here's",
+			"start": 39.445,
+			"end": 39.77
+		},
+		{
+			"index": 114,
+			"word": "an",
+			"start": 39.77,
+			"end": 39.87
+		},
+		{
+			"index": 115,
+			"word": "illustrative",
+			"start": 39.87,
+			"end": 40.445
+		},
+		{
+			"index": 116,
+			"word": "example",
+			"start": 40.445,
+			"end": 41.02
+		},
+		{
+			"index": 117,
+			"word": "on",
+			"start": 41.02,
+			"end": 41.158
+		},
+		{
+			"index": 118,
+			"word": "an",
+			"start": 41.158,
+			"end": 41.283
+		},
+		{
+			"index": 119,
+			"word": "MBPP",
+			"start": 41.283,
+			"end": 42.07
+		},
+		{
+			"index": 120,
+			"word": "problem.",
+			"start": 42.07,
+			"end": 43.108
+		},
+		{
+			"index": 121,
+			"word": "The",
+			"start": 43.108,
+			"end": 43.22
+		},
+		{
+			"index": 122,
+			"word": "model's",
+			"start": 43.22,
+			"end": 43.683
+		},
+		{
+			"index": 123,
+			"word": "first",
+			"start": 43.683,
+			"end": 44.045
+		},
+		{
+			"index": 124,
+			"word": "attempt",
+			"start": 44.045,
+			"end": 44.483
+		},
+		{
+			"index": 125,
+			"word": "fails,",
+			"start": 44.483,
+			"end": 45.295
+		},
+		{
+			"index": 126,
+			"word": "and",
+			"start": 45.295,
+			"end": 45.408
+		},
+		{
+			"index": 127,
+			"word": "it",
+			"start": 45.408,
+			"end": 45.508
+		},
+		{
+			"index": 128,
+			"word": "fixes",
+			"start": 45.508,
+			"end": 45.895
+		},
+		{
+			"index": 129,
+			"word": "it",
+			"start": 45.895,
+			"end": 46.008
+		},
+		{
+			"index": 130,
+			"word": "on",
+			"start": 46.008,
+			"end": 46.108
+		},
+		{
+			"index": 131,
+			"word": "the",
+			"start": 46.108,
+			"end": 46.208
+		},
+		{
+			"index": 132,
+			"word": "second",
+			"start": 46.208,
+			"end": 46.57
+		},
+		{
+			"index": 133,
+			"word": "turn",
+			"start": 46.57,
+			"end": 47.208
+		},
+		{
+			"index": 134,
+			"word": "(the",
+			"start": 47.208,
+			"end": 47.408
+		},
+		{
+			"index": 135,
+			"word": "error",
+			"start": 47.408,
+			"end": 47.72
+		},
+		{
+			"index": 136,
+			"word": "message",
+			"start": 47.72,
+			"end": 48.12
+		},
+		{
+			"index": 137,
+			"word": "is",
+			"start": 48.12,
+			"end": 48.258
+		},
+		{
+			"index": 138,
+			"word": "shortened):",
+			"start": 48.258,
+			"end": 49.095
+		}
+	],
+	"textHash": "e4f224dd7114d464",
+	"wordCount": 139,
+	"source": "generated"
+}

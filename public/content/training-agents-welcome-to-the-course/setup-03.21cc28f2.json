@@ -1,0 +1,898 @@
+{
+	"id": "setup-03",
+	"title": "2. Get the course scripts",
+	"text": "It prints your username. Warning Keep your token away from the model's code. In this course, models write code and your jobs run it. Anything that code can read can end up in a log, a trace or a dataset. A few habits that keep your token safe: Never pass it to the environment where model-written code runs. The course scripts start that environment without any tokens, so keep it that way when you change them. Before you share a log or a trace, or push a dataset made of agent outputs, search it for token patterns like hf_, sk-, ghp_ and AKIA, and for private keys ( -----BEGIN ), and remove anything you find. 2. Get the course scripts The hands-on exercises run scripts from the course repository. Clone it, and run every course command from its root folder:",
+	"code": "git clone https://github.com/huggingface/training-agents-course\ncd training-agents-course",
+	"resources": [
+		{
+			"label": "course repository",
+			"url": "https://github.com/huggingface/training-agents-course"
+		}
+	],
+	"contentHash": "ced6a5580c66c835",
+	"wordTimings": [
+		{
+			"word": "It",
+			"start": 0.25,
+			"end": 0.438
+		},
+		{
+			"word": "prints",
+			"start": 0.438,
+			"end": 0.713
+		},
+		{
+			"word": "your",
+			"start": 0.713,
+			"end": 0.825
+		},
+		{
+			"word": "username.",
+			"start": 0.825,
+			"end": 1.775
+		},
+		{
+			"word": "Warning",
+			"start": 2.395,
+			"end": 3.07,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "Keep",
+			"start": 3.765,
+			"end": 3.953,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "your",
+			"start": 3.953,
+			"end": 4.065,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "token",
+			"start": 4.065,
+			"end": 4.34,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "away",
+			"start": 4.34,
+			"end": 4.69,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "from",
+			"start": 4.69,
+			"end": 4.828,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "the",
+			"start": 4.828,
+			"end": 4.915,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "model's",
+			"start": 4.915,
+			"end": 5.315,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "code.",
+			"start": 5.315,
+			"end": 6.103,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "In",
+			"start": 6.103,
+			"end": 6.24
+		},
+		{
+			"word": "this",
+			"start": 6.24,
+			"end": 6.44
+		},
+		{
+			"word": "course,",
+			"start": 6.44,
+			"end": 7.078
+		},
+		{
+			"word": "models",
+			"start": 7.078,
+			"end": 7.515
+		},
+		{
+			"word": "write",
+			"start": 7.515,
+			"end": 7.778
+		},
+		{
+			"word": "code",
+			"start": 7.778,
+			"end": 8.19
+		},
+		{
+			"word": "and",
+			"start": 8.19,
+			"end": 8.303
+		},
+		{
+			"word": "your",
+			"start": 8.303,
+			"end": 8.453
+		},
+		{
+			"word": "jobs",
+			"start": 8.453,
+			"end": 8.84
+		},
+		{
+			"word": "run",
+			"start": 8.84,
+			"end": 9.015
+		},
+		{
+			"word": "it.",
+			"start": 9.015,
+			"end": 9.678
+		},
+		{
+			"word": "Anything",
+			"start": 9.678,
+			"end": 10.09
+		},
+		{
+			"word": "that",
+			"start": 10.09,
+			"end": 10.303
+		},
+		{
+			"word": "code",
+			"start": 10.303,
+			"end": 10.64
+		},
+		{
+			"word": "can",
+			"start": 10.64,
+			"end": 10.84
+		},
+		{
+			"word": "read",
+			"start": 10.84,
+			"end": 11.14
+		},
+		{
+			"word": "can",
+			"start": 11.14,
+			"end": 11.29
+		},
+		{
+			"word": "end",
+			"start": 11.29,
+			"end": 11.503
+		},
+		{
+			"word": "up",
+			"start": 11.503,
+			"end": 11.678
+		},
+		{
+			"word": "in",
+			"start": 11.678,
+			"end": 11.765
+		},
+		{
+			"word": "a",
+			"start": 11.765,
+			"end": 11.878
+		},
+		{
+			"word": "log,",
+			"start": 11.878,
+			"end": 12.515
+		},
+		{
+			"word": "a",
+			"start": 12.515,
+			"end": 12.628
+		},
+		{
+			"word": "trace",
+			"start": 12.628,
+			"end": 13.265
+		},
+		{
+			"word": "or",
+			"start": 13.265,
+			"end": 13.44
+		},
+		{
+			"word": "a",
+			"start": 13.44,
+			"end": 13.515
+		},
+		{
+			"word": "dataset.",
+			"start": 13.515,
+			"end": 14.603
+		},
+		{
+			"word": "A",
+			"start": 14.603,
+			"end": 14.728
+		},
+		{
+			"word": "few",
+			"start": 14.728,
+			"end": 14.965
+		},
+		{
+			"word": "habits",
+			"start": 14.965,
+			"end": 15.415
+		},
+		{
+			"word": "that",
+			"start": 15.415,
+			"end": 15.565
+		},
+		{
+			"word": "keep",
+			"start": 15.565,
+			"end": 15.753
+		},
+		{
+			"word": "your",
+			"start": 15.753,
+			"end": 15.865
+		},
+		{
+			"word": "token",
+			"start": 15.865,
+			"end": 16.215
+		},
+		{
+			"word": "safe:",
+			"start": 16.215,
+			"end": 16.965
+		},
+		{
+			"word": "Never",
+			"start": 17.51,
+			"end": 17.848,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "pass",
+			"start": 17.848,
+			"end": 18.21
+		},
+		{
+			"word": "it",
+			"start": 18.21,
+			"end": 18.335
+		},
+		{
+			"word": "to",
+			"start": 18.335,
+			"end": 18.423
+		},
+		{
+			"word": "the",
+			"start": 18.423,
+			"end": 18.535
+		},
+		{
+			"word": "environment",
+			"start": 18.535,
+			"end": 19.26
+		},
+		{
+			"word": "where",
+			"start": 19.26,
+			"end": 19.447
+		},
+		{
+			"word": "model-written",
+			"start": 19.447,
+			"end": 20.048
+		},
+		{
+			"word": "code",
+			"start": 20.048,
+			"end": 20.41
+		},
+		{
+			"word": "runs.",
+			"start": 20.41,
+			"end": 21.423
+		},
+		{
+			"word": "The",
+			"start": 21.423,
+			"end": 21.535
+		},
+		{
+			"word": "course",
+			"start": 21.535,
+			"end": 21.81
+		},
+		{
+			"word": "scripts",
+			"start": 21.81,
+			"end": 22.21
+		},
+		{
+			"word": "start",
+			"start": 22.21,
+			"end": 22.535
+		},
+		{
+			"word": "that",
+			"start": 22.535,
+			"end": 22.722
+		},
+		{
+			"word": "environment",
+			"start": 22.722,
+			"end": 23.273
+		},
+		{
+			"word": "without",
+			"start": 23.273,
+			"end": 23.572
+		},
+		{
+			"word": "any",
+			"start": 23.572,
+			"end": 23.76
+		},
+		{
+			"word": "tokens,",
+			"start": 23.76,
+			"end": 24.66
+		},
+		{
+			"word": "so",
+			"start": 24.66,
+			"end": 24.847
+		},
+		{
+			"word": "keep",
+			"start": 24.847,
+			"end": 25.097
+		},
+		{
+			"word": "it",
+			"start": 25.097,
+			"end": 25.21
+		},
+		{
+			"word": "that",
+			"start": 25.21,
+			"end": 25.46
+		},
+		{
+			"word": "way",
+			"start": 25.46,
+			"end": 25.81
+		},
+		{
+			"word": "when",
+			"start": 25.81,
+			"end": 25.96
+		},
+		{
+			"word": "you",
+			"start": 25.96,
+			"end": 26.097
+		},
+		{
+			"word": "change",
+			"start": 26.097,
+			"end": 26.46
+		},
+		{
+			"word": "them.",
+			"start": 26.46,
+			"end": 27.11
+		},
+		{
+			"word": "Before",
+			"start": 27.58,
+			"end": 27.855,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "you",
+			"start": 27.855,
+			"end": 28.018
+		},
+		{
+			"word": "share",
+			"start": 28.018,
+			"end": 28.28
+		},
+		{
+			"word": "a",
+			"start": 28.28,
+			"end": 28.393
+		},
+		{
+			"word": "log",
+			"start": 28.393,
+			"end": 28.83
+		},
+		{
+			"word": "or",
+			"start": 28.83,
+			"end": 28.943
+		},
+		{
+			"word": "a",
+			"start": 28.943,
+			"end": 29.005
+		},
+		{
+			"word": "trace,",
+			"start": 29.005,
+			"end": 29.58
+		},
+		{
+			"word": "or",
+			"start": 29.58,
+			"end": 29.73
+		},
+		{
+			"word": "push",
+			"start": 29.73,
+			"end": 29.943
+		},
+		{
+			"word": "a",
+			"start": 29.943,
+			"end": 30.03
+		},
+		{
+			"word": "dataset",
+			"start": 30.03,
+			"end": 30.493
+		},
+		{
+			"word": "made",
+			"start": 30.493,
+			"end": 30.667
+		},
+		{
+			"word": "of",
+			"start": 30.667,
+			"end": 30.792
+		},
+		{
+			"word": "agent",
+			"start": 30.792,
+			"end": 31.13
+		},
+		{
+			"word": "outputs,",
+			"start": 31.13,
+			"end": 32.093
+		},
+		{
+			"word": "search",
+			"start": 32.093,
+			"end": 32.405
+		},
+		{
+			"word": "it",
+			"start": 32.405,
+			"end": 32.53
+		},
+		{
+			"word": "for",
+			"start": 32.53,
+			"end": 32.655
+		},
+		{
+			"word": "token",
+			"start": 32.655,
+			"end": 33.005
+		},
+		{
+			"word": "patterns",
+			"start": 33.005,
+			"end": 33.48
+		},
+		{
+			"word": "like",
+			"start": 33.48,
+			"end": 33.718
+		},
+		{
+			"word": "hf_,",
+			"start": 33.718,
+			"end": 34.518,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "sk-,",
+			"start": 34.518,
+			"end": 35.293,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "ghp_",
+			"start": 35.293,
+			"end": 36.03,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "and",
+			"start": 36.03,
+			"end": 36.155
+		},
+		{
+			"word": "AKIA,",
+			"start": 36.155,
+			"end": 37.317,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "and",
+			"start": 37.317,
+			"end": 37.455
+		},
+		{
+			"word": "for",
+			"start": 37.455,
+			"end": 37.58
+		},
+		{
+			"word": "private",
+			"start": 37.58,
+			"end": 37.955
+		},
+		{
+			"word": "keys",
+			"start": 37.955,
+			"end": 38.368
+		},
+		{
+			"word": "(",
+			"start": 38.368,
+			"end": 38.418,
+			"suffix": ""
+		},
+		{
+			"word": "-----BEGIN",
+			"start": 38.418,
+			"end": 38.93,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "),",
+			"start": 38.93,
+			"end": 39.03
+		},
+		{
+			"word": "and",
+			"start": 39.03,
+			"end": 39.155
+		},
+		{
+			"word": "remove",
+			"start": 39.155,
+			"end": 39.593
+		},
+		{
+			"word": "anything",
+			"start": 39.593,
+			"end": 39.98
+		},
+		{
+			"word": "you",
+			"start": 39.98,
+			"end": 40.118
+		},
+		{
+			"word": "find.",
+			"start": 40.118,
+			"end": 41.005
+		},
+		{
+			"word": "2.",
+			"start": 41.5,
+			"end": 41.875,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "Get",
+			"start": 41.875,
+			"end": 42.013,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "the",
+			"start": 42.013,
+			"end": 42.1,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "course",
+			"start": 42.1,
+			"end": 42.375,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "scripts",
+			"start": 42.375,
+			"end": 43.025,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "The",
+			"start": 43.595,
+			"end": 43.67,
+			"paragraphBreak": true
+		},
+		{
+			"word": "hands-on",
+			"start": 43.67,
+			"end": 44.283
+		},
+		{
+			"word": "exercises",
+			"start": 44.283,
+			"end": 45.108
+		},
+		{
+			"word": "run",
+			"start": 45.108,
+			"end": 45.457
+		},
+		{
+			"word": "scripts",
+			"start": 45.457,
+			"end": 45.87
+		},
+		{
+			"word": "from",
+			"start": 45.87,
+			"end": 46.008
+		},
+		{
+			"word": "the",
+			"start": 46.008,
+			"end": 46.095
+		},
+		{
+			"word": "course",
+			"start": 46.095,
+			"end": 46.395
+		},
+		{
+			"word": "repository.",
+			"start": 46.395,
+			"end": 47.658
+		},
+		{
+			"word": "Clone",
+			"start": 47.658,
+			"end": 47.995
+		},
+		{
+			"word": "it,",
+			"start": 47.995,
+			"end": 48.47
+		},
+		{
+			"word": "and",
+			"start": 48.47,
+			"end": 48.595
+		},
+		{
+			"word": "run",
+			"start": 48.595,
+			"end": 48.858
+		},
+		{
+			"word": "every",
+			"start": 48.858,
+			"end": 49.17
+		},
+		{
+			"word": "course",
+			"start": 49.17,
+			"end": 49.495
+		},
+		{
+			"word": "command",
+			"start": 49.495,
+			"end": 49.97
+		},
+		{
+			"word": "from",
+			"start": 49.97,
+			"end": 50.108
+		},
+		{
+			"word": "its",
+			"start": 50.108,
+			"end": 50.27
+		},
+		{
+			"word": "root",
+			"start": 50.27,
+			"end": 50.495
+		},
+		{
+			"word": "folder:",
+			"start": 50.495,
+			"end": 51.32
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-git-clone-https-github-c-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "git",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "clone",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "https://github.com/huggingface/training-agents-course",
+									"type": "default",
+									"color": "#9ECBFF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-cd-training-agents-cours-1": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "cd",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "training-agents-course",
+									"type": "default",
+									"color": "#9ECBFF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-git-clone-https-github-c-0",
+					"auto-cd-training-agents-cours-1"
+				],
+				"state": {
+					"auto-git-clone-https-github-c-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-cd-training-agents-cours-1": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 140
+	},
+	"groupId": "setup",
+	"groupTitle": "Setup",
+	"isFirstInGroup": false,
+	"audioFile": "setup-03.f9eec8c6.webm"
+}

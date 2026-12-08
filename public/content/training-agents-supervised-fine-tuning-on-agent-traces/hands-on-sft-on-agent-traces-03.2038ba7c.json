@@ -1,0 +1,996 @@
+{
+	"id": "hands-on-sft-on-agent-traces-03",
+	"title": "What to expect",
+	"text": "--trackio-space-id sends the training curves to a Trackio Space in your account. If the Space doesn't exist yet, the script creates it private, like the model repo (see Trackio in Unit 0). Open it on the Hub to watch the loss while the job runs. At the end of training the logs show a warning that Trackio could not freeze the Space. You can ignore it. The automatic frozen copy of the dashboard is public by default, so it's skipped. Unit 7 shows how to make one yourself when you want to share your curves. It takes about 12 minutes on an A100 ( a100-large, $2.50 per hour), so around $0.50. Training itself is about 5 minutes. The rest is installing packages and downloading the model. You can also hand this page to your code agent. It can read the .md version and run the same commands. See Working through the course with your agent. What to expect The trace job prints progress every 100 attempts and ends with a summary like this one:",
+	"code": "[traces] done in ... min: 1380/1856 attempts fully solved, 385/464 problems with at least one, 1.2 tool calls per kept trace\n[traces] pushed 1380 traces to <you>/mbpp-teacher-traces (private)",
+	"resources": [
+		{
+			"label": "Trackio",
+			"url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit0/onboarding.mdx#trackio-where-training-curves-live"
+		},
+		{
+			"label": "Working through the course with your agent",
+			"url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit0/onboarding.mdx#working-through-the-course-with-your-agent"
+		}
+	],
+	"contentHash": "f0a8ec63e5228178",
+	"wordTimings": [
+		{
+			"word": "--trackio-space-id",
+			"start": 0.25,
+			"end": 1.438,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "sends",
+			"start": 1.438,
+			"end": 1.713
+		},
+		{
+			"word": "the",
+			"start": 1.713,
+			"end": 1.8
+		},
+		{
+			"word": "training",
+			"start": 1.8,
+			"end": 2.2
+		},
+		{
+			"word": "curves",
+			"start": 2.2,
+			"end": 2.6
+		},
+		{
+			"word": "to",
+			"start": 2.6,
+			"end": 2.688
+		},
+		{
+			"word": "a",
+			"start": 2.688,
+			"end": 2.75
+		},
+		{
+			"word": "Trackio",
+			"start": 2.75,
+			"end": 3.325
+		},
+		{
+			"word": "Space",
+			"start": 3.325,
+			"end": 3.725
+		},
+		{
+			"word": "in",
+			"start": 3.725,
+			"end": 3.813
+		},
+		{
+			"word": "your",
+			"start": 3.813,
+			"end": 3.95
+		},
+		{
+			"word": "account.",
+			"start": 3.95,
+			"end": 4.925
+		},
+		{
+			"word": "If",
+			"start": 4.925,
+			"end": 5.063
+		},
+		{
+			"word": "the",
+			"start": 5.063,
+			"end": 5.15
+		},
+		{
+			"word": "Space",
+			"start": 5.15,
+			"end": 5.525
+		},
+		{
+			"word": "doesn't",
+			"start": 5.525,
+			"end": 5.788
+		},
+		{
+			"word": "exist",
+			"start": 5.788,
+			"end": 6.2
+		},
+		{
+			"word": "yet,",
+			"start": 6.2,
+			"end": 6.7
+		},
+		{
+			"word": "the",
+			"start": 6.7,
+			"end": 6.838
+		},
+		{
+			"word": "script",
+			"start": 6.838,
+			"end": 7.263
+		},
+		{
+			"word": "creates",
+			"start": 7.263,
+			"end": 7.65
+		},
+		{
+			"word": "it",
+			"start": 7.65,
+			"end": 7.75
+		},
+		{
+			"word": "private,",
+			"start": 7.75,
+			"end": 8.525
+		},
+		{
+			"word": "like",
+			"start": 8.525,
+			"end": 8.7
+		},
+		{
+			"word": "the",
+			"start": 8.7,
+			"end": 8.838
+		},
+		{
+			"word": "model",
+			"start": 8.838,
+			"end": 9.225
+		},
+		{
+			"word": "repo",
+			"start": 9.225,
+			"end": 9.925
+		},
+		{
+			"word": "(see",
+			"start": 9.925,
+			"end": 10.225
+		},
+		{
+			"word": "Trackio",
+			"start": 10.225,
+			"end": 10.888
+		},
+		{
+			"word": "in",
+			"start": 10.888,
+			"end": 11.025
+		},
+		{
+			"word": "Unit",
+			"start": 11.025,
+			"end": 11.275
+		},
+		{
+			"word": "0).",
+			"start": 11.275,
+			"end": 12.288
+		},
+		{
+			"word": "Open",
+			"start": 12.288,
+			"end": 12.625
+		},
+		{
+			"word": "it",
+			"start": 12.625,
+			"end": 12.713
+		},
+		{
+			"word": "on",
+			"start": 12.713,
+			"end": 12.813
+		},
+		{
+			"word": "the",
+			"start": 12.813,
+			"end": 12.9
+		},
+		{
+			"word": "Hub",
+			"start": 12.9,
+			"end": 13.175
+		},
+		{
+			"word": "to",
+			"start": 13.175,
+			"end": 13.3
+		},
+		{
+			"word": "watch",
+			"start": 13.3,
+			"end": 13.6
+		},
+		{
+			"word": "the",
+			"start": 13.6,
+			"end": 13.7
+		},
+		{
+			"word": "loss",
+			"start": 13.7,
+			"end": 14.05
+		},
+		{
+			"word": "while",
+			"start": 14.05,
+			"end": 14.188
+		},
+		{
+			"word": "the",
+			"start": 14.188,
+			"end": 14.288
+		},
+		{
+			"word": "job",
+			"start": 14.288,
+			"end": 15.05
+		},
+		{
+			"word": "runs.",
+			"start": 15.795,
+			"end": 16.57
+		},
+		{
+			"word": "At",
+			"start": 16.57,
+			"end": 16.708
+		},
+		{
+			"word": "the",
+			"start": 16.708,
+			"end": 16.82
+		},
+		{
+			"word": "end",
+			"start": 16.82,
+			"end": 16.983
+		},
+		{
+			"word": "of",
+			"start": 16.983,
+			"end": 17.07
+		},
+		{
+			"word": "training",
+			"start": 17.07,
+			"end": 17.445
+		},
+		{
+			"word": "the",
+			"start": 17.445,
+			"end": 17.57
+		},
+		{
+			"word": "logs",
+			"start": 17.57,
+			"end": 18.033
+		},
+		{
+			"word": "show",
+			"start": 18.033,
+			"end": 18.27
+		},
+		{
+			"word": "a",
+			"start": 18.27,
+			"end": 18.383
+		},
+		{
+			"word": "warning",
+			"start": 18.383,
+			"end": 18.82
+		},
+		{
+			"word": "that",
+			"start": 18.82,
+			"end": 18.97
+		},
+		{
+			"word": "Trackio",
+			"start": 18.97,
+			"end": 19.52
+		},
+		{
+			"word": "could",
+			"start": 19.52,
+			"end": 19.645
+		},
+		{
+			"word": "not",
+			"start": 19.645,
+			"end": 19.908
+		},
+		{
+			"word": "freeze",
+			"start": 19.908,
+			"end": 20.245
+		},
+		{
+			"word": "the",
+			"start": 20.245,
+			"end": 20.345
+		},
+		{
+			"word": "Space.",
+			"start": 20.345,
+			"end": 21.208
+		},
+		{
+			"word": "You",
+			"start": 21.208,
+			"end": 21.345
+		},
+		{
+			"word": "can",
+			"start": 21.345,
+			"end": 21.47
+		},
+		{
+			"word": "ignore",
+			"start": 21.47,
+			"end": 21.858
+		},
+		{
+			"word": "it.",
+			"start": 21.858,
+			"end": 22.47
+		},
+		{
+			"word": "The",
+			"start": 22.47,
+			"end": 22.633
+		},
+		{
+			"word": "automatic",
+			"start": 22.633,
+			"end": 23.283
+		},
+		{
+			"word": "frozen",
+			"start": 23.283,
+			"end": 23.745
+		},
+		{
+			"word": "copy",
+			"start": 23.745,
+			"end": 24.108
+		},
+		{
+			"word": "of",
+			"start": 24.108,
+			"end": 24.183
+		},
+		{
+			"word": "the",
+			"start": 24.183,
+			"end": 24.27
+		},
+		{
+			"word": "dashboard",
+			"start": 24.27,
+			"end": 24.87
+		},
+		{
+			"word": "is",
+			"start": 24.87,
+			"end": 25.033
+		},
+		{
+			"word": "public",
+			"start": 25.033,
+			"end": 25.445
+		},
+		{
+			"word": "by",
+			"start": 25.445,
+			"end": 25.62
+		},
+		{
+			"word": "default,",
+			"start": 25.62,
+			"end": 26.395
+		},
+		{
+			"word": "so",
+			"start": 26.395,
+			"end": 26.57
+		},
+		{
+			"word": "it's",
+			"start": 26.57,
+			"end": 26.758
+		},
+		{
+			"word": "skipped.",
+			"start": 26.758,
+			"end": 27.77
+		},
+		{
+			"word": "Unit",
+			"start": 27.77,
+			"end": 28.133
+		},
+		{
+			"word": "7",
+			"start": 28.133,
+			"end": 28.558
+		},
+		{
+			"word": "shows",
+			"start": 28.558,
+			"end": 28.895
+		},
+		{
+			"word": "how",
+			"start": 28.895,
+			"end": 29.033
+		},
+		{
+			"word": "to",
+			"start": 29.033,
+			"end": 29.108
+		},
+		{
+			"word": "make",
+			"start": 29.108,
+			"end": 29.32
+		},
+		{
+			"word": "one",
+			"start": 29.32,
+			"end": 29.458
+		},
+		{
+			"word": "yourself",
+			"start": 29.458,
+			"end": 29.87
+		},
+		{
+			"word": "when",
+			"start": 29.87,
+			"end": 30.445
+		},
+		{
+			"word": "you",
+			"start": 31.065,
+			"end": 31.165
+		},
+		{
+			"word": "want",
+			"start": 31.165,
+			"end": 31.328
+		},
+		{
+			"word": "to",
+			"start": 31.328,
+			"end": 31.415
+		},
+		{
+			"word": "share",
+			"start": 31.415,
+			"end": 31.628
+		},
+		{
+			"word": "your",
+			"start": 31.628,
+			"end": 31.74
+		},
+		{
+			"word": "curves.",
+			"start": 31.74,
+			"end": 32.59
+		},
+		{
+			"word": "It",
+			"start": 33.06,
+			"end": 33.185,
+			"paragraphBreak": true
+		},
+		{
+			"word": "takes",
+			"start": 33.185,
+			"end": 33.423
+		},
+		{
+			"word": "about",
+			"start": 33.423,
+			"end": 33.723
+		},
+		{
+			"word": "12",
+			"start": 33.723,
+			"end": 34.085
+		},
+		{
+			"word": "minutes",
+			"start": 34.085,
+			"end": 34.373
+		},
+		{
+			"word": "on",
+			"start": 34.373,
+			"end": 34.473
+		},
+		{
+			"word": "an",
+			"start": 34.473,
+			"end": 34.598
+		},
+		{
+			"word": "A100",
+			"start": 34.598,
+			"end": 35.76
+		},
+		{
+			"word": "(",
+			"start": 35.76,
+			"end": 35.86
+		},
+		{
+			"word": "a100-large,",
+			"start": 35.86,
+			"end": 37.148,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "$2.50",
+			"start": 37.148,
+			"end": 38.66
+		},
+		{
+			"word": "per",
+			"start": 38.66,
+			"end": 38.785
+		},
+		{
+			"word": "hour),",
+			"start": 38.785,
+			"end": 39.485
+		},
+		{
+			"word": "so",
+			"start": 39.485,
+			"end": 39.685
+		},
+		{
+			"word": "around",
+			"start": 39.685,
+			"end": 40.048
+		},
+		{
+			"word": "$0.50.",
+			"start": 40.048,
+			"end": 41.385
+		},
+		{
+			"word": "Training",
+			"start": 41.385,
+			"end": 41.785
+		},
+		{
+			"word": "itself",
+			"start": 41.785,
+			"end": 42.298
+		},
+		{
+			"word": "is",
+			"start": 42.298,
+			"end": 42.423
+		},
+		{
+			"word": "about",
+			"start": 42.423,
+			"end": 42.748
+		},
+		{
+			"word": "5",
+			"start": 42.748,
+			"end": 43.11
+		},
+		{
+			"word": "minutes.",
+			"start": 43.11,
+			"end": 44.023
+		},
+		{
+			"word": "The",
+			"start": 44.023,
+			"end": 44.16
+		},
+		{
+			"word": "rest",
+			"start": 44.16,
+			"end": 44.535
+		},
+		{
+			"word": "is",
+			"start": 44.535,
+			"end": 44.66
+		},
+		{
+			"word": "installing",
+			"start": 44.66,
+			"end": 45.285
+		},
+		{
+			"word": "packages",
+			"start": 45.285,
+			"end": 45.998
+		},
+		{
+			"word": "and",
+			"start": 45.998,
+			"end": 46.173
+		},
+		{
+			"word": "downloading",
+			"start": 46.173,
+			"end": 46.773
+		},
+		{
+			"word": "the",
+			"start": 46.773,
+			"end": 46.86
+		},
+		{
+			"word": "model.",
+			"start": 46.86,
+			"end": 47.66
+		},
+		{
+			"word": "You",
+			"start": 48.13,
+			"end": 48.218,
+			"paragraphBreak": true
+		},
+		{
+			"word": "can",
+			"start": 48.218,
+			"end": 48.33
+		},
+		{
+			"word": "also",
+			"start": 48.33,
+			"end": 48.68
+		},
+		{
+			"word": "hand",
+			"start": 48.68,
+			"end": 48.943
+		},
+		{
+			"word": "this",
+			"start": 48.943,
+			"end": 49.105
+		},
+		{
+			"word": "page",
+			"start": 49.105,
+			"end": 49.455
+		},
+		{
+			"word": "to",
+			"start": 49.455,
+			"end": 49.543
+		},
+		{
+			"word": "your",
+			"start": 49.543,
+			"end": 49.655
+		},
+		{
+			"word": "code",
+			"start": 49.655,
+			"end": 49.905
+		},
+		{
+			"word": "agent.",
+			"start": 49.905,
+			"end": 50.755
+		},
+		{
+			"word": "It",
+			"start": 50.755,
+			"end": 50.905
+		},
+		{
+			"word": "can",
+			"start": 50.905,
+			"end": 51.08
+		},
+		{
+			"word": "read",
+			"start": 51.08,
+			"end": 51.38
+		},
+		{
+			"word": "the",
+			"start": 51.38,
+			"end": 51.518
+		},
+		{
+			"word": ".md",
+			"start": 51.518,
+			"end": 51.98,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "version",
+			"start": 51.98,
+			"end": 52.493
+		},
+		{
+			"word": "and",
+			"start": 52.493,
+			"end": 52.63
+		},
+		{
+			"word": "run",
+			"start": 52.63,
+			"end": 52.868
+		},
+		{
+			"word": "the",
+			"start": 52.868,
+			"end": 52.968
+		},
+		{
+			"word": "same",
+			"start": 52.968,
+			"end": 53.28
+		},
+		{
+			"word": "commands.",
+			"start": 53.28,
+			"end": 54.368
+		},
+		{
+			"word": "See",
+			"start": 54.368,
+			"end": 54.693
+		},
+		{
+			"word": "Working",
+			"start": 54.693,
+			"end": 55.055
+		},
+		{
+			"word": "through",
+			"start": 55.055,
+			"end": 55.243
+		},
+		{
+			"word": "the",
+			"start": 55.243,
+			"end": 55.33
+		},
+		{
+			"word": "course",
+			"start": 55.33,
+			"end": 55.655
+		},
+		{
+			"word": "with",
+			"start": 55.655,
+			"end": 55.793
+		},
+		{
+			"word": "your",
+			"start": 55.793,
+			"end": 55.905
+		},
+		{
+			"word": "agent.",
+			"start": 55.905,
+			"end": 56.78
+		},
+		{
+			"word": "What",
+			"start": 57.35,
+			"end": 57.525,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "to",
+			"start": 57.525,
+			"end": 57.663,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "expect",
+			"start": 57.663,
+			"end": 58.375,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "The",
+			"start": 58.995,
+			"end": 59.107,
+			"paragraphBreak": true
+		},
+		{
+			"word": "trace",
+			"start": 59.107,
+			"end": 59.533
+		},
+		{
+			"word": "job",
+			"start": 59.533,
+			"end": 59.82
+		},
+		{
+			"word": "prints",
+			"start": 59.82,
+			"end": 60.195
+		},
+		{
+			"word": "progress",
+			"start": 60.195,
+			"end": 60.783
+		},
+		{
+			"word": "every",
+			"start": 60.783,
+			"end": 61.095
+		},
+		{
+			"word": "100",
+			"start": 61.095,
+			"end": 61.533
+		},
+		{
+			"word": "attempts",
+			"start": 61.533,
+			"end": 62.395
+		},
+		{
+			"word": "and",
+			"start": 62.395,
+			"end": 62.582
+		},
+		{
+			"word": "ends",
+			"start": 62.582,
+			"end": 62.908
+		},
+		{
+			"word": "with",
+			"start": 62.908,
+			"end": 63.033
+		},
+		{
+			"word": "a",
+			"start": 63.033,
+			"end": 63.133
+		},
+		{
+			"word": "summary",
+			"start": 63.133,
+			"end": 63.57
+		},
+		{
+			"word": "like",
+			"start": 63.57,
+			"end": 63.795
+		},
+		{
+			"word": "this",
+			"start": 63.795,
+			"end": 63.995
+		},
+		{
+			"word": "one:",
+			"start": 63.995,
+			"end": 64.67
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-traces-done-in-min-1380--0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "[traces] done in ... min: 1380/1856 attempts fully solved, 385/464 problems with at least one, 1.2 tool calls per kept trace",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-traces-pushed-1380-trace-1": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "[traces] pushed 1380 traces to <you>/mbpp-teacher-traces (private)",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-traces-done-in-min-1380--0",
+					"auto-traces-pushed-1380-trace-1"
+				],
+				"state": {
+					"auto-traces-done-in-min-1380--0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-traces-pushed-1380-trace-1": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 174
+	},
+	"groupId": "hands-on-sft-on-agent-traces",
+	"groupTitle": "Hands-on: SFT on agent traces",
+	"isFirstInGroup": false,
+	"audioFile": "hands-on-sft-on-agent-traces-03.d27aadd6.webm"
+}

@@ -1,0 +1,175 @@
+{
+	"id": "evaluating-agents-07",
+	"title": "Comparing two models in one job (Part 2)",
+	"text": "Here is a real one, from the GRPO model of Unit 4 against the base model, on the 257 test problems:",
+	"code": "[compare] /models/grpo - Qwen/Qwen3-1.7B: +0.1582 [+0.1219, +0.1958], share of draws above 0 1.000, problems better/worse/tied 111/31/115",
+	"contentHash": "96a56710826f52ea",
+	"wordTimings": [
+		{
+			"word": "Here",
+			"start": 0.275,
+			"end": 0.638
+		},
+		{
+			"word": "is",
+			"start": 0.638,
+			"end": 0.8
+		},
+		{
+			"word": "a",
+			"start": 0.8,
+			"end": 0.925
+		},
+		{
+			"word": "real",
+			"start": 0.925,
+			"end": 1.25
+		},
+		{
+			"word": "one,",
+			"start": 1.25,
+			"end": 1.875
+		},
+		{
+			"word": "from",
+			"start": 1.875,
+			"end": 2.038
+		},
+		{
+			"word": "the",
+			"start": 2.038,
+			"end": 2.138
+		},
+		{
+			"word": "GRPO",
+			"start": 2.138,
+			"end": 2.875
+		},
+		{
+			"word": "model",
+			"start": 2.875,
+			"end": 3.225
+		},
+		{
+			"word": "of",
+			"start": 3.225,
+			"end": 3.325
+		},
+		{
+			"word": "Unit",
+			"start": 3.325,
+			"end": 3.613
+		},
+		{
+			"word": "4",
+			"start": 3.613,
+			"end": 4
+		},
+		{
+			"word": "against",
+			"start": 4,
+			"end": 4.388
+		},
+		{
+			"word": "the",
+			"start": 4.388,
+			"end": 4.475
+		},
+		{
+			"word": "base",
+			"start": 4.475,
+			"end": 4.8
+		},
+		{
+			"word": "model,",
+			"start": 4.8,
+			"end": 5.55
+		},
+		{
+			"word": "on",
+			"start": 5.55,
+			"end": 5.688
+		},
+		{
+			"word": "the",
+			"start": 5.688,
+			"end": 5.788
+		},
+		{
+			"word": "257",
+			"start": 5.788,
+			"end": 6.975
+		},
+		{
+			"word": "test",
+			"start": 6.975,
+			"end": 7.25
+		},
+		{
+			"word": "problems:",
+			"start": 7.25,
+			"end": 8.225
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-compare-models-grpo-qwen-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "[compare] /models/grpo - Qwen/Qwen3-1.7B: +0.1582 [+0.1219, +0.1958], share of draws above 0 1.000, problems better/worse/tied 111/31/115",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-compare-models-grpo-qwen-0"
+				],
+				"state": {
+					"auto-compare-models-grpo-qwen-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 21
+	},
+	"groupId": "evaluating-agents",
+	"groupTitle": "Evaluating agents",
+	"isFirstInGroup": false,
+	"audioFile": "evaluating-agents-07.5d0bb36b.webm"
+}

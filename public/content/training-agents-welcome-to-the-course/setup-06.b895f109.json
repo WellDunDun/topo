@@ -1,0 +1,386 @@
+{
+	"id": "setup-06",
+	"title": "3. Run your first job (Part 3)",
+	"text": "These commands help you keep track of your jobs:",
+	"code": "hf jobs ps                 # list your running jobs\nhf jobs logs <job_id>      # print the logs of a job\nhf jobs inspect <job_id>   # status, and the error message if it failed\nhf jobs cancel <job_id>    # stop a job",
+	"contentHash": "b32e315ed06f6ce2",
+	"wordTimings": [
+		{
+			"word": "These",
+			"start": 0.275,
+			"end": 0.525
+		},
+		{
+			"word": "commands",
+			"start": 0.525,
+			"end": 1.138
+		},
+		{
+			"word": "help",
+			"start": 1.138,
+			"end": 1.338
+		},
+		{
+			"word": "you",
+			"start": 1.338,
+			"end": 1.45
+		},
+		{
+			"word": "keep",
+			"start": 1.45,
+			"end": 1.7
+		},
+		{
+			"word": "track",
+			"start": 1.7,
+			"end": 1.963
+		},
+		{
+			"word": "of",
+			"start": 1.963,
+			"end": 2.038
+		},
+		{
+			"word": "your",
+			"start": 2.038,
+			"end": 2.15
+		},
+		{
+			"word": "jobs:",
+			"start": 2.15,
+			"end": 3
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-hf-jobs-ps-list-your-run-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "hf",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "jobs",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "ps",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "                 ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "# list your running jobs",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-hf-jobs-logs-job-id-prin-1": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "hf",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "jobs",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "logs",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "<",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "job_i",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "d",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": ">",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "      ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "# print the logs of a job",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-hf-jobs-inspect-job-id-s-2": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "hf",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "jobs",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "inspect",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "<",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "job_i",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "d",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": ">",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "   ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "# status, and the error message if it failed",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-hf-jobs-cancel-job-id-st-3": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "hf",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "jobs",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "cancel",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "<",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "job_i",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "d",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": ">",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "# stop a job",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-hf-jobs-ps-list-your-run-0",
+					"auto-hf-jobs-logs-job-id-prin-1",
+					"auto-hf-jobs-inspect-job-id-s-2",
+					"auto-hf-jobs-cancel-job-id-st-3"
+				],
+				"state": {
+					"auto-hf-jobs-ps-list-your-run-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-hf-jobs-logs-job-id-prin-1": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-hf-jobs-inspect-job-id-s-2": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-hf-jobs-cancel-job-id-st-3": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 9
+	},
+	"groupId": "setup",
+	"groupTitle": "Setup",
+	"isFirstInGroup": false,
+	"audioFile": "setup-06.ec3904fa.webm"
+}

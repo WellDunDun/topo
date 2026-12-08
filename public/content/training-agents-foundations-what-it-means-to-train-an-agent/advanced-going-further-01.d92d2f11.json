@@ -1,0 +1,1695 @@
+{
+	"id": "advanced-going-further-01",
+	"title": "Advanced: going further",
+	"text": "Advanced: going further This page goes deeper into evaluating agents. You don't need it to follow the course, but it helps when you read papers or evaluate your own agent. Template mismatches In Anatomy of an agent trace you saw that, with thinking turned off, Qwen3's chat template adds an empty <think> block to the last assistant turn only. When the agent runs, though, the template puts that empty block at the end of the prompt, right before the model writes each new turn. This means no single rendering of a multi-turn trace matches, turn by turn, what the model saw while it wrote. When the agent writes its second turn, the prompt shows the first turn without the think block and ends with a new empty one. A training example renders the whole conversation once, so it has to pick one layout: The inference template gives the empty block to the last turn only. Earlier turns are trained without the block they were written after. TRL's training template, the one Unit 2 uses, gives every assistant turn its empty block. The text right before each trained turn then matches what the model saw when it wrote it. Only the history differs, because earlier turns keep a block that the agent's prompt had dropped. The empty block is masked, so in both cases the model is trained to write the same tokens. Only a few context tokens differ, and it didn't stop our SFT from working (Unit 2). A mismatch matters more when it changes what the model writes or a large part of what it reads, for example thinking on in training and off at inference, a different system prompt or a different tool description. So render the training data with the same options as the agent (here enable_thinking=False ), and when you switch models, render the same multi-turn conversation with both templates and compare the token ids as well as the text.",
+	"code": "",
+	"resources": [
+		{
+			"label": "Original lesson",
+			"url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit1/advanced.mdx"
+		},
+		{
+			"label": "Anatomy of an agent trace",
+			"url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit1/anatomy-of-a-trace.mdx"
+		}
+	],
+	"contentHash": "fdea215e2d17331a",
+	"wordTimings": [
+		{
+			"word": "Advanced:",
+			"start": 0.3,
+			"end": 0.925,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "going",
+			"start": 0.925,
+			"end": 1.225,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "further",
+			"start": 1.225,
+			"end": 1.55,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "This",
+			"start": 2.12,
+			"end": 2.358,
+			"paragraphBreak": true
+		},
+		{
+			"word": "page",
+			"start": 2.358,
+			"end": 2.72
+		},
+		{
+			"word": "goes",
+			"start": 2.72,
+			"end": 2.983
+		},
+		{
+			"word": "deeper",
+			"start": 2.983,
+			"end": 3.395
+		},
+		{
+			"word": "into",
+			"start": 3.395,
+			"end": 3.645
+		},
+		{
+			"word": "evaluating",
+			"start": 3.645,
+			"end": 4.37
+		},
+		{
+			"word": "agents.",
+			"start": 4.37,
+			"end": 5.345
+		},
+		{
+			"word": "You",
+			"start": 5.345,
+			"end": 5.458
+		},
+		{
+			"word": "don't",
+			"start": 5.458,
+			"end": 5.645
+		},
+		{
+			"word": "need",
+			"start": 5.645,
+			"end": 5.833
+		},
+		{
+			"word": "it",
+			"start": 5.833,
+			"end": 5.92
+		},
+		{
+			"word": "to",
+			"start": 5.92,
+			"end": 6.045
+		},
+		{
+			"word": "follow",
+			"start": 6.045,
+			"end": 6.382
+		},
+		{
+			"word": "the",
+			"start": 6.382,
+			"end": 6.47
+		},
+		{
+			"word": "course,",
+			"start": 6.47,
+			"end": 7.195
+		},
+		{
+			"word": "but",
+			"start": 7.195,
+			"end": 7.333
+		},
+		{
+			"word": "it",
+			"start": 7.333,
+			"end": 7.42
+		},
+		{
+			"word": "helps",
+			"start": 7.42,
+			"end": 7.733
+		},
+		{
+			"word": "when",
+			"start": 7.733,
+			"end": 7.87
+		},
+		{
+			"word": "you",
+			"start": 7.87,
+			"end": 8.033
+		},
+		{
+			"word": "read",
+			"start": 8.033,
+			"end": 8.27
+		},
+		{
+			"word": "papers",
+			"start": 8.27,
+			"end": 8.97
+		},
+		{
+			"word": "or",
+			"start": 8.97,
+			"end": 9.17
+		},
+		{
+			"word": "evaluate",
+			"start": 9.17,
+			"end": 9.733
+		},
+		{
+			"word": "your",
+			"start": 9.733,
+			"end": 9.87
+		},
+		{
+			"word": "own",
+			"start": 9.87,
+			"end": 10.095
+		},
+		{
+			"word": "agent.",
+			"start": 10.095,
+			"end": 10.945
+		},
+		{
+			"word": "Template",
+			"start": 11.465,
+			"end": 11.84,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "mismatches",
+			"start": 11.84,
+			"end": 12.765,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "In",
+			"start": 13.41,
+			"end": 13.51,
+			"paragraphBreak": true
+		},
+		{
+			"word": "Anatomy",
+			"start": 13.51,
+			"end": 14.11
+		},
+		{
+			"word": "of",
+			"start": 14.11,
+			"end": 14.223
+		},
+		{
+			"word": "an",
+			"start": 14.223,
+			"end": 14.348
+		},
+		{
+			"word": "agent",
+			"start": 14.348,
+			"end": 14.71
+		},
+		{
+			"word": "trace",
+			"start": 14.71,
+			"end": 15.035
+		},
+		{
+			"word": "you",
+			"start": 15.035,
+			"end": 15.173
+		},
+		{
+			"word": "saw",
+			"start": 15.173,
+			"end": 15.41
+		},
+		{
+			"word": "that,",
+			"start": 15.41,
+			"end": 16.035
+		},
+		{
+			"word": "with",
+			"start": 16.035,
+			"end": 16.21
+		},
+		{
+			"word": "thinking",
+			"start": 16.21,
+			"end": 16.535
+		},
+		{
+			"word": "turned",
+			"start": 16.535,
+			"end": 16.81
+		},
+		{
+			"word": "off,",
+			"start": 16.81,
+			"end": 17.423
+		},
+		{
+			"word": "Qwen3's",
+			"start": 17.423,
+			"end": 18.173
+		},
+		{
+			"word": "chat",
+			"start": 18.173,
+			"end": 18.435
+		},
+		{
+			"word": "template",
+			"start": 18.435,
+			"end": 19.06
+		},
+		{
+			"word": "adds",
+			"start": 19.06,
+			"end": 19.322
+		},
+		{
+			"word": "an",
+			"start": 19.322,
+			"end": 19.447
+		},
+		{
+			"word": "empty",
+			"start": 19.447,
+			"end": 19.848
+		},
+		{
+			"word": "<think>",
+			"start": 19.848,
+			"end": 20.123,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "block",
+			"start": 20.123,
+			"end": 20.46
+		},
+		{
+			"word": "to",
+			"start": 20.46,
+			"end": 20.548
+		},
+		{
+			"word": "the",
+			"start": 20.548,
+			"end": 20.673
+		},
+		{
+			"word": "last",
+			"start": 20.673,
+			"end": 21.085
+		},
+		{
+			"word": "assistant",
+			"start": 21.085,
+			"end": 21.56
+		},
+		{
+			"word": "turn",
+			"start": 21.56,
+			"end": 21.923
+		},
+		{
+			"word": "only.",
+			"start": 21.923,
+			"end": 22.96
+		},
+		{
+			"word": "When",
+			"start": 22.96,
+			"end": 23.098
+		},
+		{
+			"word": "the",
+			"start": 23.098,
+			"end": 23.223
+		},
+		{
+			"word": "agent",
+			"start": 23.223,
+			"end": 23.585
+		},
+		{
+			"word": "runs,",
+			"start": 23.585,
+			"end": 24.035
+		},
+		{
+			"word": "though,",
+			"start": 24.035,
+			"end": 24.685
+		},
+		{
+			"word": "the",
+			"start": 24.685,
+			"end": 24.785
+		},
+		{
+			"word": "template",
+			"start": 24.785,
+			"end": 25.185
+		},
+		{
+			"word": "puts",
+			"start": 25.185,
+			"end": 25.435
+		},
+		{
+			"word": "that",
+			"start": 25.435,
+			"end": 25.673
+		},
+		{
+			"word": "empty",
+			"start": 25.673,
+			"end": 26.072
+		},
+		{
+			"word": "block",
+			"start": 26.072,
+			"end": 26.447
+		},
+		{
+			"word": "at",
+			"start": 26.447,
+			"end": 26.523
+		},
+		{
+			"word": "the",
+			"start": 26.523,
+			"end": 26.66
+		},
+		{
+			"word": "end",
+			"start": 26.66,
+			"end": 26.848
+		},
+		{
+			"word": "of",
+			"start": 26.848,
+			"end": 26.935
+		},
+		{
+			"word": "the",
+			"start": 26.935,
+			"end": 27.335
+		},
+		{
+			"word": "prompt,",
+			"start": 28.155,
+			"end": 28.743
+		},
+		{
+			"word": "right",
+			"start": 28.743,
+			"end": 28.993
+		},
+		{
+			"word": "before",
+			"start": 28.993,
+			"end": 29.218
+		},
+		{
+			"word": "the",
+			"start": 29.218,
+			"end": 29.293
+		},
+		{
+			"word": "model",
+			"start": 29.293,
+			"end": 29.58
+		},
+		{
+			"word": "writes",
+			"start": 29.58,
+			"end": 29.868
+		},
+		{
+			"word": "each",
+			"start": 29.868,
+			"end": 30.105
+		},
+		{
+			"word": "new",
+			"start": 30.105,
+			"end": 30.28
+		},
+		{
+			"word": "turn.",
+			"start": 30.28,
+			"end": 31.03
+		},
+		{
+			"word": "This",
+			"start": 31.525,
+			"end": 31.725,
+			"paragraphBreak": true
+		},
+		{
+			"word": "means",
+			"start": 31.725,
+			"end": 32.075
+		},
+		{
+			"word": "no",
+			"start": 32.075,
+			"end": 32.438
+		},
+		{
+			"word": "single",
+			"start": 32.438,
+			"end": 32.85
+		},
+		{
+			"word": "rendering",
+			"start": 32.85,
+			"end": 33.35
+		},
+		{
+			"word": "of",
+			"start": 33.35,
+			"end": 33.438
+		},
+		{
+			"word": "a",
+			"start": 33.438,
+			"end": 33.538
+		},
+		{
+			"word": "multi-turn",
+			"start": 33.538,
+			"end": 34.2
+		},
+		{
+			"word": "trace",
+			"start": 34.2,
+			"end": 34.525
+		},
+		{
+			"word": "matches,",
+			"start": 34.525,
+			"end": 35.413
+		},
+		{
+			"word": "turn",
+			"start": 35.413,
+			"end": 35.7
+		},
+		{
+			"word": "by",
+			"start": 35.7,
+			"end": 35.913
+		},
+		{
+			"word": "turn,",
+			"start": 35.913,
+			"end": 36.65
+		},
+		{
+			"word": "what",
+			"start": 36.65,
+			"end": 36.788
+		},
+		{
+			"word": "the",
+			"start": 36.788,
+			"end": 36.913
+		},
+		{
+			"word": "model",
+			"start": 36.913,
+			"end": 37.313
+		},
+		{
+			"word": "saw",
+			"start": 37.313,
+			"end": 37.6
+		},
+		{
+			"word": "while",
+			"start": 37.6,
+			"end": 37.788
+		},
+		{
+			"word": "it",
+			"start": 37.788,
+			"end": 37.875
+		},
+		{
+			"word": "wrote.",
+			"start": 37.875,
+			"end": 38.8
+		},
+		{
+			"word": "When",
+			"start": 38.8,
+			"end": 38.938
+		},
+		{
+			"word": "the",
+			"start": 38.938,
+			"end": 39.088
+		},
+		{
+			"word": "agent",
+			"start": 39.088,
+			"end": 39.55
+		},
+		{
+			"word": "writes",
+			"start": 39.55,
+			"end": 39.825
+		},
+		{
+			"word": "its",
+			"start": 39.825,
+			"end": 39.975
+		},
+		{
+			"word": "second",
+			"start": 39.975,
+			"end": 40.3
+		},
+		{
+			"word": "turn,",
+			"start": 40.3,
+			"end": 40.95
+		},
+		{
+			"word": "the",
+			"start": 40.95,
+			"end": 41.05
+		},
+		{
+			"word": "prompt",
+			"start": 41.05,
+			"end": 41.463
+		},
+		{
+			"word": "shows",
+			"start": 41.463,
+			"end": 41.775
+		},
+		{
+			"word": "the",
+			"start": 41.775,
+			"end": 41.888
+		},
+		{
+			"word": "first",
+			"start": 41.888,
+			"end": 42.225
+		},
+		{
+			"word": "turn",
+			"start": 42.225,
+			"end": 42.55
+		},
+		{
+			"word": "without",
+			"start": 42.55,
+			"end": 42.863
+		},
+		{
+			"word": "the",
+			"start": 42.863,
+			"end": 42.988
+		},
+		{
+			"word": "think",
+			"start": 42.988,
+			"end": 43.225
+		},
+		{
+			"word": "block",
+			"start": 43.225,
+			"end": 43.775
+		},
+		{
+			"word": "and",
+			"start": 43.775,
+			"end": 43.988
+		},
+		{
+			"word": "ends",
+			"start": 43.988,
+			"end": 44.325
+		},
+		{
+			"word": "with",
+			"start": 44.325,
+			"end": 44.463
+		},
+		{
+			"word": "a",
+			"start": 44.463,
+			"end": 44.563
+		},
+		{
+			"word": "new",
+			"start": 44.563,
+			"end": 44.75
+		},
+		{
+			"word": "empty",
+			"start": 44.75,
+			"end": 45.05
+		},
+		{
+			"word": "one.",
+			"start": 45.05,
+			"end": 45.8
+		},
+		{
+			"word": "A",
+			"start": 45.8,
+			"end": 45.925
+		},
+		{
+			"word": "training",
+			"start": 46.47,
+			"end": 46.82
+		},
+		{
+			"word": "example",
+			"start": 46.82,
+			"end": 47.408
+		},
+		{
+			"word": "renders",
+			"start": 47.408,
+			"end": 47.795
+		},
+		{
+			"word": "the",
+			"start": 47.795,
+			"end": 47.908
+		},
+		{
+			"word": "whole",
+			"start": 47.908,
+			"end": 48.17
+		},
+		{
+			"word": "conversation",
+			"start": 48.17,
+			"end": 48.92
+		},
+		{
+			"word": "once,",
+			"start": 48.92,
+			"end": 49.62
+		},
+		{
+			"word": "so",
+			"start": 49.62,
+			"end": 49.795
+		},
+		{
+			"word": "it",
+			"start": 49.795,
+			"end": 49.895
+		},
+		{
+			"word": "has",
+			"start": 49.895,
+			"end": 50.145
+		},
+		{
+			"word": "to",
+			"start": 50.145,
+			"end": 50.245
+		},
+		{
+			"word": "pick",
+			"start": 50.245,
+			"end": 50.495
+		},
+		{
+			"word": "one",
+			"start": 50.495,
+			"end": 50.745
+		},
+		{
+			"word": "layout:",
+			"start": 50.745,
+			"end": 51.62
+		},
+		{
+			"word": "The",
+			"start": 52.09,
+			"end": 52.228,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "inference",
+			"start": 52.228,
+			"end": 52.64,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "template",
+			"start": 52.64,
+			"end": 53.365,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "gives",
+			"start": 53.365,
+			"end": 53.628
+		},
+		{
+			"word": "the",
+			"start": 53.628,
+			"end": 53.753
+		},
+		{
+			"word": "empty",
+			"start": 53.753,
+			"end": 54.09
+		},
+		{
+			"word": "block",
+			"start": 54.09,
+			"end": 54.465
+		},
+		{
+			"word": "to",
+			"start": 54.465,
+			"end": 54.553
+		},
+		{
+			"word": "the",
+			"start": 54.553,
+			"end": 54.64
+		},
+		{
+			"word": "last",
+			"start": 54.64,
+			"end": 54.99
+		},
+		{
+			"word": "turn",
+			"start": 54.99,
+			"end": 55.278
+		},
+		{
+			"word": "only.",
+			"start": 55.278,
+			"end": 56.303
+		},
+		{
+			"word": "Earlier",
+			"start": 56.303,
+			"end": 56.74
+		},
+		{
+			"word": "turns",
+			"start": 56.74,
+			"end": 57.14
+		},
+		{
+			"word": "are",
+			"start": 57.14,
+			"end": 57.24
+		},
+		{
+			"word": "trained",
+			"start": 57.24,
+			"end": 57.69
+		},
+		{
+			"word": "without",
+			"start": 57.69,
+			"end": 58.003
+		},
+		{
+			"word": "the",
+			"start": 58.003,
+			"end": 58.09
+		},
+		{
+			"word": "block",
+			"start": 58.09,
+			"end": 58.465
+		},
+		{
+			"word": "they",
+			"start": 58.465,
+			"end": 58.553
+		},
+		{
+			"word": "were",
+			"start": 58.553,
+			"end": 58.703
+		},
+		{
+			"word": "written",
+			"start": 58.703,
+			"end": 59.003
+		},
+		{
+			"word": "after.",
+			"start": 59.003,
+			"end": 59.84
+		},
+		{
+			"word": "TRL's",
+			"start": 60.335,
+			"end": 60.998,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "training",
+			"start": 60.998,
+			"end": 61.41,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "template,",
+			"start": 61.41,
+			"end": 62.135,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "the",
+			"start": 62.135,
+			"end": 62.273
+		},
+		{
+			"word": "one",
+			"start": 62.273,
+			"end": 62.535
+		},
+		{
+			"word": "Unit",
+			"start": 62.535,
+			"end": 62.798
+		},
+		{
+			"word": "2",
+			"start": 62.798,
+			"end": 63.01
+		},
+		{
+			"word": "uses,",
+			"start": 63.01,
+			"end": 63.785
+		},
+		{
+			"word": "gives",
+			"start": 63.785,
+			"end": 64.048
+		},
+		{
+			"word": "every",
+			"start": 64.048,
+			"end": 64.36
+		},
+		{
+			"word": "assistant",
+			"start": 64.36,
+			"end": 64.885
+		},
+		{
+			"word": "turn",
+			"start": 64.885,
+			"end": 65.235
+		},
+		{
+			"word": "its",
+			"start": 65.235,
+			"end": 65.435
+		},
+		{
+			"word": "empty",
+			"start": 65.435,
+			"end": 65.76
+		},
+		{
+			"word": "block.",
+			"start": 65.76,
+			"end": 66.673
+		},
+		{
+			"word": "The",
+			"start": 66.673,
+			"end": 66.823
+		},
+		{
+			"word": "text",
+			"start": 66.823,
+			"end": 67.223
+		},
+		{
+			"word": "right",
+			"start": 67.223,
+			"end": 67.535
+		},
+		{
+			"word": "before",
+			"start": 67.535,
+			"end": 67.898
+		},
+		{
+			"word": "each",
+			"start": 67.898,
+			"end": 68.135
+		},
+		{
+			"word": "trained",
+			"start": 68.135,
+			"end": 68.435
+		},
+		{
+			"word": "turn",
+			"start": 68.435,
+			"end": 68.91
+		},
+		{
+			"word": "then",
+			"start": 68.91,
+			"end": 69.148
+		},
+		{
+			"word": "matches",
+			"start": 69.148,
+			"end": 69.61
+		},
+		{
+			"word": "what",
+			"start": 69.61,
+			"end": 69.748
+		},
+		{
+			"word": "the",
+			"start": 69.748,
+			"end": 69.835
+		},
+		{
+			"word": "model",
+			"start": 69.835,
+			"end": 70.198
+		},
+		{
+			"word": "saw",
+			"start": 70.198,
+			"end": 70.51
+		},
+		{
+			"word": "when",
+			"start": 70.51,
+			"end": 70.648
+		},
+		{
+			"word": "it",
+			"start": 70.648,
+			"end": 70.735
+		},
+		{
+			"word": "wrote",
+			"start": 70.735,
+			"end": 70.96
+		},
+		{
+			"word": "it.",
+			"start": 70.96,
+			"end": 71.673
+		},
+		{
+			"word": "Only",
+			"start": 71.673,
+			"end": 71.985
+		},
+		{
+			"word": "the",
+			"start": 71.985,
+			"end": 72.085
+		},
+		{
+			"word": "history",
+			"start": 72.085,
+			"end": 72.485
+		},
+		{
+			"word": "differs,",
+			"start": 72.485,
+			"end": 73.21
+		},
+		{
+			"word": "because",
+			"start": 73.21,
+			"end": 73.548
+		},
+		{
+			"word": "earlier",
+			"start": 73.548,
+			"end": 74.01
+		},
+		{
+			"word": "turns",
+			"start": 74.01,
+			"end": 74.46
+		},
+		{
+			"word": "keep",
+			"start": 74.46,
+			"end": 74.648
+		},
+		{
+			"word": "a",
+			"start": 74.648,
+			"end": 74.71
+		},
+		{
+			"word": "block",
+			"start": 74.71,
+			"end": 75.41
+		},
+		{
+			"word": "that",
+			"start": 76.03,
+			"end": 76.143
+		},
+		{
+			"word": "the",
+			"start": 76.143,
+			"end": 76.292
+		},
+		{
+			"word": "agent's",
+			"start": 76.292,
+			"end": 76.73
+		},
+		{
+			"word": "prompt",
+			"start": 76.73,
+			"end": 77.018
+		},
+		{
+			"word": "had",
+			"start": 77.018,
+			"end": 77.13
+		},
+		{
+			"word": "dropped.",
+			"start": 77.13,
+			"end": 77.955
+		},
+		{
+			"word": "The",
+			"start": 78.425,
+			"end": 78.55,
+			"paragraphBreak": true
+		},
+		{
+			"word": "empty",
+			"start": 78.55,
+			"end": 78.875
+		},
+		{
+			"word": "block",
+			"start": 78.875,
+			"end": 79.188
+		},
+		{
+			"word": "is",
+			"start": 79.188,
+			"end": 79.325
+		},
+		{
+			"word": "masked,",
+			"start": 79.325,
+			"end": 80.175
+		},
+		{
+			"word": "so",
+			"start": 80.175,
+			"end": 80.35
+		},
+		{
+			"word": "in",
+			"start": 80.35,
+			"end": 80.475
+		},
+		{
+			"word": "both",
+			"start": 80.475,
+			"end": 80.75
+		},
+		{
+			"word": "cases",
+			"start": 80.75,
+			"end": 81.2
+		},
+		{
+			"word": "the",
+			"start": 81.2,
+			"end": 81.3
+		},
+		{
+			"word": "model",
+			"start": 81.3,
+			"end": 81.675
+		},
+		{
+			"word": "is",
+			"start": 81.675,
+			"end": 81.837
+		},
+		{
+			"word": "trained",
+			"start": 81.837,
+			"end": 82.175
+		},
+		{
+			"word": "to",
+			"start": 82.175,
+			"end": 82.3
+		},
+		{
+			"word": "write",
+			"start": 82.3,
+			"end": 82.525
+		},
+		{
+			"word": "the",
+			"start": 82.525,
+			"end": 82.638
+		},
+		{
+			"word": "same",
+			"start": 82.638,
+			"end": 82.975
+		},
+		{
+			"word": "tokens.",
+			"start": 82.975,
+			"end": 84.113
+		},
+		{
+			"word": "Only",
+			"start": 84.113,
+			"end": 84.425
+		},
+		{
+			"word": "a",
+			"start": 84.425,
+			"end": 84.525
+		},
+		{
+			"word": "few",
+			"start": 84.525,
+			"end": 84.763
+		},
+		{
+			"word": "context",
+			"start": 84.763,
+			"end": 85.325
+		},
+		{
+			"word": "tokens",
+			"start": 85.325,
+			"end": 85.75
+		},
+		{
+			"word": "differ,",
+			"start": 85.75,
+			"end": 86.45
+		},
+		{
+			"word": "and",
+			"start": 86.45,
+			"end": 86.563
+		},
+		{
+			"word": "it",
+			"start": 86.563,
+			"end": 86.638
+		},
+		{
+			"word": "didn't",
+			"start": 86.638,
+			"end": 86.85
+		},
+		{
+			"word": "stop",
+			"start": 86.85,
+			"end": 87.113
+		},
+		{
+			"word": "our",
+			"start": 87.113,
+			"end": 87.25
+		},
+		{
+			"word": "SFT",
+			"start": 87.25,
+			"end": 87.8
+		},
+		{
+			"word": "from",
+			"start": 87.8,
+			"end": 87.95
+		},
+		{
+			"word": "working",
+			"start": 87.95,
+			"end": 88.538
+		},
+		{
+			"word": "(Unit",
+			"start": 88.538,
+			"end": 88.863
+		},
+		{
+			"word": "2).",
+			"start": 88.863,
+			"end": 89.788
+		},
+		{
+			"word": "A",
+			"start": 89.788,
+			"end": 89.913
+		},
+		{
+			"word": "mismatch",
+			"start": 89.913,
+			"end": 90.462
+		},
+		{
+			"word": "matters",
+			"start": 90.462,
+			"end": 90.913
+		},
+		{
+			"word": "more",
+			"start": 90.913,
+			"end": 91.188
+		},
+		{
+			"word": "when",
+			"start": 91.188,
+			"end": 91.313
+		},
+		{
+			"word": "it",
+			"start": 91.313,
+			"end": 91.413
+		},
+		{
+			"word": "changes",
+			"start": 91.413,
+			"end": 91.9
+		},
+		{
+			"word": "what",
+			"start": 91.9,
+			"end": 92.038
+		},
+		{
+			"word": "the",
+			"start": 92.038,
+			"end": 92.125
+		},
+		{
+			"word": "model",
+			"start": 92.125,
+			"end": 92.475
+		},
+		{
+			"word": "writes",
+			"start": 92.475,
+			"end": 92.837
+		},
+		{
+			"word": "or",
+			"start": 92.837,
+			"end": 93.5
+		},
+		{
+			"word": "a",
+			"start": 94.07,
+			"end": 94.158
+		},
+		{
+			"word": "large",
+			"start": 94.158,
+			"end": 94.545
+		},
+		{
+			"word": "part",
+			"start": 94.545,
+			"end": 94.807
+		},
+		{
+			"word": "of",
+			"start": 94.807,
+			"end": 94.883
+		},
+		{
+			"word": "what",
+			"start": 94.883,
+			"end": 95.008
+		},
+		{
+			"word": "it",
+			"start": 95.008,
+			"end": 95.095
+		},
+		{
+			"word": "reads,",
+			"start": 95.095,
+			"end": 95.82
+		},
+		{
+			"word": "for",
+			"start": 95.82,
+			"end": 95.932
+		},
+		{
+			"word": "example",
+			"start": 95.932,
+			"end": 96.432
+		},
+		{
+			"word": "thinking",
+			"start": 96.432,
+			"end": 96.795
+		},
+		{
+			"word": "on",
+			"start": 96.795,
+			"end": 97.02
+		},
+		{
+			"word": "in",
+			"start": 97.02,
+			"end": 97.182
+		},
+		{
+			"word": "training",
+			"start": 97.182,
+			"end": 97.733
+		},
+		{
+			"word": "and",
+			"start": 97.733,
+			"end": 97.883
+		},
+		{
+			"word": "off",
+			"start": 97.883,
+			"end": 98.17
+		},
+		{
+			"word": "at",
+			"start": 98.17,
+			"end": 98.27
+		},
+		{
+			"word": "inference,",
+			"start": 98.27,
+			"end": 99.17
+		},
+		{
+			"word": "a",
+			"start": 99.17,
+			"end": 99.245
+		},
+		{
+			"word": "different",
+			"start": 99.245,
+			"end": 99.545
+		},
+		{
+			"word": "system",
+			"start": 99.545,
+			"end": 99.958
+		},
+		{
+			"word": "prompt",
+			"start": 99.958,
+			"end": 100.545
+		},
+		{
+			"word": "or",
+			"start": 100.545,
+			"end": 100.745
+		},
+		{
+			"word": "a",
+			"start": 100.745,
+			"end": 100.82
+		},
+		{
+			"word": "different",
+			"start": 100.82,
+			"end": 101.158
+		},
+		{
+			"word": "tool",
+			"start": 101.158,
+			"end": 101.495
+		},
+		{
+			"word": "description.",
+			"start": 101.495,
+			"end": 102.72
+		},
+		{
+			"word": "So",
+			"start": 102.72,
+			"end": 102.92
+		},
+		{
+			"word": "render",
+			"start": 102.92,
+			"end": 103.182
+		},
+		{
+			"word": "the",
+			"start": 103.182,
+			"end": 103.27
+		},
+		{
+			"word": "training",
+			"start": 103.27,
+			"end": 103.645
+		},
+		{
+			"word": "data",
+			"start": 103.645,
+			"end": 104.02
+		},
+		{
+			"word": "with",
+			"start": 104.02,
+			"end": 104.158
+		},
+		{
+			"word": "the",
+			"start": 104.158,
+			"end": 104.283
+		},
+		{
+			"word": "same",
+			"start": 104.283,
+			"end": 104.62
+		},
+		{
+			"word": "options",
+			"start": 104.62,
+			"end": 105.208
+		},
+		{
+			"word": "as",
+			"start": 105.208,
+			"end": 105.358
+		},
+		{
+			"word": "the",
+			"start": 105.358,
+			"end": 105.508
+		},
+		{
+			"word": "agent",
+			"start": 105.508,
+			"end": 106.208
+		},
+		{
+			"word": "(here",
+			"start": 106.208,
+			"end": 106.495
+		},
+		{
+			"word": "enable_thinking=False",
+			"start": 106.495,
+			"end": 108.495,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "),",
+			"start": 109.09,
+			"end": 109.19
+		},
+		{
+			"word": "and",
+			"start": 109.19,
+			"end": 109.353
+		},
+		{
+			"word": "when",
+			"start": 109.353,
+			"end": 109.49
+		},
+		{
+			"word": "you",
+			"start": 109.49,
+			"end": 109.653
+		},
+		{
+			"word": "switch",
+			"start": 109.653,
+			"end": 109.99
+		},
+		{
+			"word": "models,",
+			"start": 109.99,
+			"end": 110.853
+		},
+		{
+			"word": "render",
+			"start": 110.853,
+			"end": 111.19
+		},
+		{
+			"word": "the",
+			"start": 111.19,
+			"end": 111.34
+		},
+		{
+			"word": "same",
+			"start": 111.34,
+			"end": 111.728
+		},
+		{
+			"word": "multi-turn",
+			"start": 111.728,
+			"end": 112.39
+		},
+		{
+			"word": "conversation",
+			"start": 112.39,
+			"end": 113.165
+		},
+		{
+			"word": "with",
+			"start": 113.165,
+			"end": 113.353
+		},
+		{
+			"word": "both",
+			"start": 113.353,
+			"end": 113.615
+		},
+		{
+			"word": "templates",
+			"start": 113.615,
+			"end": 114.49
+		},
+		{
+			"word": "and",
+			"start": 114.49,
+			"end": 114.64
+		},
+		{
+			"word": "compare",
+			"start": 114.64,
+			"end": 115.028
+		},
+		{
+			"word": "the",
+			"start": 115.028,
+			"end": 115.115
+		},
+		{
+			"word": "token",
+			"start": 115.115,
+			"end": 115.515
+		},
+		{
+			"word": "ids",
+			"start": 115.515,
+			"end": 115.953
+		},
+		{
+			"word": "as",
+			"start": 115.953,
+			"end": 116.115
+		},
+		{
+			"word": "well",
+			"start": 116.115,
+			"end": 116.303
+		},
+		{
+			"word": "as",
+			"start": 116.303,
+			"end": 116.428
+		},
+		{
+			"word": "the",
+			"start": 116.428,
+			"end": 116.515
+		},
+		{
+			"word": "text.",
+			"start": 116.515,
+			"end": 117.365
+		}
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 324
+	},
+	"groupId": "advanced-going-further",
+	"groupTitle": "Advanced: going further",
+	"isFirstInGroup": true,
+	"audioFile": "advanced-going-further-01.4f7ee7a1.webm"
+}

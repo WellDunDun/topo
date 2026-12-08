@@ -1,0 +1,1647 @@
+{
+	"id": "from-responses-to-trajectories-01",
+	"title": "From responses to trajectories",
+	"text": "From responses to trajectories Post-training, briefly A pretrained model has read a huge amount of text and learned to predict the next token. It can continue any text, but it doesn't follow instructions or use tools reliably. Post-training is every training stage that comes after pretraining and turns that model into one that does. The three main methods are supervised fine-tuning, distillation and reinforcement learning, and this course covers each of them. These methods aren't a fixed recipe. Real models combine them in different ways: some go through several rounds of supervised fine-tuning and reinforcement learning, small models are often distilled from bigger ones, and some labs train separate expert models and then merge them into one. This course teaches the methods one at a time, in the order that makes each one easiest to understand. Labs combine them in whatever order suits their model. If you've followed the LLM Course, you've already post-trained a model on single answers. A prompt goes in, a response comes out, and training makes good responses more likely. In this course you start from Qwen3-1.7B, a model that has already been post-trained to chat, call tools and reason step by step before answering (its \"thinking\" mode). Reasoning is also something you can post-train. In the running example thinking is turned off, which keeps each turn short and training cheaper. You'll post-train the model further to make it a better coding agent. Tip What about mid-training? You may also hear about mid-training. It sits between pretraining and post-training. The model keeps learning to predict the next token, like in pretraining, but on a smaller, curated mix aimed at the skills the model builders care about, such as math, code, long documents or agent trajectories. Not every model goes through a separate mid-training stage. This course starts once pretraining, and mid-training if there was one, are done.",
+	"code": "",
+	"resources": [
+		{
+			"label": "Original lesson",
+			"url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit1/from-responses-to-trajectories.mdx"
+		},
+		{
+			"label": "LLM Course",
+			"url": "https://huggingface.co/learn/llm-course"
+		},
+		{
+			"label": "Qwen3-1.7B",
+			"url": "https://huggingface.co/Qwen/Qwen3-1.7B"
+		}
+	],
+	"contentHash": "3a6405a2057e185a",
+	"wordTimings": [
+		{
+			"word": "From",
+			"start": 0.275,
+			"end": 0.413,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "responses",
+			"start": 0.413,
+			"end": 1.175,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "to",
+			"start": 1.175,
+			"end": 1.275,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "trajectories",
+			"start": 1.275,
+			"end": 2.3,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Post-training,",
+			"start": 2.895,
+			"end": 3.545,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "briefly",
+			"start": 3.545,
+			"end": 4.295,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "A",
+			"start": 4.915,
+			"end": 4.99,
+			"paragraphBreak": true
+		},
+		{
+			"word": "pretrained",
+			"start": 4.99,
+			"end": 5.54,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "model",
+			"start": 5.54,
+			"end": 5.915
+		},
+		{
+			"word": "has",
+			"start": 5.915,
+			"end": 6.115
+		},
+		{
+			"word": "read",
+			"start": 6.115,
+			"end": 6.315
+		},
+		{
+			"word": "a",
+			"start": 6.315,
+			"end": 6.453
+		},
+		{
+			"word": "huge",
+			"start": 6.453,
+			"end": 6.84
+		},
+		{
+			"word": "amount",
+			"start": 6.84,
+			"end": 7.127
+		},
+		{
+			"word": "of",
+			"start": 7.127,
+			"end": 7.252
+		},
+		{
+			"word": "text",
+			"start": 7.252,
+			"end": 7.965
+		},
+		{
+			"word": "and",
+			"start": 7.965,
+			"end": 8.14
+		},
+		{
+			"word": "learned",
+			"start": 8.14,
+			"end": 8.49
+		},
+		{
+			"word": "to",
+			"start": 8.49,
+			"end": 8.59
+		},
+		{
+			"word": "predict",
+			"start": 8.59,
+			"end": 8.978
+		},
+		{
+			"word": "the",
+			"start": 8.978,
+			"end": 9.065
+		},
+		{
+			"word": "next",
+			"start": 9.065,
+			"end": 9.34
+		},
+		{
+			"word": "token.",
+			"start": 9.34,
+			"end": 10.315
+		},
+		{
+			"word": "It",
+			"start": 10.315,
+			"end": 10.465
+		},
+		{
+			"word": "can",
+			"start": 10.465,
+			"end": 10.615
+		},
+		{
+			"word": "continue",
+			"start": 10.615,
+			"end": 11.115
+		},
+		{
+			"word": "any",
+			"start": 11.115,
+			"end": 11.353
+		},
+		{
+			"word": "text,",
+			"start": 11.353,
+			"end": 12.14
+		},
+		{
+			"word": "but",
+			"start": 12.14,
+			"end": 12.278
+		},
+		{
+			"word": "it",
+			"start": 12.278,
+			"end": 12.353
+		},
+		{
+			"word": "doesn't",
+			"start": 12.353,
+			"end": 12.64
+		},
+		{
+			"word": "follow",
+			"start": 12.64,
+			"end": 12.94
+		},
+		{
+			"word": "instructions",
+			"start": 12.94,
+			"end": 13.965
+		},
+		{
+			"word": "or",
+			"start": 13.965,
+			"end": 14.177
+		},
+		{
+			"word": "use",
+			"start": 14.177,
+			"end": 14.453
+		},
+		{
+			"word": "tools",
+			"start": 14.453,
+			"end": 14.89
+		},
+		{
+			"word": "reliably.",
+			"start": 14.89,
+			"end": 16.128
+		},
+		{
+			"word": "Post-training",
+			"start": 16.128,
+			"end": 16.915,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "is",
+			"start": 16.915,
+			"end": 17.078
+		},
+		{
+			"word": "every",
+			"start": 17.078,
+			"end": 17.415
+		},
+		{
+			"word": "training",
+			"start": 17.415,
+			"end": 17.815
+		},
+		{
+			"word": "stage",
+			"start": 17.815,
+			"end": 18.29
+		},
+		{
+			"word": "that",
+			"start": 18.29,
+			"end": 18.44
+		},
+		{
+			"word": "comes",
+			"start": 18.44,
+			"end": 18.765
+		},
+		{
+			"word": "after",
+			"start": 18.765,
+			"end": 19.04
+		},
+		{
+			"word": "pretraining",
+			"start": 19.04,
+			"end": 19.94
+		},
+		{
+			"word": "and",
+			"start": 20.535,
+			"end": 20.635
+		},
+		{
+			"word": "turns",
+			"start": 20.635,
+			"end": 21.023
+		},
+		{
+			"word": "that",
+			"start": 21.023,
+			"end": 21.21
+		},
+		{
+			"word": "model",
+			"start": 21.21,
+			"end": 21.585
+		},
+		{
+			"word": "into",
+			"start": 21.585,
+			"end": 21.86
+		},
+		{
+			"word": "one",
+			"start": 21.86,
+			"end": 22.085
+		},
+		{
+			"word": "that",
+			"start": 22.085,
+			"end": 22.285
+		},
+		{
+			"word": "does.",
+			"start": 22.285,
+			"end": 23.248
+		},
+		{
+			"word": "The",
+			"start": 23.248,
+			"end": 23.398
+		},
+		{
+			"word": "three",
+			"start": 23.398,
+			"end": 23.66
+		},
+		{
+			"word": "main",
+			"start": 23.66,
+			"end": 23.96
+		},
+		{
+			"word": "methods",
+			"start": 23.96,
+			"end": 24.41
+		},
+		{
+			"word": "are",
+			"start": 24.41,
+			"end": 24.56
+		},
+		{
+			"word": "supervised",
+			"start": 24.56,
+			"end": 25.298,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "fine-tuning,",
+			"start": 25.298,
+			"end": 26.36,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "distillation",
+			"start": 26.36,
+			"end": 27.16,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "and",
+			"start": 27.16,
+			"end": 27.285
+		},
+		{
+			"word": "reinforcement",
+			"start": 27.285,
+			"end": 27.96,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "learning,",
+			"start": 27.96,
+			"end": 28.71,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "and",
+			"start": 28.71,
+			"end": 28.823
+		},
+		{
+			"word": "this",
+			"start": 28.823,
+			"end": 29.01
+		},
+		{
+			"word": "course",
+			"start": 29.01,
+			"end": 29.36
+		},
+		{
+			"word": "covers",
+			"start": 29.36,
+			"end": 29.76
+		},
+		{
+			"word": "each",
+			"start": 29.76,
+			"end": 29.998
+		},
+		{
+			"word": "of",
+			"start": 29.998,
+			"end": 30.11
+		},
+		{
+			"word": "them.",
+			"start": 30.11,
+			"end": 30.76
+		},
+		{
+			"word": "These",
+			"start": 31.255,
+			"end": 31.48,
+			"paragraphBreak": true
+		},
+		{
+			"word": "methods",
+			"start": 31.48,
+			"end": 31.93
+		},
+		{
+			"word": "aren't",
+			"start": 31.93,
+			"end": 32.118
+		},
+		{
+			"word": "a",
+			"start": 32.118,
+			"end": 32.205
+		},
+		{
+			"word": "fixed",
+			"start": 32.205,
+			"end": 32.53
+		},
+		{
+			"word": "recipe.",
+			"start": 32.53,
+			"end": 33.655
+		},
+		{
+			"word": "Real",
+			"start": 33.655,
+			"end": 33.905
+		},
+		{
+			"word": "models",
+			"start": 33.905,
+			"end": 34.28
+		},
+		{
+			"word": "combine",
+			"start": 34.28,
+			"end": 34.668
+		},
+		{
+			"word": "them",
+			"start": 34.668,
+			"end": 34.855
+		},
+		{
+			"word": "in",
+			"start": 34.855,
+			"end": 34.955
+		},
+		{
+			"word": "different",
+			"start": 34.955,
+			"end": 35.255
+		},
+		{
+			"word": "ways:",
+			"start": 35.255,
+			"end": 36.23
+		},
+		{
+			"word": "some",
+			"start": 36.23,
+			"end": 36.505
+		},
+		{
+			"word": "go",
+			"start": 36.505,
+			"end": 36.68
+		},
+		{
+			"word": "through",
+			"start": 36.68,
+			"end": 36.905
+		},
+		{
+			"word": "several",
+			"start": 36.905,
+			"end": 37.305
+		},
+		{
+			"word": "rounds",
+			"start": 37.305,
+			"end": 37.668
+		},
+		{
+			"word": "of",
+			"start": 37.668,
+			"end": 37.805
+		},
+		{
+			"word": "supervised",
+			"start": 37.805,
+			"end": 38.48
+		},
+		{
+			"word": "fine-tuning",
+			"start": 38.48,
+			"end": 39.105
+		},
+		{
+			"word": "and",
+			"start": 39.105,
+			"end": 39.23
+		},
+		{
+			"word": "reinforcement",
+			"start": 39.23,
+			"end": 39.893
+		},
+		{
+			"word": "learning,",
+			"start": 39.893,
+			"end": 40.655
+		},
+		{
+			"word": "small",
+			"start": 40.655,
+			"end": 41.005
+		},
+		{
+			"word": "models",
+			"start": 41.005,
+			"end": 41.405
+		},
+		{
+			"word": "are",
+			"start": 41.405,
+			"end": 41.568
+		},
+		{
+			"word": "often",
+			"start": 41.568,
+			"end": 41.93
+		},
+		{
+			"word": "distilled",
+			"start": 41.93,
+			"end": 42.43
+		},
+		{
+			"word": "from",
+			"start": 42.43,
+			"end": 42.63
+		},
+		{
+			"word": "bigger",
+			"start": 42.63,
+			"end": 42.955
+		},
+		{
+			"word": "ones,",
+			"start": 42.955,
+			"end": 43.68
+		},
+		{
+			"word": "and",
+			"start": 43.68,
+			"end": 43.805
+		},
+		{
+			"word": "some",
+			"start": 43.805,
+			"end": 44.03
+		},
+		{
+			"word": "labs",
+			"start": 44.03,
+			"end": 44.43
+		},
+		{
+			"word": "train",
+			"start": 44.43,
+			"end": 44.805
+		},
+		{
+			"word": "separate",
+			"start": 45.5,
+			"end": 45.913
+		},
+		{
+			"word": "expert",
+			"start": 45.913,
+			"end": 46.325
+		},
+		{
+			"word": "models",
+			"start": 46.325,
+			"end": 47.05
+		},
+		{
+			"word": "and",
+			"start": 47.05,
+			"end": 47.188
+		},
+		{
+			"word": "then",
+			"start": 47.188,
+			"end": 47.388
+		},
+		{
+			"word": "merge",
+			"start": 47.388,
+			"end": 47.7
+		},
+		{
+			"word": "them",
+			"start": 47.7,
+			"end": 47.888
+		},
+		{
+			"word": "into",
+			"start": 47.888,
+			"end": 48.15
+		},
+		{
+			"word": "one.",
+			"start": 48.15,
+			"end": 49.038
+		},
+		{
+			"word": "This",
+			"start": 49.038,
+			"end": 49.25
+		},
+		{
+			"word": "course",
+			"start": 49.25,
+			"end": 49.588
+		},
+		{
+			"word": "teaches",
+			"start": 49.588,
+			"end": 49.975
+		},
+		{
+			"word": "the",
+			"start": 49.975,
+			"end": 50.075
+		},
+		{
+			"word": "methods",
+			"start": 50.075,
+			"end": 50.525
+		},
+		{
+			"word": "one",
+			"start": 50.525,
+			"end": 50.688
+		},
+		{
+			"word": "at",
+			"start": 50.688,
+			"end": 50.763
+		},
+		{
+			"word": "a",
+			"start": 50.763,
+			"end": 50.838
+		},
+		{
+			"word": "time,",
+			"start": 50.838,
+			"end": 51.625
+		},
+		{
+			"word": "in",
+			"start": 51.625,
+			"end": 51.713
+		},
+		{
+			"word": "the",
+			"start": 51.713,
+			"end": 51.825
+		},
+		{
+			"word": "order",
+			"start": 51.825,
+			"end": 52.175
+		},
+		{
+			"word": "that",
+			"start": 52.175,
+			"end": 52.325
+		},
+		{
+			"word": "makes",
+			"start": 52.325,
+			"end": 52.638
+		},
+		{
+			"word": "each",
+			"start": 52.638,
+			"end": 52.963
+		},
+		{
+			"word": "one",
+			"start": 52.963,
+			"end": 53.288
+		},
+		{
+			"word": "easiest",
+			"start": 53.288,
+			"end": 53.8
+		},
+		{
+			"word": "to",
+			"start": 53.8,
+			"end": 53.925
+		},
+		{
+			"word": "understand.",
+			"start": 53.925,
+			"end": 55.2
+		},
+		{
+			"word": "Labs",
+			"start": 55.2,
+			"end": 55.625
+		},
+		{
+			"word": "combine",
+			"start": 55.625,
+			"end": 56.013
+		},
+		{
+			"word": "them",
+			"start": 56.013,
+			"end": 56.263
+		},
+		{
+			"word": "in",
+			"start": 56.263,
+			"end": 56.425
+		},
+		{
+			"word": "whatever",
+			"start": 56.425,
+			"end": 56.825
+		},
+		{
+			"word": "order",
+			"start": 56.825,
+			"end": 57.2
+		},
+		{
+			"word": "suits",
+			"start": 57.2,
+			"end": 57.525
+		},
+		{
+			"word": "their",
+			"start": 57.525,
+			"end": 57.7
+		},
+		{
+			"word": "model.",
+			"start": 57.7,
+			"end": 58.5
+		},
+		{
+			"word": "If",
+			"start": 58.97,
+			"end": 59.12,
+			"paragraphBreak": true
+		},
+		{
+			"word": "you've",
+			"start": 59.12,
+			"end": 59.332
+		},
+		{
+			"word": "followed",
+			"start": 59.332,
+			"end": 59.658
+		},
+		{
+			"word": "the",
+			"start": 59.658,
+			"end": 59.808
+		},
+		{
+			"word": "LLM",
+			"start": 59.808,
+			"end": 60.32
+		},
+		{
+			"word": "Course,",
+			"start": 60.32,
+			"end": 61.045
+		},
+		{
+			"word": "you've",
+			"start": 61.045,
+			"end": 61.245
+		},
+		{
+			"word": "already",
+			"start": 61.245,
+			"end": 61.633
+		},
+		{
+			"word": "post-trained",
+			"start": 61.633,
+			"end": 62.233
+		},
+		{
+			"word": "a",
+			"start": 62.233,
+			"end": 62.295
+		},
+		{
+			"word": "model",
+			"start": 62.295,
+			"end": 62.695
+		},
+		{
+			"word": "on",
+			"start": 62.695,
+			"end": 62.908
+		},
+		{
+			"word": "single",
+			"start": 62.908,
+			"end": 63.295
+		},
+		{
+			"word": "answers.",
+			"start": 63.295,
+			"end": 64.457
+		},
+		{
+			"word": "A",
+			"start": 64.457,
+			"end": 64.57
+		},
+		{
+			"word": "prompt",
+			"start": 64.57,
+			"end": 64.97
+		},
+		{
+			"word": "goes",
+			"start": 64.97,
+			"end": 65.295
+		},
+		{
+			"word": "in,",
+			"start": 65.295,
+			"end": 65.82
+		},
+		{
+			"word": "a",
+			"start": 65.82,
+			"end": 65.92
+		},
+		{
+			"word": "response",
+			"start": 65.92,
+			"end": 66.445
+		},
+		{
+			"word": "comes",
+			"start": 66.445,
+			"end": 66.72
+		},
+		{
+			"word": "out,",
+			"start": 66.72,
+			"end": 67.27
+		},
+		{
+			"word": "and",
+			"start": 67.27,
+			"end": 67.408
+		},
+		{
+			"word": "training",
+			"start": 67.408,
+			"end": 67.895
+		},
+		{
+			"word": "makes",
+			"start": 67.895,
+			"end": 68.17
+		},
+		{
+			"word": "good",
+			"start": 68.17,
+			"end": 68.358
+		},
+		{
+			"word": "responses",
+			"start": 68.358,
+			"end": 68.995
+		},
+		{
+			"word": "more",
+			"start": 68.995,
+			"end": 69.195
+		},
+		{
+			"word": "likely.",
+			"start": 69.195,
+			"end": 70.07
+		},
+		{
+			"word": "In",
+			"start": 70.59,
+			"end": 70.678,
+			"paragraphBreak": true
+		},
+		{
+			"word": "this",
+			"start": 70.678,
+			"end": 70.865
+		},
+		{
+			"word": "course",
+			"start": 70.865,
+			"end": 71.19
+		},
+		{
+			"word": "you",
+			"start": 71.19,
+			"end": 71.315
+		},
+		{
+			"word": "start",
+			"start": 71.315,
+			"end": 71.615
+		},
+		{
+			"word": "from",
+			"start": 71.615,
+			"end": 71.828
+		},
+		{
+			"word": "Qwen3-1.7B,",
+			"start": 71.828,
+			"end": 74.578
+		},
+		{
+			"word": "a",
+			"start": 74.578,
+			"end": 74.69
+		},
+		{
+			"word": "model",
+			"start": 74.69,
+			"end": 75.053
+		},
+		{
+			"word": "that",
+			"start": 75.053,
+			"end": 75.153
+		},
+		{
+			"word": "has",
+			"start": 75.153,
+			"end": 75.315
+		},
+		{
+			"word": "already",
+			"start": 75.315,
+			"end": 75.653
+		},
+		{
+			"word": "been",
+			"start": 75.653,
+			"end": 75.815
+		},
+		{
+			"word": "post-trained",
+			"start": 75.815,
+			"end": 76.415
+		},
+		{
+			"word": "to",
+			"start": 76.415,
+			"end": 76.54
+		},
+		{
+			"word": "chat,",
+			"start": 76.54,
+			"end": 77.203
+		},
+		{
+			"word": "call",
+			"start": 77.203,
+			"end": 77.528
+		},
+		{
+			"word": "tools",
+			"start": 77.528,
+			"end": 78.015
+		},
+		{
+			"word": "and",
+			"start": 78.015,
+			"end": 78.14
+		},
+		{
+			"word": "reason",
+			"start": 78.14,
+			"end": 78.49
+		},
+		{
+			"word": "step",
+			"start": 78.49,
+			"end": 78.815
+		},
+		{
+			"word": "by",
+			"start": 78.815,
+			"end": 79.003
+		},
+		{
+			"word": "step",
+			"start": 79.003,
+			"end": 79.39
+		},
+		{
+			"word": "before",
+			"start": 79.39,
+			"end": 79.753
+		},
+		{
+			"word": "answering",
+			"start": 79.753,
+			"end": 80.453
+		},
+		{
+			"word": "(its",
+			"start": 80.453,
+			"end": 80.74
+		},
+		{
+			"word": "\"thinking\"",
+			"start": 80.74,
+			"end": 81.165
+		},
+		{
+			"word": "mode).",
+			"start": 81.165,
+			"end": 82.14
+		},
+		{
+			"word": "Reasoning",
+			"start": 82.14,
+			"end": 82.715
+		},
+		{
+			"word": "is",
+			"start": 82.715,
+			"end": 82.865
+		},
+		{
+			"word": "also",
+			"start": 82.865,
+			"end": 83.24
+		},
+		{
+			"word": "something",
+			"start": 83.24,
+			"end": 83.59
+		},
+		{
+			"word": "you",
+			"start": 83.59,
+			"end": 83.715
+		},
+		{
+			"word": "can",
+			"start": 83.715,
+			"end": 83.84
+		},
+		{
+			"word": "post-train.",
+			"start": 83.84,
+			"end": 85.003
+		},
+		{
+			"word": "In",
+			"start": 85.003,
+			"end": 85.128
+		},
+		{
+			"word": "the",
+			"start": 85.128,
+			"end": 85.215
+		},
+		{
+			"word": "running",
+			"start": 85.215,
+			"end": 85.515
+		},
+		{
+			"word": "example",
+			"start": 85.515,
+			"end": 86.415
+		},
+		{
+			"word": "thinking",
+			"start": 87.01,
+			"end": 87.41
+		},
+		{
+			"word": "is",
+			"start": 87.41,
+			"end": 87.56
+		},
+		{
+			"word": "turned",
+			"start": 87.56,
+			"end": 87.885
+		},
+		{
+			"word": "off,",
+			"start": 87.885,
+			"end": 88.41
+		},
+		{
+			"word": "which",
+			"start": 88.41,
+			"end": 88.61
+		},
+		{
+			"word": "keeps",
+			"start": 88.61,
+			"end": 88.91
+		},
+		{
+			"word": "each",
+			"start": 88.91,
+			"end": 89.16
+		},
+		{
+			"word": "turn",
+			"start": 89.16,
+			"end": 89.46
+		},
+		{
+			"word": "short",
+			"start": 89.46,
+			"end": 89.86
+		},
+		{
+			"word": "and",
+			"start": 89.86,
+			"end": 89.985
+		},
+		{
+			"word": "training",
+			"start": 89.985,
+			"end": 90.385
+		},
+		{
+			"word": "cheaper.",
+			"start": 90.385,
+			"end": 91.285
+		},
+		{
+			"word": "You'll",
+			"start": 91.285,
+			"end": 91.46
+		},
+		{
+			"word": "post-train",
+			"start": 91.46,
+			"end": 92.048
+		},
+		{
+			"word": "the",
+			"start": 92.048,
+			"end": 92.135
+		},
+		{
+			"word": "model",
+			"start": 92.135,
+			"end": 92.473
+		},
+		{
+			"word": "further",
+			"start": 92.473,
+			"end": 92.86
+		},
+		{
+			"word": "to",
+			"start": 92.86,
+			"end": 92.96
+		},
+		{
+			"word": "make",
+			"start": 92.96,
+			"end": 93.148
+		},
+		{
+			"word": "it",
+			"start": 93.148,
+			"end": 93.223
+		},
+		{
+			"word": "a",
+			"start": 93.223,
+			"end": 93.285
+		},
+		{
+			"word": "better",
+			"start": 93.285,
+			"end": 93.61
+		},
+		{
+			"word": "coding",
+			"start": 93.61,
+			"end": 93.96
+		},
+		{
+			"word": "agent.",
+			"start": 93.96,
+			"end": 94.785
+		},
+		{
+			"word": "Tip",
+			"start": 95.38,
+			"end": 95.83,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "What",
+			"start": 96.55,
+			"end": 96.663,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "about",
+			"start": 96.663,
+			"end": 96.875,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "mid-training?",
+			"start": 96.875,
+			"end": 97.85,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "You",
+			"start": 97.85,
+			"end": 97.962
+		},
+		{
+			"word": "may",
+			"start": 97.962,
+			"end": 98.125
+		},
+		{
+			"word": "also",
+			"start": 98.125,
+			"end": 98.5
+		},
+		{
+			"word": "hear",
+			"start": 98.5,
+			"end": 98.725
+		},
+		{
+			"word": "about",
+			"start": 98.725,
+			"end": 99
+		},
+		{
+			"word": "mid-training.",
+			"start": 99,
+			"end": 100.075,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "It",
+			"start": 100.075,
+			"end": 100.275
+		},
+		{
+			"word": "sits",
+			"start": 100.275,
+			"end": 100.55
+		},
+		{
+			"word": "between",
+			"start": 100.55,
+			"end": 100.875
+		},
+		{
+			"word": "pretraining",
+			"start": 100.875,
+			"end": 101.613
+		},
+		{
+			"word": "and",
+			"start": 101.613,
+			"end": 101.75
+		},
+		{
+			"word": "post-training.",
+			"start": 101.75,
+			"end": 103.063
+		},
+		{
+			"word": "The",
+			"start": 103.063,
+			"end": 103.175
+		},
+		{
+			"word": "model",
+			"start": 103.175,
+			"end": 103.525
+		},
+		{
+			"word": "keeps",
+			"start": 103.525,
+			"end": 103.825
+		},
+		{
+			"word": "learning",
+			"start": 103.825,
+			"end": 104.2
+		},
+		{
+			"word": "to",
+			"start": 104.2,
+			"end": 104.3
+		},
+		{
+			"word": "predict",
+			"start": 104.3,
+			"end": 104.688
+		},
+		{
+			"word": "the",
+			"start": 104.688,
+			"end": 104.775
+		},
+		{
+			"word": "next",
+			"start": 104.775,
+			"end": 105.05
+		},
+		{
+			"word": "token,",
+			"start": 105.05,
+			"end": 105.75
+		},
+		{
+			"word": "like",
+			"start": 105.75,
+			"end": 105.938
+		},
+		{
+			"word": "in",
+			"start": 105.938,
+			"end": 106.05
+		},
+		{
+			"word": "pretraining,",
+			"start": 106.05,
+			"end": 106.975
+		},
+		{
+			"word": "but",
+			"start": 106.975,
+			"end": 107.113
+		},
+		{
+			"word": "on",
+			"start": 107.113,
+			"end": 107.212
+		},
+		{
+			"word": "a",
+			"start": 107.212,
+			"end": 107.325
+		},
+		{
+			"word": "smaller,",
+			"start": 107.325,
+			"end": 107.888
+		},
+		{
+			"word": "curated",
+			"start": 107.888,
+			"end": 108.425
+		},
+		{
+			"word": "mix",
+			"start": 108.425,
+			"end": 108.837
+		},
+		{
+			"word": "aimed",
+			"start": 108.837,
+			"end": 109.138
+		},
+		{
+			"word": "at",
+			"start": 109.138,
+			"end": 109.212
+		},
+		{
+			"word": "the",
+			"start": 109.212,
+			"end": 109.313
+		},
+		{
+			"word": "skills",
+			"start": 109.313,
+			"end": 109.913
+		},
+		{
+			"word": "the",
+			"start": 109.913,
+			"end": 110.075
+		},
+		{
+			"word": "model",
+			"start": 110.695,
+			"end": 111.02
+		},
+		{
+			"word": "builders",
+			"start": 111.02,
+			"end": 111.42
+		},
+		{
+			"word": "care",
+			"start": 111.42,
+			"end": 111.67
+		},
+		{
+			"word": "about,",
+			"start": 111.67,
+			"end": 112.245
+		},
+		{
+			"word": "such",
+			"start": 112.245,
+			"end": 112.47
+		},
+		{
+			"word": "as",
+			"start": 112.47,
+			"end": 112.633
+		},
+		{
+			"word": "math,",
+			"start": 112.633,
+			"end": 113.258
+		},
+		{
+			"word": "code,",
+			"start": 113.258,
+			"end": 113.833
+		},
+		{
+			"word": "long",
+			"start": 113.833,
+			"end": 114.17
+		},
+		{
+			"word": "documents",
+			"start": 114.17,
+			"end": 114.783
+		},
+		{
+			"word": "or",
+			"start": 114.783,
+			"end": 114.958
+		},
+		{
+			"word": "agent",
+			"start": 114.958,
+			"end": 115.295
+		},
+		{
+			"word": "trajectories.",
+			"start": 115.295,
+			"end": 116.608
+		},
+		{
+			"word": "Not",
+			"start": 116.608,
+			"end": 116.87
+		},
+		{
+			"word": "every",
+			"start": 116.87,
+			"end": 117.17
+		},
+		{
+			"word": "model",
+			"start": 117.17,
+			"end": 117.52
+		},
+		{
+			"word": "goes",
+			"start": 117.52,
+			"end": 117.82
+		},
+		{
+			"word": "through",
+			"start": 117.82,
+			"end": 118.02
+		},
+		{
+			"word": "a",
+			"start": 118.02,
+			"end": 118.145
+		},
+		{
+			"word": "separate",
+			"start": 118.145,
+			"end": 118.595
+		},
+		{
+			"word": "mid-training",
+			"start": 118.595,
+			"end": 119.145
+		},
+		{
+			"word": "stage.",
+			"start": 119.145,
+			"end": 120.158
+		},
+		{
+			"word": "This",
+			"start": 120.158,
+			"end": 120.37
+		},
+		{
+			"word": "course",
+			"start": 120.37,
+			"end": 120.67
+		},
+		{
+			"word": "starts",
+			"start": 120.67,
+			"end": 121.045
+		},
+		{
+			"word": "once",
+			"start": 121.045,
+			"end": 121.295
+		},
+		{
+			"word": "pretraining,",
+			"start": 121.295,
+			"end": 122.195
+		},
+		{
+			"word": "and",
+			"start": 122.195,
+			"end": 122.333
+		},
+		{
+			"word": "mid-training",
+			"start": 122.333,
+			"end": 122.995
+		},
+		{
+			"word": "if",
+			"start": 122.995,
+			"end": 123.12
+		},
+		{
+			"word": "there",
+			"start": 123.12,
+			"end": 123.27
+		},
+		{
+			"word": "was",
+			"start": 123.27,
+			"end": 123.445
+		},
+		{
+			"word": "one,",
+			"start": 123.445,
+			"end": 123.845
+		},
+		{
+			"word": "are",
+			"start": 123.845,
+			"end": 123.995
+		},
+		{
+			"word": "done.",
+			"start": 123.995,
+			"end": 124.745
+		}
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 311
+	},
+	"groupId": "from-responses-to-trajectories",
+	"groupTitle": "From responses to trajectories",
+	"isFirstInGroup": true,
+	"audioFile": "from-responses-to-trajectories-01.6c513b93.webm"
+}

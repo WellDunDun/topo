@@ -1,0 +1,121 @@
+{
+	"wordTimings": [
+		{
+			"index": 0,
+			"word": "Inside",
+			"start": 0.35,
+			"end": 0.738
+		},
+		{
+			"index": 1,
+			"word": "the",
+			"start": 0.738,
+			"end": 0.825
+		},
+		{
+			"index": 2,
+			"word": "script",
+			"start": 0.825,
+			"end": 1.475
+		},
+		{
+			"index": 3,
+			"word": "Most",
+			"start": 2.095,
+			"end": 2.333
+		},
+		{
+			"index": 4,
+			"word": "of",
+			"start": 2.333,
+			"end": 2.458
+		},
+		{
+			"index": 5,
+			"word": "train_sft.py",
+			"start": 2.458,
+			"end": 4.12
+		},
+		{
+			"index": 6,
+			"word": "handles",
+			"start": 4.12,
+			"end": 4.533
+		},
+		{
+			"index": 7,
+			"word": "the",
+			"start": 4.533,
+			"end": 4.62
+		},
+		{
+			"index": 8,
+			"word": "command-line",
+			"start": 4.62,
+			"end": 5.258
+		},
+		{
+			"index": 9,
+			"word": "flags,",
+			"start": 5.258,
+			"end": 5.908
+		},
+		{
+			"index": 10,
+			"word": "Trackio",
+			"start": 5.908,
+			"end": 6.52
+		},
+		{
+			"index": 11,
+			"word": "and",
+			"start": 6.52,
+			"end": 6.633
+		},
+		{
+			"index": 12,
+			"word": "the",
+			"start": 6.633,
+			"end": 6.72
+		},
+		{
+			"index": 13,
+			"word": "upload.",
+			"start": 6.72,
+			"end": 7.595
+		},
+		{
+			"index": 14,
+			"word": "The",
+			"start": 7.595,
+			"end": 7.695
+		},
+		{
+			"index": 15,
+			"word": "training",
+			"start": 7.695,
+			"end": 8.07
+		},
+		{
+			"index": 16,
+			"word": "itself",
+			"start": 8.07,
+			"end": 8.495
+		},
+		{
+			"index": 17,
+			"word": "is",
+			"start": 8.495,
+			"end": 8.645
+		},
+		{
+			"index": 18,
+			"word": "this:",
+			"start": 8.645,
+			"end": 9.37
+		}
+	],
+	"textHash": "dd9bd88f1d108db0",
+	"wordCount": 19,
+	"source": "generated"
+}

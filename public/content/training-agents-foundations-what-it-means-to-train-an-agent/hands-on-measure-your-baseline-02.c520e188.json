@@ -1,0 +1,501 @@
+{
+	"id": "hands-on-measure-your-baseline-02",
+	"title": "Run it",
+	"text": "TASK_TEMPLATE and TOOLS, the scaffolding, are defined at the top of the script. Run it From the root of the course repository, the folder you cloned in Setup:",
+	"code": "hf jobs uv run \\\n  --flavor l4x1 \\\n  --timeout 45m \\\n  scripts/unit1/evaluate.py \\\n  --models Qwen/Qwen3-1.7B \\\n  --num-samples 3",
+	"resources": [
+		{
+			"label": "Setup",
+			"url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit0/setup.mdx"
+		}
+	],
+	"contentHash": "8e9c4da38d9852af",
+	"wordTimings": [
+		{
+			"word": "TASK_TEMPLATE",
+			"start": 0.275,
+			"end": 1.113,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "and",
+			"start": 1.113,
+			"end": 1.288
+		},
+		{
+			"word": "TOOLS,",
+			"start": 1.288,
+			"end": 2.475,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "the",
+			"start": 2.475,
+			"end": 2.575
+		},
+		{
+			"word": "scaffolding,",
+			"start": 2.575,
+			"end": 3.325
+		},
+		{
+			"word": "are",
+			"start": 3.325,
+			"end": 3.425
+		},
+		{
+			"word": "defined",
+			"start": 3.425,
+			"end": 3.838
+		},
+		{
+			"word": "at",
+			"start": 3.838,
+			"end": 3.913
+		},
+		{
+			"word": "the",
+			"start": 3.913,
+			"end": 4
+		},
+		{
+			"word": "top",
+			"start": 4,
+			"end": 4.238
+		},
+		{
+			"word": "of",
+			"start": 4.238,
+			"end": 4.313
+		},
+		{
+			"word": "the",
+			"start": 4.313,
+			"end": 4.4
+		},
+		{
+			"word": "script.",
+			"start": 4.4,
+			"end": 5.25
+		},
+		{
+			"word": "Run",
+			"start": 5.87,
+			"end": 6.095,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "it",
+			"start": 6.095,
+			"end": 6.495,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "From",
+			"start": 7.165,
+			"end": 7.302,
+			"paragraphBreak": true
+		},
+		{
+			"word": "the",
+			"start": 7.302,
+			"end": 7.427
+		},
+		{
+			"word": "root",
+			"start": 7.427,
+			"end": 7.653
+		},
+		{
+			"word": "of",
+			"start": 7.653,
+			"end": 7.728
+		},
+		{
+			"word": "the",
+			"start": 7.728,
+			"end": 7.815
+		},
+		{
+			"word": "course",
+			"start": 7.815,
+			"end": 8.102
+		},
+		{
+			"word": "repository,",
+			"start": 8.102,
+			"end": 9.09
+		},
+		{
+			"word": "the",
+			"start": 9.09,
+			"end": 9.24
+		},
+		{
+			"word": "folder",
+			"start": 9.24,
+			"end": 9.665
+		},
+		{
+			"word": "you",
+			"start": 9.665,
+			"end": 9.828
+		},
+		{
+			"word": "cloned",
+			"start": 9.828,
+			"end": 10.203
+		},
+		{
+			"word": "in",
+			"start": 10.203,
+			"end": 10.353
+		},
+		{
+			"word": "Setup:",
+			"start": 10.353,
+			"end": 11.165
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-hf-jobs-uv-run-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "hf",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "jobs",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "uv",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "run",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\\",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-flavor-l4x1-1": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "  ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--flavor",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "l4x1",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\\",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-timeout-45m-2": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "  ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--timeout",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "45m",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\\",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-scripts-unit1-evaluate-p-3": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "  ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "scripts/unit1/evaluate.py",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\\",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-models-qwen-qwen3-1-7b-4": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "  ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--models",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "Qwen/Qwen3-1.7B",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\\",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-num-samples-3-5": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "  ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--num-samples",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "3",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-hf-jobs-uv-run-0",
+					"auto-flavor-l4x1-1",
+					"auto-timeout-45m-2",
+					"auto-scripts-unit1-evaluate-p-3",
+					"auto-models-qwen-qwen3-1-7b-4",
+					"auto-num-samples-3-5"
+				],
+				"state": {
+					"auto-hf-jobs-uv-run-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-flavor-l4x1-1": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-timeout-45m-2": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-scripts-unit1-evaluate-p-3": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-models-qwen-qwen3-1-7b-4": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-num-samples-3-5": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 28
+	},
+	"groupId": "hands-on-measure-your-baseline",
+	"groupTitle": "Hands-on: measure your baseline",
+	"isFirstInGroup": false,
+	"audioFile": "hands-on-measure-your-baseline-02.300693d7.webm"
+}

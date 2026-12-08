@@ -1,0 +1,107 @@
+{
+	"id": "training-only-on-the-assistant-turns-04",
+	"title": "Check yourself",
+	"text": "Check yourself Which of these tokens count in the loss with assistant_only_loss=True? (Select all that apply)",
+	"code": "",
+	"contentHash": "07586fe78aa7abea",
+	"wordTimings": [
+		{
+			"word": "Check",
+			"start": 0.375,
+			"end": 0.563,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "yourself",
+			"start": 0.563,
+			"end": 1.275,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Which",
+			"start": 1.945,
+			"end": 2.108,
+			"paragraphBreak": true
+		},
+		{
+			"word": "of",
+			"start": 2.108,
+			"end": 2.195
+		},
+		{
+			"word": "these",
+			"start": 2.195,
+			"end": 2.445
+		},
+		{
+			"word": "tokens",
+			"start": 2.445,
+			"end": 2.858
+		},
+		{
+			"word": "count",
+			"start": 2.858,
+			"end": 3.133
+		},
+		{
+			"word": "in",
+			"start": 3.133,
+			"end": 3.208
+		},
+		{
+			"word": "the",
+			"start": 3.208,
+			"end": 3.295
+		},
+		{
+			"word": "loss",
+			"start": 3.295,
+			"end": 3.657
+		},
+		{
+			"word": "with",
+			"start": 3.657,
+			"end": 3.782
+		},
+		{
+			"word": "assistant_only_loss=True?",
+			"start": 3.782,
+			"end": 6.17,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "(Select",
+			"start": 6.17,
+			"end": 6.683
+		},
+		{
+			"word": "all",
+			"start": 6.683,
+			"end": 6.933
+		},
+		{
+			"word": "that",
+			"start": 6.933,
+			"end": 7.058
+		},
+		{
+			"word": "apply)",
+			"start": 7.058,
+			"end": 7.895
+		}
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 16
+	},
+	"groupId": "training-only-on-the-assistant-turns",
+	"groupTitle": "Training only on the assistant turns",
+	"isFirstInGroup": false,
+	"audioFile": "training-only-on-the-assistant-turns-04.7c8d9ad1.webm"
+}

@@ -1,0 +1,1230 @@
+{
+	"id": "evaluating-agents-09",
+	"title": "Measure what you didn't train on",
+	"text": "Measure what you didn't train on Training on a narrow task can make a model worse at things it wasn't trained on. This is called forgetting, and keeping those abilities is called retention. The coding score can't show it, since it only looks at the task you trained on. So once you have a trained model, also run a general benchmark the training never touched, with the base model in the same job, and read the paired difference as above. For this course's agent, scripts/unit1/evaluate_retention.py does it with GSM8K, grade-school math word problems answered in plain text, with no tools. It takes the first 500 problems of the test split, runs each three times at temperature 1.0 with thinking off, as the coding evaluation does, and counts an answer as correct when its final number equals the reference. Put the base model first and your trained model next, mounted as in Unit 2:",
+	"code": "hf jobs uv run \\\n  --flavor a100-large \\\n  --timeout 1h \\\n  -v hf://<you>/qwen3-1.7b-grpo:/models/grpo:ro \\\n  scripts/unit1/evaluate_retention.py \\\n  --models Qwen/Qwen3-1.7B /models/grpo \\\n  --tokenizer Qwen/Qwen3-1.7B",
+	"resources": [
+		{
+			"label": "GSM8K",
+			"url": "https://huggingface.co/datasets/openai/gsm8k"
+		},
+		{
+			"label": "Unit 2",
+			"url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit2/evaluate.mdx"
+		}
+	],
+	"contentHash": "73e08e733a96e11a",
+	"wordTimings": [
+		{
+			"word": "Measure",
+			"start": 0.325,
+			"end": 0.675,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "what",
+			"start": 0.675,
+			"end": 0.825,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "you",
+			"start": 0.825,
+			"end": 0.925,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "didn't",
+			"start": 0.925,
+			"end": 1.15,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "train",
+			"start": 1.15,
+			"end": 1.425,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "on",
+			"start": 1.425,
+			"end": 1.925,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Training",
+			"start": 2.57,
+			"end": 2.933,
+			"paragraphBreak": true
+		},
+		{
+			"word": "on",
+			"start": 2.933,
+			"end": 3.032
+		},
+		{
+			"word": "a",
+			"start": 3.032,
+			"end": 3.133
+		},
+		{
+			"word": "narrow",
+			"start": 3.133,
+			"end": 3.532
+		},
+		{
+			"word": "task",
+			"start": 3.532,
+			"end": 3.97
+		},
+		{
+			"word": "can",
+			"start": 3.97,
+			"end": 4.082
+		},
+		{
+			"word": "make",
+			"start": 4.082,
+			"end": 4.258
+		},
+		{
+			"word": "a",
+			"start": 4.258,
+			"end": 4.358
+		},
+		{
+			"word": "model",
+			"start": 4.358,
+			"end": 4.745
+		},
+		{
+			"word": "worse",
+			"start": 4.745,
+			"end": 5.095
+		},
+		{
+			"word": "at",
+			"start": 5.095,
+			"end": 5.22
+		},
+		{
+			"word": "things",
+			"start": 5.22,
+			"end": 5.545
+		},
+		{
+			"word": "it",
+			"start": 5.545,
+			"end": 5.645
+		},
+		{
+			"word": "wasn't",
+			"start": 5.645,
+			"end": 5.945
+		},
+		{
+			"word": "trained",
+			"start": 5.945,
+			"end": 6.27
+		},
+		{
+			"word": "on.",
+			"start": 6.27,
+			"end": 7.008
+		},
+		{
+			"word": "This",
+			"start": 7.008,
+			"end": 7.245
+		},
+		{
+			"word": "is",
+			"start": 7.245,
+			"end": 7.395
+		},
+		{
+			"word": "called",
+			"start": 7.395,
+			"end": 7.695
+		},
+		{
+			"word": "forgetting,",
+			"start": 7.695,
+			"end": 8.47,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "and",
+			"start": 8.47,
+			"end": 8.608
+		},
+		{
+			"word": "keeping",
+			"start": 8.608,
+			"end": 8.995
+		},
+		{
+			"word": "those",
+			"start": 8.995,
+			"end": 9.22
+		},
+		{
+			"word": "abilities",
+			"start": 9.22,
+			"end": 9.82
+		},
+		{
+			"word": "is",
+			"start": 9.82,
+			"end": 9.97
+		},
+		{
+			"word": "called",
+			"start": 9.97,
+			"end": 10.27
+		},
+		{
+			"word": "retention.",
+			"start": 10.27,
+			"end": 11.445,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "The",
+			"start": 11.445,
+			"end": 11.57
+		},
+		{
+			"word": "coding",
+			"start": 11.57,
+			"end": 11.945
+		},
+		{
+			"word": "score",
+			"start": 11.945,
+			"end": 12.308
+		},
+		{
+			"word": "can't",
+			"start": 12.308,
+			"end": 12.658
+		},
+		{
+			"word": "show",
+			"start": 12.658,
+			"end": 12.895
+		},
+		{
+			"word": "it,",
+			"start": 12.895,
+			"end": 13.295
+		},
+		{
+			"word": "since",
+			"start": 13.295,
+			"end": 13.483
+		},
+		{
+			"word": "it",
+			"start": 13.483,
+			"end": 13.57
+		},
+		{
+			"word": "only",
+			"start": 13.57,
+			"end": 13.87
+		},
+		{
+			"word": "looks",
+			"start": 13.87,
+			"end": 14.083
+		},
+		{
+			"word": "at",
+			"start": 14.083,
+			"end": 14.158
+		},
+		{
+			"word": "the",
+			"start": 14.158,
+			"end": 14.258
+		},
+		{
+			"word": "task",
+			"start": 14.258,
+			"end": 14.67
+		},
+		{
+			"word": "you",
+			"start": 14.67,
+			"end": 14.795
+		},
+		{
+			"word": "trained",
+			"start": 14.795,
+			"end": 15.12
+		},
+		{
+			"word": "on.",
+			"start": 15.12,
+			"end": 15.908
+		},
+		{
+			"word": "So",
+			"start": 15.908,
+			"end": 16.595
+		},
+		{
+			"word": "once",
+			"start": 17.215,
+			"end": 17.49
+		},
+		{
+			"word": "you",
+			"start": 17.49,
+			"end": 17.59
+		},
+		{
+			"word": "have",
+			"start": 17.59,
+			"end": 17.753
+		},
+		{
+			"word": "a",
+			"start": 17.753,
+			"end": 17.815
+		},
+		{
+			"word": "trained",
+			"start": 17.815,
+			"end": 18.14
+		},
+		{
+			"word": "model,",
+			"start": 18.14,
+			"end": 18.853
+		},
+		{
+			"word": "also",
+			"start": 18.853,
+			"end": 19.24
+		},
+		{
+			"word": "run",
+			"start": 19.24,
+			"end": 19.465
+		},
+		{
+			"word": "a",
+			"start": 19.465,
+			"end": 19.578
+		},
+		{
+			"word": "general",
+			"start": 19.578,
+			"end": 20.04
+		},
+		{
+			"word": "benchmark",
+			"start": 20.04,
+			"end": 20.615
+		},
+		{
+			"word": "the",
+			"start": 20.615,
+			"end": 20.715
+		},
+		{
+			"word": "training",
+			"start": 20.715,
+			"end": 21.128
+		},
+		{
+			"word": "never",
+			"start": 21.128,
+			"end": 21.453
+		},
+		{
+			"word": "touched,",
+			"start": 21.453,
+			"end": 22.265
+		},
+		{
+			"word": "with",
+			"start": 22.265,
+			"end": 22.403
+		},
+		{
+			"word": "the",
+			"start": 22.403,
+			"end": 22.49
+		},
+		{
+			"word": "base",
+			"start": 22.49,
+			"end": 22.815
+		},
+		{
+			"word": "model",
+			"start": 22.815,
+			"end": 23.19
+		},
+		{
+			"word": "in",
+			"start": 23.19,
+			"end": 23.278
+		},
+		{
+			"word": "the",
+			"start": 23.278,
+			"end": 23.378
+		},
+		{
+			"word": "same",
+			"start": 23.378,
+			"end": 23.715
+		},
+		{
+			"word": "job,",
+			"start": 23.715,
+			"end": 24.465
+		},
+		{
+			"word": "and",
+			"start": 24.465,
+			"end": 24.59
+		},
+		{
+			"word": "read",
+			"start": 24.59,
+			"end": 24.778
+		},
+		{
+			"word": "the",
+			"start": 24.778,
+			"end": 24.878
+		},
+		{
+			"word": "paired",
+			"start": 24.878,
+			"end": 25.19
+		},
+		{
+			"word": "difference",
+			"start": 25.19,
+			"end": 25.653
+		},
+		{
+			"word": "as",
+			"start": 25.653,
+			"end": 25.79
+		},
+		{
+			"word": "above.",
+			"start": 25.79,
+			"end": 26.64
+		},
+		{
+			"word": "For",
+			"start": 27.11,
+			"end": 27.223,
+			"paragraphBreak": true
+		},
+		{
+			"word": "this",
+			"start": 27.223,
+			"end": 27.41
+		},
+		{
+			"word": "course's",
+			"start": 27.41,
+			"end": 27.86
+		},
+		{
+			"word": "agent,",
+			"start": 27.86,
+			"end": 28.598
+		},
+		{
+			"word": "scripts/unit1/evaluate_retention.py",
+			"start": 28.598,
+			"end": 32.335,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "does",
+			"start": 32.335,
+			"end": 32.535
+		},
+		{
+			"word": "it",
+			"start": 32.535,
+			"end": 32.66
+		},
+		{
+			"word": "with",
+			"start": 32.66,
+			"end": 32.848
+		},
+		{
+			"word": "GSM8K,",
+			"start": 32.848,
+			"end": 34.298
+		},
+		{
+			"word": "grade-school",
+			"start": 34.298,
+			"end": 34.935
+		},
+		{
+			"word": "math",
+			"start": 34.935,
+			"end": 35.198
+		},
+		{
+			"word": "word",
+			"start": 35.198,
+			"end": 35.41
+		},
+		{
+			"word": "problems",
+			"start": 35.41,
+			"end": 35.923
+		},
+		{
+			"word": "answered",
+			"start": 35.923,
+			"end": 36.36
+		},
+		{
+			"word": "in",
+			"start": 36.36,
+			"end": 36.51
+		},
+		{
+			"word": "plain",
+			"start": 36.51,
+			"end": 36.835
+		},
+		{
+			"word": "text,",
+			"start": 36.835,
+			"end": 37.585
+		},
+		{
+			"word": "with",
+			"start": 37.585,
+			"end": 37.76
+		},
+		{
+			"word": "no",
+			"start": 37.76,
+			"end": 38.023
+		},
+		{
+			"word": "tools.",
+			"start": 38.023,
+			"end": 39.085
+		},
+		{
+			"word": "It",
+			"start": 39.085,
+			"end": 39.235
+		},
+		{
+			"word": "takes",
+			"start": 39.235,
+			"end": 39.498
+		},
+		{
+			"word": "the",
+			"start": 39.498,
+			"end": 39.598
+		},
+		{
+			"word": "first",
+			"start": 39.598,
+			"end": 39.973
+		},
+		{
+			"word": "500",
+			"start": 39.973,
+			"end": 40.535
+		},
+		{
+			"word": "problems",
+			"start": 40.535,
+			"end": 40.998
+		},
+		{
+			"word": "of",
+			"start": 40.998,
+			"end": 41.073
+		},
+		{
+			"word": "the",
+			"start": 41.073,
+			"end": 41.16
+		},
+		{
+			"word": "test",
+			"start": 41.16,
+			"end": 41.46
+		},
+		{
+			"word": "split,",
+			"start": 41.46,
+			"end": 42.198
+		},
+		{
+			"word": "runs",
+			"start": 42.198,
+			"end": 42.548
+		},
+		{
+			"word": "each",
+			"start": 42.548,
+			"end": 42.798
+		},
+		{
+			"word": "three",
+			"start": 42.798,
+			"end": 43.048
+		},
+		{
+			"word": "times",
+			"start": 43.048,
+			"end": 43.435
+		},
+		{
+			"word": "at",
+			"start": 43.435,
+			"end": 43.535
+		},
+		{
+			"word": "temperature",
+			"start": 43.535,
+			"end": 44.385
+		},
+		{
+			"word": "1.0",
+			"start": 45.03,
+			"end": 45.28
+		},
+		{
+			"word": "with",
+			"start": 45.28,
+			"end": 45.455
+		},
+		{
+			"word": "thinking",
+			"start": 45.455,
+			"end": 45.805
+		},
+		{
+			"word": "off,",
+			"start": 45.805,
+			"end": 46.318
+		},
+		{
+			"word": "as",
+			"start": 46.318,
+			"end": 46.48
+		},
+		{
+			"word": "the",
+			"start": 46.48,
+			"end": 46.593
+		},
+		{
+			"word": "coding",
+			"start": 46.593,
+			"end": 46.955
+		},
+		{
+			"word": "evaluation",
+			"start": 46.955,
+			"end": 47.68
+		},
+		{
+			"word": "does,",
+			"start": 47.68,
+			"end": 48.38
+		},
+		{
+			"word": "and",
+			"start": 48.38,
+			"end": 48.518
+		},
+		{
+			"word": "counts",
+			"start": 48.518,
+			"end": 48.818
+		},
+		{
+			"word": "an",
+			"start": 48.818,
+			"end": 48.943
+		},
+		{
+			"word": "answer",
+			"start": 48.943,
+			"end": 49.443
+		},
+		{
+			"word": "as",
+			"start": 49.443,
+			"end": 49.618
+		},
+		{
+			"word": "correct",
+			"start": 49.618,
+			"end": 50.105
+		},
+		{
+			"word": "when",
+			"start": 50.105,
+			"end": 50.243
+		},
+		{
+			"word": "its",
+			"start": 50.243,
+			"end": 50.418
+		},
+		{
+			"word": "final",
+			"start": 50.418,
+			"end": 50.805
+		},
+		{
+			"word": "number",
+			"start": 50.805,
+			"end": 51.218
+		},
+		{
+			"word": "equals",
+			"start": 51.218,
+			"end": 51.63
+		},
+		{
+			"word": "the",
+			"start": 51.63,
+			"end": 51.73
+		},
+		{
+			"word": "reference.",
+			"start": 51.73,
+			"end": 52.793
+		},
+		{
+			"word": "Put",
+			"start": 52.793,
+			"end": 52.968
+		},
+		{
+			"word": "the",
+			"start": 52.968,
+			"end": 53.055
+		},
+		{
+			"word": "base",
+			"start": 53.055,
+			"end": 53.38
+		},
+		{
+			"word": "model",
+			"start": 53.38,
+			"end": 53.743
+		},
+		{
+			"word": "first",
+			"start": 53.743,
+			"end": 54.305
+		},
+		{
+			"word": "and",
+			"start": 54.305,
+			"end": 54.443
+		},
+		{
+			"word": "your",
+			"start": 54.443,
+			"end": 54.568
+		},
+		{
+			"word": "trained",
+			"start": 54.568,
+			"end": 55.005
+		},
+		{
+			"word": "model",
+			"start": 55.005,
+			"end": 55.33
+		},
+		{
+			"word": "next,",
+			"start": 55.33,
+			"end": 56.093
+		},
+		{
+			"word": "mounted",
+			"start": 56.093,
+			"end": 56.568
+		},
+		{
+			"word": "as",
+			"start": 56.568,
+			"end": 56.755
+		},
+		{
+			"word": "in",
+			"start": 56.755,
+			"end": 56.88
+		},
+		{
+			"word": "Unit",
+			"start": 56.88,
+			"end": 57.143
+		},
+		{
+			"word": "2:",
+			"start": 57.143,
+			"end": 57.905
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-hf-jobs-uv-run-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "hf",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "jobs",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "uv",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "run",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\\",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-flavor-a100-large-1": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "  ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--flavor",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "a100-large",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\\",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-timeout-1h-2": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "  ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--timeout",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "1h",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\\",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-v-hf-you-qwen3-1-7b-grpo-3": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "  ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "-v",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "hf://",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "<",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "yo",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "u",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": ">",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "/qwen3-1.7b-grpo:/models/grpo:ro",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\\",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-scripts-unit1-evaluate-r-4": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "  ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "scripts/unit1/evaluate_retention.py",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\\",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-models-qwen-qwen3-1-7b-m-5": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "  ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--models",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "Qwen/Qwen3-1.7B",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "/models/grpo",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\\",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-tokenizer-qwen-qwen3-1-7-6": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "  ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--tokenizer",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "Qwen/Qwen3-1.7B",
+									"type": "default",
+									"color": "#9ECBFF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-hf-jobs-uv-run-0",
+					"auto-flavor-a100-large-1",
+					"auto-timeout-1h-2",
+					"auto-v-hf-you-qwen3-1-7b-grpo-3",
+					"auto-scripts-unit1-evaluate-r-4",
+					"auto-models-qwen-qwen3-1-7b-m-5",
+					"auto-tokenizer-qwen-qwen3-1-7-6"
+				],
+				"state": {
+					"auto-hf-jobs-uv-run-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-flavor-a100-large-1": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-timeout-1h-2": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-v-hf-you-qwen3-1-7b-grpo-3": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-scripts-unit1-evaluate-r-4": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-models-qwen-qwen3-1-7b-m-5": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-tokenizer-qwen-qwen3-1-7-6": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 153
+	},
+	"groupId": "evaluating-agents",
+	"groupTitle": "Evaluating agents",
+	"isFirstInGroup": false,
+	"audioFile": "evaluating-agents-09.d5a6d7ef.webm"
+}

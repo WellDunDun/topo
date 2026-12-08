@@ -1,0 +1,2784 @@
+{
+	"id": "hands-on-measure-your-baseline-01",
+	"title": "Hands-on: measure your baseline",
+	"text": "Hands-on: measure your baseline In this exercise you measure how well Qwen3-1.7B solves held-out MBPP problems before any training. The units that train this model evaluate the base model again next to the trained one, and this run shows you what to expect from it. What the script does The evaluation script, scripts/unit1/evaluate.py in the course repository, does four things for each model: Serves the model with vLLM, a fast inference server for LLMs. Starts the coding environment, a small server that gives each run its own live Python session, inside the same job. For each of the 257 problems in MBPP's test split, opens a fresh session and runs the agent loop: call the model, run any run_python call it makes, return the output, up to six turns. Runs the problem's tests in that same session, the example one included, and records the fraction that pass. The solve_one function is the whole harness of our agent. Here it is, slightly shortened (the statistics it records and the cleanup are left out):",
+	"code": "def solve_one(client, model, problem, args):\n    env = CodingEnv(base_url=args.env_url, message_timeout_s=300).sync()\n    env.reset()  # a fresh Python session for this rollout\n    messages = [{\n        \"role\": \"user\",\n        \"content\": TASK_TEMPLATE.format(task=problem[\"prompt\"], example_test=problem[\"test_list\"][0]),\n    }]\n    for _ in range(args.max_turns):  # up to six turns\n        response = client.chat.completions.create(\n            model=model,\n            messages=messages,\n            tools=TOOLS,\n            temperature=args.temperature,\n            max_tokens=args.max_tokens,\n            extra_body={\"chat_template_kwargs\": {\"enable_thinking\": args.enable_thinking}},\n        )\n        message = response.choices[0].message\n        messages.append(message.model_dump(exclude_none=True))\n        if not message.tool_calls:  # a final answer ends the rollout\n            break\n        for call in message.tool_calls:\n            try:\n                code = json.loads(call.function.arguments)[\"code\"]\n                result = env.step(CodeAction(code=code))  # the environment runs the code\n                output = (result.observation.stdout or \"\") + (result.observation.stderr or \"\")\n                if not output.strip():\n                    output = f\"(no output, exit_code={result.observation.exit_code})\"\n            except Exception as e:\n                output = f\"(tool error: {type(e).__name__})\"\n            messages.append({\"role\": \"tool\", \"tool_call_id\": call.id, \"content\": output[:1000]})\n    for imp in problem[\"test_imports\"]:\n        env.step(CodeAction(code=imp))\n    passed = 0\n    for test in problem[\"test_list\"]:  # every test, in the same session\n        result = env.step(CodeAction(code=test))\n        passed += int(result.observation.exit_code == 0)\n    return passed / len(problem[\"test_list\"])",
+	"resources": [
+		{
+			"label": "Original lesson",
+			"url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit1/hands-on.mdx"
+		},
+		{
+			"label": "scripts/unit1/evaluate.py",
+			"url": "https://github.com/huggingface/training-agents-course/blob/main/scripts/unit1/evaluate.py"
+		}
+	],
+	"contentHash": "18781165cc539bf9",
+	"wordTimings": [
+		{
+			"word": "Hands-on:",
+			"start": 0.275,
+			"end": 1.088,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "measure",
+			"start": 1.088,
+			"end": 1.388,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "your",
+			"start": 1.388,
+			"end": 1.5,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "baseline",
+			"start": 1.5,
+			"end": 2.3,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "In",
+			"start": 2.97,
+			"end": 3.058,
+			"paragraphBreak": true
+		},
+		{
+			"word": "this",
+			"start": 3.058,
+			"end": 3.245
+		},
+		{
+			"word": "exercise",
+			"start": 3.245,
+			"end": 4.02
+		},
+		{
+			"word": "you",
+			"start": 4.02,
+			"end": 4.145
+		},
+		{
+			"word": "measure",
+			"start": 4.145,
+			"end": 4.558
+		},
+		{
+			"word": "how",
+			"start": 4.558,
+			"end": 4.808
+		},
+		{
+			"word": "well",
+			"start": 4.808,
+			"end": 5.145
+		},
+		{
+			"word": "Qwen3-1.7B",
+			"start": 5.145,
+			"end": 7.583
+		},
+		{
+			"word": "solves",
+			"start": 7.583,
+			"end": 8.133
+		},
+		{
+			"word": "held-out",
+			"start": 8.133,
+			"end": 8.583
+		},
+		{
+			"word": "MBPP",
+			"start": 8.583,
+			"end": 9.345
+		},
+		{
+			"word": "problems",
+			"start": 9.345,
+			"end": 9.895
+		},
+		{
+			"word": "before",
+			"start": 9.895,
+			"end": 10.245
+		},
+		{
+			"word": "any",
+			"start": 10.245,
+			"end": 10.445
+		},
+		{
+			"word": "training.",
+			"start": 10.445,
+			"end": 11.508
+		},
+		{
+			"word": "The",
+			"start": 11.508,
+			"end": 11.658
+		},
+		{
+			"word": "units",
+			"start": 11.658,
+			"end": 12.045
+		},
+		{
+			"word": "that",
+			"start": 12.045,
+			"end": 12.233
+		},
+		{
+			"word": "train",
+			"start": 12.233,
+			"end": 12.57
+		},
+		{
+			"word": "this",
+			"start": 12.57,
+			"end": 12.745
+		},
+		{
+			"word": "model",
+			"start": 12.745,
+			"end": 13.37
+		},
+		{
+			"word": "evaluate",
+			"start": 13.37,
+			"end": 13.958
+		},
+		{
+			"word": "the",
+			"start": 13.958,
+			"end": 14.058
+		},
+		{
+			"word": "base",
+			"start": 14.058,
+			"end": 14.395
+		},
+		{
+			"word": "model",
+			"start": 14.395,
+			"end": 14.72
+		},
+		{
+			"word": "again",
+			"start": 14.72,
+			"end": 15.083
+		},
+		{
+			"word": "next",
+			"start": 15.083,
+			"end": 15.358
+		},
+		{
+			"word": "to",
+			"start": 15.358,
+			"end": 15.433
+		},
+		{
+			"word": "the",
+			"start": 15.433,
+			"end": 15.52
+		},
+		{
+			"word": "trained",
+			"start": 15.52,
+			"end": 15.845
+		},
+		{
+			"word": "one,",
+			"start": 15.845,
+			"end": 16.545
+		},
+		{
+			"word": "and",
+			"start": 16.545,
+			"end": 16.658
+		},
+		{
+			"word": "this",
+			"start": 16.658,
+			"end": 16.87
+		},
+		{
+			"word": "run",
+			"start": 16.87,
+			"end": 17.22
+		},
+		{
+			"word": "shows",
+			"start": 17.22,
+			"end": 17.595
+		},
+		{
+			"word": "you",
+			"start": 17.595,
+			"end": 17.745
+		},
+		{
+			"word": "what",
+			"start": 17.745,
+			"end": 17.92
+		},
+		{
+			"word": "to",
+			"start": 17.92,
+			"end": 18.07
+		},
+		{
+			"word": "expect",
+			"start": 18.07,
+			"end": 18.52
+		},
+		{
+			"word": "from",
+			"start": 18.52,
+			"end": 18.695
+		},
+		{
+			"word": "it.",
+			"start": 18.695,
+			"end": 19.295
+		},
+		{
+			"word": "What",
+			"start": 19.815,
+			"end": 19.953,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "the",
+			"start": 19.953,
+			"end": 20.04,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "script",
+			"start": 20.04,
+			"end": 20.365,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "does",
+			"start": 20.365,
+			"end": 20.965,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "The",
+			"start": 21.61,
+			"end": 21.735,
+			"paragraphBreak": true
+		},
+		{
+			"word": "evaluation",
+			"start": 21.735,
+			"end": 22.423
+		},
+		{
+			"word": "script,",
+			"start": 22.423,
+			"end": 23.098
+		},
+		{
+			"word": "scripts/unit1/evaluate.py",
+			"start": 23.098,
+			"end": 26.31,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "in",
+			"start": 26.31,
+			"end": 26.398
+		},
+		{
+			"word": "the",
+			"start": 26.398,
+			"end": 26.485
+		},
+		{
+			"word": "course",
+			"start": 26.485,
+			"end": 26.785
+		},
+		{
+			"word": "repository,",
+			"start": 26.785,
+			"end": 27.81
+		},
+		{
+			"word": "does",
+			"start": 27.81,
+			"end": 28.072
+		},
+		{
+			"word": "four",
+			"start": 28.072,
+			"end": 28.322
+		},
+		{
+			"word": "things",
+			"start": 28.322,
+			"end": 28.66
+		},
+		{
+			"word": "for",
+			"start": 28.66,
+			"end": 28.785
+		},
+		{
+			"word": "each",
+			"start": 28.785,
+			"end": 29.01
+		},
+		{
+			"word": "model:",
+			"start": 29.01,
+			"end": 29.81
+		},
+		{
+			"word": "Serves",
+			"start": 30.33,
+			"end": 30.643,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "the",
+			"start": 30.643,
+			"end": 30.73
+		},
+		{
+			"word": "model",
+			"start": 30.73,
+			"end": 31.105
+		},
+		{
+			"word": "with",
+			"start": 31.105,
+			"end": 31.293
+		},
+		{
+			"word": "vLLM,",
+			"start": 31.293,
+			"end": 32.393
+		},
+		{
+			"word": "a",
+			"start": 32.393,
+			"end": 32.518
+		},
+		{
+			"word": "fast",
+			"start": 32.518,
+			"end": 32.88
+		},
+		{
+			"word": "inference",
+			"start": 32.88,
+			"end": 33.23
+		},
+		{
+			"word": "server",
+			"start": 33.23,
+			"end": 33.58
+		},
+		{
+			"word": "for",
+			"start": 33.58,
+			"end": 33.743
+		},
+		{
+			"word": "LLMs.",
+			"start": 33.743,
+			"end": 34.855
+		},
+		{
+			"word": "Starts",
+			"start": 35.35,
+			"end": 35.663,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "the",
+			"start": 35.663,
+			"end": 35.75
+		},
+		{
+			"word": "coding",
+			"start": 35.75,
+			"end": 36.088
+		},
+		{
+			"word": "environment,",
+			"start": 36.088,
+			"end": 37.038
+		},
+		{
+			"word": "a",
+			"start": 37.038,
+			"end": 37.163
+		},
+		{
+			"word": "small",
+			"start": 37.163,
+			"end": 37.563
+		},
+		{
+			"word": "server",
+			"start": 37.563,
+			"end": 37.95
+		},
+		{
+			"word": "that",
+			"start": 37.95,
+			"end": 38.1
+		},
+		{
+			"word": "gives",
+			"start": 38.1,
+			"end": 38.388
+		},
+		{
+			"word": "each",
+			"start": 38.388,
+			"end": 38.7
+		},
+		{
+			"word": "run",
+			"start": 38.7,
+			"end": 38.913
+		},
+		{
+			"word": "its",
+			"start": 38.913,
+			"end": 39.113
+		},
+		{
+			"word": "own",
+			"start": 39.113,
+			"end": 39.375
+		},
+		{
+			"word": "live",
+			"start": 39.375,
+			"end": 39.7
+		},
+		{
+			"word": "Python",
+			"start": 39.7,
+			"end": 40.175
+		},
+		{
+			"word": "session,",
+			"start": 40.175,
+			"end": 40.988
+		},
+		{
+			"word": "inside",
+			"start": 40.988,
+			"end": 41.413
+		},
+		{
+			"word": "the",
+			"start": 41.413,
+			"end": 41.5
+		},
+		{
+			"word": "same",
+			"start": 41.5,
+			"end": 41.775
+		},
+		{
+			"word": "job.",
+			"start": 41.775,
+			"end": 42.55
+		},
+		{
+			"word": "For",
+			"start": 43.02,
+			"end": 43.145,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "each",
+			"start": 43.145,
+			"end": 43.408
+		},
+		{
+			"word": "of",
+			"start": 43.408,
+			"end": 43.483
+		},
+		{
+			"word": "the",
+			"start": 43.483,
+			"end": 43.608
+		},
+		{
+			"word": "257",
+			"start": 43.608,
+			"end": 44.77
+		},
+		{
+			"word": "problems",
+			"start": 44.77,
+			"end": 45.32
+		},
+		{
+			"word": "in",
+			"start": 45.32,
+			"end": 45.47
+		},
+		{
+			"word": "MBPP's",
+			"start": 45.47,
+			"end": 46.295
+		},
+		{
+			"word": "test",
+			"start": 46.295,
+			"end": 46.633,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "split,",
+			"start": 46.633,
+			"end": 47.395
+		},
+		{
+			"word": "opens",
+			"start": 47.395,
+			"end": 47.82
+		},
+		{
+			"word": "a",
+			"start": 47.82,
+			"end": 47.933
+		},
+		{
+			"word": "fresh",
+			"start": 47.933,
+			"end": 48.233
+		},
+		{
+			"word": "session",
+			"start": 48.233,
+			"end": 48.845
+		},
+		{
+			"word": "and",
+			"start": 48.845,
+			"end": 49.02
+		},
+		{
+			"word": "runs",
+			"start": 49.02,
+			"end": 49.333
+		},
+		{
+			"word": "the",
+			"start": 49.333,
+			"end": 49.458
+		},
+		{
+			"word": "agent",
+			"start": 49.458,
+			"end": 49.82
+		},
+		{
+			"word": "loop:",
+			"start": 49.82,
+			"end": 50.658
+		},
+		{
+			"word": "call",
+			"start": 50.658,
+			"end": 50.883
+		},
+		{
+			"word": "the",
+			"start": 50.883,
+			"end": 50.97
+		},
+		{
+			"word": "model,",
+			"start": 50.97,
+			"end": 51.658
+		},
+		{
+			"word": "run",
+			"start": 51.658,
+			"end": 51.958
+		},
+		{
+			"word": "any",
+			"start": 51.958,
+			"end": 52.22
+		},
+		{
+			"word": "run_python",
+			"start": 52.22,
+			"end": 52.895,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "call",
+			"start": 52.895,
+			"end": 53.133
+		},
+		{
+			"word": "it",
+			"start": 53.133,
+			"end": 53.22
+		},
+		{
+			"word": "makes,",
+			"start": 53.22,
+			"end": 53.82
+		},
+		{
+			"word": "return",
+			"start": 53.82,
+			"end": 54.233
+		},
+		{
+			"word": "the",
+			"start": 54.233,
+			"end": 54.37
+		},
+		{
+			"word": "output,",
+			"start": 54.37,
+			"end": 55.145
+		},
+		{
+			"word": "up",
+			"start": 55.145,
+			"end": 55.345
+		},
+		{
+			"word": "to",
+			"start": 55.345,
+			"end": 55.47
+		},
+		{
+			"word": "six",
+			"start": 55.47,
+			"end": 55.745
+		},
+		{
+			"word": "turns.",
+			"start": 55.745,
+			"end": 56.67
+		},
+		{
+			"word": "Runs",
+			"start": 57.215,
+			"end": 57.553,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "the",
+			"start": 57.553,
+			"end": 57.64
+		},
+		{
+			"word": "problem's",
+			"start": 57.64,
+			"end": 58.153
+		},
+		{
+			"word": "tests",
+			"start": 58.153,
+			"end": 58.615
+		},
+		{
+			"word": "in",
+			"start": 58.615,
+			"end": 58.715
+		},
+		{
+			"word": "that",
+			"start": 58.715,
+			"end": 58.965
+		},
+		{
+			"word": "same",
+			"start": 58.965,
+			"end": 59.24
+		},
+		{
+			"word": "session,",
+			"start": 59.24,
+			"end": 60.065
+		},
+		{
+			"word": "the",
+			"start": 60.065,
+			"end": 60.215
+		},
+		{
+			"word": "example",
+			"start": 60.215,
+			"end": 60.74
+		},
+		{
+			"word": "one",
+			"start": 60.74,
+			"end": 60.903
+		},
+		{
+			"word": "included,",
+			"start": 60.903,
+			"end": 61.765
+		},
+		{
+			"word": "and",
+			"start": 61.765,
+			"end": 61.89
+		},
+		{
+			"word": "records",
+			"start": 61.89,
+			"end": 62.353
+		},
+		{
+			"word": "the",
+			"start": 62.353,
+			"end": 62.44
+		},
+		{
+			"word": "fraction",
+			"start": 62.44,
+			"end": 62.915
+		},
+		{
+			"word": "that",
+			"start": 62.915,
+			"end": 63.09
+		},
+		{
+			"word": "pass.",
+			"start": 63.09,
+			"end": 63.94
+		},
+		{
+			"word": "The",
+			"start": 64.41,
+			"end": 64.522,
+			"paragraphBreak": true
+		},
+		{
+			"word": "solve_one",
+			"start": 64.522,
+			"end": 64.998,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "function",
+			"start": 64.998,
+			"end": 65.548
+		},
+		{
+			"word": "is",
+			"start": 65.548,
+			"end": 65.71
+		},
+		{
+			"word": "the",
+			"start": 65.71,
+			"end": 65.848
+		},
+		{
+			"word": "whole",
+			"start": 65.848,
+			"end": 66.11
+		},
+		{
+			"word": "harness",
+			"start": 66.11,
+			"end": 66.535
+		},
+		{
+			"word": "of",
+			"start": 66.535,
+			"end": 66.623
+		},
+		{
+			"word": "our",
+			"start": 66.623,
+			"end": 66.76
+		},
+		{
+			"word": "agent.",
+			"start": 66.76,
+			"end": 67.723
+		},
+		{
+			"word": "Here",
+			"start": 67.723,
+			"end": 67.923
+		},
+		{
+			"word": "it",
+			"start": 67.923,
+			"end": 68.048
+		},
+		{
+			"word": "is,",
+			"start": 68.048,
+			"end": 68.66
+		},
+		{
+			"word": "slightly",
+			"start": 68.66,
+			"end": 69.16
+		},
+		{
+			"word": "shortened",
+			"start": 69.16,
+			"end": 69.848
+		},
+		{
+			"word": "(the",
+			"start": 69.848,
+			"end": 69.985
+		},
+		{
+			"word": "statistics",
+			"start": 69.985,
+			"end": 70.572
+		},
+		{
+			"word": "it",
+			"start": 70.572,
+			"end": 70.648
+		},
+		{
+			"word": "records",
+			"start": 70.648,
+			"end": 71.322
+		},
+		{
+			"word": "and",
+			"start": 71.322,
+			"end": 71.447
+		},
+		{
+			"word": "the",
+			"start": 71.447,
+			"end": 71.535
+		},
+		{
+			"word": "cleanup",
+			"start": 71.535,
+			"end": 71.923
+		},
+		{
+			"word": "are",
+			"start": 71.923,
+			"end": 72.01
+		},
+		{
+			"word": "left",
+			"start": 72.01,
+			"end": 72.26
+		},
+		{
+			"word": "out):",
+			"start": 72.26,
+			"end": 72.96
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-def-solve-one-client-mod-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "def",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "solve_one",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": "(client, model, problem, args):",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-env-codingenv-base-url-a-1": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    env ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " CodingEnv(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "base_url",
+									"type": "default",
+									"color": "#FFAB70"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "args.env_url, ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "message_timeout_s",
+									"type": "default",
+									"color": "#FFAB70"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "300",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ").sync()",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-env-reset-a-fresh-python-2": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    env.reset()  ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "# a fresh Python session for this rollout",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-messages-3": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    messages ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " [{",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-role-user-4": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"role\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"user\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-content-task-template-fo-5": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"content\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "TASK_TEMPLATE",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ".format(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "task",
+									"type": "default",
+									"color": "#FFAB70"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "problem[",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"prompt\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "], ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "example_test",
+									"type": "default",
+									"color": "#FFAB70"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "problem[",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"test_list\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "][",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "0",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "]),",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-6": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    }]",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-for-in-range-args-max-tu-7": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "for",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " _ ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "in",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "range",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "(args.max_turns):  ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "# up to six turns",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-response-client-chat-com-8": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        response ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " client.chat.completions.create(",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-model-model-9": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "            model",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "model,",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-messages-messages-10": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "            messages",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "messages,",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-tools-tools-11": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "            tools",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "TOOLS",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-temperature-args-tempera-12": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "            temperature",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "args.temperature,",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-max-tokens-args-max-toke-13": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "            max_tokens",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "args.max_tokens,",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-extra-body-chat-template-14": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "            extra_body",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "{",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"chat_template_kwargs\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": {",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"enable_thinking\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": args.enable_thinking}},",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-15": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        )",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-message-response-choices-16": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        message ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " response.choices[",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "0",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "].message",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-messages-append-message--17": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        messages.append(message.model_dump(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "exclude_none",
+									"type": "default",
+									"color": "#FFAB70"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "True",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "))",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-if-not-message-tool-call-18": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "if",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "not",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " message.tool_calls:  ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "# a final answer ends the rollout",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-break-19": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "            ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "break",
+									"type": "default",
+									"color": "#F97583"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-for-call-in-message-tool-20": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "for",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " call ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "in",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " message.tool_calls:",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-try-21": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "            ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "try",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": ":",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-code-json-loads-call-fun-22": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "                code ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " json.loads(call.function.arguments)[",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"code\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "]",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-result-env-step-codeacti-23": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "                result ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " env.step(CodeAction(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "code",
+									"type": "default",
+									"color": "#FFAB70"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "code))  ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "# the environment runs the code",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-output-result-observatio-24": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "                output ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " (result.observation.stdout ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "or",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ") ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "+",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " (result.observation.stderr ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "or",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-if-not-output-strip-25": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "                ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "if",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "not",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " output.strip():",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-output-f-no-output-exit--26": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "                    output ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "f",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "\"(no output, exit_code=",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "{",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "result.observation.exit_code",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "}",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ")\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-except-exception-as-e-27": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "            ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "except",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "Exception",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "as",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " e:",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-output-f-tool-error-type-28": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "                output ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "f",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "\"(tool error: ",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "{type",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "(e).",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "__name__}",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ")\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-messages-append-role-too-29": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "            messages.append({",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"role\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"tool\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ", ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"tool_call_id\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": call.id, ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"content\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": output[:",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "1000",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "]})",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-for-imp-in-problem-test--30": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "for",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " imp ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "in",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " problem[",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"test_imports\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "]:",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-env-step-codeaction-code-31": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        env.step(CodeAction(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "code",
+									"type": "default",
+									"color": "#FFAB70"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "imp))",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-passed-0-32": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    passed ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "0",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-for-test-in-problem-test-33": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "for",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " test ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "in",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " problem[",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"test_list\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "]:  ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "# every test, in the same session",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-result-env-step-codeacti-34": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        result ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " env.step(CodeAction(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "code",
+									"type": "default",
+									"color": "#FFAB70"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "test))",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-passed-int-result-observ-35": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        passed ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "+=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "int",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "(result.observation.exit_code ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "==",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "0",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-return-passed-len-proble-36": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "return",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " passed ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "/",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "len",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "(problem[",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"test_list\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "])",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-def-solve-one-client-mod-0",
+					"auto-env-codingenv-base-url-a-1",
+					"auto-env-reset-a-fresh-python-2",
+					"auto-messages-3",
+					"auto-role-user-4",
+					"auto-content-task-template-fo-5",
+					"auto-line-6",
+					"auto-for-in-range-args-max-tu-7",
+					"auto-response-client-chat-com-8",
+					"auto-model-model-9",
+					"auto-messages-messages-10",
+					"auto-tools-tools-11",
+					"auto-temperature-args-tempera-12",
+					"auto-max-tokens-args-max-toke-13",
+					"auto-extra-body-chat-template-14",
+					"auto-line-15",
+					"auto-message-response-choices-16",
+					"auto-messages-append-message--17",
+					"auto-if-not-message-tool-call-18",
+					"auto-break-19",
+					"auto-for-call-in-message-tool-20",
+					"auto-try-21",
+					"auto-code-json-loads-call-fun-22",
+					"auto-result-env-step-codeacti-23",
+					"auto-output-result-observatio-24",
+					"auto-if-not-output-strip-25",
+					"auto-output-f-no-output-exit--26",
+					"auto-except-exception-as-e-27",
+					"auto-output-f-tool-error-type-28",
+					"auto-messages-append-role-too-29",
+					"auto-for-imp-in-problem-test--30",
+					"auto-env-step-codeaction-code-31",
+					"auto-passed-0-32",
+					"auto-for-test-in-problem-test-33",
+					"auto-result-env-step-codeacti-34",
+					"auto-passed-int-result-observ-35",
+					"auto-return-passed-len-proble-36"
+				],
+				"state": {
+					"auto-def-solve-one-client-mod-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-env-codingenv-base-url-a-1": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-env-reset-a-fresh-python-2": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-messages-3": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-role-user-4": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-content-task-template-fo-5": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-6": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-for-in-range-args-max-tu-7": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-response-client-chat-com-8": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-model-model-9": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-messages-messages-10": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-tools-tools-11": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-temperature-args-tempera-12": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-max-tokens-args-max-toke-13": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-extra-body-chat-template-14": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-15": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-message-response-choices-16": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-messages-append-message--17": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-if-not-message-tool-call-18": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-break-19": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-for-call-in-message-tool-20": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-try-21": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-code-json-loads-call-fun-22": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-result-env-step-codeacti-23": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-output-result-observatio-24": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-if-not-output-strip-25": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-output-f-no-output-exit--26": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-except-exception-as-e-27": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-output-f-tool-error-type-28": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-messages-append-role-too-29": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-for-imp-in-problem-test--30": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-env-step-codeaction-code-31": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-passed-0-32": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-for-test-in-problem-test-33": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-result-env-step-codeacti-34": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-passed-int-result-observ-35": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-return-passed-len-proble-36": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 172
+	},
+	"groupId": "hands-on-measure-your-baseline",
+	"groupTitle": "Hands-on: measure your baseline",
+	"isFirstInGroup": true,
+	"audioFile": "hands-on-measure-your-baseline-01.73e22164.webm"
+}

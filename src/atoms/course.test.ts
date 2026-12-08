@@ -1,6 +1,9 @@
 import { describe, expect, it, vi } from "@effect/vitest"
+import { Schema } from "effect"
 import { AsyncResult, AtomRegistry } from "effect/reactivity"
-import { courseChaptersAtom, courseManifestLoadedAtom, fetchCourseManifestAtom } from "./course"
+import { ChapterId, ChapterMetadata } from "@/lib/tooling/types"
+import { courseChaptersAtom, courseManifestLoadedAtom, fetchCourseManifestAtom, nextChapterAtom } from "./course"
+import { narrationAtom } from "./narration"
 
 describe("fetchCourseManifestAtom", () => {
 	it("fetches, sorts, caches, and recovers on failure", async () => {
@@ -54,6 +57,39 @@ describe("fetchCourseManifestAtom", () => {
 			registry.set(courseChaptersAtom, null)
 			registry.dispose()
 			globalThis.fetch = originalFetch
+		}
+	})
+})
+
+describe("nextChapterAtom", () => {
+	it("continues within the current course or shared labs", () => {
+		const registry = AtomRegistry.make()
+		try {
+			const chapterId = Schema.decodeSync(ChapterId)
+			const chapters = [
+				["smol-welcome", "Welcome", 0],
+				["training-agents-welcome", "Welcome", 0],
+				["smol-evaluation-lab", "Evaluation Lab", 1],
+				["smol-instruction-tuning", "Instruction Tuning", 1],
+				["training-agents-foundations", "Foundations", 1],
+				["smol-tool-calling-lab", "Tool Calling Lab", 2],
+			] as const
+			registry.set(
+				courseChaptersAtom,
+				chapters.map(([id, title, order]) => new ChapterMetadata({ id: chapterId(id), title, order })),
+			)
+			for (const [chapter, expected] of [
+				["smol-welcome", "smol-instruction-tuning"],
+				["smol-instruction-tuning", null],
+				["training-agents-welcome", "training-agents-foundations"],
+				["training-agents-foundations", null],
+				["smol-evaluation-lab", "smol-tool-calling-lab"],
+			]) {
+				registry.set(narrationAtom, { ...registry.get(narrationAtom), chapter })
+				expect(registry.get(nextChapterAtom)?.id ?? null).toBe(expected)
+			}
+		} finally {
+			registry.dispose()
 		}
 	})
 })

@@ -1,0 +1,570 @@
+{
+	"id": "advanced-going-further-03",
+	"title": "LLM-as-judge",
+	"text": "LLM-as-judge Our agent has a perfect verifier, since tests either pass or they don't. Many tasks have no such check, for example a research summary or a support conversation. A common answer is to ask another model to grade the result, called LLM-as-judge, usually with a written rubric. It works, but judges have known biases: they can prefer longer answers, answers in a certain position, or answers in their own style. To keep a judge honest, check a sample of its grades by hand, give it a precise rubric instead of \"rate from 1 to 10\", and avoid using the same model as both the agent and the judge.",
+	"code": "",
+	"contentHash": "b17fc9b276d23b5f",
+	"wordTimings": [
+		{
+			"word": "LLM-as-judge",
+			"start": 0.35,
+			"end": 1.45,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Our",
+			"start": 2.12,
+			"end": 2.308,
+			"paragraphBreak": true
+		},
+		{
+			"word": "agent",
+			"start": 2.308,
+			"end": 2.745
+		},
+		{
+			"word": "has",
+			"start": 2.745,
+			"end": 2.908
+		},
+		{
+			"word": "a",
+			"start": 2.908,
+			"end": 3.008
+		},
+		{
+			"word": "perfect",
+			"start": 3.008,
+			"end": 3.47
+		},
+		{
+			"word": "verifier,",
+			"start": 3.47,
+			"end": 4.395
+		},
+		{
+			"word": "since",
+			"start": 4.395,
+			"end": 4.633
+		},
+		{
+			"word": "tests",
+			"start": 4.633,
+			"end": 4.983
+		},
+		{
+			"word": "either",
+			"start": 4.983,
+			"end": 5.283
+		},
+		{
+			"word": "pass",
+			"start": 5.283,
+			"end": 5.808
+		},
+		{
+			"word": "or",
+			"start": 5.808,
+			"end": 5.945
+		},
+		{
+			"word": "they",
+			"start": 5.945,
+			"end": 6.095
+		},
+		{
+			"word": "don't.",
+			"start": 6.095,
+			"end": 7.033
+		},
+		{
+			"word": "Many",
+			"start": 7.033,
+			"end": 7.308
+		},
+		{
+			"word": "tasks",
+			"start": 7.308,
+			"end": 7.845
+		},
+		{
+			"word": "have",
+			"start": 7.845,
+			"end": 8.07
+		},
+		{
+			"word": "no",
+			"start": 8.07,
+			"end": 8.27
+		},
+		{
+			"word": "such",
+			"start": 8.27,
+			"end": 8.532
+		},
+		{
+			"word": "check,",
+			"start": 8.532,
+			"end": 9.12
+		},
+		{
+			"word": "for",
+			"start": 9.12,
+			"end": 9.245
+		},
+		{
+			"word": "example",
+			"start": 9.245,
+			"end": 9.833
+		},
+		{
+			"word": "a",
+			"start": 9.833,
+			"end": 9.958
+		},
+		{
+			"word": "research",
+			"start": 9.958,
+			"end": 10.407
+		},
+		{
+			"word": "summary",
+			"start": 10.407,
+			"end": 11.095
+		},
+		{
+			"word": "or",
+			"start": 11.095,
+			"end": 11.295
+		},
+		{
+			"word": "a",
+			"start": 11.295,
+			"end": 11.395
+		},
+		{
+			"word": "support",
+			"start": 11.395,
+			"end": 11.795
+		},
+		{
+			"word": "conversation.",
+			"start": 11.795,
+			"end": 13.157
+		},
+		{
+			"word": "A",
+			"start": 13.157,
+			"end": 13.282
+		},
+		{
+			"word": "common",
+			"start": 13.282,
+			"end": 13.645
+		},
+		{
+			"word": "answer",
+			"start": 13.645,
+			"end": 14.12
+		},
+		{
+			"word": "is",
+			"start": 14.12,
+			"end": 14.27
+		},
+		{
+			"word": "to",
+			"start": 14.27,
+			"end": 14.395
+		},
+		{
+			"word": "ask",
+			"start": 14.395,
+			"end": 14.67
+		},
+		{
+			"word": "another",
+			"start": 14.67,
+			"end": 15.045
+		},
+		{
+			"word": "model",
+			"start": 15.045,
+			"end": 15.42
+		},
+		{
+			"word": "to",
+			"start": 15.42,
+			"end": 15.545
+		},
+		{
+			"word": "grade",
+			"start": 15.545,
+			"end": 15.883
+		},
+		{
+			"word": "the",
+			"start": 15.883,
+			"end": 15.97
+		},
+		{
+			"word": "result,",
+			"start": 15.97,
+			"end": 16.558
+		},
+		{
+			"word": "called",
+			"start": 16.558,
+			"end": 17.195
+		},
+		{
+			"word": "LLM-as-judge,",
+			"start": 17.84,
+			"end": 18.953,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "usually",
+			"start": 18.953,
+			"end": 19.378
+		},
+		{
+			"word": "with",
+			"start": 19.378,
+			"end": 19.478
+		},
+		{
+			"word": "a",
+			"start": 19.478,
+			"end": 19.578
+		},
+		{
+			"word": "written",
+			"start": 19.578,
+			"end": 19.865
+		},
+		{
+			"word": "rubric.",
+			"start": 19.865,
+			"end": 20.715
+		},
+		{
+			"word": "It",
+			"start": 21.185,
+			"end": 21.335,
+			"paragraphBreak": true
+		},
+		{
+			"word": "works,",
+			"start": 21.335,
+			"end": 21.735
+		},
+		{
+			"word": "but",
+			"start": 21.735,
+			"end": 21.897
+		},
+		{
+			"word": "judges",
+			"start": 21.897,
+			"end": 22.285
+		},
+		{
+			"word": "have",
+			"start": 22.285,
+			"end": 22.498
+		},
+		{
+			"word": "known",
+			"start": 22.498,
+			"end": 22.785
+		},
+		{
+			"word": "biases:",
+			"start": 22.785,
+			"end": 23.885
+		},
+		{
+			"word": "they",
+			"start": 23.885,
+			"end": 24.035
+		},
+		{
+			"word": "can",
+			"start": 24.035,
+			"end": 24.16
+		},
+		{
+			"word": "prefer",
+			"start": 24.16,
+			"end": 24.572
+		},
+		{
+			"word": "longer",
+			"start": 24.572,
+			"end": 25.01
+		},
+		{
+			"word": "answers,",
+			"start": 25.01,
+			"end": 25.822
+		},
+		{
+			"word": "answers",
+			"start": 25.822,
+			"end": 26.36
+		},
+		{
+			"word": "in",
+			"start": 26.36,
+			"end": 26.447
+		},
+		{
+			"word": "a",
+			"start": 26.447,
+			"end": 26.548
+		},
+		{
+			"word": "certain",
+			"start": 26.548,
+			"end": 26.81
+		},
+		{
+			"word": "position,",
+			"start": 26.81,
+			"end": 27.585
+		},
+		{
+			"word": "or",
+			"start": 27.585,
+			"end": 27.748
+		},
+		{
+			"word": "answers",
+			"start": 27.748,
+			"end": 28.285
+		},
+		{
+			"word": "in",
+			"start": 28.285,
+			"end": 28.373
+		},
+		{
+			"word": "their",
+			"start": 28.373,
+			"end": 28.535
+		},
+		{
+			"word": "own",
+			"start": 28.535,
+			"end": 28.785
+		},
+		{
+			"word": "style.",
+			"start": 28.785,
+			"end": 29.798
+		},
+		{
+			"word": "To",
+			"start": 29.798,
+			"end": 29.935
+		},
+		{
+			"word": "keep",
+			"start": 29.935,
+			"end": 30.123
+		},
+		{
+			"word": "a",
+			"start": 30.123,
+			"end": 30.222
+		},
+		{
+			"word": "judge",
+			"start": 30.222,
+			"end": 30.548
+		},
+		{
+			"word": "honest,",
+			"start": 30.548,
+			"end": 31.248
+		},
+		{
+			"word": "check",
+			"start": 31.248,
+			"end": 31.472
+		},
+		{
+			"word": "a",
+			"start": 31.472,
+			"end": 31.572
+		},
+		{
+			"word": "sample",
+			"start": 31.572,
+			"end": 31.947
+		},
+		{
+			"word": "of",
+			"start": 31.947,
+			"end": 32.023
+		},
+		{
+			"word": "its",
+			"start": 32.023,
+			"end": 32.185
+		},
+		{
+			"word": "grades",
+			"start": 32.185,
+			"end": 32.61
+		},
+		{
+			"word": "by",
+			"start": 32.61,
+			"end": 32.785
+		},
+		{
+			"word": "hand,",
+			"start": 32.785,
+			"end": 33.56
+		},
+		{
+			"word": "give",
+			"start": 33.56,
+			"end": 33.698
+		},
+		{
+			"word": "it",
+			"start": 33.698,
+			"end": 33.773
+		},
+		{
+			"word": "a",
+			"start": 33.773,
+			"end": 33.835
+		},
+		{
+			"word": "precise",
+			"start": 33.835,
+			"end": 34.473
+		},
+		{
+			"word": "rubric",
+			"start": 34.473,
+			"end": 34.96
+		},
+		{
+			"word": "instead",
+			"start": 34.96,
+			"end": 35.298
+		},
+		{
+			"word": "of",
+			"start": 35.298,
+			"end": 35.385
+		},
+		{
+			"word": "\"rate",
+			"start": 35.385,
+			"end": 36.06
+		},
+		{
+			"word": "from",
+			"start": 36.68,
+			"end": 36.855
+		},
+		{
+			"word": "1",
+			"start": 36.855,
+			"end": 37.08
+		},
+		{
+			"word": "to",
+			"start": 37.08,
+			"end": 37.205
+		},
+		{
+			"word": "10\",",
+			"start": 37.205,
+			"end": 37.93
+		},
+		{
+			"word": "and",
+			"start": 37.93,
+			"end": 38.043
+		},
+		{
+			"word": "avoid",
+			"start": 38.043,
+			"end": 38.405
+		},
+		{
+			"word": "using",
+			"start": 38.405,
+			"end": 38.693
+		},
+		{
+			"word": "the",
+			"start": 38.693,
+			"end": 38.793
+		},
+		{
+			"word": "same",
+			"start": 38.793,
+			"end": 39.055
+		},
+		{
+			"word": "model",
+			"start": 39.055,
+			"end": 39.468
+		},
+		{
+			"word": "as",
+			"start": 39.468,
+			"end": 39.63
+		},
+		{
+			"word": "both",
+			"start": 39.63,
+			"end": 39.893
+		},
+		{
+			"word": "the",
+			"start": 39.893,
+			"end": 40.043
+		},
+		{
+			"word": "agent",
+			"start": 40.043,
+			"end": 40.643
+		},
+		{
+			"word": "and",
+			"start": 40.643,
+			"end": 40.843
+		},
+		{
+			"word": "the",
+			"start": 40.843,
+			"end": 40.93
+		},
+		{
+			"word": "judge.",
+			"start": 40.93,
+			"end": 41.73
+		}
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 109
+	},
+	"groupId": "advanced-going-further",
+	"groupTitle": "Advanced: going further",
+	"isFirstInGroup": false,
+	"audioFile": "advanced-going-further-03.c7b8e3a5.webm"
+}

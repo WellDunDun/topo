@@ -1,0 +1,162 @@
+{
+	"id": "training-agents-welcome-to-the-course",
+	"title": "0. Welcome to the course",
+	"sections": [
+		{
+			"id": "welcome-to-the-training-agents-course-01",
+			"file": "welcome-to-the-training-agents-course-01.87ca755f.json"
+		},
+		{
+			"id": "welcome-to-the-training-agents-course-02",
+			"file": "welcome-to-the-training-agents-course-02.c93d0d73.json"
+		},
+		{
+			"id": "welcome-to-the-training-agents-course-03",
+			"file": "welcome-to-the-training-agents-course-03.bb8bb752.json"
+		},
+		{
+			"id": "welcome-to-the-training-agents-course-04",
+			"file": "welcome-to-the-training-agents-course-04.63124061.json"
+		},
+		{
+			"id": "welcome-to-the-training-agents-course-05",
+			"file": "welcome-to-the-training-agents-course-05.0a444190.json"
+		},
+		{
+			"id": "onboarding-01",
+			"file": "onboarding-01.7b95cb38.json"
+		},
+		{
+			"id": "onboarding-02",
+			"file": "onboarding-02.28fe4888.json"
+		},
+		{
+			"id": "onboarding-03",
+			"file": "onboarding-03.b6c42361.json"
+		},
+		{
+			"id": "onboarding-04",
+			"file": "onboarding-04.c6d401ab.json"
+		},
+		{
+			"id": "setup-01",
+			"file": "setup-01.b0e4bc95.json"
+		},
+		{
+			"id": "setup-02",
+			"file": "setup-02.503c7934.json"
+		},
+		{
+			"id": "setup-03",
+			"file": "setup-03.21cc28f2.json"
+		},
+		{
+			"id": "setup-04",
+			"file": "setup-04.92b263cd.json"
+		},
+		{
+			"id": "setup-05",
+			"file": "setup-05.3a87a952.json"
+		},
+		{
+			"id": "setup-06",
+			"file": "setup-06.b895f109.json"
+		},
+		{
+			"id": "setup-07",
+			"file": "setup-07.5f45264f.json"
+		},
+		{
+			"id": "setup-08",
+			"file": "setup-08.49483d9d.json"
+		},
+		{
+			"id": "setup-09",
+			"file": "setup-09.1516b980.json"
+		},
+		{
+			"id": "setup-10",
+			"file": "setup-10.7c03934f.json"
+		},
+		{
+			"id": "setup-11",
+			"file": "setup-11.7a1ba1b6.json"
+		},
+		{
+			"id": "setup-12",
+			"file": "setup-12.08dd6d39.json"
+		},
+		{
+			"id": "troubleshooting-01",
+			"file": "troubleshooting-01.5f26b5c1.json"
+		},
+		{
+			"id": "troubleshooting-02",
+			"file": "troubleshooting-02.763f47a8.json"
+		},
+		{
+			"id": "troubleshooting-03",
+			"file": "troubleshooting-03.4949c187.json"
+		},
+		{
+			"id": "troubleshooting-04",
+			"file": "troubleshooting-04.883c21e9.json"
+		},
+		{
+			"id": "troubleshooting-05",
+			"file": "troubleshooting-05.6e56fbae.json"
+		}
+	],
+	"groups": [
+		{
+			"id": "welcome-to-the-training-agents-course",
+			"title": "Welcome to the Training Agents course",
+			"sectionIds": [
+				"welcome-to-the-training-agents-course-01",
+				"welcome-to-the-training-agents-course-02",
+				"welcome-to-the-training-agents-course-03",
+				"welcome-to-the-training-agents-course-04",
+				"welcome-to-the-training-agents-course-05"
+			]
+		},
+		{
+			"id": "onboarding",
+			"title": "Onboarding",
+			"sectionIds": [
+				"onboarding-01",
+				"onboarding-02",
+				"onboarding-03",
+				"onboarding-04"
+			]
+		},
+		{
+			"id": "setup",
+			"title": "Setup",
+			"sectionIds": [
+				"setup-01",
+				"setup-02",
+				"setup-03",
+				"setup-04",
+				"setup-05",
+				"setup-06",
+				"setup-07",
+				"setup-08",
+				"setup-09",
+				"setup-10",
+				"setup-11",
+				"setup-12"
+			]
+		},
+		{
+			"id": "troubleshooting",
+			"title": "Troubleshooting",
+			"sectionIds": [
+				"troubleshooting-01",
+				"troubleshooting-02",
+				"troubleshooting-03",
+				"troubleshooting-04",
+				"troubleshooting-05"
+			]
+		}
+	]
+}

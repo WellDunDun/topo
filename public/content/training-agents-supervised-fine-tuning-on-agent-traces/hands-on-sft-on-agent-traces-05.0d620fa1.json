@@ -1,0 +1,967 @@
+{
+	"id": "hands-on-sft-on-agent-traces-05",
+	"title": "Inside the script",
+	"text": "Inside the script Most of train_sft.py handles the command-line flags, Trackio and the upload. The training itself is this:",
+	"code": "from datasets import load_dataset\nfrom trl import SFTConfig, SFTTrainer\n\ndataset = load_dataset(\"<you>/mbpp-teacher-traces\", split=\"train\").select_columns([\"messages\", \"tools\"])\n# Render the traces with thinking off, the way the agent runs at evaluation.\ndataset = dataset.map(lambda _: {\"chat_template_kwargs\": {\"enable_thinking\": False}})\n\ntrainer = SFTTrainer(\n    model=\"Qwen/Qwen3-1.7B\",\n    train_dataset=dataset,\n    args=SFTConfig(\n        assistant_only_loss=True,  # the loss mask: only the assistant turns are trained on\n        num_train_epochs=2,\n        learning_rate=1e-5,\n        lr_scheduler_type=\"cosine\",\n        warmup_steps=0.05,  # a fraction of the total steps\n        gradient_accumulation_steps=2,\n        max_length=4096,\n    ),\n)\ntrainer.train()",
+	"contentHash": "dc5c0786463b827d",
+	"wordTimings": [
+		{
+			"word": "Inside",
+			"start": 0.35,
+			"end": 0.738,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "the",
+			"start": 0.738,
+			"end": 0.825,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "script",
+			"start": 0.825,
+			"end": 1.475,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Most",
+			"start": 2.095,
+			"end": 2.333,
+			"paragraphBreak": true
+		},
+		{
+			"word": "of",
+			"start": 2.333,
+			"end": 2.458
+		},
+		{
+			"word": "train_sft.py",
+			"start": 2.458,
+			"end": 4.12,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "handles",
+			"start": 4.12,
+			"end": 4.533
+		},
+		{
+			"word": "the",
+			"start": 4.533,
+			"end": 4.62
+		},
+		{
+			"word": "command-line",
+			"start": 4.62,
+			"end": 5.258
+		},
+		{
+			"word": "flags,",
+			"start": 5.258,
+			"end": 5.908
+		},
+		{
+			"word": "Trackio",
+			"start": 5.908,
+			"end": 6.52
+		},
+		{
+			"word": "and",
+			"start": 6.52,
+			"end": 6.633
+		},
+		{
+			"word": "the",
+			"start": 6.633,
+			"end": 6.72
+		},
+		{
+			"word": "upload.",
+			"start": 6.72,
+			"end": 7.595
+		},
+		{
+			"word": "The",
+			"start": 7.595,
+			"end": 7.695
+		},
+		{
+			"word": "training",
+			"start": 7.695,
+			"end": 8.07
+		},
+		{
+			"word": "itself",
+			"start": 8.07,
+			"end": 8.495
+		},
+		{
+			"word": "is",
+			"start": 8.495,
+			"end": 8.645
+		},
+		{
+			"word": "this:",
+			"start": 8.645,
+			"end": 9.37
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-from-datasets-import-loa-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "from",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " datasets ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "import",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " load_dataset",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-from-trl-import-sftconfi-1": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "from",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " trl ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "import",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " SFTConfig, SFTTrainer",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-2": {
+					"parts": {
+						"auto-line-2-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-2-empty"
+					]
+				},
+				"auto-dataset-load-dataset-you-3": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "dataset ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " load_dataset(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"<you>/mbpp-teacher-traces\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ", ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "split",
+									"type": "default",
+									"color": "#FFAB70"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "\"train\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ").select_columns([",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"messages\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ", ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"tools\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "])",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-render-the-traces-with-t-4": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "# Render the traces with thinking off, the way the agent runs at evaluation.",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-dataset-dataset-map-lamb-5": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "dataset ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " dataset.map(",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "lambda",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " _: {",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"chat_template_kwargs\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": {",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"enable_thinking\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "False",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "}})",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-6": {
+					"parts": {
+						"auto-line-6-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-6-empty"
+					]
+				},
+				"auto-trainer-sfttrainer-7": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "trainer ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": " SFTTrainer(",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-model-qwen-qwen3-1-7b-8": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    model",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "\"Qwen/Qwen3-1.7B\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-train-dataset-dataset-9": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    train_dataset",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "dataset,",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-args-sftconfig-10": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    args",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "SFTConfig(",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-assistant-only-loss-true-11": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        assistant_only_loss",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "True",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ",  ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "# the loss mask: only the assistant turns are trained on",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-num-train-epochs-2-12": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        num_train_epochs",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "2",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-learning-rate-1e-5-13": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        learning_rate",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "1e-5",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-lr-scheduler-type-cosine-14": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        lr_scheduler_type",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "\"cosine\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-warmup-steps-0-05-a-frac-15": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        warmup_steps",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "0.05",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ",  ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "# a fraction of the total steps",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-gradient-accumulation-st-16": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        gradient_accumulation_steps",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "2",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-max-length-4096-17": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        max_length",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "=",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "4096",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-18": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ),",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-19": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": ")",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-trainer-train-20": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "trainer.train()",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-from-datasets-import-loa-0",
+					"auto-from-trl-import-sftconfi-1",
+					"auto-line-2",
+					"auto-dataset-load-dataset-you-3",
+					"auto-render-the-traces-with-t-4",
+					"auto-dataset-dataset-map-lamb-5",
+					"auto-line-6",
+					"auto-trainer-sfttrainer-7",
+					"auto-model-qwen-qwen3-1-7b-8",
+					"auto-train-dataset-dataset-9",
+					"auto-args-sftconfig-10",
+					"auto-assistant-only-loss-true-11",
+					"auto-num-train-epochs-2-12",
+					"auto-learning-rate-1e-5-13",
+					"auto-lr-scheduler-type-cosine-14",
+					"auto-warmup-steps-0-05-a-frac-15",
+					"auto-gradient-accumulation-st-16",
+					"auto-max-length-4096-17",
+					"auto-line-18",
+					"auto-line-19",
+					"auto-trainer-train-20"
+				],
+				"state": {
+					"auto-from-datasets-import-loa-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-from-trl-import-sftconfi-1": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-2": {
+						"parts": {
+							"auto-line-2-empty": true
+						},
+						"entering": true
+					},
+					"auto-dataset-load-dataset-you-3": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-render-the-traces-with-t-4": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-dataset-dataset-map-lamb-5": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-6": {
+						"parts": {
+							"auto-line-6-empty": true
+						},
+						"entering": true
+					},
+					"auto-trainer-sfttrainer-7": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-model-qwen-qwen3-1-7b-8": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-train-dataset-dataset-9": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-args-sftconfig-10": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-assistant-only-loss-true-11": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-num-train-epochs-2-12": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-learning-rate-1e-5-13": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-lr-scheduler-type-cosine-14": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-warmup-steps-0-05-a-frac-15": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-gradient-accumulation-st-16": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-max-length-4096-17": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-18": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-19": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-trainer-train-20": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 19
+	},
+	"groupId": "hands-on-sft-on-agent-traces",
+	"groupTitle": "Hands-on: SFT on agent traces",
+	"isFirstInGroup": false,
+	"audioFile": "hands-on-sft-on-agent-traces-05.ed565f7c.webm"
+}

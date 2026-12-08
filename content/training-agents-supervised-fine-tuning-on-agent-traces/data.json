@@ -1,0 +1,512 @@
+{
+  "id": "training-agents-supervised-fine-tuning-on-agent-traces",
+  "title": "2. Supervised fine-tuning on agent traces",
+  "order": 2,
+  "comingSoon": false,
+  "groups": [
+    {
+      "id": "introduction",
+      "title": "Introduction",
+      "sections": [
+        {
+          "id": "introduction-01",
+          "title": "Introduction",
+          "transcript": "**Introduction**\n\nIn Unit 1 you measured how well the agent solves held-out MBPP problems before any training. In this unit you train it for the first time, with the most direct method. You show the model examples of the agent doing the task well, and train it to produce the same text.\n\nThis is **supervised fine-tuning (SFT)**, the same method used to turn a base model into a chat model. The difference is in the examples. Instead of single answers, they're full agent traces, with the model's messages, its tool calls and the tool results, from the task to the final answer.\n\nWhere each method sits\n\nWhere SFT sits among the methods of the course. Rows are who writes the text the student learns from, columns are the signal it learns from. Select another cell to compare. The last line of each cell compares the method to learning chess.\n\nIn this unit you'll learn:\n\n- How to get traces from a bigger model that solves the training problems with the same harness as our agent, keeping only the runs that pass every test.\n\n- What a trace dataset looks like, and how TRL turns it into training tokens.\n\n- Why the loss only counts the assistant turns, and not the prompt or the tool results.\n\n- What SFT is good at and what it misses. It improves the score a lot, and the agent ends up recovering from its own errors less often.\n\n**Tip**\n\nIf chat templates or `SFTTrainer` are new to you, the LLM Course covers them in Chat Templates and Supervised Fine-Tuning.\n\nIn the hands-on exercise you'll generate the traces, train Qwen3-1.7B on them and evaluate it against the base model in the same job. The whole exercise costs about $2.60 on HF Jobs, evaluation included.",
+          "resources": [
+            {
+              "label": "Original lesson",
+              "url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit2/introduction.mdx"
+            },
+            {
+              "label": "Unit 2: SFT on agent traces",
+              "url": "https://huggingface.co/datasets/training-agents-course/course-images/resolve/main/thumbnails/unit2.png"
+            },
+            {
+              "label": "Where each method sits",
+              "url": "https://training-agents-course-figures.static.hf.space/unit3-distillation-map.html?select=sft"
+            },
+            {
+              "label": "harness",
+              "url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit1/vocabulary.mdx"
+            },
+            {
+              "label": "Chat Templates",
+              "url": "https://huggingface.co/learn/llm-course/chapter11/2"
+            },
+            {
+              "label": "Supervised Fine-Tuning",
+              "url": "https://huggingface.co/learn/llm-course/chapter11/3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "learning-from-traces",
+      "title": "Learning from traces",
+      "sections": [
+        {
+          "id": "learning-from-traces-01",
+          "title": "Learning from traces",
+          "transcript": "**Learning from traces**\n\nSFT needs examples of the behavior you want. For a chat model those are prompts with example responses, often written by people. For an agent, an example is a whole trace, and writing hundreds of multi-turn traces by hand, with real tool outputs, is slow and expensive. The usual shortcut is to let a stronger model do the task and record what it does.\n\n**A teacher model writes the traces**\n\nThe recipe has three steps:\n\n- **Pick a teacher**, a model that is better than yours at the task. In this unit it's Qwen3-32B, which scores 0.873 in the course's harness (one run per problem), compared with about 0.49 for Qwen3-1.7B.\n\nQwen3-32B is released under Apache 2.0, so its outputs can be used for training. With another teacher, check its license or terms of use first. The API terms of commercial models often restrict training on their outputs.\n\n- **Run the teacher in the same harness** your agent uses, with the same prompt, the same `run_python` tool, the same limit of six turns and thinking turned off. The traces then show exactly the kind of run you want your model to produce. The harness is the `solve_one` loop from Unit 1. The trace script runs a copy of it (`run_one` in `scripts/unit2/generate_traces.py`) that also saves each run's messages.\n\n- **Keep only the good runs.** Each training problem has tests, so we run them after the teacher finishes and keep a trace only if every test passes. This is called **rejection sampling**: sample several attempts and reject the ones that fail.\n\nIn the training loop of Unit 1, this is the SFT case. The rollouts come from the teacher, run once before training, and no reward is needed after the filter.\n\nCollecting traces from a teacher\n\nThe teacher attempts each of the 464 training problems four times, the hidden tests filter the 1,856 attempts, and the 1,380 that pass every test become the SFT dataset.\n\nThe student then trains on the kept traces like on any other SFT dataset. It doesn't need anything else from the teacher, only its text. That means the teacher can be any model you can call, including one behind an API, if its terms allow it (step 1).\n\n**Tip**\n\nThe training problems come from MBPP's `full` train and validation splits (464 problems). The evaluation uses the `sanitized` test split, and the two don't share problems. Always check this when you generate training data. If the evaluation problems leak into the traces, the score goes up without the model getting better.",
+          "resources": [
+            {
+              "label": "Original lesson",
+              "url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit2/learning-from-traces.mdx"
+            },
+            {
+              "label": "Qwen3-32B",
+              "url": "https://huggingface.co/Qwen/Qwen3-32B"
+            },
+            {
+              "label": "solve_one loop from Unit 1",
+              "url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit1/hands-on.mdx#what-the-script-does"
+            },
+            {
+              "label": "scripts/unit2/generate_traces.py",
+              "url": "https://github.com/huggingface/training-agents-course/blob/main/scripts/unit2/generate_traces.py"
+            },
+            {
+              "label": "Unit 1",
+              "url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit1/vocabulary.mdx#how-the-terms-fit-together"
+            },
+            {
+              "label": "Collecting traces from a teacher",
+              "url": "https://training-agents-course-figures.static.hf.space/unit2-rejection-sampling.html"
+            }
+          ]
+        },
+        {
+          "id": "learning-from-traces-02",
+          "title": "What we got",
+          "transcript": "**What we got**\n\nWe ran the teacher four times on each of the 464 training problems, at temperature 1.0. Each run is an **attempt**, one try at a task when a model gets several. Out of 1,856 attempts, **1,380 passed every test**, covering 385 problems. The other 79 problems were too hard for the teacher in four attempts, so the student never sees a solution for them.\n\nMost of the kept traces are short. In 1,108 of them (80%) the teacher calls the tool only once before it answers, because MBPP problems are small (see the running example). Here are three real traces from the dataset: a one-call trace, a two-call trace where the teacher defines the function and then checks it against the example test, and one of the rare traces where a call fails and the teacher fixes it.\n\nThree traces from the dataset\n\nThree traces from the course dataset, as the teacher wrote them. Pick a tab to see a one-call trace, a two-call trace and a trace with an error and its fix.\n\nIn the two-call trace, the first tool result is `<function create_function.<locals>.new_func at 0x7fe3f80e0180>`. The coding environment runs the code with the Python interpreter from smolagents, which returns the value of the last statement, here the new function object and its memory address. Plain Python would print nothing for a `def`. The output means the function now exists in the session.",
+          "resources": [
+            {
+              "label": "the running example",
+              "url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit1/introduction.mdx#the-running-example"
+            },
+            {
+              "label": "Three traces from the dataset",
+              "url": "https://training-agents-course-figures.static.hf.space/unit2-trace-viewer.html"
+            }
+          ]
+        },
+        {
+          "id": "learning-from-traces-03",
+          "title": "What the traces don't show",
+          "transcript": "**What the traces don't show**\n\nA trace where the teacher's code fails, and the teacher reads the error and fixes it, is only kept if the fix works. The teacher is good enough that it rarely makes a mistake in the first place. Only **65 of the 1,380 traces** (4.7%) contain a tool error at all.\n\nSo the student learns from runs that mostly go right the first time. It sees very few examples of what to do after an error, and it never sees its own errors, only the teacher's. The evaluation page measures what this does, and compares how often the trained student hits a tool error with how often its training traces had one.",
+          "resources": [
+            {
+              "label": "evaluation page",
+              "url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit2/evaluate.mdx"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trace-datasets",
+      "title": "Trace datasets",
+      "sections": [
+        {
+          "id": "trace-datasets-01",
+          "title": "Trace datasets",
+          "transcript": "**Trace datasets**\n\nTRL's `SFTTrainer` trains on conversations in the same message format you saw in Anatomy of an agent trace. A trace dataset for an agent needs two columns (ours also keeps a `task_id`):\n\n- `messages`: the conversation, with `user`, `assistant` and `tool` messages. Assistant messages that call a tool have a `tool_calls` field.\n\n- `tools`: the JSON schema of the tools the agent had, the same one passed to the model during the run.\n\nOne row of our dataset looks like this (shortened). The user message is the prompt that both the trace script and the Unit 1 evaluation script send: a short set of rules, the task and one example test. The Unit 1 example showed only the task part of it.",
+          "resources": [
+            {
+              "label": "Original lesson",
+              "url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit2/trace-datasets.mdx"
+            },
+            {
+              "label": "Anatomy of an agent trace",
+              "url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit1/anatomy-of-a-trace.mdx"
+            }
+          ],
+          "code": "{\n    \"messages\": [\n        {\n            \"role\": \"user\",\n            \"content\": \"You are an expert Python programmer solving a task inside a live Python session.\\n\\n\"\n            \"Rules:\\n1. Use the tool `run_python` to write and test your code. ...\\n\\n\"\n            \"Task: Write a function to reverse words in a given string.\\n\\n\"\n            'Example test: assert reverse_words(\"python program\")==(\"program python\")\\n',\n        },\n        {\n            \"role\": \"assistant\",\n            \"content\": \"\",\n            \"tool_calls\": [\n                {\n                    \"type\": \"function\",\n                    \"function\": {\n                        \"name\": \"run_python\",\n                        \"arguments\": {\"code\": \"def reverse_words(s):\\n    return \\\" \\\".join(s.split()[::-1])\"},\n                    },\n                }\n            ],\n        },\n        {\"role\": \"tool\", \"content\": \"<function create_function.<locals>.new_func at 0x7fe3f80e0180>\"},\n        # ... more turns ...\n        {\"role\": \"assistant\", \"content\": \"The function `reverse_words` has been defined correctly ...\"},\n    ],\n    \"tools\": [{\"type\": \"function\", \"function\": {\"name\": \"run_python\", \"description\": \"...\", \"parameters\": {...}}}],\n}",
+          "codeLanguage": "python"
+        },
+        {
+          "id": "trace-datasets-02",
+          "title": "From messages to tokens",
+          "transcript": "**From messages to tokens**\n\nThe trainer doesn't see these dictionaries. It renders each row with the model's chat template, passing the tools too, and trains on the resulting text. For Qwen3 that's the format from Unit 1: the tool schema goes in the system prompt, each tool call becomes a `<tool_call>` block with JSON inside, and each tool result goes back in a `<tool_response>` block.\n\nThis is why the traces must be recorded with the same tool schema and the same prompt the agent uses. The model learns the exact text it will see and write at inference time. If you train with one tool description and serve with another, the model has to generalize to a format it never trained on.\n\n**Two details to get right**\n\n**Store tool-call arguments as dictionaries.** An OpenAI-compatible server, like the vLLM one that served the teacher, returns the arguments of a tool call as a JSON string. Chat templates in Transformers expect a dictionary and turn it into JSON themselves. Qwen3's template also accepts a string and copies it as it is, but not every model's template does, so the script converts the arguments with `json.loads` before saving. That way the dataset works with any template.\n\n**Never store secrets in traces.** A trace contains everything the model wrote and everything the tools returned. If the code the model runs can read an API token, for example from an environment variable, the token can end up in the trace, and from there in a dataset on the Hub. The course scripts start the coding environment without any tokens in its environment, replace anything that looks like a credential with `<REDACTED>` and refuse to push the dataset if a pattern like `hf_...` is still there. Do the same in your own projects, even for private datasets.",
+          "resources": []
+        }
+      ]
+    },
+    {
+      "id": "training-only-on-the-assistant-turns",
+      "title": "Training only on the assistant turns",
+      "sections": [
+        {
+          "id": "training-only-on-the-assistant-turns-01",
+          "title": "Training only on the assistant turns",
+          "transcript": "**Training only on the assistant turns**\n\nA trace has text from three sources: the prompt, which we wrote, the tool results, which the environment produced, and the assistant turns, which the model wrote. Only the last kind is something we want the model to learn to write.\n\nTraining on every token would teach the model to predict the prompt and the tool output, which are given at inference time, and spend most of the training on text the model never writes. In our dataset about a third of the tokens are the teacher's own (34% of all the tokens, counted as TRL renders the traces), and in agent traces with long prompts or long tool outputs the share is much smaller, 4 to 8% in the OpenCode example of Unit 6.\n\nSo we compute the loss only on the assistant turns. The other tokens stay in the sequence as context, but they don't count in the loss. This **masking**, which you saw in Anatomy of an agent trace, gives each token a 1 if it counts and a 0 if it doesn't. Here is the mask on a real trace from our dataset, the two-call `reverse_words` trace from Learning from traces:\n\nThe loss mask on a real trace\n\nA real trace from the course dataset, one block per message. Only what the teacher wrote in its turns counts in the loss: 96 of 438 tokens. Hover or tap a block to see its exact text, or turn the mask off to compare.\n\nThis trace has a lower share than the dataset (22% here, 34% overall) because the teacher's turns are short, a one-line function, a one-line test and a two-sentence answer, after about 270 tokens of tool description, rules and task that every trace has in much the same form.\n\nThe role header of each assistant turn is masked, and so is the empty `<think></think>` block after it, which comes from TRL's own version of Qwen3's chat template (Template mismatches in Unit 1 explains why that's a small difference). With thinking off, that block is already part of the prompt when the agent runs, so the model never writes it. Everything after it counts, including the end-of-turn token `<|im_end|>`. The harness reads that token as the end of the turn, so a model that doesn't learn it keeps writing.\n\nIn TRL you turn the mask on with one option:",
+          "resources": [
+            {
+              "label": "Original lesson",
+              "url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit2/completion-only-loss.mdx"
+            },
+            {
+              "label": "Anatomy of an agent trace",
+              "url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit1/anatomy-of-a-trace.mdx"
+            },
+            {
+              "label": "Learning from traces",
+              "url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit2/learning-from-traces.mdx"
+            },
+            {
+              "label": "The loss mask on a real trace",
+              "url": "https://training-agents-course-figures.static.hf.space/unit2-loss-mask.html"
+            },
+            {
+              "label": "Template mismatches",
+              "url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit1/advanced.mdx#template-mismatches"
+            }
+          ],
+          "code": "from trl import SFTConfig\n\nconfig = SFTConfig(assistant_only_loss=True, ...)",
+          "codeLanguage": "python"
+        },
+        {
+          "id": "training-only-on-the-assistant-turns-02",
+          "title": "Training only on the assistant turns (Part 2)",
+          "transcript": "TRL finds the assistant turns through the chat template, which has to wrap them in `{% generation %}` and `{% endgeneration %}` markers. A simplified version of the assistant part of the training template looks like this:",
+          "resources": [],
+          "code": "{{- '<|im_start|>assistant\\n<think>\\n\\n</think>\\n\\n' }}\n{%- generation %}\n{{- content }}{# the message text and its tool calls #}<|im_end|>\n{%- endgeneration %}",
+          "codeLanguage": "text"
+        },
+        {
+          "id": "training-only-on-the-assistant-turns-03",
+          "title": "The loss on the counted tokens",
+          "transcript": "The header and the empty think block come before `{% generation %}`, so they stay out of the loss. Most models' templates don't have these markers, so for common models, Qwen3 included, TRL swaps in a training version that does. If it can't find any assistant tokens in an example, it raises an error instead of silently training on everything. It also warns you if the template leaves the end-of-turn token out of the mask, which you'd otherwise only notice at inference time.\n\n**Tip**\n\nIn Qwen3's format the tool results are inside a `user` turn. The mask comes from the `{% generation %}` markers in the template, not from the role names in your messages, so it stays correct whatever role a turn has in the rendered text.\n\n**The loss on the counted tokens**\n\nFor each counted token \\( x_t \\), the model reads the tokens before it and gives a probability to every token in its vocabulary. The loss for that position is \\( -\\log p(x_t \\mid x_1, \\ldots, x_{t-1}) \\), the negative log of the probability it gave to the token that's actually in the trace. It is 0 when that probability is 1 and grows as it shrinks. The training loss is the average over the \\( N \\) counted tokens:\n\n$$\\text{loss} = -\\frac{1}{N} \\sum_{t ,\\in, \\text{counted}} \\log p(x_t \\mid x_1, \\ldots, x_{t-1})$$\n\nThis is the **cross-entropy** loss, also called the **negative log-likelihood**, the same loss used to pretrain the model. The mask only decides which positions go into the sum. TRL averages over every counted token in the batch, not trace by trace, so a long trace weighs more than a short one. This is the number the trainer logs. Our run on the hands-on page ends at about 0.18, which means the model gives the teacher's tokens a probability of about 0.84 on average (\\( e^{-0.18} \\), a geometric mean).",
+          "resources": [
+            {
+              "label": "hands-on page",
+              "url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit2/hands-on.mdx"
+            }
+          ]
+        },
+        {
+          "id": "training-only-on-the-assistant-turns-04",
+          "title": "Check yourself",
+          "transcript": "**Check yourself**\n\nWhich of these tokens count in the loss with `assistant_only_loss=True`? (Select all that apply)",
+          "resources": []
+        }
+      ]
+    },
+    {
+      "id": "hands-on-sft-on-agent-traces",
+      "title": "Hands-on: SFT on agent traces",
+      "sections": [
+        {
+          "id": "hands-on-sft-on-agent-traces-01",
+          "title": "Hands-on: SFT on agent traces",
+          "transcript": "**Hands-on: SFT on agent traces**\n\nIn this exercise you train Qwen3-1.7B on traces of Qwen3-32B solving MBPP training problems. There are two steps, each one an HF Job:\n\n- **Generate the traces** with `scripts/unit2/generate_traces.py`. It serves the teacher with vLLM, runs it four times on each training problem with the course's harness, keeps the runs that pass every test and pushes them as a private dataset to your account.\n\n- **Train the student** with `scripts/unit2/train_sft.py`. It runs `SFTTrainer` on that dataset, with the loss on the assistant turns only, and pushes the model as a private repo.\n\nThen you evaluate it with the Unit 1 script, on the next page.\n\n**Tip**\n\nStep 1 is the most expensive part of this unit. If you'd rather skip it, train on the traces we generated, `training-agents-course/mbpp-teacher-traces`: pass it as `--dataset` in step 2. They come from the same script and teacher, and we checked them for leaked tokens before publishing them.\n\n**Run it**\n\nFrom the root of the course repository, generate the traces. Replace `<you>` with your Hub username:",
+          "resources": [
+            {
+              "label": "Original lesson",
+              "url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit2/hands-on.mdx"
+            },
+            {
+              "label": "scripts/unit2/generate_traces.py",
+              "url": "https://github.com/huggingface/training-agents-course/blob/main/scripts/unit2/generate_traces.py"
+            },
+            {
+              "label": "scripts/unit2/train_sft.py",
+              "url": "https://github.com/huggingface/training-agents-course/blob/main/scripts/unit2/train_sft.py"
+            },
+            {
+              "label": "training-agents-course/mbpp-teacher-traces",
+              "url": "https://huggingface.co/datasets/training-agents-course/mbpp-teacher-traces"
+            }
+          ],
+          "code": "hf jobs uv run \\\n  --flavor h200 \\\n  --timeout 1h \\\n  -s HF_TOKEN \\\n  scripts/unit2/generate_traces.py \\\n  --teacher Qwen/Qwen3-32B \\\n  --samples-per-problem 4 \\\n  --push-to <you>/mbpp-teacher-traces",
+          "codeLanguage": "shellscript"
+        },
+        {
+          "id": "hands-on-sft-on-agent-traces-02",
+          "title": "Run it",
+          "transcript": "This job takes a while. To get your terminal back, add `--detach` after `run` and follow the logs with `hf jobs logs -f <job_id>`, as in Unit 1.\n\nIt takes about 20 minutes on an H200 (`h200`, $5 per hour), so around $1.70. The teacher needs a big GPU to fit, which is why this step is the most expensive one.\n\nWhen it finishes, train the student on the traces:",
+          "resources": [
+            {
+              "label": "Unit 1",
+              "url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit1/hands-on.mdx"
+            }
+          ],
+          "code": "hf jobs uv run \\\n  --flavor a100-large \\\n  --timeout 1h \\\n  -s HF_TOKEN \\\n  scripts/unit2/train_sft.py \\\n  --dataset <you>/mbpp-teacher-traces \\\n  --push-to <you>/qwen3-1.7b-sft \\\n  --trackio-space-id <you>/training-agents-course-trackio",
+          "codeLanguage": "shellscript"
+        },
+        {
+          "id": "hands-on-sft-on-agent-traces-03",
+          "title": "What to expect",
+          "transcript": "`--trackio-space-id` sends the training curves to a Trackio Space in your account. If the Space doesn't exist yet, the script creates it private, like the model repo (see Trackio in Unit 0). Open it on the Hub to watch the loss while the job runs. At the end of training the logs show a warning that Trackio could not freeze the Space. You can ignore it. The automatic frozen copy of the dashboard is public by default, so it's skipped. Unit 7 shows how to make one yourself when you want to share your curves.\n\nIt takes about 12 minutes on an A100 (`a100-large`, $2.50 per hour), so around $0.50. Training itself is about 5 minutes. The rest is installing packages and downloading the model.\n\nYou can also hand this page to your code agent. It can read the `.md` version and run the same commands. See Working through the course with your agent.\n\n**What to expect**\n\nThe trace job prints progress every 100 attempts and ends with a summary like this one:",
+          "resources": [
+            {
+              "label": "Trackio",
+              "url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit0/onboarding.mdx#trackio-where-training-curves-live"
+            },
+            {
+              "label": "Working through the course with your agent",
+              "url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit0/onboarding.mdx#working-through-the-course-with-your-agent"
+            }
+          ],
+          "code": "[traces] done in ... min: 1380/1856 attempts fully solved, 385/464 problems with at least one, 1.2 tool calls per kept trace\n[traces] pushed 1380 traces to <you>/mbpp-teacher-traces (private)",
+          "codeLanguage": "text"
+        },
+        {
+          "id": "hands-on-sft-on-agent-traces-04",
+          "title": "What to expect (Part 2)",
+          "transcript": "Your numbers will be a little different, because the teacher samples at temperature 1.0.\n\nThe training job runs two **epochs**, which means two full passes over the traces. It makes about 170 **optimizer steps** (174 in our runs), each one an update of the weights from a batch of 16 traces, and logs the loss every five steps. The loss is the average cross-entropy on the assistant tokens, as explained on Training only on the assistant turns. In our runs of the script it followed the same shape:\n\n- It starts at about 1.1 to 1.3 on the first steps and falls to about 0.3 within the first quarter of the first epoch.\n\n- It ends the first epoch at about 0.25.\n\n- It drops a little when the second epoch starts, because the model now sees traces it has already trained on, and ends at about 0.17 to 0.18.\n\nYou can follow these numbers in the `train/loss` curve on your Trackio Space. If your run ends far from that, check the trace count first, then the logs for warnings about the mask.\n\nSFT training loss\n\nThe training loss of our latest run of this script. The grey band is the range over our three runs. The loss falls fast in the first 15 steps, then slowly to about 0.18 at step 170.",
+          "resources": [
+            {
+              "label": "Training only on the assistant turns",
+              "url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit2/completion-only-loss.mdx"
+            },
+            {
+              "label": "SFT training loss",
+              "url": "https://training-agents-course-figures.static.hf.space/unit2-sft-loss.html"
+            }
+          ]
+        },
+        {
+          "id": "hands-on-sft-on-agent-traces-05",
+          "title": "Inside the script",
+          "transcript": "**Inside the script**\n\nMost of `train_sft.py` handles the command-line flags, Trackio and the upload. The training itself is this:",
+          "resources": [],
+          "code": "from datasets import load_dataset\nfrom trl import SFTConfig, SFTTrainer\n\ndataset = load_dataset(\"<you>/mbpp-teacher-traces\", split=\"train\").select_columns([\"messages\", \"tools\"])\n# Render the traces with thinking off, the way the agent runs at evaluation.\ndataset = dataset.map(lambda _: {\"chat_template_kwargs\": {\"enable_thinking\": False}})\n\ntrainer = SFTTrainer(\n    model=\"Qwen/Qwen3-1.7B\",\n    train_dataset=dataset,\n    args=SFTConfig(\n        assistant_only_loss=True,  # the loss mask: only the assistant turns are trained on\n        num_train_epochs=2,\n        learning_rate=1e-5,\n        lr_scheduler_type=\"cosine\",\n        warmup_steps=0.05,  # a fraction of the total steps\n        gradient_accumulation_steps=2,\n        max_length=4096,\n    ),\n)\ntrainer.train()",
+          "codeLanguage": "python"
+        },
+        {
+          "id": "hands-on-sft-on-agent-traces-06",
+          "title": "Training settings",
+          "transcript": "Each row has a `messages` column with the conversation and a `tools` column with the tool's schema. `SFTTrainer` renders both with the model's chat template, tokenizes them and builds the loss mask, so the dataset doesn't need any other preparation.\n\n**Training settings**\n\nThe settings below use a few more terms. The **learning rate** sets how big each update is, and a **cosine schedule** lowers it smoothly during training, after a short **warmup** where it rises from zero. When a batch doesn't fit in memory, **gradient accumulation** adds up several smaller batches before each update, and **gradient checkpointing** saves memory by recomputing some values instead of storing them. **bf16** is a 16-bit number format that halves memory compared with 32-bit. TRL turns on gradient checkpointing and bf16 by default, so the script doesn't set them.\n\nThe script updates every weight of the model, which is called **full fine-tuning**. For a 1.7B model that fits on one A100, so the script doesn't use LoRA, a lighter method that trains a small set of extra weights. The advanced page explains when you'd want it.\n\nThese are the settings `train_sft.py` changes from TRL's defaults, so you know what to change if you experiment. The Default column is what `SFTConfig` uses in TRL 1.18 when a setting isn't passed:\n\n- `assistant_only_loss`. `True`. `False`. loss only on what the model writes\n\n- `enable_thinking`. `False`, in a `chat_template_kwargs` column. `True` (Qwen3 chat template). renders the traces the way the agent runs, so the empty thinking block is part of the prompt and stays out of the loss\n\n- `num_train_epochs`. 2. 3. a small dataset. We didn't compare with one\n\n- `learning_rate`. 1e-5. 2e-5. a common value for full fine-tuning of a small model\n\n- `lr_scheduler_type`, `warmup_steps`. cosine, 5% of the steps. linear, no warmup. a smooth decay after a short warmup\n\n- `gradient_accumulation_steps`. 2. 1. 16 traces per update, processed 8 at a time (the default batch size per device)\n\n- `max_length`. 4096 tokens. 1024 tokens. the longest trace is about 3,800 tokens, and half are under 500 (median 483)",
+          "resources": [
+            {
+              "label": "advanced page",
+              "url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit2/advanced.mdx"
+            }
+          ]
+        },
+        {
+          "id": "hands-on-sft-on-agent-traces-07",
+          "title": "Try a change",
+          "transcript": "**Try a change**\n\nThe settings table says we didn't compare two epochs with one. Run the training command again with one epoch, a new repo and a new run name:",
+          "resources": [],
+          "code": "hf jobs uv run \\\n  --flavor a100-large \\\n  --timeout 1h \\\n  -s HF_TOKEN \\\n  scripts/unit2/train_sft.py \\\n  --dataset <you>/mbpp-teacher-traces \\\n  --push-to <you>/qwen3-1.7b-sft-1-epoch \\\n  --trackio-space-id <you>/training-agents-course-trackio \\\n  --run-name sft-1-epoch \\\n  --epochs 1",
+          "codeLanguage": "shellscript"
+        },
+        {
+          "id": "hands-on-sft-on-agent-traces-08",
+          "title": "Try a change (Part 2)",
+          "transcript": "Then evaluate the new model in the same job as your first SFT model. The job mounts each model as its own volume, one `-v` per model, as on the next page:",
+          "resources": [
+            {
+              "label": "next page",
+              "url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit2/evaluate.mdx"
+            }
+          ],
+          "code": "hf jobs uv run \\\n  --flavor l4x1 \\\n  --timeout 1h \\\n  -v hf://<you>/qwen3-1.7b-sft:/models/sft:ro \\\n  -v hf://<you>/qwen3-1.7b-sft-1-epoch:/models/sft-1-epoch:ro \\\n  scripts/unit1/evaluate.py \\\n  --models /models/sft /models/sft-1-epoch \\\n  --tokenizer Qwen/Qwen3-1.7B \\\n  --num-samples 3",
+          "codeLanguage": "shellscript"
+        },
+        {
+          "id": "hands-on-sft-on-agent-traces-09",
+          "title": "Try a change (Part 3)",
+          "transcript": "Read the `[compare]` line for the pair. If its interval includes 0, the second pass over the traces isn't adding anything you can measure. We haven't run this. It costs about $0.50 to train and $0.40 to evaluate.",
+          "resources": []
+        }
+      ]
+    },
+    {
+      "id": "evaluate-against-the-baseline",
+      "title": "Evaluate against the baseline",
+      "sections": [
+        {
+          "id": "evaluate-against-the-baseline-01",
+          "title": "Evaluate against the baseline",
+          "transcript": "**Evaluate against the baseline**\n\nNow run the Unit 1 evaluation on your trained model. It's the same script, the same 257 test problems and the same harness. Evaluate the base model in the same job, as Unit 1 recommends, so the two scores and the two tool error lines come from the same run.",
+          "resources": [
+            {
+              "label": "Original lesson",
+              "url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit2/evaluate.mdx"
+            },
+            {
+              "label": "script",
+              "url": "https://github.com/huggingface/training-agents-course/blob/main/scripts/unit1/evaluate.py"
+            },
+            {
+              "label": "Unit 1 recommends",
+              "url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit1/evaluating-agents.mdx#habits-against-noise"
+            }
+          ],
+          "code": "hf jobs uv run \\\n  --flavor l4x1 \\\n  --timeout 1h \\\n  -v hf://<you>/qwen3-1.7b-sft:/models/sft:ro \\\n  scripts/unit1/evaluate.py \\\n  --models Qwen/Qwen3-1.7B /models/sft \\\n  --tokenizer Qwen/Qwen3-1.7B \\\n  --num-samples 3",
+          "codeLanguage": "shellscript"
+        },
+        {
+          "id": "evaluate-against-the-baseline-02",
+          "title": "Evaluate against the baseline (Part 2)",
+          "transcript": "Your model's repo is private, and the job reads it as a volume (`-v`), mounted read-only by the platform at `/models/sft`. So the job gets no token, and nothing in it, the model's code included, ever holds one. In the logs your model shows up as `/models/sft`. `--tokenizer` serves both models with the base model's tokenizer, which training doesn't change (Troubleshooting explains why).\n\nThe logs end with two `[eval] RESULT` lines, one per model, and a `[compare]` line with your model's score minus the base model's, problem by problem, and its 95% interval. Comparing two models in one job in Unit 1 explains each part of that line. If the interval stays above 0, your model is better than the base model on these problems by more than the noise.\n\nAbout 15 minutes per model on an L4 ($0.80 per hour), so around 30 minutes and $0.40 for the two (approximate). The script starts the coding environment, where the model's code runs, without any token in its environment variables. The code runs in smolagents' Python interpreter, which only allows a short list of imports (math, re, collections and a few more). In our tests it blocked `import os`, reading `/proc` and starting processes, but it isn't a full sandbox, which is why the job holds no token at all.",
+          "resources": [
+            {
+              "label": "Troubleshooting",
+              "url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit0/troubleshooting.mdx"
+            },
+            {
+              "label": "Comparing two models in one job",
+              "url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit1/evaluating-agents.mdx#comparing-two-models-in-one-job"
+            }
+          ]
+        },
+        {
+          "id": "evaluate-against-the-baseline-03",
+          "title": "Our results",
+          "transcript": "**Our results**\n\nWe ran this command with our SFT model. These are the last lines of the job for the two models:",
+          "resources": [],
+          "code": "[eval] FINAL COMPARISON\n  Qwen/Qwen3-1.7B: 0.4803\n  /models/sft: 0.7189\n[compare] paired differences (same problems, same job), later model minus earlier\n[compare] /models/sft - Qwen/Qwen3-1.7B: +0.2385 [+0.1939, +0.2832], share of draws above 0 1.000, problems better/worse/tied 139/23/95",
+          "codeLanguage": "text"
+        },
+        {
+          "id": "evaluate-against-the-baseline-04",
+          "title": "Our results (Part 2)",
+          "transcript": "The SFT model gained 0.239 over the base model in this job, with the whole 95% interval far above 0, and every bootstrap draw favored it (share of draws above 0 is 1.000). Many of the 95 tied problems are ones both models always solve or always fail.\n\nPaired result of Unit 2\n\nThe SFT model and the base model in the same job: their scores, the gain with its 95% interval, and how many of the 257 problems got better, worse or stayed the same.\n\n- Qwen3-1.7B, no training. 0.480\n\n- **Qwen3-1.7B after SFT**. **0.719**. **+0.239 [+0.194, +0.283]**. **139/23/95**\n\nThe teacher, Qwen3-32B, scored 0.873 in another job, with one run per problem. Measured against it, the student closes about 60% of the gap from the base model, with 1,380 traces and about five minutes of training.\n\nWe also ran the same two models together in a second job. There the base model scored 0.465 and the SFT model 0.713, a gain of +0.247 [+0.201, +0.292]. The base model's score moved by 0.015 between the two jobs, and the gain by 0.009. Over all our evaluations, from three training runs of the course script, SFT models scored between 0.695 and 0.728, and the base model between 0.465 and 0.511, so a score from one job and a score from another can differ by a few hundredths with no change in the models.\n\nThe gain on coding came with a cost elsewhere. On GSM8K math word problems, which the model never trained on, the base model scored 0.838 and the SFT model 0.796 in one job, a drop of 0.042 [-0.061, -0.023] (Measure what you didn't train on in Unit 1).",
+          "resources": [
+            {
+              "label": "Paired result of Unit 2",
+              "url": "https://training-agents-course-figures.static.hf.space/unit2-paired-result.html"
+            },
+            {
+              "label": "Measure what you didn't train on",
+              "url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit1/evaluating-agents.mdx#measure-what-you-didnt-train-on"
+            }
+          ]
+        },
+        {
+          "id": "evaluate-against-the-baseline-05",
+          "title": "The agent got worse at recovering",
+          "transcript": "**The agent got worse at recovering**\n\nThe evaluation script also prints a line like this one:",
+          "resources": [],
+          "code": "[eval] /models/sft: 270/771 runs hit a tool error, 60 of them still passed every test (22.2%)",
+          "codeLanguage": "text"
+        },
+        {
+          "id": "evaluate-against-the-baseline-06",
+          "title": "The agent got worse at recovering (Part 2)",
+          "transcript": "The percentage is the recovery rate, the share of runs with a tool error that still passed every hidden test. It's noisier than the score, so compare the two models within the same job. Five of our evaluation jobs ran the base model and an SFT model together:\n\n- Job 1. 382 of 771 runs hit a tool error, 30.6% recovered. 265 of 771, 13.2% recovered\n\n- Job 2. 390 of 771, 32.6% recovered. 271 of 771, 16.6% recovered\n\n- Job 3. 385 of 771, 30.1% recovered. 269 of 771, 20.1% recovered\n\n- Job 4 (the line above). 395 of 771, 28.1% recovered. 270 of 771, 22.2% recovered\n\n- Job 5. 405 of 771, 25.7% recovered. 275 of 771, 21.1% recovered\n\nAnother evaluation, in a job without the base model, gave 20.0% (260 of 771). Over the six evaluations, SFT recovery was between 13.2% and 22.2%, and in every job that also ran the base model, the base model recovered more often. Unit 1's 30.1% is the base model's number from Job 3.\n\nThe SFT model makes errors less often, but when it does, it fixes them less often than the model it started from. This is what you'd expect from the traces it learned from. Only 4.7% of them had a tool error, so the student saw almost no examples of reading an error and trying again. At evaluation it meets them much more often.\n\nPart of the drop can also come from which runs are counted. The SFT model's errors tend to fall on harder problems, where fixing them is harder too (Unit 1 explains this). And in Jobs 4 and 5 the gap alone, 5.9 and 4.6 points, is within the noise of one comparison. It pointed the same way in all five jobs, which is why we trust the direction.\n\nTool errors in training and at evaluation\n\nLeft, the 1,380 traces the student trained on, where 65 have a tool error and all of them end with a fix. Right, the 771 evaluation runs of the SFT model in Job 4 of the table above, where 270 hit a tool error and 60 of them still passed every test. Switch to the base model to see the same evaluation before training.\n\nThese numbers come from a few dozen recoveries per run, and the same model gave 13.2% in one evaluation and 20.0% in another. The direction, though, matched in every evaluation, and it matches what's in the training data.\n\n**Tip**\n\n**If a trained model scores far below the base model**, look at what it wrote before you blame the training. Run a few problems with `--print-samples 3`. Tool calls with extra brackets or broken JSON point to how the checkpoint is served, not to the weights. The course training scripts patch the saved files after training and pin their package versions to avoid this. A trained model looks broken has the details.",
+          "resources": [
+            {
+              "label": "recovery rate",
+              "url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit1/evaluating-agents.mdx#a-second-number-recovery"
+            },
+            {
+              "label": "noisier than the score",
+              "url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit1/evaluating-agents.mdx#noise-in-the-recovery-rate"
+            },
+            {
+              "label": "Tool errors in training and at evaluation",
+              "url": "https://training-agents-course-figures.static.hf.space/unit2-errors-train-vs-eval.html"
+            },
+            {
+              "label": "A trained model looks broken",
+              "url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit0/troubleshooting.mdx#a-trained-model-looks-broken"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quiz",
+      "title": "Quiz",
+      "sections": [
+        {
+          "id": "quiz-01",
+          "title": "Quiz",
+          "transcript": "**Quiz**\n\nThese questions are a self-check. Nothing is graded or saved, and they don't count toward a certificate. Answer them on your own, without going back to the pages or asking your agent, and reread the parts behind the ones you miss. Some questions have more than one correct answer.\n\n**Q1: How were the traces for this unit's SFT dataset produced?**\n\n**Q2: Why must the traces be generated with the same prompt and tool schema the agent uses?**\n\n**Q3: After SFT, the agent recovered from tool errors less often than before training. What's the most likely reason?**\n\n**Q4: Which of these can you use as a teacher for SFT on traces? (Select all that apply)**\n\n**Q5: Here is part of a kept trace, rendered with thinking off. With `assistant_only_loss=True`, which parts count in the loss? (Select all that apply)**",
+          "resources": [
+            {
+              "label": "Original lesson",
+              "url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit2/quiz.mdx"
+            },
+            {
+              "label": "Take the interactive quiz on Hugging Face",
+              "url": "https://huggingface.co/learn/training-agents-course/unit2/quiz"
+            }
+          ],
+          "code": "<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n{\"name\": \"run_python\", \"arguments\": {\"code\": \"print(is_even(4))\"}}\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nNameError: name 'is_even' is not defined\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n{\"name\": \"run_python\", \"arguments\": {\"code\": \"def is_even(n): ...\"}}\n</tool_call><|im_end|>",
+          "codeLanguage": "text"
+        }
+      ]
+    },
+    {
+      "id": "advanced-going-further",
+      "title": "Advanced: going further",
+      "sections": [
+        {
+          "id": "advanced-going-further-01",
+          "title": "Advanced: going further",
+          "transcript": "**Advanced: going further**\n\nThis page is optional. It covers details that matter once you build your own trace datasets.\n\n**SFT before RL**\n\nSFT is often the first step of a longer recipe. The model learns the format and the basic behavior from traces, and then reinforcement learning improves it from a score on its own attempts. Unit 4 tries this with the SFT model from this unit, and GRPO on top of it gives a gain too small to tell apart from noise (see \"Starting from SFT\" in Unit 4). Once the model solves most training problems in every attempt, all its attempts on a problem get the same reward and give RL no signal, so on a task this easy SFT already takes most of the gain.\n\n**LoRA**\n\nThe hands-on exercise updates every weight of the model, which is called **full fine-tuning**. For a 1.7B model that fits on one A100, and training takes about five minutes. With a bigger model, or a smaller GPU, you'd use **LoRA** instead. The original weights stay frozen and the trainer learns a small set of extra weights added to some layers. It uses much less memory, and the result is a small adapter you can load on top of the base model.\n\nIn TRL you pass a `peft_config` to `SFTTrainer`:",
+          "resources": [
+            {
+              "label": "Original lesson",
+              "url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit2/advanced.mdx"
+            }
+          ],
+          "code": "from peft import LoraConfig\n\ntrainer = SFTTrainer(..., peft_config=LoraConfig(r=16, lora_alpha=32, target_modules=\"all-linear\"))",
+          "codeLanguage": "python"
+        },
+        {
+          "id": "advanced-going-further-02",
+          "title": "Choosing what to keep",
+          "transcript": "LoRA usually needs a higher learning rate than full fine-tuning, around 1e-4 instead of 1e-5. See LoRA without regret in the TRL docs for how close it gets to full fine-tuning and which settings matter.\n\nThe course script has a `--lora` flag that does this (with `r=16`, all linear layers and a learning rate of 1e-4), then merges the adapter into the model before pushing it, so the evaluation script loads it like any other model. On the same traces as the hands-on:\n\n- After SFT with LoRA. +0.154\n\n- After full SFT (the hands-on). +0.239 and +0.247\n\nEach gain is measured against the base model in the same job. In one run with default settings, LoRA got about two thirds of the gain of full SFT, and a single run can't tell how large the remaining gap really is.\n\n**Choosing what to keep**\n\nWe kept only traces that passed every test. Other choices are possible:\n\n- **Keep partial successes** to get more data, at the cost of training on code that's partly wrong.\n\n- **Keep one trace per problem** so that easy problems, where the teacher succeeds four times out of four, don't take up most of the dataset. In our dataset, 385 problems produced 1,380 traces, so the easy ones are counted several times.\n\n- **Keep more traces with errors.** Since the student barely saw any recovery, you could sample the teacher more on the problems where it often hits an error, or start the teacher from a broken first attempt (for example one of the student's) and keep the runs where it fixes it. This targets the weakness you saw on the evaluation page.\n\nEach choice changes what the student sees, so measure it the same way you measured the baseline.",
+          "resources": [
+            {
+              "label": "LoRA without regret",
+              "url": "https://huggingface.co/docs/trl/lora_without_regret"
+            }
+          ]
+        },
+        {
+          "id": "advanced-going-further-03",
+          "title": "Traces from a real agent",
+          "transcript": "**Traces from a real agent**\n\nOur traces come from a small agent loop written for the course. TRL's `sft_agent_traces` example does the same with a real coding agent, OpenCode, whose calls are recorded while it runs. Unit 6 explains how that recording works and what changes at that scale.",
+          "resources": [
+            {
+              "label": "sft_agent_traces",
+              "url": "https://github.com/huggingface/trl/tree/main/examples/sft_agent_traces"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conclusion",
+      "title": "Conclusion",
+      "sections": [
+        {
+          "id": "conclusion-01",
+          "title": "Conclusion",
+          "transcript": "**Conclusion**\n\nIn this unit you learned:\n\n- How to build an SFT dataset for an agent: run a stronger **teacher** in the same harness, and keep only the runs that pass the tests (**rejection sampling**).\n\n- What a **trace dataset** looks like (`messages` and `tools`), and how the chat template turns it into tokens.\n\n- Why the loss only counts the **assistant turns**, and how TRL finds them.\n\n- That SFT raised our agent's score from 0.480 to 0.719 in one job, a gain of 0.239 with a 95% interval far above 0, and that in our evaluations it **recovered from its errors less often** than before training, which fits traces that almost never contained an error.\n\nBecause SFT trains on someone else's runs, the student never sees its own mistakes and gets little practice at fixing them. In the next unit the student writes its own attempts, and the teacher gives its probabilities for every token of them.\n\n**Go deeper**\n\n- SFT on agent traces (livestream): from 41:00, the SFT loss and masking written in plain PyTorch, then the training curves in Trackio. Its mask covers only the user's turns, while the course also masks the tool results\n\n- OpenEnv tutorial: SFT warmup\n\n- SFT Trainer docs\n\n- Post-Training AI, a book by Ben Burtenshaw (O'Reilly, early release) that follows one model through SFT, preference learning and RL with TRL",
+          "resources": [
+            {
+              "label": "Original lesson",
+              "url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit2/conclusion.mdx"
+            },
+            {
+              "label": "SFT on agent traces (livestream)",
+              "url": "https://www.youtube.com/watch?v=rNgUoH7Wbv8&t=2460s"
+            },
+            {
+              "label": "OpenEnv tutorial: SFT warmup",
+              "url": "https://openenv.github.io/OpenEnv/main/tutorials/sft-warmup"
+            },
+            {
+              "label": "SFT Trainer docs",
+              "url": "https://huggingface.co/docs/trl/sft_trainer"
+            },
+            {
+              "label": "Post-Training AI",
+              "url": "https://www.oreilly.com/library/view/post-training-ai/0642572382193/"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

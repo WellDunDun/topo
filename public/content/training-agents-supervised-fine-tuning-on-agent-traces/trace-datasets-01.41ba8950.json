@@ -1,0 +1,1867 @@
+{
+	"id": "trace-datasets-01",
+	"title": "Trace datasets",
+	"text": "Trace datasets TRL's SFTTrainer trains on conversations in the same message format you saw in Anatomy of an agent trace. A trace dataset for an agent needs two columns (ours also keeps a task_id ): messages: the conversation, with user, assistant and tool messages. Assistant messages that call a tool have a tool_calls field. tools: the JSON schema of the tools the agent had, the same one passed to the model during the run. One row of our dataset looks like this (shortened). The user message is the prompt that both the trace script and the Unit 1 evaluation script send: a short set of rules, the task and one example test. The Unit 1 example showed only the task part of it.",
+	"code": "{\n    \"messages\": [\n        {\n            \"role\": \"user\",\n            \"content\": \"You are an expert Python programmer solving a task inside a live Python session.\\n\\n\"\n            \"Rules:\\n1. Use the tool `run_python` to write and test your code. ...\\n\\n\"\n            \"Task: Write a function to reverse words in a given string.\\n\\n\"\n            'Example test: assert reverse_words(\"python program\")==(\"program python\")\\n',\n        },\n        {\n            \"role\": \"assistant\",\n            \"content\": \"\",\n            \"tool_calls\": [\n                {\n                    \"type\": \"function\",\n                    \"function\": {\n                        \"name\": \"run_python\",\n                        \"arguments\": {\"code\": \"def reverse_words(s):\\n    return \\\" \\\".join(s.split()[::-1])\"},\n                    },\n                }\n            ],\n        },\n        {\"role\": \"tool\", \"content\": \"<function create_function.<locals>.new_func at 0x7fe3f80e0180>\"},\n        # ... more turns ...\n        {\"role\": \"assistant\", \"content\": \"The function `reverse_words` has been defined correctly ...\"},\n    ],\n    \"tools\": [{\"type\": \"function\", \"function\": {\"name\": \"run_python\", \"description\": \"...\", \"parameters\": {...}}}],\n}",
+	"resources": [
+		{
+			"label": "Original lesson",
+			"url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit2/trace-datasets.mdx"
+		},
+		{
+			"label": "Anatomy of an agent trace",
+			"url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit1/anatomy-of-a-trace.mdx"
+		}
+	],
+	"contentHash": "edf9b8c6ebfb5046",
+	"wordTimings": [
+		{
+			"word": "Trace",
+			"start": 0.325,
+			"end": 0.65,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "datasets",
+			"start": 0.65,
+			"end": 1.525,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "TRL's",
+			"start": 2.17,
+			"end": 2.933,
+			"paragraphBreak": true
+		},
+		{
+			"word": "SFTTrainer",
+			"start": 2.933,
+			"end": 4.095,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "trains",
+			"start": 4.095,
+			"end": 4.533
+		},
+		{
+			"word": "on",
+			"start": 4.533,
+			"end": 4.695
+		},
+		{
+			"word": "conversations",
+			"start": 4.695,
+			"end": 5.57
+		},
+		{
+			"word": "in",
+			"start": 5.57,
+			"end": 5.658
+		},
+		{
+			"word": "the",
+			"start": 5.658,
+			"end": 5.77
+		},
+		{
+			"word": "same",
+			"start": 5.77,
+			"end": 6.12
+		},
+		{
+			"word": "message",
+			"start": 6.12,
+			"end": 6.495
+		},
+		{
+			"word": "format",
+			"start": 6.495,
+			"end": 7.27
+		},
+		{
+			"word": "you",
+			"start": 7.27,
+			"end": 7.458
+		},
+		{
+			"word": "saw",
+			"start": 7.458,
+			"end": 7.783
+		},
+		{
+			"word": "in",
+			"start": 7.783,
+			"end": 7.92
+		},
+		{
+			"word": "Anatomy",
+			"start": 7.92,
+			"end": 8.545
+		},
+		{
+			"word": "of",
+			"start": 8.545,
+			"end": 8.633
+		},
+		{
+			"word": "an",
+			"start": 8.633,
+			"end": 8.758
+		},
+		{
+			"word": "agent",
+			"start": 8.758,
+			"end": 9.12
+		},
+		{
+			"word": "trace.",
+			"start": 9.12,
+			"end": 10.157
+		},
+		{
+			"word": "A",
+			"start": 10.157,
+			"end": 10.282
+		},
+		{
+			"word": "trace",
+			"start": 10.282,
+			"end": 10.62
+		},
+		{
+			"word": "dataset",
+			"start": 10.62,
+			"end": 11.12
+		},
+		{
+			"word": "for",
+			"start": 11.12,
+			"end": 11.233
+		},
+		{
+			"word": "an",
+			"start": 11.233,
+			"end": 11.358
+		},
+		{
+			"word": "agent",
+			"start": 11.358,
+			"end": 11.745
+		},
+		{
+			"word": "needs",
+			"start": 11.745,
+			"end": 12.083
+		},
+		{
+			"word": "two",
+			"start": 12.083,
+			"end": 12.295
+		},
+		{
+			"word": "columns",
+			"start": 12.295,
+			"end": 13.02
+		},
+		{
+			"word": "(ours",
+			"start": 13.02,
+			"end": 13.72
+		},
+		{
+			"word": "also",
+			"start": 13.72,
+			"end": 14.157
+		},
+		{
+			"word": "keeps",
+			"start": 14.157,
+			"end": 14.433
+		},
+		{
+			"word": "a",
+			"start": 14.433,
+			"end": 14.495
+		},
+		{
+			"word": "task_id",
+			"start": 14.495,
+			"end": 15.433,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "):",
+			"start": 15.433,
+			"end": 15.52
+		},
+		{
+			"word": "messages:",
+			"start": 16.04,
+			"end": 16.94,
+			"style": {
+				"code": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "the",
+			"start": 16.94,
+			"end": 17.04
+		},
+		{
+			"word": "conversation,",
+			"start": 17.04,
+			"end": 18.04
+		},
+		{
+			"word": "with",
+			"start": 18.04,
+			"end": 18.228
+		},
+		{
+			"word": "user,",
+			"start": 18.228,
+			"end": 18.865,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "assistant",
+			"start": 18.865,
+			"end": 19.528,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "and",
+			"start": 19.528,
+			"end": 19.678
+		},
+		{
+			"word": "tool",
+			"start": 19.678,
+			"end": 19.965,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "messages.",
+			"start": 19.965,
+			"end": 21.128
+		},
+		{
+			"word": "Assistant",
+			"start": 21.128,
+			"end": 21.59
+		},
+		{
+			"word": "messages",
+			"start": 21.59,
+			"end": 22.14
+		},
+		{
+			"word": "that",
+			"start": 22.14,
+			"end": 22.29
+		},
+		{
+			"word": "call",
+			"start": 22.29,
+			"end": 22.503
+		},
+		{
+			"word": "a",
+			"start": 22.503,
+			"end": 22.603
+		},
+		{
+			"word": "tool",
+			"start": 22.603,
+			"end": 22.99
+		},
+		{
+			"word": "have",
+			"start": 22.99,
+			"end": 23.153
+		},
+		{
+			"word": "a",
+			"start": 23.153,
+			"end": 23.228
+		},
+		{
+			"word": "tool_calls",
+			"start": 23.228,
+			"end": 23.84,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "field.",
+			"start": 23.84,
+			"end": 24.615
+		},
+		{
+			"word": "tools:",
+			"start": 25.11,
+			"end": 25.86,
+			"style": {
+				"code": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "the",
+			"start": 25.86,
+			"end": 25.998
+		},
+		{
+			"word": "JSON",
+			"start": 25.998,
+			"end": 26.773
+		},
+		{
+			"word": "schema",
+			"start": 26.773,
+			"end": 27.185
+		},
+		{
+			"word": "of",
+			"start": 27.185,
+			"end": 27.273
+		},
+		{
+			"word": "the",
+			"start": 27.273,
+			"end": 27.373
+		},
+		{
+			"word": "tools",
+			"start": 27.373,
+			"end": 27.773
+		},
+		{
+			"word": "the",
+			"start": 27.773,
+			"end": 27.898
+		},
+		{
+			"word": "agent",
+			"start": 27.898,
+			"end": 28.235
+		},
+		{
+			"word": "had,",
+			"start": 28.235,
+			"end": 28.935
+		},
+		{
+			"word": "the",
+			"start": 28.935,
+			"end": 29.085
+		},
+		{
+			"word": "same",
+			"start": 29.085,
+			"end": 29.398
+		},
+		{
+			"word": "one",
+			"start": 29.398,
+			"end": 29.598
+		},
+		{
+			"word": "passed",
+			"start": 29.598,
+			"end": 29.985
+		},
+		{
+			"word": "to",
+			"start": 29.985,
+			"end": 30.073
+		},
+		{
+			"word": "the",
+			"start": 30.073,
+			"end": 30.16
+		},
+		{
+			"word": "model",
+			"start": 30.16,
+			"end": 30.535
+		},
+		{
+			"word": "during",
+			"start": 30.535,
+			"end": 30.748
+		},
+		{
+			"word": "the",
+			"start": 30.748,
+			"end": 30.835
+		},
+		{
+			"word": "run.",
+			"start": 30.835,
+			"end": 31.585
+		},
+		{
+			"word": "One",
+			"start": 32.13,
+			"end": 32.355,
+			"paragraphBreak": true
+		},
+		{
+			"word": "row",
+			"start": 32.355,
+			"end": 32.568
+		},
+		{
+			"word": "of",
+			"start": 32.568,
+			"end": 32.643
+		},
+		{
+			"word": "our",
+			"start": 32.643,
+			"end": 32.78
+		},
+		{
+			"word": "dataset",
+			"start": 32.78,
+			"end": 33.255
+		},
+		{
+			"word": "looks",
+			"start": 33.255,
+			"end": 33.493
+		},
+		{
+			"word": "like",
+			"start": 33.493,
+			"end": 33.705
+		},
+		{
+			"word": "this",
+			"start": 33.705,
+			"end": 34.043
+		},
+		{
+			"word": "(shortened).",
+			"start": 34.043,
+			"end": 35.13
+		},
+		{
+			"word": "The",
+			"start": 35.13,
+			"end": 35.23
+		},
+		{
+			"word": "user",
+			"start": 35.23,
+			"end": 35.53
+		},
+		{
+			"word": "message",
+			"start": 35.53,
+			"end": 36.043
+		},
+		{
+			"word": "is",
+			"start": 36.043,
+			"end": 36.193
+		},
+		{
+			"word": "the",
+			"start": 36.193,
+			"end": 36.293
+		},
+		{
+			"word": "prompt",
+			"start": 36.293,
+			"end": 36.68
+		},
+		{
+			"word": "that",
+			"start": 36.68,
+			"end": 36.83
+		},
+		{
+			"word": "both",
+			"start": 36.83,
+			"end": 37.08
+		},
+		{
+			"word": "the",
+			"start": 37.08,
+			"end": 37.193
+		},
+		{
+			"word": "trace",
+			"start": 37.193,
+			"end": 37.568
+		},
+		{
+			"word": "script",
+			"start": 37.568,
+			"end": 38.218
+		},
+		{
+			"word": "and",
+			"start": 38.218,
+			"end": 38.443
+		},
+		{
+			"word": "the",
+			"start": 38.443,
+			"end": 38.543
+		},
+		{
+			"word": "Unit",
+			"start": 38.543,
+			"end": 38.855
+		},
+		{
+			"word": "1",
+			"start": 38.855,
+			"end": 39.055
+		},
+		{
+			"word": "evaluation",
+			"start": 39.055,
+			"end": 39.793
+		},
+		{
+			"word": "script",
+			"start": 39.793,
+			"end": 40.192
+		},
+		{
+			"word": "send:",
+			"start": 40.192,
+			"end": 41.018
+		},
+		{
+			"word": "a",
+			"start": 41.018,
+			"end": 41.155
+		},
+		{
+			"word": "short",
+			"start": 41.155,
+			"end": 41.48
+		},
+		{
+			"word": "set",
+			"start": 41.48,
+			"end": 41.643
+		},
+		{
+			"word": "of",
+			"start": 41.643,
+			"end": 41.768
+		},
+		{
+			"word": "rules,",
+			"start": 41.768,
+			"end": 42.48
+		},
+		{
+			"word": "the",
+			"start": 42.48,
+			"end": 42.593
+		},
+		{
+			"word": "task",
+			"start": 42.593,
+			"end": 43.143
+		},
+		{
+			"word": "and",
+			"start": 43.143,
+			"end": 43.317
+		},
+		{
+			"word": "one",
+			"start": 43.317,
+			"end": 43.58
+		},
+		{
+			"word": "example",
+			"start": 43.58,
+			"end": 44.08
+		},
+		{
+			"word": "test.",
+			"start": 44.08,
+			"end": 45.018
+		},
+		{
+			"word": "The",
+			"start": 45.018,
+			"end": 45.155
+		},
+		{
+			"word": "Unit",
+			"start": 45.155,
+			"end": 45.405
+		},
+		{
+			"word": "1",
+			"start": 45.405,
+			"end": 45.605
+		},
+		{
+			"word": "example",
+			"start": 45.605,
+			"end": 46.18
+		},
+		{
+			"word": "showed",
+			"start": 46.18,
+			"end": 46.505
+		},
+		{
+			"word": "only",
+			"start": 46.505,
+			"end": 46.805
+		},
+		{
+			"word": "the",
+			"start": 46.805,
+			"end": 47.33
+		},
+		{
+			"word": "task",
+			"start": 48.1,
+			"end": 48.45
+		},
+		{
+			"word": "part",
+			"start": 48.45,
+			"end": 48.688
+		},
+		{
+			"word": "of",
+			"start": 48.688,
+			"end": 48.775
+		},
+		{
+			"word": "it.",
+			"start": 48.775,
+			"end": 49.375
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-line-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "{",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-messages-1": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"messages\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": [",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-2": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        {",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-role-user-3": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "            ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"role\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"user\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-content-you-are-an-exper-4": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "            ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"content\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"You are an expert Python programmer solving a task inside a live Python session.",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "\\n\\n",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-rules-n1-use-the-tool-ru-5": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "            ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"Rules:",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "\\n",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "1. Use the tool `run_python` to write and test your code. ...",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "\\n\\n",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-task-write-a-function-to-6": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "            ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"Task: Write a function to reverse words in a given string.",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "\\n\\n",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-example-test-assert-reve-7": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "            ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "'Example test: assert reverse_words(\"python program\")==(\"program python\")",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "\\n",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "'",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-8": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        },",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-9": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        {",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-role-assistant-10": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "            ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"role\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"assistant\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-content-11": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "            ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"content\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-tool-calls-12": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "            ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"tool_calls\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": [",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-13": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "                {",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-type-function-14": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "                    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"type\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"function\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-function-15": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "                    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"function\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": {",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-name-run-python-16": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "                        ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"name\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"run_python\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ",",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-arguments-code-def-rever-17": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "                        ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"arguments\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": {",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"code\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"def reverse_words(s):",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "\\n",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "    return ",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "\\\"",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "\\\"",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": ".join(s.split()[::-1])\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "},",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-18": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "                    },",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-19": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "                }",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-20": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "            ],",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-21": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        },",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-role-tool-content-functi-22": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        {",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"role\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"tool\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ", ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"content\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"<function create_function.<locals>.new_func at 0x7fe3f80e0180>\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "},",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-more-turns-23": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "# ... more turns ...",
+									"type": "default",
+									"color": "#6A737D"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-role-assistant-content-t-24": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "        {",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"role\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"assistant\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ", ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"content\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"The function `reverse_words` has been defined correctly ...\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "},",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-25": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ],",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-tools-type-function-func-26": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "    ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"tools\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": [{",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"type\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"function\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ", ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"function\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": {",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"name\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"run_python\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ", ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"description\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"...\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ", ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\"parameters\"",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": ": {",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "...",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": "}}}],",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-27": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "}",
+									"type": "default",
+									"color": "#E1E4E8"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-line-0",
+					"auto-messages-1",
+					"auto-line-2",
+					"auto-role-user-3",
+					"auto-content-you-are-an-exper-4",
+					"auto-rules-n1-use-the-tool-ru-5",
+					"auto-task-write-a-function-to-6",
+					"auto-example-test-assert-reve-7",
+					"auto-line-8",
+					"auto-line-9",
+					"auto-role-assistant-10",
+					"auto-content-11",
+					"auto-tool-calls-12",
+					"auto-line-13",
+					"auto-type-function-14",
+					"auto-function-15",
+					"auto-name-run-python-16",
+					"auto-arguments-code-def-rever-17",
+					"auto-line-18",
+					"auto-line-19",
+					"auto-line-20",
+					"auto-line-21",
+					"auto-role-tool-content-functi-22",
+					"auto-more-turns-23",
+					"auto-role-assistant-content-t-24",
+					"auto-line-25",
+					"auto-tools-type-function-func-26",
+					"auto-line-27"
+				],
+				"state": {
+					"auto-line-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-messages-1": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-2": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-role-user-3": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-content-you-are-an-exper-4": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-rules-n1-use-the-tool-ru-5": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-task-write-a-function-to-6": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-example-test-assert-reve-7": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-8": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-9": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-role-assistant-10": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-content-11": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-tool-calls-12": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-13": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-type-function-14": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-function-15": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-name-run-python-16": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-arguments-code-def-rever-17": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-18": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-19": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-20": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-21": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-role-tool-content-functi-22": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-more-turns-23": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-role-assistant-content-t-24": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-25": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-tools-type-function-func-26": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-27": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 123
+	},
+	"groupId": "trace-datasets",
+	"groupTitle": "Trace datasets",
+	"isFirstInGroup": true,
+	"audioFile": "trace-datasets-01.a95b0173.webm"
+}

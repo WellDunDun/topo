@@ -1,3 +1,4 @@
+import { constants } from "node:fs"
 import { copyFile, mkdir } from "node:fs/promises"
 import { dirname, join, resolve } from "node:path"
 import {
@@ -10,11 +11,15 @@ import {
 import { hash, parseTranscript } from "@/lib/content/compile"
 
 const root = resolve(import.meta.dir, "../..")
-const scratch = join(root, ".authoring", "smol-course")
+const chapterFilter = process.argv[2]
+const course =
+	chapterFilter === "training-agents" || chapterFilter?.startsWith("training-agents-")
+		? "training-agents"
+		: "smol-course"
+const scratch = join(root, ".authoring", course)
 const voice = "kokoro-0.9.4-af-heart-v1"
 const emoji = /\p{RGI_Emoji}|\p{Extended_Pictographic}[\ufe0e\ufe0f]?/gv
-const chapterData = new Bun.Glob("smol-*/data.json")
-const chapterFilter = process.argv[2]
+const chapterData = new Bun.Glob(course === "training-agents" ? "training-agents-*/data.json" : "smol-*/data.json")
 const paths = Array.from(chapterData.scanSync({ cwd: join(root, "content") })).sort()
 const jobs = []
 
@@ -28,7 +33,7 @@ for (const path of paths) {
 		id: string
 		groups: { sections: { id: string; transcript: string }[] }[]
 	} = await Bun.file(join(root, "content", path)).json()
-	if (chapterFilter && chapter.id !== chapterFilter) continue
+	if (chapterFilter && chapterFilter !== course && chapter.id !== chapterFilter) continue
 
 	for (const section of chapter.groups.flatMap(({ sections }) => sections)) {
 		const phrases: { word: string }[][] = []
@@ -65,7 +70,7 @@ for (const path of paths) {
 	}
 }
 
-if (!jobs.length) throw new Error("No narrated smol-course sections matched")
+if (!jobs.length) throw new Error(`No narrated sections matched ${chapterFilter ?? course}`)
 await mkdir(scratch, { recursive: true })
 const input = join(scratch, "jobs.json")
 await Bun.write(input, JSON.stringify(jobs.map(({ sourcePhrases: _, spokenPhrases: __, ...job }) => job)))
@@ -102,7 +107,7 @@ for (const job of jobs) {
 	const audio = join(root, "assets", "audio", job.chapter, `${job.id}.webm`)
 	const timing = join(root, "public", "content", job.chapter, `${job.id}.timings.json`)
 	await mkdir(dirname(audio), { recursive: true })
-	await copyFile(job.audioPath, audio)
+	await copyFile(job.audioPath, audio, constants.COPYFILE_FICLONE)
 	await Bun.write(timing, `${JSON.stringify(makeTimingsFile(words, spans, "generated"), null, "\t")}\n`, {
 		createPath: true,
 	})

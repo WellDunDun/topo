@@ -1,0 +1,745 @@
+{
+	"wordTimings": [
+		{
+			"index": 0,
+			"word": "Trace",
+			"start": 0.325,
+			"end": 0.65
+		},
+		{
+			"index": 1,
+			"word": "datasets",
+			"start": 0.65,
+			"end": 1.525
+		},
+		{
+			"index": 2,
+			"word": "TRL's",
+			"start": 2.17,
+			"end": 2.933
+		},
+		{
+			"index": 3,
+			"word": "SFTTrainer",
+			"start": 2.933,
+			"end": 4.095
+		},
+		{
+			"index": 4,
+			"word": "trains",
+			"start": 4.095,
+			"end": 4.533
+		},
+		{
+			"index": 5,
+			"word": "on",
+			"start": 4.533,
+			"end": 4.695
+		},
+		{
+			"index": 6,
+			"word": "conversations",
+			"start": 4.695,
+			"end": 5.57
+		},
+		{
+			"index": 7,
+			"word": "in",
+			"start": 5.57,
+			"end": 5.658
+		},
+		{
+			"index": 8,
+			"word": "the",
+			"start": 5.658,
+			"end": 5.77
+		},
+		{
+			"index": 9,
+			"word": "same",
+			"start": 5.77,
+			"end": 6.12
+		},
+		{
+			"index": 10,
+			"word": "message",
+			"start": 6.12,
+			"end": 6.495
+		},
+		{
+			"index": 11,
+			"word": "format",
+			"start": 6.495,
+			"end": 7.27
+		},
+		{
+			"index": 12,
+			"word": "you",
+			"start": 7.27,
+			"end": 7.458
+		},
+		{
+			"index": 13,
+			"word": "saw",
+			"start": 7.458,
+			"end": 7.783
+		},
+		{
+			"index": 14,
+			"word": "in",
+			"start": 7.783,
+			"end": 7.92
+		},
+		{
+			"index": 15,
+			"word": "Anatomy",
+			"start": 7.92,
+			"end": 8.545
+		},
+		{
+			"index": 16,
+			"word": "of",
+			"start": 8.545,
+			"end": 8.633
+		},
+		{
+			"index": 17,
+			"word": "an",
+			"start": 8.633,
+			"end": 8.758
+		},
+		{
+			"index": 18,
+			"word": "agent",
+			"start": 8.758,
+			"end": 9.12
+		},
+		{
+			"index": 19,
+			"word": "trace.",
+			"start": 9.12,
+			"end": 10.157
+		},
+		{
+			"index": 20,
+			"word": "A",
+			"start": 10.157,
+			"end": 10.282
+		},
+		{
+			"index": 21,
+			"word": "trace",
+			"start": 10.282,
+			"end": 10.62
+		},
+		{
+			"index": 22,
+			"word": "dataset",
+			"start": 10.62,
+			"end": 11.12
+		},
+		{
+			"index": 23,
+			"word": "for",
+			"start": 11.12,
+			"end": 11.233
+		},
+		{
+			"index": 24,
+			"word": "an",
+			"start": 11.233,
+			"end": 11.358
+		},
+		{
+			"index": 25,
+			"word": "agent",
+			"start": 11.358,
+			"end": 11.745
+		},
+		{
+			"index": 26,
+			"word": "needs",
+			"start": 11.745,
+			"end": 12.083
+		},
+		{
+			"index": 27,
+			"word": "two",
+			"start": 12.083,
+			"end": 12.295
+		},
+		{
+			"index": 28,
+			"word": "columns",
+			"start": 12.295,
+			"end": 13.02
+		},
+		{
+			"index": 29,
+			"word": "(ours",
+			"start": 13.02,
+			"end": 13.72
+		},
+		{
+			"index": 30,
+			"word": "also",
+			"start": 13.72,
+			"end": 14.157
+		},
+		{
+			"index": 31,
+			"word": "keeps",
+			"start": 14.157,
+			"end": 14.433
+		},
+		{
+			"index": 32,
+			"word": "a",
+			"start": 14.433,
+			"end": 14.495
+		},
+		{
+			"index": 33,
+			"word": "task_id",
+			"start": 14.495,
+			"end": 15.433
+		},
+		{
+			"index": 34,
+			"word": "):",
+			"start": 15.433,
+			"end": 15.52
+		},
+		{
+			"index": 35,
+			"word": "messages:",
+			"start": 16.04,
+			"end": 16.94
+		},
+		{
+			"index": 36,
+			"word": "the",
+			"start": 16.94,
+			"end": 17.04
+		},
+		{
+			"index": 37,
+			"word": "conversation,",
+			"start": 17.04,
+			"end": 18.04
+		},
+		{
+			"index": 38,
+			"word": "with",
+			"start": 18.04,
+			"end": 18.228
+		},
+		{
+			"index": 39,
+			"word": "user,",
+			"start": 18.228,
+			"end": 18.865
+		},
+		{
+			"index": 40,
+			"word": "assistant",
+			"start": 18.865,
+			"end": 19.528
+		},
+		{
+			"index": 41,
+			"word": "and",
+			"start": 19.528,
+			"end": 19.678
+		},
+		{
+			"index": 42,
+			"word": "tool",
+			"start": 19.678,
+			"end": 19.965
+		},
+		{
+			"index": 43,
+			"word": "messages.",
+			"start": 19.965,
+			"end": 21.128
+		},
+		{
+			"index": 44,
+			"word": "Assistant",
+			"start": 21.128,
+			"end": 21.59
+		},
+		{
+			"index": 45,
+			"word": "messages",
+			"start": 21.59,
+			"end": 22.14
+		},
+		{
+			"index": 46,
+			"word": "that",
+			"start": 22.14,
+			"end": 22.29
+		},
+		{
+			"index": 47,
+			"word": "call",
+			"start": 22.29,
+			"end": 22.503
+		},
+		{
+			"index": 48,
+			"word": "a",
+			"start": 22.503,
+			"end": 22.603
+		},
+		{
+			"index": 49,
+			"word": "tool",
+			"start": 22.603,
+			"end": 22.99
+		},
+		{
+			"index": 50,
+			"word": "have",
+			"start": 22.99,
+			"end": 23.153
+		},
+		{
+			"index": 51,
+			"word": "a",
+			"start": 23.153,
+			"end": 23.228
+		},
+		{
+			"index": 52,
+			"word": "tool_calls",
+			"start": 23.228,
+			"end": 23.84
+		},
+		{
+			"index": 53,
+			"word": "field.",
+			"start": 23.84,
+			"end": 24.615
+		},
+		{
+			"index": 54,
+			"word": "tools:",
+			"start": 25.11,
+			"end": 25.86
+		},
+		{
+			"index": 55,
+			"word": "the",
+			"start": 25.86,
+			"end": 25.998
+		},
+		{
+			"index": 56,
+			"word": "JSON",
+			"start": 25.998,
+			"end": 26.773
+		},
+		{
+			"index": 57,
+			"word": "schema",
+			"start": 26.773,
+			"end": 27.185
+		},
+		{
+			"index": 58,
+			"word": "of",
+			"start": 27.185,
+			"end": 27.273
+		},
+		{
+			"index": 59,
+			"word": "the",
+			"start": 27.273,
+			"end": 27.373
+		},
+		{
+			"index": 60,
+			"word": "tools",
+			"start": 27.373,
+			"end": 27.773
+		},
+		{
+			"index": 61,
+			"word": "the",
+			"start": 27.773,
+			"end": 27.898
+		},
+		{
+			"index": 62,
+			"word": "agent",
+			"start": 27.898,
+			"end": 28.235
+		},
+		{
+			"index": 63,
+			"word": "had,",
+			"start": 28.235,
+			"end": 28.935
+		},
+		{
+			"index": 64,
+			"word": "the",
+			"start": 28.935,
+			"end": 29.085
+		},
+		{
+			"index": 65,
+			"word": "same",
+			"start": 29.085,
+			"end": 29.398
+		},
+		{
+			"index": 66,
+			"word": "one",
+			"start": 29.398,
+			"end": 29.598
+		},
+		{
+			"index": 67,
+			"word": "passed",
+			"start": 29.598,
+			"end": 29.985
+		},
+		{
+			"index": 68,
+			"word": "to",
+			"start": 29.985,
+			"end": 30.073
+		},
+		{
+			"index": 69,
+			"word": "the",
+			"start": 30.073,
+			"end": 30.16
+		},
+		{
+			"index": 70,
+			"word": "model",
+			"start": 30.16,
+			"end": 30.535
+		},
+		{
+			"index": 71,
+			"word": "during",
+			"start": 30.535,
+			"end": 30.748
+		},
+		{
+			"index": 72,
+			"word": "the",
+			"start": 30.748,
+			"end": 30.835
+		},
+		{
+			"index": 73,
+			"word": "run.",
+			"start": 30.835,
+			"end": 31.585
+		},
+		{
+			"index": 74,
+			"word": "One",
+			"start": 32.13,
+			"end": 32.355
+		},
+		{
+			"index": 75,
+			"word": "row",
+			"start": 32.355,
+			"end": 32.568
+		},
+		{
+			"index": 76,
+			"word": "of",
+			"start": 32.568,
+			"end": 32.643
+		},
+		{
+			"index": 77,
+			"word": "our",
+			"start": 32.643,
+			"end": 32.78
+		},
+		{
+			"index": 78,
+			"word": "dataset",
+			"start": 32.78,
+			"end": 33.255
+		},
+		{
+			"index": 79,
+			"word": "looks",
+			"start": 33.255,
+			"end": 33.493
+		},
+		{
+			"index": 80,
+			"word": "like",
+			"start": 33.493,
+			"end": 33.705
+		},
+		{
+			"index": 81,
+			"word": "this",
+			"start": 33.705,
+			"end": 34.043
+		},
+		{
+			"index": 82,
+			"word": "(shortened).",
+			"start": 34.043,
+			"end": 35.13
+		},
+		{
+			"index": 83,
+			"word": "The",
+			"start": 35.13,
+			"end": 35.23
+		},
+		{
+			"index": 84,
+			"word": "user",
+			"start": 35.23,
+			"end": 35.53
+		},
+		{
+			"index": 85,
+			"word": "message",
+			"start": 35.53,
+			"end": 36.043
+		},
+		{
+			"index": 86,
+			"word": "is",
+			"start": 36.043,
+			"end": 36.193
+		},
+		{
+			"index": 87,
+			"word": "the",
+			"start": 36.193,
+			"end": 36.293
+		},
+		{
+			"index": 88,
+			"word": "prompt",
+			"start": 36.293,
+			"end": 36.68
+		},
+		{
+			"index": 89,
+			"word": "that",
+			"start": 36.68,
+			"end": 36.83
+		},
+		{
+			"index": 90,
+			"word": "both",
+			"start": 36.83,
+			"end": 37.08
+		},
+		{
+			"index": 91,
+			"word": "the",
+			"start": 37.08,
+			"end": 37.193
+		},
+		{
+			"index": 92,
+			"word": "trace",
+			"start": 37.193,
+			"end": 37.568
+		},
+		{
+			"index": 93,
+			"word": "script",
+			"start": 37.568,
+			"end": 38.218
+		},
+		{
+			"index": 94,
+			"word": "and",
+			"start": 38.218,
+			"end": 38.443
+		},
+		{
+			"index": 95,
+			"word": "the",
+			"start": 38.443,
+			"end": 38.543
+		},
+		{
+			"index": 96,
+			"word": "Unit",
+			"start": 38.543,
+			"end": 38.855
+		},
+		{
+			"index": 97,
+			"word": "1",
+			"start": 38.855,
+			"end": 39.055
+		},
+		{
+			"index": 98,
+			"word": "evaluation",
+			"start": 39.055,
+			"end": 39.793
+		},
+		{
+			"index": 99,
+			"word": "script",
+			"start": 39.793,
+			"end": 40.192
+		},
+		{
+			"index": 100,
+			"word": "send:",
+			"start": 40.192,
+			"end": 41.018
+		},
+		{
+			"index": 101,
+			"word": "a",
+			"start": 41.018,
+			"end": 41.155
+		},
+		{
+			"index": 102,
+			"word": "short",
+			"start": 41.155,
+			"end": 41.48
+		},
+		{
+			"index": 103,
+			"word": "set",
+			"start": 41.48,
+			"end": 41.643
+		},
+		{
+			"index": 104,
+			"word": "of",
+			"start": 41.643,
+			"end": 41.768
+		},
+		{
+			"index": 105,
+			"word": "rules,",
+			"start": 41.768,
+			"end": 42.48
+		},
+		{
+			"index": 106,
+			"word": "the",
+			"start": 42.48,
+			"end": 42.593
+		},
+		{
+			"index": 107,
+			"word": "task",
+			"start": 42.593,
+			"end": 43.143
+		},
+		{
+			"index": 108,
+			"word": "and",
+			"start": 43.143,
+			"end": 43.317
+		},
+		{
+			"index": 109,
+			"word": "one",
+			"start": 43.317,
+			"end": 43.58
+		},
+		{
+			"index": 110,
+			"word": "example",
+			"start": 43.58,
+			"end": 44.08
+		},
+		{
+			"index": 111,
+			"word": "test.",
+			"start": 44.08,
+			"end": 45.018
+		},
+		{
+			"index": 112,
+			"word": "The",
+			"start": 45.018,
+			"end": 45.155
+		},
+		{
+			"index": 113,
+			"word": "Unit",
+			"start": 45.155,
+			"end": 45.405
+		},
+		{
+			"index": 114,
+			"word": "1",
+			"start": 45.405,
+			"end": 45.605
+		},
+		{
+			"index": 115,
+			"word": "example",
+			"start": 45.605,
+			"end": 46.18
+		},
+		{
+			"index": 116,
+			"word": "showed",
+			"start": 46.18,
+			"end": 46.505
+		},
+		{
+			"index": 117,
+			"word": "only",
+			"start": 46.505,
+			"end": 46.805
+		},
+		{
+			"index": 118,
+			"word": "the",
+			"start": 46.805,
+			"end": 47.33
+		},
+		{
+			"index": 119,
+			"word": "task",
+			"start": 48.1,
+			"end": 48.45
+		},
+		{
+			"index": 120,
+			"word": "part",
+			"start": 48.45,
+			"end": 48.688
+		},
+		{
+			"index": 121,
+			"word": "of",
+			"start": 48.688,
+			"end": 48.775
+		},
+		{
+			"index": 122,
+			"word": "it.",
+			"start": 48.775,
+			"end": 49.375
+		}
+	],
+	"textHash": "c5b46bdbba62c7bf",
+	"wordCount": 123,
+	"source": "generated"
+}

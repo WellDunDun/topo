@@ -1,0 +1,857 @@
+{
+	"id": "hands-on-sft-on-agent-traces-02",
+	"title": "Run it",
+	"text": "This job takes a while. To get your terminal back, add --detach after run and follow the logs with hf jobs logs -f <job_id>, as in Unit 1. It takes about 20 minutes on an H200 ( h200, $5 per hour), so around $1.70. The teacher needs a big GPU to fit, which is why this step is the most expensive one. When it finishes, train the student on the traces:",
+	"code": "hf jobs uv run \\\n  --flavor a100-large \\\n  --timeout 1h \\\n  -s HF_TOKEN \\\n  scripts/unit2/train_sft.py \\\n  --dataset <you>/mbpp-teacher-traces \\\n  --push-to <you>/qwen3-1.7b-sft \\\n  --trackio-space-id <you>/training-agents-course-trackio",
+	"resources": [
+		{
+			"label": "Unit 1",
+			"url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit1/hands-on.mdx"
+		}
+	],
+	"contentHash": "67e36c6fff388e6e",
+	"wordTimings": [
+		{
+			"word": "This",
+			"start": 0.275,
+			"end": 0.513
+		},
+		{
+			"word": "job",
+			"start": 0.513,
+			"end": 0.85
+		},
+		{
+			"word": "takes",
+			"start": 0.85,
+			"end": 1.088
+		},
+		{
+			"word": "a",
+			"start": 1.088,
+			"end": 1.15
+		},
+		{
+			"word": "while.",
+			"start": 1.15,
+			"end": 1.963
+		},
+		{
+			"word": "To",
+			"start": 1.963,
+			"end": 2.075
+		},
+		{
+			"word": "get",
+			"start": 2.075,
+			"end": 2.238
+		},
+		{
+			"word": "your",
+			"start": 2.238,
+			"end": 2.35
+		},
+		{
+			"word": "terminal",
+			"start": 2.35,
+			"end": 2.725
+		},
+		{
+			"word": "back,",
+			"start": 2.725,
+			"end": 3.388
+		},
+		{
+			"word": "add",
+			"start": 3.388,
+			"end": 3.6,
+			"suffix": ""
+		},
+		{
+			"word": "--detach",
+			"start": 3.6,
+			"end": 4.075,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "after",
+			"start": 4.075,
+			"end": 4.375
+		},
+		{
+			"word": "run",
+			"start": 4.375,
+			"end": 4.7,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "and",
+			"start": 4.7,
+			"end": 4.838
+		},
+		{
+			"word": "follow",
+			"start": 4.838,
+			"end": 5.175
+		},
+		{
+			"word": "the",
+			"start": 5.175,
+			"end": 5.3
+		},
+		{
+			"word": "logs",
+			"start": 5.3,
+			"end": 5.738
+		},
+		{
+			"word": "with",
+			"start": 5.738,
+			"end": 5.913
+		},
+		{
+			"word": "hf jobs logs -f <job_id>,",
+			"start": 5.913,
+			"end": 8.65,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "as",
+			"start": 8.65,
+			"end": 8.875
+		},
+		{
+			"word": "in",
+			"start": 8.875,
+			"end": 9
+		},
+		{
+			"word": "Unit",
+			"start": 9,
+			"end": 9.25
+		},
+		{
+			"word": "1.",
+			"start": 9.25,
+			"end": 9.95
+		},
+		{
+			"word": "It",
+			"start": 10.42,
+			"end": 10.545,
+			"paragraphBreak": true
+		},
+		{
+			"word": "takes",
+			"start": 10.545,
+			"end": 10.783
+		},
+		{
+			"word": "about",
+			"start": 10.783,
+			"end": 11.058
+		},
+		{
+			"word": "20",
+			"start": 11.058,
+			"end": 11.395
+		},
+		{
+			"word": "minutes",
+			"start": 11.395,
+			"end": 11.683
+		},
+		{
+			"word": "on",
+			"start": 11.683,
+			"end": 11.783
+		},
+		{
+			"word": "an",
+			"start": 11.783,
+			"end": 11.908
+		},
+		{
+			"word": "H200",
+			"start": 11.908,
+			"end": 13.157
+		},
+		{
+			"word": "(",
+			"start": 13.157,
+			"end": 13.245
+		},
+		{
+			"word": "h200,",
+			"start": 13.245,
+			"end": 14.407,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "$5",
+			"start": 14.407,
+			"end": 15.17
+		},
+		{
+			"word": "per",
+			"start": 15.17,
+			"end": 15.295
+		},
+		{
+			"word": "hour),",
+			"start": 15.295,
+			"end": 16.083
+		},
+		{
+			"word": "so",
+			"start": 16.083,
+			"end": 16.383
+		},
+		{
+			"word": "around",
+			"start": 16.383,
+			"end": 16.72
+		},
+		{
+			"word": "$1.70.",
+			"start": 16.72,
+			"end": 18.908
+		},
+		{
+			"word": "The",
+			"start": 18.908,
+			"end": 19.045
+		},
+		{
+			"word": "teacher",
+			"start": 19.045,
+			"end": 19.47
+		},
+		{
+			"word": "needs",
+			"start": 19.47,
+			"end": 19.708
+		},
+		{
+			"word": "a",
+			"start": 19.708,
+			"end": 19.82
+		},
+		{
+			"word": "big",
+			"start": 19.82,
+			"end": 20.133
+		},
+		{
+			"word": "GPU",
+			"start": 20.133,
+			"end": 20.72
+		},
+		{
+			"word": "to",
+			"start": 20.72,
+			"end": 20.87
+		},
+		{
+			"word": "fit,",
+			"start": 20.87,
+			"end": 21.545
+		},
+		{
+			"word": "which",
+			"start": 21.545,
+			"end": 21.745
+		},
+		{
+			"word": "is",
+			"start": 21.745,
+			"end": 21.895
+		},
+		{
+			"word": "why",
+			"start": 21.895,
+			"end": 22.12
+		},
+		{
+			"word": "this",
+			"start": 22.12,
+			"end": 22.295
+		},
+		{
+			"word": "step",
+			"start": 22.295,
+			"end": 22.645
+		},
+		{
+			"word": "is",
+			"start": 22.645,
+			"end": 22.795
+		},
+		{
+			"word": "the",
+			"start": 22.795,
+			"end": 22.895
+		},
+		{
+			"word": "most",
+			"start": 22.895,
+			"end": 23.17
+		},
+		{
+			"word": "expensive",
+			"start": 23.17,
+			"end": 23.82
+		},
+		{
+			"word": "one.",
+			"start": 23.82,
+			"end": 24.52
+		},
+		{
+			"word": "When",
+			"start": 24.99,
+			"end": 25.103,
+			"paragraphBreak": true
+		},
+		{
+			"word": "it",
+			"start": 25.103,
+			"end": 25.19
+		},
+		{
+			"word": "finishes,",
+			"start": 25.19,
+			"end": 25.903
+		},
+		{
+			"word": "train",
+			"start": 25.903,
+			"end": 26.178
+		},
+		{
+			"word": "the",
+			"start": 26.178,
+			"end": 26.265
+		},
+		{
+			"word": "student",
+			"start": 26.265,
+			"end": 26.603
+		},
+		{
+			"word": "on",
+			"start": 26.603,
+			"end": 26.702
+		},
+		{
+			"word": "the",
+			"start": 26.702,
+			"end": 26.79
+		},
+		{
+			"word": "traces:",
+			"start": 26.79,
+			"end": 27.765
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-hf-jobs-uv-run-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "hf",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "jobs",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "uv",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "run",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\\",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-flavor-a100-large-1": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "  ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--flavor",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "a100-large",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\\",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-timeout-1h-2": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "  ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--timeout",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "1h",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\\",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-s-hf-token-3": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "  ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "-s",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "HF_TOKEN",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\\",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-scripts-unit2-train-sft--4": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "  ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "scripts/unit2/train_sft.py",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\\",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-dataset-you-mbpp-teacher-5": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "  ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--dataset",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "<",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "yo",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "u",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": ">",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "/mbpp-teacher-traces",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\\",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-push-to-you-qwen3-1-7b-s-6": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "  ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--push-to",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "<",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "yo",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "u",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": ">",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "/qwen3-1.7b-sft",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\\",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-trackio-space-id-you-tra-7": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "  ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--trackio-space-id",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "<",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "yo",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "u",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": ">",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "/training-agents-course-trackio",
+									"type": "default",
+									"color": "#9ECBFF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-hf-jobs-uv-run-0",
+					"auto-flavor-a100-large-1",
+					"auto-timeout-1h-2",
+					"auto-s-hf-token-3",
+					"auto-scripts-unit2-train-sft--4",
+					"auto-dataset-you-mbpp-teacher-5",
+					"auto-push-to-you-qwen3-1-7b-s-6",
+					"auto-trackio-space-id-you-tra-7"
+				],
+				"state": {
+					"auto-hf-jobs-uv-run-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-flavor-a100-large-1": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-timeout-1h-2": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-s-hf-token-3": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-scripts-unit2-train-sft--4": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-dataset-you-mbpp-teacher-5": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-push-to-you-qwen3-1-7b-s-6": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-trackio-space-id-you-tra-7": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 67
+	},
+	"groupId": "hands-on-sft-on-agent-traces",
+	"groupTitle": "Hands-on: SFT on agent traces",
+	"isFirstInGroup": false,
+	"audioFile": "hands-on-sft-on-agent-traces-02.ed64aeba.webm"
+}

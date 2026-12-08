@@ -1,0 +1,1224 @@
+{
+	"id": "from-responses-to-trajectories-02",
+	"title": "What changes with an agent",
+	"text": "What changes with an agent A chat model asked to write a function answers once, and that answer is the whole training example. An agent works in a loop instead: The model reads the task and writes a turn. A turn can hold text and one or more tool calls. Here it calls run_python with a first version of the function. The tool runs the code and sends back the output, or the error. The model reads the result and decides what to do next. It can fix the code, test another case, or stop. The loop repeats until the model answers without calling a tool, or until it reaches a turn limit. Here's an illustrative example on an MBPP problem. The model's first attempt fails, and it fixes it on the second turn (the error message is shortened):",
+	"code": "Task      Write a python function to identify non-prime numbers.\n          Example test: assert is_not_prime(2) == False\n\nModel     calls run_python:\n              def is_not_prime(n):\n                  for i in range(2, int(math.sqrt(n)) + 1):\n                      if n % i == 0:\n                          return True\n                  return False\n              print(is_not_prime(2), is_not_prime(10))\n\nTool      NameError: name 'math' is not defined\n\nModel     calls run_python:\n              import math\n              print(is_not_prime(2), is_not_prime(10))\n\nTool      False True\n\nModel     The function is defined and works on the examples.",
+	"contentHash": "6100946f1f4bbdb5",
+	"wordTimings": [
+		{
+			"word": "What",
+			"start": 0.275,
+			"end": 0.438,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "changes",
+			"start": 0.438,
+			"end": 0.888,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "with",
+			"start": 0.888,
+			"end": 1.013,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "an",
+			"start": 1.013,
+			"end": 1.138,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "agent",
+			"start": 1.138,
+			"end": 1.8,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "A",
+			"start": 2.42,
+			"end": 2.508,
+			"paragraphBreak": true
+		},
+		{
+			"word": "chat",
+			"start": 2.508,
+			"end": 2.845
+		},
+		{
+			"word": "model",
+			"start": 2.845,
+			"end": 3.282
+		},
+		{
+			"word": "asked",
+			"start": 3.282,
+			"end": 3.583
+		},
+		{
+			"word": "to",
+			"start": 3.583,
+			"end": 3.695
+		},
+		{
+			"word": "write",
+			"start": 3.695,
+			"end": 3.907
+		},
+		{
+			"word": "a",
+			"start": 3.907,
+			"end": 3.983
+		},
+		{
+			"word": "function",
+			"start": 3.983,
+			"end": 4.445
+		},
+		{
+			"word": "answers",
+			"start": 4.445,
+			"end": 4.87
+		},
+		{
+			"word": "once,",
+			"start": 4.87,
+			"end": 5.57
+		},
+		{
+			"word": "and",
+			"start": 5.57,
+			"end": 5.695
+		},
+		{
+			"word": "that",
+			"start": 5.695,
+			"end": 5.945
+		},
+		{
+			"word": "answer",
+			"start": 5.945,
+			"end": 6.458
+		},
+		{
+			"word": "is",
+			"start": 6.458,
+			"end": 6.62
+		},
+		{
+			"word": "the",
+			"start": 6.62,
+			"end": 6.758
+		},
+		{
+			"word": "whole",
+			"start": 6.758,
+			"end": 7.083
+		},
+		{
+			"word": "training",
+			"start": 7.083,
+			"end": 7.47
+		},
+		{
+			"word": "example.",
+			"start": 7.47,
+			"end": 8.508
+		},
+		{
+			"word": "An",
+			"start": 8.508,
+			"end": 8.683
+		},
+		{
+			"word": "agent",
+			"start": 8.683,
+			"end": 9.095
+		},
+		{
+			"word": "works",
+			"start": 9.095,
+			"end": 9.383
+		},
+		{
+			"word": "in",
+			"start": 9.383,
+			"end": 9.458
+		},
+		{
+			"word": "a",
+			"start": 9.458,
+			"end": 9.545
+		},
+		{
+			"word": "loop",
+			"start": 9.545,
+			"end": 9.795
+		},
+		{
+			"word": "instead:",
+			"start": 9.795,
+			"end": 10.77
+		},
+		{
+			"word": "The",
+			"start": 11.24,
+			"end": 11.34,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "model",
+			"start": 11.34,
+			"end": 11.715
+		},
+		{
+			"word": "reads",
+			"start": 11.715,
+			"end": 12.04
+		},
+		{
+			"word": "the",
+			"start": 12.04,
+			"end": 12.153
+		},
+		{
+			"word": "task",
+			"start": 12.153,
+			"end": 12.79
+		},
+		{
+			"word": "and",
+			"start": 12.79,
+			"end": 12.94
+		},
+		{
+			"word": "writes",
+			"start": 12.94,
+			"end": 13.203
+		},
+		{
+			"word": "a",
+			"start": 13.203,
+			"end": 13.265
+		},
+		{
+			"word": "turn.",
+			"start": 13.265,
+			"end": 14.153
+		},
+		{
+			"word": "A",
+			"start": 14.153,
+			"end": 14.278
+		},
+		{
+			"word": "turn",
+			"start": 14.278,
+			"end": 14.615
+		},
+		{
+			"word": "can",
+			"start": 14.615,
+			"end": 14.74
+		},
+		{
+			"word": "hold",
+			"start": 14.74,
+			"end": 15.028
+		},
+		{
+			"word": "text",
+			"start": 15.028,
+			"end": 15.578
+		},
+		{
+			"word": "and",
+			"start": 15.578,
+			"end": 15.753
+		},
+		{
+			"word": "one",
+			"start": 15.753,
+			"end": 16.153
+		},
+		{
+			"word": "or",
+			"start": 16.153,
+			"end": 16.29
+		},
+		{
+			"word": "more",
+			"start": 16.29,
+			"end": 16.528
+		},
+		{
+			"word": "tool",
+			"start": 16.528,
+			"end": 16.815
+		},
+		{
+			"word": "calls.",
+			"start": 16.815,
+			"end": 17.728
+		},
+		{
+			"word": "Here",
+			"start": 17.728,
+			"end": 17.953
+		},
+		{
+			"word": "it",
+			"start": 17.953,
+			"end": 18.04
+		},
+		{
+			"word": "calls",
+			"start": 18.04,
+			"end": 18.328
+		},
+		{
+			"word": "run_python",
+			"start": 18.328,
+			"end": 19.165,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "with",
+			"start": 19.165,
+			"end": 19.303
+		},
+		{
+			"word": "a",
+			"start": 19.303,
+			"end": 19.403
+		},
+		{
+			"word": "first",
+			"start": 19.403,
+			"end": 19.715
+		},
+		{
+			"word": "version",
+			"start": 19.715,
+			"end": 20.053
+		},
+		{
+			"word": "of",
+			"start": 20.053,
+			"end": 20.127
+		},
+		{
+			"word": "the",
+			"start": 20.127,
+			"end": 20.215
+		},
+		{
+			"word": "function.",
+			"start": 20.215,
+			"end": 21.14
+		},
+		{
+			"word": "The",
+			"start": 21.61,
+			"end": 21.723,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "tool",
+			"start": 21.723,
+			"end": 22.01
+		},
+		{
+			"word": "runs",
+			"start": 22.01,
+			"end": 22.273
+		},
+		{
+			"word": "the",
+			"start": 22.273,
+			"end": 22.36
+		},
+		{
+			"word": "code",
+			"start": 22.36,
+			"end": 22.848
+		},
+		{
+			"word": "and",
+			"start": 22.848,
+			"end": 22.985
+		},
+		{
+			"word": "sends",
+			"start": 22.985,
+			"end": 23.235
+		},
+		{
+			"word": "back",
+			"start": 23.235,
+			"end": 23.498
+		},
+		{
+			"word": "the",
+			"start": 23.498,
+			"end": 23.61
+		},
+		{
+			"word": "output,",
+			"start": 23.61,
+			"end": 24.31
+		},
+		{
+			"word": "or",
+			"start": 24.31,
+			"end": 24.423
+		},
+		{
+			"word": "the",
+			"start": 24.423,
+			"end": 24.56
+		},
+		{
+			"word": "error.",
+			"start": 24.56,
+			"end": 25.335
+		},
+		{
+			"word": "The",
+			"start": 25.83,
+			"end": 25.93,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "model",
+			"start": 25.93,
+			"end": 26.305
+		},
+		{
+			"word": "reads",
+			"start": 26.305,
+			"end": 26.655
+		},
+		{
+			"word": "the",
+			"start": 26.655,
+			"end": 26.755
+		},
+		{
+			"word": "result",
+			"start": 26.755,
+			"end": 27.293
+		},
+		{
+			"word": "and",
+			"start": 27.293,
+			"end": 27.418
+		},
+		{
+			"word": "decides",
+			"start": 27.418,
+			"end": 27.893
+		},
+		{
+			"word": "what",
+			"start": 27.893,
+			"end": 28.03
+		},
+		{
+			"word": "to",
+			"start": 28.03,
+			"end": 28.13
+		},
+		{
+			"word": "do",
+			"start": 28.13,
+			"end": 28.305
+		},
+		{
+			"word": "next.",
+			"start": 28.305,
+			"end": 29.23
+		},
+		{
+			"word": "It",
+			"start": 29.23,
+			"end": 29.368
+		},
+		{
+			"word": "can",
+			"start": 29.368,
+			"end": 29.518
+		},
+		{
+			"word": "fix",
+			"start": 29.518,
+			"end": 29.78
+		},
+		{
+			"word": "the",
+			"start": 29.78,
+			"end": 29.88
+		},
+		{
+			"word": "code,",
+			"start": 29.88,
+			"end": 30.568
+		},
+		{
+			"word": "test",
+			"start": 30.568,
+			"end": 30.843
+		},
+		{
+			"word": "another",
+			"start": 30.843,
+			"end": 31.18
+		},
+		{
+			"word": "case,",
+			"start": 31.18,
+			"end": 31.605
+		},
+		{
+			"word": "or",
+			"start": 31.605,
+			"end": 31.768
+		},
+		{
+			"word": "stop.",
+			"start": 31.768,
+			"end": 32.58
+		},
+		{
+			"word": "The",
+			"start": 33.075,
+			"end": 33.188,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "loop",
+			"start": 33.188,
+			"end": 33.45
+		},
+		{
+			"word": "repeats",
+			"start": 33.45,
+			"end": 34.1
+		},
+		{
+			"word": "until",
+			"start": 34.1,
+			"end": 34.338
+		},
+		{
+			"word": "the",
+			"start": 34.338,
+			"end": 34.425
+		},
+		{
+			"word": "model",
+			"start": 34.425,
+			"end": 34.8
+		},
+		{
+			"word": "answers",
+			"start": 34.8,
+			"end": 35.3
+		},
+		{
+			"word": "without",
+			"start": 35.3,
+			"end": 35.65
+		},
+		{
+			"word": "calling",
+			"start": 35.65,
+			"end": 35.963
+		},
+		{
+			"word": "a",
+			"start": 35.963,
+			"end": 36.063
+		},
+		{
+			"word": "tool,",
+			"start": 36.063,
+			"end": 36.863
+		},
+		{
+			"word": "or",
+			"start": 36.863,
+			"end": 37.037
+		},
+		{
+			"word": "until",
+			"start": 37.037,
+			"end": 37.338
+		},
+		{
+			"word": "it",
+			"start": 37.338,
+			"end": 37.425
+		},
+		{
+			"word": "reaches",
+			"start": 37.425,
+			"end": 37.775
+		},
+		{
+			"word": "a",
+			"start": 37.775,
+			"end": 37.875
+		},
+		{
+			"word": "turn",
+			"start": 37.875,
+			"end": 38.175
+		},
+		{
+			"word": "limit.",
+			"start": 38.175,
+			"end": 38.95
+		},
+		{
+			"word": "Here's",
+			"start": 39.445,
+			"end": 39.77,
+			"paragraphBreak": true
+		},
+		{
+			"word": "an",
+			"start": 39.77,
+			"end": 39.87
+		},
+		{
+			"word": "illustrative",
+			"start": 39.87,
+			"end": 40.445
+		},
+		{
+			"word": "example",
+			"start": 40.445,
+			"end": 41.02
+		},
+		{
+			"word": "on",
+			"start": 41.02,
+			"end": 41.158
+		},
+		{
+			"word": "an",
+			"start": 41.158,
+			"end": 41.283
+		},
+		{
+			"word": "MBPP",
+			"start": 41.283,
+			"end": 42.07
+		},
+		{
+			"word": "problem.",
+			"start": 42.07,
+			"end": 43.108
+		},
+		{
+			"word": "The",
+			"start": 43.108,
+			"end": 43.22
+		},
+		{
+			"word": "model's",
+			"start": 43.22,
+			"end": 43.683
+		},
+		{
+			"word": "first",
+			"start": 43.683,
+			"end": 44.045
+		},
+		{
+			"word": "attempt",
+			"start": 44.045,
+			"end": 44.483
+		},
+		{
+			"word": "fails,",
+			"start": 44.483,
+			"end": 45.295
+		},
+		{
+			"word": "and",
+			"start": 45.295,
+			"end": 45.408
+		},
+		{
+			"word": "it",
+			"start": 45.408,
+			"end": 45.508
+		},
+		{
+			"word": "fixes",
+			"start": 45.508,
+			"end": 45.895
+		},
+		{
+			"word": "it",
+			"start": 45.895,
+			"end": 46.008
+		},
+		{
+			"word": "on",
+			"start": 46.008,
+			"end": 46.108
+		},
+		{
+			"word": "the",
+			"start": 46.108,
+			"end": 46.208
+		},
+		{
+			"word": "second",
+			"start": 46.208,
+			"end": 46.57
+		},
+		{
+			"word": "turn",
+			"start": 46.57,
+			"end": 47.208
+		},
+		{
+			"word": "(the",
+			"start": 47.208,
+			"end": 47.408
+		},
+		{
+			"word": "error",
+			"start": 47.408,
+			"end": 47.72
+		},
+		{
+			"word": "message",
+			"start": 47.72,
+			"end": 48.12
+		},
+		{
+			"word": "is",
+			"start": 48.12,
+			"end": 48.258
+		},
+		{
+			"word": "shortened):",
+			"start": 48.258,
+			"end": 49.095
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-task-write-a-python-func-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Task      Write a python function to identify non-prime numbers.",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-example-test-assert-is-n-1": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "          Example test: assert is_not_prime(2) == False",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-2": {
+					"parts": {
+						"auto-line-2-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-2-empty"
+					]
+				},
+				"auto-model-calls-run-python-3": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Model     calls run_python:",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-def-is-not-prime-n-4": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "              def is_not_prime(n):",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-for-i-in-range-2-int-mat-5": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "                  for i in range(2, int(math.sqrt(n)) + 1):",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-if-n-i-0-6": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "                      if n % i == 0:",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-return-true-7": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "                          return True",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-return-false-8": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "                  return False",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-print-is-not-prime-2-is--9": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "              print(is_not_prime(2), is_not_prime(10))",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-10": {
+					"parts": {
+						"auto-line-10-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-10-empty"
+					]
+				},
+				"auto-tool-nameerror-name-math-11": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Tool      NameError: name 'math' is not defined",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-12": {
+					"parts": {
+						"auto-line-12-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-12-empty"
+					]
+				},
+				"auto-model-calls-run-python-13": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Model     calls run_python:",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-import-math-14": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "              import math",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-print-is-not-prime-2-is--15": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "              print(is_not_prime(2), is_not_prime(10))",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-16": {
+					"parts": {
+						"auto-line-16-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-16-empty"
+					]
+				},
+				"auto-tool-false-true-17": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Tool      False True",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-line-18": {
+					"parts": {
+						"auto-line-18-empty": {
+							"tokens": [],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"auto-line-18-empty"
+					]
+				},
+				"auto-model-the-function-is-de-19": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Model     The function is defined and works on the examples.",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-task-write-a-python-func-0",
+					"auto-example-test-assert-is-n-1",
+					"auto-line-2",
+					"auto-model-calls-run-python-3",
+					"auto-def-is-not-prime-n-4",
+					"auto-for-i-in-range-2-int-mat-5",
+					"auto-if-n-i-0-6",
+					"auto-return-true-7",
+					"auto-return-false-8",
+					"auto-print-is-not-prime-2-is--9",
+					"auto-line-10",
+					"auto-tool-nameerror-name-math-11",
+					"auto-line-12",
+					"auto-model-calls-run-python-13",
+					"auto-import-math-14",
+					"auto-print-is-not-prime-2-is--15",
+					"auto-line-16",
+					"auto-tool-false-true-17",
+					"auto-line-18",
+					"auto-model-the-function-is-de-19"
+				],
+				"state": {
+					"auto-task-write-a-python-func-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-example-test-assert-is-n-1": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-2": {
+						"parts": {
+							"auto-line-2-empty": true
+						},
+						"entering": true
+					},
+					"auto-model-calls-run-python-3": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-def-is-not-prime-n-4": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-for-i-in-range-2-int-mat-5": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-if-n-i-0-6": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-return-true-7": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-return-false-8": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-print-is-not-prime-2-is--9": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-10": {
+						"parts": {
+							"auto-line-10-empty": true
+						},
+						"entering": true
+					},
+					"auto-tool-nameerror-name-math-11": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-12": {
+						"parts": {
+							"auto-line-12-empty": true
+						},
+						"entering": true
+					},
+					"auto-model-calls-run-python-13": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-import-math-14": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-print-is-not-prime-2-is--15": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-16": {
+						"parts": {
+							"auto-line-16-empty": true
+						},
+						"entering": true
+					},
+					"auto-tool-false-true-17": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-line-18": {
+						"parts": {
+							"auto-line-18-empty": true
+						},
+						"entering": true
+					},
+					"auto-model-the-function-is-de-19": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 139
+	},
+	"groupId": "from-responses-to-trajectories",
+	"groupTitle": "From responses to trajectories",
+	"isFirstInGroup": false,
+	"audioFile": "from-responses-to-trajectories-02.bf839de7.webm"
+}

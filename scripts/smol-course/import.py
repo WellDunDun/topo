@@ -3,8 +3,9 @@
 # dependencies = ["markdown-it-py==4.0.0", "pyyaml==6.0.3"]
 # ///
 
-"""Convert the pinned English smol-course table of contents into chapter data."""
+"""Convert a pinned English Hugging Face course into Topo chapter data."""
 
+import argparse
 import json
 import re
 from pathlib import Path
@@ -14,10 +15,10 @@ import yaml
 from markdown_it import MarkdownIt
 
 ROOT = Path(__file__).resolve().parents[2]
-SOURCE = ROOT / "sources/smol-course"
-DOCS = SOURCE / "units/en"
-REVISION = (SOURCE / "REVISION").read_text().strip()
-BLOB = f"https://github.com/huggingface/smol-course/blob/{REVISION}/"
+COURSES = {
+    "smol-course": ("smol", "smol-course", "smolChapter", "smol-course"),
+    "training-agents": ("training-agents", "training-agents-course", "trainingAgentsChapter", "training-agents-course"),
+}
 MARKDOWN = MarkdownIt("commonmark", {"html": True}).enable("table")
 LANGUAGES = {"bash": "shellscript", "sh": "shellscript", "python": "python", "xml": "xml", "json": "json", "yaml": "yaml"}
 
@@ -26,15 +27,15 @@ def slug(title):
     return re.sub(r"[^a-z0-9]+", "-", title.lower()).strip("-")
 
 
-def source_url(path):
-    return BLOB + path.relative_to(SOURCE).as_posix()
+def source_url(path, source, blob):
+    return blob + path.relative_to(source).as_posix()
 
 
-def link_url(destination, path):
+def link_url(destination, path, source, blob):
     if urlsplit(destination).scheme in {"http", "https"}:
         return destination
     if destination.startswith("#"):
-        return source_url(path) + destination
+        return source_url(path, source, blob) + destination
     relative = urlsplit(destination)
     target = path.parent / relative.path
     if not target.suffix:
@@ -42,11 +43,11 @@ def link_url(destination, path):
             if target.with_suffix(suffix).exists():
                 destination = relative._replace(path=relative.path + suffix).geturl()
                 break
-    url = urljoin(source_url(path), destination)
+    url = urljoin(source_url(path, source, blob), destination)
     return url if urlsplit(url).scheme in {"http", "https"} else None
 
 
-def adapt_embeds(markdown):
+def adapt_embeds(markdown, training_agents):
     def notebooks(match):
         links = re.findall(r'label:\s*"([^"]+)",\s*value:\s*"([^"]+)"', match[0])
         return "\n\n" + "\n".join(f"- [{label}]({url})" for label, url in links) + "\n\n"
@@ -58,12 +59,18 @@ def adapt_embeds(markdown):
 
     def embed(match):
         src = re.search(r'\bsrc="([^"]+)"', match[0])
-        return f"\n\n[Interactive example]({src[1]})\n\n" if src else ""
+        title = re.search(r'\btitle="([^"]+)"', match[0]) if training_agents else None
+        return f"\n\n[{title[1] if title else 'Interactive example'}]({src[1]})\n\n" if src else ""
 
     markdown = re.sub(r"<!--.*?-->", "", markdown, flags=re.S)
     markdown = re.sub(r"<CourseFloatingBanner\b.*?/>", notebooks, markdown, flags=re.S)
     markdown = re.sub(r"<iframe\b.*?</iframe>", embed, markdown, flags=re.S)
     markdown = re.sub(r"<img\b[^>]*>", image, markdown)
+    if training_agents:
+        # Questions stay in the transcript. The original self-check keeps its answer choices interactive.
+        markdown = re.sub(r"<Question\b.*?^\s*/>", "", markdown, flags=re.M | re.S)
+        markdown = re.sub(r"</?(?:figure|figcaption)\b[^>]*>", "\n\n", markdown)
+        markdown = re.sub(r'<hfoption id="([^"]+)">', r"\n\n**\1**\n\n", markdown)
     markdown = re.sub(r"</?(?:details|div|center|hfoptions|hfoption)(?: [^>]*)?>", "", markdown)
     markdown = re.sub(r"<summary>(.*?)</summary>", r"\n\n**\1**\n\n", markdown)
     markdown = re.sub(r"^> \[!(\w+)\]\s*$", lambda m: f"> **{m[1].title()}**\n>", markdown, flags=re.M)
@@ -98,11 +105,11 @@ def render_inline(children, add_link):
     return "".join(output).strip()
 
 
-def read_lesson(path, title, group_id):
+def read_lesson(path, title, group_id, source, blob, training_agents):
     text = path.read_text()
     fences_pattern = r"(^[ \t]*```[^\n]*\n.*?^[ \t]*```[ \t]*(?:\n|$))"
     blocks = re.split(fences_pattern, text, flags=re.M | re.S)
-    adapted = "".join(block if index % 2 else adapt_embeds(block) for index, block in enumerate(blocks))
+    adapted = "".join(block if index % 2 else adapt_embeds(block, training_agents) for index, block in enumerate(blocks))
     tokens = MARKDOWN.parse(adapted)
     parts, resources, sections = [], {}, []
     heading = title
@@ -113,7 +120,7 @@ def read_lesson(path, title, group_id):
     in_header_row = False
 
     def add_link(label, destination):
-        if destination and (url := link_url(destination, path)):
+        if destination and (url := link_url(destination, path, source, blob)):
             resources.setdefault(url, label or "Resource")
 
     def flush(code=None, language=None):
@@ -131,7 +138,7 @@ def read_lesson(path, title, group_id):
             "resources": [{"label": label, "url": url} for url, label in resources.items()],
         }
         if not sections:
-            section["resources"].insert(0, {"label": "Original lesson", "url": source_url(path)})
+            section["resources"].insert(0, {"label": "Original lesson", "url": source_url(path, source, blob)})
         if code is not None:
             section.update(code=code, codeLanguage=language or "text")
         sections.append(section)
@@ -185,10 +192,19 @@ def read_lesson(path, title, group_id):
 
 
 def main():
-    outline = yaml.safe_load((DOCS / "_toctree.yml").read_text())
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("course", nargs="?", choices=COURSES, default="smol-course")
+    course = parser.parse_args().course
+    prefix, repository, builder, module = COURSES[course]
+    source = ROOT / "sources" / course
+    docs = source / "units/en"
+    revision = (source / "REVISION").read_text().strip()
+    blob = f"https://github.com/huggingface/{repository}/blob/{revision}/"
+    training_agents = course == "training-agents"
+    outline = yaml.safe_load((docs / "_toctree.yml").read_text())
     for unit in outline:
         number, title = unit["title"].split(". ", 1)
-        chapter_id = "smol-" + slug(title)
+        chapter_id = prefix + "-" + slug(title)
         if chapter_id == "smol-model-evaluation" and all(
             lesson["title"] == "Coming soon!" for lesson in unit["sections"]
         ):
@@ -196,20 +212,26 @@ def main():
             continue
         groups = []
         for lesson in unit["sections"]:
-            stem = DOCS / lesson["local"]
+            stem = docs / lesson["local"]
             path, = stem.parent.glob(stem.name + ".md*")
             if lesson["title"] == "Coming soon!":
                 continue
             group_id = slug(lesson["title"])
-            groups.append({"id": group_id, "title": lesson["title"], "sections": read_lesson(path, lesson["title"], group_id)})
+            sections = read_lesson(path, lesson["title"], group_id, source, blob, training_agents)
+            if training_agents and stem.name == "quiz":
+                sections[0]["resources"].append({
+                    "label": "Take the interactive quiz on Hugging Face",
+                    "url": f"https://huggingface.co/learn/{repository}/{lesson['local']}",
+                })
+            groups.append({"id": group_id, "title": lesson["title"], "sections": sections})
         target = ROOT / "content" / chapter_id
         target.mkdir(parents=True, exist_ok=True)
         data = {"id": chapter_id, "title": unit["title"], "order": int(number), "comingSoon": not groups, "groups": groups}
         (target / "data.json").write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n")
         (target / "index.ts").write_text(
-            'import { smolChapter } from "../smol-course"\n'
+            f'import {{ {builder} }} from "../{module}"\n'
             'import data from "./data.json"\n\n'
-            'export default smolChapter(data)\n'
+            f'export default {builder}(data)\n'
         )
         print(f"{chapter_id}: {len(groups)} lessons, {sum(len(group['sections']) for group in groups)} sections")
 

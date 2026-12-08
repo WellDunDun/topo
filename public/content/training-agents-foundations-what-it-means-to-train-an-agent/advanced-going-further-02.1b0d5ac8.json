@@ -1,0 +1,2224 @@
+{
+	"id": "advanced-going-further-02",
+	"title": "Contamination",
+	"text": "Contamination A model is contaminated on a benchmark when the benchmark's problems, or their solutions, were part of its training data. Its score then measures memory as much as skill. MBPP was published in 2021, and its problems and solutions are on the public web, so a recent base model may well have seen them during pretraining. We can't rule that out for Qwen3-1.7B. For this course it matters less than it seems, because we compare the same model before and after our own training, and our training never trains on the test split. But it's a reason not to compare our scores with other models' scores on MBPP. Ways to reduce the problem: Check whether the evaluation problems appear in the training data you control, for example by looking for long overlapping text. Use benchmarks built to avoid it, such as ones that only include problems published after the model's training data was collected. pass@k and pass^k In the hands-on you run each problem three times ( --num-samples 3 ) and average all the scores into one number. Papers often report numbers that look at the several attempts on each problem separately instead. For these, a rollout counts as a success only if it passes every test (a score of 1.0). pass@k is the probability that at least one of k attempts solves the problem. It became common with code models: if a model gets several tries, how often does one of them work? pass@k grows with k, so a model that is right only sometimes can still score high. pass^k is the probability that all k attempts solve it. It asks whether the agent is reliable, which is what you need when an agent runs on its own many times. pass^k shrinks with k, and the gap between pass@k and pass^k tells you how inconsistent the agent is. Both are computed from n ≥ k samples per problem, not by literally running k attempts once. If c of the n samples of a problem succeed, the usual estimates for that problem are pass@k = 1 − C(n−c, k) / C(n, k) and pass^k = C(c, k) / C(n, k), where C(a, b) is the number of ways to choose b items out of a. The reported number is the average over all problems. The pass@k estimate comes from the Codex paper. Our evaluation script already runs n = 3 samples per problem, so you could compute both for k up to 3. It only prints the mean score, so you'd need to save each run's result per problem first.",
+	"code": "",
+	"resources": [
+		{
+			"label": "Codex paper",
+			"url": "https://huggingface.co/papers/2107.03374"
+		}
+	],
+	"contentHash": "5b83095e657215d6",
+	"wordTimings": [
+		{
+			"word": "Contamination",
+			"start": 0.325,
+			"end": 1.525,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "A",
+			"start": 2.195,
+			"end": 2.282,
+			"paragraphBreak": true
+		},
+		{
+			"word": "model",
+			"start": 2.282,
+			"end": 2.695
+		},
+		{
+			"word": "is",
+			"start": 2.695,
+			"end": 2.845
+		},
+		{
+			"word": "contaminated",
+			"start": 2.845,
+			"end": 3.695,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "on",
+			"start": 3.695,
+			"end": 3.833
+		},
+		{
+			"word": "a",
+			"start": 3.833,
+			"end": 3.895
+		},
+		{
+			"word": "benchmark",
+			"start": 3.895,
+			"end": 4.52
+		},
+		{
+			"word": "when",
+			"start": 4.52,
+			"end": 4.658
+		},
+		{
+			"word": "the",
+			"start": 4.658,
+			"end": 4.745
+		},
+		{
+			"word": "benchmark's",
+			"start": 4.745,
+			"end": 5.345
+		},
+		{
+			"word": "problems,",
+			"start": 5.345,
+			"end": 6.22
+		},
+		{
+			"word": "or",
+			"start": 6.22,
+			"end": 6.37
+		},
+		{
+			"word": "their",
+			"start": 6.37,
+			"end": 6.57
+		},
+		{
+			"word": "solutions,",
+			"start": 6.57,
+			"end": 7.545
+		},
+		{
+			"word": "were",
+			"start": 7.545,
+			"end": 7.695
+		},
+		{
+			"word": "part",
+			"start": 7.695,
+			"end": 7.958
+		},
+		{
+			"word": "of",
+			"start": 7.958,
+			"end": 8.032
+		},
+		{
+			"word": "its",
+			"start": 8.032,
+			"end": 8.22
+		},
+		{
+			"word": "training",
+			"start": 8.22,
+			"end": 8.62
+		},
+		{
+			"word": "data.",
+			"start": 8.62,
+			"end": 9.545
+		},
+		{
+			"word": "Its",
+			"start": 9.545,
+			"end": 9.758
+		},
+		{
+			"word": "score",
+			"start": 9.758,
+			"end": 10.145
+		},
+		{
+			"word": "then",
+			"start": 10.145,
+			"end": 10.358
+		},
+		{
+			"word": "measures",
+			"start": 10.358,
+			"end": 10.77
+		},
+		{
+			"word": "memory",
+			"start": 10.77,
+			"end": 11.295
+		},
+		{
+			"word": "as",
+			"start": 11.295,
+			"end": 11.483
+		},
+		{
+			"word": "much",
+			"start": 11.483,
+			"end": 11.745
+		},
+		{
+			"word": "as",
+			"start": 11.745,
+			"end": 11.883
+		},
+		{
+			"word": "skill.",
+			"start": 11.883,
+			"end": 12.67
+		},
+		{
+			"word": "MBPP",
+			"start": 13.19,
+			"end": 14.065,
+			"paragraphBreak": true
+		},
+		{
+			"word": "was",
+			"start": 14.065,
+			"end": 14.24
+		},
+		{
+			"word": "published",
+			"start": 14.24,
+			"end": 14.715
+		},
+		{
+			"word": "in",
+			"start": 14.715,
+			"end": 14.865
+		},
+		{
+			"word": "2021,",
+			"start": 14.865,
+			"end": 16.19
+		},
+		{
+			"word": "and",
+			"start": 16.19,
+			"end": 16.303
+		},
+		{
+			"word": "its",
+			"start": 16.303,
+			"end": 16.465
+		},
+		{
+			"word": "problems",
+			"start": 16.465,
+			"end": 16.978
+		},
+		{
+			"word": "and",
+			"start": 16.978,
+			"end": 17.09
+		},
+		{
+			"word": "solutions",
+			"start": 17.09,
+			"end": 17.803
+		},
+		{
+			"word": "are",
+			"start": 17.803,
+			"end": 17.94
+		},
+		{
+			"word": "on",
+			"start": 17.94,
+			"end": 18.053
+		},
+		{
+			"word": "the",
+			"start": 18.053,
+			"end": 18.14
+		},
+		{
+			"word": "public",
+			"start": 18.14,
+			"end": 18.54
+		},
+		{
+			"word": "web,",
+			"start": 18.54,
+			"end": 19.253
+		},
+		{
+			"word": "so",
+			"start": 19.253,
+			"end": 19.44
+		},
+		{
+			"word": "a",
+			"start": 19.44,
+			"end": 19.553
+		},
+		{
+			"word": "recent",
+			"start": 19.553,
+			"end": 20.003
+		},
+		{
+			"word": "base",
+			"start": 20.003,
+			"end": 20.365
+		},
+		{
+			"word": "model",
+			"start": 20.365,
+			"end": 20.74
+		},
+		{
+			"word": "may",
+			"start": 20.74,
+			"end": 20.915
+		},
+		{
+			"word": "well",
+			"start": 20.915,
+			"end": 21.19
+		},
+		{
+			"word": "have",
+			"start": 21.19,
+			"end": 21.378
+		},
+		{
+			"word": "seen",
+			"start": 21.378,
+			"end": 21.603
+		},
+		{
+			"word": "them",
+			"start": 21.603,
+			"end": 21.815
+		},
+		{
+			"word": "during",
+			"start": 21.815,
+			"end": 22.09
+		},
+		{
+			"word": "pretraining.",
+			"start": 22.09,
+			"end": 23.265
+		},
+		{
+			"word": "We",
+			"start": 23.265,
+			"end": 23.415
+		},
+		{
+			"word": "can't",
+			"start": 23.415,
+			"end": 23.753
+		},
+		{
+			"word": "rule",
+			"start": 23.753,
+			"end": 24.015
+		},
+		{
+			"word": "that",
+			"start": 24.015,
+			"end": 24.215
+		},
+		{
+			"word": "out",
+			"start": 24.215,
+			"end": 24.465
+		},
+		{
+			"word": "for",
+			"start": 24.465,
+			"end": 24.628
+		},
+		{
+			"word": "Qwen3-1.7B.",
+			"start": 24.628,
+			"end": 27.528
+		},
+		{
+			"word": "For",
+			"start": 27.528,
+			"end": 27.69
+		},
+		{
+			"word": "this",
+			"start": 27.69,
+			"end": 27.89
+		},
+		{
+			"word": "course",
+			"start": 27.89,
+			"end": 28.39
+		},
+		{
+			"word": "it",
+			"start": 28.39,
+			"end": 28.54
+		},
+		{
+			"word": "matters",
+			"start": 28.54,
+			"end": 28.94
+		},
+		{
+			"word": "less",
+			"start": 28.94,
+			"end": 29.215
+		},
+		{
+			"word": "than",
+			"start": 29.215,
+			"end": 29.34
+		},
+		{
+			"word": "it",
+			"start": 29.34,
+			"end": 29.49
+		},
+		{
+			"word": "seems,",
+			"start": 29.49,
+			"end": 30.39
+		},
+		{
+			"word": "because",
+			"start": 30.86,
+			"end": 31.16
+		},
+		{
+			"word": "we",
+			"start": 31.16,
+			"end": 31.31
+		},
+		{
+			"word": "compare",
+			"start": 31.31,
+			"end": 31.71
+		},
+		{
+			"word": "the",
+			"start": 31.71,
+			"end": 31.86
+		},
+		{
+			"word": "same",
+			"start": 31.86,
+			"end": 32.21
+		},
+		{
+			"word": "model",
+			"start": 32.21,
+			"end": 32.56
+		},
+		{
+			"word": "before",
+			"start": 32.56,
+			"end": 33.11
+		},
+		{
+			"word": "and",
+			"start": 33.11,
+			"end": 33.235
+		},
+		{
+			"word": "after",
+			"start": 33.235,
+			"end": 33.61
+		},
+		{
+			"word": "our",
+			"start": 33.61,
+			"end": 33.785
+		},
+		{
+			"word": "own",
+			"start": 33.785,
+			"end": 34.035
+		},
+		{
+			"word": "training,",
+			"start": 34.035,
+			"end": 34.885
+		},
+		{
+			"word": "and",
+			"start": 34.885,
+			"end": 34.998
+		},
+		{
+			"word": "our",
+			"start": 34.998,
+			"end": 35.148
+		},
+		{
+			"word": "training",
+			"start": 35.148,
+			"end": 35.71
+		},
+		{
+			"word": "never",
+			"start": 35.71,
+			"end": 36.048
+		},
+		{
+			"word": "trains",
+			"start": 36.048,
+			"end": 36.548
+		},
+		{
+			"word": "on",
+			"start": 36.548,
+			"end": 36.648
+		},
+		{
+			"word": "the",
+			"start": 36.648,
+			"end": 36.735
+		},
+		{
+			"word": "test",
+			"start": 36.735,
+			"end": 37.123
+		},
+		{
+			"word": "split.",
+			"start": 37.123,
+			"end": 38.035
+		},
+		{
+			"word": "But",
+			"start": 38.035,
+			"end": 38.173
+		},
+		{
+			"word": "it's",
+			"start": 38.173,
+			"end": 38.273
+		},
+		{
+			"word": "a",
+			"start": 38.273,
+			"end": 38.335
+		},
+		{
+			"word": "reason",
+			"start": 38.335,
+			"end": 38.735
+		},
+		{
+			"word": "not",
+			"start": 38.735,
+			"end": 38.96
+		},
+		{
+			"word": "to",
+			"start": 38.96,
+			"end": 39.06
+		},
+		{
+			"word": "compare",
+			"start": 39.06,
+			"end": 39.448
+		},
+		{
+			"word": "our",
+			"start": 39.448,
+			"end": 39.585
+		},
+		{
+			"word": "scores",
+			"start": 39.585,
+			"end": 40.035
+		},
+		{
+			"word": "with",
+			"start": 40.035,
+			"end": 40.21
+		},
+		{
+			"word": "other",
+			"start": 40.21,
+			"end": 40.46
+		},
+		{
+			"word": "models'",
+			"start": 40.46,
+			"end": 40.81
+		},
+		{
+			"word": "scores",
+			"start": 40.81,
+			"end": 41.398
+		},
+		{
+			"word": "on",
+			"start": 41.398,
+			"end": 41.648
+		},
+		{
+			"word": "MBPP.",
+			"start": 41.648,
+			"end": 43.035
+		},
+		{
+			"word": "Ways",
+			"start": 43.53,
+			"end": 43.83,
+			"paragraphBreak": true
+		},
+		{
+			"word": "to",
+			"start": 43.83,
+			"end": 43.93
+		},
+		{
+			"word": "reduce",
+			"start": 43.93,
+			"end": 44.33
+		},
+		{
+			"word": "the",
+			"start": 44.33,
+			"end": 44.43
+		},
+		{
+			"word": "problem:",
+			"start": 44.43,
+			"end": 45.305
+		},
+		{
+			"word": "Check",
+			"start": 45.825,
+			"end": 46.1,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "whether",
+			"start": 46.1,
+			"end": 46.363
+		},
+		{
+			"word": "the",
+			"start": 46.363,
+			"end": 46.475
+		},
+		{
+			"word": "evaluation",
+			"start": 46.475,
+			"end": 47.15
+		},
+		{
+			"word": "problems",
+			"start": 47.15,
+			"end": 47.7
+		},
+		{
+			"word": "appear",
+			"start": 47.7,
+			"end": 48.15
+		},
+		{
+			"word": "in",
+			"start": 48.15,
+			"end": 48.238
+		},
+		{
+			"word": "the",
+			"start": 48.238,
+			"end": 48.338
+		},
+		{
+			"word": "training",
+			"start": 48.338,
+			"end": 48.775
+		},
+		{
+			"word": "data",
+			"start": 48.775,
+			"end": 49.125
+		},
+		{
+			"word": "you",
+			"start": 49.125,
+			"end": 49.275
+		},
+		{
+			"word": "control,",
+			"start": 49.275,
+			"end": 50.225
+		},
+		{
+			"word": "for",
+			"start": 50.225,
+			"end": 50.35
+		},
+		{
+			"word": "example",
+			"start": 50.35,
+			"end": 51.088
+		},
+		{
+			"word": "by",
+			"start": 51.088,
+			"end": 51.275
+		},
+		{
+			"word": "looking",
+			"start": 51.275,
+			"end": 51.6
+		},
+		{
+			"word": "for",
+			"start": 51.6,
+			"end": 51.762
+		},
+		{
+			"word": "long",
+			"start": 51.762,
+			"end": 52.175
+		},
+		{
+			"word": "overlapping",
+			"start": 52.175,
+			"end": 52.85
+		},
+		{
+			"word": "text.",
+			"start": 52.85,
+			"end": 53.7
+		},
+		{
+			"word": "Use",
+			"start": 54.22,
+			"end": 54.483,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "benchmarks",
+			"start": 54.483,
+			"end": 55.145
+		},
+		{
+			"word": "built",
+			"start": 55.145,
+			"end": 55.42
+		},
+		{
+			"word": "to",
+			"start": 55.42,
+			"end": 55.57
+		},
+		{
+			"word": "avoid",
+			"start": 55.57,
+			"end": 55.92
+		},
+		{
+			"word": "it,",
+			"start": 55.92,
+			"end": 56.483
+		},
+		{
+			"word": "such",
+			"start": 56.483,
+			"end": 56.72
+		},
+		{
+			"word": "as",
+			"start": 56.72,
+			"end": 56.883
+		},
+		{
+			"word": "ones",
+			"start": 56.883,
+			"end": 57.295
+		},
+		{
+			"word": "that",
+			"start": 57.295,
+			"end": 57.483
+		},
+		{
+			"word": "only",
+			"start": 57.483,
+			"end": 57.845
+		},
+		{
+			"word": "include",
+			"start": 57.845,
+			"end": 58.27
+		},
+		{
+			"word": "problems",
+			"start": 58.27,
+			"end": 58.77
+		},
+		{
+			"word": "published",
+			"start": 58.77,
+			"end": 59.57
+		},
+		{
+			"word": "after",
+			"start": 59.57,
+			"end": 59.858
+		},
+		{
+			"word": "the",
+			"start": 59.858,
+			"end": 59.945
+		},
+		{
+			"word": "model's",
+			"start": 59.945,
+			"end": 60.345
+		},
+		{
+			"word": "training",
+			"start": 60.345,
+			"end": 60.72
+		},
+		{
+			"word": "data",
+			"start": 60.72,
+			"end": 61.02
+		},
+		{
+			"word": "was",
+			"start": 61.02,
+			"end": 61.195
+		},
+		{
+			"word": "collected.",
+			"start": 61.195,
+			"end": 62.17
+		},
+		{
+			"word": "pass@k",
+			"start": 62.64,
+			"end": 63.265,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "and",
+			"start": 63.265,
+			"end": 63.39,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "pass^k",
+			"start": 63.39,
+			"end": 64.165,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "In",
+			"start": 64.91,
+			"end": 64.998,
+			"paragraphBreak": true
+		},
+		{
+			"word": "the",
+			"start": 64.998,
+			"end": 65.085
+		},
+		{
+			"word": "hands-on",
+			"start": 65.085,
+			"end": 65.748
+		},
+		{
+			"word": "you",
+			"start": 65.748,
+			"end": 65.91
+		},
+		{
+			"word": "run",
+			"start": 65.91,
+			"end": 66.148
+		},
+		{
+			"word": "each",
+			"start": 66.148,
+			"end": 66.385
+		},
+		{
+			"word": "problem",
+			"start": 66.385,
+			"end": 66.848
+		},
+		{
+			"word": "three",
+			"start": 66.848,
+			"end": 67.085
+		},
+		{
+			"word": "times",
+			"start": 67.085,
+			"end": 67.76
+		},
+		{
+			"word": "(",
+			"start": 67.76,
+			"end": 67.823,
+			"suffix": ""
+		},
+		{
+			"word": "--num-samples 3",
+			"start": 67.823,
+			"end": 69.123,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": ")",
+			"start": 69.123,
+			"end": 69.21
+		},
+		{
+			"word": "and",
+			"start": 69.21,
+			"end": 69.373
+		},
+		{
+			"word": "average",
+			"start": 69.373,
+			"end": 69.823
+		},
+		{
+			"word": "all",
+			"start": 69.823,
+			"end": 70.073
+		},
+		{
+			"word": "the",
+			"start": 70.073,
+			"end": 70.173
+		},
+		{
+			"word": "scores",
+			"start": 70.173,
+			"end": 70.623
+		},
+		{
+			"word": "into",
+			"start": 70.623,
+			"end": 70.86
+		},
+		{
+			"word": "one",
+			"start": 70.86,
+			"end": 71.048
+		},
+		{
+			"word": "number.",
+			"start": 71.048,
+			"end": 71.923
+		},
+		{
+			"word": "Papers",
+			"start": 71.923,
+			"end": 72.398
+		},
+		{
+			"word": "often",
+			"start": 72.398,
+			"end": 72.785
+		},
+		{
+			"word": "report",
+			"start": 72.785,
+			"end": 73.21
+		},
+		{
+			"word": "numbers",
+			"start": 73.21,
+			"end": 73.685
+		},
+		{
+			"word": "that",
+			"start": 73.685,
+			"end": 73.835
+		},
+		{
+			"word": "look",
+			"start": 73.835,
+			"end": 73.998
+		},
+		{
+			"word": "at",
+			"start": 73.998,
+			"end": 74.073
+		},
+		{
+			"word": "the",
+			"start": 74.073,
+			"end": 74.21
+		},
+		{
+			"word": "several",
+			"start": 74.21,
+			"end": 74.585
+		},
+		{
+			"word": "attempts",
+			"start": 74.585,
+			"end": 75.023
+		},
+		{
+			"word": "on",
+			"start": 75.023,
+			"end": 75.16
+		},
+		{
+			"word": "each",
+			"start": 75.16,
+			"end": 75.385
+		},
+		{
+			"word": "problem",
+			"start": 75.385,
+			"end": 75.923
+		},
+		{
+			"word": "separately",
+			"start": 75.923,
+			"end": 76.41
+		},
+		{
+			"word": "instead.",
+			"start": 76.41,
+			"end": 77.523
+		},
+		{
+			"word": "For",
+			"start": 77.523,
+			"end": 77.71
+		},
+		{
+			"word": "these,",
+			"start": 77.71,
+			"end": 78.398
+		},
+		{
+			"word": "a",
+			"start": 78.398,
+			"end": 78.523
+		},
+		{
+			"word": "rollout",
+			"start": 78.523,
+			"end": 78.998
+		},
+		{
+			"word": "counts",
+			"start": 78.998,
+			"end": 79.76
+		},
+		{
+			"word": "as",
+			"start": 80.38,
+			"end": 80.468
+		},
+		{
+			"word": "a",
+			"start": 80.468,
+			"end": 80.53
+		},
+		{
+			"word": "success",
+			"start": 80.53,
+			"end": 81.068
+		},
+		{
+			"word": "only",
+			"start": 81.068,
+			"end": 81.38
+		},
+		{
+			"word": "if",
+			"start": 81.38,
+			"end": 81.492
+		},
+		{
+			"word": "it",
+			"start": 81.492,
+			"end": 81.58
+		},
+		{
+			"word": "passes",
+			"start": 81.58,
+			"end": 82.018
+		},
+		{
+			"word": "every",
+			"start": 82.018,
+			"end": 82.33
+		},
+		{
+			"word": "test",
+			"start": 82.33,
+			"end": 82.968
+		},
+		{
+			"word": "(a",
+			"start": 82.968,
+			"end": 83.143
+		},
+		{
+			"word": "score",
+			"start": 83.143,
+			"end": 83.443
+		},
+		{
+			"word": "of",
+			"start": 83.443,
+			"end": 83.53
+		},
+		{
+			"word": "1.0).",
+			"start": 83.53,
+			"end": 84.28
+		},
+		{
+			"word": "pass@k",
+			"start": 84.75,
+			"end": 85.45,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "is",
+			"start": 85.45,
+			"end": 85.588
+		},
+		{
+			"word": "the",
+			"start": 85.588,
+			"end": 85.675
+		},
+		{
+			"word": "probability",
+			"start": 85.675,
+			"end": 86.375
+		},
+		{
+			"word": "that",
+			"start": 86.375,
+			"end": 86.513
+		},
+		{
+			"word": "at",
+			"start": 86.513,
+			"end": 86.6,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "least",
+			"start": 86.6,
+			"end": 86.863,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "one",
+			"start": 86.863,
+			"end": 86.988,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "of",
+			"start": 86.988,
+			"end": 87.113
+		},
+		{
+			"word": "k",
+			"start": 87.113,
+			"end": 87.45
+		},
+		{
+			"word": "attempts",
+			"start": 87.45,
+			"end": 87.963
+		},
+		{
+			"word": "solves",
+			"start": 87.963,
+			"end": 88.363
+		},
+		{
+			"word": "the",
+			"start": 88.363,
+			"end": 88.45
+		},
+		{
+			"word": "problem.",
+			"start": 88.45,
+			"end": 89.4
+		},
+		{
+			"word": "It",
+			"start": 89.4,
+			"end": 89.538
+		},
+		{
+			"word": "became",
+			"start": 89.538,
+			"end": 89.913
+		},
+		{
+			"word": "common",
+			"start": 89.913,
+			"end": 90.325
+		},
+		{
+			"word": "with",
+			"start": 90.325,
+			"end": 90.513
+		},
+		{
+			"word": "code",
+			"start": 90.513,
+			"end": 90.85
+		},
+		{
+			"word": "models:",
+			"start": 90.85,
+			"end": 91.738
+		},
+		{
+			"word": "if",
+			"start": 91.738,
+			"end": 91.863
+		},
+		{
+			"word": "a",
+			"start": 91.863,
+			"end": 91.925
+		},
+		{
+			"word": "model",
+			"start": 91.925,
+			"end": 92.275
+		},
+		{
+			"word": "gets",
+			"start": 92.275,
+			"end": 92.5
+		},
+		{
+			"word": "several",
+			"start": 92.5,
+			"end": 92.85
+		},
+		{
+			"word": "tries,",
+			"start": 92.85,
+			"end": 93.638
+		},
+		{
+			"word": "how",
+			"start": 93.638,
+			"end": 93.888
+		},
+		{
+			"word": "often",
+			"start": 93.888,
+			"end": 94.275
+		},
+		{
+			"word": "does",
+			"start": 94.275,
+			"end": 94.5
+		},
+		{
+			"word": "one",
+			"start": 94.5,
+			"end": 94.638
+		},
+		{
+			"word": "of",
+			"start": 94.638,
+			"end": 94.713
+		},
+		{
+			"word": "them",
+			"start": 94.713,
+			"end": 94.85
+		},
+		{
+			"word": "work?",
+			"start": 94.85,
+			"end": 95.738
+		},
+		{
+			"word": "pass@k",
+			"start": 95.738,
+			"end": 96.538
+		},
+		{
+			"word": "grows",
+			"start": 96.538,
+			"end": 96.913
+		},
+		{
+			"word": "with",
+			"start": 96.913,
+			"end": 97.088
+		},
+		{
+			"word": "k,",
+			"start": 97.088,
+			"end": 97.763
+		},
+		{
+			"word": "so",
+			"start": 97.763,
+			"end": 97.9
+		},
+		{
+			"word": "a",
+			"start": 97.9,
+			"end": 98
+		},
+		{
+			"word": "model",
+			"start": 98,
+			"end": 98.375
+		},
+		{
+			"word": "that",
+			"start": 98.375,
+			"end": 98.5
+		},
+		{
+			"word": "is",
+			"start": 98.5,
+			"end": 98.675
+		},
+		{
+			"word": "right",
+			"start": 98.675,
+			"end": 99
+		},
+		{
+			"word": "only",
+			"start": 99,
+			"end": 99.3
+		},
+		{
+			"word": "sometimes",
+			"start": 99.3,
+			"end": 100.35
+		},
+		{
+			"word": "can",
+			"start": 100.995,
+			"end": 101.17
+		},
+		{
+			"word": "still",
+			"start": 101.17,
+			"end": 101.42
+		},
+		{
+			"word": "score",
+			"start": 101.42,
+			"end": 101.72
+		},
+		{
+			"word": "high.",
+			"start": 101.72,
+			"end": 102.445
+		},
+		{
+			"word": "pass^k",
+			"start": 102.915,
+			"end": 103.515,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "is",
+			"start": 103.515,
+			"end": 103.653
+		},
+		{
+			"word": "the",
+			"start": 103.653,
+			"end": 103.74
+		},
+		{
+			"word": "probability",
+			"start": 103.74,
+			"end": 104.44
+		},
+		{
+			"word": "that",
+			"start": 104.44,
+			"end": 104.628
+		},
+		{
+			"word": "all",
+			"start": 104.628,
+			"end": 104.903,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "k",
+			"start": 104.903,
+			"end": 105.253
+		},
+		{
+			"word": "attempts",
+			"start": 105.253,
+			"end": 105.728
+		},
+		{
+			"word": "solve",
+			"start": 105.728,
+			"end": 106.065
+		},
+		{
+			"word": "it.",
+			"start": 106.065,
+			"end": 106.69
+		},
+		{
+			"word": "It",
+			"start": 106.69,
+			"end": 106.84
+		},
+		{
+			"word": "asks",
+			"start": 106.84,
+			"end": 107.265
+		},
+		{
+			"word": "whether",
+			"start": 107.265,
+			"end": 107.503
+		},
+		{
+			"word": "the",
+			"start": 107.503,
+			"end": 107.653
+		},
+		{
+			"word": "agent",
+			"start": 107.653,
+			"end": 108.09
+		},
+		{
+			"word": "is",
+			"start": 108.09,
+			"end": 108.24
+		},
+		{
+			"word": "reliable,",
+			"start": 108.24,
+			"end": 109.19
+		},
+		{
+			"word": "which",
+			"start": 109.19,
+			"end": 109.39
+		},
+		{
+			"word": "is",
+			"start": 109.39,
+			"end": 109.515
+		},
+		{
+			"word": "what",
+			"start": 109.515,
+			"end": 109.665
+		},
+		{
+			"word": "you",
+			"start": 109.665,
+			"end": 109.79
+		},
+		{
+			"word": "need",
+			"start": 109.79,
+			"end": 110.09
+		},
+		{
+			"word": "when",
+			"start": 110.09,
+			"end": 110.228
+		},
+		{
+			"word": "an",
+			"start": 110.228,
+			"end": 110.353
+		},
+		{
+			"word": "agent",
+			"start": 110.353,
+			"end": 110.828
+		},
+		{
+			"word": "runs",
+			"start": 110.828,
+			"end": 111.153
+		},
+		{
+			"word": "on",
+			"start": 111.153,
+			"end": 111.253
+		},
+		{
+			"word": "its",
+			"start": 111.253,
+			"end": 111.453
+		},
+		{
+			"word": "own",
+			"start": 111.453,
+			"end": 111.74
+		},
+		{
+			"word": "many",
+			"start": 111.74,
+			"end": 111.965
+		},
+		{
+			"word": "times.",
+			"start": 111.965,
+			"end": 113.078
+		},
+		{
+			"word": "pass^k",
+			"start": 113.078,
+			"end": 113.765
+		},
+		{
+			"word": "shrinks",
+			"start": 113.765,
+			"end": 114.103
+		},
+		{
+			"word": "with",
+			"start": 114.103,
+			"end": 114.278
+		},
+		{
+			"word": "k,",
+			"start": 114.278,
+			"end": 114.99
+		},
+		{
+			"word": "and",
+			"start": 114.99,
+			"end": 115.103
+		},
+		{
+			"word": "the",
+			"start": 115.103,
+			"end": 115.19
+		},
+		{
+			"word": "gap",
+			"start": 115.19,
+			"end": 115.465
+		},
+		{
+			"word": "between",
+			"start": 115.465,
+			"end": 115.815
+		},
+		{
+			"word": "pass@k",
+			"start": 115.815,
+			"end": 116.628
+		},
+		{
+			"word": "and",
+			"start": 116.628,
+			"end": 116.778
+		},
+		{
+			"word": "pass^k",
+			"start": 116.778,
+			"end": 117.415
+		},
+		{
+			"word": "tells",
+			"start": 117.415,
+			"end": 117.678
+		},
+		{
+			"word": "you",
+			"start": 117.678,
+			"end": 117.79
+		},
+		{
+			"word": "how",
+			"start": 117.79,
+			"end": 118.415
+		},
+		{
+			"word": "inconsistent",
+			"start": 119.035,
+			"end": 119.723
+		},
+		{
+			"word": "the",
+			"start": 119.723,
+			"end": 119.835
+		},
+		{
+			"word": "agent",
+			"start": 119.835,
+			"end": 120.273
+		},
+		{
+			"word": "is.",
+			"start": 120.273,
+			"end": 120.96
+		},
+		{
+			"word": "Both",
+			"start": 121.48,
+			"end": 121.755,
+			"paragraphBreak": true
+		},
+		{
+			"word": "are",
+			"start": 121.755,
+			"end": 121.855
+		},
+		{
+			"word": "computed",
+			"start": 121.855,
+			"end": 122.355
+		},
+		{
+			"word": "from",
+			"start": 122.355,
+			"end": 122.555
+		},
+		{
+			"word": "n",
+			"start": 122.555,
+			"end": 122.755
+		},
+		{
+			"word": "≥",
+			"start": 122.755,
+			"end": 123.905
+		},
+		{
+			"word": "k",
+			"start": 123.905,
+			"end": 124.155
+		},
+		{
+			"word": "samples",
+			"start": 124.155,
+			"end": 124.605
+		},
+		{
+			"word": "per",
+			"start": 124.605,
+			"end": 124.73
+		},
+		{
+			"word": "problem,",
+			"start": 124.73,
+			"end": 125.53
+		},
+		{
+			"word": "not",
+			"start": 125.53,
+			"end": 125.755
+		},
+		{
+			"word": "by",
+			"start": 125.755,
+			"end": 125.943
+		},
+		{
+			"word": "literally",
+			"start": 125.943,
+			"end": 126.33
+		},
+		{
+			"word": "running",
+			"start": 126.33,
+			"end": 126.63
+		},
+		{
+			"word": "k",
+			"start": 126.63,
+			"end": 126.905
+		},
+		{
+			"word": "attempts",
+			"start": 126.905,
+			"end": 127.305
+		},
+		{
+			"word": "once.",
+			"start": 127.305,
+			"end": 128.28
+		},
+		{
+			"word": "If",
+			"start": 128.28,
+			"end": 128.493
+		},
+		{
+			"word": "c",
+			"start": 128.493,
+			"end": 128.668
+		},
+		{
+			"word": "of",
+			"start": 128.668,
+			"end": 128.743
+		},
+		{
+			"word": "the",
+			"start": 128.743,
+			"end": 128.855
+		},
+		{
+			"word": "n",
+			"start": 128.855,
+			"end": 129.055
+		},
+		{
+			"word": "samples",
+			"start": 129.055,
+			"end": 129.468
+		},
+		{
+			"word": "of",
+			"start": 129.468,
+			"end": 129.543
+		},
+		{
+			"word": "a",
+			"start": 129.543,
+			"end": 129.605
+		},
+		{
+			"word": "problem",
+			"start": 129.605,
+			"end": 130.055
+		},
+		{
+			"word": "succeed,",
+			"start": 130.055,
+			"end": 130.88
+		},
+		{
+			"word": "the",
+			"start": 130.88,
+			"end": 130.993
+		},
+		{
+			"word": "usual",
+			"start": 130.993,
+			"end": 131.405
+		},
+		{
+			"word": "estimates",
+			"start": 131.405,
+			"end": 131.855
+		},
+		{
+			"word": "for",
+			"start": 131.855,
+			"end": 131.968
+		},
+		{
+			"word": "that",
+			"start": 131.968,
+			"end": 132.18
+		},
+		{
+			"word": "problem",
+			"start": 132.18,
+			"end": 132.63
+		},
+		{
+			"word": "are",
+			"start": 132.63,
+			"end": 132.768
+		},
+		{
+			"word": "pass@k",
+			"start": 132.768,
+			"end": 133.53
+		},
+		{
+			"word": "=",
+			"start": 133.53,
+			"end": 133.905
+		},
+		{
+			"word": "1",
+			"start": 133.905,
+			"end": 134.105
+		},
+		{
+			"word": "−",
+			"start": 134.105,
+			"end": 134.418
+		},
+		{
+			"word": "C(n−c,",
+			"start": 134.418,
+			"end": 136.08
+		},
+		{
+			"word": "k)",
+			"start": 136.08,
+			"end": 136.33
+		},
+		{
+			"word": "/",
+			"start": 136.33,
+			"end": 136.718
+		},
+		{
+			"word": "C(n,",
+			"start": 136.718,
+			"end": 137.768
+		},
+		{
+			"word": "k)",
+			"start": 137.768,
+			"end": 138.155
+		},
+		{
+			"word": "and",
+			"start": 138.155,
+			"end": 138.28
+		},
+		{
+			"word": "pass^k",
+			"start": 138.28,
+			"end": 138.83
+		},
+		{
+			"word": "=",
+			"start": 138.83,
+			"end": 139.218
+		},
+		{
+			"word": "C(c,",
+			"start": 139.218,
+			"end": 140.168
+		},
+		{
+			"word": "k)",
+			"start": 140.168,
+			"end": 140.48
+		},
+		{
+			"word": "/",
+			"start": 140.48,
+			"end": 140.868
+		},
+		{
+			"word": "C(n,",
+			"start": 140.868,
+			"end": 141.905
+		},
+		{
+			"word": "k),",
+			"start": 142.4,
+			"end": 142.825
+		},
+		{
+			"word": "where",
+			"start": 142.825,
+			"end": 143.075
+		},
+		{
+			"word": "C(a,",
+			"start": 143.075,
+			"end": 144.013
+		},
+		{
+			"word": "b)",
+			"start": 144.013,
+			"end": 144.525
+		},
+		{
+			"word": "is",
+			"start": 144.525,
+			"end": 144.663
+		},
+		{
+			"word": "the",
+			"start": 144.663,
+			"end": 144.75
+		},
+		{
+			"word": "number",
+			"start": 144.75,
+			"end": 144.988
+		},
+		{
+			"word": "of",
+			"start": 144.988,
+			"end": 145.075
+		},
+		{
+			"word": "ways",
+			"start": 145.075,
+			"end": 145.4
+		},
+		{
+			"word": "to",
+			"start": 145.4,
+			"end": 145.538
+		},
+		{
+			"word": "choose",
+			"start": 145.538,
+			"end": 145.85
+		},
+		{
+			"word": "b",
+			"start": 145.85,
+			"end": 146.025
+		},
+		{
+			"word": "items",
+			"start": 146.025,
+			"end": 146.4
+		},
+		{
+			"word": "out",
+			"start": 146.4,
+			"end": 146.538
+		},
+		{
+			"word": "of",
+			"start": 146.538,
+			"end": 146.625
+		},
+		{
+			"word": "a.",
+			"start": 146.625,
+			"end": 147.088
+		},
+		{
+			"word": "The",
+			"start": 147.088,
+			"end": 147.2
+		},
+		{
+			"word": "reported",
+			"start": 147.2,
+			"end": 147.7
+		},
+		{
+			"word": "number",
+			"start": 147.7,
+			"end": 148.075
+		},
+		{
+			"word": "is",
+			"start": 148.075,
+			"end": 148.188
+		},
+		{
+			"word": "the",
+			"start": 148.188,
+			"end": 148.338
+		},
+		{
+			"word": "average",
+			"start": 148.338,
+			"end": 148.825
+		},
+		{
+			"word": "over",
+			"start": 148.825,
+			"end": 149.125
+		},
+		{
+			"word": "all",
+			"start": 149.125,
+			"end": 149.325
+		},
+		{
+			"word": "problems.",
+			"start": 149.325,
+			"end": 150.463
+		},
+		{
+			"word": "The",
+			"start": 150.463,
+			"end": 150.588
+		},
+		{
+			"word": "pass@k",
+			"start": 150.588,
+			"end": 151.313
+		},
+		{
+			"word": "estimate",
+			"start": 151.313,
+			"end": 151.913
+		},
+		{
+			"word": "comes",
+			"start": 151.913,
+			"end": 152.2
+		},
+		{
+			"word": "from",
+			"start": 152.2,
+			"end": 152.338
+		},
+		{
+			"word": "the",
+			"start": 152.338,
+			"end": 152.425
+		},
+		{
+			"word": "Codex",
+			"start": 152.425,
+			"end": 152.9
+		},
+		{
+			"word": "paper.",
+			"start": 152.9,
+			"end": 153.875
+		},
+		{
+			"word": "Our",
+			"start": 153.875,
+			"end": 154.05
+		},
+		{
+			"word": "evaluation",
+			"start": 154.05,
+			"end": 154.788
+		},
+		{
+			"word": "script",
+			"start": 154.788,
+			"end": 155.175
+		},
+		{
+			"word": "already",
+			"start": 155.175,
+			"end": 155.55
+		},
+		{
+			"word": "runs",
+			"start": 155.55,
+			"end": 155.963
+		},
+		{
+			"word": "n",
+			"start": 155.963,
+			"end": 156.313
+		},
+		{
+			"word": "=",
+			"start": 156.313,
+			"end": 156.75
+		},
+		{
+			"word": "3",
+			"start": 156.75,
+			"end": 157.088
+		},
+		{
+			"word": "samples",
+			"start": 157.088,
+			"end": 157.55
+		},
+		{
+			"word": "per",
+			"start": 157.55,
+			"end": 157.675
+		},
+		{
+			"word": "problem,",
+			"start": 157.675,
+			"end": 158.288
+		},
+		{
+			"word": "so",
+			"start": 158.288,
+			"end": 158.488
+		},
+		{
+			"word": "you",
+			"start": 158.488,
+			"end": 159.075
+		},
+		{
+			"word": "could",
+			"start": 159.82,
+			"end": 159.97
+		},
+		{
+			"word": "compute",
+			"start": 159.97,
+			"end": 160.395
+		},
+		{
+			"word": "both",
+			"start": 160.395,
+			"end": 160.72
+		},
+		{
+			"word": "for",
+			"start": 160.72,
+			"end": 160.883
+		},
+		{
+			"word": "k",
+			"start": 160.883,
+			"end": 161.145
+		},
+		{
+			"word": "up",
+			"start": 161.145,
+			"end": 161.32
+		},
+		{
+			"word": "to",
+			"start": 161.32,
+			"end": 161.457
+		},
+		{
+			"word": "3.",
+			"start": 161.457,
+			"end": 162.32
+		},
+		{
+			"word": "It",
+			"start": 162.32,
+			"end": 162.457
+		},
+		{
+			"word": "only",
+			"start": 162.457,
+			"end": 162.745
+		},
+		{
+			"word": "prints",
+			"start": 162.745,
+			"end": 163.02
+		},
+		{
+			"word": "the",
+			"start": 163.02,
+			"end": 163.12
+		},
+		{
+			"word": "mean",
+			"start": 163.12,
+			"end": 163.383
+		},
+		{
+			"word": "score,",
+			"start": 163.383,
+			"end": 164.045
+		},
+		{
+			"word": "so",
+			"start": 164.045,
+			"end": 164.22
+		},
+		{
+			"word": "you'd",
+			"start": 164.22,
+			"end": 164.395
+		},
+		{
+			"word": "need",
+			"start": 164.395,
+			"end": 164.595
+		},
+		{
+			"word": "to",
+			"start": 164.595,
+			"end": 164.72
+		},
+		{
+			"word": "save",
+			"start": 164.72,
+			"end": 165.033
+		},
+		{
+			"word": "each",
+			"start": 165.033,
+			"end": 165.345
+		},
+		{
+			"word": "run's",
+			"start": 165.345,
+			"end": 165.72
+		},
+		{
+			"word": "result",
+			"start": 165.72,
+			"end": 166.145
+		},
+		{
+			"word": "per",
+			"start": 166.145,
+			"end": 166.27
+		},
+		{
+			"word": "problem",
+			"start": 166.27,
+			"end": 166.72
+		},
+		{
+			"word": "first.",
+			"start": 166.72,
+			"end": 167.52
+		}
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 430
+	},
+	"groupId": "advanced-going-further",
+	"groupTitle": "Advanced: going further",
+	"isFirstInGroup": false,
+	"audioFile": "advanced-going-further-02.a87352eb.webm"
+}

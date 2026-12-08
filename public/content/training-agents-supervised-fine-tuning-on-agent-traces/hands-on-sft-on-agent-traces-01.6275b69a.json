@@ -1,0 +1,1420 @@
+{
+	"id": "hands-on-sft-on-agent-traces-01",
+	"title": "Hands-on: SFT on agent traces",
+	"text": "Hands-on: SFT on agent traces In this exercise you train Qwen3-1.7B on traces of Qwen3-32B solving MBPP training problems. There are two steps, each one an HF Job: Generate the traces with scripts/unit2/generate_traces.py. It serves the teacher with vLLM, runs it four times on each training problem with the course's harness, keeps the runs that pass every test and pushes them as a private dataset to your account. Train the student with scripts/unit2/train_sft.py. It runs SFTTrainer on that dataset, with the loss on the assistant turns only, and pushes the model as a private repo. Then you evaluate it with the Unit 1 script, on the next page. Tip Step 1 is the most expensive part of this unit. If you'd rather skip it, train on the traces we generated, training-agents-course/mbpp-teacher-traces: pass it as --dataset in step 2. They come from the same script and teacher, and we checked them for leaked tokens before publishing them. Run it From the root of the course repository, generate the traces. Replace <you> with your Hub username:",
+	"code": "hf jobs uv run \\\n  --flavor h200 \\\n  --timeout 1h \\\n  -s HF_TOKEN \\\n  scripts/unit2/generate_traces.py \\\n  --teacher Qwen/Qwen3-32B \\\n  --samples-per-problem 4 \\\n  --push-to <you>/mbpp-teacher-traces",
+	"resources": [
+		{
+			"label": "Original lesson",
+			"url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit2/hands-on.mdx"
+		},
+		{
+			"label": "scripts/unit2/generate_traces.py",
+			"url": "https://github.com/huggingface/training-agents-course/blob/main/scripts/unit2/generate_traces.py"
+		},
+		{
+			"label": "scripts/unit2/train_sft.py",
+			"url": "https://github.com/huggingface/training-agents-course/blob/main/scripts/unit2/train_sft.py"
+		},
+		{
+			"label": "training-agents-course/mbpp-teacher-traces",
+			"url": "https://huggingface.co/datasets/training-agents-course/mbpp-teacher-traces"
+		}
+	],
+	"contentHash": "6bb9bda96f3897e1",
+	"wordTimings": [
+		{
+			"word": "Hands-on:",
+			"start": 0.275,
+			"end": 1.075,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "SFT",
+			"start": 1.075,
+			"end": 1.588,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "on",
+			"start": 1.588,
+			"end": 1.725,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "agent",
+			"start": 1.725,
+			"end": 2.05,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "traces",
+			"start": 2.05,
+			"end": 2.9,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "In",
+			"start": 3.52,
+			"end": 3.608,
+			"paragraphBreak": true
+		},
+		{
+			"word": "this",
+			"start": 3.608,
+			"end": 3.795
+		},
+		{
+			"word": "exercise",
+			"start": 3.795,
+			"end": 4.52
+		},
+		{
+			"word": "you",
+			"start": 4.52,
+			"end": 4.645
+		},
+		{
+			"word": "train",
+			"start": 4.645,
+			"end": 5.008
+		},
+		{
+			"word": "Qwen3-1.7B",
+			"start": 5.008,
+			"end": 7.47
+		},
+		{
+			"word": "on",
+			"start": 7.47,
+			"end": 7.62
+		},
+		{
+			"word": "traces",
+			"start": 7.62,
+			"end": 8.095
+		},
+		{
+			"word": "of",
+			"start": 8.095,
+			"end": 8.22
+		},
+		{
+			"word": "Qwen3-32B",
+			"start": 8.22,
+			"end": 10.408
+		},
+		{
+			"word": "solving",
+			"start": 10.408,
+			"end": 10.858
+		},
+		{
+			"word": "MBPP",
+			"start": 10.858,
+			"end": 11.62
+		},
+		{
+			"word": "training",
+			"start": 11.62,
+			"end": 11.995
+		},
+		{
+			"word": "problems.",
+			"start": 11.995,
+			"end": 13.133
+		},
+		{
+			"word": "There",
+			"start": 13.133,
+			"end": 13.283
+		},
+		{
+			"word": "are",
+			"start": 13.283,
+			"end": 13.408
+		},
+		{
+			"word": "two",
+			"start": 13.408,
+			"end": 13.62
+		},
+		{
+			"word": "steps,",
+			"start": 13.62,
+			"end": 14.395
+		},
+		{
+			"word": "each",
+			"start": 14.395,
+			"end": 14.695
+		},
+		{
+			"word": "one",
+			"start": 14.695,
+			"end": 14.92
+		},
+		{
+			"word": "an",
+			"start": 14.92,
+			"end": 15.058
+		},
+		{
+			"word": "HF",
+			"start": 15.058,
+			"end": 15.52
+		},
+		{
+			"word": "Job:",
+			"start": 15.52,
+			"end": 16.345
+		},
+		{
+			"word": "Generate",
+			"start": 16.865,
+			"end": 17.278,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "the",
+			"start": 17.278,
+			"end": 17.365,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "traces",
+			"start": 17.365,
+			"end": 17.865,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "with",
+			"start": 17.865,
+			"end": 18.04
+		},
+		{
+			"word": "scripts/unit2/generate_traces.py.",
+			"start": 18.04,
+			"end": 22.39,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "It",
+			"start": 22.39,
+			"end": 22.603
+		},
+		{
+			"word": "serves",
+			"start": 22.603,
+			"end": 22.928
+		},
+		{
+			"word": "the",
+			"start": 22.928,
+			"end": 23.015
+		},
+		{
+			"word": "teacher",
+			"start": 23.015,
+			"end": 23.415
+		},
+		{
+			"word": "with",
+			"start": 23.415,
+			"end": 23.603
+		},
+		{
+			"word": "vLLM,",
+			"start": 23.603,
+			"end": 24.828
+		},
+		{
+			"word": "runs",
+			"start": 24.828,
+			"end": 25.165
+		},
+		{
+			"word": "it",
+			"start": 25.165,
+			"end": 25.328
+		},
+		{
+			"word": "four",
+			"start": 25.328,
+			"end": 25.615
+		},
+		{
+			"word": "times",
+			"start": 25.615,
+			"end": 26.003
+		},
+		{
+			"word": "on",
+			"start": 26.003,
+			"end": 26.178
+		},
+		{
+			"word": "each",
+			"start": 26.178,
+			"end": 26.44
+		},
+		{
+			"word": "training",
+			"start": 26.44,
+			"end": 26.79
+		},
+		{
+			"word": "problem",
+			"start": 26.79,
+			"end": 27.228
+		},
+		{
+			"word": "with",
+			"start": 27.228,
+			"end": 27.328
+		},
+		{
+			"word": "the",
+			"start": 27.328,
+			"end": 27.415
+		},
+		{
+			"word": "course's",
+			"start": 27.415,
+			"end": 27.84
+		},
+		{
+			"word": "harness,",
+			"start": 27.84,
+			"end": 28.69
+		},
+		{
+			"word": "keeps",
+			"start": 28.69,
+			"end": 28.99
+		},
+		{
+			"word": "the",
+			"start": 28.99,
+			"end": 29.115
+		},
+		{
+			"word": "runs",
+			"start": 29.115,
+			"end": 29.54
+		},
+		{
+			"word": "that",
+			"start": 29.54,
+			"end": 29.69
+		},
+		{
+			"word": "pass",
+			"start": 29.69,
+			"end": 30.053
+		},
+		{
+			"word": "every",
+			"start": 30.053,
+			"end": 30.378
+		},
+		{
+			"word": "test",
+			"start": 30.378,
+			"end": 31.003
+		},
+		{
+			"word": "and",
+			"start": 31.003,
+			"end": 31.14
+		},
+		{
+			"word": "pushes",
+			"start": 31.14,
+			"end": 31.565
+		},
+		{
+			"word": "them",
+			"start": 31.565,
+			"end": 31.815
+		},
+		{
+			"word": "as",
+			"start": 31.815,
+			"end": 31.928
+		},
+		{
+			"word": "a",
+			"start": 31.928,
+			"end": 32.028
+		},
+		{
+			"word": "private",
+			"start": 32.028,
+			"end": 32.465
+		},
+		{
+			"word": "dataset",
+			"start": 32.465,
+			"end": 33.003
+		},
+		{
+			"word": "to",
+			"start": 33.003,
+			"end": 33.515
+		},
+		{
+			"word": "your",
+			"start": 34.585,
+			"end": 34.735
+		},
+		{
+			"word": "account.",
+			"start": 34.735,
+			"end": 35.66
+		},
+		{
+			"word": "Train",
+			"start": 36.155,
+			"end": 36.393,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "the",
+			"start": 36.393,
+			"end": 36.48,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "student",
+			"start": 36.48,
+			"end": 36.88,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "with",
+			"start": 36.88,
+			"end": 37.055
+		},
+		{
+			"word": "scripts/unit2/train_sft.py.",
+			"start": 37.055,
+			"end": 41.48,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "It",
+			"start": 41.48,
+			"end": 41.655
+		},
+		{
+			"word": "runs",
+			"start": 41.655,
+			"end": 42.068
+		},
+		{
+			"word": "SFTTrainer",
+			"start": 42.068,
+			"end": 43.03,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "on",
+			"start": 43.03,
+			"end": 43.143
+		},
+		{
+			"word": "that",
+			"start": 43.143,
+			"end": 43.355
+		},
+		{
+			"word": "dataset,",
+			"start": 43.355,
+			"end": 44.255
+		},
+		{
+			"word": "with",
+			"start": 44.255,
+			"end": 44.393
+		},
+		{
+			"word": "the",
+			"start": 44.393,
+			"end": 44.505
+		},
+		{
+			"word": "loss",
+			"start": 44.505,
+			"end": 44.818
+		},
+		{
+			"word": "on",
+			"start": 44.818,
+			"end": 44.918
+		},
+		{
+			"word": "the",
+			"start": 44.918,
+			"end": 45.005
+		},
+		{
+			"word": "assistant",
+			"start": 45.005,
+			"end": 45.555
+		},
+		{
+			"word": "turns",
+			"start": 45.555,
+			"end": 45.955
+		},
+		{
+			"word": "only,",
+			"start": 45.955,
+			"end": 46.705
+		},
+		{
+			"word": "and",
+			"start": 46.705,
+			"end": 46.83
+		},
+		{
+			"word": "pushes",
+			"start": 46.83,
+			"end": 47.23
+		},
+		{
+			"word": "the",
+			"start": 47.23,
+			"end": 47.33
+		},
+		{
+			"word": "model",
+			"start": 47.33,
+			"end": 47.768
+		},
+		{
+			"word": "as",
+			"start": 47.768,
+			"end": 47.893
+		},
+		{
+			"word": "a",
+			"start": 47.893,
+			"end": 47.955
+		},
+		{
+			"word": "private",
+			"start": 47.955,
+			"end": 48.33
+		},
+		{
+			"word": "repo.",
+			"start": 48.33,
+			"end": 49.205
+		},
+		{
+			"word": "Then",
+			"start": 49.7,
+			"end": 49.925,
+			"paragraphBreak": true
+		},
+		{
+			"word": "you",
+			"start": 49.925,
+			"end": 50.075
+		},
+		{
+			"word": "evaluate",
+			"start": 50.075,
+			"end": 50.6
+		},
+		{
+			"word": "it",
+			"start": 50.6,
+			"end": 50.713
+		},
+		{
+			"word": "with",
+			"start": 50.713,
+			"end": 50.838
+		},
+		{
+			"word": "the",
+			"start": 50.838,
+			"end": 50.925
+		},
+		{
+			"word": "Unit",
+			"start": 50.925,
+			"end": 51.175
+		},
+		{
+			"word": "1",
+			"start": 51.175,
+			"end": 51.412
+		},
+		{
+			"word": "script,",
+			"start": 51.412,
+			"end": 52.1
+		},
+		{
+			"word": "on",
+			"start": 52.1,
+			"end": 52.213
+		},
+		{
+			"word": "the",
+			"start": 52.213,
+			"end": 52.287
+		},
+		{
+			"word": "next",
+			"start": 52.287,
+			"end": 52.55
+		},
+		{
+			"word": "page.",
+			"start": 52.55,
+			"end": 53.375
+		},
+		{
+			"word": "Tip",
+			"start": 53.97,
+			"end": 54.42,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "Step",
+			"start": 55.165,
+			"end": 55.415,
+			"paragraphBreak": true
+		},
+		{
+			"word": "1",
+			"start": 55.415,
+			"end": 55.778
+		},
+		{
+			"word": "is",
+			"start": 55.778,
+			"end": 55.928
+		},
+		{
+			"word": "the",
+			"start": 55.928,
+			"end": 56.015
+		},
+		{
+			"word": "most",
+			"start": 56.015,
+			"end": 56.265
+		},
+		{
+			"word": "expensive",
+			"start": 56.265,
+			"end": 56.915
+		},
+		{
+			"word": "part",
+			"start": 56.915,
+			"end": 57.178
+		},
+		{
+			"word": "of",
+			"start": 57.178,
+			"end": 57.253
+		},
+		{
+			"word": "this",
+			"start": 57.253,
+			"end": 57.415
+		},
+		{
+			"word": "unit.",
+			"start": 57.415,
+			"end": 58.24
+		},
+		{
+			"word": "If",
+			"start": 58.24,
+			"end": 58.415
+		},
+		{
+			"word": "you'd",
+			"start": 58.415,
+			"end": 58.54
+		},
+		{
+			"word": "rather",
+			"start": 58.54,
+			"end": 58.853
+		},
+		{
+			"word": "skip",
+			"start": 58.853,
+			"end": 59.153
+		},
+		{
+			"word": "it,",
+			"start": 59.153,
+			"end": 59.603
+		},
+		{
+			"word": "train",
+			"start": 59.603,
+			"end": 59.928
+		},
+		{
+			"word": "on",
+			"start": 59.928,
+			"end": 60.028
+		},
+		{
+			"word": "the",
+			"start": 60.028,
+			"end": 60.115
+		},
+		{
+			"word": "traces",
+			"start": 60.115,
+			"end": 60.59
+		},
+		{
+			"word": "we",
+			"start": 60.59,
+			"end": 60.753
+		},
+		{
+			"word": "generated,",
+			"start": 60.753,
+			"end": 61.653
+		},
+		{
+			"word": "training-agents-course/mbpp-teacher-traces:",
+			"start": 61.653,
+			"end": 65.177,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "pass",
+			"start": 65.177,
+			"end": 65.49
+		},
+		{
+			"word": "it",
+			"start": 65.49,
+			"end": 65.615
+		},
+		{
+			"word": "as",
+			"start": 65.615,
+			"end": 65.778,
+			"suffix": ""
+		},
+		{
+			"word": "--dataset",
+			"start": 65.778,
+			"end": 66.39,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "in",
+			"start": 66.39,
+			"end": 66.54
+		},
+		{
+			"word": "step",
+			"start": 66.54,
+			"end": 66.853
+		},
+		{
+			"word": "2.",
+			"start": 66.853,
+			"end": 67.728
+		},
+		{
+			"word": "They",
+			"start": 67.728,
+			"end": 67.915
+		},
+		{
+			"word": "come",
+			"start": 67.915,
+			"end": 68.14
+		},
+		{
+			"word": "from",
+			"start": 68.14,
+			"end": 68.278
+		},
+		{
+			"word": "the",
+			"start": 68.278,
+			"end": 68.378
+		},
+		{
+			"word": "same",
+			"start": 68.378,
+			"end": 68.703
+		},
+		{
+			"word": "script",
+			"start": 68.703,
+			"end": 69.14
+		},
+		{
+			"word": "and",
+			"start": 69.14,
+			"end": 69.265
+		},
+		{
+			"word": "teacher,",
+			"start": 69.265,
+			"end": 69.853
+		},
+		{
+			"word": "and",
+			"start": 69.853,
+			"end": 69.99
+		},
+		{
+			"word": "we",
+			"start": 69.99,
+			"end": 70.54
+		},
+		{
+			"word": "checked",
+			"start": 71.36,
+			"end": 71.598
+		},
+		{
+			"word": "them",
+			"start": 71.598,
+			"end": 71.785
+		},
+		{
+			"word": "for",
+			"start": 71.785,
+			"end": 71.935
+		},
+		{
+			"word": "leaked",
+			"start": 71.935,
+			"end": 72.185
+		},
+		{
+			"word": "tokens",
+			"start": 72.185,
+			"end": 72.872
+		},
+		{
+			"word": "before",
+			"start": 72.872,
+			"end": 73.185
+		},
+		{
+			"word": "publishing",
+			"start": 73.185,
+			"end": 73.723
+		},
+		{
+			"word": "them.",
+			"start": 73.723,
+			"end": 74.36
+		},
+		{
+			"word": "Run",
+			"start": 74.98,
+			"end": 75.205,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "it",
+			"start": 75.205,
+			"end": 75.605,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "From",
+			"start": 76.275,
+			"end": 76.413,
+			"paragraphBreak": true
+		},
+		{
+			"word": "the",
+			"start": 76.413,
+			"end": 76.538
+		},
+		{
+			"word": "root",
+			"start": 76.538,
+			"end": 76.763
+		},
+		{
+			"word": "of",
+			"start": 76.763,
+			"end": 76.838
+		},
+		{
+			"word": "the",
+			"start": 76.838,
+			"end": 76.925
+		},
+		{
+			"word": "course",
+			"start": 76.925,
+			"end": 77.225
+		},
+		{
+			"word": "repository,",
+			"start": 77.225,
+			"end": 78.213
+		},
+		{
+			"word": "generate",
+			"start": 78.213,
+			"end": 78.663
+		},
+		{
+			"word": "the",
+			"start": 78.663,
+			"end": 78.75
+		},
+		{
+			"word": "traces.",
+			"start": 78.75,
+			"end": 79.788
+		},
+		{
+			"word": "Replace",
+			"start": 79.788,
+			"end": 80.275
+		},
+		{
+			"word": "<you>",
+			"start": 80.275,
+			"end": 80.45,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "with",
+			"start": 80.45,
+			"end": 80.588
+		},
+		{
+			"word": "your",
+			"start": 80.588,
+			"end": 80.725
+		},
+		{
+			"word": "Hub",
+			"start": 80.725,
+			"end": 80.95
+		},
+		{
+			"word": "username:",
+			"start": 80.95,
+			"end": 81.9
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-hf-jobs-uv-run-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "hf",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "jobs",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "uv",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "run",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\\",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-flavor-h200-1": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "  ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--flavor",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "h200",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\\",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-timeout-1h-2": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "  ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--timeout",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "1h",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\\",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-s-hf-token-3": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "  ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "-s",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "HF_TOKEN",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\\",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-scripts-unit2-generate-t-4": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "  ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "scripts/unit2/generate_traces.py",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\\",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-teacher-qwen-qwen3-32b-5": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "  ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--teacher",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "Qwen/Qwen3-32B",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\\",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-samples-per-problem-4-6": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "  ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--samples-per-problem",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "4",
+									"type": "default",
+									"color": "#79B8FF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "\\",
+									"type": "default",
+									"color": "#79B8FF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				},
+				"auto-push-to-you-mbpp-teacher-7": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "  ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "--push-to",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "<",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "yo",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": "u",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": ">",
+									"type": "default",
+									"color": "#F97583"
+								},
+								{
+									"text": "/mbpp-teacher-traces",
+									"type": "default",
+									"color": "#9ECBFF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-hf-jobs-uv-run-0",
+					"auto-flavor-h200-1",
+					"auto-timeout-1h-2",
+					"auto-s-hf-token-3",
+					"auto-scripts-unit2-generate-t-4",
+					"auto-teacher-qwen-qwen3-32b-5",
+					"auto-samples-per-problem-4-6",
+					"auto-push-to-you-mbpp-teacher-7"
+				],
+				"state": {
+					"auto-hf-jobs-uv-run-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-flavor-h200-1": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-timeout-1h-2": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-s-hf-token-3": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-scripts-unit2-generate-t-4": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-teacher-qwen-qwen3-32b-5": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-samples-per-problem-4-6": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					},
+					"auto-push-to-you-mbpp-teacher-7": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 174
+	},
+	"groupId": "hands-on-sft-on-agent-traces",
+	"groupTitle": "Hands-on: SFT on agent traces",
+	"isFirstInGroup": true,
+	"audioFile": "hands-on-sft-on-agent-traces-01.0e39c265.webm"
+}

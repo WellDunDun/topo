@@ -1,0 +1,577 @@
+{
+	"wordTimings": [
+		{
+			"index": 0,
+			"word": "The",
+			"start": 0.25,
+			"end": 0.325
+		},
+		{
+			"index": 1,
+			"word": "dashboard",
+			"start": 0.325,
+			"end": 0.925
+		},
+		{
+			"index": 2,
+			"word": "opens",
+			"start": 0.925,
+			"end": 1.375
+		},
+		{
+			"index": 3,
+			"word": "in",
+			"start": 1.375,
+			"end": 1.463
+		},
+		{
+			"index": 4,
+			"word": "your",
+			"start": 1.463,
+			"end": 1.575
+		},
+		{
+			"index": 5,
+			"word": "browser",
+			"start": 1.575,
+			"end": 2
+		},
+		{
+			"index": 6,
+			"word": "with",
+			"start": 2,
+			"end": 2.188
+		},
+		{
+			"index": 7,
+			"word": "one",
+			"start": 2.188,
+			"end": 2.425
+		},
+		{
+			"index": 8,
+			"word": "run,",
+			"start": 2.425,
+			"end": 3.113
+		},
+		{
+			"index": 9,
+			"word": "setup-check,",
+			"start": 3.113,
+			"end": 4.1
+		},
+		{
+			"index": 10,
+			"word": "and",
+			"start": 4.1,
+			"end": 4.213
+		},
+		{
+			"index": 11,
+			"word": "its",
+			"start": 4.213,
+			"end": 4.375
+		},
+		{
+			"index": 12,
+			"word": "loss",
+			"start": 4.375,
+			"end": 4.7
+		},
+		{
+			"index": 13,
+			"word": "curve.",
+			"start": 4.7,
+			"end": 5.663
+		},
+		{
+			"index": 14,
+			"word": "A",
+			"start": 5.663,
+			"end": 5.775
+		},
+		{
+			"index": 15,
+			"word": "training",
+			"start": 5.775,
+			"end": 6.175
+		},
+		{
+			"index": 16,
+			"word": "job",
+			"start": 6.175,
+			"end": 6.513
+		},
+		{
+			"index": 17,
+			"word": "on",
+			"start": 6.513,
+			"end": 6.688
+		},
+		{
+			"index": 18,
+			"word": "HF",
+			"start": 6.688,
+			"end": 7.188
+		},
+		{
+			"index": 19,
+			"word": "Jobs",
+			"start": 7.188,
+			"end": 7.825
+		},
+		{
+			"index": 20,
+			"word": "can't",
+			"start": 7.825,
+			"end": 8.15
+		},
+		{
+			"index": 21,
+			"word": "open",
+			"start": 8.15,
+			"end": 8.45
+		},
+		{
+			"index": 22,
+			"word": "a",
+			"start": 8.45,
+			"end": 8.525
+		},
+		{
+			"index": 23,
+			"word": "dashboard",
+			"start": 8.525,
+			"end": 9.088
+		},
+		{
+			"index": 24,
+			"word": "on",
+			"start": 9.088,
+			"end": 9.188
+		},
+		{
+			"index": 25,
+			"word": "your",
+			"start": 9.188,
+			"end": 9.288
+		},
+		{
+			"index": 26,
+			"word": "machine,",
+			"start": 9.288,
+			"end": 10.125
+		},
+		{
+			"index": 27,
+			"word": "so",
+			"start": 10.125,
+			"end": 10.263
+		},
+		{
+			"index": 28,
+			"word": "the",
+			"start": 10.263,
+			"end": 10.35
+		},
+		{
+			"index": 29,
+			"word": "course",
+			"start": 10.35,
+			"end": 10.675
+		},
+		{
+			"index": 30,
+			"word": "training",
+			"start": 10.675,
+			"end": 11.05
+		},
+		{
+			"index": 31,
+			"word": "scripts",
+			"start": 11.05,
+			"end": 11.488
+		},
+		{
+			"index": 32,
+			"word": "send",
+			"start": 11.488,
+			"end": 11.713
+		},
+		{
+			"index": 33,
+			"word": "their",
+			"start": 11.713,
+			"end": 11.85
+		},
+		{
+			"index": 34,
+			"word": "curves",
+			"start": 11.85,
+			"end": 12.275
+		},
+		{
+			"index": 35,
+			"word": "to",
+			"start": 12.275,
+			"end": 12.363
+		},
+		{
+			"index": 36,
+			"word": "a",
+			"start": 12.363,
+			"end": 12.425
+		},
+		{
+			"index": 37,
+			"word": "private",
+			"start": 12.425,
+			"end": 12.825
+		},
+		{
+			"index": 38,
+			"word": "Space",
+			"start": 12.825,
+			"end": 13.188
+		},
+		{
+			"index": 39,
+			"word": "on",
+			"start": 13.188,
+			"end": 13.288
+		},
+		{
+			"index": 40,
+			"word": "the",
+			"start": 13.288,
+			"end": 13.375
+		},
+		{
+			"index": 41,
+			"word": "Hub",
+			"start": 13.375,
+			"end": 13.65
+		},
+		{
+			"index": 42,
+			"word": "instead.",
+			"start": 13.65,
+			"end": 14.625
+		},
+		{
+			"index": 43,
+			"word": "Unit",
+			"start": 15.195,
+			"end": 15.445
+		},
+		{
+			"index": 44,
+			"word": "2",
+			"start": 15.445,
+			"end": 15.658
+		},
+		{
+			"index": 45,
+			"word": "shows",
+			"start": 15.658,
+			"end": 15.97
+		},
+		{
+			"index": 46,
+			"word": "how.",
+			"start": 15.97,
+			"end": 16.695
+		},
+		{
+			"index": 47,
+			"word": "5.",
+			"start": 17.215,
+			"end": 17.703
+		},
+		{
+			"index": 48,
+			"word": "Set",
+			"start": 17.703,
+			"end": 17.853
+		},
+		{
+			"index": 49,
+			"word": "up",
+			"start": 17.853,
+			"end": 17.953
+		},
+		{
+			"index": 50,
+			"word": "your",
+			"start": 17.953,
+			"end": 18.065
+		},
+		{
+			"index": 51,
+			"word": "code",
+			"start": 18.065,
+			"end": 18.353
+		},
+		{
+			"index": 52,
+			"word": "agent",
+			"start": 18.353,
+			"end": 18.79
+		},
+		{
+			"index": 53,
+			"word": "(optional)",
+			"start": 18.79,
+			"end": 19.765
+		},
+		{
+			"index": 54,
+			"word": "If",
+			"start": 20.235,
+			"end": 20.385
+		},
+		{
+			"index": 55,
+			"word": "you",
+			"start": 20.385,
+			"end": 20.51
+		},
+		{
+			"index": 56,
+			"word": "work",
+			"start": 20.51,
+			"end": 20.773
+		},
+		{
+			"index": 57,
+			"word": "with",
+			"start": 20.773,
+			"end": 20.898
+		},
+		{
+			"index": 58,
+			"word": "a",
+			"start": 20.898,
+			"end": 20.998
+		},
+		{
+			"index": 59,
+			"word": "code",
+			"start": 20.998,
+			"end": 21.36
+		},
+		{
+			"index": 60,
+			"word": "agent,",
+			"start": 21.36,
+			"end": 22.135
+		},
+		{
+			"index": 61,
+			"word": "you",
+			"start": 22.135,
+			"end": 22.285
+		},
+		{
+			"index": 62,
+			"word": "can",
+			"start": 22.285,
+			"end": 22.398
+		},
+		{
+			"index": 63,
+			"word": "install",
+			"start": 22.398,
+			"end": 22.91
+		},
+		{
+			"index": 64,
+			"word": "the",
+			"start": 22.91,
+			"end": 23.048
+		},
+		{
+			"index": 65,
+			"word": "hf-cli",
+			"start": 23.048,
+			"end": 23.873
+		},
+		{
+			"index": 66,
+			"word": "skill",
+			"start": 23.873,
+			"end": 24.26
+		},
+		{
+			"index": 67,
+			"word": "from",
+			"start": 24.26,
+			"end": 24.473
+		},
+		{
+			"index": 68,
+			"word": "Hugging",
+			"start": 24.473,
+			"end": 24.848
+		},
+		{
+			"index": 69,
+			"word": "Face",
+			"start": 24.848,
+			"end": 25.135
+		},
+		{
+			"index": 70,
+			"word": "Skills,",
+			"start": 25.135,
+			"end": 25.935
+		},
+		{
+			"index": 71,
+			"word": "which",
+			"start": 25.935,
+			"end": 26.148
+		},
+		{
+			"index": 72,
+			"word": "teaches",
+			"start": 26.148,
+			"end": 26.548
+		},
+		{
+			"index": 73,
+			"word": "the",
+			"start": 26.548,
+			"end": 26.697
+		},
+		{
+			"index": 74,
+			"word": "agent",
+			"start": 26.697,
+			"end": 27.085
+		},
+		{
+			"index": 75,
+			"word": "the",
+			"start": 27.085,
+			"end": 27.248
+		},
+		{
+			"index": 76,
+			"word": "hf",
+			"start": 27.248,
+			"end": 27.785
+		},
+		{
+			"index": 77,
+			"word": "commands",
+			"start": 27.785,
+			"end": 28.322
+		},
+		{
+			"index": 78,
+			"word": "used",
+			"start": 28.322,
+			"end": 28.697
+		},
+		{
+			"index": 79,
+			"word": "in",
+			"start": 28.697,
+			"end": 28.773
+		},
+		{
+			"index": 80,
+			"word": "this",
+			"start": 28.773,
+			"end": 28.935
+		},
+		{
+			"index": 81,
+			"word": "course.",
+			"start": 28.935,
+			"end": 29.86
+		},
+		{
+			"index": 82,
+			"word": "It's",
+			"start": 29.86,
+			"end": 30.085
+		},
+		{
+			"index": 83,
+			"word": "optional.",
+			"start": 30.085,
+			"end": 31.085
+		},
+		{
+			"index": 84,
+			"word": "Many",
+			"start": 31.085,
+			"end": 31.385
+		},
+		{
+			"index": 85,
+			"word": "agents",
+			"start": 31.385,
+			"end": 31.822
+		},
+		{
+			"index": 86,
+			"word": "already",
+			"start": 31.822,
+			"end": 32.21
+		},
+		{
+			"index": 87,
+			"word": "handle",
+			"start": 32.21,
+			"end": 32.548
+		},
+		{
+			"index": 88,
+			"word": "the",
+			"start": 32.548,
+			"end": 32.697
+		},
+		{
+			"index": 89,
+			"word": "hf",
+			"start": 32.697,
+			"end": 33.185
+		},
+		{
+			"index": 90,
+			"word": "commands",
+			"start": 33.185,
+			"end": 33.61
+		},
+		{
+			"index": 91,
+			"word": "without",
+			"start": 33.61,
+			"end": 33.935
+		},
+		{
+			"index": 92,
+			"word": "it.",
+			"start": 33.935,
+			"end": 34.51
+		},
+		{
+			"index": 93,
+			"word": "Claude",
+			"start": 35.08,
+			"end": 35.38
+		},
+		{
+			"index": 94,
+			"word": "Code",
+			"start": 35.38,
+			"end": 35.98
+		}
+	],
+	"textHash": "b56c03ce9912ae07",
+	"wordCount": 95,
+	"source": "generated"
+}

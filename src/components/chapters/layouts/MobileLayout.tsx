@@ -9,7 +9,8 @@ import { NavBarLink } from "@/components/chapters/NavBarLink"
 import { NavBarRow } from "@/components/chapters/NavBarRow"
 import { PlayerCredit } from "@/components/chapters/PlayerCredit"
 import { FooterLinks } from "@/components/FooterLinks"
-import { COURSE_START_URL, PROJECT_NAME } from "@/lib/project"
+import { CATALOG, catalogIdForChapter, DEFAULT_CATALOG_ID } from "@/lib/content/catalog"
+import { PROJECT_NAME } from "@/lib/project"
 
 const APOLOGY_MESSAGES = [
 	"I'm so sorry",
@@ -282,6 +283,7 @@ function FloatingSadCharacter() {
 export function MobileLayout() {
 	const { chapter } = useParams({ strict: false })
 	const setLastChapter = useAtomSet(lastChapterAtom)
+	const catalogId = catalogIdForChapter(chapter ?? "") ?? DEFAULT_CATALOG_ID
 	return (
 		<div className="h-dvh bg-black flex flex-col overflow-hidden relative">
 			{/* Floating sad character - over everything */}
@@ -289,7 +291,12 @@ export function MobileLayout() {
 
 			{/* Sticky nav bar */}
 			<NavBarRow className="border-b border-[var(--border-subtle)] z-20">
-				<NavBarLink to="/" onClick={() => setLastChapter(chapter ?? null)} className="gap-2">
+				<NavBarLink
+					to="/"
+					search={{ course: catalogId }}
+					onClick={() => setLastChapter(chapter ?? null)}
+					className="gap-2"
+				>
 					<HouseIcon size={14} weight="fill" />
 					<span>Home</span>
 				</NavBarLink>
@@ -309,8 +316,11 @@ export function MobileLayout() {
 						Open this lesson on a desktop browser for audio and synchronized code.
 					</p>
 
-					<a href={COURSE_START_URL} className="relative z-10 mt-5 text-sm text-[#ffbd5f] underline underline-offset-4">
-						Read the original course on mobile
+					<a
+						href={CATALOG[catalogId].readerUrl}
+						className="relative z-10 mt-5 text-sm text-[#ffbd5f] underline underline-offset-4"
+					>
+						{catalogId === "labs" ? "View the lab source on GitHub" : "Read the original course on mobile"}
 					</a>
 				</div>
 			</div>

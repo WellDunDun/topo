@@ -1,0 +1,256 @@
+{
+	"id": "setup-11",
+	"title": "5. Set up your code agent (optional) (Part 3)",
+	"text": "This installs the skill in .agents/skills in the current directory. Add --global to install it for your user instead. With or without the skill, check that your agent can use the hf CLI. Ask it:",
+	"code": "Use the hf CLI to tell me which Hugging Face account I'm logged in with.",
+	"contentHash": "7eb64fcd8ff8eb00",
+	"wordTimings": [
+		{
+			"word": "This",
+			"start": 0.275,
+			"end": 0.475
+		},
+		{
+			"word": "installs",
+			"start": 0.475,
+			"end": 1.05
+		},
+		{
+			"word": "the",
+			"start": 1.05,
+			"end": 1.2
+		},
+		{
+			"word": "skill",
+			"start": 1.2,
+			"end": 1.625
+		},
+		{
+			"word": "in",
+			"start": 1.625,
+			"end": 1.788
+		},
+		{
+			"word": ".agents/skills",
+			"start": 1.788,
+			"end": 2.863,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "in",
+			"start": 2.863,
+			"end": 2.963
+		},
+		{
+			"word": "the",
+			"start": 2.963,
+			"end": 3.05
+		},
+		{
+			"word": "current",
+			"start": 3.05,
+			"end": 3.35
+		},
+		{
+			"word": "directory.",
+			"start": 3.35,
+			"end": 4.463
+		},
+		{
+			"word": "Add",
+			"start": 4.463,
+			"end": 4.738,
+			"suffix": ""
+		},
+		{
+			"word": "--global",
+			"start": 4.738,
+			"end": 5.125,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "to",
+			"start": 5.125,
+			"end": 5.275
+		},
+		{
+			"word": "install",
+			"start": 5.275,
+			"end": 5.75
+		},
+		{
+			"word": "it",
+			"start": 5.75,
+			"end": 5.875
+		},
+		{
+			"word": "for",
+			"start": 5.875,
+			"end": 6
+		},
+		{
+			"word": "your",
+			"start": 6,
+			"end": 6.125
+		},
+		{
+			"word": "user",
+			"start": 6.125,
+			"end": 6.475
+		},
+		{
+			"word": "instead.",
+			"start": 6.475,
+			"end": 7.425
+		},
+		{
+			"word": "With",
+			"start": 7.895,
+			"end": 8.032,
+			"paragraphBreak": true
+		},
+		{
+			"word": "or",
+			"start": 8.032,
+			"end": 8.108
+		},
+		{
+			"word": "without",
+			"start": 8.108,
+			"end": 8.407
+		},
+		{
+			"word": "the",
+			"start": 8.407,
+			"end": 8.495
+		},
+		{
+			"word": "skill,",
+			"start": 8.495,
+			"end": 9.133
+		},
+		{
+			"word": "check",
+			"start": 9.133,
+			"end": 9.383
+		},
+		{
+			"word": "that",
+			"start": 9.383,
+			"end": 9.495
+		},
+		{
+			"word": "your",
+			"start": 9.495,
+			"end": 9.67
+		},
+		{
+			"word": "agent",
+			"start": 9.67,
+			"end": 10.045
+		},
+		{
+			"word": "can",
+			"start": 10.045,
+			"end": 10.17
+		},
+		{
+			"word": "use",
+			"start": 10.17,
+			"end": 10.383
+		},
+		{
+			"word": "the",
+			"start": 10.383,
+			"end": 10.508
+		},
+		{
+			"word": "hf",
+			"start": 10.508,
+			"end": 10.995,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "CLI.",
+			"start": 10.995,
+			"end": 11.933
+		},
+		{
+			"word": "Ask",
+			"start": 11.933,
+			"end": 12.295
+		},
+		{
+			"word": "it:",
+			"start": 12.295,
+			"end": 12.845
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-use-the-hf-cli-to-tell-m-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "Use the hf CLI to tell me which Hugging Face account I'm logged in with.",
+									"type": "default"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-use-the-hf-cli-to-tell-m-0"
+				],
+				"state": {
+					"auto-use-the-hf-cli-to-tell-m-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 35
+	},
+	"groupId": "setup",
+	"groupTitle": "Setup",
+	"isFirstInGroup": false,
+	"audioFile": "setup-11.3af8f251.webm"
+}

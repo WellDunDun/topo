@@ -1,0 +1,1674 @@
+{
+	"id": "setup-02",
+	"title": "1. Install uv and the hf CLI",
+	"text": "hf auth login asks for an access token. Create one just for this course, with only what the course needs, and delete it when you finish: Open your token settings, click Create new token and choose Fine-grained. Under Repositories, check Read contents of your repos, Write contents/settings of your repos and Create repos and read/write/manage repos created by this token. Your jobs create repos, push models and datasets to them, create the private Trackio Space where the curves go, and read your private models back to evaluate them. The certificate also needs you to make one model public, which changes a repo setting. Leave the gated-repo permissions unchecked. Under Jobs, check the permission to start and manage Jobs on your behalf. Leave everything else unchecked: no organization, no gated repos, no Inference Providers. The only part of the course that calls Inference Providers is an optional example in Unit 6, which says so where it's used. Note This list may not cover every command in the course. If a command fails with a 401 or 403 error, the token is missing a permission. Edit the token in your token settings, add the permission the error points to, and run the command again. A classic write token also works, but it can do much more if it leaks. Unit 1 doesn't use the write access, since its job only downloads a public model and dataset. From Unit 2 on, your training jobs push models and datasets to your account. Those commands pass -s HF_TOKEN, which gives the job the token you logged in with as a secret. The evaluation jobs don't get it. They read your private model as a volume, which the platform mounts with your permissions, so nothing inside the job holds a token. Check that it worked:",
+	"code": "hf auth whoami",
+	"resources": [
+		{
+			"label": "token settings",
+			"url": "https://huggingface.co/settings/tokens"
+		}
+	],
+	"contentHash": "bdc3cfbf54c90322",
+	"wordTimings": [
+		{
+			"word": "hf auth login",
+			"start": 0.275,
+			"end": 1.513,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "asks",
+			"start": 1.513,
+			"end": 1.95
+		},
+		{
+			"word": "for",
+			"start": 1.95,
+			"end": 2.063
+		},
+		{
+			"word": "an",
+			"start": 2.063,
+			"end": 2.163
+		},
+		{
+			"word": "access",
+			"start": 2.163,
+			"end": 2.625
+		},
+		{
+			"word": "token.",
+			"start": 2.625,
+			"end": 3.588
+		},
+		{
+			"word": "Create",
+			"start": 3.588,
+			"end": 4
+		},
+		{
+			"word": "one",
+			"start": 4,
+			"end": 4.238
+		},
+		{
+			"word": "just",
+			"start": 4.238,
+			"end": 4.5
+		},
+		{
+			"word": "for",
+			"start": 4.5,
+			"end": 4.613
+		},
+		{
+			"word": "this",
+			"start": 4.613,
+			"end": 4.8
+		},
+		{
+			"word": "course,",
+			"start": 4.8,
+			"end": 5.5
+		},
+		{
+			"word": "with",
+			"start": 5.5,
+			"end": 5.675
+		},
+		{
+			"word": "only",
+			"start": 5.675,
+			"end": 5.963
+		},
+		{
+			"word": "what",
+			"start": 5.963,
+			"end": 6.088
+		},
+		{
+			"word": "the",
+			"start": 6.088,
+			"end": 6.175
+		},
+		{
+			"word": "course",
+			"start": 6.175,
+			"end": 6.5
+		},
+		{
+			"word": "needs,",
+			"start": 6.5,
+			"end": 7.15
+		},
+		{
+			"word": "and",
+			"start": 7.15,
+			"end": 7.263
+		},
+		{
+			"word": "delete",
+			"start": 7.263,
+			"end": 7.575
+		},
+		{
+			"word": "it",
+			"start": 7.575,
+			"end": 7.688
+		},
+		{
+			"word": "when",
+			"start": 7.688,
+			"end": 7.825
+		},
+		{
+			"word": "you",
+			"start": 7.825,
+			"end": 7.963
+		},
+		{
+			"word": "finish:",
+			"start": 7.963,
+			"end": 8.825
+		},
+		{
+			"word": "Open",
+			"start": 9.32,
+			"end": 9.583,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "your",
+			"start": 9.583,
+			"end": 9.695
+		},
+		{
+			"word": "token",
+			"start": 9.695,
+			"end": 10.045
+		},
+		{
+			"word": "settings,",
+			"start": 10.045,
+			"end": 10.795
+		},
+		{
+			"word": "click",
+			"start": 10.795,
+			"end": 11.045
+		},
+		{
+			"word": "Create",
+			"start": 11.045,
+			"end": 11.37,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "new",
+			"start": 11.37,
+			"end": 11.545,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "token",
+			"start": 11.545,
+			"end": 11.995,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "and",
+			"start": 11.995,
+			"end": 12.133
+		},
+		{
+			"word": "choose",
+			"start": 12.133,
+			"end": 12.47
+		},
+		{
+			"word": "Fine-grained.",
+			"start": 12.47,
+			"end": 13.52,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Under",
+			"start": 14.015,
+			"end": 14.265,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Repositories,",
+			"start": 14.265,
+			"end": 15.453,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "check",
+			"start": 15.453,
+			"end": 15.803
+		},
+		{
+			"word": "Read",
+			"start": 15.803,
+			"end": 16.065,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "contents",
+			"start": 16.065,
+			"end": 16.528,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "of",
+			"start": 16.528,
+			"end": 16.603,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "your",
+			"start": 16.603,
+			"end": 16.715,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "repos,",
+			"start": 16.715,
+			"end": 17.678,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Write",
+			"start": 17.678,
+			"end": 17.965,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "contents/settings",
+			"start": 17.965,
+			"end": 18.803,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "of",
+			"start": 18.803,
+			"end": 18.878,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "your",
+			"start": 18.878,
+			"end": 18.99,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "repos",
+			"start": 18.99,
+			"end": 19.728,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "and",
+			"start": 19.728,
+			"end": 19.878
+		},
+		{
+			"word": "Create",
+			"start": 19.878,
+			"end": 20.215,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "repos",
+			"start": 20.215,
+			"end": 20.803,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "and",
+			"start": 20.803,
+			"end": 20.953,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "read/write/manage",
+			"start": 20.953,
+			"end": 21.99,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "repos",
+			"start": 21.99,
+			"end": 22.49,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "created",
+			"start": 22.49,
+			"end": 22.915,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "by",
+			"start": 22.915,
+			"end": 23.09,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "this",
+			"start": 23.09,
+			"end": 23.265,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "token.",
+			"start": 23.265,
+			"end": 24.353,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Your",
+			"start": 24.353,
+			"end": 24.578
+		},
+		{
+			"word": "jobs",
+			"start": 24.578,
+			"end": 25.002
+		},
+		{
+			"word": "create",
+			"start": 25.002,
+			"end": 25.34
+		},
+		{
+			"word": "repos,",
+			"start": 25.34,
+			"end": 26.178
+		},
+		{
+			"word": "push",
+			"start": 26.178,
+			"end": 26.502
+		},
+		{
+			"word": "models",
+			"start": 26.502,
+			"end": 26.99
+		},
+		{
+			"word": "and",
+			"start": 26.99,
+			"end": 27.115
+		},
+		{
+			"word": "datasets",
+			"start": 27.115,
+			"end": 27.69
+		},
+		{
+			"word": "to",
+			"start": 27.69,
+			"end": 27.79
+		},
+		{
+			"word": "them,",
+			"start": 27.79,
+			"end": 28.328
+		},
+		{
+			"word": "create",
+			"start": 28.328,
+			"end": 28.703
+		},
+		{
+			"word": "the",
+			"start": 28.703,
+			"end": 28.79
+		},
+		{
+			"word": "private",
+			"start": 28.79,
+			"end": 29.615
+		},
+		{
+			"word": "Trackio",
+			"start": 30.21,
+			"end": 30.748
+		},
+		{
+			"word": "Space",
+			"start": 30.748,
+			"end": 31.185
+		},
+		{
+			"word": "where",
+			"start": 31.185,
+			"end": 31.323
+		},
+		{
+			"word": "the",
+			"start": 31.323,
+			"end": 31.41
+		},
+		{
+			"word": "curves",
+			"start": 31.41,
+			"end": 31.81
+		},
+		{
+			"word": "go,",
+			"start": 31.81,
+			"end": 32.447
+		},
+		{
+			"word": "and",
+			"start": 32.447,
+			"end": 32.598
+		},
+		{
+			"word": "read",
+			"start": 32.598,
+			"end": 32.848
+		},
+		{
+			"word": "your",
+			"start": 32.848,
+			"end": 32.985
+		},
+		{
+			"word": "private",
+			"start": 32.985,
+			"end": 33.36
+		},
+		{
+			"word": "models",
+			"start": 33.36,
+			"end": 33.735
+		},
+		{
+			"word": "back",
+			"start": 33.735,
+			"end": 34.06
+		},
+		{
+			"word": "to",
+			"start": 34.06,
+			"end": 34.21
+		},
+		{
+			"word": "evaluate",
+			"start": 34.21,
+			"end": 34.785
+		},
+		{
+			"word": "them.",
+			"start": 34.785,
+			"end": 35.585
+		},
+		{
+			"word": "The",
+			"start": 35.585,
+			"end": 35.685
+		},
+		{
+			"word": "certificate",
+			"start": 35.685,
+			"end": 36.348
+		},
+		{
+			"word": "also",
+			"start": 36.348,
+			"end": 36.735
+		},
+		{
+			"word": "needs",
+			"start": 36.735,
+			"end": 37.035
+		},
+		{
+			"word": "you",
+			"start": 37.035,
+			"end": 37.185
+		},
+		{
+			"word": "to",
+			"start": 37.185,
+			"end": 37.285
+		},
+		{
+			"word": "make",
+			"start": 37.285,
+			"end": 37.523
+		},
+		{
+			"word": "one",
+			"start": 37.523,
+			"end": 37.823
+		},
+		{
+			"word": "model",
+			"start": 37.823,
+			"end": 38.21
+		},
+		{
+			"word": "public,",
+			"start": 38.21,
+			"end": 38.985
+		},
+		{
+			"word": "which",
+			"start": 38.985,
+			"end": 39.198
+		},
+		{
+			"word": "changes",
+			"start": 39.198,
+			"end": 39.66
+		},
+		{
+			"word": "a",
+			"start": 39.66,
+			"end": 39.76
+		},
+		{
+			"word": "repo",
+			"start": 39.76,
+			"end": 40.135
+		},
+		{
+			"word": "setting.",
+			"start": 40.135,
+			"end": 41.085
+		},
+		{
+			"word": "Leave",
+			"start": 41.085,
+			"end": 41.46
+		},
+		{
+			"word": "the",
+			"start": 41.46,
+			"end": 41.56
+		},
+		{
+			"word": "gated-repo",
+			"start": 41.56,
+			"end": 42.31
+		},
+		{
+			"word": "permissions",
+			"start": 42.31,
+			"end": 42.873
+		},
+		{
+			"word": "unchecked.",
+			"start": 42.873,
+			"end": 43.91
+		},
+		{
+			"word": "Under",
+			"start": 44.405,
+			"end": 44.668,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "Jobs,",
+			"start": 44.668,
+			"end": 45.443,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "check",
+			"start": 45.443,
+			"end": 45.693
+		},
+		{
+			"word": "the",
+			"start": 45.693,
+			"end": 45.78
+		},
+		{
+			"word": "permission",
+			"start": 45.78,
+			"end": 46.205
+		},
+		{
+			"word": "to",
+			"start": 46.205,
+			"end": 46.33
+		},
+		{
+			"word": "start",
+			"start": 46.33,
+			"end": 46.768
+		},
+		{
+			"word": "and",
+			"start": 46.768,
+			"end": 46.905
+		},
+		{
+			"word": "manage",
+			"start": 46.905,
+			"end": 47.343
+		},
+		{
+			"word": "Jobs",
+			"start": 47.343,
+			"end": 47.693
+		},
+		{
+			"word": "on",
+			"start": 47.693,
+			"end": 47.793
+		},
+		{
+			"word": "your",
+			"start": 47.793,
+			"end": 47.893
+		},
+		{
+			"word": "behalf.",
+			"start": 47.893,
+			"end": 48.78
+		},
+		{
+			"word": "Leave",
+			"start": 49.325,
+			"end": 49.638,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "everything",
+			"start": 49.638,
+			"end": 50.1
+		},
+		{
+			"word": "else",
+			"start": 50.1,
+			"end": 50.375
+		},
+		{
+			"word": "unchecked:",
+			"start": 50.375,
+			"end": 51.5
+		},
+		{
+			"word": "no",
+			"start": 51.5,
+			"end": 51.775
+		},
+		{
+			"word": "organization,",
+			"start": 51.775,
+			"end": 52.888
+		},
+		{
+			"word": "no",
+			"start": 52.888,
+			"end": 53.138
+		},
+		{
+			"word": "gated",
+			"start": 53.138,
+			"end": 53.5
+		},
+		{
+			"word": "repos,",
+			"start": 53.5,
+			"end": 54.363
+		},
+		{
+			"word": "no",
+			"start": 54.363,
+			"end": 54.625
+		},
+		{
+			"word": "Inference",
+			"start": 54.625,
+			"end": 55.025
+		},
+		{
+			"word": "Providers.",
+			"start": 55.025,
+			"end": 56.188
+		},
+		{
+			"word": "The",
+			"start": 56.188,
+			"end": 56.35
+		},
+		{
+			"word": "only",
+			"start": 56.35,
+			"end": 56.65
+		},
+		{
+			"word": "part",
+			"start": 56.65,
+			"end": 56.863
+		},
+		{
+			"word": "of",
+			"start": 56.863,
+			"end": 56.938
+		},
+		{
+			"word": "the",
+			"start": 56.938,
+			"end": 57.025
+		},
+		{
+			"word": "course",
+			"start": 57.025,
+			"end": 57.35
+		},
+		{
+			"word": "that",
+			"start": 57.35,
+			"end": 57.5
+		},
+		{
+			"word": "calls",
+			"start": 57.5,
+			"end": 57.913
+		},
+		{
+			"word": "Inference",
+			"start": 57.913,
+			"end": 58.3
+		},
+		{
+			"word": "Providers",
+			"start": 58.3,
+			"end": 59.013
+		},
+		{
+			"word": "is",
+			"start": 59.013,
+			"end": 59.138
+		},
+		{
+			"word": "an",
+			"start": 59.138,
+			"end": 59.275
+		},
+		{
+			"word": "optional",
+			"start": 59.275,
+			"end": 59.75
+		},
+		{
+			"word": "example",
+			"start": 59.75,
+			"end": 60.3
+		},
+		{
+			"word": "in",
+			"start": 60.3,
+			"end": 60.425
+		},
+		{
+			"word": "Unit",
+			"start": 60.425,
+			"end": 60.713
+		},
+		{
+			"word": "6,",
+			"start": 60.713,
+			"end": 61.45
+		},
+		{
+			"word": "which",
+			"start": 61.45,
+			"end": 61.65
+		},
+		{
+			"word": "says",
+			"start": 61.65,
+			"end": 61.963
+		},
+		{
+			"word": "so",
+			"start": 61.963,
+			"end": 62.25
+		},
+		{
+			"word": "where",
+			"start": 62.25,
+			"end": 62.45
+		},
+		{
+			"word": "it's",
+			"start": 62.45,
+			"end": 62.65
+		},
+		{
+			"word": "used.",
+			"start": 62.65,
+			"end": 63.5
+		},
+		{
+			"word": "Note",
+			"start": 64.12,
+			"end": 64.67,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "This",
+			"start": 65.365,
+			"end": 65.565,
+			"paragraphBreak": true
+		},
+		{
+			"word": "list",
+			"start": 65.565,
+			"end": 65.89
+		},
+		{
+			"word": "may",
+			"start": 65.89,
+			"end": 66.065
+		},
+		{
+			"word": "not",
+			"start": 66.065,
+			"end": 66.315
+		},
+		{
+			"word": "cover",
+			"start": 66.315,
+			"end": 66.703
+		},
+		{
+			"word": "every",
+			"start": 66.703,
+			"end": 67.04
+		},
+		{
+			"word": "command",
+			"start": 67.04,
+			"end": 67.478
+		},
+		{
+			"word": "in",
+			"start": 67.478,
+			"end": 67.553
+		},
+		{
+			"word": "the",
+			"start": 67.553,
+			"end": 67.64
+		},
+		{
+			"word": "course.",
+			"start": 67.64,
+			"end": 68.565
+		},
+		{
+			"word": "If",
+			"start": 68.565,
+			"end": 68.703
+		},
+		{
+			"word": "a",
+			"start": 68.703,
+			"end": 68.765
+		},
+		{
+			"word": "command",
+			"start": 68.765,
+			"end": 69.278
+		},
+		{
+			"word": "fails",
+			"start": 69.278,
+			"end": 69.765
+		},
+		{
+			"word": "with",
+			"start": 69.765,
+			"end": 69.903
+		},
+		{
+			"word": "a",
+			"start": 69.903,
+			"end": 70.015
+		},
+		{
+			"word": "401",
+			"start": 70.015,
+			"end": 71.103
+		},
+		{
+			"word": "or",
+			"start": 71.103,
+			"end": 71.278
+		},
+		{
+			"word": "403",
+			"start": 71.278,
+			"end": 72.078
+		},
+		{
+			"word": "error,",
+			"start": 72.078,
+			"end": 72.765
+		},
+		{
+			"word": "the",
+			"start": 72.765,
+			"end": 72.878
+		},
+		{
+			"word": "token",
+			"start": 72.878,
+			"end": 73.315
+		},
+		{
+			"word": "is",
+			"start": 73.315,
+			"end": 73.465
+		},
+		{
+			"word": "missing",
+			"start": 73.465,
+			"end": 73.765
+		},
+		{
+			"word": "a",
+			"start": 73.765,
+			"end": 73.84
+		},
+		{
+			"word": "permission.",
+			"start": 73.84,
+			"end": 75.003
+		},
+		{
+			"word": "Edit",
+			"start": 75.003,
+			"end": 75.29
+		},
+		{
+			"word": "the",
+			"start": 75.29,
+			"end": 75.403
+		},
+		{
+			"word": "token",
+			"start": 75.403,
+			"end": 75.84
+		},
+		{
+			"word": "in",
+			"start": 75.84,
+			"end": 75.928
+		},
+		{
+			"word": "your",
+			"start": 75.928,
+			"end": 76.04
+		},
+		{
+			"word": "token",
+			"start": 76.04,
+			"end": 76.415
+		},
+		{
+			"word": "settings,",
+			"start": 76.415,
+			"end": 77.253
+		},
+		{
+			"word": "add",
+			"start": 77.253,
+			"end": 77.478
+		},
+		{
+			"word": "the",
+			"start": 77.478,
+			"end": 77.565
+		},
+		{
+			"word": "permission",
+			"start": 77.565,
+			"end": 78.028
+		},
+		{
+			"word": "the",
+			"start": 78.028,
+			"end": 78.178
+		},
+		{
+			"word": "error",
+			"start": 78.178,
+			"end": 78.528
+		},
+		{
+			"word": "points",
+			"start": 78.528,
+			"end": 78.928
+		},
+		{
+			"word": "to,",
+			"start": 78.928,
+			"end": 79.478
+		},
+		{
+			"word": "and",
+			"start": 79.478,
+			"end": 79.653
+		},
+		{
+			"word": "run",
+			"start": 79.653,
+			"end": 79.903
+		},
+		{
+			"word": "the",
+			"start": 79.903,
+			"end": 79.99
+		},
+		{
+			"word": "command",
+			"start": 79.99,
+			"end": 80.415
+		},
+		{
+			"word": "again.",
+			"start": 80.415,
+			"end": 81.215
+		},
+		{
+			"word": "A",
+			"start": 81.71,
+			"end": 81.798,
+			"paragraphBreak": true
+		},
+		{
+			"word": "classic",
+			"start": 81.798,
+			"end": 82.235
+		},
+		{
+			"word": "write",
+			"start": 82.235,
+			"end": 82.485
+		},
+		{
+			"word": "token",
+			"start": 82.485,
+			"end": 82.835
+		},
+		{
+			"word": "also",
+			"start": 82.835,
+			"end": 83.21
+		},
+		{
+			"word": "works,",
+			"start": 83.21,
+			"end": 83.935
+		},
+		{
+			"word": "but",
+			"start": 83.935,
+			"end": 84.073
+		},
+		{
+			"word": "it",
+			"start": 84.073,
+			"end": 84.148
+		},
+		{
+			"word": "can",
+			"start": 84.148,
+			"end": 84.26
+		},
+		{
+			"word": "do",
+			"start": 84.26,
+			"end": 84.435
+		},
+		{
+			"word": "much",
+			"start": 84.435,
+			"end": 84.71
+		},
+		{
+			"word": "more",
+			"start": 84.71,
+			"end": 84.96
+		},
+		{
+			"word": "if",
+			"start": 84.96,
+			"end": 85.073
+		},
+		{
+			"word": "it",
+			"start": 85.073,
+			"end": 85.16
+		},
+		{
+			"word": "leaks.",
+			"start": 85.16,
+			"end": 86.11
+		},
+		{
+			"word": "Unit",
+			"start": 86.11,
+			"end": 86.385
+		},
+		{
+			"word": "1",
+			"start": 86.385,
+			"end": 86.61
+		},
+		{
+			"word": "doesn't",
+			"start": 86.61,
+			"end": 86.91
+		},
+		{
+			"word": "use",
+			"start": 86.91,
+			"end": 87.16
+		},
+		{
+			"word": "the",
+			"start": 87.16,
+			"end": 87.298
+		},
+		{
+			"word": "write",
+			"start": 87.298,
+			"end": 87.585
+		},
+		{
+			"word": "access,",
+			"start": 87.585,
+			"end": 88.41
+		},
+		{
+			"word": "since",
+			"start": 88.41,
+			"end": 88.598
+		},
+		{
+			"word": "its",
+			"start": 88.598,
+			"end": 88.798
+		},
+		{
+			"word": "job",
+			"start": 88.798,
+			"end": 89.16
+		},
+		{
+			"word": "only",
+			"start": 89.16,
+			"end": 89.46
+		},
+		{
+			"word": "downloads",
+			"start": 89.46,
+			"end": 89.973
+		},
+		{
+			"word": "a",
+			"start": 89.973,
+			"end": 90.035
+		},
+		{
+			"word": "public",
+			"start": 90.035,
+			"end": 90.435
+		},
+		{
+			"word": "model",
+			"start": 90.435,
+			"end": 90.835
+		},
+		{
+			"word": "and",
+			"start": 90.835,
+			"end": 90.96
+		},
+		{
+			"word": "dataset.",
+			"start": 90.96,
+			"end": 92.048
+		},
+		{
+			"word": "From",
+			"start": 92.048,
+			"end": 92.235
+		},
+		{
+			"word": "Unit",
+			"start": 92.235,
+			"end": 92.523
+		},
+		{
+			"word": "2",
+			"start": 92.523,
+			"end": 92.785
+		},
+		{
+			"word": "on,",
+			"start": 92.785,
+			"end": 93.36
+		},
+		{
+			"word": "your",
+			"start": 93.36,
+			"end": 93.485
+		},
+		{
+			"word": "training",
+			"start": 93.485,
+			"end": 93.885
+		},
+		{
+			"word": "jobs",
+			"start": 93.885,
+			"end": 94.273
+		},
+		{
+			"word": "push",
+			"start": 94.273,
+			"end": 94.585
+		},
+		{
+			"word": "models",
+			"start": 94.585,
+			"end": 95.035
+		},
+		{
+			"word": "and",
+			"start": 95.035,
+			"end": 95.16
+		},
+		{
+			"word": "datasets",
+			"start": 95.16,
+			"end": 95.71
+		},
+		{
+			"word": "to",
+			"start": 95.71,
+			"end": 95.835
+		},
+		{
+			"word": "your",
+			"start": 95.835,
+			"end": 96.46
+		},
+		{
+			"word": "account.",
+			"start": 97.03,
+			"end": 97.867
+		},
+		{
+			"word": "Those",
+			"start": 97.867,
+			"end": 98.155
+		},
+		{
+			"word": "commands",
+			"start": 98.155,
+			"end": 98.617
+		},
+		{
+			"word": "pass",
+			"start": 98.617,
+			"end": 98.98,
+			"suffix": ""
+		},
+		{
+			"word": "-s HF_TOKEN,",
+			"start": 98.98,
+			"end": 100.355,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "which",
+			"start": 100.355,
+			"end": 100.555
+		},
+		{
+			"word": "gives",
+			"start": 100.555,
+			"end": 100.805
+		},
+		{
+			"word": "the",
+			"start": 100.805,
+			"end": 100.943
+		},
+		{
+			"word": "job",
+			"start": 100.943,
+			"end": 101.305
+		},
+		{
+			"word": "the",
+			"start": 101.305,
+			"end": 101.417
+		},
+		{
+			"word": "token",
+			"start": 101.417,
+			"end": 101.83
+		},
+		{
+			"word": "you",
+			"start": 101.83,
+			"end": 101.992
+		},
+		{
+			"word": "logged",
+			"start": 101.992,
+			"end": 102.38
+		},
+		{
+			"word": "in",
+			"start": 102.38,
+			"end": 102.58
+		},
+		{
+			"word": "with",
+			"start": 102.58,
+			"end": 102.78
+		},
+		{
+			"word": "as",
+			"start": 102.78,
+			"end": 102.893
+		},
+		{
+			"word": "a",
+			"start": 102.893,
+			"end": 102.992
+		},
+		{
+			"word": "secret.",
+			"start": 102.992,
+			"end": 104.03
+		},
+		{
+			"word": "The",
+			"start": 104.03,
+			"end": 104.18
+		},
+		{
+			"word": "evaluation",
+			"start": 104.18,
+			"end": 104.943
+		},
+		{
+			"word": "jobs",
+			"start": 104.943,
+			"end": 105.38
+		},
+		{
+			"word": "don't",
+			"start": 105.38,
+			"end": 105.605
+		},
+		{
+			"word": "get",
+			"start": 105.605,
+			"end": 105.805
+		},
+		{
+			"word": "it.",
+			"start": 105.805,
+			"end": 106.443
+		},
+		{
+			"word": "They",
+			"start": 106.443,
+			"end": 106.63
+		},
+		{
+			"word": "read",
+			"start": 106.63,
+			"end": 106.818
+		},
+		{
+			"word": "your",
+			"start": 106.818,
+			"end": 106.93
+		},
+		{
+			"word": "private",
+			"start": 106.93,
+			"end": 107.305
+		},
+		{
+			"word": "model",
+			"start": 107.305,
+			"end": 107.655
+		},
+		{
+			"word": "as",
+			"start": 107.655,
+			"end": 107.768
+		},
+		{
+			"word": "a",
+			"start": 107.768,
+			"end": 107.83
+		},
+		{
+			"word": "volume,",
+			"start": 107.83,
+			"end": 108.63
+		},
+		{
+			"word": "which",
+			"start": 108.63,
+			"end": 108.83
+		},
+		{
+			"word": "the",
+			"start": 108.83,
+			"end": 108.93
+		},
+		{
+			"word": "platform",
+			"start": 108.93,
+			"end": 109.518
+		},
+		{
+			"word": "mounts",
+			"start": 109.518,
+			"end": 109.867
+		},
+		{
+			"word": "with",
+			"start": 109.867,
+			"end": 109.992
+		},
+		{
+			"word": "your",
+			"start": 109.992,
+			"end": 110.105
+		},
+		{
+			"word": "permissions,",
+			"start": 110.105,
+			"end": 110.88
+		},
+		{
+			"word": "so",
+			"start": 110.88,
+			"end": 111.055
+		},
+		{
+			"word": "nothing",
+			"start": 111.055,
+			"end": 111.88
+		},
+		{
+			"word": "inside",
+			"start": 112.525,
+			"end": 113.012
+		},
+		{
+			"word": "the",
+			"start": 113.012,
+			"end": 113.113
+		},
+		{
+			"word": "job",
+			"start": 113.113,
+			"end": 113.45
+		},
+		{
+			"word": "holds",
+			"start": 113.45,
+			"end": 113.663
+		},
+		{
+			"word": "a",
+			"start": 113.663,
+			"end": 113.725
+		},
+		{
+			"word": "token.",
+			"start": 113.725,
+			"end": 114.575
+		},
+		{
+			"word": "Check",
+			"start": 115.12,
+			"end": 115.345,
+			"paragraphBreak": true
+		},
+		{
+			"word": "that",
+			"start": 115.345,
+			"end": 115.483
+		},
+		{
+			"word": "it",
+			"start": 115.483,
+			"end": 115.57
+		},
+		{
+			"word": "worked:",
+			"start": 115.57,
+			"end": 116.37
+		}
+	],
+	"slideshowData": {
+		"template": {
+			"lines": {
+				"auto-hf-auth-whoami-0": {
+					"parts": {
+						"p0": {
+							"tokens": [
+								{
+									"text": "hf",
+									"type": "default",
+									"color": "#B392F0"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "auth",
+									"type": "default",
+									"color": "#9ECBFF"
+								},
+								{
+									"text": " ",
+									"type": "default",
+									"color": "#E1E4E8"
+								},
+								{
+									"text": "whoami",
+									"type": "default",
+									"color": "#9ECBFF"
+								}
+							],
+							"animateEntry": false,
+							"crossfade": false
+						}
+					},
+					"partOrder": [
+						"p0"
+					]
+				}
+			}
+		},
+		"frames": [
+			{
+				"id": 0,
+				"lineOrder": [
+					"auto-hf-auth-whoami-0"
+				],
+				"state": {
+					"auto-hf-auth-whoami-0": {
+						"parts": {
+							"p0": true
+						},
+						"entering": true
+					}
+				},
+				"marks": [],
+				"glows": [],
+				"squiggles": [],
+				"brightRanges": [],
+				"bursts": []
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "start",
+			"at": "start"
+		}
+	],
+	"stepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 296
+	},
+	"groupId": "setup",
+	"groupTitle": "Setup",
+	"isFirstInGroup": false,
+	"audioFile": "setup-02.dc3b7644.webm"
+}

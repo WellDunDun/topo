@@ -1,0 +1,855 @@
+{
+	"id": "troubleshooting-02",
+	"title": "The job stops at its timeout",
+	"text": "Then look for what you see in this list: The job stops at its timeout The job is killed with \"OOMKilled\" A job fails after you change your token The evaluation says \"vLLM server never came up\" A trained model looks broken ServerDisconnectedError ... retry 1/3 lines in Unit 6 A token shows up in a log, a trace or a dataset A script fails after you change package versions Problems specific to one exercise are explained on its hands-on page. The job stops at its timeout The job ends at exactly its --timeout and the logs stop before the result lines. Run times vary between runs, and some changes make them much longer (more steps, thinking turned on, a bigger model, longer episodes in Unit 5). Keep the timeout from the page, raise it when you make the run longer, and check in the logs how far it got before you launch it again.",
+	"code": "",
+	"resources": [
+		{
+			"label": "The job stops at its timeout",
+			"url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit0/troubleshooting.mdx#the-job-stops-at-its-timeout"
+		},
+		{
+			"label": "The job is killed with \"OOMKilled\"",
+			"url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit0/troubleshooting.mdx#the-job-is-killed-with-oomkilled"
+		},
+		{
+			"label": "A job fails after you change your token",
+			"url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit0/troubleshooting.mdx#a-job-fails-after-you-change-your-token"
+		},
+		{
+			"label": "The evaluation says \"vLLM server never came up\"",
+			"url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit0/troubleshooting.mdx#the-evaluation-says-vllm-server-never-came-up"
+		},
+		{
+			"label": "A trained model looks broken",
+			"url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit0/troubleshooting.mdx#a-trained-model-looks-broken"
+		},
+		{
+			"label": "ServerDisconnectedError ... retry 1/3 lines in Unit 6",
+			"url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit0/troubleshooting.mdx#serverdisconnectederror--retry-13-lines-in-unit-6"
+		},
+		{
+			"label": "A token shows up in a log, a trace or a dataset",
+			"url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit0/troubleshooting.mdx#a-token-shows-up-in-a-log-a-trace-or-a-dataset"
+		},
+		{
+			"label": "A script fails after you change package versions",
+			"url": "https://github.com/huggingface/training-agents-course/blob/185f1b4fa5835c6fcdd715e7e7bb8b199d7a67a0/units/en/unit0/troubleshooting.mdx#a-script-fails-after-you-change-package-versions"
+		}
+	],
+	"contentHash": "1c9c55c352d4d22d",
+	"wordTimings": [
+		{
+			"word": "Then",
+			"start": 0.275,
+			"end": 0.5
+		},
+		{
+			"word": "look",
+			"start": 0.5,
+			"end": 0.7
+		},
+		{
+			"word": "for",
+			"start": 0.7,
+			"end": 0.813
+		},
+		{
+			"word": "what",
+			"start": 0.813,
+			"end": 0.95
+		},
+		{
+			"word": "you",
+			"start": 0.95,
+			"end": 1.113
+		},
+		{
+			"word": "see",
+			"start": 1.113,
+			"end": 1.325
+		},
+		{
+			"word": "in",
+			"start": 1.325,
+			"end": 1.438
+		},
+		{
+			"word": "this",
+			"start": 1.438,
+			"end": 1.625
+		},
+		{
+			"word": "list:",
+			"start": 1.625,
+			"end": 2.35
+		},
+		{
+			"word": "The",
+			"start": 2.845,
+			"end": 2.958,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "job",
+			"start": 2.958,
+			"end": 3.295
+		},
+		{
+			"word": "stops",
+			"start": 3.295,
+			"end": 3.633
+		},
+		{
+			"word": "at",
+			"start": 3.633,
+			"end": 3.707
+		},
+		{
+			"word": "its",
+			"start": 3.707,
+			"end": 3.845
+		},
+		{
+			"word": "timeout",
+			"start": 3.845,
+			"end": 4.52
+		},
+		{
+			"word": "The",
+			"start": 5.14,
+			"end": 5.215,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "job",
+			"start": 5.215,
+			"end": 5.453
+		},
+		{
+			"word": "is",
+			"start": 5.453,
+			"end": 5.59
+		},
+		{
+			"word": "killed",
+			"start": 5.59,
+			"end": 5.89
+		},
+		{
+			"word": "with",
+			"start": 5.89,
+			"end": 6.09
+		},
+		{
+			"word": "\"OOMKilled\"",
+			"start": 6.09,
+			"end": 7.415
+		},
+		{
+			"word": "A",
+			"start": 7.91,
+			"end": 7.998,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "job",
+			"start": 7.998,
+			"end": 8.348
+		},
+		{
+			"word": "fails",
+			"start": 8.348,
+			"end": 8.785
+		},
+		{
+			"word": "after",
+			"start": 8.785,
+			"end": 9.048
+		},
+		{
+			"word": "you",
+			"start": 9.048,
+			"end": 9.16
+		},
+		{
+			"word": "change",
+			"start": 9.16,
+			"end": 9.423
+		},
+		{
+			"word": "your",
+			"start": 9.423,
+			"end": 9.535
+		},
+		{
+			"word": "token",
+			"start": 9.535,
+			"end": 10.235
+		},
+		{
+			"word": "The",
+			"start": 10.83,
+			"end": 10.955,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "evaluation",
+			"start": 10.955,
+			"end": 11.655
+		},
+		{
+			"word": "says",
+			"start": 11.655,
+			"end": 12.193
+		},
+		{
+			"word": "\"vLLM",
+			"start": 12.193,
+			"end": 12.88
+		},
+		{
+			"word": "server",
+			"start": 12.88,
+			"end": 13.23
+		},
+		{
+			"word": "never",
+			"start": 13.23,
+			"end": 13.48
+		},
+		{
+			"word": "came",
+			"start": 13.48,
+			"end": 13.692
+		},
+		{
+			"word": "up\"",
+			"start": 13.692,
+			"end": 14.305
+		},
+		{
+			"word": "A",
+			"start": 14.8,
+			"end": 14.875,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "trained",
+			"start": 14.875,
+			"end": 15.2
+		},
+		{
+			"word": "model",
+			"start": 15.2,
+			"end": 15.575
+		},
+		{
+			"word": "looks",
+			"start": 15.575,
+			"end": 15.825
+		},
+		{
+			"word": "broken",
+			"start": 15.825,
+			"end": 16.55
+		},
+		{
+			"word": "ServerDisconnectedError ... retry 1/3",
+			"start": 17.22,
+			"end": 19.62,
+			"style": {
+				"code": true
+			},
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "lines",
+			"start": 19.62,
+			"end": 20.045
+		},
+		{
+			"word": "in",
+			"start": 20.045,
+			"end": 20.145
+		},
+		{
+			"word": "Unit",
+			"start": 20.145,
+			"end": 20.42
+		},
+		{
+			"word": "6",
+			"start": 20.42,
+			"end": 21.045
+		},
+		{
+			"word": "A",
+			"start": 21.64,
+			"end": 21.715,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "token",
+			"start": 21.715,
+			"end": 22.153
+		},
+		{
+			"word": "shows",
+			"start": 22.153,
+			"end": 22.403
+		},
+		{
+			"word": "up",
+			"start": 22.403,
+			"end": 22.528
+		},
+		{
+			"word": "in",
+			"start": 22.528,
+			"end": 22.603
+		},
+		{
+			"word": "a",
+			"start": 22.603,
+			"end": 22.665
+		},
+		{
+			"word": "log,",
+			"start": 22.665,
+			"end": 23.29
+		},
+		{
+			"word": "a",
+			"start": 23.29,
+			"end": 23.403
+		},
+		{
+			"word": "trace",
+			"start": 23.403,
+			"end": 23.915
+		},
+		{
+			"word": "or",
+			"start": 23.915,
+			"end": 24.028
+		},
+		{
+			"word": "a",
+			"start": 24.028,
+			"end": 24.09
+		},
+		{
+			"word": "dataset",
+			"start": 24.09,
+			"end": 24.89
+		},
+		{
+			"word": "A",
+			"start": 25.485,
+			"end": 25.56,
+			"paragraphBreak": true,
+			"listItem": true
+		},
+		{
+			"word": "script",
+			"start": 25.56,
+			"end": 25.935
+		},
+		{
+			"word": "fails",
+			"start": 25.935,
+			"end": 26.285
+		},
+		{
+			"word": "after",
+			"start": 26.285,
+			"end": 26.548
+		},
+		{
+			"word": "you",
+			"start": 26.548,
+			"end": 26.635
+		},
+		{
+			"word": "change",
+			"start": 26.635,
+			"end": 26.96
+		},
+		{
+			"word": "package",
+			"start": 26.96,
+			"end": 27.385
+		},
+		{
+			"word": "versions",
+			"start": 27.385,
+			"end": 28.185
+		},
+		{
+			"word": "Problems",
+			"start": 28.78,
+			"end": 29.23,
+			"paragraphBreak": true
+		},
+		{
+			"word": "specific",
+			"start": 29.23,
+			"end": 29.73
+		},
+		{
+			"word": "to",
+			"start": 29.73,
+			"end": 29.855
+		},
+		{
+			"word": "one",
+			"start": 29.855,
+			"end": 30.055
+		},
+		{
+			"word": "exercise",
+			"start": 30.055,
+			"end": 31.055
+		},
+		{
+			"word": "are",
+			"start": 31.055,
+			"end": 31.205
+		},
+		{
+			"word": "explained",
+			"start": 31.205,
+			"end": 31.793
+		},
+		{
+			"word": "on",
+			"start": 31.793,
+			"end": 31.893
+		},
+		{
+			"word": "its",
+			"start": 31.893,
+			"end": 32.005
+		},
+		{
+			"word": "hands-on",
+			"start": 32.005,
+			"end": 32.53
+		},
+		{
+			"word": "page.",
+			"start": 32.53,
+			"end": 33.355
+		},
+		{
+			"word": "The",
+			"start": 33.85,
+			"end": 33.963,
+			"style": {
+				"bold": true
+			},
+			"paragraphBreak": true
+		},
+		{
+			"word": "job",
+			"start": 33.963,
+			"end": 34.3,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "stops",
+			"start": 34.3,
+			"end": 34.638,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "at",
+			"start": 34.638,
+			"end": 34.713,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "its",
+			"start": 34.713,
+			"end": 34.85,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "timeout",
+			"start": 34.85,
+			"end": 35.525,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "The",
+			"start": 36.12,
+			"end": 36.232,
+			"paragraphBreak": true
+		},
+		{
+			"word": "job",
+			"start": 36.232,
+			"end": 36.582
+		},
+		{
+			"word": "ends",
+			"start": 36.582,
+			"end": 36.87
+		},
+		{
+			"word": "at",
+			"start": 36.87,
+			"end": 36.957
+		},
+		{
+			"word": "exactly",
+			"start": 36.957,
+			"end": 37.545
+		},
+		{
+			"word": "its",
+			"start": 37.545,
+			"end": 37.745,
+			"suffix": ""
+		},
+		{
+			"word": "--timeout",
+			"start": 37.745,
+			"end": 38.258,
+			"style": {
+				"code": true
+			}
+		},
+		{
+			"word": "and",
+			"start": 38.258,
+			"end": 38.383
+		},
+		{
+			"word": "the",
+			"start": 38.383,
+			"end": 38.47
+		},
+		{
+			"word": "logs",
+			"start": 38.47,
+			"end": 38.87
+		},
+		{
+			"word": "stop",
+			"start": 38.87,
+			"end": 39.195
+		},
+		{
+			"word": "before",
+			"start": 39.195,
+			"end": 39.47
+		},
+		{
+			"word": "the",
+			"start": 39.47,
+			"end": 39.57
+		},
+		{
+			"word": "result",
+			"start": 39.57,
+			"end": 39.995
+		},
+		{
+			"word": "lines.",
+			"start": 39.995,
+			"end": 40.995
+		},
+		{
+			"word": "Run",
+			"start": 40.995,
+			"end": 41.308
+		},
+		{
+			"word": "times",
+			"start": 41.308,
+			"end": 41.732
+		},
+		{
+			"word": "vary",
+			"start": 41.732,
+			"end": 42.045
+		},
+		{
+			"word": "between",
+			"start": 42.045,
+			"end": 42.395
+		},
+		{
+			"word": "runs,",
+			"start": 42.395,
+			"end": 43.12
+		},
+		{
+			"word": "and",
+			"start": 43.12,
+			"end": 43.258
+		},
+		{
+			"word": "some",
+			"start": 43.258,
+			"end": 43.508
+		},
+		{
+			"word": "changes",
+			"start": 43.508,
+			"end": 44.02
+		},
+		{
+			"word": "make",
+			"start": 44.02,
+			"end": 44.233
+		},
+		{
+			"word": "them",
+			"start": 44.233,
+			"end": 44.395
+		},
+		{
+			"word": "much",
+			"start": 44.395,
+			"end": 44.62
+		},
+		{
+			"word": "longer",
+			"start": 44.62,
+			"end": 45.233
+		},
+		{
+			"word": "(more",
+			"start": 45.233,
+			"end": 45.52
+		},
+		{
+			"word": "steps,",
+			"start": 45.52,
+			"end": 46.22
+		},
+		{
+			"word": "thinking",
+			"start": 46.22,
+			"end": 46.545
+		},
+		{
+			"word": "turned",
+			"start": 46.545,
+			"end": 46.82
+		},
+		{
+			"word": "on,",
+			"start": 46.82,
+			"end": 47.358
+		},
+		{
+			"word": "a",
+			"start": 47.358,
+			"end": 47.483
+		},
+		{
+			"word": "bigger",
+			"start": 47.483,
+			"end": 47.82
+		},
+		{
+			"word": "model,",
+			"start": 47.82,
+			"end": 48.308
+		},
+		{
+			"word": "longer",
+			"start": 48.308,
+			"end": 48.745
+		},
+		{
+			"word": "episodes",
+			"start": 48.745,
+			"end": 49.395
+		},
+		{
+			"word": "in",
+			"start": 49.395,
+			"end": 49.495
+		},
+		{
+			"word": "Unit",
+			"start": 49.495,
+			"end": 49.77
+		},
+		{
+			"word": "5).",
+			"start": 49.77,
+			"end": 50.757
+		},
+		{
+			"word": "Keep",
+			"start": 50.757,
+			"end": 51.045
+		},
+		{
+			"word": "the",
+			"start": 51.045,
+			"end": 51.545
+		},
+		{
+			"word": "timeout",
+			"start": 52.24,
+			"end": 52.665
+		},
+		{
+			"word": "from",
+			"start": 52.665,
+			"end": 52.803
+		},
+		{
+			"word": "the",
+			"start": 52.803,
+			"end": 52.89
+		},
+		{
+			"word": "page,",
+			"start": 52.89,
+			"end": 53.728
+		},
+		{
+			"word": "raise",
+			"start": 53.728,
+			"end": 54.065
+		},
+		{
+			"word": "it",
+			"start": 54.065,
+			"end": 54.178
+		},
+		{
+			"word": "when",
+			"start": 54.178,
+			"end": 54.303
+		},
+		{
+			"word": "you",
+			"start": 54.303,
+			"end": 54.39
+		},
+		{
+			"word": "make",
+			"start": 54.39,
+			"end": 54.615
+		},
+		{
+			"word": "the",
+			"start": 54.615,
+			"end": 54.715
+		},
+		{
+			"word": "run",
+			"start": 54.715,
+			"end": 54.965
+		},
+		{
+			"word": "longer,",
+			"start": 54.965,
+			"end": 55.765
+		},
+		{
+			"word": "and",
+			"start": 55.765,
+			"end": 55.903
+		},
+		{
+			"word": "check",
+			"start": 55.903,
+			"end": 56.153
+		},
+		{
+			"word": "in",
+			"start": 56.153,
+			"end": 56.228
+		},
+		{
+			"word": "the",
+			"start": 56.228,
+			"end": 56.315
+		},
+		{
+			"word": "logs",
+			"start": 56.315,
+			"end": 56.803
+		},
+		{
+			"word": "how",
+			"start": 56.803,
+			"end": 57.04
+		},
+		{
+			"word": "far",
+			"start": 57.04,
+			"end": 57.253
+		},
+		{
+			"word": "it",
+			"start": 57.253,
+			"end": 57.34
+		},
+		{
+			"word": "got",
+			"start": 57.34,
+			"end": 57.59
+		},
+		{
+			"word": "before",
+			"start": 57.59,
+			"end": 57.865
+		},
+		{
+			"word": "you",
+			"start": 57.865,
+			"end": 57.99
+		},
+		{
+			"word": "launch",
+			"start": 57.99,
+			"end": 58.253
+		},
+		{
+			"word": "it",
+			"start": 58.253,
+			"end": 58.328
+		},
+		{
+			"word": "again.",
+			"start": 58.328,
+			"end": 59.115
+		}
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 152
+	},
+	"groupId": "troubleshooting",
+	"groupTitle": "Troubleshooting",
+	"isFirstInGroup": false,
+	"audioFile": "troubleshooting-02.560fb202.webm"
+}
