@@ -1,0 +1,45 @@
+{
+	"id": "topo-lab-retrieval",
+	"title": "3. Retrieval and Evaluation Lab",
+	"description": "Compare keyword, semantic, and hybrid search. Score the evidence, the answers, and when the reader abstains.",
+	"order": 3,
+	"comingSoon": false,
+	"groups": [
+		{
+			"id": "evidence",
+			"title": "Define the evidence",
+			"sections": [
+				{
+					"id": "define-the-evidence",
+					"transcript": "**Define the evidence**\n\nA notebook app keeps deleted notebooks for thirty days and backup restore points for seven. Both passages talk about recovery. If the user asks when a backup expires, the passage about deleted notebooks is the wrong evidence.\n\nThis lab has eight short documents and eleven questions. Eight questions have one supporting passage. Three have no answer in the documents. A question about an export size limit belongs in that second group, even though the document about uploads specifies a limit.\n\nWe use the same questions for three searches. Keyword search scores repeated and rare words. Semantic search compares embeddings. Hybrid search combines positions from both rankings. Then the same simple reader either quotes the answer line from the first result or abstains."
+				}
+			]
+		},
+		{
+			"id": "retrieval-comparison",
+			"title": "Compare retrieval and answers",
+			"sections": [
+				{
+					"id": "compare-retrieval",
+					"transcript": "**Compare retrieval and answers**\n\nStart with keyword search and the question about older versions of a note. At the default settings, the right passage is among the first three results, but the reader answers from the passage ranked first. Try semantic search and see what changes.\n\nNow pick the question about the maximum size of an export. The documents answer a similar question about uploads. A high similarity can still pull the reader toward a confident mistake. Change the minimum similarity and score all questions. Compare correct abstentions with correct answers. Raising the threshold can suppress a wrong answer and also suppress a useful one.\n\nThe evidence columns look at where the supporting passage ranked. The answer and citation columns test what the reader did with the first passage. Pick one failure in each part before you decide which part to improve.",
+					"component": { "name": "RetrievalLab", "flow": [] }
+				}
+			]
+		},
+		{
+			"id": "retrieval-regression",
+			"title": "Keep a regression check",
+			"sections": [
+				{
+					"id": "keep-a-regression-check",
+					"transcript": "**Keep a regression check**\n\nGive the export question a stable identifier, save the response and citation, and record that abstaining is the expected behavior. Replay the same check after you change the retriever or answer policy.\n\nThe browser runs the rankings and scores directly. We recorded the passage and query embeddings in advance so the exercise uses no model download. The source includes a script to rebuild the vectors and a regression check for the export question. The Haystack notebook is a practical next step for adding a reranker.\n\nUse this exercise to learn where a failure comes from. Give a real application its own questions, evidence labels, and examples that the documents cannot answer.",
+					"resources": [
+						{ "label": "Lab source and reproduction", "url": "https://github.com/WellDunDun/topo/tree/main/labs/retrieval" },
+						{ "label": "Haystack hybrid retrieval tutorial", "url": "https://haystack.deepset.ai/tutorials/33_hybrid_retrieval" },
+						{ "label": "Inspect AI evaluation tutorial", "url": "https://inspect.aisi.org.uk/tutorial.html" }
+					]
+				}
+			]
+		}
+	]
+}

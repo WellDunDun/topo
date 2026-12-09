@@ -1,0 +1,601 @@
+{
+	"wordTimings": [
+		{
+			"index": 0,
+			"word": "Trace",
+			"start": 0.275,
+			"end": 0.563
+		},
+		{
+			"index": 1,
+			"word": "the",
+			"start": 0.563,
+			"end": 0.65
+		},
+		{
+			"index": 2,
+			"word": "training",
+			"start": 0.65,
+			"end": 1.025
+		},
+		{
+			"index": 3,
+			"word": "artifacts",
+			"start": 1.025,
+			"end": 1.925
+		},
+		{
+			"index": 4,
+			"word": "Download",
+			"start": 2.57,
+			"end": 3.008
+		},
+		{
+			"index": 5,
+			"word": "the",
+			"start": 3.008,
+			"end": 3.095
+		},
+		{
+			"index": 6,
+			"word": "results",
+			"start": 3.095,
+			"end": 3.57
+		},
+		{
+			"index": 7,
+			"word": "to",
+			"start": 3.57,
+			"end": 3.695
+		},
+		{
+			"index": 8,
+			"word": "see",
+			"start": 3.695,
+			"end": 3.87
+		},
+		{
+			"index": 9,
+			"word": "the",
+			"start": 3.87,
+			"end": 3.97
+		},
+		{
+			"index": 10,
+			"word": "model",
+			"start": 3.97,
+			"end": 4.345
+		},
+		{
+			"index": 11,
+			"word": "revisions,",
+			"start": 4.345,
+			"end": 5.308
+		},
+		{
+			"index": 12,
+			"word": "weight",
+			"start": 5.308,
+			"end": 5.708
+		},
+		{
+			"index": 13,
+			"word": "and",
+			"start": 5.708,
+			"end": 5.858
+		},
+		{
+			"index": 14,
+			"word": "tokenizer",
+			"start": 5.858,
+			"end": 6.495
+		},
+		{
+			"index": 15,
+			"word": "checksums,",
+			"start": 6.495,
+			"end": 7.458
+		},
+		{
+			"index": 16,
+			"word": "software",
+			"start": 7.458,
+			"end": 7.945
+		},
+		{
+			"index": 17,
+			"word": "versions,",
+			"start": 7.945,
+			"end": 8.67
+		},
+		{
+			"index": 18,
+			"word": "and",
+			"start": 8.67,
+			"end": 8.795
+		},
+		{
+			"index": 19,
+			"word": "raw",
+			"start": 8.795,
+			"end": 9.045
+		},
+		{
+			"index": 20,
+			"word": "losses.",
+			"start": 9.045,
+			"end": 10.133
+		},
+		{
+			"index": 21,
+			"word": "The",
+			"start": 10.133,
+			"end": 10.282
+		},
+		{
+			"index": 22,
+			"word": "source",
+			"start": 10.282,
+			"end": 10.57
+		},
+		{
+			"index": 23,
+			"word": "script",
+			"start": 10.57,
+			"end": 10.945
+		},
+		{
+			"index": 24,
+			"word": "can",
+			"start": 10.945,
+			"end": 11.12
+		},
+		{
+			"index": 25,
+			"word": "regenerate",
+			"start": 11.12,
+			"end": 11.733
+		},
+		{
+			"index": 26,
+			"word": "the",
+			"start": 11.733,
+			"end": 11.82
+		},
+		{
+			"index": 27,
+			"word": "comparison.",
+			"start": 11.82,
+			"end": 13.02
+		},
+		{
+			"index": 28,
+			"word": "It",
+			"start": 13.02,
+			"end": 13.195
+		},
+		{
+			"index": 29,
+			"word": "downloads",
+			"start": 13.195,
+			"end": 13.77
+		},
+		{
+			"index": 30,
+			"word": "one",
+			"start": 13.77,
+			"end": 14.045
+		},
+		{
+			"index": 31,
+			"word": "set",
+			"start": 14.045,
+			"end": 14.208
+		},
+		{
+			"index": 32,
+			"word": "of",
+			"start": 14.208,
+			"end": 14.295
+		},
+		{
+			"index": 33,
+			"word": "weights",
+			"start": 14.295,
+			"end": 14.595
+		},
+		{
+			"index": 34,
+			"word": "at",
+			"start": 14.595,
+			"end": 14.683
+		},
+		{
+			"index": 35,
+			"word": "a",
+			"start": 14.683,
+			"end": 14.758
+		},
+		{
+			"index": 36,
+			"word": "time",
+			"start": 14.758,
+			"end": 15.395
+		},
+		{
+			"index": 37,
+			"word": "and",
+			"start": 15.395,
+			"end": 15.583
+		},
+		{
+			"index": 38,
+			"word": "scores",
+			"start": 15.583,
+			"end": 15.983
+		},
+		{
+			"index": 39,
+			"word": "the",
+			"start": 15.983,
+			"end": 16.07
+		},
+		{
+			"index": 40,
+			"word": "case",
+			"start": 16.07,
+			"end": 16.37
+		},
+		{
+			"index": 41,
+			"word": "list",
+			"start": 16.37,
+			"end": 16.62
+		},
+		{
+			"index": 42,
+			"word": "using",
+			"start": 16.62,
+			"end": 17.445
+		},
+		{
+			"index": 43,
+			"word": "the",
+			"start": 17.99,
+			"end": 18.09
+		},
+		{
+			"index": 44,
+			"word": "same",
+			"start": 18.09,
+			"end": 18.377
+		},
+		{
+			"index": 45,
+			"word": "CPU",
+			"start": 18.377,
+			"end": 18.965
+		},
+		{
+			"index": 46,
+			"word": "settings.",
+			"start": 18.965,
+			"end": 19.84
+		},
+		{
+			"index": 47,
+			"word": "Open",
+			"start": 20.335,
+			"end": 20.598
+		},
+		{
+			"index": 48,
+			"word": "the",
+			"start": 20.598,
+			"end": 20.685
+		},
+		{
+			"index": 49,
+			"word": "model",
+			"start": 20.685,
+			"end": 21.01
+		},
+		{
+			"index": 50,
+			"word": "release",
+			"start": 21.01,
+			"end": 21.485
+		},
+		{
+			"index": 51,
+			"word": "and",
+			"start": 21.485,
+			"end": 21.623
+		},
+		{
+			"index": 52,
+			"word": "follow",
+			"start": 21.623,
+			"end": 21.947
+		},
+		{
+			"index": 53,
+			"word": "its",
+			"start": 21.947,
+			"end": 22.135
+		},
+		{
+			"index": 54,
+			"word": "links",
+			"start": 22.135,
+			"end": 22.46
+		},
+		{
+			"index": 55,
+			"word": "to",
+			"start": 22.46,
+			"end": 22.585
+		},
+		{
+			"index": 56,
+			"word": "training",
+			"start": 22.585,
+			"end": 22.985
+		},
+		{
+			"index": 57,
+			"word": "data,",
+			"start": 22.985,
+			"end": 23.61
+		},
+		{
+			"index": 58,
+			"word": "configs,",
+			"start": 23.61,
+			"end": 24.385
+		},
+		{
+			"index": 59,
+			"word": "and",
+			"start": 24.385,
+			"end": 24.523
+		},
+		{
+			"index": 60,
+			"word": "checkpoint",
+			"start": 24.523,
+			"end": 24.947
+		},
+		{
+			"index": 61,
+			"word": "revisions.",
+			"start": 24.947,
+			"end": 26.023
+		},
+		{
+			"index": 62,
+			"word": "To",
+			"start": 26.023,
+			"end": 26.16
+		},
+		{
+			"index": 63,
+			"word": "find",
+			"start": 26.16,
+			"end": 26.423
+		},
+		{
+			"index": 64,
+			"word": "out",
+			"start": 26.423,
+			"end": 26.61
+		},
+		{
+			"index": 65,
+			"word": "whether",
+			"start": 26.61,
+			"end": 26.885
+		},
+		{
+			"index": 66,
+			"word": "a",
+			"start": 26.885,
+			"end": 26.998
+		},
+		{
+			"index": 67,
+			"word": "single",
+			"start": 26.998,
+			"end": 27.385
+		},
+		{
+			"index": 68,
+			"word": "training",
+			"start": 27.385,
+			"end": 27.785
+		},
+		{
+			"index": 69,
+			"word": "change",
+			"start": 27.785,
+			"end": 28.11
+		},
+		{
+			"index": 70,
+			"word": "helped,",
+			"start": 28.11,
+			"end": 28.785
+		},
+		{
+			"index": 71,
+			"word": "design",
+			"start": 28.785,
+			"end": 29.16
+		},
+		{
+			"index": 72,
+			"word": "another",
+			"start": 29.16,
+			"end": 29.535
+		},
+		{
+			"index": 73,
+			"word": "run",
+			"start": 29.535,
+			"end": 29.835
+		},
+		{
+			"index": 74,
+			"word": "that",
+			"start": 29.835,
+			"end": 29.998
+		},
+		{
+			"index": 75,
+			"word": "changes",
+			"start": 29.998,
+			"end": 30.485
+		},
+		{
+			"index": 76,
+			"word": "that",
+			"start": 30.485,
+			"end": 30.722
+		},
+		{
+			"index": 77,
+			"word": "one",
+			"start": 30.722,
+			"end": 30.96
+		},
+		{
+			"index": 78,
+			"word": "decision",
+			"start": 30.96,
+			"end": 31.648
+		},
+		{
+			"index": 79,
+			"word": "and",
+			"start": 31.648,
+			"end": 31.785
+		},
+		{
+			"index": 80,
+			"word": "keeps",
+			"start": 31.785,
+			"end": 32.048
+		},
+		{
+			"index": 81,
+			"word": "the",
+			"start": 32.048,
+			"end": 32.135
+		},
+		{
+			"index": 82,
+			"word": "evaluation",
+			"start": 32.135,
+			"end": 32.873
+		},
+		{
+			"index": 83,
+			"word": "fixed.",
+			"start": 32.873,
+			"end": 33.873
+		},
+		{
+			"index": 84,
+			"word": "The",
+			"start": 33.873,
+			"end": 34.023
+		},
+		{
+			"index": 85,
+			"word": "two",
+			"start": 34.023,
+			"end": 34.335
+		},
+		{
+			"index": 86,
+			"word": "published",
+			"start": 35.005,
+			"end": 35.38
+		},
+		{
+			"index": 87,
+			"word": "snapshots",
+			"start": 35.38,
+			"end": 36.105
+		},
+		{
+			"index": 88,
+			"word": "show",
+			"start": 36.105,
+			"end": 36.355
+		},
+		{
+			"index": 89,
+			"word": "what",
+			"start": 36.355,
+			"end": 36.518
+		},
+		{
+			"index": 90,
+			"word": "changed",
+			"start": 36.518,
+			"end": 36.893
+		},
+		{
+			"index": 91,
+			"word": "across",
+			"start": 36.893,
+			"end": 37.23
+		},
+		{
+			"index": 92,
+			"word": "training.",
+			"start": 37.23,
+			"end": 38.055
+		},
+		{
+			"index": 93,
+			"word": "They",
+			"start": 38.055,
+			"end": 38.18
+		},
+		{
+			"index": 94,
+			"word": "do",
+			"start": 38.18,
+			"end": 38.293
+		},
+		{
+			"index": 95,
+			"word": "not",
+			"start": 38.293,
+			"end": 38.53
+		},
+		{
+			"index": 96,
+			"word": "isolate",
+			"start": 38.53,
+			"end": 39.03
+		},
+		{
+			"index": 97,
+			"word": "one",
+			"start": 39.03,
+			"end": 39.255
+		},
+		{
+			"index": 98,
+			"word": "cause.",
+			"start": 39.255,
+			"end": 40.08
+		}
+	],
+	"textHash": "e833acbf8b0b9b37",
+	"wordCount": 99,
+	"source": "generated"
+}

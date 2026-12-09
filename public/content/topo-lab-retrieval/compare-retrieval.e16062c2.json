@@ -1,0 +1,758 @@
+{
+	"id": "compare-retrieval",
+	"text": "Compare retrieval and answers Start with keyword search and the question about older versions of a note. At the default settings, the right passage is among the first three results, but the reader answers from the passage ranked first. Try semantic search and see what changes. Now pick the question about the maximum size of an export. The documents answer a similar question about uploads. A high similarity can still pull the reader toward a confident mistake. Change the minimum similarity and score all questions. Compare correct abstentions with correct answers. Raising the threshold can suppress a wrong answer and also suppress a useful one. The evidence columns look at where the supporting passage ranked. The answer and citation columns test what the reader did with the first passage. Pick one failure in each part before you decide which part to improve.",
+	"code": "",
+	"contentHash": "f3c2ac1acb4551d5",
+	"wordTimings": [
+		{
+			"word": "Compare",
+			"start": 0.275,
+			"end": 0.65,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "retrieval",
+			"start": 0.65,
+			"end": 1.15,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "and",
+			"start": 1.15,
+			"end": 1.275,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "answers",
+			"start": 1.275,
+			"end": 2.05,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Start",
+			"start": 2.695,
+			"end": 2.958,
+			"paragraphBreak": true
+		},
+		{
+			"word": "with",
+			"start": 2.958,
+			"end": 3.133
+		},
+		{
+			"word": "keyword",
+			"start": 3.133,
+			"end": 3.57
+		},
+		{
+			"word": "search",
+			"start": 3.57,
+			"end": 3.983
+		},
+		{
+			"word": "and",
+			"start": 3.983,
+			"end": 4.108
+		},
+		{
+			"word": "the",
+			"start": 4.108,
+			"end": 4.195
+		},
+		{
+			"word": "question",
+			"start": 4.195,
+			"end": 4.67
+		},
+		{
+			"word": "about",
+			"start": 4.67,
+			"end": 5.008
+		},
+		{
+			"word": "older",
+			"start": 5.008,
+			"end": 5.395
+		},
+		{
+			"word": "versions",
+			"start": 5.395,
+			"end": 5.883
+		},
+		{
+			"word": "of",
+			"start": 5.883,
+			"end": 5.958
+		},
+		{
+			"word": "a",
+			"start": 5.958,
+			"end": 6.02
+		},
+		{
+			"word": "note.",
+			"start": 6.02,
+			"end": 6.87
+		},
+		{
+			"word": "At",
+			"start": 6.87,
+			"end": 7.033
+		},
+		{
+			"word": "the",
+			"start": 7.033,
+			"end": 7.12
+		},
+		{
+			"word": "default",
+			"start": 7.12,
+			"end": 7.545
+		},
+		{
+			"word": "settings,",
+			"start": 7.545,
+			"end": 8.27
+		},
+		{
+			"word": "the",
+			"start": 8.27,
+			"end": 8.395
+		},
+		{
+			"word": "right",
+			"start": 8.395,
+			"end": 8.645
+		},
+		{
+			"word": "passage",
+			"start": 8.645,
+			"end": 9.17
+		},
+		{
+			"word": "is",
+			"start": 9.17,
+			"end": 9.295
+		},
+		{
+			"word": "among",
+			"start": 9.295,
+			"end": 9.532
+		},
+		{
+			"word": "the",
+			"start": 9.532,
+			"end": 9.67
+		},
+		{
+			"word": "first",
+			"start": 9.67,
+			"end": 10.083
+		},
+		{
+			"word": "three",
+			"start": 10.083,
+			"end": 10.32
+		},
+		{
+			"word": "results,",
+			"start": 10.32,
+			"end": 11.22
+		},
+		{
+			"word": "but",
+			"start": 11.22,
+			"end": 11.358
+		},
+		{
+			"word": "the",
+			"start": 11.358,
+			"end": 11.483
+		},
+		{
+			"word": "reader",
+			"start": 11.483,
+			"end": 11.833
+		},
+		{
+			"word": "answers",
+			"start": 11.833,
+			"end": 12.295
+		},
+		{
+			"word": "from",
+			"start": 12.295,
+			"end": 12.433
+		},
+		{
+			"word": "the",
+			"start": 12.433,
+			"end": 12.52
+		},
+		{
+			"word": "passage",
+			"start": 12.52,
+			"end": 13.045
+		},
+		{
+			"word": "ranked",
+			"start": 13.045,
+			"end": 13.345
+		},
+		{
+			"word": "first.",
+			"start": 13.345,
+			"end": 14.258
+		},
+		{
+			"word": "Try",
+			"start": 14.258,
+			"end": 14.545
+		},
+		{
+			"word": "semantic",
+			"start": 14.545,
+			"end": 15.07
+		},
+		{
+			"word": "search",
+			"start": 15.07,
+			"end": 15.483
+		},
+		{
+			"word": "and",
+			"start": 15.483,
+			"end": 15.658
+		},
+		{
+			"word": "see",
+			"start": 15.658,
+			"end": 15.895
+		},
+		{
+			"word": "what",
+			"start": 15.895,
+			"end": 16.47
+		},
+		{
+			"word": "changes.",
+			"start": 17.19,
+			"end": 18.215
+		},
+		{
+			"word": "Now",
+			"start": 18.735,
+			"end": 18.985,
+			"paragraphBreak": true
+		},
+		{
+			"word": "pick",
+			"start": 18.985,
+			"end": 19.185
+		},
+		{
+			"word": "the",
+			"start": 19.185,
+			"end": 19.285
+		},
+		{
+			"word": "question",
+			"start": 19.285,
+			"end": 19.76
+		},
+		{
+			"word": "about",
+			"start": 19.76,
+			"end": 19.998
+		},
+		{
+			"word": "the",
+			"start": 19.998,
+			"end": 20.123
+		},
+		{
+			"word": "maximum",
+			"start": 20.123,
+			"end": 20.673
+		},
+		{
+			"word": "size",
+			"start": 20.673,
+			"end": 21.11
+		},
+		{
+			"word": "of",
+			"start": 21.11,
+			"end": 21.197
+		},
+		{
+			"word": "an",
+			"start": 21.197,
+			"end": 21.285
+		},
+		{
+			"word": "export.",
+			"start": 21.285,
+			"end": 22.31
+		},
+		{
+			"word": "The",
+			"start": 22.31,
+			"end": 22.41
+		},
+		{
+			"word": "documents",
+			"start": 22.41,
+			"end": 22.998
+		},
+		{
+			"word": "answer",
+			"start": 22.998,
+			"end": 23.41
+		},
+		{
+			"word": "a",
+			"start": 23.41,
+			"end": 23.535
+		},
+		{
+			"word": "similar",
+			"start": 23.535,
+			"end": 23.985
+		},
+		{
+			"word": "question",
+			"start": 23.985,
+			"end": 24.635
+		},
+		{
+			"word": "about",
+			"start": 24.635,
+			"end": 24.985
+		},
+		{
+			"word": "uploads.",
+			"start": 24.985,
+			"end": 26.097
+		},
+		{
+			"word": "A",
+			"start": 26.097,
+			"end": 26.222
+		},
+		{
+			"word": "high",
+			"start": 26.222,
+			"end": 26.523
+		},
+		{
+			"word": "similarity",
+			"start": 26.523,
+			"end": 27.185
+		},
+		{
+			"word": "can",
+			"start": 27.185,
+			"end": 27.36
+		},
+		{
+			"word": "still",
+			"start": 27.36,
+			"end": 27.635
+		},
+		{
+			"word": "pull",
+			"start": 27.635,
+			"end": 27.847
+		},
+		{
+			"word": "the",
+			"start": 27.847,
+			"end": 27.935
+		},
+		{
+			"word": "reader",
+			"start": 27.935,
+			"end": 28.273
+		},
+		{
+			"word": "toward",
+			"start": 28.273,
+			"end": 28.61
+		},
+		{
+			"word": "a",
+			"start": 28.61,
+			"end": 28.722
+		},
+		{
+			"word": "confident",
+			"start": 28.722,
+			"end": 29.298
+		},
+		{
+			"word": "mistake.",
+			"start": 29.298,
+			"end": 30.335
+		},
+		{
+			"word": "Change",
+			"start": 30.335,
+			"end": 30.735
+		},
+		{
+			"word": "the",
+			"start": 30.735,
+			"end": 30.847
+		},
+		{
+			"word": "minimum",
+			"start": 30.847,
+			"end": 31.235
+		},
+		{
+			"word": "similarity",
+			"start": 31.235,
+			"end": 31.972
+		},
+		{
+			"word": "and",
+			"start": 31.972,
+			"end": 32.148
+		},
+		{
+			"word": "score",
+			"start": 32.148,
+			"end": 32.535
+		},
+		{
+			"word": "all",
+			"start": 32.535,
+			"end": 32.735
+		},
+		{
+			"word": "questions.",
+			"start": 32.735,
+			"end": 33.76
+		},
+		{
+			"word": "Compare",
+			"start": 34.23,
+			"end": 34.63
+		},
+		{
+			"word": "correct",
+			"start": 34.63,
+			"end": 35.018
+		},
+		{
+			"word": "abstentions",
+			"start": 35.018,
+			"end": 35.805
+		},
+		{
+			"word": "with",
+			"start": 35.805,
+			"end": 35.98
+		},
+		{
+			"word": "correct",
+			"start": 35.98,
+			"end": 36.38
+		},
+		{
+			"word": "answers.",
+			"start": 36.38,
+			"end": 37.53
+		},
+		{
+			"word": "Raising",
+			"start": 37.53,
+			"end": 37.967
+		},
+		{
+			"word": "the",
+			"start": 37.967,
+			"end": 38.067
+		},
+		{
+			"word": "threshold",
+			"start": 38.067,
+			"end": 38.705
+		},
+		{
+			"word": "can",
+			"start": 38.705,
+			"end": 38.855
+		},
+		{
+			"word": "suppress",
+			"start": 38.855,
+			"end": 39.255
+		},
+		{
+			"word": "a",
+			"start": 39.255,
+			"end": 39.368
+		},
+		{
+			"word": "wrong",
+			"start": 39.368,
+			"end": 39.705
+		},
+		{
+			"word": "answer",
+			"start": 39.705,
+			"end": 40.455
+		},
+		{
+			"word": "and",
+			"start": 40.455,
+			"end": 40.605
+		},
+		{
+			"word": "also",
+			"start": 40.605,
+			"end": 40.98
+		},
+		{
+			"word": "suppress",
+			"start": 40.98,
+			"end": 41.43
+		},
+		{
+			"word": "a",
+			"start": 41.43,
+			"end": 41.543
+		},
+		{
+			"word": "useful",
+			"start": 41.543,
+			"end": 41.955
+		},
+		{
+			"word": "one.",
+			"start": 41.955,
+			"end": 42.63
+		},
+		{
+			"word": "The",
+			"start": 43.1,
+			"end": 43.225,
+			"paragraphBreak": true
+		},
+		{
+			"word": "evidence",
+			"start": 43.225,
+			"end": 43.713
+		},
+		{
+			"word": "columns",
+			"start": 43.713,
+			"end": 44.238
+		},
+		{
+			"word": "look",
+			"start": 44.238,
+			"end": 44.463
+		},
+		{
+			"word": "at",
+			"start": 44.463,
+			"end": 44.65
+		},
+		{
+			"word": "where",
+			"start": 44.65,
+			"end": 44.788
+		},
+		{
+			"word": "the",
+			"start": 44.788,
+			"end": 44.875
+		},
+		{
+			"word": "supporting",
+			"start": 44.875,
+			"end": 45.4
+		},
+		{
+			"word": "passage",
+			"start": 45.4,
+			"end": 45.85
+		},
+		{
+			"word": "ranked.",
+			"start": 45.85,
+			"end": 46.725
+		},
+		{
+			"word": "The",
+			"start": 46.725,
+			"end": 46.888
+		},
+		{
+			"word": "answer",
+			"start": 46.888,
+			"end": 47.413
+		},
+		{
+			"word": "and",
+			"start": 47.413,
+			"end": 47.55
+		},
+		{
+			"word": "citation",
+			"start": 47.55,
+			"end": 48.15
+		},
+		{
+			"word": "columns",
+			"start": 48.15,
+			"end": 48.9
+		},
+		{
+			"word": "test",
+			"start": 48.9,
+			"end": 49.275
+		},
+		{
+			"word": "what",
+			"start": 49.275,
+			"end": 49.413
+		},
+		{
+			"word": "the",
+			"start": 49.413,
+			"end": 49.513
+		},
+		{
+			"word": "reader",
+			"start": 49.513,
+			"end": 49.863
+		},
+		{
+			"word": "did",
+			"start": 49.863,
+			"end": 50.275
+		},
+		{
+			"word": "with",
+			"start": 50.275,
+			"end": 50.413
+		},
+		{
+			"word": "the",
+			"start": 50.413,
+			"end": 50.513
+		},
+		{
+			"word": "first",
+			"start": 50.513,
+			"end": 50.85
+		},
+		{
+			"word": "passage.",
+			"start": 50.85,
+			"end": 51.913
+		},
+		{
+			"word": "Pick",
+			"start": 51.913,
+			"end": 52.175
+		},
+		{
+			"word": "one",
+			"start": 52.175,
+			"end": 52.413
+		},
+		{
+			"word": "failure",
+			"start": 52.413,
+			"end": 52.9
+		},
+		{
+			"word": "in",
+			"start": 52.9,
+			"end": 53.063
+		},
+		{
+			"word": "each",
+			"start": 53.063,
+			"end": 53.3
+		},
+		{
+			"word": "part",
+			"start": 53.3,
+			"end": 53.625
+		},
+		{
+			"word": "before",
+			"start": 53.625,
+			"end": 53.975
+		},
+		{
+			"word": "you",
+			"start": 53.975,
+			"end": 54.125
+		},
+		{
+			"word": "decide",
+			"start": 54.125,
+			"end": 54.6
+		},
+		{
+			"word": "which",
+			"start": 54.6,
+			"end": 54.8
+		},
+		{
+			"word": "part",
+			"start": 54.8,
+			"end": 55.05
+		},
+		{
+			"word": "to",
+			"start": 55.05,
+			"end": 55.2
+		},
+		{
+			"word": "improve.",
+			"start": 55.2,
+			"end": 56.2
+		}
+	],
+	"componentFlow": {
+		"name": "RetrievalLab",
+		"steps": [
+			{
+				"name": "start",
+				"at": "start"
+			}
+		],
+		"snapshots": [
+			{
+				"state": {}
+			}
+		]
+	},
+	"componentStepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 142
+	},
+	"groupId": "retrieval-comparison",
+	"groupTitle": "Compare retrieval and answers",
+	"isFirstInGroup": true,
+	"audioFile": "compare-retrieval.a6aa2121.webm"
+}

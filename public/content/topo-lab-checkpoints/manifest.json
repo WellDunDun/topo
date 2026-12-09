@@ -1,0 +1,42 @@
+{
+	"id": "topo-lab-checkpoints",
+	"title": "4. Checkpoint Comparison Lab",
+	"description": "Compare two real Olmicro snapshots on the same prompts and trace the weights back to training.",
+	"sections": [
+		{
+			"id": "pin-the-revisions",
+			"file": "pin-the-revisions.ecaf3ba9.json"
+		},
+		{
+			"id": "compare-checkpoints",
+			"file": "compare-checkpoints.d1e099a8.json"
+		},
+		{
+			"id": "trace-the-artifacts",
+			"file": "trace-the-artifacts.5ef66666.json"
+		}
+	],
+	"groups": [
+		{
+			"id": "pinning",
+			"title": "Pin the model and tokenizer",
+			"sectionIds": [
+				"pin-the-revisions"
+			]
+		},
+		{
+			"id": "checkpoint-comparison",
+			"title": "Compare the checkpoints",
+			"sectionIds": [
+				"compare-checkpoints"
+			]
+		},
+		{
+			"id": "reproducibility",
+			"title": "Trace the training artifacts",
+			"sectionIds": [
+				"trace-the-artifacts"
+			]
+		}
+	]
+}

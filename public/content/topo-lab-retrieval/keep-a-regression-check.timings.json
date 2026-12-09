@@ -1,0 +1,697 @@
+{
+	"wordTimings": [
+		{
+			"index": 0,
+			"word": "Keep",
+			"start": 0.275,
+			"end": 0.463
+		},
+		{
+			"index": 1,
+			"word": "a",
+			"start": 0.463,
+			"end": 0.525
+		},
+		{
+			"index": 2,
+			"word": "regression",
+			"start": 0.525,
+			"end": 1.088
+		},
+		{
+			"index": 3,
+			"word": "check",
+			"start": 1.088,
+			"end": 1.625
+		},
+		{
+			"index": 4,
+			"word": "Give",
+			"start": 2.295,
+			"end": 2.458
+		},
+		{
+			"index": 5,
+			"word": "the",
+			"start": 2.458,
+			"end": 2.608
+		},
+		{
+			"index": 6,
+			"word": "export",
+			"start": 2.608,
+			"end": 3.095
+		},
+		{
+			"index": 7,
+			"word": "question",
+			"start": 3.095,
+			"end": 3.57
+		},
+		{
+			"index": 8,
+			"word": "a",
+			"start": 3.57,
+			"end": 3.683
+		},
+		{
+			"index": 9,
+			"word": "stable",
+			"start": 3.683,
+			"end": 4.158
+		},
+		{
+			"index": 10,
+			"word": "identifier,",
+			"start": 4.158,
+			"end": 5.308
+		},
+		{
+			"index": 11,
+			"word": "save",
+			"start": 5.308,
+			"end": 5.583
+		},
+		{
+			"index": 12,
+			"word": "the",
+			"start": 5.583,
+			"end": 5.67
+		},
+		{
+			"index": 13,
+			"word": "response",
+			"start": 5.67,
+			"end": 6.32
+		},
+		{
+			"index": 14,
+			"word": "and",
+			"start": 6.32,
+			"end": 6.445
+		},
+		{
+			"index": 15,
+			"word": "citation,",
+			"start": 6.445,
+			"end": 7.495
+		},
+		{
+			"index": 16,
+			"word": "and",
+			"start": 7.495,
+			"end": 7.62
+		},
+		{
+			"index": 17,
+			"word": "record",
+			"start": 7.62,
+			"end": 7.995
+		},
+		{
+			"index": 18,
+			"word": "that",
+			"start": 7.995,
+			"end": 8.145
+		},
+		{
+			"index": 19,
+			"word": "abstaining",
+			"start": 8.145,
+			"end": 8.883
+		},
+		{
+			"index": 20,
+			"word": "is",
+			"start": 8.883,
+			"end": 9.033
+		},
+		{
+			"index": 21,
+			"word": "the",
+			"start": 9.033,
+			"end": 9.17
+		},
+		{
+			"index": 22,
+			"word": "expected",
+			"start": 9.17,
+			"end": 9.745
+		},
+		{
+			"index": 23,
+			"word": "behavior.",
+			"start": 9.745,
+			"end": 11.07
+		},
+		{
+			"index": 24,
+			"word": "Replay",
+			"start": 11.07,
+			"end": 11.495
+		},
+		{
+			"index": 25,
+			"word": "the",
+			"start": 11.495,
+			"end": 11.633
+		},
+		{
+			"index": 26,
+			"word": "same",
+			"start": 11.633,
+			"end": 11.983
+		},
+		{
+			"index": 27,
+			"word": "check",
+			"start": 11.983,
+			"end": 12.358
+		},
+		{
+			"index": 28,
+			"word": "after",
+			"start": 12.358,
+			"end": 12.645
+		},
+		{
+			"index": 29,
+			"word": "you",
+			"start": 12.645,
+			"end": 12.845
+		},
+		{
+			"index": 30,
+			"word": "change",
+			"start": 12.845,
+			"end": 13.245
+		},
+		{
+			"index": 31,
+			"word": "the",
+			"start": 13.245,
+			"end": 13.345
+		},
+		{
+			"index": 32,
+			"word": "retriever",
+			"start": 13.345,
+			"end": 14.095
+		},
+		{
+			"index": 33,
+			"word": "or",
+			"start": 14.095,
+			"end": 14.27
+		},
+		{
+			"index": 34,
+			"word": "answer",
+			"start": 14.27,
+			"end": 14.57
+		},
+		{
+			"index": 35,
+			"word": "policy.",
+			"start": 14.57,
+			"end": 15.495
+		},
+		{
+			"index": 36,
+			"word": "The",
+			"start": 15.965,
+			"end": 16.04
+		},
+		{
+			"index": 37,
+			"word": "browser",
+			"start": 16.04,
+			"end": 16.528
+		},
+		{
+			"index": 38,
+			"word": "runs",
+			"start": 16.528,
+			"end": 16.84
+		},
+		{
+			"index": 39,
+			"word": "the",
+			"start": 16.84,
+			"end": 16.94
+		},
+		{
+			"index": 40,
+			"word": "rankings",
+			"start": 16.94,
+			"end": 17.553
+		},
+		{
+			"index": 41,
+			"word": "and",
+			"start": 17.553,
+			"end": 17.703
+		},
+		{
+			"index": 42,
+			"word": "scores",
+			"start": 17.703,
+			"end": 18.165
+		},
+		{
+			"index": 43,
+			"word": "directly.",
+			"start": 18.165,
+			"end": 19.24
+		},
+		{
+			"index": 44,
+			"word": "We",
+			"start": 19.24,
+			"end": 19.365
+		},
+		{
+			"index": 45,
+			"word": "recorded",
+			"start": 19.365,
+			"end": 19.778
+		},
+		{
+			"index": 46,
+			"word": "the",
+			"start": 19.778,
+			"end": 19.865
+		},
+		{
+			"index": 47,
+			"word": "passage",
+			"start": 19.865,
+			"end": 20.478
+		},
+		{
+			"index": 48,
+			"word": "and",
+			"start": 20.478,
+			"end": 20.627
+		},
+		{
+			"index": 49,
+			"word": "query",
+			"start": 20.627,
+			"end": 21.015
+		},
+		{
+			"index": 50,
+			"word": "embeddings",
+			"start": 21.015,
+			"end": 21.615
+		},
+		{
+			"index": 51,
+			"word": "in",
+			"start": 21.615,
+			"end": 21.703
+		},
+		{
+			"index": 52,
+			"word": "advance",
+			"start": 21.703,
+			"end": 22.54
+		},
+		{
+			"index": 53,
+			"word": "so",
+			"start": 22.54,
+			"end": 22.678
+		},
+		{
+			"index": 54,
+			"word": "the",
+			"start": 22.678,
+			"end": 22.79
+		},
+		{
+			"index": 55,
+			"word": "exercise",
+			"start": 22.79,
+			"end": 23.49
+		},
+		{
+			"index": 56,
+			"word": "uses",
+			"start": 23.49,
+			"end": 23.89
+		},
+		{
+			"index": 57,
+			"word": "no",
+			"start": 23.89,
+			"end": 24.165
+		},
+		{
+			"index": 58,
+			"word": "model",
+			"start": 24.165,
+			"end": 24.515
+		},
+		{
+			"index": 59,
+			"word": "download.",
+			"start": 24.515,
+			"end": 25.627
+		},
+		{
+			"index": 60,
+			"word": "The",
+			"start": 25.627,
+			"end": 25.778
+		},
+		{
+			"index": 61,
+			"word": "source",
+			"start": 25.778,
+			"end": 26.19
+		},
+		{
+			"index": 62,
+			"word": "includes",
+			"start": 26.19,
+			"end": 26.603
+		},
+		{
+			"index": 63,
+			"word": "a",
+			"start": 26.603,
+			"end": 26.678
+		},
+		{
+			"index": 64,
+			"word": "script",
+			"start": 26.678,
+			"end": 27.09
+		},
+		{
+			"index": 65,
+			"word": "to",
+			"start": 27.09,
+			"end": 27.215
+		},
+		{
+			"index": 66,
+			"word": "rebuild",
+			"start": 27.215,
+			"end": 27.627
+		},
+		{
+			"index": 67,
+			"word": "the",
+			"start": 27.627,
+			"end": 27.715
+		},
+		{
+			"index": 68,
+			"word": "vectors",
+			"start": 27.715,
+			"end": 28.49
+		},
+		{
+			"index": 69,
+			"word": "and",
+			"start": 28.49,
+			"end": 28.627
+		},
+		{
+			"index": 70,
+			"word": "a",
+			"start": 28.627,
+			"end": 28.69
+		},
+		{
+			"index": 71,
+			"word": "regression",
+			"start": 28.69,
+			"end": 29.252
+		},
+		{
+			"index": 72,
+			"word": "check",
+			"start": 29.252,
+			"end": 29.54
+		},
+		{
+			"index": 73,
+			"word": "for",
+			"start": 29.54,
+			"end": 29.653
+		},
+		{
+			"index": 74,
+			"word": "the",
+			"start": 29.653,
+			"end": 29.79
+		},
+		{
+			"index": 75,
+			"word": "export",
+			"start": 29.79,
+			"end": 30.665
+		},
+		{
+			"index": 76,
+			"word": "question.",
+			"start": 31.26,
+			"end": 31.985
+		},
+		{
+			"index": 77,
+			"word": "The",
+			"start": 31.985,
+			"end": 32.085
+		},
+		{
+			"index": 78,
+			"word": "Haystack",
+			"start": 32.085,
+			"end": 32.61
+		},
+		{
+			"index": 79,
+			"word": "notebook",
+			"start": 32.61,
+			"end": 33.123
+		},
+		{
+			"index": 80,
+			"word": "is",
+			"start": 33.123,
+			"end": 33.248
+		},
+		{
+			"index": 81,
+			"word": "a",
+			"start": 33.248,
+			"end": 33.31
+		},
+		{
+			"index": 82,
+			"word": "practical",
+			"start": 33.31,
+			"end": 33.86
+		},
+		{
+			"index": 83,
+			"word": "next",
+			"start": 33.86,
+			"end": 34.123
+		},
+		{
+			"index": 84,
+			"word": "step",
+			"start": 34.123,
+			"end": 34.573
+		},
+		{
+			"index": 85,
+			"word": "for",
+			"start": 34.573,
+			"end": 34.748
+		},
+		{
+			"index": 86,
+			"word": "adding",
+			"start": 34.748,
+			"end": 35.06
+		},
+		{
+			"index": 87,
+			"word": "a",
+			"start": 35.06,
+			"end": 35.135
+		},
+		{
+			"index": 88,
+			"word": "reranker.",
+			"start": 35.135,
+			"end": 36.135
+		},
+		{
+			"index": 89,
+			"word": "Use",
+			"start": 36.655,
+			"end": 36.905
+		},
+		{
+			"index": 90,
+			"word": "this",
+			"start": 36.905,
+			"end": 37.105
+		},
+		{
+			"index": 91,
+			"word": "exercise",
+			"start": 37.105,
+			"end": 37.805
+		},
+		{
+			"index": 92,
+			"word": "to",
+			"start": 37.805,
+			"end": 37.93
+		},
+		{
+			"index": 93,
+			"word": "learn",
+			"start": 37.93,
+			"end": 38.255
+		},
+		{
+			"index": 94,
+			"word": "where",
+			"start": 38.255,
+			"end": 38.43
+		},
+		{
+			"index": 95,
+			"word": "a",
+			"start": 38.43,
+			"end": 38.543
+		},
+		{
+			"index": 96,
+			"word": "failure",
+			"start": 38.543,
+			"end": 39.005
+		},
+		{
+			"index": 97,
+			"word": "comes",
+			"start": 39.005,
+			"end": 39.305
+		},
+		{
+			"index": 98,
+			"word": "from.",
+			"start": 39.305,
+			"end": 40.143
+		},
+		{
+			"index": 99,
+			"word": "Give",
+			"start": 40.143,
+			"end": 40.355
+		},
+		{
+			"index": 100,
+			"word": "a",
+			"start": 40.355,
+			"end": 40.467
+		},
+		{
+			"index": 101,
+			"word": "real",
+			"start": 40.467,
+			"end": 40.755
+		},
+		{
+			"index": 102,
+			"word": "application",
+			"start": 40.755,
+			"end": 41.543
+		},
+		{
+			"index": 103,
+			"word": "its",
+			"start": 41.543,
+			"end": 41.768
+		},
+		{
+			"index": 104,
+			"word": "own",
+			"start": 41.768,
+			"end": 42.03
+		},
+		{
+			"index": 105,
+			"word": "questions,",
+			"start": 42.03,
+			"end": 42.955
+		},
+		{
+			"index": 106,
+			"word": "evidence",
+			"start": 42.955,
+			"end": 43.405
+		},
+		{
+			"index": 107,
+			"word": "labels,",
+			"start": 43.405,
+			"end": 44.155
+		},
+		{
+			"index": 108,
+			"word": "and",
+			"start": 44.155,
+			"end": 44.268
+		},
+		{
+			"index": 109,
+			"word": "examples",
+			"start": 44.268,
+			"end": 44.905
+		},
+		{
+			"index": 110,
+			"word": "that",
+			"start": 44.905,
+			"end": 45.043
+		},
+		{
+			"index": 111,
+			"word": "the",
+			"start": 45.043,
+			"end": 45.13
+		},
+		{
+			"index": 112,
+			"word": "documents",
+			"start": 45.13,
+			"end": 45.755
+		},
+		{
+			"index": 113,
+			"word": "cannot",
+			"start": 45.755,
+			"end": 46.105
+		},
+		{
+			"index": 114,
+			"word": "answer.",
+			"start": 46.105,
+			"end": 47.005
+		}
+	],
+	"textHash": "f96934e23d1e2140",
+	"wordCount": 115,
+	"source": "generated"
+}

@@ -69,6 +69,20 @@
 			"title": "3. Vision Language Models",
 			"order": 11,
 			"sectionsCount": 40
+		},
+		{
+			"id": "topo-lab-retrieval",
+			"title": "3. Retrieval and Evaluation Lab",
+			"description": "Compare keyword, semantic, and hybrid search. Score the evidence, the answers, and when the reader abstains.",
+			"order": 12,
+			"sectionsCount": 3
+		},
+		{
+			"id": "topo-lab-checkpoints",
+			"title": "4. Checkpoint Comparison Lab",
+			"description": "Compare two real Olmicro snapshots on the same prompts and trace the weights back to training.",
+			"order": 13,
+			"sectionsCount": 3
 		}
 	]
 }

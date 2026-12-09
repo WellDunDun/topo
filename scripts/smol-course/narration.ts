@@ -15,11 +15,18 @@ const chapterFilter = process.argv[2]
 const course =
 	chapterFilter === "training-agents" || chapterFilter?.startsWith("training-agents-")
 		? "training-agents"
-		: "smol-course"
+		: chapterFilter === "topo-labs" || chapterFilter?.startsWith("topo-lab-")
+			? "topo-labs"
+			: "smol-course"
 const scratch = join(root, ".authoring", course)
 const voice = "kokoro-0.9.4-af-heart-v1"
 const emoji = /\p{RGI_Emoji}|\p{Extended_Pictographic}[\ufe0e\ufe0f]?/gv
-const chapterData = new Bun.Glob(course === "training-agents" ? "training-agents-*/data.json" : "smol-*/data.json")
+const contentPatterns = {
+	"training-agents": "training-agents-*/data.json",
+	"topo-labs": "topo-lab-*/data.json",
+	"smol-course": "smol-*/data.json",
+}
+const chapterData = new Bun.Glob(contentPatterns[course])
 const paths = Array.from(chapterData.scanSync({ cwd: join(root, "content") })).sort()
 const jobs = []
 

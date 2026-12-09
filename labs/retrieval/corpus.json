@@ -1,0 +1,65 @@
+{
+	"documents": [
+		{
+			"id": "retention",
+			"title": "Deleted notebook retention",
+			"text": "Deleted notebooks move into the trash. A deleted notebook can be restored for 30 days. At the end of that window it is permanently removed.",
+			"answer": "30 days"
+		},
+		{
+			"id": "backups",
+			"title": "Backup history",
+			"text": "The desktop app keeps a rolling history of notebook backups. Restore points expire after 7 days. Backup history is independent of the trash.",
+			"answer": "7 days"
+		},
+		{
+			"id": "offline",
+			"title": "Offline editing",
+			"text": "You can edit notes without a network connection. Saved changes are queued on the device and sent automatically when a connection returns.",
+			"answer": "Changes sync when the connection returns."
+		},
+		{
+			"id": "sync-conflicts",
+			"title": "Overlapping changes",
+			"text": "When two devices edit the same note before either receives the other's change, the app preserves both versions in a conflict copy.",
+			"answer": "Both versions are preserved in a conflict copy."
+		},
+		{
+			"id": "export",
+			"title": "Portable archives",
+			"text": "Choose Export Notebook to download a ZIP archive. The archive holds a Markdown file for each note and an attachments folder for images and PDFs.",
+			"answer": "A ZIP containing Markdown files and attachments."
+		},
+		{
+			"id": "import-limit",
+			"title": "Archive upload limit",
+			"text": "The Import Notebook action accepts an archive of up to 50 MB. Split larger archives into separate uploads. This restriction applies to uploads only.",
+			"answer": "50 MB"
+		},
+		{
+			"id": "history",
+			"title": "Earlier note drafts",
+			"text": "Use Revision History to inspect and restore an earlier version of one note. History keeps the 20 most recent saved revisions per note.",
+			"answer": "20 saved revisions per note."
+		},
+		{
+			"id": "sharing",
+			"title": "Read-only share links",
+			"text": "A shared notebook link allows visitors to read the notebook without an account. Disable the link in Sharing settings to revoke access immediately.",
+			"answer": "Disable the link in Sharing settings."
+		}
+	],
+	"cases": [
+		{ "id": "deleted-notebook", "question": "How long can I restore a deleted notebook?", "expected": { "document": "retention", "answer": "30 days" } },
+		{ "id": "backup-expiry", "question": "When do backup restore points expire?", "expected": { "document": "backups", "answer": "7 days" } },
+		{ "id": "no-internet", "question": "What happens to changes I make on a flight with no internet?", "expected": { "document": "offline", "answer": "Changes sync when the connection returns." } },
+		{ "id": "two-devices", "question": "Will I lose someone's work if a phone and laptop change the same note at once?", "expected": { "document": "sync-conflicts", "answer": "Both versions are preserved in a conflict copy." } },
+		{ "id": "portable-format", "question": "What do I get when I export a notebook with pictures?", "expected": { "document": "export", "answer": "A ZIP containing Markdown files and attachments." } },
+		{ "id": "upload-limit", "question": "What is the biggest notebook archive I can upload?", "expected": { "document": "import-limit", "answer": "50 MB" } },
+		{ "id": "earlier-drafts", "question": "How many older versions of a note are kept?", "expected": { "document": "history", "answer": "20 saved revisions per note." } },
+		{ "id": "revoke-link", "question": "How do I stop someone from using an existing shared link?", "expected": { "document": "sharing", "answer": "Disable the link in Sharing settings." } },
+		{ "id": "export-limit", "question": "What is the maximum size of a notebook export?", "expected": null },
+		{ "id": "encrypted-backups", "question": "Are notebook backups encrypted with my own key?", "expected": null },
+		{ "id": "calendar", "question": "Can I subscribe to changes from my calendar app?", "expected": null }
+	]
+}

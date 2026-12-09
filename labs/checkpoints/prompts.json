@@ -1,0 +1,10 @@
+[
+	{ "id": "geography", "prompt": "The capital of France is", "reference": " Paris." },
+	{ "id": "conversion", "prompt": "A kilometer contains", "reference": " one thousand meters." },
+	{ "id": "arithmetic", "prompt": "7 multiplied by 8 equals", "reference": " 56." },
+	{ "id": "python", "prompt": "In Python the built-in function that returns the length of a list is", "reference": " len." },
+	{ "id": "sequence", "prompt": "The next number in the sequence 2, 4, 6, 8 is", "reference": " 10." },
+	{ "id": "science", "prompt": "Plants use sunlight to make food through a process called", "reference": " photosynthesis." },
+	{ "id": "grammar", "prompt": "The plural form of the English word mouse is", "reference": " mice." },
+	{ "id": "definition", "prompt": "A shape with three straight sides is called", "reference": " a triangle." }
+]

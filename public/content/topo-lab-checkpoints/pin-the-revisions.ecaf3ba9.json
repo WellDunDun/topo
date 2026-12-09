@@ -1,0 +1,528 @@
+{
+	"id": "pin-the-revisions",
+	"text": "Pin the model and tokenizer A checkpoint captures model weights at a point in training. Ai Two publishes weights and intermediate snapshots for Olmicro. Here we compare the snapshot at one hundred thousand pretraining steps with the released base model. Both are from the two hundred seventy-five million parameter model. We pinned each revision and checked its weight checksum. Both snapshots use the same tokenizer. We used the same prompts, greedy decoding, and a maximum of sixteen generated tokens on a CPU. These are base models, so they continue text and may drift beyond the short answer you expect.",
+	"code": "",
+	"contentHash": "e0d1ab533cae9519",
+	"wordTimings": [
+		{
+			"word": "Pin",
+			"start": 0.275,
+			"end": 0.463,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "the",
+			"start": 0.463,
+			"end": 0.55,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "model",
+			"start": 0.55,
+			"end": 1.013,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "and",
+			"start": 1.013,
+			"end": 1.15,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "tokenizer",
+			"start": 1.15,
+			"end": 2.1,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "A",
+			"start": 2.72,
+			"end": 2.808,
+			"paragraphBreak": true
+		},
+		{
+			"word": "checkpoint",
+			"start": 2.808,
+			"end": 3.383
+		},
+		{
+			"word": "captures",
+			"start": 3.383,
+			"end": 3.908
+		},
+		{
+			"word": "model",
+			"start": 3.908,
+			"end": 4.295
+		},
+		{
+			"word": "weights",
+			"start": 4.295,
+			"end": 4.62
+		},
+		{
+			"word": "at",
+			"start": 4.62,
+			"end": 4.708
+		},
+		{
+			"word": "a",
+			"start": 4.708,
+			"end": 4.783
+		},
+		{
+			"word": "point",
+			"start": 4.783,
+			"end": 5.145
+		},
+		{
+			"word": "in",
+			"start": 5.145,
+			"end": 5.27
+		},
+		{
+			"word": "training.",
+			"start": 5.27,
+			"end": 6.258
+		},
+		{
+			"word": "Ai",
+			"start": 6.258,
+			"end": 6.695
+		},
+		{
+			"word": "Two",
+			"start": 6.695,
+			"end": 7.108
+		},
+		{
+			"word": "publishes",
+			"start": 7.108,
+			"end": 7.658
+		},
+		{
+			"word": "weights",
+			"start": 7.658,
+			"end": 8.183
+		},
+		{
+			"word": "and",
+			"start": 8.183,
+			"end": 8.32
+		},
+		{
+			"word": "intermediate",
+			"start": 8.32,
+			"end": 8.945
+		},
+		{
+			"word": "snapshots",
+			"start": 8.945,
+			"end": 9.57
+		},
+		{
+			"word": "for",
+			"start": 9.57,
+			"end": 9.695
+		},
+		{
+			"word": "Olmicro.",
+			"start": 9.695,
+			"end": 10.795
+		},
+		{
+			"word": "Here",
+			"start": 10.795,
+			"end": 11.045
+		},
+		{
+			"word": "we",
+			"start": 11.045,
+			"end": 11.17
+		},
+		{
+			"word": "compare",
+			"start": 11.17,
+			"end": 11.533
+		},
+		{
+			"word": "the",
+			"start": 11.533,
+			"end": 11.62
+		},
+		{
+			"word": "snapshot",
+			"start": 11.62,
+			"end": 12.208
+		},
+		{
+			"word": "at",
+			"start": 12.208,
+			"end": 12.32
+		},
+		{
+			"word": "one",
+			"start": 12.32,
+			"end": 12.47
+		},
+		{
+			"word": "hundred",
+			"start": 12.47,
+			"end": 12.833
+		},
+		{
+			"word": "thousand",
+			"start": 12.833,
+			"end": 13.245
+		},
+		{
+			"word": "pretraining",
+			"start": 13.245,
+			"end": 13.745
+		},
+		{
+			"word": "steps",
+			"start": 13.745,
+			"end": 14.22
+		},
+		{
+			"word": "with",
+			"start": 14.22,
+			"end": 14.358
+		},
+		{
+			"word": "the",
+			"start": 14.358,
+			"end": 14.445
+		},
+		{
+			"word": "released",
+			"start": 14.445,
+			"end": 14.92
+		},
+		{
+			"word": "base",
+			"start": 14.92,
+			"end": 15.195
+		},
+		{
+			"word": "model.",
+			"start": 15.195,
+			"end": 16.045
+		},
+		{
+			"word": "Both",
+			"start": 16.045,
+			"end": 16.433
+		},
+		{
+			"word": "are",
+			"start": 16.433,
+			"end": 16.595
+		},
+		{
+			"word": "from",
+			"start": 16.595,
+			"end": 17.22
+		},
+		{
+			"word": "the",
+			"start": 17.79,
+			"end": 17.903
+		},
+		{
+			"word": "two",
+			"start": 17.903,
+			"end": 18.14
+		},
+		{
+			"word": "hundred",
+			"start": 18.14,
+			"end": 18.515
+		},
+		{
+			"word": "seventy-five",
+			"start": 18.515,
+			"end": 19.24
+		},
+		{
+			"word": "million",
+			"start": 19.24,
+			"end": 19.69
+		},
+		{
+			"word": "parameter",
+			"start": 19.69,
+			"end": 20.215
+		},
+		{
+			"word": "model.",
+			"start": 20.215,
+			"end": 21.015
+		},
+		{
+			"word": "We",
+			"start": 21.485,
+			"end": 21.623,
+			"paragraphBreak": true
+		},
+		{
+			"word": "pinned",
+			"start": 21.623,
+			"end": 21.947
+		},
+		{
+			"word": "each",
+			"start": 21.947,
+			"end": 22.185
+		},
+		{
+			"word": "revision",
+			"start": 22.185,
+			"end": 22.748
+		},
+		{
+			"word": "and",
+			"start": 22.748,
+			"end": 22.898
+		},
+		{
+			"word": "checked",
+			"start": 22.898,
+			"end": 23.173
+		},
+		{
+			"word": "its",
+			"start": 23.173,
+			"end": 23.36
+		},
+		{
+			"word": "weight",
+			"start": 23.36,
+			"end": 23.623
+		},
+		{
+			"word": "checksum.",
+			"start": 23.623,
+			"end": 24.735
+		},
+		{
+			"word": "Both",
+			"start": 24.735,
+			"end": 25.035
+		},
+		{
+			"word": "snapshots",
+			"start": 25.035,
+			"end": 25.697
+		},
+		{
+			"word": "use",
+			"start": 25.697,
+			"end": 25.96
+		},
+		{
+			"word": "the",
+			"start": 25.96,
+			"end": 26.098
+		},
+		{
+			"word": "same",
+			"start": 26.098,
+			"end": 26.435
+		},
+		{
+			"word": "tokenizer.",
+			"start": 26.435,
+			"end": 27.66
+		},
+		{
+			"word": "We",
+			"start": 27.66,
+			"end": 27.81
+		},
+		{
+			"word": "used",
+			"start": 27.81,
+			"end": 28.072
+		},
+		{
+			"word": "the",
+			"start": 28.072,
+			"end": 28.173
+		},
+		{
+			"word": "same",
+			"start": 28.173,
+			"end": 28.485
+		},
+		{
+			"word": "prompts,",
+			"start": 28.485,
+			"end": 29.173
+		},
+		{
+			"word": "greedy",
+			"start": 29.173,
+			"end": 29.51
+		},
+		{
+			"word": "decoding,",
+			"start": 29.51,
+			"end": 30.36
+		},
+		{
+			"word": "and",
+			"start": 30.36,
+			"end": 30.473
+		},
+		{
+			"word": "a",
+			"start": 30.473,
+			"end": 30.535
+		},
+		{
+			"word": "maximum",
+			"start": 30.535,
+			"end": 31.06
+		},
+		{
+			"word": "of",
+			"start": 31.06,
+			"end": 31.21
+		},
+		{
+			"word": "sixteen",
+			"start": 31.21,
+			"end": 31.748
+		},
+		{
+			"word": "generated",
+			"start": 31.748,
+			"end": 32.285
+		},
+		{
+			"word": "tokens",
+			"start": 32.285,
+			"end": 32.81
+		},
+		{
+			"word": "on",
+			"start": 32.81,
+			"end": 32.948
+		},
+		{
+			"word": "a",
+			"start": 32.948,
+			"end": 33.048
+		},
+		{
+			"word": "CPU.",
+			"start": 33.048,
+			"end": 34.26
+		},
+		{
+			"word": "These",
+			"start": 34.26,
+			"end": 34.635
+		},
+		{
+			"word": "are",
+			"start": 34.635,
+			"end": 34.76
+		},
+		{
+			"word": "base",
+			"start": 34.76,
+			"end": 35.085
+		},
+		{
+			"word": "models,",
+			"start": 35.085,
+			"end": 35.785
+		},
+		{
+			"word": "so",
+			"start": 35.785,
+			"end": 35.935
+		},
+		{
+			"word": "they",
+			"start": 35.935,
+			"end": 36.085
+		},
+		{
+			"word": "continue",
+			"start": 36.085,
+			"end": 36.56
+		},
+		{
+			"word": "text",
+			"start": 36.56,
+			"end": 37.035
+		},
+		{
+			"word": "and",
+			"start": 37.035,
+			"end": 37.635
+		},
+		{
+			"word": "may",
+			"start": 38.255,
+			"end": 38.442
+		},
+		{
+			"word": "drift",
+			"start": 38.442,
+			"end": 38.805
+		},
+		{
+			"word": "beyond",
+			"start": 38.805,
+			"end": 39.143
+		},
+		{
+			"word": "the",
+			"start": 39.143,
+			"end": 39.243
+		},
+		{
+			"word": "short",
+			"start": 39.243,
+			"end": 39.505
+		},
+		{
+			"word": "answer",
+			"start": 39.505,
+			"end": 39.78
+		},
+		{
+			"word": "you",
+			"start": 39.78,
+			"end": 39.93
+		},
+		{
+			"word": "expect.",
+			"start": 39.93,
+			"end": 40.855
+		}
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 99
+	},
+	"groupId": "pinning",
+	"groupTitle": "Pin the model and tokenizer",
+	"isFirstInGroup": true,
+	"audioFile": "pin-the-revisions.a2c27a35.webm"
+}

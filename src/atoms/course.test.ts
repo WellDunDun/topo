@@ -73,6 +73,8 @@ describe("nextChapterAtom", () => {
 				["smol-instruction-tuning", "Instruction Tuning", 1],
 				["training-agents-foundations", "Foundations", 1],
 				["smol-tool-calling-lab", "Tool Calling Lab", 2],
+				["topo-lab-retrieval", "Retrieval and Evaluation Lab", 3],
+				["topo-lab-checkpoints", "Checkpoint Comparison Lab", 4],
 			] as const
 			registry.set(
 				courseChaptersAtom,
@@ -84,6 +86,9 @@ describe("nextChapterAtom", () => {
 				["training-agents-welcome", "training-agents-foundations"],
 				["training-agents-foundations", null],
 				["smol-evaluation-lab", "smol-tool-calling-lab"],
+				["smol-tool-calling-lab", "topo-lab-retrieval"],
+				["topo-lab-retrieval", "topo-lab-checkpoints"],
+				["topo-lab-checkpoints", null],
 			]) {
 				registry.set(narrationAtom, { ...registry.get(narrationAtom), chapter })
 				expect(registry.get(nextChapterAtom)?.id ?? null).toBe(expected)

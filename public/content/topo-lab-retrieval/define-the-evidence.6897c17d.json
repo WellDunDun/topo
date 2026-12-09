@@ -1,0 +1,653 @@
+{
+	"id": "define-the-evidence",
+	"text": "Define the evidence A notebook app keeps deleted notebooks for thirty days and backup restore points for seven. Both passages talk about recovery. If the user asks when a backup expires, the passage about deleted notebooks is the wrong evidence. This lab has eight short documents and eleven questions. Eight questions have one supporting passage. Three have no answer in the documents. A question about an export size limit belongs in that second group, even though the document about uploads specifies a limit. We use the same questions for three searches. Keyword search scores repeated and rare words. Semantic search compares embeddings. Hybrid search combines positions from both rankings. Then the same simple reader either quotes the answer line from the first result or abstains.",
+	"code": "",
+	"contentHash": "09808f1e8fd550cb",
+	"wordTimings": [
+		{
+			"word": "Define",
+			"start": 0.325,
+			"end": 0.713,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "the",
+			"start": 0.713,
+			"end": 0.825,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "evidence",
+			"start": 0.825,
+			"end": 1.575,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "A",
+			"start": 2.245,
+			"end": 2.32,
+			"paragraphBreak": true
+		},
+		{
+			"word": "notebook",
+			"start": 2.32,
+			"end": 2.745
+		},
+		{
+			"word": "app",
+			"start": 2.745,
+			"end": 3.032
+		},
+		{
+			"word": "keeps",
+			"start": 3.032,
+			"end": 3.345
+		},
+		{
+			"word": "deleted",
+			"start": 3.345,
+			"end": 3.795
+		},
+		{
+			"word": "notebooks",
+			"start": 3.795,
+			"end": 4.295
+		},
+		{
+			"word": "for",
+			"start": 4.295,
+			"end": 4.47
+		},
+		{
+			"word": "thirty",
+			"start": 4.47,
+			"end": 4.82
+		},
+		{
+			"word": "days",
+			"start": 4.82,
+			"end": 5.383
+		},
+		{
+			"word": "and",
+			"start": 5.383,
+			"end": 5.52
+		},
+		{
+			"word": "backup",
+			"start": 5.52,
+			"end": 5.945
+		},
+		{
+			"word": "restore",
+			"start": 5.945,
+			"end": 6.345
+		},
+		{
+			"word": "points",
+			"start": 6.345,
+			"end": 6.72
+		},
+		{
+			"word": "for",
+			"start": 6.72,
+			"end": 6.882
+		},
+		{
+			"word": "seven.",
+			"start": 6.882,
+			"end": 7.895
+		},
+		{
+			"word": "Both",
+			"start": 7.895,
+			"end": 8.22
+		},
+		{
+			"word": "passages",
+			"start": 8.22,
+			"end": 8.883
+		},
+		{
+			"word": "talk",
+			"start": 8.883,
+			"end": 9.133
+		},
+		{
+			"word": "about",
+			"start": 9.133,
+			"end": 9.395
+		},
+		{
+			"word": "recovery.",
+			"start": 9.395,
+			"end": 10.495
+		},
+		{
+			"word": "If",
+			"start": 10.495,
+			"end": 10.67
+		},
+		{
+			"word": "the",
+			"start": 10.67,
+			"end": 10.77
+		},
+		{
+			"word": "user",
+			"start": 10.77,
+			"end": 11.133
+		},
+		{
+			"word": "asks",
+			"start": 11.133,
+			"end": 11.558
+		},
+		{
+			"word": "when",
+			"start": 11.558,
+			"end": 11.683
+		},
+		{
+			"word": "a",
+			"start": 11.683,
+			"end": 11.745
+		},
+		{
+			"word": "backup",
+			"start": 11.745,
+			"end": 12.145
+		},
+		{
+			"word": "expires,",
+			"start": 12.145,
+			"end": 13.17
+		},
+		{
+			"word": "the",
+			"start": 13.17,
+			"end": 13.27
+		},
+		{
+			"word": "passage",
+			"start": 13.27,
+			"end": 13.77
+		},
+		{
+			"word": "about",
+			"start": 13.77,
+			"end": 14.045
+		},
+		{
+			"word": "deleted",
+			"start": 14.045,
+			"end": 14.52
+		},
+		{
+			"word": "notebooks",
+			"start": 14.52,
+			"end": 15.183
+		},
+		{
+			"word": "is",
+			"start": 15.183,
+			"end": 15.345
+		},
+		{
+			"word": "the",
+			"start": 15.345,
+			"end": 15.483
+		},
+		{
+			"word": "wrong",
+			"start": 15.483,
+			"end": 15.845
+		},
+		{
+			"word": "evidence.",
+			"start": 15.845,
+			"end": 16.82
+		},
+		{
+			"word": "This",
+			"start": 17.315,
+			"end": 17.553,
+			"paragraphBreak": true
+		},
+		{
+			"word": "lab",
+			"start": 17.553,
+			"end": 17.915
+		},
+		{
+			"word": "has",
+			"start": 17.915,
+			"end": 18.153
+		},
+		{
+			"word": "eight",
+			"start": 18.153,
+			"end": 18.44
+		},
+		{
+			"word": "short",
+			"start": 18.44,
+			"end": 18.715
+		},
+		{
+			"word": "documents",
+			"start": 18.715,
+			"end": 19.353
+		},
+		{
+			"word": "and",
+			"start": 19.353,
+			"end": 19.49
+		},
+		{
+			"word": "eleven",
+			"start": 19.49,
+			"end": 19.89
+		},
+		{
+			"word": "questions.",
+			"start": 19.89,
+			"end": 21.002
+		},
+		{
+			"word": "Eight",
+			"start": 21.002,
+			"end": 21.265
+		},
+		{
+			"word": "questions",
+			"start": 21.265,
+			"end": 21.865
+		},
+		{
+			"word": "have",
+			"start": 21.865,
+			"end": 22.078
+		},
+		{
+			"word": "one",
+			"start": 22.078,
+			"end": 22.315
+		},
+		{
+			"word": "supporting",
+			"start": 22.315,
+			"end": 22.815
+		},
+		{
+			"word": "passage.",
+			"start": 22.815,
+			"end": 23.815
+		},
+		{
+			"word": "Three",
+			"start": 23.815,
+			"end": 24.215
+		},
+		{
+			"word": "have",
+			"start": 24.215,
+			"end": 24.453
+		},
+		{
+			"word": "no",
+			"start": 24.453,
+			"end": 24.703
+		},
+		{
+			"word": "answer",
+			"start": 24.703,
+			"end": 25.103
+		},
+		{
+			"word": "in",
+			"start": 25.103,
+			"end": 25.178
+		},
+		{
+			"word": "the",
+			"start": 25.178,
+			"end": 25.265
+		},
+		{
+			"word": "documents.",
+			"start": 25.265,
+			"end": 26.428
+		},
+		{
+			"word": "A",
+			"start": 26.428,
+			"end": 26.54
+		},
+		{
+			"word": "question",
+			"start": 26.54,
+			"end": 27.015
+		},
+		{
+			"word": "about",
+			"start": 27.015,
+			"end": 27.252
+		},
+		{
+			"word": "an",
+			"start": 27.252,
+			"end": 27.353
+		},
+		{
+			"word": "export",
+			"start": 27.353,
+			"end": 27.978
+		},
+		{
+			"word": "size",
+			"start": 27.978,
+			"end": 28.303
+		},
+		{
+			"word": "limit",
+			"start": 28.303,
+			"end": 28.615
+		},
+		{
+			"word": "belongs",
+			"start": 28.615,
+			"end": 29.19
+		},
+		{
+			"word": "in",
+			"start": 29.19,
+			"end": 29.315
+		},
+		{
+			"word": "that",
+			"start": 29.315,
+			"end": 29.565
+		},
+		{
+			"word": "second",
+			"start": 29.565,
+			"end": 29.915
+		},
+		{
+			"word": "group,",
+			"start": 29.915,
+			"end": 30.565
+		},
+		{
+			"word": "even",
+			"start": 30.565,
+			"end": 30.84
+		},
+		{
+			"word": "though",
+			"start": 30.84,
+			"end": 31.015
+		},
+		{
+			"word": "the",
+			"start": 31.015,
+			"end": 31.115
+		},
+		{
+			"word": "document",
+			"start": 31.115,
+			"end": 31.59
+		},
+		{
+			"word": "about",
+			"start": 31.59,
+			"end": 32.265
+		},
+		{
+			"word": "uploads",
+			"start": 32.885,
+			"end": 33.335
+		},
+		{
+			"word": "specifies",
+			"start": 33.335,
+			"end": 33.948
+		},
+		{
+			"word": "a",
+			"start": 33.948,
+			"end": 34.01
+		},
+		{
+			"word": "limit.",
+			"start": 34.01,
+			"end": 34.76
+		},
+		{
+			"word": "We",
+			"start": 35.23,
+			"end": 35.33,
+			"paragraphBreak": true
+		},
+		{
+			"word": "use",
+			"start": 35.33,
+			"end": 35.543
+		},
+		{
+			"word": "the",
+			"start": 35.543,
+			"end": 35.643
+		},
+		{
+			"word": "same",
+			"start": 35.643,
+			"end": 35.93
+		},
+		{
+			"word": "questions",
+			"start": 35.93,
+			"end": 36.505
+		},
+		{
+			"word": "for",
+			"start": 36.505,
+			"end": 36.668
+		},
+		{
+			"word": "three",
+			"start": 36.668,
+			"end": 36.905
+		},
+		{
+			"word": "searches.",
+			"start": 36.905,
+			"end": 37.868
+		},
+		{
+			"word": "Keyword",
+			"start": 37.868,
+			"end": 38.305
+		},
+		{
+			"word": "search",
+			"start": 38.305,
+			"end": 38.58
+		},
+		{
+			"word": "scores",
+			"start": 38.58,
+			"end": 39.005
+		},
+		{
+			"word": "repeated",
+			"start": 39.005,
+			"end": 39.592
+		},
+		{
+			"word": "and",
+			"start": 39.592,
+			"end": 39.768
+		},
+		{
+			"word": "rare",
+			"start": 39.768,
+			"end": 40.055
+		},
+		{
+			"word": "words.",
+			"start": 40.055,
+			"end": 40.918
+		},
+		{
+			"word": "Semantic",
+			"start": 40.918,
+			"end": 41.455
+		},
+		{
+			"word": "search",
+			"start": 41.455,
+			"end": 41.755
+		},
+		{
+			"word": "compares",
+			"start": 41.755,
+			"end": 42.192
+		},
+		{
+			"word": "embeddings.",
+			"start": 42.192,
+			"end": 43.268
+		},
+		{
+			"word": "Hybrid",
+			"start": 43.268,
+			"end": 43.705
+		},
+		{
+			"word": "search",
+			"start": 43.705,
+			"end": 44.005
+		},
+		{
+			"word": "combines",
+			"start": 44.005,
+			"end": 44.455
+		},
+		{
+			"word": "positions",
+			"start": 44.455,
+			"end": 45.08
+		},
+		{
+			"word": "from",
+			"start": 45.08,
+			"end": 45.28
+		},
+		{
+			"word": "both",
+			"start": 45.28,
+			"end": 45.555
+		},
+		{
+			"word": "rankings.",
+			"start": 45.555,
+			"end": 46.543
+		},
+		{
+			"word": "Then",
+			"start": 46.543,
+			"end": 46.805
+		},
+		{
+			"word": "the",
+			"start": 46.805,
+			"end": 46.942
+		},
+		{
+			"word": "same",
+			"start": 46.942,
+			"end": 47.268
+		},
+		{
+			"word": "simple",
+			"start": 47.268,
+			"end": 47.605
+		},
+		{
+			"word": "reader",
+			"start": 47.605,
+			"end": 47.968
+		},
+		{
+			"word": "either",
+			"start": 47.968,
+			"end": 48.28
+		},
+		{
+			"word": "quotes",
+			"start": 48.28,
+			"end": 48.593
+		},
+		{
+			"word": "the",
+			"start": 48.593,
+			"end": 48.705
+		},
+		{
+			"word": "answer",
+			"start": 48.705,
+			"end": 49.08
+		},
+		{
+			"word": "line",
+			"start": 49.08,
+			"end": 49.355
+		},
+		{
+			"word": "from",
+			"start": 49.975,
+			"end": 50.088
+		},
+		{
+			"word": "the",
+			"start": 50.088,
+			"end": 50.188
+		},
+		{
+			"word": "first",
+			"start": 50.188,
+			"end": 50.463
+		},
+		{
+			"word": "result",
+			"start": 50.463,
+			"end": 50.85
+		},
+		{
+			"word": "or",
+			"start": 50.85,
+			"end": 50.963
+		},
+		{
+			"word": "abstains.",
+			"start": 50.963,
+			"end": 51.975
+		}
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 125
+	},
+	"groupId": "evidence",
+	"groupTitle": "Define the evidence",
+	"isFirstInGroup": true,
+	"audioFile": "define-the-evidence.a559567e.webm"
+}

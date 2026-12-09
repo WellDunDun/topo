@@ -1,5 +1,6 @@
 /** Narrated visualizations that authored content may publish. */
 const narratedComponentNames = [
+	"CheckpointLab",
 	"EffectFailDemo",
 	"EffectIsDescriptionDemo",
 	"ErrorShortCircuitDemo",
@@ -11,6 +12,7 @@ const narratedComponentNames = [
 	"GeneratorsDemo",
 	"GetUserDemo",
 	"KeyboardDiagram",
+	"RetrievalLab",
 	"SyncVsSucceedDemo",
 	"ToolCallingLab",
 	"WelcomeControls",

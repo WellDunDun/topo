@@ -1,0 +1,45 @@
+{
+	"id": "topo-lab-checkpoints",
+	"title": "4. Checkpoint Comparison Lab",
+	"description": "Compare two real Olmicro snapshots on the same prompts and trace the weights back to training.",
+	"order": 4,
+	"comingSoon": false,
+	"groups": [
+		{
+			"id": "pinning",
+			"title": "Pin the model and tokenizer",
+			"sections": [
+				{
+					"id": "pin-the-revisions",
+					"transcript": "**Pin the model and tokenizer**\n\nA checkpoint captures model weights at a point in training. Ai Two publishes weights and intermediate snapshots for Olmicro. Here we compare the snapshot at one hundred thousand pretraining steps with the released base model. Both are from the two hundred seventy-five million parameter model.\n\nWe pinned each revision and checked its weight checksum. Both snapshots use the same tokenizer. We used the same prompts, greedy decoding, and a maximum of sixteen generated tokens on a CPU. These are base models, so they continue text and may drift beyond the short answer you expect."
+				}
+			]
+		},
+		{
+			"id": "checkpoint-comparison",
+			"title": "Compare the checkpoints",
+			"sections": [
+				{
+					"id": "compare-checkpoints",
+					"transcript": "**Compare the checkpoints**\n\nChoose a prompt and compare the continuations. The geography question starts the same way for both models. Read what each one actually produced.\n\nThen score both checkpoints. We scored the probability each model assigned to the same reference tokens. A lower average loss means those reference tokens were less surprising. The model can still generate different text, because the next tokens it chooses at inference can take the sentence somewhere else.\n\nLook for a prompt where the result changes direction. This is a small authored set of eight prompts. The average describes this set and the pinned run. It cannot tell you how either model performs across a product or which training decision caused a difference.",
+					"component": { "name": "CheckpointLab", "flow": [] }
+				}
+			]
+		},
+		{
+			"id": "reproducibility",
+			"title": "Trace the training artifacts",
+			"sections": [
+				{
+					"id": "trace-the-artifacts",
+					"transcript": "**Trace the training artifacts**\n\nDownload the results to see the model revisions, weight and tokenizer checksums, software versions, and raw losses. The source script can regenerate the comparison. It downloads one set of weights at a time and scores the case list using the same CPU settings.\n\nOpen the model release and follow its links to training data, configs, and checkpoint revisions. To find out whether a single training change helped, design another run that changes that one decision and keeps the evaluation fixed. The two published snapshots show what changed across training. They do not isolate one cause.",
+					"resources": [
+						{ "label": "Lab source and reproduction", "url": "https://github.com/WellDunDun/topo/tree/main/labs/checkpoints" },
+						{ "label": "Olmicro training artifacts", "url": "https://allenai.org/blog/olmicro" },
+						{ "label": "Olmo model flow", "url": "https://allenai.org/olmo" }
+					]
+				}
+			]
+		}
+	]
+}

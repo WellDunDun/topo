@@ -1,0 +1,168 @@
+{
+	"model": "allenai/olmicro-275m-base",
+	"tokenizerSha256": "18e309ad7f9c60037eaf26aca401a96128187cad2bdfa01a508dca7526bf6300",
+	"maxNewTokens": 16,
+	"decoding": "greedy",
+	"device": "CPU",
+	"dtype": "float32",
+	"threads": 4,
+	"platform": "macOS-27.2-arm64-arm-64bit",
+	"torch": "2.15.0",
+	"transformers": "5.12.1",
+	"checkpoints": [
+		{
+			"label": "100k pretraining steps",
+			"revision": "91d4dcc3bbdb4604bb1e2af21a4877f06f3743a6",
+			"weightSha256": "b86516e338d8020d88cca9f945603621641ad8030ebdcc47abbf3d7ff70198d7",
+			"seconds": 62.595699124998646,
+			"outputs": [
+				{
+					"id": "geography",
+					"continuation": " Paris, and the capital of the United States is Washington, D.C. The",
+					"referenceTokens": 2,
+					"negativeLogLikelihood": 3.221816301345825
+				},
+				{
+					"id": "conversion",
+					"continuation": " 1000 meters. The distance between two points is 100 meters. The",
+					"referenceTokens": 4,
+					"negativeLogLikelihood": 9.200258255004883
+				},
+				{
+					"id": "arithmetic",
+					"continuation": " 16. This is the answer to the question of how many times 16",
+					"referenceTokens": 3,
+					"negativeLogLikelihood": 5.142926216125488
+				},
+				{
+					"id": "python",
+					"continuation": " called length. The function is also called length in C and C++.\n\nThe",
+					"referenceTokens": 2,
+					"negativeLogLikelihood": 4.109104156494141
+				},
+				{
+					"id": "sequence",
+					"continuation": " 2, 4, 6, 8. The next number in",
+					"referenceTokens": 3,
+					"negativeLogLikelihood": 4.670865535736084
+				},
+				{
+					"id": "science",
+					"continuation": " photosynthesis. Plants use the energy from the sun to make food. Plants use",
+					"referenceTokens": 3,
+					"negativeLogLikelihood": 0.4897838234901428
+				},
+				{
+					"id": "grammar",
+					"continuation": " mouses. The plural form of the English word mouse is mouses. The",
+					"referenceTokens": 2,
+					"negativeLogLikelihood": 4.616485118865967
+				},
+				{
+					"id": "definition",
+					"continuation": " a rhombus. The rhombus is a quadrilateral with three sides",
+					"referenceTokens": 3,
+					"negativeLogLikelihood": 3.820176601409912
+				}
+			]
+		},
+		{
+			"label": "Released base model",
+			"revision": "04437a6ce781aa9fbd3063f74d372cf7e1999c06",
+			"weightSha256": "bb77306893c698ce69e17d66c6eb855da8766147bf6ecff74f2b5afdbe31ff9d",
+			"seconds": 64.38614225000492,
+			"outputs": [
+				{
+					"id": "geography",
+					"continuation": " the city of ___, which is located in the ___ region of France.\nA",
+					"referenceTokens": 2,
+					"negativeLogLikelihood": 3.5510830879211426
+				},
+				{
+					"id": "conversion",
+					"continuation": " 1000 meters. A person walks 1 kilometer at a speed of",
+					"referenceTokens": 4,
+					"negativeLogLikelihood": 11.177444458007812
+				},
+				{
+					"id": "arithmetic",
+					"continuation": " 56.  \n**Answer:** 56  \n\n**Key Concepts:**  \n-",
+					"referenceTokens": 3,
+					"negativeLogLikelihood": 1.593803882598877
+				},
+				{
+					"id": "python",
+					"continuation": " called len. The length of a list is the number of elements in the list",
+					"referenceTokens": 2,
+					"negativeLogLikelihood": 5.289187431335449
+				},
+				{
+					"id": "sequence",
+					"continuation": " the sum of the squares of the first 10 natural numbers. What is the",
+					"referenceTokens": 3,
+					"negativeLogLikelihood": 5.507961750030518
+				},
+				{
+					"id": "science",
+					"continuation": " photosynthesis. Photosynthesis is a process that plants use to make food. Plants",
+					"referenceTokens": 3,
+					"negativeLogLikelihood": 0.4588361978530884
+				},
+				{
+					"id": "grammar",
+					"continuation": " **mous**. Here's a detailed breakdown:\n\n---\n\n### **1.",
+					"referenceTokens": 2,
+					"negativeLogLikelihood": 5.609273910522461
+				},
+				{
+					"id": "definition",
+					"continuation": " a **triangular prism**. Here's a detailed breakdown:\n\n---\n\n### **",
+					"referenceTokens": 3,
+					"negativeLogLikelihood": 2.268500328063965
+				}
+			]
+		}
+	],
+	"cases": [
+		{
+			"id": "geography",
+			"prompt": "The capital of France is",
+			"reference": " Paris."
+		},
+		{
+			"id": "conversion",
+			"prompt": "A kilometer contains",
+			"reference": " one thousand meters."
+		},
+		{
+			"id": "arithmetic",
+			"prompt": "7 multiplied by 8 equals",
+			"reference": " 56."
+		},
+		{
+			"id": "python",
+			"prompt": "In Python the built-in function that returns the length of a list is",
+			"reference": " len."
+		},
+		{
+			"id": "sequence",
+			"prompt": "The next number in the sequence 2, 4, 6, 8 is",
+			"reference": " 10."
+		},
+		{
+			"id": "science",
+			"prompt": "Plants use sunlight to make food through a process called",
+			"reference": " photosynthesis."
+		},
+		{
+			"id": "grammar",
+			"prompt": "The plural form of the English word mouse is",
+			"reference": " mice."
+		},
+		{
+			"id": "definition",
+			"prompt": "A shape with three straight sides is called",
+			"reference": " a triangle."
+		}
+	]
+}

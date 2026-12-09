@@ -16,6 +16,7 @@ export interface StepDrivenComponentProps<TState = Record<string, unknown>> {
  * This creates separate chunks that only load when a section needs them.
  */
 const lazyComponentLoaders = {
+	CheckpointLab: () => import("./CheckpointLab").then((m) => ({ default: m.CheckpointLab })),
 	EffectFailDemo: () =>
 		import("./EffectFailDemo").then((m) => ({
 			default: m.EffectFailDemo as ComponentType<StepDrivenComponentProps<unknown>>,
@@ -57,6 +58,7 @@ const lazyComponentLoaders = {
 		import("./KeyboardDiagram").then((m) => ({
 			default: m.KeyboardDiagram as ComponentType<StepDrivenComponentProps<unknown>>,
 		})),
+	RetrievalLab: () => import("./RetrievalLab").then((m) => ({ default: m.RetrievalLab })),
 	SyncVsSucceedDemo: () =>
 		import("./SyncVsSucceedDemo").then((m) => ({
 			default: m.SyncVsSucceedDemo as ComponentType<StepDrivenComponentProps<unknown>>,

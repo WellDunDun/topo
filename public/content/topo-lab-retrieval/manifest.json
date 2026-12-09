@@ -1,0 +1,42 @@
+{
+	"id": "topo-lab-retrieval",
+	"title": "3. Retrieval and Evaluation Lab",
+	"description": "Compare keyword, semantic, and hybrid search. Score the evidence, the answers, and when the reader abstains.",
+	"sections": [
+		{
+			"id": "define-the-evidence",
+			"file": "define-the-evidence.6897c17d.json"
+		},
+		{
+			"id": "compare-retrieval",
+			"file": "compare-retrieval.e16062c2.json"
+		},
+		{
+			"id": "keep-a-regression-check",
+			"file": "keep-a-regression-check.b2a3e08e.json"
+		}
+	],
+	"groups": [
+		{
+			"id": "evidence",
+			"title": "Define the evidence",
+			"sectionIds": [
+				"define-the-evidence"
+			]
+		},
+		{
+			"id": "retrieval-comparison",
+			"title": "Compare retrieval and answers",
+			"sectionIds": [
+				"compare-retrieval"
+			]
+		},
+		{
+			"id": "retrieval-regression",
+			"title": "Keep a regression check",
+			"sectionIds": [
+				"keep-a-regression-check"
+			]
+		}
+	]
+}

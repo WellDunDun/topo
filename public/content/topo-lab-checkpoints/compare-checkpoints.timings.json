@@ -1,0 +1,721 @@
+{
+	"wordTimings": [
+		{
+			"index": 0,
+			"word": "Compare",
+			"start": 0.275,
+			"end": 0.638
+		},
+		{
+			"index": 1,
+			"word": "the",
+			"start": 0.638,
+			"end": 0.725
+		},
+		{
+			"index": 2,
+			"word": "checkpoints",
+			"start": 0.725,
+			"end": 1.575
+		},
+		{
+			"index": 3,
+			"word": "Choose",
+			"start": 2.245,
+			"end": 2.508
+		},
+		{
+			"index": 4,
+			"word": "a",
+			"start": 2.508,
+			"end": 2.57
+		},
+		{
+			"index": 5,
+			"word": "prompt",
+			"start": 2.57,
+			"end": 3.083
+		},
+		{
+			"index": 6,
+			"word": "and",
+			"start": 3.083,
+			"end": 3.22
+		},
+		{
+			"index": 7,
+			"word": "compare",
+			"start": 3.22,
+			"end": 3.633
+		},
+		{
+			"index": 8,
+			"word": "the",
+			"start": 3.633,
+			"end": 3.72
+		},
+		{
+			"index": 9,
+			"word": "continuations.",
+			"start": 3.72,
+			"end": 5.145
+		},
+		{
+			"index": 10,
+			"word": "The",
+			"start": 5.145,
+			"end": 5.245
+		},
+		{
+			"index": 11,
+			"word": "geography",
+			"start": 5.245,
+			"end": 5.795
+		},
+		{
+			"index": 12,
+			"word": "question",
+			"start": 5.795,
+			"end": 6.42
+		},
+		{
+			"index": 13,
+			"word": "starts",
+			"start": 6.42,
+			"end": 6.795
+		},
+		{
+			"index": 14,
+			"word": "the",
+			"start": 6.795,
+			"end": 6.933
+		},
+		{
+			"index": 15,
+			"word": "same",
+			"start": 6.933,
+			"end": 7.27
+		},
+		{
+			"index": 16,
+			"word": "way",
+			"start": 7.27,
+			"end": 7.47
+		},
+		{
+			"index": 17,
+			"word": "for",
+			"start": 7.47,
+			"end": 7.595
+		},
+		{
+			"index": 18,
+			"word": "both",
+			"start": 7.595,
+			"end": 7.845
+		},
+		{
+			"index": 19,
+			"word": "models.",
+			"start": 7.845,
+			"end": 8.77
+		},
+		{
+			"index": 20,
+			"word": "Read",
+			"start": 8.77,
+			"end": 9.095
+		},
+		{
+			"index": 21,
+			"word": "what",
+			"start": 9.095,
+			"end": 9.245
+		},
+		{
+			"index": 22,
+			"word": "each",
+			"start": 9.245,
+			"end": 9.495
+		},
+		{
+			"index": 23,
+			"word": "one",
+			"start": 9.495,
+			"end": 9.733
+		},
+		{
+			"index": 24,
+			"word": "actually",
+			"start": 9.733,
+			"end": 10.17
+		},
+		{
+			"index": 25,
+			"word": "produced.",
+			"start": 10.17,
+			"end": 11.045
+		},
+		{
+			"index": 26,
+			"word": "Then",
+			"start": 11.54,
+			"end": 11.753
+		},
+		{
+			"index": 27,
+			"word": "score",
+			"start": 11.753,
+			"end": 12.065
+		},
+		{
+			"index": 28,
+			"word": "both",
+			"start": 12.065,
+			"end": 12.353
+		},
+		{
+			"index": 29,
+			"word": "checkpoints.",
+			"start": 12.353,
+			"end": 13.465
+		},
+		{
+			"index": 30,
+			"word": "We",
+			"start": 13.465,
+			"end": 13.628
+		},
+		{
+			"index": 31,
+			"word": "scored",
+			"start": 13.628,
+			"end": 13.978
+		},
+		{
+			"index": 32,
+			"word": "the",
+			"start": 13.978,
+			"end": 14.065
+		},
+		{
+			"index": 33,
+			"word": "probability",
+			"start": 14.065,
+			"end": 14.778
+		},
+		{
+			"index": 34,
+			"word": "each",
+			"start": 14.778,
+			"end": 15.065
+		},
+		{
+			"index": 35,
+			"word": "model",
+			"start": 15.065,
+			"end": 15.54
+		},
+		{
+			"index": 36,
+			"word": "assigned",
+			"start": 15.54,
+			"end": 16.065
+		},
+		{
+			"index": 37,
+			"word": "to",
+			"start": 16.065,
+			"end": 16.153
+		},
+		{
+			"index": 38,
+			"word": "the",
+			"start": 16.153,
+			"end": 16.278
+		},
+		{
+			"index": 39,
+			"word": "same",
+			"start": 16.278,
+			"end": 16.615
+		},
+		{
+			"index": 40,
+			"word": "reference",
+			"start": 16.615,
+			"end": 17.04
+		},
+		{
+			"index": 41,
+			"word": "tokens.",
+			"start": 17.04,
+			"end": 18.103
+		},
+		{
+			"index": 42,
+			"word": "A",
+			"start": 18.103,
+			"end": 18.228
+		},
+		{
+			"index": 43,
+			"word": "lower",
+			"start": 18.228,
+			"end": 18.59
+		},
+		{
+			"index": 44,
+			"word": "average",
+			"start": 18.59,
+			"end": 18.965
+		},
+		{
+			"index": 45,
+			"word": "loss",
+			"start": 18.965,
+			"end": 19.428
+		},
+		{
+			"index": 46,
+			"word": "means",
+			"start": 19.428,
+			"end": 19.79
+		},
+		{
+			"index": 47,
+			"word": "those",
+			"start": 19.79,
+			"end": 20.04
+		},
+		{
+			"index": 48,
+			"word": "reference",
+			"start": 20.04,
+			"end": 20.465
+		},
+		{
+			"index": 49,
+			"word": "tokens",
+			"start": 20.465,
+			"end": 20.965
+		},
+		{
+			"index": 50,
+			"word": "were",
+			"start": 20.965,
+			"end": 21.115
+		},
+		{
+			"index": 51,
+			"word": "less",
+			"start": 21.115,
+			"end": 21.315
+		},
+		{
+			"index": 52,
+			"word": "surprising.",
+			"start": 21.315,
+			"end": 22.44
+		},
+		{
+			"index": 53,
+			"word": "The",
+			"start": 22.44,
+			"end": 22.54
+		},
+		{
+			"index": 54,
+			"word": "model",
+			"start": 22.54,
+			"end": 22.89
+		},
+		{
+			"index": 55,
+			"word": "can",
+			"start": 22.89,
+			"end": 23.078
+		},
+		{
+			"index": 56,
+			"word": "still",
+			"start": 23.078,
+			"end": 23.44
+		},
+		{
+			"index": 57,
+			"word": "generate",
+			"start": 23.44,
+			"end": 23.915
+		},
+		{
+			"index": 58,
+			"word": "different",
+			"start": 23.915,
+			"end": 24.215
+		},
+		{
+			"index": 59,
+			"word": "text,",
+			"start": 24.215,
+			"end": 24.89
+		},
+		{
+			"index": 60,
+			"word": "because",
+			"start": 24.89,
+			"end": 25.24
+		},
+		{
+			"index": 61,
+			"word": "the",
+			"start": 25.24,
+			"end": 25.34
+		},
+		{
+			"index": 62,
+			"word": "next",
+			"start": 25.34,
+			"end": 26.04
+		},
+		{
+			"index": 63,
+			"word": "tokens",
+			"start": 26.66,
+			"end": 27.085
+		},
+		{
+			"index": 64,
+			"word": "it",
+			"start": 27.085,
+			"end": 27.223
+		},
+		{
+			"index": 65,
+			"word": "chooses",
+			"start": 27.223,
+			"end": 27.71
+		},
+		{
+			"index": 66,
+			"word": "at",
+			"start": 27.71,
+			"end": 27.81
+		},
+		{
+			"index": 67,
+			"word": "inference",
+			"start": 27.81,
+			"end": 28.548
+		},
+		{
+			"index": 68,
+			"word": "can",
+			"start": 28.548,
+			"end": 28.71
+		},
+		{
+			"index": 69,
+			"word": "take",
+			"start": 28.71,
+			"end": 28.948
+		},
+		{
+			"index": 70,
+			"word": "the",
+			"start": 28.948,
+			"end": 29.073
+		},
+		{
+			"index": 71,
+			"word": "sentence",
+			"start": 29.073,
+			"end": 29.485
+		},
+		{
+			"index": 72,
+			"word": "somewhere",
+			"start": 29.485,
+			"end": 29.81
+		},
+		{
+			"index": 73,
+			"word": "else.",
+			"start": 29.81,
+			"end": 30.51
+		},
+		{
+			"index": 74,
+			"word": "Look",
+			"start": 31.03,
+			"end": 31.23
+		},
+		{
+			"index": 75,
+			"word": "for",
+			"start": 31.23,
+			"end": 31.343
+		},
+		{
+			"index": 76,
+			"word": "a",
+			"start": 31.343,
+			"end": 31.405
+		},
+		{
+			"index": 77,
+			"word": "prompt",
+			"start": 31.405,
+			"end": 31.83
+		},
+		{
+			"index": 78,
+			"word": "where",
+			"start": 31.83,
+			"end": 31.968
+		},
+		{
+			"index": 79,
+			"word": "the",
+			"start": 31.968,
+			"end": 32.055
+		},
+		{
+			"index": 80,
+			"word": "result",
+			"start": 32.055,
+			"end": 32.518
+		},
+		{
+			"index": 81,
+			"word": "changes",
+			"start": 32.518,
+			"end": 32.955
+		},
+		{
+			"index": 82,
+			"word": "direction.",
+			"start": 32.955,
+			"end": 34.018
+		},
+		{
+			"index": 83,
+			"word": "This",
+			"start": 34.018,
+			"end": 34.255
+		},
+		{
+			"index": 84,
+			"word": "is",
+			"start": 34.255,
+			"end": 34.38
+		},
+		{
+			"index": 85,
+			"word": "a",
+			"start": 34.38,
+			"end": 34.518
+		},
+		{
+			"index": 86,
+			"word": "small",
+			"start": 34.518,
+			"end": 35.018
+		},
+		{
+			"index": 87,
+			"word": "authored",
+			"start": 35.018,
+			"end": 35.43
+		},
+		{
+			"index": 88,
+			"word": "set",
+			"start": 35.43,
+			"end": 35.618
+		},
+		{
+			"index": 89,
+			"word": "of",
+			"start": 35.618,
+			"end": 35.743
+		},
+		{
+			"index": 90,
+			"word": "eight",
+			"start": 35.743,
+			"end": 35.98
+		},
+		{
+			"index": 91,
+			"word": "prompts.",
+			"start": 35.98,
+			"end": 36.918
+		},
+		{
+			"index": 92,
+			"word": "The",
+			"start": 36.918,
+			"end": 37.093
+		},
+		{
+			"index": 93,
+			"word": "average",
+			"start": 37.093,
+			"end": 37.555
+		},
+		{
+			"index": 94,
+			"word": "describes",
+			"start": 37.555,
+			"end": 38.155
+		},
+		{
+			"index": 95,
+			"word": "this",
+			"start": 38.155,
+			"end": 38.343
+		},
+		{
+			"index": 96,
+			"word": "set",
+			"start": 38.343,
+			"end": 38.855
+		},
+		{
+			"index": 97,
+			"word": "and",
+			"start": 38.855,
+			"end": 38.993
+		},
+		{
+			"index": 98,
+			"word": "the",
+			"start": 38.993,
+			"end": 39.093
+		},
+		{
+			"index": 99,
+			"word": "pinned",
+			"start": 39.093,
+			"end": 39.48
+		},
+		{
+			"index": 100,
+			"word": "run.",
+			"start": 39.48,
+			"end": 40.28
+		},
+		{
+			"index": 101,
+			"word": "It",
+			"start": 40.28,
+			"end": 40.43
+		},
+		{
+			"index": 102,
+			"word": "cannot",
+			"start": 40.43,
+			"end": 40.78
+		},
+		{
+			"index": 103,
+			"word": "tell",
+			"start": 40.78,
+			"end": 41.03
+		},
+		{
+			"index": 104,
+			"word": "you",
+			"start": 41.03,
+			"end": 41.18
+		},
+		{
+			"index": 105,
+			"word": "how",
+			"start": 41.18,
+			"end": 41.418
+		},
+		{
+			"index": 106,
+			"word": "either",
+			"start": 41.418,
+			"end": 41.73
+		},
+		{
+			"index": 107,
+			"word": "model",
+			"start": 41.73,
+			"end": 42.08
+		},
+		{
+			"index": 108,
+			"word": "performs",
+			"start": 42.08,
+			"end": 42.568
+		},
+		{
+			"index": 109,
+			"word": "across",
+			"start": 42.568,
+			"end": 42.893
+		},
+		{
+			"index": 110,
+			"word": "a",
+			"start": 42.893,
+			"end": 42.955
+		},
+		{
+			"index": 111,
+			"word": "product",
+			"start": 42.955,
+			"end": 43.605
+		},
+		{
+			"index": 112,
+			"word": "or",
+			"start": 43.605,
+			"end": 43.743
+		},
+		{
+			"index": 113,
+			"word": "which",
+			"start": 43.743,
+			"end": 43.968
+		},
+		{
+			"index": 114,
+			"word": "training",
+			"start": 43.968,
+			"end": 44.355
+		},
+		{
+			"index": 115,
+			"word": "decision",
+			"start": 44.355,
+			"end": 45.255
+		},
+		{
+			"index": 116,
+			"word": "caused",
+			"start": 45.9,
+			"end": 46.213
+		},
+		{
+			"index": 117,
+			"word": "a",
+			"start": 46.213,
+			"end": 46.275
+		},
+		{
+			"index": 118,
+			"word": "difference.",
+			"start": 46.275,
+			"end": 47.2
+		}
+	],
+	"textHash": "1249700eea20b7a1",
+	"wordCount": 119,
+	"source": "generated"
+}

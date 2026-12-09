@@ -1,0 +1,620 @@
+{
+	"id": "keep-a-regression-check",
+	"text": "Keep a regression check Give the export question a stable identifier, save the response and citation, and record that abstaining is the expected behavior. Replay the same check after you change the retriever or answer policy. The browser runs the rankings and scores directly. We recorded the passage and query embeddings in advance so the exercise uses no model download. The source includes a script to rebuild the vectors and a regression check for the export question. The Haystack notebook is a practical next step for adding a reranker. Use this exercise to learn where a failure comes from. Give a real application its own questions, evidence labels, and examples that the documents cannot answer.",
+	"code": "",
+	"resources": [
+		{
+			"label": "Lab source and reproduction",
+			"url": "https://github.com/WellDunDun/topo/tree/main/labs/retrieval"
+		},
+		{
+			"label": "Haystack hybrid retrieval tutorial",
+			"url": "https://haystack.deepset.ai/tutorials/33_hybrid_retrieval"
+		},
+		{
+			"label": "Inspect AI evaluation tutorial",
+			"url": "https://inspect.aisi.org.uk/tutorial.html"
+		}
+	],
+	"contentHash": "dbd20e3cdfa279ae",
+	"wordTimings": [
+		{
+			"word": "Keep",
+			"start": 0.275,
+			"end": 0.463,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "a",
+			"start": 0.463,
+			"end": 0.525,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "regression",
+			"start": 0.525,
+			"end": 1.088,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "check",
+			"start": 1.088,
+			"end": 1.625,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Give",
+			"start": 2.295,
+			"end": 2.458,
+			"paragraphBreak": true
+		},
+		{
+			"word": "the",
+			"start": 2.458,
+			"end": 2.608
+		},
+		{
+			"word": "export",
+			"start": 2.608,
+			"end": 3.095
+		},
+		{
+			"word": "question",
+			"start": 3.095,
+			"end": 3.57
+		},
+		{
+			"word": "a",
+			"start": 3.57,
+			"end": 3.683
+		},
+		{
+			"word": "stable",
+			"start": 3.683,
+			"end": 4.158
+		},
+		{
+			"word": "identifier,",
+			"start": 4.158,
+			"end": 5.308
+		},
+		{
+			"word": "save",
+			"start": 5.308,
+			"end": 5.583
+		},
+		{
+			"word": "the",
+			"start": 5.583,
+			"end": 5.67
+		},
+		{
+			"word": "response",
+			"start": 5.67,
+			"end": 6.32
+		},
+		{
+			"word": "and",
+			"start": 6.32,
+			"end": 6.445
+		},
+		{
+			"word": "citation,",
+			"start": 6.445,
+			"end": 7.495
+		},
+		{
+			"word": "and",
+			"start": 7.495,
+			"end": 7.62
+		},
+		{
+			"word": "record",
+			"start": 7.62,
+			"end": 7.995
+		},
+		{
+			"word": "that",
+			"start": 7.995,
+			"end": 8.145
+		},
+		{
+			"word": "abstaining",
+			"start": 8.145,
+			"end": 8.883
+		},
+		{
+			"word": "is",
+			"start": 8.883,
+			"end": 9.033
+		},
+		{
+			"word": "the",
+			"start": 9.033,
+			"end": 9.17
+		},
+		{
+			"word": "expected",
+			"start": 9.17,
+			"end": 9.745
+		},
+		{
+			"word": "behavior.",
+			"start": 9.745,
+			"end": 11.07
+		},
+		{
+			"word": "Replay",
+			"start": 11.07,
+			"end": 11.495
+		},
+		{
+			"word": "the",
+			"start": 11.495,
+			"end": 11.633
+		},
+		{
+			"word": "same",
+			"start": 11.633,
+			"end": 11.983
+		},
+		{
+			"word": "check",
+			"start": 11.983,
+			"end": 12.358
+		},
+		{
+			"word": "after",
+			"start": 12.358,
+			"end": 12.645
+		},
+		{
+			"word": "you",
+			"start": 12.645,
+			"end": 12.845
+		},
+		{
+			"word": "change",
+			"start": 12.845,
+			"end": 13.245
+		},
+		{
+			"word": "the",
+			"start": 13.245,
+			"end": 13.345
+		},
+		{
+			"word": "retriever",
+			"start": 13.345,
+			"end": 14.095
+		},
+		{
+			"word": "or",
+			"start": 14.095,
+			"end": 14.27
+		},
+		{
+			"word": "answer",
+			"start": 14.27,
+			"end": 14.57
+		},
+		{
+			"word": "policy.",
+			"start": 14.57,
+			"end": 15.495
+		},
+		{
+			"word": "The",
+			"start": 15.965,
+			"end": 16.04,
+			"paragraphBreak": true
+		},
+		{
+			"word": "browser",
+			"start": 16.04,
+			"end": 16.528
+		},
+		{
+			"word": "runs",
+			"start": 16.528,
+			"end": 16.84
+		},
+		{
+			"word": "the",
+			"start": 16.84,
+			"end": 16.94
+		},
+		{
+			"word": "rankings",
+			"start": 16.94,
+			"end": 17.553
+		},
+		{
+			"word": "and",
+			"start": 17.553,
+			"end": 17.703
+		},
+		{
+			"word": "scores",
+			"start": 17.703,
+			"end": 18.165
+		},
+		{
+			"word": "directly.",
+			"start": 18.165,
+			"end": 19.24
+		},
+		{
+			"word": "We",
+			"start": 19.24,
+			"end": 19.365
+		},
+		{
+			"word": "recorded",
+			"start": 19.365,
+			"end": 19.778
+		},
+		{
+			"word": "the",
+			"start": 19.778,
+			"end": 19.865
+		},
+		{
+			"word": "passage",
+			"start": 19.865,
+			"end": 20.478
+		},
+		{
+			"word": "and",
+			"start": 20.478,
+			"end": 20.627
+		},
+		{
+			"word": "query",
+			"start": 20.627,
+			"end": 21.015
+		},
+		{
+			"word": "embeddings",
+			"start": 21.015,
+			"end": 21.615
+		},
+		{
+			"word": "in",
+			"start": 21.615,
+			"end": 21.703
+		},
+		{
+			"word": "advance",
+			"start": 21.703,
+			"end": 22.54
+		},
+		{
+			"word": "so",
+			"start": 22.54,
+			"end": 22.678
+		},
+		{
+			"word": "the",
+			"start": 22.678,
+			"end": 22.79
+		},
+		{
+			"word": "exercise",
+			"start": 22.79,
+			"end": 23.49
+		},
+		{
+			"word": "uses",
+			"start": 23.49,
+			"end": 23.89
+		},
+		{
+			"word": "no",
+			"start": 23.89,
+			"end": 24.165
+		},
+		{
+			"word": "model",
+			"start": 24.165,
+			"end": 24.515
+		},
+		{
+			"word": "download.",
+			"start": 24.515,
+			"end": 25.627
+		},
+		{
+			"word": "The",
+			"start": 25.627,
+			"end": 25.778
+		},
+		{
+			"word": "source",
+			"start": 25.778,
+			"end": 26.19
+		},
+		{
+			"word": "includes",
+			"start": 26.19,
+			"end": 26.603
+		},
+		{
+			"word": "a",
+			"start": 26.603,
+			"end": 26.678
+		},
+		{
+			"word": "script",
+			"start": 26.678,
+			"end": 27.09
+		},
+		{
+			"word": "to",
+			"start": 27.09,
+			"end": 27.215
+		},
+		{
+			"word": "rebuild",
+			"start": 27.215,
+			"end": 27.627
+		},
+		{
+			"word": "the",
+			"start": 27.627,
+			"end": 27.715
+		},
+		{
+			"word": "vectors",
+			"start": 27.715,
+			"end": 28.49
+		},
+		{
+			"word": "and",
+			"start": 28.49,
+			"end": 28.627
+		},
+		{
+			"word": "a",
+			"start": 28.627,
+			"end": 28.69
+		},
+		{
+			"word": "regression",
+			"start": 28.69,
+			"end": 29.252
+		},
+		{
+			"word": "check",
+			"start": 29.252,
+			"end": 29.54
+		},
+		{
+			"word": "for",
+			"start": 29.54,
+			"end": 29.653
+		},
+		{
+			"word": "the",
+			"start": 29.653,
+			"end": 29.79
+		},
+		{
+			"word": "export",
+			"start": 29.79,
+			"end": 30.665
+		},
+		{
+			"word": "question.",
+			"start": 31.26,
+			"end": 31.985
+		},
+		{
+			"word": "The",
+			"start": 31.985,
+			"end": 32.085
+		},
+		{
+			"word": "Haystack",
+			"start": 32.085,
+			"end": 32.61
+		},
+		{
+			"word": "notebook",
+			"start": 32.61,
+			"end": 33.123
+		},
+		{
+			"word": "is",
+			"start": 33.123,
+			"end": 33.248
+		},
+		{
+			"word": "a",
+			"start": 33.248,
+			"end": 33.31
+		},
+		{
+			"word": "practical",
+			"start": 33.31,
+			"end": 33.86
+		},
+		{
+			"word": "next",
+			"start": 33.86,
+			"end": 34.123
+		},
+		{
+			"word": "step",
+			"start": 34.123,
+			"end": 34.573
+		},
+		{
+			"word": "for",
+			"start": 34.573,
+			"end": 34.748
+		},
+		{
+			"word": "adding",
+			"start": 34.748,
+			"end": 35.06
+		},
+		{
+			"word": "a",
+			"start": 35.06,
+			"end": 35.135
+		},
+		{
+			"word": "reranker.",
+			"start": 35.135,
+			"end": 36.135
+		},
+		{
+			"word": "Use",
+			"start": 36.655,
+			"end": 36.905,
+			"paragraphBreak": true
+		},
+		{
+			"word": "this",
+			"start": 36.905,
+			"end": 37.105
+		},
+		{
+			"word": "exercise",
+			"start": 37.105,
+			"end": 37.805
+		},
+		{
+			"word": "to",
+			"start": 37.805,
+			"end": 37.93
+		},
+		{
+			"word": "learn",
+			"start": 37.93,
+			"end": 38.255
+		},
+		{
+			"word": "where",
+			"start": 38.255,
+			"end": 38.43
+		},
+		{
+			"word": "a",
+			"start": 38.43,
+			"end": 38.543
+		},
+		{
+			"word": "failure",
+			"start": 38.543,
+			"end": 39.005
+		},
+		{
+			"word": "comes",
+			"start": 39.005,
+			"end": 39.305
+		},
+		{
+			"word": "from.",
+			"start": 39.305,
+			"end": 40.143
+		},
+		{
+			"word": "Give",
+			"start": 40.143,
+			"end": 40.355
+		},
+		{
+			"word": "a",
+			"start": 40.355,
+			"end": 40.467
+		},
+		{
+			"word": "real",
+			"start": 40.467,
+			"end": 40.755
+		},
+		{
+			"word": "application",
+			"start": 40.755,
+			"end": 41.543
+		},
+		{
+			"word": "its",
+			"start": 41.543,
+			"end": 41.768
+		},
+		{
+			"word": "own",
+			"start": 41.768,
+			"end": 42.03
+		},
+		{
+			"word": "questions,",
+			"start": 42.03,
+			"end": 42.955
+		},
+		{
+			"word": "evidence",
+			"start": 42.955,
+			"end": 43.405
+		},
+		{
+			"word": "labels,",
+			"start": 43.405,
+			"end": 44.155
+		},
+		{
+			"word": "and",
+			"start": 44.155,
+			"end": 44.268
+		},
+		{
+			"word": "examples",
+			"start": 44.268,
+			"end": 44.905
+		},
+		{
+			"word": "that",
+			"start": 44.905,
+			"end": 45.043
+		},
+		{
+			"word": "the",
+			"start": 45.043,
+			"end": 45.13
+		},
+		{
+			"word": "documents",
+			"start": 45.13,
+			"end": 45.755
+		},
+		{
+			"word": "cannot",
+			"start": 45.755,
+			"end": 46.105
+		},
+		{
+			"word": "answer.",
+			"start": 46.105,
+			"end": 47.005
+		}
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 115
+	},
+	"groupId": "retrieval-regression",
+	"groupTitle": "Keep a regression check",
+	"isFirstInGroup": true,
+	"audioFile": "keep-a-regression-check.c7d9cc4b.webm"
+}

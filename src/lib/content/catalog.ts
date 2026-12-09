@@ -15,7 +15,7 @@ export const CATALOG = {
 	},
 	labs: {
 		title: "Topo Labs",
-		description: "Compare model predictions and run tool calls in your browser.",
+		description: "Evaluate predictions, tool calls, retrieval, and model checkpoints in your browser.",
 		sourceLabel: "Topo lab code",
 		sourceUrl: "https://github.com/WellDunDun/topo/tree/main/labs",
 		readerUrl: "https://github.com/WellDunDun/topo/tree/main/labs",
@@ -30,7 +30,7 @@ export function isCatalogId(value: unknown): value is CatalogId {
 }
 
 export function catalogIdForChapter(id: string): CatalogId | undefined {
-	if (id === "smol-evaluation-lab" || id === "smol-tool-calling-lab") return "labs"
+	if (id.startsWith("topo-lab-") || id === "smol-evaluation-lab" || id === "smol-tool-calling-lab") return "labs"
 	if (id.startsWith("smol-")) return "smol-course"
 	if (id.startsWith("training-agents-")) return "training-agents"
 	return undefined

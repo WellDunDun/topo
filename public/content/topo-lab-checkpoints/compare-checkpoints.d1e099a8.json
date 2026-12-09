@@ -1,0 +1,640 @@
+{
+	"id": "compare-checkpoints",
+	"text": "Compare the checkpoints Choose a prompt and compare the continuations. The geography question starts the same way for both models. Read what each one actually produced. Then score both checkpoints. We scored the probability each model assigned to the same reference tokens. A lower average loss means those reference tokens were less surprising. The model can still generate different text, because the next tokens it chooses at inference can take the sentence somewhere else. Look for a prompt where the result changes direction. This is a small authored set of eight prompts. The average describes this set and the pinned run. It cannot tell you how either model performs across a product or which training decision caused a difference.",
+	"code": "",
+	"contentHash": "849e22f4e04fb0cb",
+	"wordTimings": [
+		{
+			"word": "Compare",
+			"start": 0.275,
+			"end": 0.638,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "the",
+			"start": 0.638,
+			"end": 0.725,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "checkpoints",
+			"start": 0.725,
+			"end": 1.575,
+			"style": {
+				"bold": true
+			}
+		},
+		{
+			"word": "Choose",
+			"start": 2.245,
+			"end": 2.508,
+			"paragraphBreak": true
+		},
+		{
+			"word": "a",
+			"start": 2.508,
+			"end": 2.57
+		},
+		{
+			"word": "prompt",
+			"start": 2.57,
+			"end": 3.083
+		},
+		{
+			"word": "and",
+			"start": 3.083,
+			"end": 3.22
+		},
+		{
+			"word": "compare",
+			"start": 3.22,
+			"end": 3.633
+		},
+		{
+			"word": "the",
+			"start": 3.633,
+			"end": 3.72
+		},
+		{
+			"word": "continuations.",
+			"start": 3.72,
+			"end": 5.145
+		},
+		{
+			"word": "The",
+			"start": 5.145,
+			"end": 5.245
+		},
+		{
+			"word": "geography",
+			"start": 5.245,
+			"end": 5.795
+		},
+		{
+			"word": "question",
+			"start": 5.795,
+			"end": 6.42
+		},
+		{
+			"word": "starts",
+			"start": 6.42,
+			"end": 6.795
+		},
+		{
+			"word": "the",
+			"start": 6.795,
+			"end": 6.933
+		},
+		{
+			"word": "same",
+			"start": 6.933,
+			"end": 7.27
+		},
+		{
+			"word": "way",
+			"start": 7.27,
+			"end": 7.47
+		},
+		{
+			"word": "for",
+			"start": 7.47,
+			"end": 7.595
+		},
+		{
+			"word": "both",
+			"start": 7.595,
+			"end": 7.845
+		},
+		{
+			"word": "models.",
+			"start": 7.845,
+			"end": 8.77
+		},
+		{
+			"word": "Read",
+			"start": 8.77,
+			"end": 9.095
+		},
+		{
+			"word": "what",
+			"start": 9.095,
+			"end": 9.245
+		},
+		{
+			"word": "each",
+			"start": 9.245,
+			"end": 9.495
+		},
+		{
+			"word": "one",
+			"start": 9.495,
+			"end": 9.733
+		},
+		{
+			"word": "actually",
+			"start": 9.733,
+			"end": 10.17
+		},
+		{
+			"word": "produced.",
+			"start": 10.17,
+			"end": 11.045
+		},
+		{
+			"word": "Then",
+			"start": 11.54,
+			"end": 11.753,
+			"paragraphBreak": true
+		},
+		{
+			"word": "score",
+			"start": 11.753,
+			"end": 12.065
+		},
+		{
+			"word": "both",
+			"start": 12.065,
+			"end": 12.353
+		},
+		{
+			"word": "checkpoints.",
+			"start": 12.353,
+			"end": 13.465
+		},
+		{
+			"word": "We",
+			"start": 13.465,
+			"end": 13.628
+		},
+		{
+			"word": "scored",
+			"start": 13.628,
+			"end": 13.978
+		},
+		{
+			"word": "the",
+			"start": 13.978,
+			"end": 14.065
+		},
+		{
+			"word": "probability",
+			"start": 14.065,
+			"end": 14.778
+		},
+		{
+			"word": "each",
+			"start": 14.778,
+			"end": 15.065
+		},
+		{
+			"word": "model",
+			"start": 15.065,
+			"end": 15.54
+		},
+		{
+			"word": "assigned",
+			"start": 15.54,
+			"end": 16.065
+		},
+		{
+			"word": "to",
+			"start": 16.065,
+			"end": 16.153
+		},
+		{
+			"word": "the",
+			"start": 16.153,
+			"end": 16.278
+		},
+		{
+			"word": "same",
+			"start": 16.278,
+			"end": 16.615
+		},
+		{
+			"word": "reference",
+			"start": 16.615,
+			"end": 17.04
+		},
+		{
+			"word": "tokens.",
+			"start": 17.04,
+			"end": 18.103
+		},
+		{
+			"word": "A",
+			"start": 18.103,
+			"end": 18.228
+		},
+		{
+			"word": "lower",
+			"start": 18.228,
+			"end": 18.59
+		},
+		{
+			"word": "average",
+			"start": 18.59,
+			"end": 18.965
+		},
+		{
+			"word": "loss",
+			"start": 18.965,
+			"end": 19.428
+		},
+		{
+			"word": "means",
+			"start": 19.428,
+			"end": 19.79
+		},
+		{
+			"word": "those",
+			"start": 19.79,
+			"end": 20.04
+		},
+		{
+			"word": "reference",
+			"start": 20.04,
+			"end": 20.465
+		},
+		{
+			"word": "tokens",
+			"start": 20.465,
+			"end": 20.965
+		},
+		{
+			"word": "were",
+			"start": 20.965,
+			"end": 21.115
+		},
+		{
+			"word": "less",
+			"start": 21.115,
+			"end": 21.315
+		},
+		{
+			"word": "surprising.",
+			"start": 21.315,
+			"end": 22.44
+		},
+		{
+			"word": "The",
+			"start": 22.44,
+			"end": 22.54
+		},
+		{
+			"word": "model",
+			"start": 22.54,
+			"end": 22.89
+		},
+		{
+			"word": "can",
+			"start": 22.89,
+			"end": 23.078
+		},
+		{
+			"word": "still",
+			"start": 23.078,
+			"end": 23.44
+		},
+		{
+			"word": "generate",
+			"start": 23.44,
+			"end": 23.915
+		},
+		{
+			"word": "different",
+			"start": 23.915,
+			"end": 24.215
+		},
+		{
+			"word": "text,",
+			"start": 24.215,
+			"end": 24.89
+		},
+		{
+			"word": "because",
+			"start": 24.89,
+			"end": 25.24
+		},
+		{
+			"word": "the",
+			"start": 25.24,
+			"end": 25.34
+		},
+		{
+			"word": "next",
+			"start": 25.34,
+			"end": 26.04
+		},
+		{
+			"word": "tokens",
+			"start": 26.66,
+			"end": 27.085
+		},
+		{
+			"word": "it",
+			"start": 27.085,
+			"end": 27.223
+		},
+		{
+			"word": "chooses",
+			"start": 27.223,
+			"end": 27.71
+		},
+		{
+			"word": "at",
+			"start": 27.71,
+			"end": 27.81
+		},
+		{
+			"word": "inference",
+			"start": 27.81,
+			"end": 28.548
+		},
+		{
+			"word": "can",
+			"start": 28.548,
+			"end": 28.71
+		},
+		{
+			"word": "take",
+			"start": 28.71,
+			"end": 28.948
+		},
+		{
+			"word": "the",
+			"start": 28.948,
+			"end": 29.073
+		},
+		{
+			"word": "sentence",
+			"start": 29.073,
+			"end": 29.485
+		},
+		{
+			"word": "somewhere",
+			"start": 29.485,
+			"end": 29.81
+		},
+		{
+			"word": "else.",
+			"start": 29.81,
+			"end": 30.51
+		},
+		{
+			"word": "Look",
+			"start": 31.03,
+			"end": 31.23,
+			"paragraphBreak": true
+		},
+		{
+			"word": "for",
+			"start": 31.23,
+			"end": 31.343
+		},
+		{
+			"word": "a",
+			"start": 31.343,
+			"end": 31.405
+		},
+		{
+			"word": "prompt",
+			"start": 31.405,
+			"end": 31.83
+		},
+		{
+			"word": "where",
+			"start": 31.83,
+			"end": 31.968
+		},
+		{
+			"word": "the",
+			"start": 31.968,
+			"end": 32.055
+		},
+		{
+			"word": "result",
+			"start": 32.055,
+			"end": 32.518
+		},
+		{
+			"word": "changes",
+			"start": 32.518,
+			"end": 32.955
+		},
+		{
+			"word": "direction.",
+			"start": 32.955,
+			"end": 34.018
+		},
+		{
+			"word": "This",
+			"start": 34.018,
+			"end": 34.255
+		},
+		{
+			"word": "is",
+			"start": 34.255,
+			"end": 34.38
+		},
+		{
+			"word": "a",
+			"start": 34.38,
+			"end": 34.518
+		},
+		{
+			"word": "small",
+			"start": 34.518,
+			"end": 35.018
+		},
+		{
+			"word": "authored",
+			"start": 35.018,
+			"end": 35.43
+		},
+		{
+			"word": "set",
+			"start": 35.43,
+			"end": 35.618
+		},
+		{
+			"word": "of",
+			"start": 35.618,
+			"end": 35.743
+		},
+		{
+			"word": "eight",
+			"start": 35.743,
+			"end": 35.98
+		},
+		{
+			"word": "prompts.",
+			"start": 35.98,
+			"end": 36.918
+		},
+		{
+			"word": "The",
+			"start": 36.918,
+			"end": 37.093
+		},
+		{
+			"word": "average",
+			"start": 37.093,
+			"end": 37.555
+		},
+		{
+			"word": "describes",
+			"start": 37.555,
+			"end": 38.155
+		},
+		{
+			"word": "this",
+			"start": 38.155,
+			"end": 38.343
+		},
+		{
+			"word": "set",
+			"start": 38.343,
+			"end": 38.855
+		},
+		{
+			"word": "and",
+			"start": 38.855,
+			"end": 38.993
+		},
+		{
+			"word": "the",
+			"start": 38.993,
+			"end": 39.093
+		},
+		{
+			"word": "pinned",
+			"start": 39.093,
+			"end": 39.48
+		},
+		{
+			"word": "run.",
+			"start": 39.48,
+			"end": 40.28
+		},
+		{
+			"word": "It",
+			"start": 40.28,
+			"end": 40.43
+		},
+		{
+			"word": "cannot",
+			"start": 40.43,
+			"end": 40.78
+		},
+		{
+			"word": "tell",
+			"start": 40.78,
+			"end": 41.03
+		},
+		{
+			"word": "you",
+			"start": 41.03,
+			"end": 41.18
+		},
+		{
+			"word": "how",
+			"start": 41.18,
+			"end": 41.418
+		},
+		{
+			"word": "either",
+			"start": 41.418,
+			"end": 41.73
+		},
+		{
+			"word": "model",
+			"start": 41.73,
+			"end": 42.08
+		},
+		{
+			"word": "performs",
+			"start": 42.08,
+			"end": 42.568
+		},
+		{
+			"word": "across",
+			"start": 42.568,
+			"end": 42.893
+		},
+		{
+			"word": "a",
+			"start": 42.893,
+			"end": 42.955
+		},
+		{
+			"word": "product",
+			"start": 42.955,
+			"end": 43.605
+		},
+		{
+			"word": "or",
+			"start": 43.605,
+			"end": 43.743
+		},
+		{
+			"word": "which",
+			"start": 43.743,
+			"end": 43.968
+		},
+		{
+			"word": "training",
+			"start": 43.968,
+			"end": 44.355
+		},
+		{
+			"word": "decision",
+			"start": 44.355,
+			"end": 45.255
+		},
+		{
+			"word": "caused",
+			"start": 45.9,
+			"end": 46.213
+		},
+		{
+			"word": "a",
+			"start": 46.213,
+			"end": 46.275
+		},
+		{
+			"word": "difference.",
+			"start": 46.275,
+			"end": 47.2
+		}
+	],
+	"componentFlow": {
+		"name": "CheckpointLab",
+		"steps": [
+			{
+				"name": "start",
+				"at": "start"
+			}
+		],
+		"snapshots": [
+			{
+				"state": {}
+			}
+		]
+	},
+	"componentStepTimes": [
+		0
+	],
+	"_debug": {
+		"timingsStatus": "matched",
+		"dslWordCount": 119
+	},
+	"groupId": "checkpoint-comparison",
+	"groupTitle": "Compare the checkpoints",
+	"isFirstInGroup": true,
+	"audioFile": "compare-checkpoints.cea8d85a.webm"
+}
